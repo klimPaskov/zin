@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "note": "K54 (owner, 25 October 2026; the lead, 22 November 2026): leaders are men and women are about one in a hundred characters, canon women only. The invented women of the character data (characters/*.json) in realms that continue under roster v2 become men; the characters migration (tranche T3) applies this table. Each keeps its character id; a changed person owes a male portrait (docs/plans/roster_v2_build/art_owed.md). Women of realms that end leave with their realms; rulers the chapters replace go with the replacement; canon women (Luisa; Dolon's Khirara; Naamis's harbour-mothers; Herrodon's Maelis) stay, and so do the twelve the owner kept (answer 104, \"Keep all twelve\": Corduma's Izkala, Etzurrin's Mezulava, the Lady under the Hill, Roost-Mother Ruskaina, Ilvaro's Wind-Wife, Kravskar's Seer, the Lady of Taloro, the sphinx, Zirqaal's storm-queen, Aen's four queens and the Merez princess, Queen Runild, Avarin), with the courts that are women by the same kind (Etzurrin's coven of hags, Iskaklevo's harpy heir).",
+ "source": "docs/plans/roster_v2_build/k54_women.md (worker 6, f28835285), worker 3 (894699a70), worker 4 for the North Lands",
+ "characters": [
+  {
+   "id": "DNL_zin_ruler",
+   "file": "middle_lands.json",
+   "gender": "male",
+   "name": null,
+   "basis": "worker 3, 894699a70: Velaeth, Eldest of Thamiel, is a man and keeps the name (Sylvan -eth is a men's ending; middle_lands.md 12.11)"
+  },
+  {
+   "id": "zin_eilaar_ingrith",
+   "file": "north_lands.json",
+   "gender": "male",
+   "name": "Ingvar Heskdal, Warden of the Passes",
+   "given": "Ingvar",
+   "basis": "worker 4 (north_lands.md is this lane's): Leren Ingvar for Ingrith, of House Heskdal"
+  },
+  {
+   "id": "zin_eilaar_sigrun",
+   "file": "north_lands.json",
+   "gender": "male",
+   "name": "Sigvald Osdeel, Speaker of the White Hall",
+   "given": "Sigvald",
+   "basis": "worker 4: Leren Sigvald for Sigrun"
+  },
+  {
+   "id": "zin_eilaar_hrafna",
+   "file": "north_lands.json",
+   "gender": "male",
+   "name": "Hrafn of the Fjord Boats",
+   "given": "Hrafn",
+   "basis": "worker 4: Leren Hrafn for Hrafna"
+  }
+ ],
+ "keptWomenNewRealms": {
+  "note": "New realms of roster v2 whose kept woman (answer 104, \"Keep all twelve\") and her kind's court may be women: their courts may hold women (tools/migrations/roster_v2_courts.mjs).",
+  "realms": [
+   "ilvaro",
+   "kravskar",
+   "taloro",
+   "zirqaal"
+  ]
+ }
+}

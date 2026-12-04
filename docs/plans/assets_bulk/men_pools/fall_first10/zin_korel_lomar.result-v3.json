@@ -1,0 +1,83 @@
+{
+  "candidates": [
+    {
+      "alpha": {
+        "fully_transparent_pixels": 0,
+        "has_transparency": false
+      },
+      "asset": "zin_korel_lomar",
+      "asset_id": "k285_aenor_fall.zin_korel_lomar",
+      "candidate_id": "k285_aenor_fall.zin_korel_lomar-v3",
+      "canvas": [
+        156,
+        210
+      ],
+      "cost": {
+        "actual_usd": null,
+        "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+        "estimated_usd": 0.0,
+        "funding": "plan_quota",
+        "reserved_usd": 0.0,
+        "usage_unknown": true
+      },
+      "family": "leader_portrait",
+      "feature_slug": "k285_aenor_fall",
+      "has_transparency": false,
+      "idempotency_key": "k285_aenor_fall_zin_korel_lomar-edit-v1",
+      "model": "gpt-6-luna",
+      "needs_processing": true,
+      "note": "edit: remove the crown; bare head with the same hair; keep the face and everything else exactly.; ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1081x1455; image quality: medium; image background: opaque; image output_format: png; revised prompt: Edit the provided image. Preserve the subject’s face, exact facial features and expression, hair, beard, lighting, painterly brushwork, clothing, armor, pose, framing, and all other details exactly as shown. Remove only the golden crown from his head, revealing his existing dark wavy hair naturally continuing over the crown of the head. Fill the former crown area with matching hair and subtle background where appropriate, maintaining the original composition and castle-stone backdrop. Do not change anything else.",
+      "parent": "k285_aenor_fall.zin_korel_lomar-v2",
+      "path": "docs/assets/k285_aenor_fall/source_png/zin_korel_lomar-v3.png",
+      "pixels_sha256": "f1951bed57a0be945e6959e558c5015cb2f91d3ee05d895f2e97aaa0a4a9cbcd",
+      "plan_hash": "4fc00d8ce871f315a5713bdd43fe2be7933af46a33e405721352f1882e07fd1d",
+      "plan_id": "plan-4fc00d8ce871f315",
+      "profile": {
+        "hash": "fc22d7945820c2cdb80dd49a32d43945f23619cb2d869a7525b381cda94c7c74",
+        "id": "leader_portrait",
+        "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d"
+      },
+      "prompt_sha256": "286cb4bd572ec68bb033df22060704d1ee287151020450351c4d21a86ec2cdd9",
+      "provider": "chatgpt_login",
+      "provider_request_id": "resp_0629ef5158e51649016b12aa8da4ac87d28fdce5edec2b1974",
+      "references": [
+        {
+          "origin": "previous_candidate",
+          "path": "docs/assets/k285_aenor_fall/source_png/zin_korel_lomar-v2.png",
+          "role": "edit_target",
+          "sha256": "a211bc01e5f12d7bb5478350edbc4b1ca377bcf7aa1ec460e1539a8ccccfbc5a"
+        }
+      ],
+      "replayed": false,
+      "request_hash": "0e8e4fd5fce146b0c291fdc6923c7bb302170c225108ae1d9982aef28a1fd996",
+      "sha256": "35d64846e0fba56e8bf76a10db4fbb4efbe89baa9f09650d19f6cde4b4f330c8",
+      "size": [
+        1081,
+        1455
+      ],
+      "usage": {
+        "backend_usage": {
+          "input_tokens": 4535,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 118,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 4653
+        },
+        "reasoning_effort": "high",
+        "refused_efforts": [],
+        "reported_effort": "high"
+      },
+      "version": 3
+    }
+  ],
+  "next": "Process the new candidate, then validate, preview, review and install."
+}

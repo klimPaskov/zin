@@ -1,0 +1,721 @@
+{
+  "asset_id": "flags_v3.VRN_council",
+  "family": "flag",
+  "generated_at": "2026-11-28T12:13:48Z",
+  "last_install": {
+    "approval_id": "apr-f465150cc43ba128",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/VRN_council.tga",
+        "pixels_sha256": "006eb8e1eea95917f02d3ebab079058ad601f5a3f875a09d5dc7463aa9d74bfa",
+        "sha256": "c15c24881020112f417e81aedda2de2858c34152a93381c1ddae598e7636168d"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/VRN_council.tga",
+        "pixels_sha256": "33520b28515bfee1e36c825867e2f23423df25ea88ec2137b154dc3b676545f1",
+        "sha256": "19a647549be082b38897a2f9f0ef662611479cf3224837a925ed97876183f709"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/VRN_council.tga",
+        "pixels_sha256": "b8821fbe147627d4a2a2edcbc3277f2bb5c9135a281829e7d8fd9cb54b750362",
+        "sha256": "e8092bb268db036c48cef24efa6a431b6df5cafa9600f2240a62c1855617287d"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.VRN_democratic-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.VRN_council",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "73daed9c2da00c5f0370b5da943d039e4adf0507d4cc9f4848b3cbabf7525b78",
+        "plan_id": "plan-73daed9c2da00c5f",
+        "provider": "chatgpt_login"
+      },
+      "hash": "4488d3be67ad425285d4a3d9ff26a92b7e1415afd9ae2eefd3e87f16d6f35890",
+      "kind": "plan_created",
+      "prev": "b49080246ab7195dcbd466d3aaef5aa5565daf9f0d75a2c543c70d0897b1ea63",
+      "seq": 30588,
+      "ts": "2026-11-27T17:11:48Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.VRN_council",
+      "data": {
+        "asset_id": "flags_v3.VRN_council",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-VRN_democratic-v1",
+        "job_id": "job-010306fddca0",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Light flag of Varnondor, a realm of Gunwyn clans of the West, painted in the manner of Iron Age Celtic art: the carnyx, torcs and the Gundestrup cauldron. Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. The flag: A banner impaled black and downs-green; on the hoist half a large torc-gold standing stone of the capes' barrows, on the fly half a large torc-gold quay-tower of the settlers..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "70e6b7fb89d757385fd2cee021663e3602daa9e3e0caea372a6497f0e9d84b1f",
+        "template": {
+          "asset": "VRN_council",
+          "asset_id": "flags_v3.VRN_council",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-VRN_democratic-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "73daed9c2da00c5f0370b5da943d039e4adf0507d4cc9f4848b3cbabf7525b78",
+          "plan_id": "plan-73daed9c2da00c5f",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "0bf98421104114ed32abf9b6a11acf9e3f853b91314ff3da6568a720ee2e5939",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dondor/bayeux_harold_death_scene57.jpg",
+              "role": "style_anchor",
+              "sha256": "2c9efa1aca3244bad1a74eab763ac7abd465abd28a269434edb7cc775abaf9e6"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/gunwyn/uther_dragon_manuscript_strip.jpg",
+              "role": "style_anchor",
+              "sha256": "39f3b7d7833295def26010e6d6cc24f125d7213c9b8c114348e9c67142a555ad"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/gunwyn/gundestrup_carnyx_scene.jpg",
+              "role": "style_anchor",
+              "sha256": "28638e6a4bea73454ca95d7c221fe7d5c1cb4a8a34a8180c5473fc6f98edc662"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/gunwyn/gundestrup_horned_serpent.jpg",
+              "role": "style_anchor",
+              "sha256": "0c05aaf910b1604f03ba60441416a201b8e761a19a11861e0af6a8bfcbae192e"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/gunwyn/la_tene_bronze_torcs.jpg",
+              "role": "style_anchor",
+              "sha256": "6a3c239e6b39e449b7069f6ae0bf27323651fcf334de2e8e944724e19a6f061e"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/gunwyn/battersea_shield.jpg",
+              "role": "style_anchor",
+              "sha256": "dce817cd72ed6f8fa4f8d148bdb153727cc4bed201d2f6eefb9ccedbdbc0506d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/gunwyn/deskford_carnyx_mouth.jpg",
+              "role": "style_anchor",
+              "sha256": "1bd319af09a965281d7b5a8acb74e2e514951bb075aed1f0a75384a9d63f496e"
+            }
+          ],
+          "request_hash": "70e6b7fb89d757385fd2cee021663e3602daa9e3e0caea372a6497f0e9d84b1f",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "7efdd7c45886551f445b3bb3fd771edf7234e7d65a672b8640242ba90e2ab7d7",
+      "kind": "job_intent",
+      "prev": "7c0d447c3a75f9f7e17cb575dc7a95b16f5be10353da500dd774e3e320bebbfb",
+      "seq": 30592,
+      "ts": "2026-11-27T17:11:53Z"
+    },
+    {
+      "artifact_id": "flags_v3.VRN_democratic-v1",
+      "asset_id": "flags_v3.VRN_council",
+      "data": {
+        "asset": "VRN_council",
+        "asset_id": "flags_v3.VRN_council",
+        "candidate_id": "flags_v3.VRN_democratic-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-VRN_democratic-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: low; image background: opaque; image output_format: png; revised prompt: Create exactly one Hearts of Iron IV-style national flag, flat straight-on full rectangle filling the entire image edge to edge, wide 3:2 landscape ratio. No pole, frame, surroundings, shadow, folds, texture, lettering, border, margin or cut edges. The field is impaled vertically into two equal halves: left (hoist) pure black, right (fly) deep downs-green / rich forest green. Keep the colors solid, clean and saturated. Place one large upright standing stone on the left half and one large quay-tower on the right half, both equally prominent, iconic silhouettes readable when reduced to tiny flag size. Both charges are torc-gold, warm antique golden yellow, with dark fine lively hand-drawn outlines. The standing stone is a tall simple weathered menhir shape with a gently irregular cap, inscribed only with restrained abstract Celtic spiral / triskele-like carved ornament (no letters). The quay tower is a sturdy medieval-fantasy harbor stone tower, squared, crenellated top, narrow arched dark doorway and a few small slit windows, stylized heraldically. Render in a lively period manuscript / roll-of-arms painting manner fused with Iron Age Celtic art and Gundestrup cauldron ornament: expressive outlines varying in weight, elegant interlace and spiral accents, flat rich colors with only slight painted modeling, crisp high contrast. No additional objects or symbols. Both charge silhouettes large and centered in their respective halves, with comfortable field visible around them. Flag must remain a perfectly rectangular cloth silhouette with all four edges exactly at image boundaries.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/VRN_democratic-v1.png",
+        "pixels_sha256": "7ac2813d48853d5d7d0837b627cd429de15bdec4f2ed1e9395699aade82dca0f",
+        "plan_hash": "73daed9c2da00c5f0370b5da943d039e4adf0507d4cc9f4848b3cbabf7525b78",
+        "plan_id": "plan-73daed9c2da00c5f",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "0bf98421104114ed32abf9b6a11acf9e3f853b91314ff3da6568a720ee2e5939",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_0f47b77b9af27a5f016b09b9da624887d2bf40de7d8b1f1eea",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dondor/bayeux_harold_death_scene57.jpg",
+            "role": "style_anchor",
+            "sha256": "2c9efa1aca3244bad1a74eab763ac7abd465abd28a269434edb7cc775abaf9e6"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/gunwyn/uther_dragon_manuscript_strip.jpg",
+            "role": "style_anchor",
+            "sha256": "39f3b7d7833295def26010e6d6cc24f125d7213c9b8c114348e9c67142a555ad"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/gunwyn/gundestrup_carnyx_scene.jpg",
+            "role": "style_anchor",
+            "sha256": "28638e6a4bea73454ca95d7c221fe7d5c1cb4a8a34a8180c5473fc6f98edc662"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/gunwyn/gundestrup_horned_serpent.jpg",
+            "role": "style_anchor",
+            "sha256": "0c05aaf910b1604f03ba60441416a201b8e761a19a11861e0af6a8bfcbae192e"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/gunwyn/la_tene_bronze_torcs.jpg",
+            "role": "style_anchor",
+            "sha256": "6a3c239e6b39e449b7069f6ae0bf27323651fcf334de2e8e944724e19a6f061e"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/gunwyn/battersea_shield.jpg",
+            "role": "style_anchor",
+            "sha256": "dce817cd72ed6f8fa4f8d148bdb153727cc4bed201d2f6eefb9ccedbdbc0506d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/gunwyn/deskford_carnyx_mouth.jpg",
+            "role": "style_anchor",
+            "sha256": "1bd319af09a965281d7b5a8acb74e2e514951bb075aed1f0a75384a9d63f496e"
+          }
+        ],
+        "request_hash": "70e6b7fb89d757385fd2cee021663e3602daa9e3e0caea372a6497f0e9d84b1f",
+        "sha256": "6190ccc725322ebd5561e9475a01e74e23c094b04b054c0166212a1220c6c95c",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 9687,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 339,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 10026
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "2769479c3ab2829e8996a97b29fd70b133d1a6b1a2a4f3dab0d63d6a9d673b06",
+      "kind": "generated",
+      "prev": "62b7ef55e686cd44026cb830902dea0f13762bb234d92a3879c9102cd6daf888",
+      "seq": 30675,
+      "ts": "2026-11-27T17:14:25Z"
+    },
+    {
+      "artifact_id": "flags_v3.VRN_democratic-v1",
+      "asset_id": "flags_v3.VRN_council",
+      "data": {
+        "candidate_id": "flags_v3.VRN_democratic-v1",
+        "job_id": "job-010306fddca0",
+        "outcome": "completed"
+      },
+      "hash": "1208ec49992644251666c774494a166fce3fe0d533845ee9353c18f49f9fa57c",
+      "kind": "job_ended",
+      "prev": "2769479c3ab2829e8996a97b29fd70b133d1a6b1a2a4f3dab0d63d6a9d673b06",
+      "seq": 30676,
+      "ts": "2026-11-27T17:14:25Z"
+    },
+    {
+      "artifact_id": "flags_v3.VRN_democratic-v1-p1",
+      "asset_id": "flags_v3.VRN_council",
+      "data": {
+        "artifact_id": "flags_v3.VRN_democratic-v1-p1",
+        "asset_id": "flags_v3.VRN_council",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/VRN_democratic-v1-p1_medium.png",
+            "pixels_sha256": "33520b28515bfee1e36c825867e2f23423df25ea88ec2137b154dc3b676545f1",
+            "sha256": "1d3b030f13a8ece42fbdb6844e073e23282305d1dcc078d36e9c976f25d4a03a",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/VRN_democratic-v1-p1_small.png",
+            "pixels_sha256": "b8821fbe147627d4a2a2edcbc3277f2bb5c9135a281829e7d8fd9cb54b750362",
+            "sha256": "159a81bec6db23419bf9113355e10b30897cbcc274299645b9ea89cf5a57ae4e",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/VRN_democratic-v1-p1.png",
+        "pixels_sha256": "006eb8e1eea95917f02d3ebab079058ad601f5a3f875a09d5dc7463aa9d74bfa",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "7ac2813d48853d5d7d0837b627cd429de15bdec4f2ed1e9395699aade82dca0f",
+              "name": "flag_ladder",
+              "output_sha256": "006eb8e1eea95917f02d3ebab079058ad601f5a3f875a09d5dc7463aa9d74bfa"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "b80c9647d1a6049fc15eb5b4706bd516c7d4919364c9be9a1318a6471b938a7f",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.VRN_democratic-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "7ac2813d48853d5d7d0837b627cd429de15bdec4f2ed1e9395699aade82dca0f",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "7ac2813d48853d5d7d0837b627cd429de15bdec4f2ed1e9395699aade82dca0f",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "288a232ddb313ebce39120ff99a40e3c214bd00aa1b26b6f2e50c0d484682090",
+      "kind": "processed",
+      "prev": "a420772654d9b9aaf3d1bf168df0125d079f517708adfb926c29bf6bac495f51",
+      "seq": 30683,
+      "ts": "2026-11-27T17:14:30Z"
+    },
+    {
+      "artifact_id": "flags_v3.VRN_democratic-v1-p1",
+      "asset_id": "flags_v3.VRN_council",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "hue_yellow",
+                  "z": 2.791
+                },
+                {
+                  "dimension": "edge_density",
+                  "z": 2.084
+                },
+                {
+                  "dimension": "lab_l_mean",
+                  "z": -1.162
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.049
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.05, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "437e33196634f9b4a34debd54350a2f04ea02695900f882064e589e41b590325",
+        "status": "pass",
+        "target": "flags_v3.VRN_democratic-v1-p1",
+        "warnings": 0
+      },
+      "hash": "2b705c6dd56c79c62261028a82c8c17e4ba7d105c628ed38edf74d9c4f81d52f",
+      "kind": "validated",
+      "prev": "3c9c7b99f61c588648ea63735f6c61f74506286cd5075fa35657d1a1b153aa7b",
+      "seq": 30690,
+      "ts": "2026-11-27T17:14:43Z"
+    },
+    {
+      "artifact_id": "flags_v3.VRN_democratic-v1-p1",
+      "asset_id": "flags_v3.VRN_council",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "437e33196634f9b4a34debd54350a2f04ea02695900f882064e589e41b590325",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_VRN_democratic-v1-p1-preview-v1.png",
+        "sheet_sha256": "4e2123401ab7f560b20d7940908ca1c1dd8598df504a0002ae84fcff285b8a39",
+        "target": "flags_v3.VRN_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "e4c587102e3a558cf65b432df622114c411dcf411d77cbf24f35ce6a4279abf0",
+      "kind": "previewed",
+      "prev": "81d41cdcb308da97a45f501f31f64a43806fd5a6f5000244a8265bc4e8de3b3d",
+      "seq": 52043,
+      "ts": "2026-11-28T09:04:46Z"
+    },
+    {
+      "artifact_id": "flags_v3.VRN_democratic-v1-p1",
+      "asset_id": "flags_v3.VRN_council",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-4227da71c7ebbd66",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "437e33196634f9b4a34debd54350a2f04ea02695900f882064e589e41b590325",
+        "target": "flags_v3.VRN_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "35594eef04e8b371ce2338e3f4caaceb1a75daf12e5a6ed5256b7e9c1d5bf934",
+      "kind": "reviewed",
+      "prev": "e4c587102e3a558cf65b432df622114c411dcf411d77cbf24f35ce6a4279abf0",
+      "seq": 52044,
+      "ts": "2026-11-28T09:04:50Z"
+    },
+    {
+      "artifact_id": "flags_v3.VRN_democratic-v1-p1",
+      "asset_id": "flags_v3.VRN_council",
+      "data": {
+        "approval_id": "apr-4227da71c7ebbd66",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/VRN_council.tga",
+            "pixels_sha256": "006eb8e1eea95917f02d3ebab079058ad601f5a3f875a09d5dc7463aa9d74bfa",
+            "sha256": "c15c24881020112f417e81aedda2de2858c34152a93381c1ddae598e7636168d"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/VRN_council.tga",
+            "pixels_sha256": "33520b28515bfee1e36c825867e2f23423df25ea88ec2137b154dc3b676545f1",
+            "sha256": "19a647549be082b38897a2f9f0ef662611479cf3224837a925ed97876183f709"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/VRN_council.tga",
+            "pixels_sha256": "b8821fbe147627d4a2a2edcbc3277f2bb5c9135a281829e7d8fd9cb54b750362",
+            "sha256": "e8092bb268db036c48cef24efa6a431b6df5cafa9600f2240a62c1855617287d"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.VRN_democratic-v1-p1"
+      },
+      "hash": "c5595f96e7b82e5b006bcb72ac0584ddd80568f572d96c96a5468a87acc8c96b",
+      "kind": "installed",
+      "prev": "8decaa7afc03fa30201d737207f84360cb2faa03cfe5f20b092aaca76157177a",
+      "seq": 52062,
+      "ts": "2026-11-28T09:10:13Z"
+    },
+    {
+      "artifact_id": "flags_v3.VRN_democratic-v1-p1",
+      "asset_id": "flags_v3.VRN_council",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "437e33196634f9b4a34debd54350a2f04ea02695900f882064e589e41b590325",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_VRN_democratic-v1-p1-preview-v2.png",
+        "sheet_sha256": "4e2123401ab7f560b20d7940908ca1c1dd8598df504a0002ae84fcff285b8a39",
+        "target": "flags_v3.VRN_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "36ee7fa857088d327b95e36607036f853f8fe9be8eda7fe3d22d45203d847b21",
+      "kind": "previewed",
+      "prev": "56220fc559cdd29ae07057b6cc7624bcaa7b359178a94669b317dfd63291e913",
+      "seq": 52163,
+      "ts": "2026-11-28T12:08:16Z"
+    },
+    {
+      "artifact_id": "flags_v3.VRN_democratic-v1-p1",
+      "asset_id": "flags_v3.VRN_council",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-f465150cc43ba128",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "437e33196634f9b4a34debd54350a2f04ea02695900f882064e589e41b590325",
+        "target": "flags_v3.VRN_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "be6572dc3a198b9c0d69b39425b19d89381d9e7262d09148a2efa5aaaa953f2b",
+      "kind": "reviewed",
+      "prev": "36ee7fa857088d327b95e36607036f853f8fe9be8eda7fe3d22d45203d847b21",
+      "seq": 52164,
+      "ts": "2026-11-28T12:08:19Z"
+    },
+    {
+      "artifact_id": "flags_v3.VRN_democratic-v1-p1",
+      "asset_id": "flags_v3.VRN_council",
+      "data": {
+        "approval_id": "apr-f465150cc43ba128",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/VRN_council.tga",
+            "pixels_sha256": "006eb8e1eea95917f02d3ebab079058ad601f5a3f875a09d5dc7463aa9d74bfa",
+            "sha256": "c15c24881020112f417e81aedda2de2858c34152a93381c1ddae598e7636168d"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/VRN_council.tga",
+            "pixels_sha256": "33520b28515bfee1e36c825867e2f23423df25ea88ec2137b154dc3b676545f1",
+            "sha256": "19a647549be082b38897a2f9f0ef662611479cf3224837a925ed97876183f709"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/VRN_council.tga",
+            "pixels_sha256": "b8821fbe147627d4a2a2edcbc3277f2bb5c9135a281829e7d8fd9cb54b750362",
+            "sha256": "e8092bb268db036c48cef24efa6a431b6df5cafa9600f2240a62c1855617287d"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.VRN_democratic-v1-p1"
+      },
+      "hash": "9cdab608f5654a9a5eb4d4486383c87449c20fdebd0c379e8048154ad0afa09e",
+      "kind": "installed",
+      "prev": "7a0e4d10fa9a34dfdc7bed696311aa024bb60aed7bc9742f9a27fde425a3dfb6",
+      "seq": 52180,
+      "ts": "2026-11-28T12:13:47Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

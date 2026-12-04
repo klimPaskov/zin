@@ -1,0 +1,19 @@
+{
+  "family": "trade",
+  "note": "The Trade Steward (vanilla Automatic Importing) panel of the trade ledger. Workshops are spent to bring in stores the realm lacks; Essence covers the Stored Essence the hosts and fleets draw. CLOSE and SEND stay as shipped.",
+  "lit": {
+    "TRADE_AUTO_IMPORT": "Trade Steward",
+    "TRADE_AUTO_IMPORT_ACCEPTED_SHORTAGE_ADD_DESC": "§HAccepted shortage§!\nThe Trade Steward lets this store run short by up to this much.\n\n§GClick§! adds §Y+1§!\n§GCtrl+Click§! adds §Y+5§!\n§GShift+Click§! adds §Y+10§!",
+    "TRADE_AUTO_IMPORT_ACCEPTED_SHORTAGE_DESC": "§HAccepted shortage§!\nThe Trade Steward lets this store run short by up to this much.",
+    "TRADE_AUTO_IMPORT_ACCEPTED_SHORTAGE_SUB_DESC": "§HAccepted shortage§!\nThe Trade Steward lets this store run short by up to this much.\n\n§GClick§! takes away §Y1§!\n§GCtrl+Click§! takes away §Y5§!\n§GShift+Click§! takes away §Y10§!",
+    "TRADE_AUTO_IMPORT_BUDGET_DESC": "The most §H{industrial_complex:p:lc}§! that the Trade Steward may spend.\n\nIt cannot rise above the {industrial_complex:p:lc} we have free for trade.\n\n§RThe Trade Steward must be on before this can be changed.§!",
+    "TRADE_AUTO_IMPORT_DESC": "When on, §H{industrial_complex:p:lc}§! are set to bring in the stores we run short of, with no hand on the ledger. The Trade Steward opens and ends trades so that no store sinks into want. §H{oil}§! is brought in to cover the §H{fuel}§! that our hosts and fleets draw beyond what we make. If §HRefill {fuel} first§! is ticked and our reserve falls below 50%, {oil} comes in before all else, and any {industrial_complex:p:lc} left in the budget bring in more of it until the reserve is full.\n\nIt favours partners who can deliver all we need, then §Hmembers of our {faction:lc}§!, then realms that can deliver the most, then routes that need no §H{convoy:p:lc}§!. An import whose partner can no longer deliver what we pay for is cut down, or replaced once a better partner can cover the gap.\n\n§gWhile the Trade Steward is on, imports cannot be managed by hand.§!",
+    "TRADE_AUTO_IMPORT_PRIORITIZE_FUEL": "Refill {fuel} first",
+    "TRADE_AUTO_IMPORT_PRIORITIZE_FUEL_DESC": "When the §H{fuel}§! reserve runs low, §H{oil}§! is brought in before any other store, and any {industrial_complex:p:lc} left in the budget bring in more of it until the reserve is full.\n\nWhen unticked, {oil} keeps its place in the list like any other store.",
+    "TRADE_AUTO_IMPORT_PRIORITY_DESCRIPTION": "Drag the stores up or down to set which are bought first. Use §H-§! and §H+§! to set how large a shortage we will bear.",
+    "TRADE_AUTO_IMPORT_PRIORITY_HEADER": "Import Order",
+    "TRADE_AUTO_IMPORT_PRIORITY_OPEN": "Order",
+    "TRADE_AUTO_IMPORT_PRIORITY_OPEN_TOOLTIP": "Set the order in which the §HTrade Steward§! makes good the stores we lack.",
+    "TRADE_AUTO_IMPORT_PRIORITY_RESET_TOOLTIP": "Return to the usual order of stores, the §HAccepted shortages§! and the {fuel} setting."
+  }
+}

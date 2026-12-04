@@ -1,0 +1,721 @@
+{
+  "asset_id": "flags_v3.GRO_council",
+  "family": "flag",
+  "generated_at": "2026-11-28T12:54:21Z",
+  "last_install": {
+    "approval_id": "apr-6364fdd20b6921bd",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/GRO_council.tga",
+        "pixels_sha256": "349f6c39848cf885a290956c12b0b2a2c0d48449416b5acb2b1aebd054759268",
+        "sha256": "118071b2b61f4aadae6b94df47a089792052c8c99597b8dfbff479f442feeb87"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/GRO_council.tga",
+        "pixels_sha256": "27f5ff902ab86b9c94288e4625907cf8c360b75ef56e15c64bdb0ed31f261f4d",
+        "sha256": "8e45336318af74366ae42e53ecd7112ee9881571f13663d16e3ef9c7304289b2"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/GRO_council.tga",
+        "pixels_sha256": "b03fffa6f87247435ca556eb97122fa283e687d7bb544fd3916d3f61df2e8278",
+        "sha256": "9b544fc072af027d33e92d31f4336f58018449703bde522c2a6b9b3aa4b8c4d2"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.GRO_democratic-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.GRO_council",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "9da56994dc607ab7dc83fd74f1e5e31c9c608d5f261260e67272c123e7dd4828",
+        "plan_id": "plan-9da56994dc607ab7",
+        "provider": "chatgpt_login"
+      },
+      "hash": "0b6ef7e688a94eaa84eef0046ca638ab4c1f46c08005110d6e3c0e7c8e1d984e",
+      "kind": "plan_created",
+      "prev": "dbf6cd4a963c855595af5b90b68930eb72e6549cedfbdfc43f413de5364787ad",
+      "seq": 27916,
+      "ts": "2026-11-27T16:07:32Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.GRO_council",
+      "data": {
+        "asset_id": "flags_v3.GRO_council",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-GRO_democratic-v1",
+        "job_id": "job-e36afe42ac36",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Light flag of Gromkerm, a realm of The dwarf holds, painted in the manner of Assyrian reliefs and the glazed brick of the Ishtar Gate. Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. The flag: A glaze-blue field with a broad forge-gold border of glazed-brick rosettes. One large gold star of eight points in the Ishtar Gate manner, over a deep-hold brown arch standing open beneath it..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "84745561cd08e37b0a64a5068223ef60fe7d45aac2ac06167773ae4622c039d3",
+        "template": {
+          "asset": "GRO_council",
+          "asset_id": "flags_v3.GRO_council",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-GRO_democratic-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "9da56994dc607ab7dc83fd74f1e5e31c9c608d5f261260e67272c123e7dd4828",
+          "plan_id": "plan-9da56994dc607ab7",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "d7825b3a36494792e5d8cc05139de21becdff404e9a32e88dcbe1cab3f1f6d8a",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/scottish_lion_banner_manuscript.jpg",
+              "role": "style_anchor",
+              "sha256": "e304ac6166fe2d14c7fed7fc3f01ff4e4d5b7264ae1b9e4c32d66c3ce94afc3d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/jelling_stone_1.jpg",
+              "role": "style_anchor",
+              "sha256": "8fb47a03bf1fc8560edc7c9868ba6b70097dea3e4a9296dd3285b2173d48d485"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/jelling_stone_2.jpg",
+              "role": "style_anchor",
+              "sha256": "75ba7532023bac1b559fee9abb3e7fc617e425c8738bc0908f38e237c318d5aa"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/urnes_carving_portal.jpg",
+              "role": "style_anchor",
+              "sha256": "d818beec012eae6b40f683822185798bfe8957fcc540f2a5d150a01f5363cb3a"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/urnes_relief.jpg",
+              "role": "style_anchor",
+              "sha256": "9e0951f5def36a3c570b36c1e20e30eb0e13a6456cac8337d2e665d60554165d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/bayeux_norse_ship_scene06.png",
+              "role": "style_anchor",
+              "sha256": "3dc28590a7cf2015c0b732566955cccb93fda5460ac24b5864a9892748eee4ce"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/oseberg_textile_fragment.jpg",
+              "role": "style_anchor",
+              "sha256": "c5325f4fa22ec748cfa6d87650644ffe2e32830da3db17325d938ac5581350e5"
+            }
+          ],
+          "request_hash": "84745561cd08e37b0a64a5068223ef60fe7d45aac2ac06167773ae4622c039d3",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "a4bfbeaaf5a4e04287ae3091159faeff25283b5378c986d347aa9374433a2ef8",
+      "kind": "job_intent",
+      "prev": "3031b524d59f473805067a87db875c4afbaa0b86aa3b3d6c818c2dd6edca4465",
+      "seq": 27920,
+      "ts": "2026-11-27T16:07:34Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_democratic-v1",
+      "asset_id": "flags_v3.GRO_council",
+      "data": {
+        "asset": "GRO_council",
+        "asset_id": "flags_v3.GRO_council",
+        "candidate_id": "flags_v3.GRO_democratic-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-GRO_democratic-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: low; image background: opaque; image output_format: png; revised prompt: Create exactly one Hearts of Iron IV national flag design for the fictional dwarf realm Gromkerm. Wide horizontal full-bleed rectangle, flat and straight-on, fills entire canvas edge to edge, no outside margin, no pole, no folds, no shadow, no perspective, no frame. Rich glaze-blue field. A broad forge-gold border runs around all four edges, decorated with repeating bold glazed-brick rosette motifs, clearly legible but orderly and heraldically stylized. In the central field, large and immediately readable: a single great gold eight-point star above a deep-hold brown open archway/arched gate, both large enough to read as simple silhouettes at tiny flag size. The arch is a strong broad brown arch shape with a clearly open blue portal beneath it; star centered over arch, with balanced spacing and strong contrast. Style evokes Assyrian relief carving and Ishtar Gate glazed brick, interpreted as a lively medieval roll-of-arms banner: hand-drawn outlines with varied weight, stylized geometric ornament, flat saturated colors, minimal restrained painted modeling, crisp iconic forms. Colors limited to glaze blue, forge gold, deep-hold brown, and subtle darker blue/gold linework. No words, letters, numbers, extra charges, birds, crescents, landscape, texture, damage, aging, cloth weave, gloss, 3D, modern vector clip-art.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/GRO_democratic-v1.png",
+        "pixels_sha256": "bc0ea24214a3dcaaad786c913365641a4d933ceaba3dd522c8a8f0a8c13c1e3d",
+        "plan_hash": "9da56994dc607ab7dc83fd74f1e5e31c9c608d5f261260e67272c123e7dd4828",
+        "plan_id": "plan-9da56994dc607ab7",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "d7825b3a36494792e5d8cc05139de21becdff404e9a32e88dcbe1cab3f1f6d8a",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_06e73da708addcee016b09aac7f83087d295ee8cf745243725",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/scottish_lion_banner_manuscript.jpg",
+            "role": "style_anchor",
+            "sha256": "e304ac6166fe2d14c7fed7fc3f01ff4e4d5b7264ae1b9e4c32d66c3ce94afc3d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/jelling_stone_1.jpg",
+            "role": "style_anchor",
+            "sha256": "8fb47a03bf1fc8560edc7c9868ba6b70097dea3e4a9296dd3285b2173d48d485"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/jelling_stone_2.jpg",
+            "role": "style_anchor",
+            "sha256": "75ba7532023bac1b559fee9abb3e7fc617e425c8738bc0908f38e237c318d5aa"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/urnes_carving_portal.jpg",
+            "role": "style_anchor",
+            "sha256": "d818beec012eae6b40f683822185798bfe8957fcc540f2a5d150a01f5363cb3a"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/urnes_relief.jpg",
+            "role": "style_anchor",
+            "sha256": "9e0951f5def36a3c570b36c1e20e30eb0e13a6456cac8337d2e665d60554165d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/bayeux_norse_ship_scene06.png",
+            "role": "style_anchor",
+            "sha256": "3dc28590a7cf2015c0b732566955cccb93fda5460ac24b5864a9892748eee4ce"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/oseberg_textile_fragment.jpg",
+            "role": "style_anchor",
+            "sha256": "c5325f4fa22ec748cfa6d87650644ffe2e32830da3db17325d938ac5581350e5"
+          }
+        ],
+        "request_hash": "84745561cd08e37b0a64a5068223ef60fe7d45aac2ac06167773ae4622c039d3",
+        "sha256": "cbf179a9e59616e3e43345d602f1186e51eb044c10e6c2440b757ad048a6cae9",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 9782,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 301,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 10083
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "5bb1e935e8282eabf4cb6d2c2b1004caf0ea166c37872430d03b64817430cb36",
+      "kind": "generated",
+      "prev": "fafa3d1ae3432fa824a5900de701babad1ee847e15d83f37f7a498b2d0e9b3be",
+      "seq": 28006,
+      "ts": "2026-11-27T16:09:14Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_democratic-v1",
+      "asset_id": "flags_v3.GRO_council",
+      "data": {
+        "candidate_id": "flags_v3.GRO_democratic-v1",
+        "job_id": "job-e36afe42ac36",
+        "outcome": "completed"
+      },
+      "hash": "f46ce4fee9f682ec99bb124af2607ee99293a021f2d4ad87d7c574786cc194e8",
+      "kind": "job_ended",
+      "prev": "5bb1e935e8282eabf4cb6d2c2b1004caf0ea166c37872430d03b64817430cb36",
+      "seq": 28007,
+      "ts": "2026-11-27T16:09:14Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_democratic-v1-p1",
+      "asset_id": "flags_v3.GRO_council",
+      "data": {
+        "artifact_id": "flags_v3.GRO_democratic-v1-p1",
+        "asset_id": "flags_v3.GRO_council",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/GRO_democratic-v1-p1_medium.png",
+            "pixels_sha256": "27f5ff902ab86b9c94288e4625907cf8c360b75ef56e15c64bdb0ed31f261f4d",
+            "sha256": "4848575c24e6c269f900edf520c38eed24fdbaed9829efc90c01207c19dc6953",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/GRO_democratic-v1-p1_small.png",
+            "pixels_sha256": "b03fffa6f87247435ca556eb97122fa283e687d7bb544fd3916d3f61df2e8278",
+            "sha256": "c2c559284bc77863f3dad9fc4aaf091c9377d8ab861207170c6f4b7411d2bbec",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/GRO_democratic-v1-p1.png",
+        "pixels_sha256": "349f6c39848cf885a290956c12b0b2a2c0d48449416b5acb2b1aebd054759268",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "bc0ea24214a3dcaaad786c913365641a4d933ceaba3dd522c8a8f0a8c13c1e3d",
+              "name": "flag_ladder",
+              "output_sha256": "349f6c39848cf885a290956c12b0b2a2c0d48449416b5acb2b1aebd054759268"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "50c42fbae0c015a9fda1d84eddaefb4bb237f77b18ac7d94de909a688023fefa",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.GRO_democratic-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "bc0ea24214a3dcaaad786c913365641a4d933ceaba3dd522c8a8f0a8c13c1e3d",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "bc0ea24214a3dcaaad786c913365641a4d933ceaba3dd522c8a8f0a8c13c1e3d",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "9d35e75305ba05cc0090a70d1e4c5af45451f06e34b60cd4a99c7448827e475f",
+      "kind": "processed",
+      "prev": "5ad821267e281b0b651f87a2bfa47eb047075fca1403fe51eb0385defb6d5577",
+      "seq": 30319,
+      "ts": "2026-11-27T17:06:05Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_democratic-v1-p1",
+      "asset_id": "flags_v3.GRO_council",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "lab_b_std",
+                  "z": 1.949
+                },
+                {
+                  "dimension": "hue_blue",
+                  "z": 1.729
+                },
+                {
+                  "dimension": "edge_density",
+                  "z": 1.472
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.033
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.03, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "458ea3bf9d82cd5b85f486a64b6aefa35d68819ecd249d58261a274e0b71118e",
+        "status": "pass",
+        "target": "flags_v3.GRO_democratic-v1-p1",
+        "warnings": 0
+      },
+      "hash": "cdc12c0940da026b00148a42506fd225abd251ce81db68d9cad6baf3b021b5c7",
+      "kind": "validated",
+      "prev": "565c64fed95ac1d14535585d73c0936c6aa4eab8320da9bbbaf8bb416c842720",
+      "seq": 30328,
+      "ts": "2026-11-27T17:06:12Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_democratic-v1-p1",
+      "asset_id": "flags_v3.GRO_council",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "458ea3bf9d82cd5b85f486a64b6aefa35d68819ecd249d58261a274e0b71118e",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_GRO_democratic-v1-p1-preview-v1.png",
+        "sheet_sha256": "9cab68dcf9de99a891e180235dc147c3910e57aaee6bb7b70ac955519757c09d",
+        "target": "flags_v3.GRO_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "dba12e80c6ad86fe3c01b430207613e6d8460ca76634d198db23e788a31809d3",
+      "kind": "previewed",
+      "prev": "be2ac75ef007f920bb5fa6d5943904b460dc3544bdffba988624b3cd97346e3f",
+      "seq": 40252,
+      "ts": "2026-11-27T21:05:50Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_democratic-v1-p1",
+      "asset_id": "flags_v3.GRO_council",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-e32a691a9576df91",
+        "family": "flag",
+        "notes": "flags v3, page check passed",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "458ea3bf9d82cd5b85f486a64b6aefa35d68819ecd249d58261a274e0b71118e",
+        "target": "flags_v3.GRO_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "120458c89268198e3a6e656fc2c455c5464ebb9896a2c28b636d64bc2c2d0c0f",
+      "kind": "reviewed",
+      "prev": "dba12e80c6ad86fe3c01b430207613e6d8460ca76634d198db23e788a31809d3",
+      "seq": 40253,
+      "ts": "2026-11-27T21:05:53Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_democratic-v1-p1",
+      "asset_id": "flags_v3.GRO_council",
+      "data": {
+        "approval_id": "apr-e32a691a9576df91",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/GRO_council.tga",
+            "pixels_sha256": "349f6c39848cf885a290956c12b0b2a2c0d48449416b5acb2b1aebd054759268",
+            "sha256": "118071b2b61f4aadae6b94df47a089792052c8c99597b8dfbff479f442feeb87"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/GRO_council.tga",
+            "pixels_sha256": "27f5ff902ab86b9c94288e4625907cf8c360b75ef56e15c64bdb0ed31f261f4d",
+            "sha256": "8e45336318af74366ae42e53ecd7112ee9881571f13663d16e3ef9c7304289b2"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/GRO_council.tga",
+            "pixels_sha256": "b03fffa6f87247435ca556eb97122fa283e687d7bb544fd3916d3f61df2e8278",
+            "sha256": "9b544fc072af027d33e92d31f4336f58018449703bde522c2a6b9b3aa4b8c4d2"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.GRO_democratic-v1-p1"
+      },
+      "hash": "aa510afbe1955367643233fadacc52f802c8b730d8a04fca6c2d48d480bcde47",
+      "kind": "installed",
+      "prev": "f7a4550fb2e6b8a2f1ab7530d976bb6341a0592fd110198158e6cdeea1f3c17d",
+      "seq": 40308,
+      "ts": "2026-11-27T21:07:31Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_democratic-v1-p1",
+      "asset_id": "flags_v3.GRO_council",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "458ea3bf9d82cd5b85f486a64b6aefa35d68819ecd249d58261a274e0b71118e",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_GRO_democratic-v1-p1-preview-v2.png",
+        "sheet_sha256": "9cab68dcf9de99a891e180235dc147c3910e57aaee6bb7b70ac955519757c09d",
+        "target": "flags_v3.GRO_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "32b0183430780f8653829de3e2ce790a93353336e3c0bee0b974fa3205dfd50a",
+      "kind": "previewed",
+      "prev": "ce231aa657facf336ff433d3786aa8811f0a305a7c356f9b149432bc3ea9b23f",
+      "seq": 52370,
+      "ts": "2026-11-28T12:51:03Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_democratic-v1-p1",
+      "asset_id": "flags_v3.GRO_council",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-6364fdd20b6921bd",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "458ea3bf9d82cd5b85f486a64b6aefa35d68819ecd249d58261a274e0b71118e",
+        "target": "flags_v3.GRO_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "2f822c6457543d72c111e77c5903ee40457e97e608660a3feed0d7f7725976a3",
+      "kind": "reviewed",
+      "prev": "32b0183430780f8653829de3e2ce790a93353336e3c0bee0b974fa3205dfd50a",
+      "seq": 52371,
+      "ts": "2026-11-28T12:51:06Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_democratic-v1-p1",
+      "asset_id": "flags_v3.GRO_council",
+      "data": {
+        "approval_id": "apr-6364fdd20b6921bd",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/GRO_council.tga",
+            "pixels_sha256": "349f6c39848cf885a290956c12b0b2a2c0d48449416b5acb2b1aebd054759268",
+            "sha256": "118071b2b61f4aadae6b94df47a089792052c8c99597b8dfbff479f442feeb87"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/GRO_council.tga",
+            "pixels_sha256": "27f5ff902ab86b9c94288e4625907cf8c360b75ef56e15c64bdb0ed31f261f4d",
+            "sha256": "8e45336318af74366ae42e53ecd7112ee9881571f13663d16e3ef9c7304289b2"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/GRO_council.tga",
+            "pixels_sha256": "b03fffa6f87247435ca556eb97122fa283e687d7bb544fd3916d3f61df2e8278",
+            "sha256": "9b544fc072af027d33e92d31f4336f58018449703bde522c2a6b9b3aa4b8c4d2"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.GRO_democratic-v1-p1"
+      },
+      "hash": "6f5948a280058045fc9a779eb17647fd5dae33a9af25712739f672403d1867ed",
+      "kind": "installed",
+      "prev": "e1c0dcfaebf6adcb511d4dd6dd080775a3c8c4a6b842ad281140429f9988a687",
+      "seq": 52387,
+      "ts": "2026-11-28T12:54:20Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

@@ -1,0 +1,9 @@
+# Art-first lane (21 Nov 2026): hand-over
+
+Full notes: `docs/plans/art_first/README.md` in the repo.
+
+- King Smash: three candidates, sheet `docs/plans/art_first/smash_candidates.jpg` (6c4e8a839). Not installed. One ready commit per pick on side branches `refs/heads/art_first/smash-a`, `-b`, `-c` (on tip 737d0fb1d); after the owner picks, cherry-pick that one and delete the three. Lane recommends B.
+- Focus states by light: 223ab215b. New sheet `ui-focus-states`, routed in w4_icons.json; `ui-focus-walnut` retired from `lib/ui_sheets.mjs` (unused sheets fail ui_reskin.test). In progress = the engine's turning light (gilt rays at the plaque ends); a static in-progress plaque would need a `GFX_focus_current` redefinition in `modules/ui_research.mjs` (interface lane). Waits for a build.
+- Worshipdom banner: 737d0fb1d. The accepted file was `docs/assets/k154_flag_test/source_png/WOR-v1.png` (K154 sheet), star redrawn to six equal points. The loaf shipped because the source was never redrawn. LIG NOT changed: K158's "kingdom of light" is WOR's cosmetic tag `zin_kingdom_of_light`, which has no flag file (cosmetic flags, family X11, not built yet).
+- `ui_reskin.mjs plan` rewrites every sheet JSON and `measure` drops sheets it cannot read: diff and keep only your own hunks.
+- Focus plaques, family 07 laurel ends (owner's pick): de56cfc3a. Sheets `ui-focus-laurel` (plaques + in-progress mask) and `ui-focus-light` (turning light); walnut retired. New sheet-cell options `box` / `alphaFrom: "luma"` in `readSheetCells` cut a mask in its plaque's box. New font face `zin_focus_name` (hoi_16mbs metrics via `like`, `edge` effect = 1 px dark outline) only on `national_focus_item` name. Composite `docs/plans/art_first/focus_laurel_composed.jpg`; notes README 2d. Not built. Limit: 70 of 6,553 focus names wrap to two lines and cross the gilt beads.

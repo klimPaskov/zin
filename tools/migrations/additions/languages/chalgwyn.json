@@ -1,0 +1,939 @@
+{
+ "id": "chalgwyn",
+ "name": "Grove Speech",
+ "endonym": "Haelosh",
+ "family": "isolate",
+ "parent": null,
+ "status": "living",
+ "summary": "The breathy, flowing speech of the grove-keepers: soft h and sh, liquid l and f, and long open vowels that run into one another like wind through leaves. Men write their names from the outside and say them badly; the keepers never speak a name to a stranger twice.",
+ "speakers": [
+  "Sulbael",
+  "Halgloch",
+  "Welce-Gwit",
+  "Bethu-Lun",
+  "Aelisiel",
+  "Suyotamo"
+ ],
+ "script": {
+  "name": "Bark-knots",
+  "feel": "knots tied in strips of living bark and left to grow into the tree; the record is the tree itself, and men cannot read it",
+  "status": "P"
+ },
+ "sound": {
+  "consonants": "f l s w h ch n",
+  "vowels": "a e o ae",
+  "diphthongs": "ae ao",
+  "syllable": "(C)V(C), open and breathy",
+  "codas": "l n h ch sh",
+  "stress": "first syllable, trailing off",
+  "orthography": "ch is the breath in the Scottish loch; sh is s and h run together; ae is one long sound.",
+  "rules": [
+   "no i, no u, no r, no hard stops",
+   "names end in -ael -lo -fen -sha",
+   "every name has a breath: h, sh or ch"
+  ],
+  "signature": [
+   "ae",
+   "ch",
+   "ends in -ael -lo -fen -sha",
+   "initial h f"
+  ]
+ },
+ "morphology": {
+  "order": "mod-head",
+  "join": "closed",
+  "junction": {
+   "vv": "elide-left",
+   "cc": "link-if:a",
+   "maxC": 2
+  },
+  "junction_person": {
+   "vv": "elide-left",
+   "cc": "link-if:a",
+   "maxC": 2
+  },
+  "bound_stem_strip": null,
+  "notes": "Plural by lengthening the last vowel. Compounds are closed and the first part is breathed."
+ },
+ "sound_laws": null,
+ "elements": {
+  "river": {
+   "form": "welae",
+   "bound": "wel",
+   "tags": [
+    "f",
+    "w"
+   ],
+   "origin": "native"
+  },
+  "mountain": {
+   "form": "hocha",
+   "bound": "hoch",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "lake": {
+   "form": "lashae",
+   "bound": "lash",
+   "tags": [
+    "f",
+    "w",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "valley": {
+   "form": "ofael",
+   "bound": "of",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "forest": {
+   "form": "fohae",
+   "bound": "foh",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "ford": {
+   "form": "wefen",
+   "bound": "we",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "hill": {
+   "form": "ocho",
+   "bound": "och",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "coast": {
+   "form": "saelo",
+   "bound": "sael",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "island": {
+   "form": "loshe",
+   "bound": "losh",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "bridge": {
+   "form": "wahae",
+   "bound": "wah",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "wall": {
+   "form": "henoch",
+   "bound": "hen",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "fort": {
+   "form": "fochael",
+   "bound": "foch",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "hall": {
+   "form": "olhae",
+   "bound": "ol",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "high": {
+   "form": "ahael",
+   "bound": "ah",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "low": {
+   "form": "wolen",
+   "bound": "wol",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "old": {
+   "form": "osael",
+   "bound": "os",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "new": {
+   "form": "wehae",
+   "bound": "weh",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "red": {
+   "form": "chesa",
+   "bound": "ches",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "white": {
+   "form": "fahen",
+   "bound": "fah",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "dark": {
+   "form": "olach",
+   "bound": "olch",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "bright": {
+   "form": "shaelo",
+   "bound": "shae",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "holy": {
+   "form": "halosh",
+   "bound": "hal",
+   "tags": [
+    "q",
+    "s"
+   ],
+   "origin": "native"
+  },
+  "king": {
+   "form": "sachol",
+   "bound": "sach",
+   "tags": [
+    "r"
+   ],
+   "origin": "native"
+  },
+  "queen": {
+   "form": "hoshae",
+   "bound": "hosh",
+   "tags": [
+    "r"
+   ],
+   "origin": "native"
+  },
+  "stone": {
+   "form": "chosa",
+   "bound": "chos",
+   "tags": [
+    "m",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "iron": {
+   "form": "fanoch",
+   "bound": "fan",
+   "tags": [
+    "m"
+   ],
+   "origin": "native"
+  },
+  "gold": {
+   "form": "solae",
+   "bound": "sol",
+   "tags": [
+    "m"
+   ],
+   "origin": "native"
+  },
+  "grove": {
+   "form": "halchae",
+   "bound": "halch",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "tree": {
+   "form": "felo",
+   "bound": "fel",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "leaf": {
+   "form": "wesa",
+   "bound": "wes",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "root": {
+   "form": "nosh",
+   "bound": "nosh",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "bark": {
+   "form": "choen",
+   "bound": "choen",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "moss": {
+   "form": "losa",
+   "bound": "los",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "mist": {
+   "form": "heshae",
+   "bound": "hesh",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "thorn": {
+   "form": "chalo",
+   "bound": "chal",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "seed": {
+   "form": "fenae",
+   "bound": "fen",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "sap": {
+   "form": "wola",
+   "bound": "wol",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "moon": {
+   "form": "selae",
+   "bound": "sel",
+   "tags": [
+    "s",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "wind": {
+   "form": "wehal",
+   "bound": "weh",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "song": {
+   "form": "chaelo",
+   "bound": "chael",
+   "tags": [
+    "s"
+   ],
+   "origin": "native"
+  },
+  "dawn": {
+   "form": "ashae",
+   "bound": "ash",
+   "tags": [
+    "s"
+   ],
+   "origin": "native"
+  },
+  "oak": {
+   "form": "ohol",
+   "bound": "oh",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "spring": {
+   "form": "sofaen",
+   "bound": "sof",
+   "tags": [
+    "f",
+    "w",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "wolf": {
+   "form": "owen",
+   "bound": "owe",
+   "tags": [
+    "a"
+   ],
+   "origin": "native"
+  },
+  "hawk": {
+   "form": "chaosh",
+   "bound": "chao",
+   "tags": [
+    "a"
+   ],
+   "origin": "native"
+  },
+  "bear": {
+   "form": "fohan",
+   "bound": "foh",
+   "tags": [
+    "a"
+   ],
+   "origin": "native"
+  },
+  "north": {
+   "form": "nechae",
+   "bound": "nech",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "south": {
+   "form": "sefol",
+   "bound": "sef",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "east": {
+   "form": "ahosh",
+   "bound": "ahos",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "west": {
+   "form": "wolsa",
+   "bound": "wols",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  }
+ },
+ "suffixes": {
+  "settlement": [
+   {
+    "form": "ael",
+    "weight": 4,
+    "gloss": "glade"
+   },
+   {
+    "form": "lo",
+    "weight": 3,
+    "gloss": "place"
+   },
+   {
+    "form": "fen",
+    "weight": 3,
+    "gloss": "hearth"
+   },
+   {
+    "form": "sha",
+    "weight": 2,
+    "gloss": "grove"
+   }
+  ],
+  "region": [
+   {
+    "form": "aelo",
+    "weight": 3,
+    "gloss": "land"
+   },
+   {
+    "form": "ofen",
+    "weight": 2,
+    "gloss": "the keepers of"
+   }
+  ],
+  "river": [
+   {
+    "form": "ae",
+    "weight": 3,
+    "gloss": "water"
+   }
+  ],
+  "sea": [
+   {
+    "form": "olae",
+    "weight": 2,
+    "gloss": "great water"
+   }
+  ],
+  "mountain": [
+   {
+    "form": "och",
+    "weight": 3,
+    "gloss": "height"
+   }
+  ]
+ },
+ "suffix_kind_for": {
+  "settlement": "settlement",
+  "region": "region",
+  "river": "river",
+  "lake": "river",
+  "sea": "sea",
+  "mountain": "mountain",
+  "site": "settlement"
+ },
+ "person": {
+  "male": {
+   "stems": [
+    "hael",
+    "fen",
+    "wesh",
+    "loch",
+    "asho",
+    "sef",
+    "hafo",
+    "ocha",
+    "chel",
+    "nosh",
+    "solo",
+    "chaen",
+    "fol",
+    "wohe",
+    "hosh"
+   ],
+   "endings": [
+    "ael",
+    "lo",
+    "fen",
+    "ach",
+    "ose",
+    "hol",
+    "oen"
+   ]
+  },
+  "female": {
+   "stems": [
+    "shael",
+    "wel",
+    "fos",
+    "losh",
+    "sel",
+    "chael",
+    "nes",
+    "woh",
+    "fah",
+    "hael",
+    "ol"
+   ],
+   "endings": [
+    "a",
+    "sha",
+    "ne",
+    "lo",
+    "ahe"
+   ]
+  },
+  "house": {
+   "style": "none",
+   "stems": [],
+   "suffixes": []
+  },
+  "patronymic": {
+   "forms": [],
+   "rule": "None; a keeper is named for the tree he tends, and the grove is his house."
+  },
+  "epithets": [
+   [
+    "ahael",
+    "the high"
+   ],
+   [
+    "olach",
+    "the dark"
+   ],
+   [
+    "fahen",
+    "the white"
+   ],
+   [
+    "osael",
+    "the old"
+   ],
+   [
+    "shaelo",
+    "the bright"
+   ],
+   [
+    "wehae",
+    "the new"
+   ],
+   [
+    "chasen",
+    "the red"
+   ],
+   [
+    "wolen",
+    "the low"
+   ]
+  ],
+  "titles": {
+   "ruler_m": "Oak-Father",
+   "ruler_f": "Oak-Mother",
+   "warden": "Leaf-Warden",
+   "reader": "Root-Reader"
+  },
+  "notes": "A keeper takes a new name for each tree he is given to tend, and lets the old one fall like a leaf."
+ },
+ "established_names": [
+  {
+   "name": "Sulbael",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  },
+  {
+   "name": "Halgloch",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  },
+  {
+   "name": "Welce-Gwit",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  },
+  {
+   "name": "Bethu-Lun",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  },
+  {
+   "name": "Aelisiel",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  },
+  {
+   "name": "Suyotamo",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  }
+ ],
+ "samples": {
+  "places": [
+   {
+    "name": "Chaofochael",
+    "recipe": "hawk fort",
+    "gloss": "hawk fort"
+   },
+   {
+    "name": "Henasha",
+    "recipe": "wall +sha",
+    "gloss": "wall -grove"
+   },
+   {
+    "name": "Hochaelo",
+    "recipe": "mountain +aelo",
+    "gloss": "mountain -land"
+   },
+   {
+    "name": "Lashofen",
+    "recipe": "lake +ofen",
+    "gloss": "lake -the keepers of"
+   },
+   {
+    "name": "Nechalashae",
+    "recipe": "north lake",
+    "gloss": "north lake"
+   },
+   {
+    "name": "Shaewelae",
+    "recipe": "bright river",
+    "gloss": "bright river"
+   },
+   {
+    "name": "Felwelae",
+    "recipe": "tree river",
+    "gloss": "tree river"
+   },
+   {
+    "name": "Halhalchae",
+    "recipe": "holy grove",
+    "gloss": "holy grove"
+   },
+   {
+    "name": "Shaewaelo",
+    "recipe": "bright ford +aelo",
+    "gloss": "bright ford -land"
+   },
+   {
+    "name": "Faholhae",
+    "recipe": "white hall",
+    "gloss": "white hall"
+   },
+   {
+    "name": "Halhenoch",
+    "recipe": "holy wall",
+    "gloss": "holy wall"
+   },
+   {
+    "name": "Olchahenoch",
+    "recipe": "dark wall",
+    "gloss": "dark wall"
+   },
+   {
+    "name": "Wahfen",
+    "recipe": "bridge +fen",
+    "gloss": "bridge -hearth"
+   },
+   {
+    "name": "Welaelo",
+    "recipe": "river +aelo",
+    "gloss": "river -land"
+   },
+   {
+    "name": "Lashasofaen",
+    "recipe": "lake spring",
+    "gloss": "lake spring"
+   },
+   {
+    "name": "Olchasofaen",
+    "recipe": "dark spring",
+    "gloss": "dark spring"
+   },
+   {
+    "name": "Oswelae",
+    "recipe": "old river",
+    "gloss": "old river"
+   },
+   {
+    "name": "Wolsalashae",
+    "recipe": "west lake",
+    "gloss": "west lake"
+   },
+   {
+    "name": "Fahhalchae",
+    "recipe": "white grove",
+    "gloss": "white grove"
+   },
+   {
+    "name": "Osfohae",
+    "recipe": "old forest",
+    "gloss": "old forest"
+   },
+   {
+    "name": "Wefen",
+    "recipe": "+ael ford",
+    "gloss": "-glade ford"
+   },
+   {
+    "name": "Henlo",
+    "recipe": "wall +lo",
+    "gloss": "wall -place"
+   },
+   {
+    "name": "Fahheshafen",
+    "recipe": "white mist +fen",
+    "gloss": "white mist -hearth"
+   },
+   {
+    "name": "Shaofael",
+    "recipe": "bright valley",
+    "gloss": "bright valley"
+   },
+   {
+    "name": "Ahhocha",
+    "recipe": "high mountain",
+    "gloss": "high mountain"
+   },
+   {
+    "name": "Wesofaen",
+    "recipe": "ford spring",
+    "gloss": "ford spring"
+   },
+   {
+    "name": "Noshasofaen",
+    "recipe": "root spring",
+    "gloss": "root spring"
+   },
+   {
+    "name": "Wolsawelae",
+    "recipe": "west river",
+    "gloss": "west river"
+   },
+   {
+    "name": "Halocho",
+    "recipe": "holy hill",
+    "gloss": "holy hill"
+   },
+   {
+    "name": "Seffohae",
+    "recipe": "south forest",
+    "gloss": "south forest"
+   }
+  ],
+  "persons": [
+   {
+    "name": "Haelael",
+    "recipe": "G hael+ael",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Fenael",
+    "recipe": "G fen+ael",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Weshael",
+    "recipe": "G wesh+ael",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Lochael",
+    "recipe": "G loch+ael",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Ashael",
+    "recipe": "G asho+ael",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Sefael",
+    "recipe": "G sef+ael",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Hafael",
+    "recipe": "G hafo+ael",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Ochael",
+    "recipe": "G ocha+ael",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Chelael",
+    "recipe": "G chel+ael",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Noshael",
+    "recipe": "G nosh+ael",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Shaela",
+    "recipe": "F shael+a",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Welne",
+    "recipe": "F wel+ne",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Fosahe",
+    "recipe": "F fos+ahe",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Loshasha",
+    "recipe": "F losh+sha",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Sello",
+    "recipe": "F sel+lo",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Chaela",
+    "recipe": "F chael+a",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Nesne",
+    "recipe": "F nes+ne",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Wohahe",
+    "recipe": "F woh+ahe",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Fahasha",
+    "recipe": "F fah+sha",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Haello",
+    "recipe": "F hael+lo",
+    "gloss": "given name, female"
+   }
+  ]
+ },
+ "measured_capacity": {
+  "places": 2500,
+  "persons": 500
+ }
+}

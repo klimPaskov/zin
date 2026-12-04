@@ -1,0 +1,4129 @@
+[
+  {
+    "tag": "GNW",
+    "key": "gunwyn",
+    "name": "Gunwyn",
+    "stance": "zin_wild_freeholds",
+    "court": "great",
+    "ruler": {
+      "id": "GNW_zin_ruler",
+      "name": "King Herlic",
+      "given": "Herlic",
+      "house": "the Rookwyn",
+      "title": {
+        "native": "Tawr",
+        "english": "King of Gunwyn"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6765,
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_truce_maker",
+        "zin_trait_caravan_broker"
+      ],
+      "bio": "Herlic of the Rookwyn was acclaimed at the Oath-Ring of Bulligon in 4A 1726 and bound by the Lawspeaker with the oath every king of Gunwyn has sworn since Cadyn, that he rules by the clans' law and not above it. He fought the border wars with Girdon for twenty years and then, in 4A 1745, swore the Truce of the Grey Ford at the stone after a winter of talks at Faennon. The war-thanes say the truce gave away the ford-share, the guild ports make his court rich and resentful at once, and Herlic is tired of both.",
+      "portrait": {
+        "appearance": "A tall, heavy-shouldered man with a grey-red beard and a weary, steady face.",
+        "dress": "Clan plaid in red and green under a fur-trimmed mantle and an iron circlet.",
+        "colours": "Plaid red (#6b2f2a), downs green (#2f5a4a), gorse gold (#d4c07a)."
+      },
+      "canon": "H",
+      "formerName": "King Herlic of Gunwaith (characters spec); the realm is Gunwyn"
+    },
+    "heir": {
+      "note": "No named heir: the moot will choose from the Rookwyn when Herlic dies, and the Werlwyn of Werlendor will say the choice is theirs.",
+      "succession": "The clan moot chooses each king from among the dead king's kin."
+    },
+    "advisors": [
+      {
+        "id": "zin_gunwaith_branorn",
+        "name": "Lawspeaker Branorn",
+        "given": "Branorn",
+        "office": "Lawspeaker of Gunwyn",
+        "gender": "male",
+        "people": "men",
+        "born": 6746,
+        "slot": "theorist",
+        "traits": [
+          "zin_trait_lawspeaker"
+        ],
+        "role": "Judge and priest at once, he remembers every oath sworn at the Oath-Ring in his lifetime and judges strangers by the clans' law like anyone else.",
+        "portrait": "An old man with a staff of carved law-marks and a plaid shawl.",
+        "canon": "S"
+      },
+      {
+        "id": "zin_gunwaith_datid",
+        "name": "Thane Ruaric ap Garan",
+        "given": "Ruaric",
+        "office": "War-Thane of the Downs",
+        "gender": "male",
+        "people": "men",
+        "born": 6767,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_trait_war_party"
+        ],
+        "role": "Speaks for the war-thanes who hold that the truce gave away the ford-share and wants it broken before the fords are forgotten.",
+        "portrait": "A scarred war-thane in a red plaid with a broad sword.",
+        "canon": "P",
+        "formerName": "Thane Datid Werlen (characters spec); Datid echoes Datidon and Werlen echoes Werlendor",
+        "note": "The \"Silence him.\" option of zin_gunwaith.2 removes his advisor role."
+      },
+      {
+        "id": "zin_gunwaith_branow",
+        "name": "Branow ach Sarid, Keeper of the Royal Hall",
+        "given": "Branow",
+        "office": "Keeper of the Royal Hall",
+        "gender": "male",
+        "people": "men",
+        "born": 6772,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Keeps the king's treasury and the rents of the guild ports, and knows how much of the court's wealth is Aenoran gold.",
+        "portrait": "A tidy man in green with a ring of keys and a ledger.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_gunwaith_branwyn",
+        "name": "Branwyn of Faennon",
+        "given": "Branwyn",
+        "office": "Envoy of the Truce",
+        "gender": "male",
+        "people": "men",
+        "born": 6778,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Sat through the whole winter of talks at Faennon in 4A 1745 and is the court's envoy to Girdon's river-court.",
+        "portrait": "A composed man in a grey travelling cloak with a white envoy's staff.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_gunwaith_caddow",
+        "name": "Caddow of the Neck Road",
+        "given": "Caddow",
+        "office": "Keeper of the Neck Road Compact",
+        "gender": "male",
+        "people": "men",
+        "born": 6769,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Keeps the Neck Road open from the thaw to the first snows, as the compact with the Winter Crown requires, and counts every cart of grain that goes north.",
+        "portrait": "A weathered drover in a hooded cloak with a waggoner's whip.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_gunwaith_sarudo",
+        "name": "Captain Emrow of the Rawdwyn",
+        "given": "Emrow",
+        "office": "Captain of the Clans",
+        "gender": "male",
+        "people": "men",
+        "born": 6763,
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 3,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "hill_fighter"
+        ],
+        "role": "Led the clan host through the last ten years of the border wars and knows every ford of the Grey River by the bodies it cost.",
+        "portrait": "A clan captain in hill plaid with a long spear and a battered round shield.",
+        "canon": "P",
+        "formerName": "Captain Sarudo Bolpor (characters spec); Sarudo echoes Sarudon and Bolpor is a dwarf range"
+      },
+      {
+        "id": "zin_gunwaith_garic",
+        "name": "Garic ap Ruaric, Captain of the Thanes' Riders",
+        "given": "Garic",
+        "office": "Captain of the Thanes' Riders",
+        "gender": "male",
+        "people": "men",
+        "born": 6789,
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "cavalry_leader",
+          "trait_reckless"
+        ],
+        "role": "The war-thane's son, who leads the thanes' riders and has never forgiven the truce for ending the war before he could win it.",
+        "portrait": "A young rider in red plaid with a lance and a wolf-tail crest.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_gunwaith_branyn",
+        "name": "Branyn of the Downs Watch",
+        "given": "Branyn",
+        "office": "Warden of the Downs",
+        "gender": "male",
+        "people": "men",
+        "born": 6780,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "ranger"
+        ],
+        "role": "Keeps the watch on the downs and the standing stones, where he can call the clans to the Oath-Ring in two days.",
+        "portrait": "A lean man in green plaid with a horn and a bow.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_gunwaith_ostra",
+        "name": "Admiral Cadid Chavnow",
+        "given": "Cadid",
+        "office": "Admiral of the Western Fleets",
+        "gender": "male",
+        "people": "men",
+        "born": 6776,
+        "type": "navy_leader",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 3,
+          "maneuvering": 3,
+          "coordination": 3
+        },
+        "traits": [
+          "blue_water_expert"
+        ],
+        "role": "A captain of the guild ports' merchant fleets who would lead the western fleets across the central sea if the clans ever agreed to sail.",
+        "portrait": "A broad sea-captain in a plaid-lined coat with a brass spyglass.",
+        "canon": "P",
+        "formerName": "Admiral Ostra Velk (Gunwyn tree); not Gunwaithic",
+        "recruit": "Recruited by the Gunwyn tree focus The Sea-Lords' Plan."
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "GIR",
+    "key": "girdon",
+    "name": "Girdon",
+    "stance": "zin_council_free",
+    "court": "story",
+    "ruler": {
+      "id": "GIR_zin_ruler",
+      "name": "Warden-Speaker Branow Lothor",
+      "given": "Branow",
+      "house": "warden of the Lothoro valley",
+      "title": {
+        "native": null,
+        "english": "Warden-Speaker of Girdon"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6768,
+      "stance": "zin_council_free",
+      "traits": [
+        "zin_trait_truce_maker",
+        "zin_trait_horse_lord"
+      ],
+      "bio": "The ford-wardens chose Branow, warden of the Lothoro horse valley, as their Warden-Speaker in 4A 1738, and like every warden he bears the name of the water he guards. He led the river-court through the last years of the border war and swore the Truce of the Grey Ford with King Herlic at the stone in 4A 1745. He answers raids with the blood-price more often than in kind, keeps Lothoro's riders sworn and knows that half the wardens think the truce came a generation too late and the other half that it came too soon.",
+      "portrait": {
+        "appearance": "A lean, sun-browned man with grey-streaked dark hair.",
+        "dress": "A riding coat in river green, a warden's ford-stone pendant and a horsewoman's whip.",
+        "colours": "River green (#4a6b52), ford brown (#8a6f4a), reed pale (#d8d0b8)."
+      },
+      "canon": "H",
+      "note": "Lothor is his ford-name under the ford-share (wardens take the name of their water), kept from the histories."
+    },
+    "heir": {
+      "note": "No heir: the wardens choose again at Arligon when Pernia dies or steps down.",
+      "succession": "The ford-wardens choose a Warden-Speaker from among themselves."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_girdon_corla",
+        "name": "Cadan of the Mills",
+        "given": "Cadan",
+        "office": "Master of the Mills",
+        "gender": "male",
+        "people": "men",
+        "born": 6773,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Runs the mills and granaries of the Girdon plain, which make the commonwealth the West's breadbasket.",
+        "portrait": "A broad, flour-dusted man with a miller's scoop.",
+        "canon": "P",
+        "formerName": "Corla Wend, Master of the Mills (Girdon tree); not Gunwaithic",
+        "recruit": "Recruited by the Girdon tree focus The Mills of Girdon."
+      },
+      {
+        "id": "zin_regional_girdon_bransyn",
+        "name": "Bransyn of the Winter Ford",
+        "given": "Bransyn",
+        "office": "Warden of the Winter Ford",
+        "gender": "male",
+        "people": "men",
+        "born": 6756,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Keeps the Winter Ford and the blood-price rolls of the river-court, and holds that the Drowned Warden of 4A 1702 was paid for twice over.",
+        "portrait": "An old warden in a green cloak with a ford-stone on a cord.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_girdon_branwyn",
+        "name": "Branwyn of Arligon",
+        "given": "Branwyn",
+        "office": "Envoy of the River-Court",
+        "gender": "male",
+        "people": "men",
+        "born": 6779,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Carries the river-court's word to Bulligon and to the ferry-wardens of Wennarith, with whom Girdon keeps its warden-bond.",
+        "portrait": "A young man in a river-green cloak with an envoy's staff.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_girdon_aldo",
+        "name": "Warden-Captain Rawdic of the Upper Ford",
+        "given": "Rawdic",
+        "office": "Warden-Captain of the Fords",
+        "gender": "male",
+        "people": "men",
+        "born": 6771,
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 2,
+          "defense": 4,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "unyielding_defender",
+          "trait_engineer"
+        ],
+        "role": "Holds the upper fords of the Grey River and has walled two of them since the truce, which the truce does not strictly allow.",
+        "portrait": "A heavy warden in green mail behind a ford-stake palisade.",
+        "canon": "P",
+        "formerName": "Warden-Captain Aldo Ferrin (Girdon tree); not Gunwaithic",
+        "recruit": "Recruited by the Girdon tree focus Aldo's Wardens (the focus name needs the new name)."
+      },
+      {
+        "id": "zin_regional_girdon_branlic",
+        "name": "Branlic of Lothoro",
+        "given": "Branlic",
+        "office": "Captain of the Lothoro Riders",
+        "gender": "male",
+        "people": "men",
+        "born": 6777,
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 2,
+          "planning": 3,
+          "logistics": 3
+        },
+        "traits": [
+          "cavalry_leader"
+        ],
+        "role": "Leads the riders of the Lothoro horse valley, the best of the West, who are sworn as the commonwealth's host.",
+        "portrait": "A rider in green and brown on a grey horse, a lance at rest.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "WER",
+    "key": "werlendor",
+    "name": "Werlendor",
+    "stance": "zin_wild_freeholds",
+    "court": "standard",
+    "ruler": {
+      "id": "WER_zin_ruler",
+      "name": "King Dyfric",
+      "given": "Dyfric",
+      "house": "the Werlwyn",
+      "title": {
+        "native": "Tawr",
+        "english": "King of Werlendor, Heir of Bulligon"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6770,
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_war_party",
+        "zin_trait_marcher_lord"
+      ],
+      "bio": "Dyfric of the Werlwyn was acclaimed at the Erg stone in 4A 1734 and calls himself, as every king of his line has done, the true heir of Bulligon. His father took the coast-steadings of the Erg while Gunwyn was busy with Girdon, and now that the truce in the south has turned Bulligon's eyes back to the coast, Dyfric keeps his hill clans close to Caer-Erg. He is a proud, quick-tempered man who has never once spoken of the king at Bulligon without calling him his cousin.",
+      "portrait": {
+        "appearance": "A wiry, dark-bearded man with a hawkish face.",
+        "dress": "A hill plaid in dark green and red, an iron torc and a claimant's ring with the old Bulligon stone.",
+        "colours": "Plaid red (#6b2f2a), downs green (#2f5a4a), gorse gold (#d4c07a)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "note": "No named heir: the hill clans choose from Dyfric's kin, and his claim to Bulligon passes with the crown.",
+      "succession": "The Werlwyn kin choose the king from the dead king's family at the Erg stone."
+    },
+    "advisors": [
+      {
+        "id": "zin_werlendor_tarow",
+        "name": "Tarow of the Erg",
+        "given": "Tarow",
+        "office": "Steward of Caer-Erg",
+        "gender": "male",
+        "people": "men",
+        "born": 6764,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Keeps the hill-fort's stores and the rents of the coast-steadings, which he counts as Werlendor's by right and by possession.",
+        "portrait": "A grizzled steward with a hill-fort key.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_werlendor_cadorn",
+        "name": "Cadorn ach Emrid, Keeper of the Claim",
+        "given": "Cadorn",
+        "office": "Keeper of the Claim",
+        "gender": "male",
+        "people": "men",
+        "born": 6758,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Remembers the genealogy of the two sons of Bulligon better than any Lawspeaker and recites it at every feast.",
+        "portrait": "An old man in a dark plaid with a carved genealogy-staff.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_werlendor_brennow",
+        "name": "Brennow of the Hills",
+        "given": "Brennow",
+        "office": "Captain of the Hill Clans",
+        "gender": "male",
+        "people": "men",
+        "born": 6774,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Musters the hill clans of the Erg, who held Caer-Erg in 4A 1460 and would hold it again.",
+        "portrait": "A broad clansman with an axe and a hill plaid.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_werlendor_emryn",
+        "name": "Emryn of the Coast-Steadings",
+        "given": "Emryn",
+        "office": "Warden of the Coast-Steadings",
+        "gender": "male",
+        "people": "men",
+        "born": 6779,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine"
+        ],
+        "role": "Holds the coast-steadings his king's father took in 4A 1724 and expects Gunwyn to come for them.",
+        "portrait": "A young warden in mail on a sea-cliff.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_werlendor_branwyn",
+        "name": "Branwyn of the North-West Shore",
+        "given": "Branwyn",
+        "office": "Captain of the Coast Boats",
+        "gender": "male",
+        "people": "men",
+        "born": 6782,
+        "type": "navy_leader",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "maneuvering": 2,
+          "coordination": 2
+        },
+        "traits": [
+          "green_water_expert"
+        ],
+        "role": "Commands the boats of the north-west coast, more used to herring than to war.",
+        "portrait": "A sturdy man at the tiller of a coastal boat.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "LAB",
+    "key": "lambin",
+    "name": "Lambin",
+    "stance": "zin_wild_freeholds",
+    "court": "standard",
+    "ruler": {
+      "id": "LAB_zin_ruler",
+      "name": "Lord Cadric of the Granaries",
+      "given": "Cadric",
+      "house": "Branorn's line",
+      "title": {
+        "native": null,
+        "english": "Lord of the Granaries of Faennon"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6762,
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_warden_of_the_fields",
+        "zin_trait_truce_maker"
+      ],
+      "bio": "Cadric swore at the granary door in 4A 1727 to sell to every comer, as every lord of Branorn's line has sworn since the plague years, and he has kept the oath with both sides of a forty-three-year war. The envoys of Gunwyn and Girdon talked through a whole winter in his hall before the truce was sworn, and he fed them all and charged them for it. He is a quiet, round, patient man who believes that hunger has ended more wars than any battle.",
+      "portrait": {
+        "appearance": "A round, balding man with a kindly face and shrewd eyes.",
+        "dress": "A brown wool coat dusted with chaff, a granary lord's key-chain and a sheaf badge.",
+        "colours": "Plaid red (#6b2f2a), downs green (#2f5a4a), gorse gold (#d4c07a)."
+      },
+      "canon": "P",
+      "formerName": "Lord Werl of Lambin (characters spec, Lambin tree); Werl echoes Werlendor"
+    },
+    "heir": {
+      "id": "zin_regional_lambin_branlic",
+      "name": "Branlic of the Granaries",
+      "given": "Branlic",
+      "office": "Heir of Faennon",
+      "gender": "male",
+      "people": "men",
+      "born": 6792,
+      "role": "The lord's son kept the envoys' tables during the talks of 4A 1745 and knows more of the West's secrets than his father wishes he did.",
+      "succession": "The lordship passes to the eldest child, who swears at the granary door to sell to every comer.",
+      "portrait": "A young man in brown wool with a granary key and a sheaf brooch.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_lambin_orrin",
+        "name": "Ruaran the Grain-Reeve",
+        "given": "Ruaran",
+        "office": "Reeve of the Granaries",
+        "gender": "male",
+        "people": "men",
+        "born": 6766,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Fills the stone granaries of Faennon and sells from them to Gunwyn, Girdon and the Neck Road alike.",
+        "portrait": "A thin reeve with a grain-scoop and a tally.",
+        "canon": "P",
+        "formerName": "Orrin the Grain-Reeve (Lambin tree); not Gunwaithic",
+        "recruit": "Recruited by the Lambin tree focus The Grain Lords."
+      },
+      {
+        "id": "zin_regional_lambin_branow",
+        "name": "Branow of the Neutral Ground",
+        "given": "Branow",
+        "office": "Master of the Neutral Ground",
+        "gender": "male",
+        "people": "men",
+        "born": 6770,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Arranges the talks of every court that wants to meet its enemies on Lambin's ground without losing face.",
+        "portrait": "A gracious man in a grey gown with a white staff.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_lambin_ulwic",
+        "name": "Ulwic of the Downs",
+        "given": "Ulwic",
+        "office": "Captain of the Granary Guard",
+        "gender": "male",
+        "people": "men",
+        "born": 6772,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Guards the granaries and the roads to them, which in a famine year is the most dangerous post in the West.",
+        "portrait": "A broad guard-captain with a halberd.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_lambin_essa",
+        "name": "Branwyn of the Downs",
+        "given": "Branwyn",
+        "office": "Captain of the Downs Riders",
+        "gender": "male",
+        "people": "men",
+        "born": 6781,
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 2,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "cavalry_leader",
+          "skirmisher"
+        ],
+        "role": "Leads the riders of the eastern downs, who escort the grain wagons and would escort an army if the lord let them.",
+        "portrait": "A rider in brown leather with a lance and a sheaf pennon.",
+        "canon": "P",
+        "formerName": "Essa of the Downs (Lambin tree); Essa is a Coldic stem",
+        "recruit": "Recruited by the Lambin tree focus Riders of the Downs."
+      },
+      {
+        "id": "zin_regional_lambin_gwerin",
+        "name": "Gwerin of Faennon",
+        "given": "Gwerin",
+        "office": "Warden of the Granary Walls",
+        "gender": "male",
+        "people": "men",
+        "born": 6765,
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "organizer"
+        ],
+        "role": "Keeps the walls and stores of Faennon and could feed a host for a year from them.",
+        "portrait": "A heavy, grey warden in mail with a store-ledger.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "THN",
+    "key": "thenon",
+    "name": "Thenon",
+    "stance": "zin_wild_freeholds",
+    "court": "standard",
+    "ruler": {
+      "id": "THN_zin_ruler",
+      "name": "King Cadlic",
+      "given": "Cadlic",
+      "house": "the Sarudwyn",
+      "title": {
+        "native": "Tawr",
+        "english": "King of Thenon"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6773,
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_caravan_broker",
+        "zin_trait_truce_maker"
+      ],
+      "bio": "Cadlic of the Sarudwyn was acclaimed at the little hill of Tummin in 4A 1738, and like every king of Thenon he is judged by the olive harvest, which has been good. He keeps the Ronbo Oath with men sent to the Watch, stays out of the downs' feuds and sells his olives and wine to the guild ports. His mother was a daughter of Lambin's granary line, and he has her habit of feeding a quarrel until it falls asleep.",
+      "portrait": {
+        "appearance": "A genial, olive-skinned man with a curled black beard.",
+        "dress": "A light linen coat in green and gold, a circlet of silver olive leaves and a wine-cup at his belt.",
+        "colours": "Plaid red (#6b2f2a), downs green (#2f5a4a), gorse gold (#d4c07a)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "note": "No named heir: the moot at Tummin chooses from the king's kin.",
+      "succession": "The clan moot chooses among the Sarudwyn kin."
+    },
+    "advisors": [
+      {
+        "id": "zin_thenon_olive",
+        "name": "Branow of the Groves",
+        "given": "Branow",
+        "office": "Master of the Olive Groves",
+        "gender": "male",
+        "people": "men",
+        "born": 6768,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Keeps the olive groves that were replanted from the small folk's cuttings after the blight of 4A 1540 and sells what their presses yield to every guild port.",
+        "portrait": "A sun-browned man with a press-jar and a pruning-hook.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_thenon_thenonlaw",
+        "name": "Lawspeaker Ilurorn ap Dyfow",
+        "given": "Ilurorn",
+        "office": "Lawspeaker of Thenon",
+        "gender": "male",
+        "people": "men",
+        "born": 6757,
+        "slot": "theorist",
+        "traits": [
+          "zin_trait_lawspeaker"
+        ],
+        "role": "Binds the kings of Thenon at the stone of Tummin and keeps the oath of the Ronbo Watch among the oaths he remembers.",
+        "portrait": "An old man with a carved law-staff and a linen mantle.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_thenon_ronbo",
+        "name": "Bransow of the Ronbo Watch",
+        "given": "Bransow",
+        "office": "Captain of Thenon's Watchmen",
+        "gender": "male",
+        "people": "men",
+        "born": 6775,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Chooses the men Thenon sends to guard the small folk's passes and pays them in grain and leaf.",
+        "portrait": "A broad watch-captain in a green cloak with a spear.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_thenon_tummin",
+        "name": "Garlyn of Tummin",
+        "given": "Garlyn",
+        "office": "Captain of the Lowland Levy",
+        "gender": "male",
+        "people": "men",
+        "born": 6778,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "organizer"
+        ],
+        "role": "Leads the lowland levy, which has not fought a war in living memory and is very well fed.",
+        "portrait": "A cheerful, stout captain in linen over mail.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_thenon_branwyn",
+        "name": "Branwyn of the Herds",
+        "given": "Branwyn",
+        "office": "Captain of the Herd-Riders",
+        "gender": "male",
+        "people": "men",
+        "born": 6780,
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "cavalry_leader"
+        ],
+        "role": "Leads the cattle-riders of the lowland, who move a herd faster than most hosts can march.",
+        "portrait": "A rider with a long goad and a sun-hat.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "DOB",
+    "key": "dobbum",
+    "name": "Dobbum",
+    "stance": "zin_wild_freeholds",
+    "court": "standard",
+    "ruler": {
+      "id": "DOB_zin_ruler",
+      "name": "Warden Bolm Stubbel",
+      "given": "Bolm",
+      "house": "the Stubbel household",
+      "title": {
+        "native": null,
+        "english": "Warden of the Fields"
+      },
+      "gender": "male",
+      "people": "small_folk",
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_warden_of_the_fields",
+        "zin_trait_elected_speaker"
+      ],
+      "bio": "The moot of householders at Luddum chose Bolm as Warden of the Fields, the latest of the many Wardens the Stubbel household has given the basin, and he will keep the hall for as long as the harvest stays good. His chief worry is the weather, his second the price of hearth-leaf at the dwarves' high passes, and he has never in his life been further from home than the Ronbo Watch's gate. He sends the Watch its grain and leaf on time and asks after every man in it by name.",
+      "portrait": {
+        "appearance": "A plump, rosy, curly-haired small-folk man with bright eyes and bare toes.",
+        "dress": "A green waistcoat over a yellow skirt, a Warden's brass key on a ribbon and a pipe of hearth-leaf in his apron pocket.",
+        "colours": "Field green (#4f7a3a), harvest yellow (#e3c77a), hearth brown (#8a5a33)."
+      },
+      "canon": "H",
+      "note": "Small folk: no birth year (part 1 owner question 6)."
+    },
+    "heir": {
+      "note": "No heir: the moot at Luddum chooses a new Warden after a bad harvest or when the Warden asks to rest.",
+      "succession": "The moot of householders chooses a Warden for as long as the Warden keeps the harvest good."
+    },
+    "advisors": [
+      {
+        "id": "zin_dobbum_gubbel",
+        "name": "Gubbel Lebbum, Householder of the Moot",
+        "given": "Gubbel",
+        "office": "Householder of the Moot",
+        "gender": "male",
+        "people": "small_folk",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Speaks first at every moot of the householders and keeps the record of every Warden's harvests.",
+        "portrait": "A stout old small-folk man with a long pipe and a moot-staff.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_dobbum_bolman",
+        "name": "Bolman Bupplel, Keeper of the Leaf",
+        "given": "Bolman",
+        "office": "Keeper of the Leaf",
+        "gender": "male",
+        "people": "small_folk",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Trades the basin's hearth-leaf and cheese with the dwarves at the high passes and has never yet been cheated by them, which the dwarves find unsettling.",
+        "portrait": "A sharp-nosed small-folk man with a basket of leaf-bundles.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_dobbum_wobbard",
+        "name": "Wobbard Stubbip, Keeper of the Pass-Gates",
+        "given": "Wobbard",
+        "office": "Keeper of the Pass-Gates",
+        "gender": "male",
+        "people": "small_folk",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Of a family that keeps the Watch's fords, he carries the basin's grain and leaf to the men of the Ronbo Watch and knows each of them by name.",
+        "portrait": "A sturdy small-folk man with a handcart and a lantern.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_dobbum_watch",
+        "name": "Garnow of the Ronbo Gate",
+        "given": "Garnow",
+        "office": "Captain of the Ronbo Watch",
+        "gender": "male",
+        "people": "men",
+        "born": 6770,
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 2,
+          "defense": 4,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "unyielding_defender",
+          "hill_fighter"
+        ],
+        "role": "A Kradlon clansman who commands the men of the Ronbo Watch at the two passes and has sworn, as every captain has since 3A 904, that nothing evil will pass them.",
+        "portrait": "A grizzled clan captain in a green cloak at a stone gate.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_dobbum_tibbum",
+        "name": "Hubbel of the Hedges",
+        "given": "Hubbel",
+        "office": "Keeper of the Hedge-Watch",
+        "gender": "male",
+        "people": "small_folk",
+        "type": "field_marshal",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "ambusher"
+        ],
+        "role": "Organises the small folk who watch the hedges of the basin, which they do mostly by noticing strangers and telling everyone.",
+        "portrait": "A round small-folk man peering over a hedge.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "BRU",
+    "key": "brundahrim",
+    "name": "Brundahrim",
+    "stance": "zin_wild_freeholds",
+    "stanceNote": "No countries.csv row (new realm); the builder's default for a realm without a row.",
+    "court": "standard",
+    "ruler": {
+      "id": "BRU_zin_ruler",
+      "name": "Lord Hrokorn Durnast",
+      "given": "Hrokorn",
+      "house": "the Durnast lords of the deepest hall",
+      "title": {
+        "native": "Baur",
+        "english": "Lord of the Deepest Hall"
+      },
+      "gender": "male",
+      "people": "dwarves",
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_hold_lord",
+        "zin_trait_forge_prince"
+      ],
+      "bio": "Hrokorn of the Durnast line rules Brundahrim from the fire-hold of Hrennost, where every forge of the hold is lit from the Road-Fire, and he receives no man below the Outer Gate. He sells iron, gold and Road-Fire steel to whoever wins his favour, keeps the small folk's high passes shut under the Ronbo Oath and is particularly unfriendly to elves. The western courts know that his favour is the price of steel in any war they fight, and he knows that they know it.",
+      "portrait": {
+        "appearance": "A massive, black-bearded dwarf with a burn-scarred face.",
+        "dress": "A mantle of red and black over dark mail, a chain of gold links and a fire-pot of chased bronze on a chain.",
+        "colours": "Deep stone (#3d3a36), forge gold (#c9a24a), ember red (#a33a2a)."
+      },
+      "canon": "H"
+    },
+    "heir": {
+      "note": "No heir is known to men.",
+      "succession": "The lord of the eldest delving line rules; the hold does not tell men how its heirs are chosen."
+    },
+    "advisors": [
+      {
+        "id": "zin_brundahrim_balkek",
+        "name": "Balkek Dolmord, Warden of the Outer Gate",
+        "given": "Balkek",
+        "office": "Warden of the Outer Gate",
+        "gender": "male",
+        "people": "dwarves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Keeps the Outer Gate where the men of the Ronbo lands trade and turns away any buyer who arrives with an elf in his party.",
+        "portrait": "A stern dwarf man with braided grey hair and a gate-ledger.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_brundahrim_dekkin",
+        "name": "Dekkin Hrakast, Master of the Fire-Forge",
+        "given": "Dekkin",
+        "office": "Master of the Fire-Forge",
+        "gender": "male",
+        "people": "dwarves",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_powder_master"
+        ],
+        "role": "Keeps the forge at Hrennost that the Road-Fire lights and the secret of its steel, which Kradlon's guilds bought only half of.",
+        "portrait": "A soot-black dwarf with singed eyebrows and a mortar and pestle.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_brundahrim_torvas",
+        "name": "Torvas Kunord, Keeper of the Factor-Houses",
+        "given": "Torvas",
+        "office": "Keeper of the Factor-Houses",
+        "gender": "male",
+        "people": "dwarves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Keeps the accounts of the hold's one factor-house beyond the ranges, at Guerlon in the far north, and of every cartload of ore it buys.",
+        "portrait": "A grey dwarf with an abacus of iron beads.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_brundahrim_ulkar",
+        "name": "Ulkar Ilmast, Captain of the Axe-Men",
+        "given": "Ulkar",
+        "office": "Captain of the Axe-Men",
+        "gender": "male",
+        "people": "dwarves",
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "offensive_doctrine"
+        ],
+        "role": "Commands the hold's axe-men, who have never yet fought outside the hold and drill as if they meant to.",
+        "portrait": "A powerful dwarf in black plate with a great steel crossbow on his shoulder.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_brundahrim_balkorn",
+        "name": "Balkorn Stombast, Warden of the High Passes",
+        "given": "Balkorn",
+        "office": "Warden of the High Passes",
+        "gender": "male",
+        "people": "dwarves",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 4,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "trait_mountaineer"
+        ],
+        "role": "Keeps the high passes above the small folk's basin shut, as the hold swore in 3A 904.",
+        "portrait": "A dwarf man in mail at a mountain gate.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "GRO",
+    "key": "gromkerm",
+    "name": "Gromkerm",
+    "stance": "zin_wild_freeholds",
+    "stanceNote": "No countries.csv row (new realm); the builder's default for a realm without a row.",
+    "court": "standard",
+    "ruler": {
+      "id": "GRO_zin_ruler",
+      "name": "Lord Stulmar Kunerm",
+      "given": "Stulmar",
+      "house": "the Kunerm gate-wardens",
+      "title": {
+        "native": "Baur",
+        "english": "Lord of Hrunost, Warden of the Gate"
+      },
+      "gender": "male",
+      "people": "dwarves",
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_hold_lord",
+        "zin_trait_refuser_of_crowns"
+      ],
+      "bio": "Stulmar of the Kunerm line rules the old hold of Hrunost from behind the gate-forts above the Kulolo, and he keeps the hold's grudge against the guild towns as carefully as its gold. The looting of 2A 1712 is remembered in Hrunost by the names of the guild masters who paid for it, and Stulmar can recite them all. He sells iron, crossbow-steel and siege engines at the Outer Gate, and no company of armed men may come within a bowshot of it.",
+      "portrait": {
+        "appearance": "A grim, grey-bearded dwarf with a broken nose.",
+        "dress": "An iron-grey mantle over plate and a gate-warden's key of black iron on a chain.",
+        "colours": "Deep stone (#3d3a36), forge gold (#c9a24a), ember red (#a33a2a)."
+      },
+      "canon": "H"
+    },
+    "heir": {
+      "note": "No heir is known to men.",
+      "succession": "The Kunerm line of fort-wardens rules from the deep hall; men are not told how."
+    },
+    "advisors": [
+      {
+        "id": "zin_gromkerm_hurdek",
+        "name": "Hurdek of the Gate-Forts",
+        "given": "Hurdek",
+        "office": "Keeper of the Bowshot",
+        "gender": "male",
+        "people": "dwarves",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Keeps the rule that no armed company may come within a bowshot of the Outer Gate and has shot at the boots of men who doubted it.",
+        "portrait": "A broad dwarf with a crossbow and a measuring rod.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_gromkerm_balkek",
+        "name": "Balkek Olmast, Master of the Kulolo Contract",
+        "given": "Balkek",
+        "office": "Master of the Kulolo Contract",
+        "gender": "male",
+        "people": "dwarves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Holds the iron contract of 4A 1530 with Saopon's guilds and enforces its fixed price to the last grain.",
+        "portrait": "A dwarf man with a contract-tablet of bronze.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_gromkerm_stomrim",
+        "name": "Stomrim the Grudge-Keeper",
+        "given": "Stomrim",
+        "office": "Keeper of the Names",
+        "gender": "male",
+        "people": "dwarves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Keeps the names of the guild masters who paid for the looting of the gate, and reads them aloud each year on the day it happened.",
+        "portrait": "An ancient dwarf with a scroll of hold-runes.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_gromkerm_grattar",
+        "name": "Grattar Kermord, Master of the Engines",
+        "given": "Grattar",
+        "office": "Master of the Engines",
+        "gender": "male",
+        "people": "dwarves",
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 2,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "offensive_doctrine"
+        ],
+        "role": "Commands the hold's siege engines and the crews who could break walls no western host can.",
+        "portrait": "A thick-armed dwarf beside a great iron-bound trebuchet.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_gromkerm_velkis",
+        "name": "Balk Hrunmaug, Warden of the Boldor Heights",
+        "given": "Balk",
+        "office": "Warden of the Boldor Heights",
+        "gender": "male",
+        "people": "dwarves",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "trait_mountaineer"
+        ],
+        "role": "Keeps the forts of the Boldor heights above the Kulolo valley.",
+        "portrait": "A dwarf man in mail with an axe.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "SAO",
+    "key": "saopon",
+    "name": "Saopon",
+    "stance": "zin_wild_freeholds",
+    "court": "standard",
+    "ruler": {
+      "id": "SAO_zin_ruler",
+      "name": "First Guildsman Branow Pellkow",
+      "given": "Branow",
+      "house": "the boatmen's guild",
+      "title": {
+        "native": null,
+        "english": "First Guildsman of Lochon"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6767,
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_guild_master",
+        "zin_trait_elected_speaker"
+      ],
+      "bio": "The guild councils of the Kulolo towns elected Branow First Guildsman in 4A 1743, the boatmen's guild giving the league its leader as it most often does, and the guild book of 1A 930 was read aloud at his election as at every one before it. He weighs Aenoran gold against Aenoran tariffs every year and complains about both, keeps the canal to Canako dredged and pays the dwarves of Gromkerm their fixed price without forgiveness on either side.",
+      "portrait": {
+        "appearance": "A broad-shouldered, red-cheeked man with cropped hair.",
+        "dress": "A boatman's oiled coat under a guild mantle of wine-red and gold and the guild book's silver clasp.",
+        "colours": "Guild wine (#7a3b4e), guild gold (#c9a24a), harbour blue (#3f5f7a)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "note": "No heir: the councils elect again when Cadieth dies or is voted out.",
+      "succession": "The guild councils of the Kulolo towns elect a First Guildsman."
+    },
+    "advisors": [
+      {
+        "id": "zin_saopon_gwedric",
+        "name": "Old Gwedric, Reader of the Guild Book",
+        "given": "Gwedric",
+        "office": "Reader of the Guild Book",
+        "gender": "male",
+        "people": "men",
+        "born": 6748,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_sage"
+        ],
+        "role": "Reads the guild book at every election and knows every contract sworn on it in his lifetime.",
+        "portrait": "An old guild clerk with a great clasped book.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_saopon_canal",
+        "name": "Branwyn of the Canako Cut",
+        "given": "Branwyn",
+        "office": "Keeper of the Canal",
+        "gender": "male",
+        "people": "men",
+        "born": 6774,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Keeps the canal through the Kulolo Fen dredged so that the barges need never risk the lagoon's mouth in the gales.",
+        "portrait": "A muddy, cheerful man with a dredging-pole.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_saopon_rhuvic",
+        "name": "Rhuvic of the Iron Wharf",
+        "given": "Rhuvic",
+        "office": "Factor of the Kulolo Iron",
+        "gender": "male",
+        "people": "men",
+        "born": 6769,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Buys the dwarves' iron at the fixed price and sells it to the world at whatever price the world will pay.",
+        "portrait": "A sleek merchant in wine-red with an iron ingot as a paperweight.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_saopon_fen",
+        "name": "Cadan of the Fens",
+        "given": "Cadan",
+        "office": "Captain of the Fen Guard",
+        "gender": "male",
+        "people": "men",
+        "born": 6780,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "ambusher"
+        ],
+        "role": "Guards the reed-beds the league disputes with Girdon and cuts reeds there himself to make the point.",
+        "portrait": "A lean man in fen leathers with a reed-spear.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_saopon_lochric",
+        "name": "Lochric of the Lagoon",
+        "given": "Lochric",
+        "office": "Captain of the Guild Barges",
+        "gender": "male",
+        "people": "men",
+        "born": 6776,
+        "type": "navy_leader",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 2,
+          "maneuvering": 3,
+          "coordination": 3
+        },
+        "traits": [
+          "green_water_expert"
+        ],
+        "role": "Commands the armed barges of the Ilurdor lagoon and the canal.",
+        "portrait": "A weathered boatman with a barge-pole and a sword.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "BLD",
+    "key": "buldor",
+    "name": "Buldor",
+    "stance": "zin_wild_freeholds",
+    "court": "standard",
+    "ruler": {
+      "id": "BLD_zin_ruler",
+      "name": "Captain-General Tarnic of the Grey Banner",
+      "given": "Tarnic",
+      "house": "the Grey Banner company",
+      "title": {
+        "native": null,
+        "english": "Captain-General of Toples"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6764,
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_contract_book",
+        "zin_trait_warband_chief"
+      ],
+      "bio": "The company-lords elected Tarnic Captain-General at Toples in 4A 1741, after his Grey Banner had taken contracts from Gunwyn and Girdon in the same war and met itself in the field twice without losing its banner. He governs by the contract-book and nothing else, hires out the companies and their crossbowmen to the highest bidder and knows the price of every banner in the West, as do Aenor's envoys. He is a cheerful, unsentimental man who says the only bad war is one nobody pays for.",
+      "portrait": {
+        "appearance": "A broad, battered soldier with a grey moustache and a shrewd squint.",
+        "dress": "A buff leather coat over mail, a grey banner-sash and a ledger chained to his belt.",
+        "colours": "Leather brown (#5a3f2f), banner olive (#a8a36a), company blue (#2f3f5a)."
+      },
+      "canon": "P",
+      "formerName": "Emric of the Grey Banner (histories; Emric is also the founder of Werlendor) and Company-Lord Datidon Rook (characters spec; Datidon is Wennarith's seat)"
+    },
+    "heir": {
+      "note": "No heir: the company-lords elect again at Toples when Tarnic dies or his banner falls.",
+      "succession": "The company-lords elect a Captain-General; law is the contract-book."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_buldor_ulric",
+        "name": "Paymaster Sarlic Pennith",
+        "given": "Sarlic",
+        "office": "Paymaster of the Companies",
+        "gender": "male",
+        "people": "men",
+        "born": 6771,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Keeps the companies' pay-chests and the contract-book's accounts, and has never paid a company a day before its contract said.",
+        "portrait": "A thin paymaster with a coin-scale and a chained ledger.",
+        "canon": "P",
+        "formerName": "Paymaster Ulric Penn (Buldor tree); Ulric is a real-world name",
+        "recruit": "Recruited by the Buldor tree focus The Paymaster's Ledger."
+      },
+      {
+        "id": "zin_regional_buldor_dafmor",
+        "name": "Dafmor of the Crossbow Company",
+        "given": "Dafmor",
+        "office": "Master of the Crossbow Company",
+        "gender": "male",
+        "people": "men",
+        "born": 6766,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_powder_master"
+        ],
+        "role": "Raised Buldor's best crossbow company with steel bows bought from Kradlon and keeps its strings dry in every weather.",
+        "portrait": "A grimy master-crossbowman with a winding-crank and a bolt-quiver.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_buldor_branow",
+        "name": "Branow ach Toplow, Master of Contracts",
+        "given": "Branow",
+        "office": "Master of Contracts",
+        "gender": "male",
+        "people": "men",
+        "born": 6777,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Writes the companies' contracts with every court that hires them and reads the small print to their envoys aloud.",
+        "portrait": "A sharp man in buff and grey with a writing-case.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_buldor_mara",
+        "name": "Captain Branorn Holtow",
+        "given": "Branorn",
+        "office": "Captain of the Captains' School",
+        "gender": "male",
+        "people": "men",
+        "born": 6779,
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "infantry_leader",
+          "skirmisher"
+        ],
+        "role": "Runs the school where Buldor's young captains learn the contract-book and the pike, in that order.",
+        "portrait": "A tough man captain in buff leather with a pike.",
+        "canon": "P",
+        "formerName": "Captain Mara Holt (Buldor tree); not Gunwaithic",
+        "recruit": "Recruited by the Buldor tree focus The Captains' School."
+      },
+      {
+        "id": "zin_regional_buldor_cadorn",
+        "name": "Cadorn of the Black Banner",
+        "given": "Cadorn",
+        "office": "Captain of the Black Banner",
+        "gender": "male",
+        "people": "men",
+        "born": 6768,
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 2,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "offensive_doctrine",
+          "harsh_leader"
+        ],
+        "role": "Commands the largest company of Buldor, whose black banner has never fallen and whose price has never come down.",
+        "portrait": "A hard-faced captain in black-lacquered mail under a black banner.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "KRA",
+    "key": "kradlon",
+    "name": "Kradlon",
+    "stance": "zin_wild_freeholds",
+    "court": "standard",
+    "ruler": {
+      "id": "KRA_zin_ruler",
+      "name": "First Guildsman Brannic Tanuow",
+      "given": "Brannic",
+      "house": "the shore guilds",
+      "title": {
+        "native": null,
+        "english": "First Guildsman of Bolbin"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6766,
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_guild_master",
+        "zin_trait_forge_prince"
+      ],
+      "bio": "The guild council of Bolbin elected Brannic First Guildsman in 4A 1742, the shore guilds giving the league its leader as they have more often than the town guilds since the steel secret was bought from the dwarves. His workshops make crossbows and siege engines for anyone who pays, and he weighs Aenor's tariffs, which his port pays more heavily than any other, against Aenor's trade and the West's long memory. He says he would rather sell to Parim than fight it, and adds that he has not yet been asked.",
+      "portrait": {
+        "appearance": "A lean, burn-scarred man with sharp eyes and black hair going grey.",
+        "dress": "A guild mantle of wine-red over a leather forge-apron and a chain of linked guild-weights.",
+        "colours": "Guild wine (#7a3b4e), guild gold (#c9a24a), harbour blue (#3f5f7a)."
+      },
+      "canon": "P",
+      "formerName": "First Guildsman Trilo Kradd (characters spec, Kradlon tree); Trilo echoes Trilino and Kradd the realm"
+    },
+    "heir": {
+      "note": "No heir: the council elects again when Brannic dies or is voted out.",
+      "succession": "The guild council of Bolbin elects a First Guildsman."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_kradlon_hesta",
+        "name": "Forge-Master Branlic Kelnow",
+        "given": "Branlic",
+        "office": "Master of the Forge Rows",
+        "gender": "male",
+        "people": "men",
+        "born": 6774,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Runs the forge rows of Bolbin and the orders that come to them from every court that wants fire.",
+        "portrait": "A muscular man in a leather apron with tongs.",
+        "canon": "P",
+        "formerName": "Forge-Master Hesta Varn (Kradlon tree); not Gunwaithic",
+        "recruit": "Recruited by the Kradlon tree focus Forge Rows."
+      },
+      {
+        "id": "zin_regional_kradlon_tariff",
+        "name": "Dyfnow the Tariff-Reckoner",
+        "given": "Dyfnow",
+        "office": "Reckoner of the Tariffs",
+        "gender": "male",
+        "people": "men",
+        "born": 6768,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Has counted every rise in Parim's tariffs on western wool and horses since 4A 1720 and can tell a guild meeting to the coin what Aenor has cost it.",
+        "portrait": "A sour clerk with a tally of tariff-rolls.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_kradlon_shore",
+        "name": "Thane Ruarow of the Ronbo Shore",
+        "given": "Ruarow",
+        "office": "Thane of the Ronbo Shore",
+        "gender": "male",
+        "people": "men",
+        "born": 6770,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Speaks for the clansmen of the Ronbo shore who send men to the Ronbo Watch and who do not much like the guild towns.",
+        "portrait": "A clan thane in plaid with a long-handled axe.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_kradlon_bram",
+        "name": "Stennow of the Wagon-Forts",
+        "given": "Stennow",
+        "office": "Captain of the Wagon-Forts",
+        "gender": "male",
+        "people": "men",
+        "born": 6777,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "trait_engineer",
+          "unyielding_defender"
+        ],
+        "role": "Builds forts of chained wagons with springalds in them and has tried them out on the guild's own militia, who did not enjoy it.",
+        "portrait": "A burly captain beside a chained wagon with a springald.",
+        "canon": "P",
+        "formerName": "Captain Bram Kettle (Kradlon tree); not Gunwaithic",
+        "recruit": "Recruited by the Kradlon tree focus Wagon-Forts."
+      },
+      {
+        "id": "zin_regional_kradlon_branow",
+        "name": "Branow of Bolbin",
+        "given": "Branow",
+        "office": "Captain of the Harbour Ships",
+        "gender": "male",
+        "people": "men",
+        "born": 6781,
+        "type": "navy_leader",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "maneuvering": 3,
+          "coordination": 2
+        },
+        "traits": [
+          "blue_water_expert"
+        ],
+        "role": "Commands the armed merchantmen of Bolbin and the steel cargoes they carry.",
+        "portrait": "A young man captain in a wine-red coat.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "CRG",
+    "key": "corogon",
+    "name": "Corogon",
+    "stance": "zin_crown_high",
+    "court": "standard",
+    "ruler": {
+      "id": "CRG_zin_ruler",
+      "name": "Consul Branow of the House of Gwennow",
+      "given": "Branow",
+      "house": "the House of Gwennow",
+      "title": {
+        "native": null,
+        "english": "Consul of Corogon"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6772,
+      "stance": "zin_council_free",
+      "traits": [
+        "zin_trait_elected_speaker",
+        "zin_trait_caravan_broker"
+      ],
+      "bio": "The great houses of Oslodon chose Branow as one of the year's two consuls in 4A 1748, the second time his house has given a consul in ten years, so that it must give no more for a decade. He fears the corsairs of Santon, trades with Aenor and resents its tariffs, and he has not forgotten that the consuls paid a son's weight in silver to Straton in 4A 1701 and swore to burn it again one day. He would rather sail to Aenor's relief than to its capture, and says so in council.",
+      "portrait": {
+        "appearance": "A tall, elegant man with dark hair coiled under a jewelled net.",
+        "dress": "A consul's gown of wine-red and blue, a chain of office and a merchant house's signet.",
+        "colours": "Guild wine (#7a3b4e), guild gold (#c9a24a), harbour blue (#3f5f7a)."
+      },
+      "canon": "P",
+      "formerName": "Consul Sobra Canak (characters spec, Corogon tree); Sobre and Canako are places"
+    },
+    "heir": {
+      "note": "No heir: the houses choose the next pair of consuls at the year's end.",
+      "succession": "The great houses choose two consuls each year; a house that gives three consuls in ten years must stand aside for the next ten."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_corogon_colleague",
+        "name": "Consul Bregan Dyfwyn",
+        "given": "Bregan",
+        "office": "Second Consul of Corogon",
+        "gender": "male",
+        "people": "men",
+        "born": 6765,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "The year's other consul, who would rather trade with everyone and sail with nobody, and who signs nothing Sarieth has not signed first.",
+        "portrait": "A portly consul in blue with a chain of office.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_corogon_ves",
+        "name": "Branwyn Doranow, Banker of the Quays",
+        "given": "Branwyn",
+        "office": "Banker of the Quays",
+        "gender": "male",
+        "people": "men",
+        "born": 6770,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Lends to the great houses and to half the courts of the West, and keeps their notes in a strong-room under the quays.",
+        "portrait": "A sharp-eyed man with a strong-room key and a ledger.",
+        "canon": "P",
+        "formerName": "Ves Doran, Banker of the Quays (Corogon tree)",
+        "recruit": "Recruited by the Corogon tree focus The Counting-Houses."
+      },
+      {
+        "id": "zin_regional_corogon_watchhouse",
+        "name": "Gwerith of the Highlands",
+        "given": "Gwerith",
+        "office": "Warden of the Highland Towns",
+        "gender": "male",
+        "people": "men",
+        "born": 6768,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Keeps the levies of the Corogon Highlands, where every inn has a story about the forgetful wizard and most of them are true.",
+        "portrait": "A highland captain in a sheepskin coat.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_corogon_lio",
+        "name": "Captain Emlow Marrenow",
+        "given": "Emlow",
+        "office": "Captain of the Consulate's Fleet",
+        "gender": "male",
+        "people": "men",
+        "born": 6775,
+        "type": "navy_leader",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 3,
+          "maneuvering": 3,
+          "coordination": 3
+        },
+        "traits": [
+          "inshore_fighter",
+          "blue_water_expert"
+        ],
+        "role": "Commands the consulate's fleet and sailed with the ships that burned Straton in his youth, which he would like to do again.",
+        "portrait": "A weathered sea-captain in blue with a cutlass.",
+        "canon": "P",
+        "formerName": "Captain Lio Marren (Corogon tree)",
+        "recruit": "Recruited by the Corogon tree focus Sea-Captains of Corogon."
+      },
+      {
+        "id": "zin_regional_corogon_papz",
+        "name": "Eirlow of the Papz Swamp",
+        "given": "Eirlow",
+        "office": "Captain of the Swamp Guard",
+        "gender": "male",
+        "people": "men",
+        "born": 6779,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "ranger"
+        ],
+        "role": "Guards the paths through the Papz Swamp, which keep smugglers in business and armies out.",
+        "portrait": "A muddy guard-captain in leather with a long knife.",
+        "canon": "P"
+      }
+    ],
+    "figures": [
+      {
+        "id": "zin_corogon_gwilid",
+        "name": "Gwilid of Corogon",
+        "given": "Gwilid",
+        "office": "The forgetful wizard of the highland tales",
+        "gender": "male",
+        "people": "unknown",
+        "role": "A famous, friendly and very forgetful wizard whom the Corogon Highlands tell stories about in every inn: much taller than a man, a collector of books and magic stones who hires strangers to fetch them. No highlander has met him; the tales come from the Magical Lands, where he lives.",
+        "portrait": "A very tall figure of no plain kind, green and one-eyed after the owner's drawing, with a staff that serves as a second eye; follow the drawing (K38). He is drawn only as a figure of events and encounters in the Magical Lands, never at a court of the West Lands.",
+        "canon": "S",
+        "definedBy": "The owner's card (BC 57), renamed Gwilid in the highland tales of docs/lore/regions/west_lands.md; the owner's answer of 24 October 2026 calls him Gektor (magic_and_wizards.md 4.3); the owner's answer of 19 November 2026 places him in the Magical Lands (K214)",
+        "recruit": "Story figure, never a plain hire: reached through the magic reference's proposed decision chain Gektor's Errand, which takes the strangers it hires to the Magical Lands.",
+        "note": "Decision of the court review (9 November 2026), corrected by the owner on 19 November 2026 (K214): Gwilid is the name the guild-towns of Corogon give in their tales to Gektor, the sorcerer-chief of the owner's card BC 57, who resides in the Magical Lands and rules no country. No realm of the West Lands is his, and no highland town is his household. No player text may say that Gwilid and Gektor are one.",
+        "secret": "If Gwilid is Gektor, his magic stones hold trapped lesser spirits that he bleeds (magic_and_wizards.md 3.15); public text keeps him a harmless, forgetful collector."
+      }
+    ]
+  },
+  {
+    "tag": "VRN",
+    "key": "varnondor",
+    "name": "Varnondor",
+    "stance": "zin_wild_freeholds",
+    "court": "standard",
+    "ruler": {
+      "id": "VRN_zin_ruler",
+      "name": "King Oslin IX",
+      "given": "Oslin",
+      "house": "the Oslin kings of the capes",
+      "title": {
+        "native": "Tawr",
+        "english": "King of Varnondor"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6763,
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_lord_of_the_boats",
+        "zin_trait_port_master"
+      ],
+      "bio": "Oslin IX took the founder's name with the crown at Varlibo in 4A 1729, as every king of the capes has done since Oslin of the Trilinwyn set the first lanterns. He keeps the lanterns and the sea watch on the approaches the old Aenoran fleets used, sailed with the ships that burned Straton as a young man and bought Worlond's tallest pines for his hulls. Varlibo's quays are the West's natural staging port for any crossing, which the king knows and Parim has not forgotten.",
+      "portrait": {
+        "appearance": "A tall, grey-haired king with a sailor's weathered face.",
+        "dress": "A sea-blue mantle over a plaid coat, an iron crown set with a lantern-glass and a captain's whistle.",
+        "colours": "Plaid red (#6b2f2a), downs green (#2f5a4a), gorse gold (#d4c07a)."
+      },
+      "canon": "H",
+      "note": "Every king of the capes takes the founder's name, so the name repeats by custom (histories)."
+    },
+    "heir": {
+      "id": "zin_regional_varnondor_herwyn",
+      "name": "Prince Herwyn",
+      "given": "Herwyn",
+      "office": "Prince of the Capes",
+      "gender": "male",
+      "people": "men",
+      "born": 6790,
+      "role": "The king's son, who will reign as Oslin X, has served in the sea watch since boyhood and talks less of crossings than of lanterns.",
+      "succession": "The eldest son inherits and takes the founder's name with the crown.",
+      "portrait": "A young sea-captain in sea-blue with a lantern badge.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_varnondor_ruaryn",
+        "name": "Old Ruaryn of the Lanterns",
+        "given": "Ruaryn",
+        "office": "Keeper of the Cape Lanterns",
+        "gender": "male",
+        "people": "men",
+        "born": 6750,
+        "slot": "navy_chief",
+        "traits": [
+          "zin_adv_weather_reader"
+        ],
+        "role": "Keeps the watch-lanterns of the capes and reads the weather from their towers for the sea watch.",
+        "portrait": "An old lantern-keeper with a glass and a brass lantern.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_varnondor_varlibo",
+        "name": "Branlic of Varlibo",
+        "given": "Branlic",
+        "office": "Harbour-Master of Varlibo",
+        "gender": "male",
+        "people": "men",
+        "born": 6772,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Runs the quays of Varlibo and the tanners' trade, and could berth a western fleet there in a month.",
+        "portrait": "A stout harbour-master with a quay-ledger.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_varnondor_sarnow",
+        "name": "Sarnow the Envoy",
+        "given": "Sarnow",
+        "office": "Envoy to Parim",
+        "gender": "male",
+        "people": "men",
+        "born": 6768,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Keeps the king's friendship with Parim in repair and would carry the warning south if the king ever chose to send it.",
+        "portrait": "A neat envoy in Aenoran dress with a sealed letter-case.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_varnondor_branwyn",
+        "name": "Lord Branwyn of the Capes",
+        "given": "Branwyn",
+        "office": "Captain of the Sea Watch",
+        "gender": "male",
+        "people": "men",
+        "born": 6778,
+        "type": "navy_leader",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 3,
+          "maneuvering": 3,
+          "coordination": 3
+        },
+        "traits": [
+          "spotter",
+          "inshore_fighter"
+        ],
+        "role": "The king's nephew, who commands the sea watch's fast hulls and has chased Santon's corsairs into their own harbour.",
+        "portrait": "A tall man captain in sea-blue with a spyglass.",
+        "canon": "S",
+        "recruit": "Recruited by the Varnondor tree focus The Sea Watch."
+      },
+      {
+        "id": "zin_regional_varnondor_tomas",
+        "name": "Cape-Warden Gwerow Rawdith",
+        "given": "Gwerow",
+        "office": "Warden of the Sea Soldiers",
+        "gender": "male",
+        "people": "men",
+        "born": 6776,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "naval_invader"
+        ],
+        "role": "Drills the sea soldiers of the capes to go ashore from boats, which they practise on the sandbars every summer.",
+        "portrait": "A sea-soldier in a leather coat with a boarding spear.",
+        "canon": "P",
+        "formerName": "Cape-Warden Tomas Reed (Varnondor tree); Tomas is a real-world name",
+        "recruit": "Recruited by the Varnondor tree focus Sea Soldiers of the Capes."
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "WEN",
+    "key": "wennarith",
+    "name": "Wennarith",
+    "stance": "zin_wild_freeholds",
+    "court": "standard",
+    "ruler": {
+      "id": "WEN_zin_ruler",
+      "name": "Warden-Speaker Branow of the Datidon Ferry",
+      "given": "Branow",
+      "house": "warden of the Datidon ferry",
+      "title": {
+        "native": null,
+        "english": "Warden-Speaker of Wennarith"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6769,
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_truce_maker",
+        "zin_trait_elected_speaker"
+      ],
+      "bio": "The ferry-wardens chose Branow, warden of the great ferry at Datidon, as their Warden-Speaker in 4A 1740, and he keeps the law of the ferries as his predecessors have done since 2A 1250. Wennarith refused to carry either Gunwyn's or Girdon's hosts across its rivers in the border wars and lost forty years of trade for it, and Branow is in no hurry to join anyone else's war. He keeps the warden-bond with Girdon and visits Arligon every spring by boat.",
+      "portrait": {
+        "appearance": "A strong, weathered man with grey hair under a ferry-warden's hood.",
+        "dress": "A river-green coat and a ferry-token of brass on a chain.",
+        "colours": "River green (#4a6b52), ford brown (#8a6f4a), reed pale (#d8d0b8)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "note": "No heir: the wardens choose again at Datidon.",
+      "succession": "The ferry-wardens choose a Warden-Speaker from among themselves."
+    },
+    "advisors": [
+      {
+        "id": "zin_wennarith_pernogon",
+        "name": "Ruarith of the Pernogon Bend",
+        "given": "Ruarith",
+        "office": "Warden of the Pernogon Ferries",
+        "gender": "male",
+        "people": "men",
+        "born": 6765,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Keeps the ferries of the bend the great flood took in 4A 1275 and the boats Girdon's wardens sent to rebuild them.",
+        "portrait": "A heavy ferryman with a pole and a coil of rope.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_wennarith_branlic",
+        "name": "Branlic the Ferry-Reeve",
+        "given": "Branlic",
+        "office": "Reeve of the Ferry-Dues",
+        "gender": "male",
+        "people": "men",
+        "born": 6776,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Collects the dues of every crossing and keeps the commonwealth's modest treasury.",
+        "portrait": "A neat man with a toll-box.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_wennarith_bond",
+        "name": "Garith of the Warden-Bond",
+        "given": "Garith",
+        "office": "Envoy to Arligon",
+        "gender": "male",
+        "people": "men",
+        "born": 6771,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Keeps the warden-bond with Girdon in good repair and argues in the moot against those who want it made a union.",
+        "portrait": "A courteous man in river green with an envoy's staff.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_wennarith_rivers",
+        "name": "Dafyth of the River Guard",
+        "given": "Dafyth",
+        "office": "Captain of the River Guard",
+        "gender": "male",
+        "people": "men",
+        "born": 6777,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine"
+        ],
+        "role": "Keeps the river guard who hold the ferry-landings and would cut the ferries loose before letting a host across.",
+        "portrait": "A ferry-guard in leather with a boat-axe.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_wennarith_branorn",
+        "name": "Branorn of the Bend",
+        "given": "Branorn",
+        "office": "Captain of the River Boats",
+        "gender": "male",
+        "people": "men",
+        "born": 6782,
+        "type": "navy_leader",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "maneuvering": 2,
+          "coordination": 2
+        },
+        "traits": [
+          "green_water_expert"
+        ],
+        "role": "Commands the armed river boats of the commonwealth, which have never been further than the mouth of the bend.",
+        "portrait": "A young man at the steering-oar of a river boat.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "SMP",
+    "key": "sempos",
+    "name": "Sempos",
+    "stance": "zin_crown_court",
+    "court": "standard",
+    "ruler": {
+      "id": "SMP_zin_ruler",
+      "name": "Hill-Reeve Taliorn Eskenow of the Upper Terrace",
+      "given": "Taliorn",
+      "house": "the Upper Terrace",
+      "title": {
+        "native": "Maer-Bryn",
+        "english": "Hill-Reeve of Sempos"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6749,
+      "stance": "zin_council_free",
+      "traits": [
+        "zin_trait_elected_speaker",
+        "zin_trait_caravan_broker"
+      ],
+      "bio": "The terrace-holders of Sempos chose Taliorn as Hill-Reeve at the harvest-oath of 4A 1744, for as long as he keeps the press measures true and is stubborn with Oslodon. He holds the first terrace of the hill, presses his own olives and keeps his accounts in a hand nobody else can read. He answers the consuls' letters politely and slowly, holds that the terraces were planted before the sealed letter of claim was written, and has twice refused to sell the hill's press-rights to the houses of Oslodon.",
+      "portrait": {
+        "appearance": "A weathered highland man of about fifty-five with a grey-streaked beard cut square, sun-creased eyes and calloused hands.",
+        "dress": "A plain brown wool coat with an olive-green hill-reeve's sash and a small gold olive-leaf clasp.",
+        "colours": "Terrace green (#2e5a2e), clay red (#8a1e1e), olive gold (#c9b06a)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_sempos_datid",
+      "name": "Datid the Terrace-Keeper",
+      "given": "Datid",
+      "office": "Keeper of the Terrace Rolls",
+      "gender": "male",
+      "people": "men",
+      "born": 6762,
+      "role": "Keeps the rolls that say which family holds which terrace, and what each press owes and is owed, and is the man the terrace-holders would choose if the Hill-Reeve's term ran out.",
+      "succession": "The terrace-holders choose the next Hill-Reeve at the harvest-oath; they would follow whoever keeps the rolls.",
+      "portrait": "A highland scribe in an ink-stained brown coat with a satchel of tied rolls.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_sempos_weryn",
+        "name": "Weryn of the Granary Vaults",
+        "given": "Weryn",
+        "office": "Keeper of the Granary Vaults",
+        "gender": "male",
+        "people": "men",
+        "born": 6750,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Keeps the granary and the press vaults under the hill and pays every presser and carter on the day the pressing goes down the road, which is the one thing Sempos is known for doing on time.",
+        "portrait": "A grey highlander with a ring of keys and a measuring cup.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_sempos_iluric",
+        "name": "Iluric of the Press Jars",
+        "given": "Iluric",
+        "office": "Keeper of the Press Jars",
+        "gender": "male",
+        "people": "men",
+        "born": 6744,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Keeps the sealed jars of the hill in rows by size and year, and knows every press's mark and which hand has cheated its measure.",
+        "portrait": "A thin man in a leather apron with press-stained hands and a lamp.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_sempos_gwilorn",
+        "name": "Gwilorn, Master of the Hill Levies",
+        "given": "Gwilorn",
+        "office": "Master of the Hill Levies",
+        "gender": "male",
+        "people": "men",
+        "born": 6758,
+        "slot": "army_chief",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Calls out the terrace-holders' sons and the carters' guards when the press road is threatened, and sees that each man has his cord and his spear before he goes.",
+        "portrait": "A scarred highland captain with a levy cord on his wrist.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_sempos_herid",
+        "name": "Herid of the Press Road",
+        "given": "Herid",
+        "office": "Captain of the Carters' Guard",
+        "gender": "male",
+        "people": "men",
+        "born": 6765,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 3
+        },
+        "traits": [
+          "trickster",
+          "ranger"
+        ],
+        "role": "Leads the guard that escorts the press carts down to Oslodon, and has learned to bring a spare axle for every cart and two copies of every bill of lading.",
+        "portrait": "A lean traveller in a dusty cloak with a carter's whip and a bundle of bills.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_sempos_ruarorn",
+        "name": "Ruarorn of the Hill Guard",
+        "given": "Ruarorn",
+        "office": "Captain of the Hill Guard",
+        "gender": "male",
+        "people": "men",
+        "born": 6770,
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine"
+        ],
+        "role": "Keeps the guard on the hill above the town, which has never yet had to stop anyone going up and has twice had to stop a carter coming down with a pressing unpaid for.",
+        "portrait": "A heavy highland guard in a green tabard with a halberd.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "DSK",
+    "key": "daskund",
+    "name": "Daskund",
+    "stance": "zin_wild_freeholds",
+    "court": "standard",
+    "ruler": {
+      "id": "DSK_zin_ruler",
+      "name": "Hrennar Hrakord, Lord of the Deepest Hall",
+      "given": "Hrennar",
+      "house": "the Hrakord of the deepest hall",
+      "title": {
+        "native": "Kunbaur",
+        "english": "Lord of the Deepest Hall of Daskund"
+      },
+      "gender": "male",
+      "people": "dwarves",
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_hold_lord",
+        "zin_trait_contract_book"
+      ],
+      "bio": "Hrennar of the Hrakord rules Daskund from its deepest hall under the Fog Gap Contract, the oldest stone on the founders' wall with a company's name on it, and builds siege engines and digs saps for the companies of Buldor at cost while they keep the Gap road open and their arms a bowshot from the gate. He strikes the bell himself at each Settling of Accounts, one stroke for every engine delivered, and the strokes have been so many that he is deaf in the ear nearest it. He smiles at envoys with a split lip that healed badly, and the companies' captains have learned to read the smile as the hold's patience and not its pleasure.",
+      "portrait": {
+        "appearance": "An old dwarf, bald and scarred across the crown, with red-grey hair braided tight at the temples, a heavy scowling brow, a broad nose, soot on his face, a short beard burned away and regrowing in patches, and a badly healed split upper lip; a man's hand resting on his shoulder shows how short he stands.",
+        "dress": "A collar of hammered bronze over a heavy dark smith's coat.",
+        "colours": "Forge black (#3d3a36), bell bronze (#c9a24a), flame red (#a33a2a)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_daskund_ulkin",
+      "name": "Ulkin Hrakord",
+      "given": "Ulkin",
+      "house": "the Hrakord of the deepest hall",
+      "office": "Son of the Deepest Hall",
+      "gender": "male",
+      "people": "dwarves",
+      "role": "Hrennar's sister-son, who keeps the bell-chamber and counts the engines before they are struck for, and hears perfectly in both ears.",
+      "succession": "The lord of the deepest hall rules, advised by the masters of the forges; the hold does not tell men how its next lord is chosen.",
+      "portrait": "A brown-bearded dwarf in a leather apron with a bronze bell-hammer.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_daskund_kelmorn",
+        "name": "Kelmorn, Master of the Forges",
+        "given": "Kelmorn",
+        "office": "Master of the Forges",
+        "gender": "male",
+        "people": "dwarves",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_powder_master"
+        ],
+        "role": "Leads the masters of the forges who advise the deepest hall, and says that an engine is built in a day and judged for a hundred years.",
+        "portrait": "A burn-scarred dwarf in a leather apron with tongs and a bronze ladle.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_daskund_glanek",
+        "name": "Glanek of the Accounts",
+        "given": "Glanek",
+        "office": "Keeper of the Accounts",
+        "gender": "male",
+        "people": "dwarves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Keeps the account of every engine delivered to Buldor at cost, and of what cost meant in each year, which the companies' clerks would rather he did not.",
+        "portrait": "A grey-bearded dwarf with an abacus of iron beads.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_daskund_molvin",
+        "name": "Molvin of the Gap Road",
+        "given": "Molvin",
+        "office": "Warden of the Fog Gap Road",
+        "gender": "male",
+        "people": "dwarves",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Keeps the Fog Gap road where it climbs to the Outer Gate, and measures a bowshot from the gate every spring with a real bow.",
+        "portrait": "A broad dwarf in grey mail with a longbow and a measuring cord.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_daskund_hrommek",
+        "name": "Hrommek of the Outer Gate",
+        "given": "Hrommek",
+        "office": "Captain of the Outer Gate",
+        "gender": "male",
+        "people": "dwarves",
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 2,
+          "defense": 4,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "trait_mountaineer",
+          "defensive_doctrine"
+        ],
+        "role": "Holds the Outer Gate above the Fog Gap with the axemen of the hold, and has never needed to, since the companies of Buldor are careful about bowshots.",
+        "portrait": "A heavy dwarf in plate with a long-hafted axe.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_daskund_dormok",
+        "name": "Dormok the Engineer",
+        "given": "Dormok",
+        "office": "Master of the Hold Engines",
+        "gender": "male",
+        "people": "dwarves",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "trait_engineer"
+        ],
+        "role": "Proves every engine the hold builds by loosing it once at the cliff face, which by now has a very fine collection of holes in it.",
+        "portrait": "A soot-blackened dwarf with a linstock and leather ear-flaps.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "PEK",
+    "key": "pellkith",
+    "name": "Pellkith",
+    "stance": "zin_wild_clans",
+    "court": "standard",
+    "ruler": {
+      "id": "PEK_zin_ruler",
+      "name": "Sythern Nysthess Gwissel, Eldest Skin of the Kulolo Coil",
+      "given": "Sythern",
+      "house": "of the deep brood-pool at the fen's mouth",
+      "title": {
+        "native": "Syrremylle",
+        "english": "Eldest Skin of the Kulolo Coil"
+      },
+      "gender": "none",
+      "people": "gwyrrith",
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_pass_lord",
+        "zin_trait_slow_eldest"
+      ],
+      "bio": "Sythern has shed its skin more often than any of the coil of elders of the Kulolo Fen and carries the name of every skin it has shed, which is why its name is long and why the eldest skin speaks for the fen. It keeps the three stakes at the fen's mouth and the skin-toll that the barge-masters of Saopon buy at the start of each season and complain of each time. A barge with a skin hung at its stern is let alone and a barge without one is counted, and it has said more than once that the raids of Pellkith are an accounting and not a war.",
+      "portrait": {
+        "appearance": "A reed-serpent with a smooth wedge-shaped snake's head on a long neck, olive and cream banded scales, a crest of reed-like spines and a frill at the jaw, gold slit-pupil eyes and a flicking forked tongue; it looks down at the viewer with its chin raised.",
+        "dress": "A thin bronze circlet beneath the crest and an olive mantle about the shoulders.",
+        "colours": "Reed green (#4f7a52), fen gold (#c8b45a), mud dark (#2b3b2c)."
+      },
+      "canon": "P",
+      "note": "The picture is of no clear sex, so the court gives no sex and the text says \"it\"."
+    },
+    "heir": {
+      "id": "zin_pellkith_mesylith",
+      "name": "Mesylith of the Second Skin",
+      "given": "Mesylith",
+      "office": "Second Skin of the Coil",
+      "gender": "none",
+      "people": "gwyrrith",
+      "role": "The elder of the coil who has shed its skin most often after Sythern, and who keeps the strips of pale cloth that the paying barges carry at the stern.",
+      "succession": "A coil of elders rules each fen, and the eldest skin speaks for it.",
+      "portrait": "A reed-serpent with dark marsh-brown scales, gold slit eyes and a smooth, crestless head.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_pellkith_welleisse",
+        "name": "Welleisse the Skin-Keeper",
+        "given": "Welleisse",
+        "office": "Skin-Keeper of the Coil",
+        "gender": "none",
+        "people": "gwyrrith",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Keeps the shed skins that go back to the old coils under the fen, and sells venom or cure from the same fang, as the buyer prefers.",
+        "portrait": "A reed-green serpent-folk with a frill behind the jaw and gold slit eyes.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_pellkith_nyrris",
+        "name": "Nyrris of the Stakes",
+        "given": "Nyrris",
+        "office": "Keeper of the Stakes",
+        "gender": "none",
+        "people": "gwyrrith",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Sells the barge-masters their skins at the stake and keeps the count of which hulls ran between the other two, which it calls the fen's ledger.",
+        "portrait": "A reed-serpent with banded olive and cream scales, a spined crest and one milky, scarred eye.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_pellkith_wemmess",
+        "name": "Wemmess of the Reed Paths",
+        "given": "Wemmess",
+        "office": "Warden of the Reed Paths",
+        "gender": "none",
+        "people": "gwyrrith",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_master_of_scouts"
+        ],
+        "role": "Knows the reed paths that no other folk know and changes one of them at every Moult, so that nobody else can learn them.",
+        "portrait": "A slender reed-serpent with mud-dark scales and a reed pole.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_pellkith_wessith",
+        "name": "Wessith the Fen-Runner",
+        "given": "Wessith",
+        "office": "Captain of the Fen-Runners",
+        "gender": "none",
+        "people": "gwyrrith",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "ambusher",
+          "ranger"
+        ],
+        "role": "Leads the fen-runners with their venomed spears against any hull that runs between the wrong stakes, and counts it afterwards.",
+        "portrait": "A long-necked reed-serpent with a venomed spear and a reed-woven shield.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_pellkith_kyssilith",
+        "name": "Kyssilith of the Fen's Mouth",
+        "given": "Kyssilith",
+        "office": "Warden of the Fen's Mouth",
+        "gender": "none",
+        "people": "gwyrrith",
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine"
+        ],
+        "role": "Keeps the three stakes across the fen's mouth and the water around them, where a serpent can wait a long time without being seen.",
+        "portrait": "A dark-scaled reed-serpent half in the water beside a black reed stake.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "MRW",
+    "key": "morwelc",
+    "name": "Morwelc",
+    "stance": "zin_wild_clans",
+    "court": "standard",
+    "ruler": {
+      "id": "MRW_zin_ruler",
+      "name": "Mulzava of the Bulzek, Coven-Mother",
+      "given": "Mulzava",
+      "house": "the Bulzek coven of the blackest pool",
+      "title": {
+        "native": "Mukmezul",
+        "english": "Coven-Mother of Morwelc"
+      },
+      "gender": "female",
+      "people": "ulazek",
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_cord_mother",
+        "zin_trait_treaty_keeper"
+      ],
+      "bio": "Mulzava is the eldest mother of the Bulzek, the coven on the blackest pool of the Papz Swamp, and it was her coven that sent the cord with its single bone bead back to the first consul of Oslodon in the fever summer. Every consul of Corogon since has come to the swamp's edge on the first day of the office with a loaf, taken a cord and been tied into the coven's reckoning, and she ties them herself by touch, since her eyes went milky long ago. She asks nothing of the consuls that she would not ask of a cousin, and they have learned since the fever summer of 4A 1311 not to cut a cord she has tied.",
+      "portrait": {
+        "appearance": "An old bog witch with a toad's face: milky blind eyes, a very wide mouth, two slits for a nose and warty peat-green skin, with grey braids hung with moss; her stare is cold and flat.",
+        "dress": "A headdress of antler twigs and moss, a collar of dried frog bones and a sacking shawl.",
+        "colours": "Bog green (#3e4a2c), heather purple (#7a5a8c), reed gold (#b8a868)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_morwelc_mukzha",
+      "name": "Mukzha of the Vurmul",
+      "given": "Mukzha",
+      "house": "the Vurmul coven",
+      "office": "Mother of the Vurmul Coven",
+      "gender": "female",
+      "people": "ulazek",
+      "role": "Mother of the coven that keeps the harbour households of Oslodon, whom the covens would hear first once Mulzava has gone to the pool.",
+      "succession": "When the eldest mother goes to the pool, the covens hear the mother whose cures have held longest.",
+      "portrait": "A toad-faced bog witch with pale swamp-green eyes, moss and reed in her braids and a peat-brown wrap.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_morwelc_luzaula",
+        "name": "Luzaula of the Consuls' Cords",
+        "given": "Luzaula",
+        "office": "Keeper of the Consuls' Cords",
+        "gender": "female",
+        "people": "ulazek",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Keeps the cord of every consul of Corogon since the first, and goes down to the harbour once a year to see that each one is still worn at the sash.",
+        "portrait": "A hunched toad-faced witch with one eye sewn shut and a bundle of black cords.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_morwelc_gruzava",
+        "name": "Gruzava of the Fever-Cures",
+        "given": "Gruzava",
+        "office": "Mother of the Fever-Cures",
+        "gender": "female",
+        "people": "ulazek",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Brews the cures for the fevers of the Papz shore and keeps the reckoning of the summer of 4A 1311, when the fever came to the quay in a week.",
+        "portrait": "A toad-faced witch with stained nails, bone charms and a steaming clay pot.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_morwelc_vezula",
+        "name": "Vezula of the Bog's Due",
+        "given": "Vezula",
+        "office": "Keeper of the Bog's Due",
+        "gender": "female",
+        "people": "ulazek",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Decides with the mothers what the bog's due is each season, a gift of peat and reed and sometimes more, and collects it from the swamp's edge.",
+        "portrait": "A toad-faced witch with milky eyes, a headdress of antler twigs and a peat-cutter's spade.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_morwelc_ulumzha",
+        "name": "Ulumzha the Bog-Caller",
+        "given": "Ulumzha",
+        "office": "Caller of the Black Pools",
+        "gender": "female",
+        "people": "ulazek",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "ambusher",
+          "ranger"
+        ],
+        "role": "Leads the bog-callers who walk the hummocks of the Papz by night and know which pools will take a man and which will give him back.",
+        "portrait": "A toad-faced witch with reed-woven braids and a lantern of bog-iron.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_morwelc_zhavula",
+        "name": "Zhavula of the Hummocks",
+        "given": "Zhavula",
+        "office": "Mistress of the Hired Spears",
+        "gender": "female",
+        "people": "ulazek",
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine"
+        ],
+        "role": "Keeps the hired spears of the Corogon coast who guard the peat huts, and pays them in cords, which on that coast are worth more than coin.",
+        "portrait": "A stout toad-faced witch with a spear-shaft for a staff and cords at her belt.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "WEL",
+    "key": "welcegwit",
+    "name": "Welce-Gwit",
+    "stance": "zin_council_wardens",
+    "court": "standard",
+    "ruler": {
+      "id": "WEL_zin_ruler",
+      "name": "Fanoen of the Iron Spring",
+      "given": "Fanoen",
+      "house": "the keepers of the Swamp Forests",
+      "title": {
+        "native": "Osael",
+        "english": "Eldest Keeper of Welce-Gwit"
+      },
+      "gender": "none",
+      "people": "chalgwyn",
+      "stance": "zin_council_wardens",
+      "traits": [
+        "zin_trait_caravan_broker",
+        "zin_trait_refuser_of_crowns"
+      ],
+      "bio": "Fanoen is the eldest keeper of the Swamp Forests, where the springs run red with iron, and it answers to the first spring, at whose ring a keeper once stood before the dwarves of the Herlitz and told them that the iron was the spring's to give. It sells the dwarves their bog-iron at a fair price in the thaw and gives the spring its share, and it sells the men of Saopon and Girdon cures made of the iron water. The dwarves still keep their picks a bowshot from every ring and still speak of the keepers as the only people who ever told them no, and Fanoen thanks them for both every thaw, so that they remember.",
+      "portrait": {
+        "appearance": "A small grove spirit with a face of dark, wet-looking bark, glowing amber eyes and no human features, and a mane of red autumn leaves falling to shoulders of woven roots; its head is turned a quarter to the right.",
+        "dress": "A circlet of roots bound through the leaves, with a few small pale flowers.",
+        "colours": "Grove green (#3f6b3a), spring blue (#8fc0b8), harvest straw (#d6c98a)."
+      },
+      "canon": "P",
+      "note": "The picture is of no clear sex, so the court gives no sex and the text says \"it\"; the title is the Chalgwyn osael, \"the old\", since the tongue's ruler titles (Oak-Father, Oak-Mother) are a man's and a woman's."
+    },
+    "heir": {
+      "id": "zin_welcegwit_selahe",
+      "name": "Selahe of the Second Ring",
+      "given": "Selahe",
+      "office": "Keeper of the Second Ring",
+      "gender": "none",
+      "people": "chalgwyn",
+      "role": "Keeps the second ring of the Swamp Forests and weighs the dwarves' iron at the thaw whenever the eldest keeper is busy with the spring.",
+      "succession": "Each grove is kept by its eldest keeper; the keepers choose who answers for the first spring.",
+      "portrait": "A grove spirit with a flat birch-bark mask of a face, green-gold eyes and a mane of twigs.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_welcegwit_fahne",
+        "name": "Fahne of the Iron Water",
+        "given": "Fahne",
+        "office": "Keeper of the Iron-Water Cures",
+        "gender": "none",
+        "people": "chalgwyn",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Makes the cures of the red iron water that the men of Saopon and Girdon buy, and sells none that the spring has not first had its share of.",
+        "portrait": "A grove spirit with a stern, fissured bark face and amber-gold eyes.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_welcegwit_lochfen",
+        "name": "Lochfen of the Thaw Market",
+        "given": "Lochfen",
+        "office": "Keeper of the Thaw Market",
+        "gender": "none",
+        "people": "chalgwyn",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Weighs the bog-iron for the dwarves of the Herlitz at the thaw market, and has never once been asked to weigh it again.",
+        "portrait": "A grove spirit with dark bark skin and a mane of rust-red moss.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_welcegwit_folach",
+        "name": "Folach the Leaf-Warden",
+        "given": "Folach",
+        "office": "Leaf-Warden of the Rings",
+        "gender": "none",
+        "people": "chalgwyn",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_warden_of_beacons"
+        ],
+        "role": "Sets the wardens at the boundary stones a bowshot from each ring, and has paced the bowshot itself, twice, to be sure.",
+        "portrait": "A grove spirit with a birch-bark face, silver eyes and a snow-dusted twig mane.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_welcegwit_chesalo",
+        "name": "Chesalo of the Thorn-Bows",
+        "given": "Chesalo",
+        "office": "Captain of the Thorn-Bows",
+        "gender": "none",
+        "people": "chalgwyn",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "ranger",
+          "ambusher"
+        ],
+        "role": "Leads the grove wardens who shoot from the thorn in the Swamp Forests, where the mist hides them and the iron water hides their tracks.",
+        "portrait": "A grove spirit with a bramble mane and a black thorn-bow.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_welcegwit_wohne",
+        "name": "Wohne of the Red Springs",
+        "given": "Wohne",
+        "office": "Warden of the Red Springs",
+        "gender": "none",
+        "people": "chalgwyn",
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine"
+        ],
+        "role": "Keeps the wardens who stand at each red spring to turn back any pick brought to a ring, which none of them has had to do in living memory.",
+        "portrait": "A grove spirit with mossy root shoulders and a staff of living alder.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "BLU",
+    "key": "bethulun",
+    "name": "Bethu-Lun",
+    "stance": "zin_wild_seclusion",
+    "court": "standard",
+    "ruler": {
+      "id": "BLU_zin_ruler",
+      "name": "Chaelsha of the Green Sapling",
+      "given": "Chaelsha",
+      "house": "the keepers of the Cologon Forest",
+      "title": {
+        "native": "Osael",
+        "english": "Eldest Keeper of Bethu-Lun"
+      },
+      "gender": "none",
+      "people": "chalgwyn",
+      "stance": "zin_wild_seclusion",
+      "traits": [
+        "zin_trait_secluded_eldest",
+        "zin_trait_unknown_counsel"
+      ],
+      "bio": "Chaelsha is the eldest keeper of the Cologon Forest and answers to the green sapling that sprang in the dry basin of the mother-spring after its spirit was taken, which no stranger has seen since. The keepers closed the forest's paths with blackthorn in the autumn after the taking, and Chaelsha keeps them closed, sets wardens at every ring and answers nobody's letter. The olive-growers of the Corogon Highlands still leave a jug of wine at the thorn and have never been refused, and they have never been let in either.",
+      "portrait": {
+        "appearance": "A small grove spirit with a flat face of white birch bark, no nose, glowing green-gold slit eyes and no human features, and a mane of moss and flowering vines falling to shoulders of woven roots; it looks past the viewer.",
+        "dress": "A circlet of twisted birch twigs with small white flowers.",
+        "colours": "Grove green (#3f6b3a), spring blue (#8fc0b8), harvest straw (#d6c98a)."
+      },
+      "canon": "P",
+      "note": "The picture is of no clear sex, so the court gives no sex and the text says \"it\"; the title is the Chalgwyn osael, \"the old\", since the tongue's ruler titles (Oak-Father, Oak-Mother) are a man's and a woman's."
+    },
+    "heir": {
+      "id": "zin_bethulun_asholo",
+      "name": "Asholo of the Border Stone",
+      "given": "Asholo",
+      "office": "Keeper of the Border Stone",
+      "gender": "none",
+      "people": "chalgwyn",
+      "role": "Keeps the border stone where the market is held, the only place a stranger may stand in the Cologon Forest, and sees to it that nothing sold there has ever been in a jar.",
+      "succession": "Each grove is kept by its eldest keeper; the keepers of the forest choose who answers for the sapling of the mother-spring.",
+      "portrait": "A grove spirit with a birch-bark face, silver eyes and a snow-dusted twig mane.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_bethulun_hafohol",
+        "name": "Hafohol the Leaf-Warden",
+        "given": "Hafohol",
+        "office": "Leaf-Warden of the Thorn",
+        "gender": "none",
+        "people": "chalgwyn",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_warden_of_beacons"
+        ],
+        "role": "Sets the wardens behind the blackthorn at every ring and follows every trapper's footprint to its end, wherever that turns out to be.",
+        "portrait": "A grove spirit with a stern, fissured bark face and amber-gold eyes.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_bethulun_loshne",
+        "name": "Loshne the Root-Reader",
+        "given": "Loshne",
+        "office": "Root-Reader of the Dry Basin",
+        "gender": "none",
+        "people": "chalgwyn",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_song_warden"
+        ],
+        "role": "Sits by the dry basin of the mother-spring and reads the roots of the sapling for any sign that the spirit has come back, and has told nobody what it has read.",
+        "portrait": "A grove spirit with a flat birch-bark mask of a face and green-gold eyes.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_bethulun_oholach",
+        "name": "Oholach of the Wine-Jug",
+        "given": "Oholach",
+        "office": "Keeper of the Border Market",
+        "gender": "none",
+        "people": "chalgwyn",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Takes the olive-growers' jug of wine at the thorn and sets the spring-cures on the border stone in exchange, without a word on either side.",
+        "portrait": "A grove spirit with dark bark skin and a mane of vines, carrying a clay jug.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_bethulun_chaenach",
+        "name": "Chaenach of the Blackthorn",
+        "given": "Chaenach",
+        "office": "Captain of the Thorn-Wardens",
+        "gender": "none",
+        "people": "chalgwyn",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "ambusher",
+          "ranger"
+        ],
+        "role": "Leads the wardens with thorn-bows who keep the closed paths of the Cologon Forest, and has followed more trappers' footprints to their end than it has told the keepers about.",
+        "portrait": "A grove spirit with a blackthorn mane and a long bow of dark wood.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_bethulun_weshlo",
+        "name": "Weshlo of the Rings",
+        "given": "Weshlo",
+        "office": "Warden of the Rings",
+        "gender": "none",
+        "people": "chalgwyn",
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine"
+        ],
+        "role": "Keeps the wardens at every ring of living trees in the forest, and plants a new thorn wherever a path tries to open again.",
+        "portrait": "A grove spirit with mossy shoulders and a staff of blackthorn.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "ULW",
+    "key": "ulwmoruk",
+    "name": "Ulw-Moruk",
+    "stance": "zin_wild_tribes",
+    "court": "standard",
+    "ruler": {
+      "id": "ULW_zin_ruler",
+      "name": "Sarwyn of the Many Moons",
+      "given": "Sarwyn",
+      "house": "the clan of Ulw-Moruk",
+      "title": {
+        "native": "Lun-Senn",
+        "english": "Old Moon of Ulw-Moruk"
+      },
+      "gender": "male",
+      "people": "ulvkarn",
+      "stance": "zin_wild_tribes",
+      "traits": [
+        "zin_trait_warband_chief",
+        "zin_trait_refuser_of_crowns"
+      ],
+      "bio": "Sarwyn was a charcoal-burner of the West Wood until a wolf that nobody saw again bit him on a moon's night, and at the first full moon after it he took the name the clan still calls him by. He has run more moons since than anyone of the clan, and so the clan follows him, as it has followed the one with the most moons since its founder led his outlaws into the trees as a wolf and was a man again by dawn. He answers the wardens' horns at the forest's edge each full moon with a howl, spares every kiln that keeps a fire lit on the moon's night, and has never sworn an oath to anyone, which the Gunwyn clans hold against him more than the biting.",
+      "portrait": {
+        "appearance": "A wolf-cursed clan-chief in the wolf's shape: a long grey-black wolf's head with pricked ears, narrowed yellow eyes, a scar torn across the muzzle into the lip and bared fangs; nothing of the man shows.",
+        "dress": "A riveted circlet of black iron between the ears and a ragged cloak of hide tied with cord.",
+        "colours": "Night grey (#3a3a4a), moon silver (#c8c8d0), blood red (#6a1e1e)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_ulwmoruk_gwilan",
+      "name": "Gwilan of the Grey Ford",
+      "given": "Gwilan",
+      "office": "Second of the Moons",
+      "gender": "male",
+      "people": "ulvkarn",
+      "role": "Has run the most moons of the clan after Sarwyn, and was bitten, the lodges say, by Sarwyn himself in a year neither of them will talk about.",
+      "succession": "The clan follows the one who has run the most moons.",
+      "portrait": "A wolf-cursed clansman with a half-grown muzzle, one yellow eye and one human eye, and an old iron collar.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_ulwmoruk_dyforn",
+        "name": "Dyforn, Namer of the Bitten",
+        "given": "Dyforn",
+        "office": "Namer of the Bitten",
+        "gender": "male",
+        "people": "ulvkarn",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Takes in everyone the clan bites, keeps them through their first moon and gives them the new name they will run under, and keeps the old names to himself.",
+        "portrait": "A wolf-cursed clansman with a grey muzzle, fangs, amber eyes, torn wool and a chain.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ulwmoruk_weric",
+        "name": "Weric of the Kilns",
+        "given": "Weric",
+        "office": "Keeper of the Kiln-Truce",
+        "gender": "male",
+        "people": "ulvkarn",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Keeps the truce with the charcoal-burners of the West Wood, whose painted kilns the clan passes by on the moon's night, and pays for their silence in venison.",
+        "portrait": "A soot-smeared clansman with grey wolf's eyes and a charcoal-burner's hood.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ulwmoruk_herorn",
+        "name": "Herorn the Howler",
+        "given": "Herorn",
+        "office": "Answerer of the Horns",
+        "gender": "male",
+        "people": "ulvkarn",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_warden_of_beacons"
+        ],
+        "role": "Listens at the forest's edge for the horns of Girdon's wardens and answers them each full moon, so that the wardens know exactly where the clan is not.",
+        "portrait": "A wolf-cursed clansman with a scarred muzzle, a split lip and a grim set mouth.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_ulwmoruk_datyn",
+        "name": "Datyn of the Moon-Run",
+        "given": "Datyn",
+        "office": "Leader of the Moon-Run",
+        "gender": "male",
+        "people": "ulvkarn",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "trait_reckless",
+          "ambusher"
+        ],
+        "role": "Leads the clan's run at the full moon, when nothing in the West Wood is safe, and has to be found and told that it is morning.",
+        "portrait": "A gaunt wolf-cursed clansman with long fangs and torn leathers.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ulwmoruk_iluran",
+        "name": "Iluran of the Day-Watch",
+        "given": "Iluran",
+        "office": "Captain of the Day-Watch",
+        "gender": "male",
+        "people": "ulvkarn",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "ranger",
+          "ambusher"
+        ],
+        "role": "Keeps the lodges of the clan hidden by day, when its men and women are only men and women, and moves them whenever the wardens' hunters come too close.",
+        "portrait": "A weathered clansman with grey wolf's eyes and a hunting bow.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "TRW",
+    "key": "tarweligh",
+    "name": "Tarwe-Ligh",
+    "stance": "zin_wild_tribes",
+    "court": "standard",
+    "ruler": {
+      "id": "TRW_zin_ruler",
+      "name": "Chirato Rochlat, Horn-Elder of Tarwe-Ligh",
+      "given": "Chirato",
+      "house": "the Rochlat flock",
+      "title": {
+        "native": "Yorat-Pichor",
+        "english": "Horn-Elder of Tarwe-Ligh"
+      },
+      "gender": "male",
+      "people": "chorwyn",
+      "stance": "zin_wild_tribes",
+      "traits": [
+        "zin_trait_guest_right",
+        "zin_trait_refuser_of_crowns"
+      ],
+      "bio": "Chirato has led the revel of the North Forests for more summers than any piper living, and the glades follow him into the autumn wine raids as gladly as into the dance. He keeps the rule that the revel-master of the Settler Wars made on the day the clan family crossed the hoof-print, that anyone who comes into the woods with the woods' leave is the woods' guest and will not be given back to any crown. A king who demands a guest back finds his cellars emptied and his cart-horses dancing in a field, and Chirato has never yet taken a life that a king asked him for.",
+      "portrait": {
+        "appearance": "A Chorwyn with a long goat's face of dark brown fur, yellow eyes under a stern brow, broad goat's ears held out to the sides, short ridged horns standing straight up, a closed unsmiling mouth and a black shaggy beard that runs into the fur of his shoulders.",
+        "dress": "One broad circlet of aged bronze above the brow, and a dark shaggy mantle drawn up over the shoulders.",
+        "colours": "Peat brown (#3a2c22), aged bronze (#9a6a32), goat-eye amber (#c89a2a)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_tarweligh_yoryal",
+      "name": "Yoryal Rochlat",
+      "given": "Yoryal",
+      "house": "the Rochlat flock",
+      "office": "Revel-Master of the Summer",
+      "gender": "male",
+      "people": "chorwyn",
+      "role": "Led this summer's revel when Chirato's legs would not, and will lead the autumn raids if the glades let him, which by the noise they make is likely.",
+      "succession": "The glades follow the revel-master of the summer, and the revel-master of the most summers is their Horn-Elder.",
+      "portrait": "A goat-folk with a grey shaggy face, a broken ribboned horn and a clay pipe in his grin.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_tarweligh_loyato",
+        "name": "Loyato of the Hoof-Print",
+        "given": "Loyato",
+        "office": "Keeper of the Guests",
+        "gender": "male",
+        "people": "chorwyn",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Presses the hoof into the wet clay at each glade's entrance every spring and greets whoever steps over it, outlaw, runaway, deserter or the occasional gnome.",
+        "portrait": "A ram-horned Chorwyn with a curly red fleece beard and a string of bells.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_tarweligh_pilyor",
+        "name": "Pilyor the First Piper",
+        "given": "Pilyor",
+        "office": "First Piper of the North Forests",
+        "gender": "male",
+        "people": "chorwyn",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_song_warden"
+        ],
+        "role": "Plays the pipe-song that led the settlers into the bog in the Settler Wars, and plays it at every revel since, without the bog.",
+        "portrait": "A goat-legged Chorwyn with short goat horns, a shaggy black beard and a long pipe.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_tarweligh_talyor",
+        "name": "Talyor of the Cellars",
+        "given": "Talyor",
+        "office": "Master of the Wine Raids",
+        "gender": "male",
+        "people": "chorwyn",
+        "slot": "army_chief",
+        "traits": [
+          "zin_adv_quartermaster"
+        ],
+        "role": "Knows the wine-cellars of every crown that has ever asked for a guest back, and keeps the North Forests in wine for a year after each one.",
+        "portrait": "A stout goat-folk with a wine-stained grin and a jar under each arm.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_tarweligh_ryolchi",
+        "name": "Ryolchi the Horse-Dancer",
+        "given": "Ryolchi",
+        "office": "Captain of the Autumn Raids",
+        "gender": "male",
+        "people": "chorwyn",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 1,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "trickster",
+          "ambusher"
+        ],
+        "role": "Leads off the cart-horses of any king who asks for a guest back and leaves them dancing in a field, which he holds to be the gentlest message in the North Forests.",
+        "portrait": "A grinning goat-legged raider with a sling and a garland of vine.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_tarweligh_potoro",
+        "name": "Potoro of the Bog-Paths",
+        "given": "Potoro",
+        "office": "Warden of the Bog-Paths",
+        "gender": "male",
+        "people": "chorwyn",
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "ranger"
+        ],
+        "role": "Keeps the bog-paths at the forest's edge, and the knowledge of which way to pipe a pursuer so that he finds the bog.",
+        "portrait": "A young goat-legged Chorwyn with small horns and a reed pipe.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "TUM",
+    "key": "tummmelk",
+    "name": "Tumm-Melk",
+    "stance": "zin_council_free",
+    "court": "standard",
+    "ruler": {
+      "id": "TUM_zin_ruler",
+      "name": "Dubelund of the Rumbuldrem, Deep-Elder",
+      "given": "Dubelund",
+      "house": "the Rumbuldrem warren",
+      "title": {
+        "native": "Dhelhurden",
+        "english": "Deep-Elder of Tumm-Melk"
+      },
+      "gender": "none",
+      "people": "rundhrem",
+      "stance": "zin_council_free",
+      "traits": [
+        "zin_trait_mine_king",
+        "zin_trait_caravan_broker"
+      ],
+      "bio": "Dubelund is Deep-Elder of Tumm-Melk because its tunnel runs deepest under the Black Hills, and the gallery-elders meet in the deepest hall at the end of it. It measures every bargain with the guild factors of Kradlon by a plain wick in a clay bowl, as the moles measured the first one in the Unpaid Year, and a factor who lingers after the wick is out pays for the next. It sells tin to the workshops of Kradlon, passage to the dwarves of the Herlitz and the Dusty Mountains and a wick's length of silence to anyone who asks, and it closes every tunnel that lets in the sun.",
+      "portrait": {
+        "appearance": "A deep-mole with black velvet fur, tiny eyes almost hidden in it, a pale pink star-shaped snout crossed with scars and huge pale digging claws.",
+        "dress": "A small wick-lamp strapped to the brow with an iron band, and a dark mantle.",
+        "colours": "Gallery brown (#4a3a2e), clay grey (#8a7a6a), tin gold (#c9a85a)."
+      },
+      "canon": "P",
+      "note": "The picture is of no clear sex, so the court gives no sex and the text says \"it\"."
+    },
+    "heir": {
+      "id": "zin_tummmelk_udremund",
+      "name": "Udremund of the Second Gallery",
+      "given": "Udremund",
+      "office": "Elder of the Second Gallery",
+      "gender": "none",
+      "people": "rundhrem",
+      "role": "Digs the gallery that runs nearest to the depth of Dubelund's, and the elders have begun to meet at its mouth to see whether it will pass.",
+      "succession": "The gallery-elders follow the elder whose tunnel runs deepest.",
+      "portrait": "A deep-mole with velvet grey fur, a white blaze, a pink star snout and a lamp on its brow.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_tummmelk_delbuhru",
+        "name": "Delbuhru the Wick-Keeper",
+        "given": "Delbuhru",
+        "office": "Keeper of the Wicks",
+        "gender": "none",
+        "people": "rundhrem",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Cuts the wicks by which every trade with Tumm-Melk is measured, a little longer for friends and a little shorter for guild factors.",
+        "portrait": "A deep-mole with velvet black fur, a pink star snout and a copper ring in its ear-fold.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_tummmelk_ondhelo",
+        "name": "Ondhelo the Wall-Reader",
+        "given": "Ondhelo",
+        "office": "Wall-Reader of the Galleries",
+        "gender": "none",
+        "people": "rundhrem",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_sage"
+        ],
+        "role": "Reads the gallery walls by touch and smell, and can tell the dwarves where their own roads run better than they can.",
+        "portrait": "A grey deep-mole with a torn star snout and a leather harness hung with ore tags.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_tummmelk_nemund",
+        "name": "Nemund of the Under-Roads",
+        "given": "Nemund",
+        "office": "Warren-Warden of the Under-Roads",
+        "gender": "none",
+        "people": "rundhrem",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Keeps the under-roads that run beneath the dwarves' roads and the guilds' cellars, and the count of who has paid to use them.",
+        "portrait": "A broad deep-mole with pale claws and a lantern hooded down to a glimmer.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_tummmelk_ruhenemb",
+        "name": "Ruhenemb the Sapper",
+        "given": "Ruhenemb",
+        "office": "Master of the Sappers",
+        "gender": "none",
+        "people": "rundhrem",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "trait_engineer",
+          "hill_fighter"
+        ],
+        "role": "Leads the sappers, who can bring a hillside down under an enemy and dig a fresh gallery round the hole before the dust has settled.",
+        "portrait": "A heavy deep-mole with iron-shod claws and a pick.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_tummmelk_ludhen",
+        "name": "Ludhen of the Dark Galleries",
+        "given": "Ludhen",
+        "office": "Keeper of the Dark Galleries",
+        "gender": "none",
+        "people": "rundhrem",
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine",
+          "ambusher"
+        ],
+        "role": "Holds the galleries in the dark, where the moles fight by touch and smell and nobody with eyes has ever won.",
+        "portrait": "A velvet-furred deep-mole with a short spear and no lamp at all.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "STE",
+    "key": "sterrchalwe",
+    "name": "Sterr-Chalwe",
+    "stance": "zin_council_free",
+    "court": "standard",
+    "ruler": {
+      "id": "STE_zin_ruler",
+      "name": "Elesiwen of the Star-Hall",
+      "given": "Elesiwen",
+      "house": "of the Star-Hall, the hall that taught it",
+      "title": {
+        "native": "Orsemelhul",
+        "english": "Eldest of the Hall of Sterr-Chalwe"
+      },
+      "gender": "none",
+      "people": "iselwen",
+      "stance": "zin_council_free",
+      "traits": [
+        "zin_trait_elder_memory",
+        "zin_trait_caravan_broker"
+      ],
+      "bio": "Elesiwen presides over the readers of the Ergo highlands because it has given more true counsel than any of them, and the readers say it was Elesiwen who opened its hood over the first of the wardens' questions in the Long Dark of 4A 1702. Every year the wardens of Girdon climb to the highland at dusk and ask it the date of the spring flood, and the answer is one sentence and has never been wrong. It sells star-readings to the wardens, the guilds of Saopon and the consuls of Corogon, keeps silence on what it was not asked, and looks at every visitor as though it is still waiting for the right question.",
+      "portrait": {
+        "appearance": "A tall hood of living dark with one yellow far light deep inside and a low, drawn edge; it turns its hood past the viewer.",
+        "dress": "A thin bronze ring about the rim of the hood and a dark umber fall of living dark.",
+        "colours": "Night blue (#3a3550), star gold (#c9b27a), page cream (#e9e3d0)."
+      },
+      "canon": "P",
+      "note": "The picture is of no clear sex, so the court gives no sex and the text says \"it\"."
+    },
+    "heir": {
+      "id": "zin_sterrchalwe_olnosen",
+      "name": "Olnosen of the Ford-Readings",
+      "given": "Olnosen",
+      "office": "Reader of the Fords",
+      "gender": "none",
+      "people": "iselwen",
+      "role": "Reads the stars for every ford of the Kulolo and the Grey River that the wardens ask about, and has given true counsel more often than any reader but Elesiwen.",
+      "succession": "The circle of readers is presided over by the one who has given the most true counsel.",
+      "portrait": "A tall hood of living dark, banded grey at its fall, with a huge amber far light and a low drawn edge.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_sterrchalwe_lenoohul",
+        "name": "Lenoohul, Keeper of Nights",
+        "given": "Lenoohul",
+        "office": "Keeper of Nights",
+        "gender": "none",
+        "people": "iselwen",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_star_reader"
+        ],
+        "role": "Keeps the night's readings of the ring of seven stars, and still keeps the reading of the Long Dark of 4A 1702 in its own hand.",
+        "portrait": "A tall hood of living dark, layered tawny at its fall, with an amber far light and a high, sharp-drawn edge.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_sterrchalwe_ilueli",
+        "name": "Ilueli the Scroll-Warden",
+        "given": "Ilueli",
+        "office": "Scroll-Warden of the Star-Hall",
+        "gender": "none",
+        "people": "iselwen",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_sage"
+        ],
+        "role": "Keeps the scrolls of every question the wardens have asked since the Grey Ford broke, and the much shorter scroll of those they did not ask before it.",
+        "portrait": "A tall hood of living dark with a white far light and its edge torn at one side.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_sterrchalwe_ilsefos",
+        "name": "Ilsefos of the Dusk Door",
+        "given": "Ilsefos",
+        "office": "Seller of Readings",
+        "gender": "none",
+        "people": "iselwen",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Names the price of a star-reading to the guilds of Saopon and the consuls of Corogon, and has never been bargained down by either, since it answers a haggle with silence.",
+        "portrait": "A brown hood of living dark, its edge drawn high, with a bark ledger hung at its fall.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_sterrchalwe_fulenoor",
+        "name": "Fulenoor of the Night Watchers",
+        "given": "Fulenoor",
+        "office": "Captain of the Night Watchers",
+        "gender": "none",
+        "people": "iselwen",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "ranger",
+          "defensive_doctrine"
+        ],
+        "role": "Keeps the watchers in the high trees of the Ergo highlands, who see the wardens coming up at dusk long before the wardens see the libraries.",
+        "portrait": "A tall hood of living dark, brown at its fall, with a long spear standing beside it.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_sterrchalwe_noswesi",
+        "name": "Noswesi the Night Scout",
+        "given": "Noswesi",
+        "office": "Leader of the Night Scouts",
+        "gender": "none",
+        "people": "iselwen",
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "trickster"
+        ],
+        "role": "Leads the night scouts along the shore of the Ergo Sea, and brings back answers to questions that nobody has yet thought to ask.",
+        "portrait": "A narrow hood of living dark, mottled grey at its fall, with a short bow leaning against it.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "MUD",
+    "key": "murthdoun",
+    "name": "Murth-Doun",
+    "stance": "zin_wild_seclusion",
+    "court": "standard",
+    "ruler": {
+      "id": "MUD_zin_ruler",
+      "name": "Urgantzur of the Horn Court",
+      "given": "Urgantzur",
+      "house": "the Dromunkar, who wall the maze",
+      "title": {
+        "native": "Nomgarkandur",
+        "english": "Lord of the Maze, Keeper of the Horn Court"
+      },
+      "gender": "male",
+      "people": "tzurkan",
+      "stance": "zin_wild_seclusion",
+      "traits": [
+        "zin_trait_pass_lord",
+        "zin_trait_secluded_eldest"
+      ],
+      "bio": "Urgantzur keeps the Horn Court at the heart of the oldest maze of the Erg Mountains and leads the herders, the smugglers and the lost through the gorges for the Court's toll. Every Erg king of Werlendor since the first has paid the Court a lamp, a loaf and a name each year, and Urgantzur calls the Erg clans cousins, which he says of no other strangers. He has never been lost in the oldest maze, and he holds the Opening of the Gates at its mouth on a night that he never tells anyone in advance.",
+      "portrait": {
+        "appearance": "A bull-headed Tzurkan with rust-red coarse fur, short thick horns capped with bronze, old scars across a broad wet muzzle and a heavy ring through the nostrils; he holds his chin high, and a stone doorway behind him looks narrow beside his shoulders.",
+        "dress": "A collar of hammered bronze over a dark coat.",
+        "colours": "Gorge brown (#7a3a1e), maze stone (#2e2a28), bronze (#c9a06a)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_murthdoun_kormurk",
+      "name": "Kormurk of the Ring",
+      "given": "Kormurk",
+      "house": "the Dromunkar",
+      "office": "Bearer of the Ring",
+      "gender": "male",
+      "people": "tzurkan",
+      "role": "Keeps the black iron ring on its stone hook at the gate of the oldest maze, and leads travellers out by the cord tied to its twin without once looking back.",
+      "succession": "The one who walks the maze and is never lost holds the Horn Court; a keeper who gets lost is not followed.",
+      "portrait": "A black-furred bull-headed Tzurkan with bronze-capped horns, a nose-ring and a torn ear with a bronze tag.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_murthdoun_nogarurk",
+        "name": "Nogarurk the Drummer",
+        "given": "Nogarurk",
+        "office": "Keeper of the Iron Drums",
+        "gender": "male",
+        "people": "tzurkan",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_high_priest"
+        ],
+        "role": "Beats the iron drums of the Centre at the Opening of the Gates and keeps the faith that no maze is torn down, whatever lies at its heart.",
+        "portrait": "A grey-muzzled bull-headed Tzurkan with heavy-lidded eyes and iron drumsticks.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_murthdoun_durdan",
+        "name": "Durdan the Toll-Keeper",
+        "given": "Durdan",
+        "office": "Keeper of the Toll",
+        "gender": "male",
+        "people": "tzurkan",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Takes the lamp, the loaf and the coin at each maze-mouth and carries them to the centre, and has a very good memory for who paid with a lamp that would not light.",
+        "portrait": "A rust-furred bull-headed Tzurkan with short thick horns and a bronze nose-ring.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_murthdoun_tankugom",
+        "name": "Tankugom, Master of Guides",
+        "given": "Tankugom",
+        "office": "Master of Guides",
+        "gender": "male",
+        "people": "tzurkan",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_master_of_scouts"
+        ],
+        "role": "Sends the horned guides out with the cord and the ring, and chooses for the smugglers the guides who walk fastest and talk least.",
+        "portrait": "A brown-and-white bull-headed Tzurkan with long curved horns and a coil of cord.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_murthdoun_gungom",
+        "name": "Gungom of the Gorge Gates",
+        "given": "Gungom",
+        "office": "Warden of the Gorge Gates",
+        "gender": "male",
+        "people": "tzurkan",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 2,
+          "defense": 4,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "unyielding_defender",
+          "hill_fighter"
+        ],
+        "role": "Holds the gates of the Erg gorges with the horned guards, where a single bull in a gateway is as good as a wall and twice as bad-tempered.",
+        "portrait": "A massive bull-headed Tzurkan in iron-studded hide with a heavy maul.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_murthdoun_tzumurk",
+        "name": "Tzumurk the Finder",
+        "given": "Tzumurk",
+        "office": "Leader of the Finders",
+        "gender": "male",
+        "people": "tzurkan",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "ambusher"
+        ],
+        "role": "Goes into the gorges after anyone who let go of the cord, and brings them back to the Court, which is not the same as bringing them out.",
+        "portrait": "A young bull-headed Tzurkan with an iron drum on his back and a rope.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "RNB",
+    "key": "ronbo",
+    "name": "Ronbo",
+    "stance": "zin_wild_freeholds",
+    "court": "standard",
+    "ruler": {
+      "id": "RNB_zin_ruler",
+      "name": "Hrudrim Terkerm, Lord of the Lower Door",
+      "given": "Hrudrim",
+      "house": "the Terkerm, wardens of the field",
+      "title": {
+        "native": "Bekbaur",
+        "english": "Lord of the Lower Door of Ronbo"
+      },
+      "gender": "male",
+      "people": "dwarves",
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_hold_lord",
+        "zin_trait_pass_lord"
+      ],
+      "bio": "Hrudrim of the Terkerm holds the one hold of the western delvers that lives under the sky, cut into the first hills of the Herlitz where the road comes down into the Ronbo basin, so that the high passes above can stay closed. He breeds the West's horses on the open grass and sells every foal, and like every dwarf of the hold he has never ridden one, since a dwarf on a horse is a dwarf who has lost a wager. He sells horses to the light riders of Gunwyn and arms to anyone who knocks, buys his leaf and cheese from the small folk of Dolw-Grewn at the Outer Gate, and has never been paid enough to love the Ronbo Watch.",
+      "portrait": {
+        "appearance": "An old dwarf with a heavy brow, a broad nose, a long grey beard, one eye scarred shut and a white scar across the bridge of the nose, his chin raised; a man's hand resting on his shoulder shows how short he stands.",
+        "dress": "A round iron helm and dark wool under a leather coat.",
+        "colours": "Forge black (#3d3a36), horse-brass gold (#c9a24a), hearth red (#a33a2a)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_ronbo_brukim",
+      "name": "Brukim Terkerm",
+      "given": "Brukim",
+      "house": "the Terkerm",
+      "office": "Son of the Lower Door",
+      "gender": "male",
+      "people": "dwarves",
+      "role": "Hrudrim's brother's son, who keeps the foaling-barns and shoes every colt before it is sold, with nails cut from the same bar as the first.",
+      "succession": "The lord of the deepest hall rules, advised by the masters of the forges; the hold does not tell men how its next lord is chosen.",
+      "portrait": "A red-bearded dwarf in a farrier's apron with a hoof-knife and a horseshoe.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_ronbo_vennok",
+        "name": "Vennok, Master of the Foals",
+        "given": "Vennok",
+        "office": "Master of the Foals",
+        "gender": "male",
+        "people": "dwarves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Sells the foals of the hold to the light riders of Gunwyn and to the Ronbo Watch, and once bought two horses back from the Watch at half the price, which he regards as his finest work.",
+        "portrait": "A stout dwarf with a halter over his shoulder and straw in his beard.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ronbo_tundar",
+        "name": "Tundar of the Nail-Forge",
+        "given": "Tundar",
+        "office": "Master of the Nail-Forge",
+        "gender": "male",
+        "people": "dwarves",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_fire_speaker"
+        ],
+        "role": "Strikes the first nail of every new forge before its first shoe and its first shoe before its first blade, and keeps the bar from which the nails of every Ronbo colt are cut.",
+        "portrait": "A grey-bearded dwarf with a farrier's hammer and a bar of dark iron.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ronbo_gelmas",
+        "name": "Gelmas of the Outer Gate",
+        "given": "Gelmas",
+        "office": "Warden of the Outer Gate",
+        "gender": "male",
+        "people": "dwarves",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_warden_of_beacons"
+        ],
+        "role": "Keeps the Outer Gate where the small folk of Dolw-Grewn bring their leaf and cheese, and watches the passes above it, which the hold was cut to keep closed.",
+        "portrait": "A broad dwarf in grey mail with a lantern and a horn.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_ronbo_skorrek",
+        "name": "Skorrek of the Lower Door",
+        "given": "Skorrek",
+        "office": "Captain of the Lower Door",
+        "gender": "male",
+        "people": "dwarves",
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 2,
+          "defense": 4,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "trait_mountaineer",
+          "defensive_doctrine"
+        ],
+        "role": "Holds the door where the passes come down into the basin, and has kept it so well that most of the West has forgotten the passes are there.",
+        "portrait": "A grizzled dwarf in heavy mail with an axe and a round shield.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ronbo_lenkar",
+        "name": "Lenkar of the Mule-Roads",
+        "given": "Lenkar",
+        "office": "Master of the Mules",
+        "gender": "male",
+        "people": "dwarves",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "organizer"
+        ],
+        "role": "Keeps the mules that carried the Famine Bread over the passes in the old hunger, and can have a hundred mules on the road before the Ronbo Watch has saddled one horse.",
+        "portrait": "A wiry dwarf with a mule-whip and a pack-saddle over his shoulder.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "WRL",
+    "key": "worlond",
+    "name": "Worlond",
+    "stance": "zin_wild_clans",
+    "court": "standard",
+    "ruler": {
+      "id": "WRL_zin_ruler",
+      "name": "Lord Yorvan Hozening",
+      "given": "Yorvan",
+      "house": "the Hozening lords of the forest stages",
+      "title": {
+        "native": "Yarl",
+        "english": "Lord of the Forest Stages"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6769,
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_caravan_broker",
+        "zin_trait_truce_maker"
+      ],
+      "bio": "Yorvan walked the whole Neck Road from the Gap to the West Lands at sixteen, as the lordship demands, and inherited the forest stages in 4A 1733. He keeps the waystations stocked for both crowns, sells pine to Varnondor's sea watch and hopes, aloud and often, that nobody will ever fight over the road. His foresters say he can name the owner of every wagon that has passed Tarvak in ten years.",
+      "portrait": {
+        "appearance": "A tall, rangy man with a weathered face.",
+        "dress": "A green-dyed hunting coat and a waystation-keeper's brass token on a chain.",
+        "colours": "Snow grey (#bcc6cf), hide brown (#6b5a48), deep-ice blue (#3f5870)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_worlond_alddok",
+      "name": "Alddok Hozening, Walker of the Road",
+      "given": "Alddok",
+      "office": "Walker of the Road",
+      "gender": "male",
+      "people": "men",
+      "born": 6795,
+      "role": "The lord's son walked the Neck Road last summer and came back with blistered heels and a list of every stage that needs a new roof.",
+      "succession": "The lordship passes to the eldest son or son who has walked the whole road.",
+      "portrait": "A young man in a walker's cloak with a staff and a satchel.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_worlond_brannim",
+        "name": "Brannim Tarvson, Keeper of the Waystations",
+        "given": "Brannim",
+        "office": "Keeper of the Waystations",
+        "gender": "male",
+        "people": "men",
+        "born": 6765,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Keeps the fodder, dry wood and roofs of the forest stages and carries a carpenter's rule everywhere, including to dinner.",
+        "portrait": "A grey, careful man with a carpenter's rule in his belt.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_worlond_branak",
+        "name": "Branak Vordak, Reeve of the Timber Contracts",
+        "given": "Branak",
+        "office": "Reeve of the Timber Contracts",
+        "gender": "male",
+        "people": "men",
+        "born": 6778,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Holds the hull-timber contract with Varnondor's king and measures every mast before it goes south by the Grey River.",
+        "portrait": "A sharp-faced man with a measuring cord and a ledger.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_worlond_kolvi",
+        "name": "Old Kolvi",
+        "given": "Kolvi",
+        "office": "Elder of the Charcoal-Burners",
+        "gender": "male",
+        "people": "men",
+        "born": 6747,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Speaks for the charcoal-burners of the deep forest, who are seldom seen on the road and never forget a slight.",
+        "portrait": "A small soot-black old man with bright eyes.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_worlond_zorim",
+        "name": "Zorim of Hozoson",
+        "given": "Zorim",
+        "office": "Captain of the Forest Wardens",
+        "gender": "male",
+        "people": "men",
+        "born": 6776,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "ranger",
+          "ambusher"
+        ],
+        "role": "Leads the wardens who keep the road clear of outlaws and fallen trees and treats both with the same patience.",
+        "portrait": "A green-cloaked forester with a short bow.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_worlond_stenor",
+        "name": "Stenor Kelak, Captain of the Stage Guards",
+        "given": "Stenor",
+        "office": "Captain of the Stage Guards",
+        "gender": "male",
+        "people": "men",
+        "born": 6770,
+        "type": "field_marshal",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 3
+        },
+        "traits": [
+          "organizer"
+        ],
+        "role": "Commands the few guards of the forest stages and would rather move a wagon train than fight for one.",
+        "portrait": "A stout man in a leather jack with a lantern.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "GLI",
+    "key": "glimkit",
+    "name": "Glimkit",
+    "stance": "zin_wild_clans",
+    "court": "standard",
+    "ruler": {
+      "id": "GLI_zin_ruler",
+      "name": "Plickit the Broad",
+      "given": "Plickit",
+      "title": {
+        "native": null,
+        "english": "Hobgoblin Chief of Drikzig"
+      },
+      "gender": "male",
+      "people": "hobgoblins",
+      "born": 6777,
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_warband_chief",
+        "zin_trait_caravan_broker"
+      ],
+      "bio": "Plickit is the biggest hobgoblin the warrens of Drikzig could agree on, and he rules this valley and no other, whatever the coast clans say about hobgoblin kings. The warrens obey their cleverest goblins, and Plickit obeys the warrens more often than he admits. He comes down to the snowline fair each Long Light with a string of sleds laden with traps and lamps and a bodyguard on bone-hounds, and goes home richer.",
+      "portrait": {
+        "appearance": "A hulking hobgoblin with grey-green skin and a broad, pleased face.",
+        "dress": "A fur-lined leather coat hung with brass lamps and trap-springs, and a chief's copper ring.",
+        "colours": "Steam green (#5a7a5a), warren dark (#3a3a2a), lamp gold (#e8d070)."
+      },
+      "canon": "H"
+    },
+    "heir": {
+      "note": "No heir: when Plickit dies the warrens choose again, which takes as long as the quarrel lasts.",
+      "succession": "The warrens choose the biggest hobgoblin they can agree on."
+    },
+    "advisors": [
+      {
+        "id": "zin_glimkit_zitkit",
+        "name": "Zitkit the Trapwright",
+        "given": "Zitkit",
+        "office": "First of the Trapwrights",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6784,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Makes the best snares and spring-traps in the north and sells them at the fair at prices the coast clans complain about and pay.",
+        "portrait": "A small, quick goblin with a belt of tiny tools.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_glimkit_blikik",
+        "name": "Blikik Lamp-Father, Keeper of the Lamp-Warrens",
+        "given": "Blikik",
+        "office": "Keeper of the Lamp-Warrens",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6779,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Runs the warrens where the lamp-fat is rendered and keeps every tunnel of Drikzig lit through the Long Dark.",
+        "portrait": "A plump goblin man with a lamp on his head and soot on his nose.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_glimkit_ripix",
+        "name": "Ripix Grain-Counter, Counter of the Grazing Grain",
+        "given": "Ripix",
+        "office": "Counter of the Grazing Grain",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6787,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Counts every sack of the grain Holdon pays for grazing in the bitterest winters and tells the chief which sacks were short.",
+        "portrait": "A wiry goblin with an abacus of bone beads.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_glimkit_snipik",
+        "name": "Snipik of the Bone-Hounds",
+        "given": "Snipik",
+        "office": "Captain of the Hound-Riders",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6789,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 1,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "cavalry_leader",
+          "trickster"
+        ],
+        "role": "Leads the goblins who ride shaggy bone-hounds in summer and has a scar from every hound he has broken to the saddle.",
+        "portrait": "A grinning goblin on a shaggy bone-hound, a short spear in his hand.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_glimkit_nubit",
+        "name": "Nubit the Low",
+        "given": "Nubit",
+        "office": "Keeper of the Snares",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6775,
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 3,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "ambusher",
+          "defensive_doctrine"
+        ],
+        "role": "Plans the trap-lines of the warm valleys and claims the trap-lines of 4A 1503 as his grandmother's work, which nobody in Drikzig can disprove.",
+        "portrait": "A squat goblin with a coil of wire and a crafty look.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "ULV",
+    "key": "ulvark",
+    "name": "Ulvark",
+    "stance": "zin_wild_tribes",
+    "stanceNote": "No countries.csv row (new realm); a clan that follows the one who has run the most moons reads as Tribal Chieftaincy.",
+    "court": "standard",
+    "ruler": {
+      "id": "ULV_zin_ruler",
+      "name": "Torgulv the Moon-Runner",
+      "given": "Torgulv",
+      "title": {
+        "native": "Lunyarl",
+        "english": "First of the Moon-Runners of Ulvark"
+      },
+      "gender": "male",
+      "people": "ulvkarn",
+      "stance": "zin_wild_tribes",
+      "traits": [
+        "zin_trait_warband_chief",
+        "zin_trait_guest_right"
+      ],
+      "bio": "Torgulv has run more moons than any wolf of the east Worlond Forest, and so the clans of Ulvark follow him on the long nights and at the full. He was a drover on the stage road until he was bitten, and he took his moon-name in the clearing of Tarvak beside the two firs, where the clan's first chiefs took theirs. He keeps the east side of the Stage Law by his own reading of it: the bitten are never turned away, the stage-houses of the east stand barred on the nights of the moon with food set outside, and Worlond's stage-masters pay him a lamb at every full moon.",
+      "portrait": {
+        "appearance": "A wolf-cursed man caught in the change: wolf ears and a short furred muzzle with long fangs growing out of a man's face, coarse grey fur in patches on cheek and neck, one yellow wolf's eye and one tired human eye under heavy lids; his head is turned a quarter to the right.",
+        "dress": "Torn wool clothes and an old iron collar with a ring at the throat.",
+        "colours": "Night grey (#3a3a4a), moon pale (#c8c8d0), old blood (#6a1e1e)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_ulvark_zorulv",
+      "name": "Zorulv, Runner of Many Moons",
+      "given": "Zorulv",
+      "office": "Runner of Many Moons",
+      "gender": "male",
+      "people": "ulvkarn",
+      "role": "Has run the most moons after Torgulv, and leads the run whenever the first of the runners is wounded.",
+      "succession": "The clan follows the one who has run the most moons; the heir is the runner with the next most.",
+      "portrait": "A wolf-cursed man with white fur at the temples, a heavy brow, amber eyes and torn clothes.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_ulvark_sterrak",
+        "name": "Sterrak, Speaker to the Stage-Masters",
+        "given": "Sterrak",
+        "office": "Speaker to the Stage-Masters",
+        "gender": "male",
+        "people": "ulvkarn",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Meets Worlond's stage-masters by daylight to settle the lamb and the barred doors, and has never let them see him on the night of the moon.",
+        "portrait": "A wolf-cursed man with a half-grown muzzle, one yellow eye and one human eye, and an old iron collar.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ulvark_lunak",
+        "name": "Lunak, Keeper of the Two Firs",
+        "given": "Lunak",
+        "office": "Keeper of the Two Firs",
+        "gender": "male",
+        "people": "ulvkarn",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Keeps the clearing of Tarvak where the clan's first chiefs took their names, and brings every new-bitten there at the first full moon.",
+        "portrait": "A wolf-cursed man with dark fur patches, a long split lip and scars across the muzzle.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ulvark_snevdok",
+        "name": "Snevdok, Tracker of the Forest Roads",
+        "given": "Snevdok",
+        "office": "Tracker of the Forest Roads",
+        "gender": "male",
+        "people": "ulvkarn",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_master_of_scouts"
+        ],
+        "role": "Tracks every traveller on the stage road through the east forest, and knows by the smell of his pack whether he counts lambs for the south.",
+        "portrait": "A wolf-cursed man with white fur at the temples and amber eyes, chains hanging from torn sleeves.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_ulvark_bloddok",
+        "name": "Bloddok, Leader of the Full-Moon Run",
+        "given": "Bloddok",
+        "office": "Leader of the Full-Moon Run",
+        "gender": "male",
+        "people": "ulvkarn",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "ambusher",
+          "trait_reckless"
+        ],
+        "role": "Leads the run at the full moon, when nothing in the clans' forests is safe and the stage-houses of the east stay barred.",
+        "portrait": "A wolf-cursed man with a half-grown muzzle, one yellow eye and one human eye.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ulvark_derval",
+        "name": "Derval, Captain of the Long Nights",
+        "given": "Derval",
+        "office": "Captain of the Long Nights",
+        "gender": "male",
+        "people": "ulvkarn",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "ranger",
+          "hill_fighter"
+        ],
+        "role": "Keeps the clans together on the long nights between the moons, when they are men in the forest and must fight as men.",
+        "portrait": "A wolf-cursed man with dark fur patches, a split lip and a grim, set mouth.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  }
+]

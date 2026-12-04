@@ -1,0 +1,1275 @@
+{
+ "on": false,
+ "about": "The top bar b1 'swept wing corner': variation 1 of the field on the base game's layout (docs/plans/interface_r3/topbar_base.md; the owner's direction of 21 November 2026: the flag at the left, the values on the upper tier and the main buttons on the lower tier as in the base game, no centre piece, a fancy shaped right corner), the lead's provisional pick of 22 November 2026; the owner keeps the final choice. Drawn by modules/ui_topbar_x10.mjs from its own two generated sheets in place of x10: every reader of X10 reads this file while the switch is on (`on`, or ZIN_TOPBAR_B1=1 for a render stage). The body is 92 px in two tiers of 46. The upper tier runs across the whole width and carries the seven watched values and then the five lesser values in one run from the housing, each a carved label with a dark sign well and a pale vellum field. The lower tier carries the fourteen window buttons in one row of square woad seats and ends in a carved scroll after the last. The right corner is the swept wing, 300 x 226, its lower edge sweeping down to a carved curl at the screen edge: the date and the age in its woad well, the speed on its shelf, the Gathering Dark's lantern in its niche beside them, the five small buttons down the screen edge, and the three meters stepping down along the wing. Spec: docs/plans/interface_r3/topbar_b1.md.",
+ "sheets": {
+  "beam": "ui/topbar/b1_sheet_tiers.png",
+  "ends": "ui/topbar/b1_sheet_pieces.png",
+  "corner": "ui/topbar/b1_sheet_wing.png",
+  "label": "ui/topbar/b1_sheet_pieces.png",
+  "signs": "ui/topbar/x10_sheet_e.png"
+ },
+ "sheetSha256": {
+  "beam": "1eb5d3efe38d725f4799aa2954ec19bcc66248b77d18a40d851ccb8e4115a5ca",
+  "ends": "ee82f5fee0fc78a7094683ddd5dbdce40962fcbabb0be59d328c2756a1d52b8c",
+  "label": "ee82f5fee0fc78a7094683ddd5dbdce40962fcbabb0be59d328c2756a1d52b8c",
+  "corner": "69870c66c7b1408d41a04bb3c7b9d1a88558e7674470de785381e90c61f61633",
+  "signs": "2a65b9efc914510645c4daf10e8c1c1b9c1d188723bfbdcf7f655ff64388a45a"
+ },
+ "pieces": {
+  "beam": [
+   66,
+   40,
+   1471,
+   201
+  ],
+  "tier": [
+   66,
+   253,
+   1471,
+   412
+  ],
+  "tierEnd": [
+   58,
+   469,
+   218,
+   652
+  ],
+  "housing": [
+   50,
+   468,
+   338,
+   651
+  ],
+  "seats": [
+   [
+    294,
+    469,
+    453,
+    648
+   ],
+   [
+    479,
+    469,
+    638,
+    648
+   ]
+  ],
+  "smallSeats": [
+   [
+    50,
+    697,
+    208,
+    852
+   ],
+   [
+    252,
+    697,
+    406,
+    852
+   ]
+  ],
+  "label": [
+   930,
+   480,
+   1486,
+   622
+  ],
+  "labelBorder": [
+   142,
+   24,
+   20,
+   24
+  ],
+  "corner": [
+   145,
+   0,
+   1501,
+   1022
+  ],
+  "labelPlain": [
+   1056,
+   480,
+   1486,
+   622
+  ],
+  "labelPlainBorder": [
+   14,
+   24,
+   20,
+   24
+  ],
+  "labelPlainUpTo": 20,
+  "cornerSheet": "corner",
+  "finialSheet": "signs",
+  "smallSeatSheet": "ends",
+  "finialSigns": {
+   "finial_menu": [
+    51,
+    560,
+    299,
+    861
+   ],
+   "finial_help": [
+    349,
+    554,
+    628,
+    864
+   ],
+   "finial_dismissed": [
+    657,
+    525,
+    868,
+    867
+   ],
+   "finial_music": [
+    935,
+    522,
+    1126,
+    884
+   ],
+   "finial_deeds": [
+    1169,
+    553,
+    1514,
+    860
+   ]
+  }
+ },
+ "tiers": {
+  "about": "the two tiers of the body (46 + 46, the bar height 92); the lower tier ends padRight after the last seat, its carved end laid endOverlap px over it",
+  "upper": 46,
+  "lower": 46,
+  "padRight": 6,
+  "endOverlap": 4
+ },
+ "housing": {
+  "height": 92,
+  "width": 145,
+  "opening": [
+   37,
+   23,
+   73,
+   46
+  ]
+ },
+ "corner": {
+  "height": 226,
+  "width": 300,
+  "features": [
+   {
+    "kind": "woad",
+    "what": "the date well",
+    "at": [
+     52,
+     21,
+     221,
+     20
+    ]
+   },
+   {
+    "kind": "walnut",
+    "what": "the speed shelf",
+    "at": [
+     48,
+     50,
+     143,
+     32
+    ]
+   },
+   {
+    "kind": "woad",
+    "what": "the lantern niche",
+    "at": [
+     200,
+     51,
+     35,
+     44
+    ]
+   },
+   {
+    "kind": "walnut",
+    "what": "the wing (the meters stepping down along it)",
+    "at": [
+     86,
+     100,
+     180,
+     96
+    ]
+   }
+  ]
+ },
+ "data": {
+  "flag": {
+   "opening": {
+    "x": 37,
+    "y": 23,
+    "w": 73,
+    "h": 46
+   }
+  },
+  "layout": {
+   "values": {
+    "x": 146,
+    "boxTop": 9,
+    "textY": 9,
+    "textHeight": 28,
+    "gap": 16,
+    "groups": [
+     [
+      {
+       "key": "pol_power",
+       "icon": "pol_power_icon",
+       "size": [
+        28,
+        28
+       ],
+       "widest": "9999",
+       "figure": 40,
+       "sprite": "GFX_zin_tb_val_pol_power",
+       "iconInk": [
+        1,
+        27
+       ],
+       "figureInk": [
+        1,
+        43
+       ]
+      },
+      {
+       "key": "stability",
+       "icon": "stability_icon",
+       "size": [
+        28,
+        28
+       ],
+       "widest": "100%",
+       "figure": 39,
+       "sprite": "GFX_zin_tb_val_stability",
+       "iconInk": [
+        1,
+        27
+       ],
+       "figureInk": [
+        2,
+        46
+       ]
+      },
+      {
+       "key": "war_support",
+       "icon": "war_support_icon",
+       "size": [
+        28,
+        28
+       ],
+       "widest": "100%",
+       "figure": 39,
+       "sprite": "GFX_zin_tb_val_war_support",
+       "iconInk": [
+        1,
+        27
+       ],
+       "figureInk": [
+        2,
+        46
+       ]
+      },
+      {
+       "key": "manpower",
+       "icon": "manpower_icon",
+       "size": [
+        28,
+        28
+       ],
+       "widest": "999.99K",
+       "figure": 67,
+       "sprite": "GFX_zin_tb_val_manpower",
+       "iconInk": [
+        4,
+        24
+       ],
+       "figureInk": [
+        1,
+        74
+       ]
+      },
+      {
+       "key": "industrial_capacity",
+       "icon": "industrial_capacity_icon",
+       "size": [
+        28,
+        28
+       ],
+       "widest": "9999",
+       "bar": "industrial_ratio_bar",
+       "figure": 40,
+       "sprite": "GFX_zin_tb_val_factories",
+       "iconInk": [
+        1,
+        27
+       ],
+       "figureInk": [
+        1,
+        43
+       ]
+      },
+      {
+       "key": "fuel_value",
+       "icon": "fuel_icon",
+       "size": [
+        28,
+        28
+       ],
+       "widest": "11.9 m",
+       "bar": "fuel_ratio_bar",
+       "figure": 50,
+       "sprite": "GFX_zin_tb_val_fuel",
+       "iconInk": [
+        2,
+        25
+       ],
+       "figureInk": [
+        2,
+        56
+       ]
+      },
+      {
+       "key": "supply_value",
+       "icon": "supply_icon",
+       "size": [
+        28,
+        28
+       ],
+       "widest": "100%",
+       "bar": "supply_ratio_bar",
+       "figure": 39,
+       "sprite": "GFX_zin_tb_val_supply",
+       "iconInk": [
+        0,
+        28
+       ],
+       "figureInk": [
+        2,
+        46
+       ]
+      }
+     ]
+    ]
+   },
+   "buttons": {
+    "x": 154,
+    "y": 50,
+    "cell": [
+     36,
+     38
+    ],
+    "pitch": 42,
+    "groupGap": 0,
+    "emblem": 26
+   },
+   "end": {
+    "width": 300,
+    "plate": {
+     "x": 56,
+     "y": 21,
+     "scale": 0.7
+    },
+    "date": {
+     "x": 56,
+     "y": 21,
+     "w": 140,
+     "h": 20
+    },
+    "buttons": {
+     "about": "b1: the five small buttons in square woad seats in one column down the screen edge beside the lantern's niche (x from the right edge), 2 px apart.",
+     "cell": 18,
+     "size": [
+      18,
+      18
+     ],
+     "columns": [
+      {
+       "x": -58,
+       "rows": [
+        44
+       ],
+       "names": [
+        "playlist_button"
+       ]
+      },
+      {
+       "x": -58,
+       "rows": [
+        64
+       ],
+       "names": [
+        "achievements_button"
+       ]
+      },
+      {
+       "x": -58,
+       "rows": [
+        84
+       ],
+       "names": [
+        "dismissed_alerts_button"
+       ]
+      },
+      {
+       "x": -58,
+       "rows": [
+        104
+       ],
+       "names": [
+        "help_button"
+       ]
+      },
+      {
+       "x": -58,
+       "rows": [
+        124
+       ],
+       "names": [
+        "menu_button"
+       ]
+      }
+     ],
+     "native": {
+      "playlist_button": 18,
+      "achievements_button": 18,
+      "dismissed_alerts_button": 18,
+      "help_button": 18,
+      "menu_button": 18
+     }
+    },
+    "musicX": -420
+   },
+   "speed": {
+    "plateCentre": 119,
+    "baseline": 79,
+    "pitch": 18
+   },
+   "alerts": {
+    "endFromRight": 310,
+    "x": 160,
+    "y": 95
+   }
+  },
+  "gd": {
+   "size": [
+    35,
+    44
+   ],
+   "y": 51,
+   "gap": -235,
+   "lanterns": {
+    "size": [
+     31,
+     40
+    ],
+    "at": [
+     2,
+     2
+    ]
+   },
+   "figure": {
+    "at": [
+     -1,
+     47
+    ],
+    "w": 37,
+    "h": 18,
+    "face": "zin_ink_18"
+   },
+   "label": true
+  }
+ },
+ "layout": {
+  "housing": {
+   "sprite": "GFX_zin_tb_x10_housing",
+   "at": [
+    0,
+    0
+   ],
+   "size": [
+    132,
+    92
+   ]
+  },
+  "plaque": {
+   "piece": null,
+   "pad": 0,
+   "y": 0,
+   "height": 0
+  },
+  "lesser": {
+   "about": "b1: the five lesser values on the upper tier straight after the seven (one run), the same carved labels at 22 px, the signs 18 px in their wells, the figures in zin_ink_18.",
+   "anchor": "left",
+   "after": 10,
+   "keys": [
+    "convoys_count",
+    "command_power_value",
+    "experience_value",
+    "navy_experience_value",
+    "air_experience_value"
+   ],
+   "figures": {
+    "convoys_count": 24,
+    "command_power_value": 18,
+    "experience_value": 18,
+    "navy_experience_value": 18,
+    "air_experience_value": 18
+   },
+   "right": 0,
+   "sign": 14,
+   "overlap": 18,
+   "textPad": 6,
+   "padRight": 4,
+   "gap": 5,
+   "label": {
+    "y": 12,
+    "height": 22
+   },
+   "textY": 13,
+   "textHeight": 20,
+   "face": "zin_ink_18"
+  },
+  "cornerHeight": 226,
+  "upper": {
+   "about": "b1: the seven watched values in one run from the housing (one left-anchored group), each a carved label whose left end is a dark sign well with the sign in it and whose field is pale vellum with the figure in dark ink (zin_ink_24: the largest face that holds all twelve values in one run before the corner at 1280).",
+   "anchors": [
+    "left"
+   ],
+   "left": 152,
+   "right": 0,
+   "sign": 18,
+   "signY": 14,
+   "overlap": 23,
+   "textPad": 7,
+   "padRight": 5,
+   "gap": 7,
+   "label": {
+    "y": 9,
+    "height": 28
+   },
+   "textY": 12,
+   "face": "zin_ink_24"
+  },
+  "dateWell": null,
+  "strip": {
+   "about": "b1: the age (the Chronicle's button) on a pale plate at the right end of the date well with the realm sign over its left end; the three meters on pale labels stepping down along the wing, one per row, each holding the longest value the game writes ('The Regency', 71 px) with a fifth to spare; the panel key at the wing's foot; dark ink zin_ink_18.",
+   "field": [
+    86,
+    100,
+    180,
+    68
+   ],
+   "face": "zin_ink_18",
+   "textHeight": 19,
+   "sign": 18,
+   "button": 24,
+   "rows": [
+    0,
+    24,
+    48
+   ],
+   "label": {
+    "from": 12,
+    "height": 20
+   },
+   "m1": {
+    "row": 0,
+    "x": 0,
+    "w": 112
+   },
+   "m2": {
+    "row": 1,
+    "x": 28,
+    "w": 112
+   },
+   "m3": {
+    "row": 2,
+    "x": 64,
+    "w": 112
+   },
+   "textPad": 5,
+   "age": {
+    "sign": [
+     194,
+     22
+    ],
+    "at": [
+     204,
+     21,
+     66,
+     20
+    ],
+    "text": [
+     210,
+     21,
+     56
+    ]
+   },
+   "panel": [
+    114,
+    72
+   ],
+   "padRight": 3,
+   "new": 12
+  },
+  "signLift": {
+   "about": "The value signs lifted to read as a pair with their bright labels (the lead, 20 November 2026): every channel of each sign's built texture raised by a gamma and a gain, alpha kept; a tone change of the generated art, nothing drawn.",
+   "gamma": 0.75,
+   "gain": 1.25
+  }
+ },
+ "signs": [
+  {
+   "key": "decisions",
+   "box": [
+    20,
+    64,
+    296,
+    332
+   ]
+  },
+  {
+   "key": "faction",
+   "box": [
+    316,
+    64,
+    636,
+    348
+   ]
+  },
+  {
+   "key": "intelligence",
+   "box": [
+    656,
+    16,
+    880,
+    328
+   ]
+  },
+  {
+   "key": "technology",
+   "box": [
+    908,
+    60,
+    1244,
+    324
+   ]
+  },
+  {
+   "key": "diplomacy",
+   "box": [
+    1268,
+    44,
+    1488,
+    332
+   ]
+  },
+  {
+   "key": "trade",
+   "box": [
+    8,
+    368,
+    316,
+    652
+   ]
+  },
+  {
+   "key": "construction",
+   "box": [
+    328,
+    384,
+    592,
+    648
+   ]
+  },
+  {
+   "key": "production",
+   "box": [
+    600,
+    364,
+    916,
+    652
+   ]
+  },
+  {
+   "key": "deployment",
+   "box": [
+    912,
+    356,
+    1220,
+    652
+   ]
+  },
+  {
+   "key": "logistics",
+   "box": [
+    1224,
+    364,
+    1520,
+    660
+   ]
+  },
+  {
+   "key": "officer_corp",
+   "box": [
+    24,
+    700,
+    368,
+    1004
+   ]
+  },
+  {
+   "key": "army",
+   "box": [
+    416,
+    680,
+    680,
+    1012
+   ]
+  },
+  {
+   "key": "navy",
+   "box": [
+    720,
+    692,
+    1064,
+    996
+   ]
+  },
+  {
+   "key": "air",
+   "box": [
+    1082,
+    678,
+    1504,
+    1013
+   ]
+  }
+ ],
+ "fonts": [
+  {
+   "name": "zin_ink_30",
+   "fontfiles": [
+    "gfx/fonts/hoi_30header"
+   ],
+   "color": "0xff0c0602",
+   "textcolors": {
+    "0": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "1": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "2": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "3": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "4": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "5": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "6": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "7": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "8": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "9": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "C": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "L": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "W": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "B": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "G": {
+     "vanilla": [
+      34,
+      96,
+      30
+     ]
+    },
+    "R": {
+     "vanilla": [
+      150,
+      26,
+      18
+     ]
+    },
+    "b": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "g": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "Y": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "H": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "T": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "O": {
+     "vanilla": [
+      150,
+      78,
+      0
+     ]
+    },
+    "t": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    }
+   },
+   "note": "x10: figures on pale vellum labels in walnut ink; every colour code of the global block is set dark here (good a dark green, bad a dark red, a warning a dark amber), because the engine colours some top bar figures itself and a code overrides the face's colour (b33 d41); written only while x10 is on (the watched values, 21 px digits)"
+  },
+  {
+   "name": "zin_ink_24",
+   "fontfiles": [
+    "gfx/fonts/garamond_24"
+   ],
+   "color": "0xff0c0602",
+   "textcolors": {
+    "0": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "1": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "2": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "3": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "4": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "5": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "6": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "7": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "8": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "9": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "C": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "L": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "W": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "B": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "G": {
+     "vanilla": [
+      34,
+      96,
+      30
+     ]
+    },
+    "R": {
+     "vanilla": [
+      150,
+      26,
+      18
+     ]
+    },
+    "b": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "g": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "Y": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "H": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "T": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "O": {
+     "vanilla": [
+      150,
+      78,
+      0
+     ]
+    },
+    "t": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    }
+   },
+   "note": "x10: figures on pale vellum labels in walnut ink; every colour code of the global block is set dark here (good a dark green, bad a dark red, a warning a dark amber), because the engine colours some top bar figures itself and a code overrides the face's colour (b33 d41); written only while x10 is on (the lesser values, 18 px digits)"
+  },
+  {
+   "name": "zin_ink_18",
+   "fontfiles": [
+    "gfx/fonts/hoi_18mbs"
+   ],
+   "color": "0xff0c0602",
+   "textcolors": {
+    "0": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "1": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "2": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "3": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "4": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "5": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "6": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "7": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "8": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "9": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "C": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "L": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "W": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "B": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "G": {
+     "vanilla": [
+      34,
+      96,
+      30
+     ]
+    },
+    "R": {
+     "vanilla": [
+      150,
+      26,
+      18
+     ]
+    },
+    "b": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "g": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "Y": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "H": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "T": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    },
+    "O": {
+     "vanilla": [
+      150,
+      78,
+      0
+     ]
+    },
+    "t": {
+     "vanilla": [
+      12,
+      6,
+      2
+     ]
+    }
+   },
+   "note": "x10: figures on pale vellum labels in walnut ink; every colour code of the global block is set dark here (good a dark green, bad a dark red, a warning a dark amber), because the engine colours some top bar figures itself and a code overrides the face's colour (b33 d41); written only while x10 is on (the corner: the age, the meters, the lantern's figure)"
+  }
+ ],
+ "liftSprites": [
+  "GFX_zin_tb_val_convoys",
+  "GFX_zin_tb_val_command_power",
+  "GFX_zin_tb_xp_army",
+  "GFX_zin_tb_xp_navy",
+  "GFX_zin_tb_xp_air"
+ ]
+}

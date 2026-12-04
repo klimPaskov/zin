@@ -1,0 +1,2005 @@
+{
+  "id": "coldor",
+  "tier": "major",
+  "countries": ["Coldor"],
+  "summary": "The great crown of the frozen interior and the western ports: court, iron, harbours, the Kept Fire, Melkgard, the old peoples, the silent castle, the far ice, the holds of the Given and the choice of the Cold Lands in the final war (133 focuses, branches A to K and the deep past).",
+  "spirits": {
+    "ports_against_interior": {"name":"Ports Against the Interior","desc":"The harbour-masters of the west, the clan-chiefs of the interior and the masters of the holds have quarrelled for as long as the crown has been worn. The court spends half its strength keeping the peace between them.","icon":"harbour_lake","modifier":{"stability_factor":-0.03,"political_power_gain":-0.05}},
+    "winter_crown_spirit": {"name":"The Winter Crown","desc":"The white banner of Fandanar hangs in every hall of the interior, and the clans have learned to look up when it is raised.","modifier":{"political_power_gain":0.1}},
+    "high_crown_of_the_north_spirit": {"name":"High Crown of the North","desc":"Crowned twice and owed oaths by a hundred chiefs, the Queen of Coldor speaks and the Cold Lands, for the most part, listen.","modifier":{"political_power_gain":0.15,"stability_factor":0.05}},
+    "ports_ascendant": {"name":"The Ports Ascendant","desc":"Harbour-masters sit at the Queen's right hand, and her treasury counts its wealth in cogs and cargo. The steadings are told to be patient.","modifier":{"consumer_goods_factor":-0.03,"industrial_capacity_dockyard":0.05,"stability_factor":0.02}},
+    "steadings_ascendant": {"name":"The Steadings Ascendant","desc":"The clans of the interior are the crown's first care, and their levies are quick to muster. The coast, in the meantime, is left to look after itself.","modifier":{"conscription_factor":0.05,"winter_attrition_factor":-0.1}},
+    "law_of_the_long_winter_spirit": {"name":"Law of the Long Winter","desc":"The law is short and hard and everyone knows it by heart: feed your neighbour, keep your fire and do not sell what the winter will need.","modifier":{"stability_factor":0.05,"drift_defence_factor":0.1}},
+    "harbour_charter": {"name":"The Harbour-Master's Charter","desc":"Fair dues, open berths and an honest weigh-house. Captains who put in to a Coldor harbour tend to come back.","modifier":{"political_power_gain":0.05,"consumer_goods_factor":-0.01}},
+    "one_banner": {"name":"One Banner of the Ice","desc":"The white banner flies from coast to coast. No chief of the Kept Fire thinks himself a vassal, and none thinks of leaving.","modifier":{"stability_factor":0.05,"subjects_autonomy_gain":-0.1}},
+    "yeti_trackers": {"name":"Trackers in the Snow","desc":"Yeti trackers range ahead of every column and read the drifts as a clerk reads a page. Nobody gets lost, and nobody is ambushed.","modifier":{"winter_attrition_factor":-0.1,"army_speed_factor":0.03}},
+    "far_ice_wardens": {"name":"Wardens of the Far Ice","desc":"A chain of watch-huts across the ice fields keeps travellers alive and strangers noticed.","modifier":{"winter_attrition_factor":-0.05,"stability_factor":0.02}},
+    "winter_wall": {"name":"The Winter Wall","desc":"Walls of ice and stone close the passes, and ditches are flooded to freeze. Any host that wants the Cold Lands will have to climb for them.","modifier":{"army_core_defence_factor":0.1,"dig_in_speed_factor":0.1}},
+    "tally_office": {"name":"The Tally-Master's Office","desc":"Every man in the holds has a stick split in two, and every half is kept. The office knows to the notch what the crown is owed.","icon":"seal_chancellor","modifier":{"political_power_gain":0.03,"production_speed_buildings_factor":0.03}},
+    "free_men_spirit": {"name":"Free Men of the North","desc":"The settled of the holds plough, marry and muster as free men, and they are the most stubborn subjects the crown has.","icon":"chain_broken","modifier":{"stability_factor":0.05,"conscription_factor":0.05,"monthly_population":0.1}},
+    "chain_trade_spirit": {"name":"The Chain Trade","desc":"The crown trades in the labour of the condemned as other crowns trade in timber.","icon":"coin_chest","modifier":{"political_power_gain":0.1,"consumer_goods_factor":-0.03,"stability_factor":-0.02}},
+    "plain_of_the_crown": {"icon":"farm_sowing","name":"The Plain of the Crown","desc":"The Faaennar plain feeds Fandanar now, and its steadings send their sons to the crown's host.","modifier":{"stability_factor":0.03,"monthly_population":0.05,"conscription":0.005}},
+    "ember_keepers": {"name":"The Ember-Keepers","desc":"The fire-keepers count every ember the crown gives, and the clans that took one look to Fandanar first.","modifier":{"political_power_gain":0.1,"stability_factor":0.02}},
+    "northern_kin": {"name":"Kin of the North","desc":"Melkgard and the Winter Crown sit at one fire. The march is kept by both, and neither counts the other's runaways.","modifier":{"stability_factor":0.04,"defensive_war_stability_factor":0.1}},
+    "snow_runners": {"name":"The Snow-Runners","desc":"The Winter Host fights on skis and sledges, at night and in the deep snow where heavier hosts founder.","modifier":{"attrition":-0.05,"army_org_factor":0.03}},
+    "iron_march": {"name":"The Iron March","desc":"Melkgard is the crown's March, its forts manned by both banks' captains. The north's border is iron.","modifier":{"stability_factor":0.02,"army_core_defence_factor":0.05}},
+    "iron_quota": {"name":"The Iron Quota","desc":"Every hold owes its weight of iron each Thaw, and the Tally collects it.","modifier":{"industrial_capacity_factory":0.05,"production_factory_max_efficiency_factor":0.03}},
+    "free_people": {"name":"A Free People of the North","desc":"The freed of the holds settle the wild land and send the crown their sons.","modifier":{"monthly_population":0.1,"stability_factor":0.03}},
+    "south_in_debt": {"name":"The South in Debt","desc":"The crowns of the south owe the north for its iron and its hands, and a debtor does not march on his lender.","modifier":{"political_power_gain":0.1,"trade_opinion_factor":0.2}},
+    "old_pacts": {"icon":"rune_stone","name":"The Old Pacts","desc":"Yeti, giants and trolls each keep a word with the crown.","modifier":{"stability_factor":0.03,"defensive_war_stability_factor":0.1}},
+    "fandan_mouth": {"name":"The Fandan Mouth","desc":"From the forges to the sea the crown holds the river road and the harbours of the coast.","modifier":{"industrial_capacity_dockyard":0.05,"consumer_goods_factor":-0.02}},
+    "winter_crown_bread": {"name":"The Crown's Bread","desc":"In a bitter winter every clan knows whose bread it eats.","modifier":{"political_power_gain":0.1,"stability_factor":0.02}},
+    "steadings_endure": {"name":"The Steadings Endure","desc":"The steadings live through the bitter winters on their own stores.","modifier":{"stability_factor":0.04,"monthly_population":0.05}},
+    "crown_of_free_holds": {"name":"The Crown of the Free Holds","desc":"The Winter Crown is a crown of freedmen, and the guest-fire is its faith.","modifier":{"stability_factor":0.05,"monthly_population":0.1,"industrial_capacity_factory":-0.05}},
+    "iron_winter": {"name":"The Iron Winter","desc":"A harder crown, more iron and fewer friends.","modifier":{"industrial_capacity_factory":0.1,"stability_factor":-0.05,"political_power_gain":-0.1}},
+    "giving_ice": {"name":"The Ice's Gift","desc":"The mild summers gave the north land, halls and old friends.","modifier":{"monthly_population":0.1,"stability_factor":0.03}},
+    "wider_sea": {"icon":"compass_rose","name":"The Wider Sea","desc":"The north's captains sail by the far ships' charts.","modifier":{"industrial_capacity_dockyard":0.05,"navy_org_factor":0.03}},
+    "sun_crown": {"name":"The Sun Crown","desc":"The Sun Crown of Heulufaenn is raised again over the fires of the north.","modifier":{"political_power_gain":0.15,"stability_factor":0.05}}
+  },
+  "events": {
+    "empty_hall": {
+      "n": 3,
+      "title": "The Empty Hall",
+      "desc": "The riders from the north say that the light in the silent castle still burns, but nobody comes to the gate any more. The guardian is gone. Fandanar will not ask who ended him.",
+      "picture": "generic_wilds",
+      "options": [
+        {
+          "name": "Let the north keep its silence.",
+          "effects": [
+            {
+              "if": {
+                "limit": [
+                  {
+                    "global_flag": "zin_glo_sealed"
+                  }
+                ],
+                "then": [
+                  {
+                    "stability": 0.02
+                  }
+                ],
+                "else": [
+                  {
+                    "political_power": 25
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "three_holds_ran": {
+      "n": 10,
+      "title": "Three Holds Ran",
+      "desc": "The Given of three holds broke their huts in the night and walked south over the ice to the march. Melkgard's warlord took their oaths under the iron gauntlet, and his law says a sworn man is never given back. The Frost-Hall has sent the host to fetch them.",
+      "picture": "generic_war",
+      "options": [
+        {
+          "name": "Bring them back, or make Melkgard pay for them.",
+          "effects": [
+            {
+              "war_support": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    "pertolors_match": {
+      "n": 11,
+      "title": "A Match from the Frost-Hall",
+      "desc": "Coldor offers us a match with Prince Alddok's cousin. With it the crown would take up our old claim on the Faaennar plain as its own, and our vale would be the road of its hosts. Melkgard's envoys are still in our hall too.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Take the match and the crown's side.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "flag": "zin_coldor_pertolor_bound"
+            },
+            {
+              "call": "zin_cold_add_lean",
+              "args": {
+                "value": 20
+              }
+            },
+            {
+              "call": "zin_coldor_access_to_from"
+            },
+            {
+              "tooltip": "Coldor will hand the Faaennar plain to Pertolor at the peace."
+            }
+          ]
+        },
+        {
+          "name": "Let both crowns pass, and marry neither.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_coldor_access_to_from"
+            }
+          ]
+        }
+      ]
+    },
+    "terms_at_the_thaw": {
+      "n": 12,
+      "title": "Terms at the Thaw",
+      "desc": "Coldor's envoys came onto the ice of the upper Fandan under a green bough. The crown asks for peace at the thaw: the sworn runaways stay ours, but each must be paid for with iron. Or we keep them for nothing, and Fandanar will count it against us.",
+      "picture": "generic_peace",
+      "options": [
+        {
+          "name": "Pay the iron tally.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_coldor_peace_with_from"
+            },
+            {
+              "call": "zin_coldor_iron_tally_start"
+            }
+          ]
+        },
+        {
+          "name": "Keep them for nothing.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_coldor_peace_with_from"
+            },
+            {
+              "call": "zin_cold_add_defiance",
+              "args": {
+                "value": 10
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "three_voices": {
+      "n": 13,
+      "title": "The Three Voices",
+      "desc": "The granary men speak for the bread-right, Essen Hending at their head. The tally-guards send Stenald Vordair, who keeps the forts. The fire-keepers send Bran of the Common Hearth. The King will seat one of them at his side.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Seat the granary men.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_coldor_seat_essen"
+            },
+            {
+              "call": "zin_cold_add_lean_all",
+              "args": {
+                "value": 3
+              }
+            }
+          ]
+        },
+        {
+          "name": "Seat the tally-guards.",
+          "ai_chance": {
+            "base": 40,
+            "modifiers": [
+              {
+                "factor": 2,
+                "if": [
+                  {
+                    "rule": {
+                      "name": "zin_rule_historical_path",
+                      "option": "HISTORICAL"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "effects": [
+            {
+              "call": "zin_coldor_seat_stenald"
+            },
+            {
+              "call": "zin_frost_hall_tally_focus_small"
+            }
+          ]
+        },
+        {
+          "name": "Seat the fire-keepers.",
+          "ai_chance": {
+            "base": 20
+          },
+          "effects": [
+            {
+              "call": "zin_coldor_seat_bran"
+            },
+            {
+              "call": "zin_frost_hall_guest_focus_small"
+            }
+          ]
+        }
+      ]
+    },
+    "guest_fire": {
+      "n": 15,
+      "title": "A Fed Slave Is a Guest",
+      "desc": "The Eldest says the Given are guests of the hearth because they are fed at it, and the first law of the hearth forbids a guest in chains. The Tally-Master says the Last Bridge is the road back to the fire. Belor's keepers have already brought their own ember to the holds' gates.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Let the Guest Fire in.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_frost_hall_guest_focus_large"
+            },
+            {
+              "call": "zin_holds_add_temper",
+              "args": {
+                "value": -10
+              }
+            },
+            {
+              "flag": "zin_coldor_open_guest_coal"
+            },
+            {
+              "tooltip": "Opens the decision Let the Guest Fire into the Holds."
+            }
+          ]
+        },
+        {
+          "name": "The holds keep the tally's law.",
+          "ai_chance": {
+            "base": 60,
+            "modifiers": [
+              {
+                "factor": 1.5,
+                "if": [
+                  {
+                    "rule": {
+                      "name": "zin_rule_historical_path",
+                      "option": "HISTORICAL"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "effects": [
+            {
+              "call": "zin_frost_hall_tally_focus_large"
+            },
+            {
+              "for_country": {
+                "country": "realm:belor",
+                "effects": [
+                  {
+                    "call": "zin_cold_add_lean",
+                    "args": {
+                      "value": -20
+                    }
+                  }
+                ]
+              },
+              "needs": [
+                "realm:belor"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "iron_box": {
+      "n": 16,
+      "title": "The Hall's Own Fire",
+      "desc": "The Frost-Hall's riders ask after our iron box and our fire. We have kept both since before the Winter Crown. Fandanar can respect them, or demand our ember and the iron in the box with it.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Ask Fandanar to respect the box.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "flag": "zin_coldor_box_respected"
+            },
+            {
+              "call": "zin_cold_add_lean",
+              "args": {
+                "value": 10
+              }
+            }
+          ]
+        },
+        {
+          "name": "Give up the ember and the iron.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_coldor_iron_box_given"
+            },
+            {
+              "call": "zin_cold_add_lean",
+              "args": {
+                "value": -10
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "holds_at_court": {
+      "n": 30,
+      "title": "What Are the Holds For?",
+      "desc": "The Tally-Master wants iron, the Eldest wants the hearth's law, and the merchants of the Fandan want contracts. Each has the King's ear for an evening.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "The court will choose its way.",
+          "effects": [
+            {
+              "political_power": 25
+            },
+            {
+              "tooltip": "Opens the three ways of the holds."
+            }
+          ]
+        }
+      ]
+    },
+    "red_visitor": {
+      "n": 31,
+      "title": "The Red Visitor",
+      "desc": "He asks for the dead of the holds and offers more silver than the iron is worth. He will not say what he wants them for.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Open the trade.",
+          "ai_chance": {
+            "base": 10
+          },
+          "effects": [
+            {
+              "flag": "zin_holds_dark_trade"
+            },
+            {
+              "political_power": 150
+            },
+            {
+              "stability": -0.1
+            },
+            {
+              "call": "zin_holds_add_temper",
+              "args": {
+                "value": 10
+              }
+            },
+            {
+              "call": "zin_coldor_oar_turns"
+            },
+            {
+              "tooltip": "Poloto's Burned Oar turns against us."
+            }
+          ]
+        },
+        {
+          "name": "Send him away.",
+          "ai_chance": {
+            "base": 90
+          },
+          "effects": [
+            {
+              "stability": 0.02
+            }
+          ]
+        }
+      ]
+    },
+    "split_tally": {
+      "needs": [
+        "realm:holomar"
+      ],
+      "n": 32,
+      "title": "The Split Tally",
+      "desc": "Holomar's merchants buy the terms of the Given who have silver behind them, and the Given work for Holomar instead. Labour leaves the holds; quiet comes with it.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Allow the buy-outs.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_holds_add_temper",
+              "args": {
+                "value": -5
+              }
+            },
+            {
+              "for_country": {
+                "country": "realm:holomar",
+                "effects": [
+                  {
+                    "call": "zin_cold_add_lean",
+                    "args": {
+                      "value": 20
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "tooltip": "Fewer Given work in the holds."
+            }
+          ]
+        },
+        {
+          "name": "Forbid them.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "for_country": {
+                "country": "realm:holomar",
+                "effects": [
+                  {
+                    "call": "zin_cold_add_lean",
+                    "args": {
+                      "value": -30
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "tooltip": "Holomar may shelter runaways."
+            }
+          ]
+        }
+      ]
+    },
+    "forty_winters": {
+      "n": 20,
+      "title": "The Forty Winters",
+      "desc": "The marshal's men have counted the forts of the upper Fandan: eleven on our bank, nine on Melkgard's, two burned and never rebuilt. Each was built in a winter of the Forty Winters, and each is remembered by both crowns as its own.",
+      "picture": "generic_war",
+      "options": [
+        {
+          "name": "Man ours.",
+          "effects": [
+            {
+              "army_experience": 5
+            }
+          ]
+        }
+      ]
+    },
+    "free_plain": {
+      "n": 21,
+      "title": "The Free Plain",
+      "desc": "Melkgard kneels to Coldor. Our captain must choose whether the Faaennar plain kneels with it, or stands on its own.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Kneel with Melkgard.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_coldor_kneel_to_from"
+            }
+          ]
+        },
+        {
+          "name": "The plain stands free.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_coldor_plain_stands_free"
+            },
+            {
+              "call": "zin_cold_add_lean",
+              "args": {
+                "value": -20
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "sky_iron": {
+      "n": 22,
+      "title": "The Sky-Iron",
+      "desc": "The iron that fell from the sky lies deep in our warren, and two crowns want it. Melkgard pays in silver. Coldor offers silver and the crown's protection over the warren.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Sell it to Coldor, under its protection.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_coldor_kneel_to_from"
+            },
+            {
+              "call": "zin_cold_add_defiance",
+              "args": {
+                "value": 5
+              }
+            },
+            {
+              "tooltip": "Melkgard's iron runs short."
+            }
+          ]
+        },
+        {
+          "name": "Sell it to Melkgard.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_cold_add_defiance",
+              "args": {
+                "value": -5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "troll_watch": {
+      "n": 40,
+      "title": "The Troll-Watch",
+      "desc": "Our torches keep the trolls of the massif in their caves through the long winter, and the pitch and the watchmen cost more than a small realm can pay. The crown of Coldor offers to share the cost.",
+      "picture": "generic_wilds",
+      "options": [
+        {
+          "name": "Take the crown's silver.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_cold_add_lean",
+              "args": {
+                "value": 20
+              }
+            },
+            {
+              "for_country": {
+                "country": "Coldor",
+                "effects": [
+                  {
+                    "flag": "zin_coldor_open_troll_watch"
+                  }
+                ]
+              }
+            },
+            {
+              "tooltip": "Coldor may pay the troll-watch each season, and its hosts pass the massif."
+            }
+          ]
+        },
+        {
+          "name": "We keep our own torches.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "for_country": {
+                "country": "Coldor",
+                "effects": [
+                  {
+                    "flag": "zin_coldor_troll_feud"
+                  }
+                ]
+              }
+            },
+            {
+              "tooltip": "In hard winters the trolls come down on Coldor's north coast."
+            }
+          ]
+        }
+      ]
+    },
+    "carriers_trade": {
+      "n": 41,
+      "title": "The Coasting Trade",
+      "desc": "Poloto's coasting ships take the crown's timber and furs as far as the southern markets, and Vindael's take them farther. Both ask what the crown will give for the trade.",
+      "picture": "generic_sea",
+      "options": [
+        {
+          "name": "Court Poloto.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "for_country": {
+                "country": "Poloto",
+                "effects": [
+                  {
+                    "call": "zin_cold_add_lean",
+                    "args": {
+                      "value": 10
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "building": {
+                "type": "naval_base",
+                "level": 1,
+                "where": "random_coastal"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Court Vindael.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "for_country": {
+                "country": "Vindael",
+                "effects": [
+                  {
+                    "call": "zin_cold_add_lean",
+                    "args": {
+                      "value": 10
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "building": {
+                "type": "naval_base",
+                "level": 1,
+                "where": "random_coastal"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "western_dam": {
+      "n": 42,
+      "title": "The Western Dam",
+      "desc": "Coldor's envoys ask for the western crossing. They will pay our river dues, or they will take the dam under the crown's protection and pay nothing.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Take the dues, and stay neutral.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "for_country": {
+                "country": "Coldor",
+                "effects": [
+                  {
+                    "political_power": -50
+                  }
+                ]
+              }
+            },
+            {
+              "call": "zin_coldor_access_to_from"
+            }
+          ]
+        },
+        {
+          "name": "Take the crown's protection.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_coldor_kneel_to_from"
+            }
+          ]
+        }
+      ]
+    },
+    "under_roads": {
+      "n": 43,
+      "title": "The Under-Roads",
+      "desc": "The crown of Coldor wants our under-roads for its hosts. A charter would put the roads, and us, under its protection. Or it can buy the road once, for one war.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Sell the road once.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_coldor_access_to_from"
+            },
+            {
+              "for_country": {
+                "country": "Coldor",
+                "effects": [
+                  {
+                    "political_power": -35
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Take the crown's charter.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_coldor_kneel_to_from"
+            }
+          ]
+        }
+      ]
+    },
+    "word_far_ice": {
+      "n": 50,
+      "title": "Word from the Far Ice",
+      "desc": "The wardens' riders bring a herders' tale from the far north-west: a household of Kvittumm found a man in the ice, alive, and nurses him. He does not know his name. They call him Yorn.",
+      "picture": "generic_wilds",
+      "options": [
+        {
+          "name": "Keep listening.",
+          "effects": [
+            {
+              "call": "zin_einar_add_renown",
+              "args": {
+                "value": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "peace_of_orsevel": {
+      "n": 52,
+      "title": "The Peace of Orsevel",
+      "desc": "The crowns that came through the war meet under the Oath-Oak to write the peace of the north. They offer the Winter Crown a seat as a sovereign kingdom, bound with the rest to come to any of them that is attacked. The Frost-Hall may sign, or stand outside and answer to nobody.",
+      "picture": "generic_peace",
+      "options": [
+        {
+          "name": "Sign the Peace.",
+          "ai_chance": {
+            "base": 70
+          },
+          "effects": [
+            {
+              "global_flag": "zin_coldor_orsevel_signed"
+            },
+            {
+              "guarantee": "Horidor"
+            },
+            {
+              "guarantee": "Pertolor"
+            },
+            {
+              "stability": 0.05
+            }
+          ]
+        },
+        {
+          "name": "Stand outside it.",
+          "ai_chance": {
+            "base": 30
+          },
+          "effects": [
+            {
+              "war_support": 0.05
+            },
+            {
+              "political_power": 50
+            }
+          ]
+        }
+      ]
+    },
+    "grain_stops": {
+      "n": 51,
+      "title": "The Grain Stops",
+      "desc": "The southern crowns are at war, and the bread-price of the Compact has stopped coming north. The holds eat their stores. The Tally-Master counts how long they will last.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Count the stores.",
+          "effects": [
+            {
+              "call": "zin_holds_add_temper",
+              "args": {
+                "value": 10
+              }
+            },
+            {
+              "global_flag": "zin_coldor_grain_stopped"
+            }
+          ]
+        }
+      ]
+    },
+    "split_fire": {
+      "n": 60,
+      "title": "The Split Fire",
+      "desc": "The fire-keepers sit on one side of the hall's fire and the tally-men on the other. Both stand when the King comes in, and both wait for him to say who speaks first.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "The Tally-Master speaks first.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_frost_hall_tally_focus_small"
+            },
+            {
+              "call": "zin_holds_add_guard",
+              "args": {
+                "value": 1
+              }
+            }
+          ]
+        },
+        {
+          "name": "The Eldest speaks first.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_frost_hall_guest_focus_small"
+            },
+            {
+              "call": "zin_holds_add_temper",
+              "args": {
+                "value": -5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "runaways_counted": {
+      "n": 61,
+      "title": "The Count of the Runaways",
+      "desc": "Three holds emptied in one winter. The tally-guards name the runaways one by one, and the Tally-Master asks what the crown will do about those who are still running.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "A bounty for every runaway brought back.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_holds_add_guard",
+              "args": {
+                "value": 1
+              }
+            },
+            {
+              "call": "zin_cold_add_defiance",
+              "args": {
+                "value": 5
+              }
+            }
+          ]
+        },
+        {
+          "name": "Let them go. Count the ones who stayed.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_holds_add_temper",
+              "args": {
+                "value": -5
+              }
+            },
+            {
+              "call": "zin_frost_hall_guest_focus_small"
+            }
+          ]
+        }
+      ]
+    },
+    "portogalor_raiders": {
+      "n": 62,
+      "title": "Raiders on the Sea-Ice",
+      "desc": "Portogalor's keel-hall raiders have burned three of Grindok's beacons this month. They are paid in Melkgard's silver, and they will stop when someone pays them more, or when they are hunted.",
+      "picture": "generic_war",
+      "options": [
+        {
+          "name": "Pay them to stop.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "political_power": -50
+            },
+            {
+              "call": "zin_cold_add_lean_all",
+              "args": {
+                "value": 2
+              }
+            }
+          ]
+        },
+        {
+          "name": "Hunt them on the ice.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "army_experience": 10
+            },
+            {
+              "war_support": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    "granary_rolls": {
+      "n": 63,
+      "title": "The Granary Rolls",
+      "desc": "The rolls are finished. There is bread for one hard winter, or half of two. The granary men ask whether the crown's bread is for the clans or for the crown.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "For the clans. A fed clan stays near.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_cold_add_lean_all",
+              "args": {
+                "value": 5
+              }
+            },
+            {
+              "political_power": -25
+            }
+          ]
+        },
+        {
+          "name": "For the crown. Fandanar eats first.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "stability": 0.05
+            },
+            {
+              "call": "zin_frost_hall_tally_focus_small"
+            }
+          ]
+        }
+      ]
+    },
+    "box_broken": {
+      "n": 64,
+      "title": "The Tally-Guards at the Box",
+      "desc": "Coldor's tally-guards stand at the door of our iron-house and ask for the key. The box has been ours since before there was a crown.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Give up the iron of one hold.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_coldor_iron_box_given"
+            }
+          ]
+        },
+        {
+          "name": "Keep the box shut and the guards outside.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "war_support": 0.05
+            },
+            {
+              "stability": -0.03
+            }
+          ]
+        }
+      ]
+    },
+    "great_thaw": {
+      "n": 65,
+      "title": "The Great Thaw",
+      "desc": "Every clan of the interior has sent a rider for the crown's ember. The fire-keepers say there are embers enough. The granary men ask what the clans will give back.",
+      "picture": "generic_wilds",
+      "options": [
+        {
+          "name": "An ember for every clan that asks.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_cold_add_lean_all",
+              "args": {
+                "value": 6
+              }
+            },
+            {
+              "political_power": -40
+            }
+          ]
+        },
+        {
+          "name": "Embers for the sworn first.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "for_country": {
+                "country": "Horidor",
+                "effects": [
+                  {
+                    "call": "zin_cold_add_lean",
+                    "args": {
+                      "value": 10
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "for_country": {
+                "country": "Fearno",
+                "effects": [
+                  {
+                    "call": "zin_cold_add_lean",
+                    "args": {
+                      "value": 5
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "call": "zin_cold_add_lean_all",
+              "args": {
+                "value": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "moot_of_embers": {
+      "n": 66,
+      "title": "The Moot of Embers",
+      "desc": "The clans sit in a ring, each with an ember from its own hearth lit from the crown's ember. The eldest of them asks what the ring is for.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "For the winters. No clan of the ring starves.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_cold_add_lean_all",
+              "args": {
+                "value": 5
+              }
+            },
+            {
+              "call": "zin_cold_update_reach"
+            }
+          ]
+        },
+        {
+          "name": "For the Kept Fire. The ring is a league.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "flag": "zin_coldor_accord_open"
+            },
+            {
+              "call": "zin_cold_add_lean_all",
+              "args": {
+                "value": 3
+              }
+            },
+            {
+              "tooltip": "The crown may invite the clans to the Kept Fire."
+            }
+          ]
+        }
+      ]
+    },
+    "neighbours_counted": {
+      "n": 80,
+      "title": "The Holds' Neighbours",
+      "desc": "The Tally-Master lays three names before the King: Holomar, where the freed trade; Belor, where the keepers shelter runaways; and a valley the tally-guards cannot find, where the runaways go and do not come back.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Watch them all.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_holds_add_guard",
+              "args": {
+                "value": 1
+              }
+            }
+          ]
+        },
+        {
+          "name": "Leave them be while they keep the peace.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_holds_add_temper",
+              "args": {
+                "value": -3
+              }
+            },
+            {
+              "call": "zin_frost_hall_guest_focus_small"
+            }
+          ]
+        }
+      ]
+    },
+    "udrav_found": {
+      "n": 81,
+      "title": "The Crown Has Found Us",
+      "desc": "Riders of the Winter Crown stand at the head of our valley. They ask for Udrav's answer: tribute, or the tally.",
+      "picture": "generic_wilds",
+      "options": [
+        {
+          "name": "Pay the tribute and keep the valley.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_coldor_kneel_to_from"
+            }
+          ]
+        },
+        {
+          "name": "Close the valley. We will not be counted again.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "war_support": 0.1
+            }
+          ]
+        }
+      ]
+    },
+    "belors_spring": {
+      "n": 82,
+      "title": "The Keepers' Spring",
+      "desc": "The Winter Crown's envoy asks the keepers of Belor for the spring the holds drink from, and for the ember we carried out of the Frost-Hall.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "The spring stays open to all. The ember stays here.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "stability": 0.03
+            }
+          ]
+        },
+        {
+          "name": "Close the spring until the holds are emptied.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "war_support": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    "southern_crowns": {
+      "n": 83,
+      "title": "The Southern Crowns One by One",
+      "desc": "The Compact's crowns pay the bread-price together and haggle over the iron share together. Treated one by one, each would pay a different price.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Raise the bread-price for those who can pay.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "political_power": 50
+            },
+            {
+              "call": "zin_holds_add_temper",
+              "args": {
+                "value": 3
+              }
+            }
+          ]
+        },
+        {
+          "name": "Give the poorest crowns a share of the iron.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_holds_assign_rights"
+            },
+            {
+              "call": "zin_cold_add_lean_all",
+              "args": {
+                "value": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "winter_count": {
+      "n": 90,
+      "title": "The Winter Count",
+      "desc": "The granary men count the stores, the fire-keepers count the clans that will need them, and the tally-guards count the holds. The counts do not agree.",
+      "picture": "generic_wilds",
+      "options": [
+        {
+          "name": "The crown's stores first.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_frost_hall_tally_focus_small"
+            },
+            {
+              "stability": 0.03
+            }
+          ]
+        },
+        {
+          "name": "The clans first.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_cold_add_lean_all",
+              "args": {
+                "value": 3
+              }
+            },
+            {
+              "call": "zin_frost_hall_guest_focus_small"
+            }
+          ]
+        }
+      ]
+    },
+    "moot_tree": {
+      "n": 100,
+      "title": "The Moot Tree Settlement",
+      "desc": "Under the Moot Tree the crowns of the north offer the Winter Crown a seat: a sovereign kingdom, bound to defend the others as they defend it.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Take the seat.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "global_flag": "zin_fa_moot_accord"
+            },
+            {
+              "call": "zin_cold_add_lean_all",
+              "args": {
+                "value": 5
+              }
+            }
+          ]
+        },
+        {
+          "name": "The Winter Crown answers to nobody.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "war_support": 0.05
+            },
+            {
+              "call": "zin_west_add_grudge_all",
+              "args": {
+                "value": 10
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "hendair_wedding": {
+      "n": 101,
+      "title": "A Wedding for the Iron Box",
+      "desc": "The Winter Crown asks for our daughter's hand for its prince, and with it a place in the crown's inner ring. Our fire would be kept. Our box would not be ours alone.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "The wedding, and the inner ring.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_coldor_kneel_to_from"
+            }
+          ]
+        },
+        {
+          "name": "Hendair stays free and sells its iron south.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "stability": 0.03
+            }
+          ]
+        }
+      ]
+    },
+    "black_winds_due": {
+      "n": 102,
+      "title": "The Black Wind's Due",
+      "desc": "The storm-readers ask for the Due: an ember from every hearth of the crown, given to the wind at the year's end. The fire-keepers say an ember given to the wind is an ember stolen from the hearth.",
+      "picture": "generic_wilds",
+      "options": [
+        {
+          "name": "Pay the Due.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_cold_add_defiance",
+              "args": {
+                "value": -10
+              }
+            },
+            {
+              "call": "zin_frost_hall_tally_focus_small"
+            }
+          ]
+        },
+        {
+          "name": "Refuse it.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_cold_add_defiance",
+              "args": {
+                "value": 10
+              }
+            },
+            {
+              "call": "zin_frost_hall_guest_focus_small"
+            }
+          ]
+        }
+      ]
+    },
+    "hall_sealed": {
+      "n": 103,
+      "title": "The Hall Sealed",
+      "desc": "The wardens at the pass have sealed the hall in the Vale. They ask the crown to stand with them, and to turn away its own petitioners for good.",
+      "picture": "generic_wilds",
+      "options": [
+        {
+          "name": "Stand with the wardens.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "stability": 0.03
+            },
+            {
+              "flag": "zin_coldor_hall_sealed"
+            }
+          ]
+        },
+        {
+          "name": "The crown will petition the hall.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "political_power": 30
+            }
+          ]
+        }
+      ]
+    },
+    "northern_crowns": {
+      "n": 104,
+      "title": "The Northern Crowns",
+      "desc": "Lerendor claims the strait's dues and a crown over the whole North. Its envoy asks whether the Winter Crown will recognise it.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Recognise Lerendor's crown.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "non_aggression": "Lerendor"
+            },
+            {
+              "political_power": -25
+            }
+          ]
+        },
+        {
+          "name": "Contest it.",
+          "ai_chance": {
+            "base": 30
+          },
+          "effects": [
+            {
+              "war_support": 0.05
+            },
+            {
+              "call": "zin_cold_add_lean_all",
+              "args": {
+                "value": 2
+              }
+            }
+          ]
+        },
+        {
+          "name": "Keep out of it.",
+          "ai_chance": {
+            "base": 30
+          },
+          "effects": [
+            {
+              "stability": 0.02
+            }
+          ]
+        }
+      ]
+    },
+    "holds_starve": {
+      "n": 105,
+      "title": "The Holds Starve",
+      "desc": "No grain has crossed the Last Bridge since the south went to war. The holds eat their seed, then their dogs. The Tally-Master asks for orders.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Open the crown's granaries to the holds.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_holds_add_temper",
+              "args": {
+                "value": -10
+              }
+            },
+            {
+              "political_power": -50
+            }
+          ]
+        },
+        {
+          "name": "The holds will wait.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_holds_add_temper",
+              "args": {
+                "value": 10
+              }
+            },
+            {
+              "call": "zin_holds_add_guard",
+              "args": {
+                "value": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "mild_summers": {
+      "n": 106,
+      "title": "The Mild Summers",
+      "desc": "Three summers in a row the ice has drawn back. Old men walk out to look at land they were told was always ice.",
+      "picture": "generic_wilds",
+      "options": [
+        {
+          "name": "Give it to the settlers.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_cold_add_lean_all",
+              "args": {
+                "value": 3
+              }
+            }
+          ]
+        },
+        {
+          "name": "Give it to the holds.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_holds_raise_free",
+              "args": {
+                "kind": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "thaw_finds": {
+      "n": 107,
+      "title": "The Thaw Finds",
+      "desc": "Goerlon's finders have dug into a hall under the thaw-edge. The giants say the hall is theirs to keep shut.",
+      "picture": "generic_wilds",
+      "options": [
+        {
+          "name": "Buy the finds.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "political_power": -30
+            },
+            {
+              "flag": "zin_coldor_finds_bought"
+            }
+          ]
+        },
+        {
+          "name": "Rebury them by the giants' law.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_cold_add_giant_pact",
+              "args": {
+                "value": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "far_ships": {
+      "n": 108,
+      "title": "Ships from Beyond the Sea",
+      "desc": "Three ships of a build nobody knows lie off the reefs. Greefe's steersmen could bring them in, if the crown allows it.",
+      "picture": "generic_sea",
+      "options": [
+        {
+          "name": "Bring them in under the crown's warrant.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "political_power": 30
+            }
+          ]
+        },
+        {
+          "name": "Close the coast.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "stability": 0.02
+            }
+          ]
+        }
+      ]
+    },
+    "refusal_moot": {
+      "n": 109,
+      "title": "The Refusal Moot",
+      "desc": "Naepu's lords and the free clans sit in a ring around the crown's envoy. They have one question: is the Sun Crown for all of them, or only for those who want it?",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "For all of them.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_cold_add_lean_all",
+              "args": {
+                "value": -3
+              }
+            }
+          ]
+        },
+        {
+          "name": "Only for the willing.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_cold_add_lean_all",
+              "args": {
+                "value": 5
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "scripted_effects": {
+    "zin_coldor_recruit": {
+      "args": {
+        "character": {
+          "keyword": {
+            "harl": 1,
+            "ysolde": 2
+          }
+        }
+      },
+      "effects": [
+        {
+          "raw": "if = {\n\tlimit = {\n\t\tcheck_variable = { zin_arg_character = 1 }\n\t\tNOT = { has_character = zin_coldor_harl }\n\t}\n\trecruit_character = zin_coldor_harl\n}\nif = {\n\tlimit = {\n\t\tcheck_variable = { zin_arg_character = 2 }\n\t\tNOT = { has_character = zin_coldor_ysolde }\n\t}\n\trecruit_character = zin_coldor_ysolde\n}"
+        }
+      ]
+    }
+  },
+  "scripted_triggers": {
+    "zin_coldor_dark_rising": {
+      "conditions": [
+        {
+          "raw": "check_variable = {\n\tvar = global.zin_gathering_dark\n\tvalue = 29\n\tcompare = greater_than\n}"
+        }
+      ]
+    },
+    "zin_coldor_before_stage_3": {
+      "conditions": [
+        {
+          "raw": "check_variable = {\n\tvar = global.zin_einar_stage\n\tvalue = 3\n\tcompare = less_than\n}"
+        }
+      ]
+    }
+  },
+  "opinion_modifiers": {"opinion_friendship":{"name":"Friends of the Winter Crown","value":20},"kin_neck_opinion":{"value":15,"decay":0.5,"name":"Kin over the Neck"},"kin_sea_opinion":{"value":15,"decay":0.5,"name":"Kin over the Sea"}},
+  "focuses": [
+    {"key":"the_war_of_the_runaways","name":"The War of the Runaways","desc":"The Given of three holds ran to Melkgard and swore into its iron gauntlet, and a sworn runaway can never be handed back. Coldor, Horidor and the steadings of the north bank march on the march-forts in the first days of the Thaw.","icon":"chain_broken","x":55,"y":0,"days":14,"available":[{"focus_done":"winter_crown"},{"at_war_with":"Melkgard"}],"ai":{"base":90},"filters":["army"],"effects":[{"event":"three_holds_ran"},{"flag":"zin_coldor_open_ride_vale"},{"tooltip":"Opens the decision Ride Through the Vale."}]},
+    {"key":"pertolors_passage","name":"Pertolor's Passage","desc":"Pertolor's vale is the dry road round the march-forts, and Pertolor keeps the suit of both crowns. The Frost-Hall offers a match with Prince Alddok's cousin that would bind Pertolor's old claim on the Faaennar plain to Coldor.","icon":"mountain_pass","x":41,"y":1,"days":35,"prerequisite":[["the_war_of_the_runaways"]],"ai":{"base":50},"filters":["political"],"effects":[{"event_for":{"country":"Pertolor","key":"pertolors_match"}}]},
+    {"key":"the_beacon_line","name":"Grindok's Beacon Line","desc":"Grindok's beacons run along the sea-ice, and Portogalor's raiders, paid in Melkgard's silver, burn them one by one. Men to keep them lit would make the silver worthless.","icon":"beacon","x":39,"y":1,"days":35,"prerequisite":[["the_war_of_the_runaways"]],"needs":["realm:grindok"],"ai":{"base":40},"filters":["army"],"effects":[{"flag":"zin_coldor_open_beacons"},{"tooltip":"Opens the decision Man Grindok's Beacons."}]},
+    {"key":"terms_at_the_thaw","name":"Terms at the Thaw","desc":"Neither crown can starve the other out of the forts. At the thaw the envoys meet on the ice of the upper Fandan: Melkgard keeps the runaways it has sworn, and pays for them in iron, or keeps them for nothing.","icon":"scroll_treaty","x":43,"y":1,"days":14,"prerequisite":[["the_war_of_the_runaways"]],"mutually_exclusive":["carry_the_fandan"],"available":[{"at_war_with":"Melkgard"}],"ai":{"base":40,"modifiers":[{"add":60,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"event_for":{"country":"Melkgard","key":"terms_at_the_thaw"}}]},
+    {"key":"carry_the_fandan","name":"Carry the Fandan","desc":"The old line of the Forty Winters ran south of the Fandan, across the Faaennar plain. The marshal says the plain can be taken back while Melkgard's hosts sit in their forts.","icon":"river_ford","x":71,"y":1,"days":35,"prerequisite":[["the_war_of_the_runaways"]],"mutually_exclusive":["terms_at_the_thaw"],"available":[{"at_war_with":"Melkgard"}],"needs":["place:melkmargtolv"],"ai":{"base":0},"filters":["army"],"effects":[{"raw":"every_state = {\n\tlimit = {\n\t\tOR = {\n\t\t\tzin_is_site_whitemere = yes\n\t\t\tzin_is_site_tawrahuz = yes\n\t\t\tzin_is_site_melkmargtolv = yes\n\t\t}\n\t\tNOT = { is_owned_by = ROOT }\n\t}\n\tadd_claim_by = ROOT\n\tOWNER = { ROOT = { create_wargoal = { type = take_claimed_state target = PREV } } }\n}"},{"tooltip":"Claims and war goals on the three states of the Faaennar plain."}]},
+    {"key":"winter_crown","name":"The Winter Crown","desc":"The crown of 4A 850 is held by the bread-right: the King opens the granaries. In the Frost-Hall the fire-keepers and the tally-men sit on either side of the one fire, and the King must hear them both.","icon":"crown_iron","x":18,"y":0,"days":35,"ai":{"base":60},"filters":["political"],"effects":[{"call":"zin_frost_hall_open"},{"flag":"zin_coldor_open_frost_hall"},{"tooltip":"Opens the Frost-Hall: the Guest Fire against the Tally, and the decisions Hear the Tally-Master and Hear the Eldest."},{"add_spirit":"winter_crown_spirit"}]},
+    {"key":"queens_council","name":"The Hearth-Council","desc":"Three voices ask to be heard first at the King's hearth: the granary men, the tally-guards and the fire-keepers. The one he seats beside him will speak for the court.","icon":"council_table","x":79,"y":1,"days":35,"prerequisite":[["the_frost_hall"]],"ai":{"base":50},"filters":["political"],"effects":[{"event":"three_voices"}]},
+    {"key":"crown_of_850","name":"The Oath at the Neridor Gap","desc":"In 4A 850 Coldor and Horidor swore the Kept Fire at the Neridor Gap. The oath is due to be renewed: as a league of equals, or as the crown's league.","icon":"charter_old","x":61,"y":2,"days":35,"prerequisite":[["northern_accord"]],"ai":{"base":40},"filters":["political"],"effects":[{"for_country":{"country":"Horidor","effects":[{"call":"zin_cold_add_lean","args":{"value":5}}]}},{"tooltip":"The oath is renewed as a league of equals or as the crown's league."}]},
+    {"key":"the_relighting","name":"The Relighting","desc":"Each Thaw the Frost-Hall carries embers from the fire that has never gone out to every clan that asks. A clan that takes the crown's ember draws nearer. One that relights from its own fire shows it is free.","icon":"scout_lantern","x":89,"y":1,"days":35,"prerequisite":[["the_frost_hall"]],"ai":{"base":60},"filters":["political"],"effects":[{"call":"zin_coldor_relighting_open"},{"flag":"zin_coldor_open_relighting"},{"tooltip":"Opens the Relighting: each Thaw, for sixty days, the decisions Send the Crown's Ember and Withhold the Ember."}]},
+    {"key":"the_guest_fires_question","name":"A Fed Slave Is a Guest","desc":"The Eldest of the fire-keepers stands up in the Frost-Hall and says it aloud: a fed slave is a guest of the hearth, and the crown broke the first law when it built the holds. The Tally-Master answers him.","icon":"chain_broken","x":79,"y":2,"days":70,"prerequisite":[["queens_council"]],"ai":{"base":40},"filters":["political"],"effects":[{"event":"guest_fire"}]},
+    {"key":"the_iron_box","name":"The Hall's Own Fire","desc":"Hendair keeps its own fire and its own iron box in the hills, and pays the crown what it chooses. The Frost-Hall can respect the box, or demand Hendair's ember.","icon":"tribute_chest","x":58,"y":3,"days":35,"prerequisite":[["crown_of_850"]],"needs":["realm:hendair"],"ai":{"base":30},"filters":["political"],"effects":[{"event_for":{"country":"realm:hendair","key":"iron_box"}}]},
+    {"key":"favour_the_ports","name":"Favour the Ports","desc":"The court takes the side of the harbours: the Fandan mouth, the western ports and the coasting trade. Poloto may be offered the crown's protection.","icon":"harbour_lake","x":75,"y":2,"days":70,"prerequisite":[["queens_council"]],"mutually_exclusive":["favour_the_steadings"],"ai":{"base":50,"modifiers":[{"add":30,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"flag":"zin_coldor_ports_course"},{"flag":"zin_coldor_open_protect_poloto"},{"tooltip":"Opens the decision Offer Poloto the Crown's Protection."},{"swap_spirit":["ports_against_interior","ports_ascendant"]}]},
+    {"key":"favour_the_steadings","name":"Favour the Steadings","desc":"The court takes the side of the interior: the steadings, their levies and their bread. In a war the crown may call them.","icon":"farm_sowing","x":77,"y":2,"days":70,"prerequisite":[["queens_council"]],"mutually_exclusive":["favour_the_ports"],"ai":{"base":50,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"flag":"zin_coldor_open_call_steadings"},{"tooltip":"Opens the decision Call the Steadings."},{"call":"zin_cold_add_lean_all","args":{"value":10}},{"swap_spirit":["ports_against_interior","steadings_ascendant"]}]},
+    {"key":"law_of_the_long_winter","name":"Law of the Long Winter","desc":"The bread-right is written down as law: in a hard winter the crown opens its granaries to every hearth of the Cold Lands, Melkgard's too.","icon":"scroll_sealed","x":97,"y":2,"days":70,"prerequisite":[["the_long_winters"]],"ai":{"base":40},"filters":["political"],"effects":[{"flag":"zin_cold_winter_stores"},{"flag":"zin_coldor_long_winter_law"},{"tooltip":"The crown may send bread to Melkgard in a hard winter whatever its course with the march."},{"add_spirit":"law_of_the_long_winter_spirit"}]},
+    {"key":"high_crown_of_the_north","name":"High Crown of the North","desc":"With the clans' fires lit from the crown's and the Kept Fire reaching across the ice, King Aldor takes the title his fathers never dared: High King of the North.","icon":"snow_peak","x":81,"y":6,"days":70,"prerequisite":[["the_three_voices_heard"]],"available":[{"or":[{"focus_done":"favour_the_ports"},{"focus_done":"favour_the_steadings"}]},{"focus_done":"the_relighting"},{"variable":{"name":"zin_cold_accord_reach","above":24}}],"ai":{"base":40},"filters":["political"],"effects":[{"flag":"zin_coldor_high_crown"},{"tooltip":"The clans heed a High King: they may be asked into the Kept Fire once they lean to Fandanar at 40, not 50."},{"swap_spirit":["winter_crown_spirit","high_crown_of_the_north_spirit"]},{"call":"zin_cold_add_lean_all","args":{"value":3}}]},
+    {"key":"the_last_bridge","name":"The Last Bridge","desc":"The Last Bridge is the road the south's convicts walk north, and the holds of the Given are where it ends. The crown takes the holds' business into its own hands.","icon":"bridge_oaths","x":18,"y":1,"days":35,"prerequisite":[["winter_crown"]],"ai":{"base":50},"filters":["political"],"effects":[{"flag":"zin_holds_open"},{"call":"zin_holds_raise_free","args":{"kind":3}},{"tooltip":"A road-hold is raised on the Last Bridge."}]},
+    {"key":"the_tally_masters_office","name":"The Tally-Master's Office","desc":"One man counts the Given in and counts them out, and answers only to the King: the Tally-Master.","icon":"seal_chancellor","x":5,"y":2,"days":35,"prerequisite":[["the_last_bridge"]],"ai":{"base":50},"filters":["political"],"effects":[{"flag":"zin_holds_office"},{"call":"zin_holds_add_guard","args":{"value":0.2}},{"add_spirit":"tally_office"}]},
+    {"key":"the_mine_holds","name":"The Three Holds","desc":"A hold at the mines, a hold in the timber and a hold on the road: each needs walls, guards and a tally of its own.","icon":"mine_cart","x":4,"y":3,"days":70,"prerequisite":[["the_tally_masters_office"]],"ai":{"base":50},"filters":["industry"],"effects":[{"flag":"zin_holds_mines_open"},{"flag":"zin_holds_timber_open"},{"flag":"zin_holds_roads_open"},{"call":"zin_holds_raise_free","args":{"kind":1}},{"tooltip":"Opens the decisions Raise a Mine-Hold, Raise a Timber-Hold and Raise a Road-Hold."}]},
+    {"key":"compact_with_the_south","name":"Compact with the South","desc":"Every southern crown of men is offered the Exile Compact: send us your convicts, pay their bread, and take a share of the hold's iron.","icon":"charter_wall","x":16,"y":2,"days":35,"prerequisite":[["the_last_bridge"]],"ai":{"base":50},"filters":["political"],"effects":[{"call":"zin_holds_offer_compacts"},{"flag":"zin_coldor_open_bread_on_time"},{"tooltip":"From 1755 the mission The Bread-Price on Time runs each year."}]},
+    {"key":"tally_guard_companies","name":"Tally-Guard Companies","desc":"Guards for the holds, and a watch on the north bank where the runaways cross.","icon":"spear_levy","x":6,"y":3,"days":35,"prerequisite":[["the_tally_masters_office"]],"ai":{"base":40},"filters":["army"],"effects":[{"call":"zin_holds_add_guard","args":{"value":0.3}},{"flag":"zin_holds_north_watch"},{"tooltip":"Opens the decision Fortify the Holds."}]},
+    {"key":"the_holds_at_court","name":"What Are the Holds For?","desc":"The holds stand. Now the court must say what they are for: iron, freedom earned by work, or a trade.","icon":"council_table","x":15,"y":3,"days":35,"prerequisite":[["compact_with_the_south"]],"available":[{"focus_done":"the_mine_holds"}],"ai":{"base":50},"filters":["political"],"effects":[{"event":"holds_at_court"}]},
+    {"key":"the_iron_tally","name":"The Iron Tally","desc":"The holds are for iron. Terms are long, the shafts go deeper, and a rising is answered with an example.","icon":"forge_anvil","x":15,"y":4,"days":70,"prerequisite":[["the_holds_at_court"]],"mutually_exclusive":["the_right_of_the_fire","the_hold_market"],"ai":{"base":40,"modifiers":[{"add":40,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["industry"],"effects":[{"flag":"zin_holds_way_iron"},{"call":"zin_holds_add_temper","args":{"value":5}},{"call":"zin_frost_hall_tally_focus_large"},{"tooltip":"Opens the decisions Make an Example and Sink a New Shaft."}]},
+    {"key":"chains_for_the_white_host","name":"Chains for the White Host","desc":"Companies of the Given march under tally-guards, and the hold's terms are counted in years of service.","icon":"levy_muster","x":14,"y":5,"days":35,"prerequisite":[["the_iron_tally"]],"ai":{"base":30},"filters":["army","manpower"],"effects":[{"flag":"zin_holds_penal_levies"},{"tooltip":"Opens the decision Penal Levies: companies of the Given under tally-guards."}]},
+    {"key":"the_right_of_the_fire","name":"The Right of the Fire","desc":"A Given who works his term earns the right to sit at a hearth again. The guest-fire men call it the first law kept.","icon":"beacon","x":19,"y":4,"days":70,"prerequisite":[["the_holds_at_court"]],"mutually_exclusive":["the_iron_tally","the_hold_market"],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["stability"],"effects":[{"flag":"zin_holds_way_fire"},{"call":"zin_holds_add_temper","args":{"value":-10}},{"popularity":{"ideology":"council","value":0.03}},{"call":"zin_frost_hall_guest_focus_large"},{"tooltip":"Opens the decision The Right of the Fire."}]},
+    {"key":"free_men_of_the_north","name":"Free Men of the North","desc":"The freed do not go home: they settle the wild ice beside the holds, and Holomar's charter stands. The slavery ends; the exile stays.","icon":"charter_golden","x":18,"y":5,"days":70,"prerequisite":[["the_right_of_the_fire"]],"ai":{"base":40},"filters":["stability","manpower"],"effects":[{"flag":"zin_holds_free_men"},{"call":"zin_holds_release","args":{"value":20}},{"call":"zin_holds_add_temper","args":{"value":-15}},{"call":"zin_pp_men_settle_open","needs":["hook:settle_wild"]},{"add_spirit":"free_men_spirit"}]},
+    {"key":"the_hold_market","name":"The Hold Market","desc":"The holds are a market: labour by contract, penal companies for hire, and the south bound to the north by debt.","icon":"market_stalls","x":12,"y":4,"days":70,"prerequisite":[["the_holds_at_court"]],"mutually_exclusive":["the_iron_tally","the_right_of_the_fire"],"ai":{"base":20,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"flag":"zin_holds_way_market"},{"flag":"zin_holds_labour_trade"},{"flag":"zin_holds_penal_hire"},{"tooltip":"Opens the decisions Labour Contracts and Penal Companies for Hire."}]},
+    {"key":"masters_of_the_chain_trade","name":"The Bread Debt","desc":"A Compact realm that owes the bread-price owes it in something: its roads, its arms or its share of the hold.","icon":"ledger_coins","x":10,"y":4,"days":35,"prerequisite":[["the_holds_at_court"]],"ai":{"base":30},"filters":["political"],"effects":[{"flag":"zin_coldor_open_bread_debt"},{"tooltip":"Opens the decision Call in the Bread Debt."}],"available":[{"or":[{"focus_done":"the_hold_market"},{"focus_done":"the_iron_tally"}]}]},
+    {"key":"the_price_of_the_dead","name":"The Price of the Dead","desc":"A visitor in red comes to the Tally-Master by night, asking what the dead of the holds are worth.","icon":"grave_field","x":17,"y":3,"days":35,"prerequisite":[["compact_with_the_south"]],"available":[{"or":[{"flag":"zin_holds_necromancer_came"},{"raw":"shadow > 0.29"}]}],"ai":{"base":5,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"event":"red_visitor"}]},
+    {"key":"the_unchained_steadings","name":"The Unchained Steadings","desc":"Some runaways never reached Melkgard. They live free and armed somewhere on the ice, and every escape goes to them now.","icon":"scout_lantern","x":1,"y":5,"days":35,"prerequisite":[["the_holds_neighbours"]],"needs":["realm:udrav"],"ai":{"base":30},"filters":["political"],"effects":[{"flag":"zin_coldor_open_find_steadings"},{"tooltip":"Opens the mission Find the Unchained Steadings."}]},
+    {"key":"the_split_tally","name":"The Split Tally","desc":"Holomar buys out the terms of Given who have kin with silver. The Tally-Master calls it a split tally.","icon":"coin_chest","x":7,"y":5,"days":35,"prerequisite":[["the_holds_neighbours"]],"available":[{"focus_done":"compact_with_the_south"}],"needs":["realm:holomar"],"ai":{"base":30},"filters":["political"],"effects":[{"event":"split_tally"}]},
+    {"key":"melkgard_question","name":"The Melkgard Question","desc":"Melkgard refused the crown in 4A 850 and has held the march-forts of the upper Fandan against it for the Forty Winters since. The Frost-Hall counts the forts on both banks.","icon":"fort_wall","x":50,"y":1,"days":35,"ai":{"base":50},"filters":["political"],"effects":[{"event":"forty_winters"},{"flag":"zin_coldor_open_march_forts"},{"tooltip":"Opens the decision Man the March Forts."}],"prerequisite":[["the_war_of_the_runaways"]]},
+    {"key":"border_forts_of_coldor","name":"The March Forts Manned","desc":"Stenald Vordair takes the forts on our bank and the winter host that keeps them: snow-runners on skis and sledges, raised from the steadings for the march.","icon":"fort_wall","x":51,"y":2,"days":35,"prerequisite":[["melkgard_question"]],"ai":{"base":50},"filters":["political"],"effects":[{"call":"zin_coldor_seat_stenald"},{"flag":"zin_coldor_open_winter_host"},{"tooltip":"Opens the decision Raise the Winter Host (twice at most)."},{"building":{"type":"bunker","level":1,"where":"isengard_march"}}]},
+    {"key":"marriage_across_the_march","name":"A Marriage Across the March","desc":"Warlord Haldok Isenmar has a daughter and no son. A match with his house would do more for the march than ten forts.","icon":"two_crowns","x":45,"y":2,"days":35,"prerequisite":[["melkgard_question"]],"ai":{"base":40},"filters":["political"],"effects":[{"event_for":{"country":"Melkgard","key":"zin_cold.33"}}]},
+    {"key":"the_iron_hand","name":"The Iron Hand","desc":"Melkgard will swear only at the sword's point. The forts may be fought for, and the Winter Charter comes after.","icon":"sword_shield","x":51,"y":3,"days":35,"prerequisite":[["border_forts_of_coldor"]],"mutually_exclusive":["the_open_hand"],"ai":{"base":40,"modifiers":[{"add":40,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"flag":"zin_cold_iron_hand"},{"call":"zin_frost_hall_tally_focus_small"},{"tooltip":"The March Forts may be fought."}]},
+    {"key":"the_open_hand","name":"The Open Hand","desc":"Bread in hard winters, the crown's ember at the Thaw, and no hosts on the march. Melkgard will come in when it is ready to.","icon":"olive_branch","x":45,"y":3,"days":35,"prerequisite":[["marriage_across_the_march"]],"mutually_exclusive":["the_iron_hand"],"ai":{"base":40,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"flag":"zin_cold_open_hand"},{"call":"zin_frost_hall_guest_focus_small"},{"tooltip":"Opens the decisions Carry the Ember to Vindklev and Bread for Melkgard."}]},
+    {"key":"the_march_forts","name":"The March Forts","desc":"The Forty Winters end where they began, at the forts of the upper Fandan. Whoever wins the border war keeps the fort states on both banks.","icon":"pass_fort","x":49,"y":4,"days":35,"prerequisite":[["the_iron_hand"]],"available":[{"check":"zin_cold_march_war_allowed"}],"ai":{"base":30,"modifiers":[{"add":30,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["army"],"effects":[{"call":"zin_cold_start_march_war"},{"tooltip":"The winner of the border war takes the fort state it fought for; held for a year, Melkgard stops counting it as its own."}]},
+    {"key":"charter_for_melkgard","name":"The Winter Charter","desc":"The Charter offers Melkgard a seat in the Kept Fire. Its sworn runaways stay under the gauntlet's law, and the Charter writes that law in.","icon":"charter_free","x":55,"y":2,"days":35,"prerequisite":[["melkgard_question"]],"ai":{"base":40},"filters":["political"],"effects":[{"event_for":{"country":"Melkgard","key":"zin_cold.30"}}],"available":[{"or":[{"focus_done":"the_open_hand"},{"focus_done":"the_march_forts"}]}]},
+    {"key":"melkgard_must_kneel","name":"Melkgard Must Kneel","desc":"Melkgard's last refusal ends the King's patience. The Winter Host marches, and this time it does not stop at the march.","icon":"siege_trebuchet","x":48,"y":5,"days":70,"prerequisite":[["the_march_forts"]],"available":[{"flag":"zin_cold_march_war_fought"},{"not":[{"global_flag":"zin_cold_isengard_sworn"}]},{"or":[{"global_flag":"zin_war_of_last_crowns"},{"check":"zin_coldor_dark_rising"}]},{"at_war":false}],"ai":{"base":20,"modifiers":[{"factor":0,"if":[{"check":"zin_cold_historical"}]}]},"filters":["annexation"],"effects":[{"flag":"zin_cold_conquest"},{"flag":"zin_glo_conqueror"},{"wargoal":{"target":"Melkgard","type":"puppet_wargoal_focus"}}]},
+    {"key":"walls_of_melkgard","name":"The Walls of Melkgard","desc":"Melkgard kneels as Coldor's March. Faaennar's captain must choose whether the plain kneels with it.","icon":"pass_fort","x":48,"y":6,"days":35,"prerequisite":[["melkgard_must_kneel"]],"available":[{"check":"zin_coldor_march_is_subject"}],"ai":{"base":50},"filters":["political","annexation"],"effects":[{"global_flag":"zin_coldor_march_kneels"},{"call":"zin_coldor_march_sworn"},{"event_for":{"country":"realm:faaennar","key":"free_plain"},"needs":["realm:faaennar"]}]},
+    {"key":"the_sky_iron","name":"The Sky-Iron Contract","desc":"The goblins of the Orewele warren dig iron that fell from the sky. Melkgard buys it now. The crown could buy it first.","icon":"mine_cart","x":53,"y":2,"days":35,"prerequisite":[["melkgard_question"]],"ai":{"base":40},"filters":["political"],"effects":[{"event_for":{"country":"Orewele","key":"sky_iron"}}]},
+    {"key":"northern_accord","name":"The Kept Fire","desc":"Coldor and Horidor have kept the old league of the north for generations. The King sends a rider to Horidor's hall to renew it, and opens the league's business to the crown's envoys.","icon":"alliance_rings","x":64,"y":1,"days":35,"ai":{"base":40},"filters":["political"],"effects":[{"flag":"zin_coldor_accord_decisions"},{"tooltip":"Opens the Kept Fire's decisions."},{"for_country":{"country":"Horidor","effects":[{"call":"zin_cold_add_lean","args":{"value":5}}]}}],"prerequisite":[["the_war_of_the_runaways"]]},
+    {"key":"kinship_with_horidor","name":"Kinship with Horidor","desc":"Horidor's walkers keep the guide-poles of the Neck Road. They will mark it for the crown's wagons, and take in the south's refugees without a quarrel.","icon":"handshake_oath","x":64,"y":2,"days":35,"prerequisite":[["northern_accord"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_cold_open_neck_road"},{"for_country":{"country":"Horidor","effects":[{"call":"zin_cold_add_lean","args":{"value":15}}]}},{"tooltip":"Horidor takes in refugees from the south without unrest, and passes Gunwyn's goodwill on to the crown."}]},
+    {"key":"envoys_to_the_steadings","name":"Envoys to the Steadings","desc":"Envoys go out to every steading with the crown's charters and the crown's bread. They cost less than they used to.","icon":"envoy","x":67,"y":2,"days":35,"prerequisite":[["northern_accord"]],"ai":{"base":40},"filters":["political"],"effects":[{"flag":"zin_coldor_accord_decisions"},{"flag":"zin_coldor_cheap_envoys"},{"tooltip":"The crown's envoys cost less."}]},
+    {"key":"open_the_accord","name":"Open the Kept Fire","desc":"Any clan that leans to Fandanar may now be asked into the Kept Fire.","icon":"banner_league","x":66,"y":3,"days":35,"prerequisite":[["envoys_to_the_steadings"]],"available":[{"focus_done":"kinship_with_horidor"}],"ai":{"base":40},"filters":["political"],"effects":[{"flag":"zin_coldor_accord_open"},{"tooltip":"Opens the invitations to the Kept Fire."}]},
+    {"key":"the_naepu_question","name":"The Hall of Many Lords","desc":"Seven lords sit in the hall of [FEA.GetName], and each has a price. Bought one by one, the hall comes into the Kept Fire with them.","icon":"council_table","x":65,"y":4,"days":35,"prerequisite":[["open_the_accord"]],"ai":{"base":40},"filters":["political"],"effects":[{"flag":"zin_coldor_open_buy_lord"},{"tooltip":"Opens the decision Buy a Lord of the Hall of Many Lords."}]},
+    {"key":"the_coast_towns","name":"The Coast Towns","desc":"Holdon and the coast towns of the Long Ice live by the oath-clans' crossings. Brought in cheaply, they hold the Long Ice's north bank for the crown.","icon":"fishing_boats","x":67,"y":4,"days":35,"prerequisite":[["open_the_accord"]],"ai":{"base":40},"filters":["political"],"effects":[{"for_country":{"country":"Holdon","effects":[{"call":"zin_cold_add_lean","args":{"value":15}}]}},{"call":"zin_long_ice_lean_oath_clans","args":{"value":15}}]},
+    {"key":"the_frozen_crown","name":"The Frozen Crown","desc":"The crown offers its protection to any clan that asks, sooner than its fathers dared: the clans become the crown's subjects and keep their fires.","icon":"ice_field","x":69,"y":5,"days":70,"prerequisite":[["the_naepu_question","the_coast_towns"]],"available":[{"variable":{"name":"zin_cold_accord_reach","above":24.99}}],"ai":{"base":40},"filters":["political"],"effects":[{"flag":"zin_coldor_frozen_crown"},{"tooltip":"The crown's protection may be offered once the Kept Fire's reach is 25, not 40."},{"call":"zin_cold_update_reach"}]},
+    {"key":"one_banner_of_the_ice","name":"One Banner of the Ice","desc":"From the Fandan to the far ice one banner flies over the steadings: the Kept Fire becomes One Banner of the Ice, with Coldor at its head for good.","icon":"banner_plain","x":69,"y":7,"days":70,"prerequisite":[["the_protection_offered"]],"available":[{"variable":{"name":"zin_cold_accord_reach","above":59.99}}],"ai":{"base":40},"filters":["political"],"effects":[{"flag":"zin_coldor_one_banner"},{"call":"zin_coldor_raise_one_banner"},{"add_spirit":"one_banner"}]},
+    {"key":"the_old_peoples","name":"The Old Peoples of the Ice","desc":"The yeti range in the deep winter, the giants toll the herd roads, the trolls hold the massif and the keel-halls walk the sea-ice. None of them answers to a crown. Some of them can be spoken to.","icon":"rune_stone","x":112,"y":1,"days":35,"ai":{"base":40},"filters":["political"],"effects":[{"flag":"zin_coldor_open_old_peoples"},{"tooltip":"Opens the Old Peoples' decisions."}],"prerequisite":[["the_frost_hall"]]},
+    {"key":"the_hunting_grounds","name":"Envoys to the Hunting Grounds","desc":"Envoys go into the deep winter with salt and iron, to ask the yeti for a hunting truce.","icon":"yeti_claw","x":107,"y":2,"days":35,"prerequisite":[["the_old_peoples"]],"ai":{"base":40},"filters":["political"],"effects":[{"event_for":{"country":"Yeti Lands","key":"zin_cold.51"}}]},
+    {"key":"the_frost_kings_hall","name":"Envoys to the Frost-King's Hall","desc":"The Frost-King of the giants holds his hall in the heights above the herd roads. He will hear an envoy who comes with gifts.","icon":"giant_hammer","x":109,"y":2,"days":35,"prerequisite":[["the_old_peoples"]],"ai":{"base":40},"filters":["political"],"effects":[{"event_for":{"country":"Nivaros","key":"zin_cold.52"}}]},
+    {"key":"trackers_in_the_snow","name":"Trackers in the Snow","desc":"Yeti trackers walk with our hosts in the deep winter, and the yeti keep their range off our steadings.","icon":"footprints_snow","x":107,"y":3,"days":35,"prerequisite":[["the_hunting_grounds"]],"available":[{"variable":{"name":"zin_cold_yeti_pact","above":0}}],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_cold_add_yeti_pact","args":{"value":1}},{"add_spirit":"yeti_trackers"},{"tooltip":"While the pact stands at two or more, the yeti range does not spread onto our states.","needs":["hook:yeti"]}]},
+    {"key":"giants_on_the_passes","name":"Giants on the Passes","desc":"The giants will break walls for the crown, for a season and a price.","icon":"mountain_pass","x":109,"y":3,"days":35,"prerequisite":[["the_frost_kings_hall"]],"available":[{"variable":{"name":"zin_cold_giant_pact","above":0}}],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_cold_add_giant_pact","args":{"value":1}},{"flag":"zin_coldor_open_hire_giants"},{"tooltip":"Opens the decision Hire the Giants' Hands."}]},
+    {"key":"hearth_and_height","name":"Hearth and Height","desc":"The old peoples swear by hearth and height: they will fight beside the crown against any host from outside the ice.","icon":"snow_peak","x":109,"y":4,"days":70,"prerequisite":[["trackers_in_the_snow","giants_on_the_passes"]],"ai":{"base":40},"filters":["political"],"effects":[{"if":{"limit":[{"variable":{"name":"zin_cold_yeti_pact","above":1}}],"then":[{"call":"zin_cold_add_yeti_pact","args":{"value":1}}]}},{"if":{"limit":[{"variable":{"name":"zin_cold_giant_pact","above":1}}],"then":[{"call":"zin_cold_add_giant_pact","args":{"value":1}}]}},{"tooltip":"A pact at its third level brings that people into our defensive wars."}]},
+    {"key":"the_herd_road_toll","name":"The Herd-Road Toll","desc":"Essenus and Titanos quarrel over the herd-road toll. The giants settle such things with a contest of stones, and the crown can stand witness.","icon":"herds","x":111,"y":3,"days":35,"prerequisite":[["the_frost_kings_hall"]],"needs":["hook:giants"],"ai":{"base":30},"filters":["political"],"effects":[{"call":"zin_pp_giants_contest_open"},{"for_country":{"country":"realm:essenus","effects":[{"call":"zin_cold_add_lean","args":{"value":15}}]}},{"for_country":{"country":"Kvittumm","effects":[{"call":"zin_cold_add_lean","args":{"value":15}}]}}]},
+    {"key":"the_trolls_bargain","name":"The Troll's Bargain","desc":"Olsuaon's torches burn on the massif to keep the trolls in their caves. Its lords ask the crown to share the cost.","icon":"troll_club","x":125,"y":2,"days":35,"prerequisite":[["the_old_peoples"]],"needs":["realm:olsuaon"],"ai":{"base":30},"filters":["political"],"effects":[{"event_for":{"country":"realm:olsuaon","key":"troll_watch"}}]},
+    {"key":"the_keel_halls","name":"The Keel-Halls","desc":"Portogalor's keel-halls raid Grindok's coast for Melkgard's silver. They can be paid more to stay home, or raided back in a bitter winter.","icon":"orc_axe","x":121,"y":2,"days":35,"prerequisite":[["the_old_peoples"]],"needs":["realm:grindok"],"ai":{"base":30},"filters":["political"],"effects":[{"flag":"zin_coldor_open_tusk_tribute"},{"flag":"zin_coldor_open_raid_keel_halls"},{"tooltip":"Opens the decision Pay the Tusk-Tribute, and in a bitter winter Raid the Keel-Halls."}]},
+    {"key":"the_western_ports","name":"The Western Ports","desc":"The coasting ships of the west coast take the crown's timber and furs to the southern markets: Poloto at the Fandan mouth, Vindael on the strait.","icon":"harbour_lake","x":30,"y":2,"days":35,"ai":{"base":40},"filters":["navy"],"effects":[{"event":"carriers_trade"}],"prerequisite":[["the_last_bridge"]]},
+    {"key":"harbour_masters_charter","name":"The Harbour-Master's Charter","desc":"Yorim Siulair, Harbour-Master of Fandanar, carries a charter to Poloto: the Fandan mouth under the crown's protection, its own law kept.","icon":"seal_wax","x":29,"y":3,"days":35,"prerequisite":[["the_western_ports"]],"ai":{"base":40},"filters":["navy"],"effects":[{"call":"zin_coldor_seat_alorio"},{"flag":"zin_coldor_open_protect_poloto"},{"tooltip":"Opens the decision Offer Poloto the Crown's Protection."},{"add_spirit":"harbour_charter"}]},
+    {"key":"the_vindael_question","name":"The Vindael Question","desc":"Vindael's free harbours carry half the north's trade. A harbour compact would carry it under the crown's flag.","icon":"harbour_lake","x":27,"y":3,"days":35,"prerequisite":[["the_western_ports"]],"ai":{"base":40},"filters":["political"],"effects":[{"event_for":{"country":"Vindael","key":"zin_cold.71"}}]},
+    {"key":"timber_for_the_west","name":"Timber for the West","desc":"The western crowns build ships and pay for timber in silver. The cold forests have more timber than anyone needs.","icon":"timber_mill","x":31,"y":4,"days":35,"prerequisite":[["harbour_masters_charter","the_vindael_question"]],"ai":{"base":40},"filters":["navy"],"effects":[{"flag":"zin_cold_timber_market"},{"tooltip":"Opens the decision Sell Timber to the West."}]},
+    {"key":"the_western_dam","name":"The Western Dam","desc":"Veheland's dam holds the western river, and its dues are the price of the crossing. The crown can pay them, or take the dam.","icon":"canal_lock","x":35,"y":3,"days":35,"prerequisite":[["the_western_ports"]],"needs":["realm:veheland"],"ai":{"base":30},"filters":["political"],"effects":[{"event_for":{"country":"realm:veheland","key":"western_dam"}}]},
+    {"key":"greefes_pilots","name":"Greefe's Pilots","desc":"Greefe's reef pilots know every shoal of the west coast, and its quarrel with Vindael over the seal-grounds is older than the crown.","icon":"sea_charts","x":25,"y":4,"days":35,"prerequisite":[["the_vindael_question"]],"needs":["realm:greefe"],"ai":{"base":30},"filters":["political"],"effects":[{"flag":"zin_coldor_open_greefe_pilots"},{"tooltip":"Opens the decision Hire Greefe's Pilots."},{"for_country":{"country":"Vindael","effects":[{"call":"zin_cold_add_lean","args":{"value":10}}]}}]},
+    {"key":"northern_squadrons","name":"The Shipwrights of Alorio","desc":"The yards of the cold coast build cogs and galleys for the crown, and Brannar of the Cold Coast is given a flotilla of them.","icon":"shipwright_yard","x":31,"y":5,"days":35,"prerequisite":[["timber_for_the_west"]],"ai":{"base":30},"filters":["navy"],"effects":[{"flag":"zin_coldor_open_alorio"},{"tooltip":"The workshop The Shipwrights of Alorio may be founded."},{"call":"zin_coldor_recruit","args":{"character":"harl"}},{"building":{"type":"dockyard","level":1,"where":"random_coastal"}},{"for_country":{"country":"Vindael","effects":[{"call":"zin_cold_add_lean","args":{"value":5}}]}}]},
+    {"key":"iron_and_furs","name":"Iron and Furs","desc":"The forges of Fandanar make the arms and the winter gear of every host of the north. The crown takes them under its own hand.","icon":"mine_cart","x":23,"y":2,"days":35,"prerequisite":[["the_last_bridge"]],"ai":{"base":40},"filters":["industry"],"effects":[{"flag":"zin_coldor_open_forges"},{"tooltip":"The workshop The Forges of Fandanar may be founded."},{"building":{"type":"arms_factory","level":1,"where":"capital"}},{"call":"zin_frost_hall_tally_focus_small"}]},
+    {"key":"winter_stores","name":"Winter Stores","desc":"Granaries in every steading, filled in the summer: a hard winter costs the crown half as much bread.","icon":"granary","x":105,"y":3,"days":35,"prerequisite":[["every_steading_its_stores","the_crowns_granaries"]],"ai":{"base":40},"filters":["industry"],"effects":[{"flag":"zin_cold_winter_stores"},{"tooltip":"Feeding a steading in a hard winter costs less."}]},
+    {"key":"the_under_roads","name":"The Under-Roads","desc":"Dountumm's dwarves keep the under-roads beneath the Hendair Hills, and sell passage to whoever pays.","icon":"abyss_stair","x":22,"y":3,"days":35,"prerequisite":[["iron_and_furs"]],"ai":{"base":30},"filters":["political"],"effects":[{"event_for":{"country":"Dountumm","key":"under_roads"}}]},
+    {"key":"sledge_roads","name":"The Sledge Roads","desc":"Sledge roads packed hard over the snow join the steadings to the forges.","icon":"roads_paved","x":21,"y":4,"days":35,"prerequisite":[["the_under_roads"]],"ai":{"base":30},"filters":["industry"],"effects":[{"flag":"zin_coldor_open_sledge_road"},{"tooltip":"Opens the decision Lay a Sledge Road."},{"building":{"type":"infrastructure","level":1,"where":"capital"}}]},
+    {"key":"beyond_the_last_steading","name":"Beyond the Last Steading","desc":"North-west of the last steading the maps stop. Edrun of the Far Ice has walked farther than anyone living, and the crown sends him to chart it.","icon":"compass_rose","x":114,"y":2,"days":35,"prerequisite":[["the_old_peoples"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_cold_chart_far_ice"},{"call":"zin_coldor_recruit","args":{"character":"ysolde"}}]},
+    {"key":"wardens_of_the_far_ice","name":"Wardens of the Far Ice","desc":"Wardens keep the white road across the far ice and trade with the hunters at its end. If anything is found in the ice, they will be the first to know.","icon":"scout_lantern","x":114,"y":3,"days":35,"prerequisite":[["beyond_the_last_steading"]],"ai":{"base":40},"filters":["political"],"effects":[{"flag":"zin_coldor_far_wardens"},{"tooltip":"If a stranger is found in the far ice, the crown may send its wardens to watch over him."},{"add_spirit":"far_ice_wardens"},{"for_country":{"country":"Kvittumm","effects":[{"call":"zin_cold_add_lean","args":{"value":5}}]}}]},
+    {"key":"word_from_the_far_ice","name":"Word from the Far Ice","desc":"The herders of the far north-west say a household nurses a man they found in the ice. They call him Yorn.","icon":"ice_cavern","x":113,"y":4,"days":35,"prerequisite":[["wardens_of_the_far_ice"]],"available":[{"global_flag":"zin_einar_awake"}],"allow_branch":[{"global_flag":"zin_einar_awake"}],"ai":{"base":40},"filters":["political"],"effects":[{"event":"word_far_ice"}]},
+    {"key":"provisions_for_the_stranger","name":"Provisions for the Stranger","desc":"Sledges of bread and furs go out to the household that keeps the man from the ice.","icon":"granary","x":112,"y":5,"days":35,"prerequisite":[["word_from_the_far_ice"]],"available":[{"check":"zin_coldor_before_stage_3"}],"ai":{"base":20,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"call":"zin_einar_add_regard","args":{"value":10}},{"call":"zin_cold_reward_ice_host","args":{"value":10}}]},
+    {"key":"the_houseless_king","name":"The King Without a House","desc":"The tale of the man from the ice is told at the Frost Moot. Every clan that leans to Fandanar hears it from the crown's own skalds.","icon":"crown_hailed","x":114,"y":5,"days":35,"prerequisite":[["word_from_the_far_ice"]],"available":[{"global_flag":"zin_einar_war_king"}],"ai":{"base":30},"filters":["political"],"effects":[{"call":"zin_einar_add_renown","args":{"value":3}},{"call":"zin_coldor_tale_at_moot"}]},
+    {"key":"the_silent_castle","name":"Legends of the Silent Castle","desc":"Traders speak of a castle in the frozen north, and a light that does not fail. The crown leaves it in peace, and the hall remembers it.","icon":"castle_ice","x":117,"y":2,"days":35,"prerequisite":[["the_old_peoples"]],"ai":{"base":40},"filters":["political"],"effects":[{"flag":"zin_cold_hall_respected"},{"non_aggression":"Pertolor"}]},
+    {"key":"guides_of_the_snow","name":"Guides of the Snow","desc":"Guides who know the way to the hall in the Vale, and will take anyone there who pays.","icon":"scout_lantern","x":116,"y":3,"days":35,"prerequisite":[["the_silent_castle"]],"ai":{"base":20,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"flag":"zin_cold_guides_north"},{"call":"zin_coldor_pertolor_guides"}]},
+    {"key":"watch_fires_of_the_north","name":"Watch-Fires of the North","desc":"Watch-fires along the north coast, and riders ready to carry word of strangers in the snow to the hall.","icon":"beacon","x":118,"y":3,"days":35,"prerequisite":[["the_silent_castle"]],"ai":{"base":40},"filters":["political"],"effects":[{"flag":"zin_cold_watch_fires"},{"tooltip":"If strangers are seen in the snow, the crown may warn the hall."}]},
+    {"key":"guard_outside_the_hall","name":"Stand Guard Outside the Hall","desc":"The crown's own men stand guard outside the hall in the Vale, and turn away anyone the hall would not have let in.","icon":"frozen_gate","x":117,"y":4,"days":35,"prerequisite":[["guides_of_the_snow","watch_fires_of_the_north"]],"available":[{"not":[{"global_flag":"zin_horos_dead"}]},{"flag":"zin_cold_hall_respected"}],"ai":{"base":20,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"event_for":{"country":"Pertolor","key":"zin_cold.61"}}]},
+    {"key":"the_empty_hall","name":"The Empty Hall","desc":"The keeper of the hall is dead and the hall stands empty. The wardens of the pass ask the crown to stand with them.","icon":"empty_throne","x":119,"y":4,"days":35,"prerequisite":[["guides_of_the_snow","watch_fires_of_the_north"]],"available":[{"global_flag":"zin_horos_dead"},{"exists":"Pertolor"}],"allow_branch":[{"global_flag":"zin_horos_dead"}],"ai":{"base":30},"filters":["political"],"effects":[{"event":"empty_hall"},{"guarantee":"Pertolor"},{"tooltip":"Coldor stands on the wardens' side when the Empty Hall is settled."}]},
+    {"key":"the_world_beyond_the_ice","name":"The World Beyond the Ice","desc":"The south goes to war, and the bread-price that feeds the holds stops coming. The Cold Lands must choose what they are to the burning world.","icon":"map_unrolled","x":52,"y":10,"days":14,"available":[{"or":[{"global_flag":"zin_war_of_last_crowns"},{"global_flag":"zin_western_crossing"}]}],"ai":{"base":50},"filters":["political"],"effects":[{"event":"grain_stops"}]},
+    {"key":"stand_apart","name":"The Cold Lands Stand Apart","desc":"The Kept Fire takes no part in the south's wars. No hearth of the league is called to fight abroad, and the refugees who come over the Neck Road are taken in.","icon":"frozen_gate","x":46,"y":11,"days":14,"prerequisite":[["the_world_beyond_the_ice"]],"mutually_exclusive":["timber_and_ships","the_white_companies"],"ai":{"base":40,"modifiers":[{"add":60,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"flag":"zin_cold_route_apart"},{"call":"zin_coldor_guard_the_league"}]},
+    {"key":"the_winter_wall","name":"The Winter Wall","desc":"The crossings of the Long Ice are shut to every southern host, and the league pays the bridge guards.","icon":"fort_wall","x":45,"y":12,"days":35,"prerequisite":[["stand_apart"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_coldor_close_crossings"},{"add_spirit":"winter_wall"}]},
+    {"key":"timber_and_ships","name":"Timber and Ships for the West","desc":"The West needs ships and the timber to build them. The crown sells both, without stint and without asking what they are for.","icon":"timber_mill","x":50,"y":11,"days":14,"prerequisite":[["the_world_beyond_the_ice"]],"mutually_exclusive":["stand_apart","the_white_companies"],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"flag":"zin_cold_route_crossing"},{"tooltip":"Timber may be sold to the West with no wait between sales."}]},
+    {"key":"a_share_of_the_plunder","name":"A Share of the Plunder","desc":"The Western Crossing is going to win. The crown sails with it, for a share of what it takes.","icon":"coin_chest","x":49,"y":12,"days":35,"prerequisite":[["timber_and_ships"]],"available":[{"global_flag":"zin_western_crossing"},{"at_war":false}],"ai":{"base":30},"filters":["political"],"effects":[{"call":"zin_cold_join_crossing"}]},
+    {"key":"the_white_companies","name":"The White Companies","desc":"Companies of volunteers in white furs sail south under Kolek Vaesing for the Golden Cause.","icon":"banner_league","x":54,"y":11,"days":14,"prerequisite":[["the_world_beyond_the_ice"]],"mutually_exclusive":["stand_apart","timber_and_ships"],"ai":{"base":20,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"flag":"zin_cold_route_companies"},{"call":"zin_coldor_join_golden_cause"},{"tooltip":"Opens the decision Sail the White Companies."}]},
+    {"key":"answer_the_heirs_call","name":"Answer the Heir's Call","desc":"The heir has come back, and calls every free hearth to his banner. The White Companies answer.","icon":"ship_voyage","x":53,"y":12,"days":35,"prerequisite":[["the_white_companies"]],"available":[{"global_flag":"zin_einar_returned"}],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_cold_sail_white_companies"},{"call":"zin_einar_join_coalition"}]},
+    {"key":"the_north_remembers","name":"The North Remembers","desc":"The war is over. Whatever the south remembers, the north will remember who stood where, and the crown takes its seat at the Oath-Oak with the rest.","icon":"book_lore","x":56,"y":11,"days":35,"prerequisite":[["the_world_beyond_the_ice"]],"available":[{"or":[{"focus_done":"the_ships_sold"},{"focus_done":"the_winter_wall"},{"focus_done":"a_share_of_the_plunder"},{"focus_done":"answer_the_heirs_call"}]},{"or":[{"global_flag":"zin_einar_crowned"},{"global_flag":"zin_afrit_dead"}]}],"ai":{"base":40},"filters":["political"],"effects":[{"global_flag":"zin_coldor_north_remembers"},{"event":"peace_of_orsevel"}]},
+    {"key":"songs_of_the_long_dark","name":"Songs of the Long Dark","desc":"The songs the clans sing through the Long Dark tell of a green north, of horse-meadows in the Fandan valley and halls of timber where the ice lies now. The fire-keepers of the Frost-Hall begin to ask the singers where the songs came from.","icon":"hymn_choir","x":81,"y":7,"days":70,"prerequisite":[["high_crown_of_the_north"]],"ai":{"base":15,"modifiers":[{"factor":0,"if":[{"at_war":true}]}]},"filters":["research","stability"],"effects":[{"call":"zin_deep_open_ice"},{"stability":0.03}]},
+    {"key":"ice_walkers","name":"Ice-Walkers","desc":"In the years when a mild winter lets the ice draw back, the oldest timbers and bronze come out of it on the Frozen Lands. The crown teaches walkers to go and look, with sleds, tents and the sense to turn back in time.","icon":"ice_cavern","x":81,"y":8,"days":70,"prerequisite":[["songs_of_the_long_dark"]],"ai":{"base":15,"modifiers":[{"factor":0,"if":[{"at_war":true}]}]},"filters":["army"],"effects":[{"flag":"zin_deep_walkers_trained"},{"army_experience":15}]},
+    {"key":"kin_over_the_neck","name":"Kin over the Neck","desc":"The clans of the western lands sing of a lost north under a name that sounds very like our own. Envoys go south over the Neck to compare the songs, and to find out whether the clans will hear us as kin.","icon":"courier_pilgrim","x":79,"y":9,"days":70,"prerequisite":[["ice_walkers"]],"available":[{"exists":"Gunwyn"}],"ai":{"base":10},"filters":["political"],"effects":[{"flag":"zin_deep_kin_neck"},{"opinion":{"target":"Gunwyn","modifier":"kin_neck_opinion","both_ways":true}}]},
+    {"key":"kin_over_the_sea","name":"Kin over the Sea","desc":"The chart-islanders have sea-words older than any chart, and some of them are words for things that only a man of the north would need. A ship goes west to the isles with a fire-keeper and a singer aboard.","icon":"island_shrine","x":81,"y":9,"days":70,"prerequisite":[["ice_walkers"]],"available":[{"exists":"Adel"}],"ai":{"base":10},"filters":["political"],"effects":[{"flag":"zin_deep_kin_sea"},{"opinion":{"target":"Adel","modifier":"kin_sea_opinion","both_ways":true}}]},
+    {"key":"the_sun_crown","name":"The Sun Crown","desc":"The hearth-stone of the old king's hall is in the crown's keeping, and the fire-keepers say that a crown over the ice may also be a crown over the fields that lay beneath it. The free steadings say they will see about that.","icon":"crown_radiant","x":80,"y":10,"days":105,"prerequisite":[["kin_over_the_neck"],["kin_over_the_sea"]],"available":[{"check":"zin_deep_holds_hearth_stone"}],"ai":{"base":20,"modifiers":[{"factor":0,"if":[{"at_war":true}]}]},"filters":["political","annexation"],"effects":[{"flag":"zin_deep_sun_crown_route"},{"political_power":50}]},
+    {"key":"the_frost_hall","name":"The Frost-Hall Convened","desc":"The King calls every voice of the hall to one fire: the granary men, the tally-guards and the fire-keepers. Whoever speaks first sets the year's tone.","icon":"council_table","x":96,"y":0,"days":35,"ai":{"base":60},"filters":["political"],"effects":[{"event":"split_fire"},{"call":"zin_frost_hall_centre_focus_small"}],"available":[{"focus_done":"winter_crown"}]},
+    {"key":"the_count_of_the_runaways","name":"The Count of the Runaways","desc":"The tally-guards count every Given who ran from the three holds to Melkgard's gauntlet. The count is longer than the King was told.","icon":"heir_rolls","x":69,"y":1,"days":35,"prerequisite":[["the_war_of_the_runaways"]],"ai":{"base":50},"filters":["political"],"effects":[{"event":"runaways_counted"}]},
+    {"key":"the_winter_campaign","name":"The Winter Campaign","desc":"The war will be fought on the snow, where Melkgard's forts cannot follow. The steadings send their spears to the crown.","icon":"levy_muster","x":69,"y":2,"days":70,"prerequisite":[["the_count_of_the_runaways"]],"ai":{"base":50},"filters":["political","war_support","army"],"effects":[{"call":"zin_coldor_raise_steading_spears"},{"army_experience":15},{"war_support":0.05},{"call":"zin_cold_add_lean_all","args":{"value":2}}]},
+    {"key":"the_vale_bound","name":"The Vale Bound to the Crown","desc":"Pertolor's vale is the road around Melkgard's forts. Its lords are given the crown's bread for as long as the road stays open.","icon":"river_ford","x":41,"y":2,"days":70,"prerequisite":[["pertolors_passage"]],"ai":{"base":40},"filters":["political","industry"],"effects":[{"for_country":{"country":"Pertolor","effects":[{"call":"zin_cold_add_lean","args":{"value":15}}]}},{"building":{"type":"infrastructure","level":1,"where":"random_owned"}}]},
+    {"key":"portogalors_raiders","name":"Portogalor's Raiders","desc":"Raiders from the keel-halls burn Grindok's beacons for Melkgard's silver. The beacon line cannot hold while they are paid.","icon":"banner_black","x":39,"y":2,"days":70,"prerequisite":[["the_beacon_line"]],"ai":{"base":40},"filters":["political"],"effects":[{"event":"portogalor_raiders"}]},
+    {"key":"melkgards_silver_exposed","name":"Melkgard's Silver Exposed","desc":"The raiders carried Melkgard's coin. The crown shows it at every moot: the gauntlet that shelters runaways also buys the burning of beacons.","icon":"coin_chest","x":39,"y":3,"days":70,"prerequisite":[["portogalors_raiders"]],"available":[{"focus_done":"the_count_of_the_runaways"}],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_cold_add_defiance","args":{"value":-5}},{"call":"zin_cold_add_lean_all","args":{"value":3}}]},
+    {"key":"the_iron_paid","name":"The Runaways Paid in Iron","desc":"The runaways stay in the gauntlet, but Melkgard pays for each one in iron at every Thaw. The crown counts the iron and swallows the rest.","icon":"forge_anvil","x":43,"y":2,"days":70,"prerequisite":[["terms_at_the_thaw"]],"ai":{"base":50},"filters":["political","stability"],"effects":[{"call":"zin_holds_add_temper","args":{"value":-5}},{"call":"zin_frost_hall_centre_focus_small"},{"stability":0.05}]},
+    {"key":"the_thaw_peace_kept","name":"The Thaw Peace Kept","desc":"The peace of the thaw holds a whole year. The clans who watched the war see a crown that was humbled and did not break.","icon":"olive_branch","x":42,"y":4,"days":70,"prerequisite":[["the_iron_paid"],["melkgards_silver_exposed","the_vale_bound"]],"ai":{"base":50},"filters":["political"],"effects":[{"call":"zin_cold_add_defiance","args":{"value":-10}},{"call":"zin_cold_add_lean_all","args":{"value":5}}]},
+    {"key":"the_plains_old_line","name":"The Plain's Old Line","desc":"Before the Forty Winters the crown's line ran across the Fandan to the Faaennar plain. The rolls of 4A 850 say so, and the host means to read them aloud there.","icon":"map_unrolled","x":71,"y":2,"days":70,"prerequisite":[["carry_the_fandan"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["war_support","annexation"],"effects":[{"claims_on":"realm:faaennar","needs":["realm:faaennar"]},{"war_support":0.05}]},
+    {"key":"the_plain_settled","name":"The Plain Settled","desc":"The plain's steadings are given the crown's seed and the crown's law. Those who swore to Melkgard are given a year to choose again.","icon":"farm_sowing","x":71,"y":3,"days":70,"prerequisite":[["the_plains_old_line"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","industry","manpower"],"effects":[{"building":{"type":"infrastructure","level":1,"where":"random_owned"}},{"call":"zin_cold_add_lean_all","args":{"value":-3}},{"manpower":3000}]},
+    {"key":"the_plain_is_the_crowns","name":"The Plain Is the Crown's","desc":"The Faaennar plain answers to Fandanar. The Forty Winters' line is gone, and the crown's granaries reach the river's far bank.","icon":"crown_iron","x":71,"y":4,"days":105,"prerequisite":[["the_plain_settled"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","stability","annexation","army"],"effects":[{"cores_on":"realm:faaennar","needs":["realm:faaennar"]},{"call":"zin_cold_add_defiance","args":{"value":10}},{"add_spirit":"plain_of_the_crown"}]},
+    {"key":"the_bread_right_written","name":"The Bread-Right Written","desc":"The granary men ask that the bread-right be written down: who opens the granaries, when, and for whom. A written right binds the King as well.","icon":"charter_golden","x":81,"y":2,"days":70,"prerequisite":[["queens_council"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_cold_add_lean_all","args":{"value":5}},{"call":"zin_frost_hall_centre_focus_small"}]},
+    {"key":"the_granary_rolls","name":"The Granary Rolls","desc":"Every granary of the crown is counted, sack by sack. The rolls show what the crown can give in a hard winter, and what it cannot.","icon":"ledger_coins","x":81,"y":3,"days":70,"prerequisite":[["the_bread_right_written"]],"ai":{"base":40},"filters":["political"],"effects":[{"event":"granary_rolls"}]},
+    {"key":"the_tally_guards_forts","name":"The Tally-Guards' Forts","desc":"The tally-guards ask for stone where they now have timber: forts on the roads out of the holds, so that the Given run nowhere.","icon":"fort_wall","x":83,"y":2,"days":70,"prerequisite":[["queens_council"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"call":"zin_holds_add_guard","args":{"value":1}},{"call":"zin_frost_hall_tally_focus_small"},{"building":{"type":"bunker","level":1,"where":"isengard_march"}}]},
+    {"key":"the_guard_doubled","name":"The Guard Doubled","desc":"A second company of tally-guards for every hold. The holds are quieter for it, and angrier.","icon":"sword_shield","x":83,"y":3,"days":70,"prerequisite":[["the_tally_guards_forts"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_holds_add_guard","args":{"value":2}},{"call":"zin_holds_add_temper","args":{"value":5}},{"call":"zin_frost_hall_tally_focus_small"}]},
+    {"key":"the_guest_fire_kept","name":"The Guest-Fire Kept","desc":"The fire-keepers win the King's ear: a fed slave is a guest of the hearth, and the holds must be run as if the first law still held.","icon":"feast_table","x":79,"y":3,"days":70,"prerequisite":[["the_guest_fires_question"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_frost_hall_guest_focus_small"},{"call":"zin_holds_add_temper","args":{"value":-8}}]},
+    {"key":"the_keepers_coal","name":"Belor's Ember","desc":"Belor's keepers carried an ember out of the Frost-Hall and shelter runaways by its light. The crown can ask for the ember back, or leave it burning.","icon":"lantern_chain","x":79,"y":4,"days":70,"prerequisite":[["the_guest_fire_kept"]],"ai":{"base":40},"filters":["political"],"effects":[{"for_country":{"country":"realm:belor","effects":[{"call":"zin_cold_add_lean","args":{"value":20}}]},"needs":["realm:belor"]},{"call":"zin_frost_hall_guest_focus_small"},{"call":"zin_holds_add_temper","args":{"value":-3}}]},
+    {"key":"the_box_respected","name":"The Iron Box Respected","desc":"Hendair keeps its iron in its own box, by a right older than the crown. The crown swears to leave the box shut, and Hendair swears to sell to no one else.","icon":"tribute_chest","x":57,"y":4,"days":70,"prerequisite":[["the_iron_box"]],"mutually_exclusive":["the_box_broken"],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_frost_hall_centre_focus_small"},{"stability":0.05},{"for_country":{"country":"realm:hendair","effects":[{"call":"zin_cold_add_lean","args":{"value":10}}]},"needs":["realm:hendair"]}]},
+    {"key":"the_box_broken","name":"The Iron Box Broken","desc":"Hendair's box is the crown's iron by any honest reckoning. The tally-guards are sent to open it.","icon":"chain_broken","x":59,"y":4,"days":70,"prerequisite":[["the_iron_box"]],"mutually_exclusive":["the_box_respected"],"ai":{"base":20,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"call":"zin_frost_hall_tally_focus_small"},{"event_for":{"country":"realm:hendair","key":"box_broken"},"needs":["realm:hendair"]}]},
+    {"key":"the_three_voices_heard","name":"The Three Voices Heard","desc":"The granary men, the tally-guards and the fire-keepers have each had their year. The King answers all three from the one seat.","icon":"regency_seals","x":81,"y":5,"days":70,"prerequisite":[["the_granary_rolls","the_guard_doubled","the_keepers_coal"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_frost_hall_centre_focus_large"},{"political_power":60}]},
+    {"key":"the_crowns_ember","name":"The Crown's Ember","desc":"An ember from the Frost-Hall is the crown's gift, and a gift taken is a bond. A clan that takes three embers is a clan that has sworn.","icon":"crown_gold","x":85,"y":2,"days":70,"prerequisite":[["the_relighting"]],"mutually_exclusive":["the_free_fires"],"ai":{"base":50},"filters":["political"],"effects":[{"flag":"zin_coldor_ember_crown"},{"call":"zin_frost_hall_tally_focus_small"},{"call":"zin_cold_update_reach"},{"tooltip":"A clan that takes the crown's ember comes nearer to the crown's protection."}]},
+    {"key":"the_free_fires","name":"The Free Fires","desc":"An ember is given, not sold. A clan that takes it owes the crown friendship, and nothing more.","icon":"staff_arcane","x":88,"y":2,"days":70,"prerequisite":[["the_relighting"]],"mutually_exclusive":["the_crowns_ember"],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"flag":"zin_coldor_ember_free"},{"call":"zin_frost_hall_guest_focus_small"},{"call":"zin_cold_add_lean_all","args":{"value":3}},{"tooltip":"A clan that takes the crown's ember comes nearer to the Kept Fire as a friend, never as a subject."}]},
+    {"key":"the_great_thaw","name":"The Great Thaw","desc":"This Thaw the crown sends embers to every clan at once, the far steadings with the near. Nobody living has seen it done.","icon":"ice_field","x":93,"y":2,"days":70,"prerequisite":[["the_relighting"]],"ai":{"base":50},"filters":["political"],"effects":[{"event":"great_thaw"},{"flag":"zin_coldor_open_great_thaw"},{"tooltip":"Opens the decision Call the Great Thaw."}],"available":[{"or":[{"focus_done":"the_crowns_ember"},{"focus_done":"the_free_fires"}]}]},
+    {"key":"the_withheld_ember","name":"The Withheld Ember","desc":"A clan that takes Melkgard's gifts is refused the crown's ember in front of the moot. Every other clan sees what the refusal costs.","icon":"lantern_chain","x":85,"y":3,"days":70,"prerequisite":[["the_crowns_ember"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_cold_add_defiance","args":{"value":-5}},{"call":"zin_frost_hall_tally_focus_small"},{"call":"zin_cold_add_lean_all","args":{"value":-2}},{"for_country":{"country":"Horidor","effects":[{"call":"zin_cold_add_lean","args":{"value":3}}]}}]},
+    {"key":"the_ember_bearers","name":"The Ember-Bearers","desc":"Riders sworn to the hall carry the embers on the winter roads in iron pots. Where they stop, the crown's word stops with them.","icon":"courier_pilgrim","x":91,"y":3,"days":70,"prerequisite":[["the_great_thaw"]],"ai":{"base":40},"filters":["political"],"effects":[{"for_country":{"country":"Horidor","effects":[{"call":"zin_cold_add_lean","args":{"value":5}}]}},{"for_country":{"country":"Fearno","effects":[{"call":"zin_cold_add_lean","args":{"value":5}}]}},{"call":"zin_cold_add_lean_all","args":{"value":2}}]},
+    {"key":"the_ember_roads","name":"The Ember Roads","desc":"The roads the ember-bearers ride are kept open all winter, with huts at every day's ride.","icon":"roads_paved","x":93,"y":3,"days":70,"prerequisite":[["the_great_thaw"]],"ai":{"base":40},"filters":["political","industry"],"effects":[{"building":{"type":"infrastructure","level":1,"where":"random_owned"}},{"building":{"type":"infrastructure","level":1,"where":"capital"}},{"call":"zin_cold_add_lean_all","args":{"value":2}},{"flag":"zin_coldor_open_ember_road"},{"tooltip":"Opens the decision Keep the Ember Road."}]},
+    {"key":"ember_to_vindklev","name":"The Ember to Vindklev","desc":"Under the Open Hand the crown sends an ember to Melkgard's own hall at Vindklev. If the warlord lights his fire from it, the Forty Winters are nearly over.","icon":"beacon","x":95,"y":3,"days":70,"prerequisite":[["the_great_thaw"]],"available":[{"flag":"zin_cold_open_hand"}],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_cold_add_defiance","args":{"value":-10}},{"call":"zin_frost_hall_guest_focus_small"}]},
+    {"key":"the_moot_of_embers","name":"The Moot of Embers","desc":"The clans whose fires came from the crown's ember sit at one moot with the crown. Each brings an ember from its own hearth.","icon":"concord_circle","x":93,"y":4,"days":70,"prerequisite":[["the_ember_bearers","ember_to_vindklev"]],"ai":{"base":40},"filters":["political"],"effects":[{"event":"moot_of_embers"},{"flag":"zin_coldor_open_moot_of_embers"},{"tooltip":"Opens the decision Sit the Moot of Embers."}]},
+    {"key":"the_hearth_kept_ember","name":"Embers from the Hearth Kept","desc":"The embers go from the hall's centre, not from the Tally's side nor the Guest Fire's. The hall itself is kept in the giving.","icon":"beacon","x":87,"y":4,"days":70,"prerequisite":[["the_free_fires"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_frost_hall_centre_focus_large"},{"call":"zin_cold_add_lean_all","args":{"value":4}}]},
+    {"key":"the_clans_relight","name":"The Clans Relight Freely","desc":"A clan that relights from its own fire is no longer insulted for it. Horidor and Naepu are the first to say so aloud.","icon":"tree_silver","x":89,"y":4,"days":70,"prerequisite":[["the_free_fires"]],"ai":{"base":40},"filters":["political"],"effects":[{"opinion":{"target":"Horidor","modifier":"opinion_friendship","both_ways":true}},{"opinion":{"target":"Fearno","modifier":"opinion_friendship","both_ways":true}},{"call":"zin_cold_add_lean_all","args":{"value":2}}]},
+    {"key":"the_embers_counted","name":"The Embers Counted","desc":"The fire-keepers write down every ember given and every one taken, Thaw by Thaw. A crown that counts its embers can be measured by them.","icon":"heir_rolls","x":90,"y":5,"days":70,"prerequisite":[["the_moot_of_embers","the_hearth_kept_ember","the_clans_relight"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_cold_update_reach"},{"call":"zin_cold_add_lean_all","args":{"value":3}},{"add_spirit":"ember_keepers"}]},
+    {"key":"the_suns_measure","name":"The Sun Crown's Measure","desc":"The oldest songs say the Sun Crown was given to whoever kept the most fires lit. The fire-keepers begin to say it of the Winter Crown.","icon":"crown_radiant","x":90,"y":6,"days":105,"prerequisite":[["the_embers_counted"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"flag":"zin_coldor_suns_measure"},{"call":"zin_cold_update_reach"},{"stability":0.05},{"tooltip":"The Fifth Age's Sun Crown counts the embers the clans took."}]},
+    {"key":"the_wedding_at_vindklev","name":"The Wedding at Vindklev","desc":"Haldok Isenmar's daughter marries into House Vording at Vindklev, under the gauntlet's banner and the Winter Crown's side by side.","icon":"bracelet_seal","x":44,"y":4,"days":70,"prerequisite":[["the_open_hand"]],"available":[{"flag":"zin_cold_open_hand"}],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"call":"zin_cold_add_defiance","args":{"value":-10}},{"opinion":{"target":"Melkgard","modifier":"opinion_friendship","both_ways":true}},{"flag":"zin_coldor_open_vindklev_gifts"},{"tooltip":"Opens the decision Gifts to Vindklev."}]},
+    {"key":"bread_for_melkgard","name":"Bread for Melkgard","desc":"Melkgard's march starved in the last hard winter while the crown's granaries stood full. This winter the carts cross the Fandan the other way.","icon":"granary","x":46,"y":4,"days":70,"prerequisite":[["the_open_hand"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","stability"],"effects":[{"call":"zin_cold_add_defiance","args":{"value":-8}},{"political_power":-25},{"stability":0.02}]},
+    {"key":"the_runaways_forgiven","name":"The Runaways Forgiven","desc":"The runaways who swore into the gauntlet may stay there. The crown stops counting them, and the tally-guards are told to stop asking.","icon":"footprints_snow","x":44,"y":5,"days":70,"prerequisite":[["the_wedding_at_vindklev"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"call":"zin_holds_add_temper","args":{"value":-5}},{"call":"zin_frost_hall_guest_focus_small"},{"call":"zin_cold_add_defiance","args":{"value":-5}}]},
+    {"key":"the_march_opened","name":"The March Opened","desc":"The gates of the march-forts stand open at the Thaw for traders and kin. Nobody on either bank remembers when that last happened.","icon":"frozen_gate","x":46,"y":5,"days":70,"prerequisite":[["the_wedding_at_vindklev","bread_for_melkgard"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","industry"],"effects":[{"building":{"type":"infrastructure","level":1,"where":"isengard_march"}},{"call":"zin_cold_add_defiance","args":{"value":-5}},{"call":"zin_cold_add_lean_all","args":{"value":2}}]},
+    {"key":"the_sky_iron_bought","name":"The Sky-Iron Bought","desc":"Orewele's goblins sell their sky-iron to Fandanar before Melkgard can bid. The crown's smiths have never worked anything like it.","icon":"market_stalls","x":53,"y":3,"days":70,"prerequisite":[["the_sky_iron"]],"ai":{"base":40},"filters":["political","industry"],"effects":[{"building":{"type":"arms_factory","level":1,"where":"capital"}},{"opinion":{"target":"Orewele","modifier":"opinion_friendship","both_ways":true}},{"call":"zin_cold_add_defiance","args":{"value":5}}]},
+    {"key":"the_gauntlets_law","name":"The Gauntlet's Law Written In","desc":"The Winter Charter writes the gauntlet's law into the Kept Fire: a runaway sworn to Melkgard stays sworn. The tally-men call it surrender. The fire-keepers call it the first law kept.","icon":"charter_shield","x":55,"y":3,"days":70,"prerequisite":[["charter_for_melkgard"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_cold_add_defiance","args":{"value":-10}},{"call":"zin_frost_hall_guest_focus_small"},{"tooltip":"Melkgard comes nearer to swearing to the Kept Fire."}]},
+    {"key":"kin_of_the_north","name":"Kin of the North","desc":"Melkgard sits in the Kept Fire as kin, not as a vassal. Its warlord keeps his forts and his gauntlet, and his host stands with the crown's.","icon":"handshake_oath","x":55,"y":4,"days":70,"prerequisite":[["the_gauntlets_law"]],"available":[{"or":[{"focus_done":"the_runaways_forgiven"},{"focus_done":"the_march_opened"},{"focus_done":"the_sky_iron_bought"}]},{"global_flag":"zin_cold_isengard_sworn"}],"ai":{"base":40},"filters":["political","stability"],"effects":[{"opinion":{"target":"Melkgard","modifier":"opinion_friendship","both_ways":true}},{"stability":0.05},{"add_spirit":"northern_kin"},{"call":"zin_cold_add_defiance","args":{"value":-10}}]},
+    {"key":"the_forty_winters_end","name":"The Forty Winters End","desc":"The Forty Winters are over without a battle to end them. The march-forts are kept by both banks, and the songs of the feud are sung as old songs.","icon":"olive_branch","x":55,"y":5,"days":105,"prerequisite":[["kin_of_the_north"]],"ai":{"base":40},"filters":["political","war_support"],"effects":[{"call":"zin_cold_add_lean_all","args":{"value":5}},{"call":"zin_cold_update_reach"},{"war_support":-0.05},{"political_power":75}]},
+    {"key":"the_winter_host_raised","name":"The Winter Host Raised","desc":"The snow-runners of the steadings are called to the march: skis, sledges and spears, and the King's pay for every winter they stand.","icon":"levy_muster","x":52,"y":4,"days":70,"prerequisite":[["the_iron_hand"]],"ai":{"base":40,"modifiers":[{"add":20,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","army"],"effects":[{"call":"zin_coldor_raise_winter_host"},{"army_experience":10},{"call":"zin_cold_add_defiance","args":{"value":5}}]},
+    {"key":"the_snow_runners","name":"The Snow-Runners","desc":"The Winter Host learns to fight where Melkgard's armoured riders cannot follow: across the frozen marsh, at night, on skis.","icon":"footprints_snow","x":52,"y":5,"days":70,"prerequisite":[["the_winter_host_raised"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"add_spirit":"snow_runners"},{"army_experience":10},{"for_country":{"country":"Pertolor","effects":[{"call":"zin_cold_add_lean","args":{"value":5}}]}}]},
+    {"key":"the_fort_line","name":"The Fort Line Held","desc":"Whatever the border war gives, the forts on the crown's bank are held in stone. The tally-guards and the Winter Host share their walls.","icon":"fort_wall","x":50,"y":5,"days":70,"prerequisite":[["the_march_forts"]],"ai":{"base":40,"modifiers":[{"add":20,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","war_support","army"],"effects":[{"building":{"type":"bunker","level":2,"where":"isengard_march"}},{"war_support":0.05},{"call":"zin_holds_add_guard","args":{"value":1}},{"flag":"zin_coldor_open_march_patrol"},{"tooltip":"Opens the decision Patrol the March."}]},
+    {"key":"the_march_war_won","name":"The March War Won","desc":"The fort states of the upper Fandan are the crown's. Melkgard has lost the war it fought for forty winters.","icon":"banner_league","x":51,"y":6,"days":70,"prerequisite":[["the_fort_line"],["the_snow_runners"]],"available":[{"flag":"zin_cold_march_war_fought"}],"ai":{"base":40},"filters":["political","war_support"],"effects":[{"call":"zin_cold_add_defiance","args":{"value":-15}},{"war_support":0.05},{"call":"zin_cold_add_lean_all","args":{"value":3}}]},
+    {"key":"the_runaways_returned","name":"The Runaways Returned","desc":"The gauntlet's sworn are given back to the holds. The tally-guards call it justice. The holds call it something else.","icon":"seal_wax","x":47,"y":7,"days":70,"prerequisite":[["walls_of_melkgard"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"call":"zin_holds_add_given","args":{"value":5}},{"call":"zin_holds_add_temper","args":{"value":10}},{"call":"zin_frost_hall_tally_focus_small"}]},
+    {"key":"the_march_captains","name":"The March Captains","desc":"Coldor's captains sit in Melkgard's forts beside its own. The March keeps its warlord, and the warlord keeps the crown's captains at his table.","icon":"sword_shield","x":49,"y":7,"days":70,"prerequisite":[["walls_of_melkgard"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","stability","army"],"effects":[{"call":"zin_holds_add_guard","args":{"value":1}},{"building":{"type":"bunker","level":1,"where":"isengard_march"}},{"stability":0.03}]},
+    {"key":"the_iron_march","name":"The Iron March","desc":"Melkgard is the crown's March, and the march of the whole north. The Winter Crown has an iron border at last.","icon":"crown_iron","x":48,"y":8,"days":105,"prerequisite":[["the_runaways_returned","the_march_captains"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","stability","army"],"effects":[{"add_spirit":"iron_march"},{"call":"zin_cold_update_reach"}]},
+    {"key":"a_league_of_equals","name":"A League of Equals","desc":"The old words: no hearth of the Kept Fire is called to a war abroad unasked, and the crown speaks for itself alone.","icon":"concord_circle","x":60,"y":3,"days":70,"prerequisite":[["crown_of_850"]],"mutually_exclusive":["the_crowns_league"],"ai":{"base":40},"filters":["political"],"effects":[{"flag":"zin_coldor_league_equals"},{"for_country":{"country":"Horidor","effects":[{"call":"zin_cold_add_lean","args":{"value":15}}]}},{"non_aggression":"Horidor"},{"call":"zin_frost_hall_guest_focus_small"}]},
+    {"key":"the_crowns_league","name":"The Crown's League","desc":"New words: the crown is the league's voice, and the league answers when the crown calls.","icon":"crown_witnesses","x":62,"y":3,"days":70,"prerequisite":[["crown_of_850"]],"mutually_exclusive":["a_league_of_equals"],"ai":{"base":40,"modifiers":[{"factor":1.5,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","war_support"],"effects":[{"flag":"zin_coldor_league_crown"},{"war_support":0.05},{"for_country":{"country":"Horidor","effects":[{"call":"zin_cold_add_lean","args":{"value":-5}}]}},{"call":"zin_cold_update_reach"}]},
+    {"key":"the_horidor_kin_sworn","name":"Horidor's Kin Sworn","desc":"Horidor's cairn-chief and the King swear the old kinship again on the cairn at the Neck. The crown guarantees Horidor's hearths.","icon":"handshake_oath","x":64,"y":3,"days":70,"prerequisite":[["kinship_with_horidor"]],"ai":{"base":40},"filters":["political"],"effects":[{"guarantee":"Horidor"},{"opinion":{"target":"Horidor","modifier":"opinion_friendship","both_ways":true}},{"for_country":{"country":"Horidor","effects":[{"call":"zin_cold_add_lean","args":{"value":5}}]}}]},
+    {"key":"the_winter_gifts","name":"The Winter Gifts","desc":"The envoys ride out with sledges of salt, iron and grain. A clan that refuses a gift in deep winter is a clan with full stores.","icon":"tribute_chest","x":68,"y":3,"days":70,"prerequisite":[["envoys_to_the_steadings"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_cold_add_lean_all","args":{"value":4}},{"political_power":-25}]},
+    {"key":"the_lords_courted","name":"The Lords of the Hall Courted","desc":"Naepu's Hall of Many Lords has seven lords and no king. The crown feasts the first two at Fandanar.","icon":"feast_table","x":65,"y":5,"days":70,"prerequisite":[["the_naepu_question"]],"ai":{"base":40},"filters":["political"],"effects":[{"for_country":{"country":"Fearno","effects":[{"call":"zin_cold_add_lean","args":{"value":10}}]}},{"political_power":-20},{"flag":"zin_coldor_open_feast_lords"},{"tooltip":"Opens the decision Feast the Lords of the Hall."}]},
+    {"key":"the_lords_bought","name":"The Lords Bought","desc":"Two lords were feasted. A third is paid, and the Hall's votes begin to go the crown's way.","icon":"coin_chest","x":65,"y":6,"days":70,"prerequisite":[["the_lords_courted"]],"ai":{"base":40},"filters":["political"],"effects":[{"for_country":{"country":"Fearno","effects":[{"call":"zin_cold_add_lean","args":{"value":10}}]}},{"variable":{"name":"zin_coldor_lords_bought","add":1}},{"tooltip":"One more lord of the Hall of Many Lords is bought."},{"flag":"zin_coldor_open_swear_lords"},{"tooltip":"Opens the decision Swear the Lords to the Fire."},{"flag":"zin_coldor_open_hall_vote"},{"tooltip":"Opens the decision The Hall Votes."}]},
+    {"key":"the_seventh_lord","name":"The Seventh Lord","desc":"The seventh lord takes the crown's gold. The Hall of Many Lords votes, and its lords take the crown's protection together.","icon":"crown_hailed","x":65,"y":7,"days":70,"prerequisite":[["the_lords_bought"]],"available":[{"variable":{"name":"zin_cold_accord_reach","above":24.99}}],"ai":{"base":30},"filters":["annexation"],"effects":[{"call":"zin_coldor_naepu_splits"}]},
+    {"key":"the_coast_league","name":"The Coast Towns' League","desc":"Holdon and Vindael's harbours swear to keep one price for fish and one for salt, under the Kept Fire's peace.","icon":"fishing_boats","x":67,"y":5,"days":70,"prerequisite":[["the_coast_towns"]],"ai":{"base":40},"filters":["political","navy"],"effects":[{"for_country":{"country":"Vindael","effects":[{"call":"zin_cold_add_lean","args":{"value":10}}]}},{"for_country":{"country":"Holdon","effects":[{"call":"zin_cold_add_lean","args":{"value":10}}]}},{"building":{"type":"naval_base","level":1,"where":"random_coastal"}}]},
+    {"key":"the_protection_offered","name":"The Crown's Protection Offered","desc":"Every clan of the Kept Fire is told it may shelter under the crown, keeping its hearth and its chief. Some of them ask what the shelter costs.","icon":"warden_crown","x":69,"y":6,"days":70,"prerequisite":[["the_frozen_crown"]],"available":[{"or":[{"focus_done":"a_league_of_equals"},{"focus_done":"the_crowns_league"}]}],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_cold_update_reach"},{"call":"zin_cold_add_lean_all","args":{"value":3}},{"tooltip":"The crown's protection may be offered to every clan of the Kept Fire that leans to Fandanar."}]},
+    {"key":"the_deep_shafts","name":"The Deep Shafts","desc":"The mine-holds go down past the old workings, where the iron is richest and the Given die soonest.","icon":"mine_cart","x":16,"y":5,"days":70,"prerequisite":[["the_iron_tally"]],"ai":{"base":40,"modifiers":[{"add":20,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"call":"zin_holds_raise_free","args":{"kind":1}},{"call":"zin_holds_add_temper","args":{"value":5}}]},
+    {"key":"the_iron_quota","name":"The Iron Quota","desc":"Every hold owes the crown a weight of iron each Thaw. The Tally-Master counts it, and the tally-guards collect what is short.","icon":"forge_anvil","x":16,"y":6,"days":70,"prerequisite":[["the_deep_shafts"]],"ai":{"base":40},"filters":["political","industry"],"effects":[{"add_spirit":"iron_quota"},{"call":"zin_holds_add_temper","args":{"value":5}},{"call":"zin_frost_hall_tally_focus_small"}]},
+    {"key":"the_white_hosts_iron","name":"The White Host's Iron","desc":"The penal companies are armed from the holds' own forges. They march in iron they dug themselves.","icon":"sword_shield","x":14,"y":6,"days":70,"prerequisite":[["chains_for_the_white_host"]],"ai":{"base":40},"filters":["political","industry"],"effects":[{"building":{"type":"arms_factory","level":1,"where":"capital"}},{"call":"zin_holds_add_guard","args":{"value":1}}]},
+    {"key":"the_holds_made_iron","name":"The Holds Become Iron","desc":"The holds are the crown's forge. Every hold is a mine, and every mine answers to the Tally.","icon":"foundry_fire","x":15,"y":7,"days":105,"prerequisite":[["the_iron_quota","the_white_hosts_iron"]],"ai":{"base":40},"filters":["political","industry"],"effects":[{"call":"zin_holds_raise_free","args":{"kind":1}},{"building":{"type":"industrial_complex","level":1,"where":"capital"}},{"call":"zin_frost_hall_tally_focus_large"}]},
+    {"key":"holomars_charter","name":"Holomar's Charter","desc":"Holomar, the town the freed built on the holds' edge, asks for a charter: its own law, its own fire, under the crown.","icon":"charter_free","x":20,"y":6,"days":70,"prerequisite":[["the_right_of_the_fire"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"for_country":{"country":"realm:holomar","effects":[{"call":"zin_cold_add_lean","args":{"value":20}}]},"needs":["realm:holomar"]},{"call":"zin_frost_hall_guest_focus_small"},{"call":"zin_holds_add_temper","args":{"value":-3}}]},
+    {"key":"the_settlers_charter","name":"The Settlers' Charter","desc":"The freed are given seed, axes and a year's bread to clear the wild land beside the holds.","icon":"farm_sowing","x":18,"y":6,"days":70,"prerequisite":[["free_men_of_the_north"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"call":"zin_holds_release","args":{"value":10}},{"call":"zin_holds_add_temper","args":{"value":-5}}]},
+    {"key":"the_freed_steadings","name":"The Freed Steadings","desc":"New steadings stand where there was only snow. Their people were the crown's Given, and they send the crown their spears.","icon":"lake_town","x":18,"y":7,"days":70,"prerequisite":[["the_settlers_charter"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","industry","manpower"],"effects":[{"building":{"type":"infrastructure","level":1,"where":"random_owned"}},{"manpower":5000},{"call":"zin_cold_add_lean_all","args":{"value":3}}]},
+    {"key":"a_free_people","name":"A Free People of the North","desc":"The holds are emptying of the Given and filling with free men. The fire-keepers say the first law is kept again.","icon":"banner_plain","x":20,"y":8,"days":105,"prerequisite":[["the_freed_steadings","holomars_charter"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","stability"],"effects":[{"add_spirit":"free_people"},{"call":"zin_frost_hall_guest_focus_large"},{"call":"zin_holds_add_temper","args":{"value":-10}}]},
+    {"key":"the_labour_contracts","name":"The Labour Contracts","desc":"The holds' labour is sold by the year to whoever pays. The south's crowns bid against each other for the Given's hands.","icon":"scroll_sealed","x":12,"y":5,"days":70,"prerequisite":[["the_hold_market"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"call":"zin_holds_rights_income"},{"political_power":25},{"call":"zin_holds_add_temper","args":{"value":5}}]},
+    {"key":"the_southern_buyers","name":"The Southern Buyers","desc":"Each hold's rights go to the crown of the south that pays most for them. The buyers learn to need the north.","icon":"caravan","x":12,"y":6,"days":70,"prerequisite":[["the_labour_contracts"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"call":"zin_holds_assign_rights"},{"political_power":25}]},
+    {"key":"the_bread_debt_ledger","name":"The Bread Debt Ledger","desc":"Every crown of the south that buys from the holds owes the crown bread, and the ledger says how much.","icon":"ledger_coins","x":10,"y":5,"days":70,"prerequisite":[["masters_of_the_chain_trade"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"political_power":50},{"call":"zin_holds_rights_income"},{"call":"zin_holds_add_temper","args":{"value":-3}}]},
+    {"key":"the_trade_binds","name":"A Trade That Binds the South","desc":"The south's crowns cannot do without the holds' iron and the holds' hands. A north they need is a north they leave alone.","icon":"traders_road","x":10,"y":7,"days":105,"prerequisite":[["the_southern_buyers","the_bread_debt_ledger"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"add_spirit":"south_in_debt"},{"call":"zin_holds_rights_income"},{"call":"zin_holds_add_temper","args":{"value":3}}]},
+    {"key":"the_holds_neighbours","name":"The Holds' Neighbours","desc":"The holds have neighbours who are not the crown's: a town of the freed, a keepers' house with a stolen ember, and steadings nobody has found.","icon":"eye_watchful","x":4,"y":4,"days":35,"ai":{"base":40},"filters":["political"],"effects":[{"event":"neighbours_counted"}],"available":[{"focus_done":"the_last_bridge"}],"prerequisite":[["the_mine_holds"]]},
+    {"key":"hunt_the_unchained","name":"Hunt the Unchained","desc":"Somewhere beyond the holds the runaways have built steadings of their own. The tally-guards are sent to find them and bring them back.","icon":"scout_lantern","x":0,"y":6,"days":70,"prerequisite":[["the_unchained_steadings"]],"mutually_exclusive":["treat_with_the_unchained"],"ai":{"base":40,"modifiers":[{"add":20,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"flag":"zin_coldor_udrav_hunt"},{"call":"zin_holds_add_guard","args":{"value":1}},{"call":"zin_frost_hall_tally_focus_small"},{"tooltip":"Opens the decision Send the Tally-Guards Hunting."}]},
+    {"key":"treat_with_the_unchained","name":"Treat with the Unchained","desc":"The runaways who built steadings of their own are no threat while they stay hidden. The crown sends a fire-keeper to find them, not a tally-guard.","icon":"envoy","x":2,"y":6,"days":70,"prerequisite":[["the_unchained_steadings"]],"mutually_exclusive":["hunt_the_unchained"],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"flag":"zin_coldor_udrav_treat"},{"call":"zin_holds_add_temper","args":{"value":-5}},{"call":"zin_frost_hall_guest_focus_small"},{"tooltip":"Opens the decision Send a Fire-Keeper to the Unchained."}]},
+    {"key":"udrav_found","name":"Udrav Found","desc":"Udrav: a ring of steadings in a valley no map shows, full of people the tally lists as dead.","icon":"footprints_snow","x":1,"y":7,"days":70,"prerequisite":[["hunt_the_unchained","treat_with_the_unchained"]],"ai":{"base":40},"filters":["political"],"effects":[{"event_for":{"country":"realm:udrav","key":"udrav_found"},"needs":["realm:udrav"]},{"tooltip":"Udrav must answer the crown."}]},
+    {"key":"udrav_broken","name":"Udrav Broken","desc":"Udrav's steadings are burned and its people walked back to the holds in chains. The holds hear of it within the month.","icon":"chain_broken","x":1,"y":8,"days":70,"prerequisite":[["udrav_found"],["hunt_the_unchained"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"call":"zin_holds_add_given","args":{"value":3}},{"call":"zin_holds_add_temper","args":{"value":10}},{"call":"zin_holds_add_guard","args":{"value":1}}]},
+    {"key":"udrav_tributary","name":"Udrav's Tribute","desc":"Udrav pays the crown a tribute in furs and keeps its steadings. Its people stay dead in the tally, and alive in their valley.","icon":"tribute_chest","x":3,"y":8,"days":70,"prerequisite":[["udrav_found"],["treat_with_the_unchained"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"call":"zin_holds_add_temper","args":{"value":-5}},{"for_country":{"country":"realm:udrav","effects":[{"call":"zin_cold_add_lean","args":{"value":20}}]},"needs":["realm:udrav"]},{"political_power":25}]},
+    {"key":"holomars_buy_outs","name":"Holomar's Buy-Outs","desc":"Holomar's merchants buy the Given out of the holds one by one, at the tally's own price. The Tally-Master takes the coin and grumbles.","icon":"coin_chest","x":6,"y":6,"days":70,"prerequisite":[["the_split_tally"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_holds_release","args":{"value":3}},{"for_country":{"country":"realm:holomar","effects":[{"call":"zin_cold_add_lean","args":{"value":10}}]},"needs":["realm:holomar"]},{"political_power":15},{"flag":"zin_coldor_open_buy_out_given"},{"tooltip":"Opens the decision Holomar's Buy-Out."}]},
+    {"key":"the_southern_crowns","name":"The Southern Crowns One by One","desc":"The Compact was signed by a dozen crowns at once. The crown now treats with them one at a time.","icon":"scroll_treaty","x":8,"y":6,"days":70,"prerequisite":[["the_split_tally"]],"ai":{"base":40},"filters":["political"],"effects":[{"event":"southern_crowns"}]},
+    {"key":"belors_keepers","name":"Belor's Keepers","desc":"Belor's keepers shelter runaways by the light of the ember they carried out of the Frost-Hall, and they keep the spring the holds drink from.","icon":"house_first_light","x":4,"y":5,"days":70,"prerequisite":[["the_holds_neighbours"]],"ai":{"base":40},"filters":["political"],"effects":[{"event_for":{"country":"realm:belor","key":"belors_spring"},"needs":["realm:belor"]},{"call":"zin_frost_hall_guest_focus_small"}]},
+    {"key":"belors_spring","name":"Belor's Spring","desc":"Whatever Belor answered, the spring decides the holds' summer: open, and the holds drink; closed, and the tally-guards carry water.","icon":"river_ford","x":4,"y":6,"days":70,"prerequisite":[["belors_keepers"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_frost_hall_guest_focus_small"},{"call":"zin_holds_add_temper","args":{"value":-5}},{"for_country":{"country":"realm:belor","effects":[{"call":"zin_cold_add_lean","args":{"value":10}}]},"needs":["realm:belor"]}]},
+    {"key":"the_long_truce","name":"The Long Truce","desc":"The yeti's range and the crown's steadings are marked with cairns that both sides keep. The truce lasts a whole winter, then another.","icon":"yeti_claw","x":107,"y":4,"days":70,"prerequisite":[["trackers_in_the_snow"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_cold_add_yeti_pact","args":{"value":1}},{"for_country":{"country":"Yeti Lands","effects":[{"call":"zin_cold_add_lean","args":{"value":10}}]}}]},
+    {"key":"the_contest_of_stones","name":"The Contest of Stones","desc":"Essenus and Titanos settle the herd road's toll by the oldest law: whoever throws the stone farther keeps the road a year. The crown sends a thrower of its own.","icon":"giant_hammer","x":111,"y":4,"days":70,"prerequisite":[["the_herd_road_toll"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_cold_add_giant_pact","args":{"value":1}},{"for_country":{"country":"Nivaros","effects":[{"call":"zin_cold_add_lean","args":{"value":10}}]}},{"call":"zin_pp_giants_stone_set","needs":["hook:giants"]}]},
+    {"key":"the_troll_watch_paid","name":"The Troll-Watch Paid","desc":"Olsuaon's trolls keep the massif's passes for the crown, for meat and salt every winter.","icon":"troll_club","x":124,"y":3,"days":70,"prerequisite":[["the_trolls_bargain"]],"mutually_exclusive":["the_troll_feud"],"ai":{"base":40},"filters":["political"],"effects":[{"for_country":{"country":"realm:olsuaon","effects":[{"call":"zin_cold_add_lean","args":{"value":15}}]},"needs":["realm:olsuaon"]},{"political_power":-25}]},
+    {"key":"the_troll_feud","name":"The Troll Feud","desc":"The trolls will be paid by nobody. The steadings of the massif arm themselves, and the crown arms them.","icon":"war_drums","x":126,"y":3,"days":70,"prerequisite":[["the_trolls_bargain"]],"mutually_exclusive":["the_troll_watch_paid"],"ai":{"base":20},"filters":["political","war_support","army"],"effects":[{"army_experience":10},{"war_support":0.05},{"for_country":{"country":"realm:olsuaon","effects":[{"call":"zin_cold_add_lean","args":{"value":-20}}]},"needs":["realm:olsuaon"]}]},
+    {"key":"the_massif_quiet","name":"The Massif Quiet","desc":"Paid or beaten, the trolls of the massif let the crown's roads alone for a season.","icon":"snow_peak","x":125,"y":4,"days":70,"prerequisite":[["the_troll_watch_paid","the_troll_feud"]],"ai":{"base":40},"filters":["industry","stability"],"effects":[{"building":{"type":"infrastructure","level":1,"where":"random_owned"}},{"stability":0.03}]},
+    {"key":"the_keel_halls_bought","name":"The Keel-Halls Bought Off","desc":"Portogalor's keel-halls are paid to raid somebody else. The tusk-tribute is cheaper than the beacons it saves.","icon":"tribute_chest","x":120,"y":3,"days":70,"prerequisite":[["the_keel_halls"]],"mutually_exclusive":["the_keel_halls_raided"],"ai":{"base":40},"filters":["political"],"effects":[{"political_power":-40},{"opinion":{"target":"Portogalor","modifier":"opinion_friendship","both_ways":true}},{"non_aggression":"Portogalor"}]},
+    {"key":"the_keel_halls_raided","name":"The Keel-Halls Raided","desc":"In the bitterest winter the sea-ice reaches the keel-halls, and the crown's host walks across it.","icon":"galley_oars","x":122,"y":3,"days":70,"prerequisite":[["the_keel_halls"]],"mutually_exclusive":["the_keel_halls_bought"],"ai":{"base":20},"filters":["war_support","army","navy"],"effects":[{"army_experience":10},{"navy_experience":10},{"war_support":0.03}]},
+    {"key":"the_old_pacts_kept","name":"The Old Pacts Kept","desc":"Yeti, giants and trolls each have a word with the crown, and each word has held. The Cold Lands have more peoples than men, and the crown has learned to speak with them.","icon":"rune_stone","x":121,"y":5,"days":105,"prerequisite":[["hearth_and_height"],["the_massif_quiet","the_keel_halls_bought","the_keel_halls_raided"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"add_spirit":"old_pacts"},{"call":"zin_cold_add_yeti_pact","args":{"value":1}},{"call":"zin_cold_add_giant_pact","args":{"value":1}}]},
+    {"key":"the_coasting_trade","name":"The Coasting Trade","desc":"The crown's harbours carry the coast's salt, fish and furs in their own hulls, and take a share of every cargo.","icon":"fishing_boats","x":31,"y":3,"days":70,"prerequisite":[["the_western_ports"]],"mutually_exclusive":["the_western_dam_taken"],"ai":{"base":40,"modifiers":[{"add":20,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","navy"],"effects":[{"for_country":{"country":"Vindael","effects":[{"call":"zin_cold_add_lean","args":{"value":10}}]}},{"building":{"type":"naval_base","level":1,"where":"random_coastal"}},{"political_power":25}]},
+    {"key":"the_western_dam_taken","name":"The Western Dam Taken","desc":"Veheland's dam holds the Long Ice's western head, and its tolls choke the crown's river trade. The crown claims the dam.","icon":"canal_lock","x":33,"y":3,"days":70,"prerequisite":[["the_western_ports"]],"mutually_exclusive":["the_coasting_trade"],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","war_support","annexation"],"effects":[{"claims_on":"realm:veheland","needs":["realm:veheland"]},{"war_support":0.05},{"call":"zin_frost_hall_tally_focus_small"}]},
+    {"key":"polotos_charter","name":"Poloto's Charter","desc":"Poloto holds the Fandan's mouth. A charter makes its harbour the crown's gate to the sea, with its own harbour-master kept.","icon":"charter_shield","x":29,"y":4,"days":70,"prerequisite":[["harbour_masters_charter"]],"ai":{"base":40},"filters":["political","navy"],"effects":[{"opinion":{"target":"Poloto","modifier":"opinion_friendship","both_ways":true}},{"building":{"type":"naval_base","level":1,"where":"random_coastal"}},{"call":"zin_frost_hall_centre_focus_small"}]},
+    {"key":"vindaels_compact","name":"Vindael's Compact","desc":"Vindael's captains and the crown's harbour-masters agree one price for passage and one for steersmen on the whole coast.","icon":"anchor_rope","x":27,"y":4,"days":70,"prerequisite":[["the_vindael_question"]],"ai":{"base":40},"filters":["political"],"effects":[{"for_country":{"country":"Vindael","effects":[{"call":"zin_cold_add_lean","args":{"value":10}}]}},{"opinion":{"target":"Vindael","modifier":"opinion_friendship","both_ways":true}}]},
+    {"key":"the_under_roads_opened","name":"The Under-Roads Opened","desc":"Dountumm's tunnels run under the ice from the forges to the coast. Sledges move through them in any winter.","icon":"ice_cavern","x":23,"y":4,"days":70,"prerequisite":[["the_under_roads"]],"ai":{"base":40},"filters":["political","industry"],"effects":[{"building":{"type":"infrastructure","level":1,"where":"random_owned"}},{"opinion":{"target":"Dountumm","modifier":"opinion_friendship","both_ways":true}},{"call":"zin_cold_add_lean_all","args":{"value":2}}]},
+    {"key":"the_forges_lit","name":"The Forges of Fandanar Lit","desc":"Every forge of the capital burns through the winter on the holds' iron and the coast's peat.","icon":"foundry_fire","x":24,"y":3,"days":70,"prerequisite":[["iron_and_furs"]],"ai":{"base":40},"filters":["political","industry"],"effects":[{"building":{"type":"industrial_complex","level":1,"where":"capital"}},{"call":"zin_frost_hall_tally_focus_small"}]},
+    {"key":"the_fandan_mouth","name":"The Fandan Mouth Under the Crown","desc":"From the forges to the sea the crown holds the road: the river, the mouth and the harbours the coast trades through.","icon":"harbour_lake","x":33,"y":4,"days":105,"prerequisite":[["the_coasting_trade","the_western_dam_taken"]],"available":[{"or":[{"focus_done":"polotos_charter"},{"focus_done":"vindaels_compact"}]}],"ai":{"base":40},"filters":["political","industry","navy"],"effects":[{"building":{"type":"dockyard","level":1,"where":"random_coastal"}},{"add_spirit":"fandan_mouth"},{"for_country":{"country":"Vindael","effects":[{"call":"zin_cold_add_lean","args":{"value":5}}]}}]},
+    {"key":"the_long_winters","name":"The Long Winters","desc":"In a hard winter the clan with bread decides who lives. The Frost-Hall must decide whose bread that is.","icon":"snow_peak","x":100,"y":1,"days":35,"ai":{"base":50},"filters":["political"],"effects":[{"event":"winter_count"},{"flag":"zin_coldor_open_stock_stores"},{"tooltip":"Opens the decision Stock the Winter Stores."}],"prerequisite":[["the_frost_hall"]]},
+    {"key":"the_crowns_granaries","name":"The Crown's Granaries","desc":"The bread of the hard winters is the crown's, stored in the crown's granaries and given by the crown's hand.","icon":"granary","x":100,"y":2,"days":70,"prerequisite":[["the_long_winters"]],"mutually_exclusive":["every_steading_its_stores"],"ai":{"base":40,"modifiers":[{"add":20,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","industry"],"effects":[{"call":"zin_frost_hall_tally_focus_small"},{"call":"zin_cold_add_lean_all","args":{"value":3}},{"building":{"type":"infrastructure","level":1,"where":"capital"}},{"flag":"zin_coldor_open_open_granaries"},{"tooltip":"Opens the decision Open the Crown's Granaries."}]},
+    {"key":"every_steading_its_stores","name":"Every Steading Its Stores","desc":"Each steading keeps its own stores against the winter, and owes the crown nothing in a hard year.","icon":"timber_mill","x":103,"y":2,"days":70,"prerequisite":[["the_long_winters"]],"mutually_exclusive":["the_crowns_granaries"],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_frost_hall_guest_focus_small"},{"stability":0.05},{"flag":"zin_coldor_open_ration_winter"},{"tooltip":"Opens the decision Ration the Winter."}]},
+    {"key":"the_fed_clans","name":"The Fed Clans","desc":"In the last hard winter every clan that asked was fed. They remember which hall the carts came from.","icon":"alms_bread","x":99,"y":3,"days":70,"prerequisite":[["the_crowns_granaries"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_cold_add_lean_all","args":{"value":5}},{"political_power":-30}]},
+    {"key":"bread_for_an_oath","name":"Bread for an Oath","desc":"The crown's bread goes first to the clans that swear. Pertolor and the Hall of Many Lords are the first to be asked.","icon":"handshake_oath","x":101,"y":3,"days":70,"prerequisite":[["the_crowns_granaries"]],"ai":{"base":40},"filters":["political"],"effects":[{"for_country":{"country":"Pertolor","effects":[{"call":"zin_cold_add_lean","args":{"value":10}}]}},{"for_country":{"country":"Fearno","effects":[{"call":"zin_cold_add_lean","args":{"value":10}}]}},{"call":"zin_cold_update_reach"},{"flag":"zin_coldor_open_bread_for_oath"},{"tooltip":"Opens the decision Bread for an Oath."}]},
+    {"key":"the_hard_winter_eased","name":"The Hard Winter Eased","desc":"The Law of the Long Winter is kept in every hall: no clan is let starve while another has bread.","icon":"house_first_light","x":97,"y":3,"days":70,"prerequisite":[["law_of_the_long_winter"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_cold_add_lean_all","args":{"value":4}},{"stability":0.03},{"call":"zin_holds_add_temper","args":{"value":-3}}]},
+    {"key":"the_steading_granaries","name":"The Steading Granaries","desc":"The steadings build their own granaries of stone, and the crown pays for the first stone of each.","icon":"granary","x":103,"y":3,"days":70,"prerequisite":[["every_steading_its_stores"]],"ai":{"base":40},"filters":["political","industry","stability"],"effects":[{"building":{"type":"infrastructure","level":1,"where":"random_owned"}},{"stability":0.03},{"political_power":-20},{"call":"zin_cold_add_lean_all","args":{"value":2}}]},
+    {"key":"the_winter_is_the_crowns","name":"The Winter Is the Crown's","desc":"Every clan knows where the bread comes from in a bitter winter. The winter has become the crown's best envoy.","icon":"snow_peak","x":100,"y":4,"days":105,"prerequisite":[["the_fed_clans","bread_for_an_oath"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"add_spirit":"winter_crown_bread"},{"call":"zin_cold_update_reach"}],"available":[{"or":[{"focus_done":"the_hard_winter_eased"},{"focus_done":"winter_stores"}]}]},
+    {"key":"the_steadings_endure","name":"The Steadings Endure","desc":"A bitter winter comes and the steadings live through it on their own stores. Nobody in the north owes a crown for his life this year.","icon":"herds","x":103,"y":4,"days":105,"prerequisite":[["the_steading_granaries"]],"available":[{"or":[{"focus_done":"the_hard_winter_eased"},{"focus_done":"winter_stores"}]}],"ai":{"base":40},"filters":["political","stability"],"effects":[{"add_spirit":"steadings_endure"},{"call":"zin_frost_hall_guest_focus_small"}]},
+    {"key":"the_far_ice_charted","name":"The Far Ice Charted","desc":"The wardens chart the far ice to its edge: the cracks, the dead seas and the household at the end of the world that took in a stranger.","icon":"compass_rose","x":115,"y":4,"days":70,"prerequisite":[["wardens_of_the_far_ice"]],"ai":{"base":40},"filters":["political","stability","army"],"effects":[{"for_country":{"country":"Kvittumm","effects":[{"call":"zin_cold_add_lean","args":{"value":10}}]}},{"army_experience":5},{"stability":0.02}]},
+    {"key":"the_vale_kept","name":"The Vale Kept","desc":"The hall in the Vale is kept by its own rules. The crown's watch on the passes keeps the rest of the world from it.","icon":"castle_ice","x":116,"y":5,"days":70,"prerequisite":[["guard_outside_the_hall","the_empty_hall"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"for_country":{"country":"Pertolor","effects":[{"call":"zin_cold_add_lean","args":{"value":5}}]}},{"stability":0.03},{"call":"zin_holds_add_guard","args":{"value":1}}]},
+    {"key":"the_grain_from_the_west","name":"Grain from the West","desc":"The south's grain stopped. The crown buys the West's instead, at the West's price, and keeps its hearths out of the war.","icon":"ship_voyage","x":47,"y":12,"days":70,"prerequisite":[["stand_apart"]],"ai":{"base":40,"modifiers":[{"add":20,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","stability"],"effects":[{"political_power":-40},{"stability":0.05},{"call":"zin_holds_add_temper","args":{"value":-5}}]},
+    {"key":"the_cold_peace","name":"The Cold Peace","desc":"The south burns, and the north is cold and quiet. The Winter Wall holds, and nobody crosses it either way.","icon":"olive_branch","x":45,"y":13,"days":70,"prerequisite":[["the_winter_wall"]],"ai":{"base":40,"modifiers":[{"add":20,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","stability"],"effects":[{"stability":0.05},{"call":"zin_cold_add_lean_all","args":{"value":3}}]},
+    {"key":"the_western_yards","name":"The Western Yards","desc":"The timber-holds cut for the West's keels, and the crown's yards build the hulls before the timber leaves.","icon":"shipwright_yard","x":51,"y":12,"days":70,"prerequisite":[["timber_and_ships"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","navy"],"effects":[{"building":{"type":"dockyard","level":1,"where":"random_coastal"}},{"call":"zin_holds_add_temper","args":{"value":3}}]},
+    {"key":"the_ships_sold","name":"Ships Sold to the West","desc":"The West's captains sail for the crossing in hulls built at Alorio, and pay for them in silver and in favours.","icon":"great_warship","x":51,"y":13,"days":70,"prerequisite":[["the_western_yards"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","navy"],"effects":[{"political_power":75},{"navy_experience":15},{"call":"zin_cold_sell_timber"}]},
+    {"key":"the_companies_mustered","name":"The White Companies Mustered","desc":"Volunteers from every steading gather at Fandanar under white banners. They will sail for a war that is not their own.","icon":"banner_plain","x":55,"y":12,"days":70,"prerequisite":[["the_white_companies"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","army"],"effects":[{"call":"zin_coldor_raise_steading_spears"},{"army_experience":10},{"call":"zin_cold_add_lean_all","args":{"value":2}}]},
+    {"key":"the_heirs_banner","name":"Under the Heir's Banner","desc":"The White Companies march beside the Heir's host. The songs they bring home will be sung in every hall of the north.","icon":"banner_league","x":53,"y":13,"days":70,"prerequisite":[["answer_the_heirs_call"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","war_support","army"],"effects":[{"war_support":0.05},{"army_experience":15},{"call":"zin_cold_add_lean_all","args":{"value":3}}]},
+    {"key":"the_old_hearths","name":"The Old Hearths Found","desc":"The ice-walkers find hearthstones under the ice, older than any clan, still black from fires that went out before the crown was born.","icon":"rune_stone","x":83,"y":9,"days":70,"prerequisite":[["ice_walkers"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_cold_add_lean_all","args":{"value":3}},{"political_power":40},{"stability":0.02}]},
+    {"key":"the_moot_tree_settlement","name":"The Moot Tree Settlement","desc":"The crowns of the north meet under the Moot Tree to settle what the war left. They offer the Winter Crown a seat as a sovereign kingdom, bound to the others' defence.","icon":"tree_silver","x":70,"y":10,"days":35,"available":[{"check":"zin_coldor_fifth_age_open"}],"allow_branch":[{"check":"zin_coldor_fifth_age_open"}],"ai":{"base":40},"filters":["political"],"effects":[{"event":"moot_tree"}]},
+    {"key":"hendairs_wedding","name":"Hendair's Wedding","desc":"The Hendairing has one daughter and an iron box. A royal wedding would bring both into the crown's inner ring.","icon":"bracelet_seal","x":64,"y":11,"days":70,"prerequisite":[["the_moot_tree_settlement"]],"ai":{"base":40},"filters":["political"],"effects":[{"event_for":{"country":"realm:hendair","key":"hendair_wedding"},"needs":["realm:hendair"]},{"call":"zin_frost_hall_centre_focus_small"}]},
+    {"key":"the_black_winds_due","name":"The Black Wind's Due","desc":"Ilsenlaon's storm-readers and Melkgard's march demand the Due: a share of every hearth's fire, given to the wind.","icon":"storm_veil","x":66,"y":11,"days":70,"prerequisite":[["the_moot_tree_settlement"]],"ai":{"base":40},"filters":["political"],"effects":[{"event":"black_winds_due"}]},
+    {"key":"the_one_oath","name":"One Oath for Hearth and Wind","desc":"The Frost-Hall's Eldest and the High Reader swear one oath at the same fire. The march stops counting the crown as an unbeliever.","icon":"bridge_oaths","x":66,"y":12,"days":70,"prerequisite":[["the_black_winds_due"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_cold_add_defiance","args":{"value":-20}},{"call":"zin_frost_hall_guest_focus_small"},{"stability":0.03}]},
+    {"key":"the_empty_hall_sealed","name":"The Empty Hall Sealed","desc":"The keeper of the hall in the Vale is dead. The wardens at the pass seal it, and ask the crown to stand with them.","icon":"empty_throne","x":72,"y":11,"days":70,"prerequisite":[["the_moot_tree_settlement"]],"available":[{"global_flag":"zin_horos_dead"}],"ai":{"base":40},"filters":["political"],"effects":[{"event":"hall_sealed"}]},
+    {"key":"the_northern_crowns","name":"The Northern Crowns","desc":"Lerendor bids for the strait's dues and the crown of the whole North. The Winter Crown must recognise the bid, contest it, or keep out.","icon":"two_crowns","x":74,"y":11,"days":70,"prerequisite":[["the_moot_tree_settlement"]],"ai":{"base":40},"filters":["political"],"effects":[{"event":"northern_crowns"}]},
+    {"key":"the_hungry_compact","name":"The Hungry Compact","desc":"The south's crowns went to war and stopped paying the bread-price. The holds starve, and the Given begin to stir.","icon":"alms_bread","x":58,"y":11,"days":35,"available":[{"check":"zin_coldor_fifth_age_open"},{"global_flag":"zin_war_of_last_crowns"}],"allow_branch":[{"check":"zin_coldor_fifth_age_open"},{"global_flag":"zin_war_of_last_crowns"}],"ai":{"base":40},"filters":["political"],"effects":[{"event":"holds_starve"}],"prerequisite":[["the_world_beyond_the_ice"]]},
+    {"key":"the_holds_answer","name":"The Holds Answer","desc":"Holomar becomes the risings' town. Udrav must choose whether to show itself, and Belor whether to lead.","icon":"war_drums","x":58,"y":12,"days":35,"prerequisite":[["the_hungry_compact"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_holds_add_temper","args":{"value":10}},{"for_country":{"country":"realm:holomar","effects":[{"call":"zin_cold_add_lean","args":{"value":-10}}]},"needs":["realm:holomar"]},{"tooltip":"The crown must choose how to end the hunger: the holds broken open, held by the sword, or a new Compact."}]},
+    {"key":"break_the_holds_open","name":"Break the Holds Open","desc":"The Compact ends. Every Given walks out of the holds with a full tally, and every hold is a free steading by the next Thaw.","icon":"ice_cavern","x":56,"y":13,"days":70,"prerequisite":[["the_holds_answer"]],"mutually_exclusive":["hold_by_the_sword","a_new_compact"],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"call":"zin_holds_release","args":{"value":30}},{"call":"zin_holds_add_temper","args":{"value":-30}},{"call":"zin_frost_hall_guest_focus_large"},{"for_country":{"country":"realm:holomar","effects":[{"call":"zin_cold_add_lean","args":{"value":20}}]},"needs":["realm:holomar"]},{"for_country":{"country":"realm:udrav","effects":[{"call":"zin_cold_add_lean","args":{"value":20}}]},"needs":["realm:udrav"]},{"for_country":{"country":"realm:belor","effects":[{"call":"zin_cold_add_lean","args":{"value":20}}]},"needs":["realm:belor"]}]},
+    {"key":"the_crown_of_the_free_holds","name":"The Crown of the Free Holds","desc":"The Winter Crown is a crown of freedmen. The Tally-Master's office ends, and the guest-fire is the crown's own faith.","icon":"crown_gold","x":56,"y":14,"days":105,"prerequisite":[["break_the_holds_open"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","industry","stability"],"effects":[{"add_spirit":"crown_of_free_holds"},{"remove_spirit":"tally_office"},{"call":"zin_frost_hall_guest_focus_large"}]},
+    {"key":"the_freedmens_moot","name":"The Freedmen's Moot","desc":"The freed of every hold send a speaker to Fandanar. The crown hears them as it hears the clans.","icon":"grey_ford","x":56,"y":15,"days":70,"prerequisite":[["the_crown_of_the_free_holds"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","stability","manpower"],"effects":[{"call":"zin_cold_add_lean_all","args":{"value":5}},{"stability":0.05},{"manpower":10000}]},
+    {"key":"hold_by_the_sword","name":"Hold Them by the Sword","desc":"The holds will be held. Every rising is put down, and every runaway is hunted to the edge of the ice.","icon":"sword_shield","x":58,"y":13,"days":70,"prerequisite":[["the_holds_answer"]],"mutually_exclusive":["break_the_holds_open","a_new_compact"],"ai":{"base":20},"filters":["political"],"effects":[{"call":"zin_holds_add_guard","args":{"value":3}},{"call":"zin_holds_add_temper","args":{"value":10}},{"call":"zin_frost_hall_tally_focus_large"}]},
+    {"key":"the_iron_winter","name":"The Iron Winter","desc":"A harder crown, more iron and fewer friends. The guest-fire clans turn away, and Belor closes its spring.","icon":"crown_iron","x":58,"y":14,"days":105,"prerequisite":[["hold_by_the_sword"]],"ai":{"base":20},"filters":["political","industry","stability"],"effects":[{"add_spirit":"iron_winter"},{"call":"zin_cold_add_lean_all","args":{"value":-10}},{"for_country":{"country":"realm:belor","effects":[{"call":"zin_cold_add_lean","args":{"value":-30}}]},"needs":["realm:belor"]}]},
+    {"key":"udrav_hunted_down","name":"Udrav Hunted Down","desc":"The valley the tally could not find is found at last, and its steadings burn.","icon":"scout_lantern","x":58,"y":15,"days":70,"prerequisite":[["the_iron_winter"]],"ai":{"base":20},"filters":["political"],"effects":[{"call":"zin_holds_add_given","args":{"value":5}},{"call":"zin_holds_add_guard","args":{"value":1}},{"for_country":{"country":"realm:udrav","effects":[{"call":"zin_cold_add_lean","args":{"value":-40}}]},"needs":["realm:udrav"]}]},
+    {"key":"a_new_compact","name":"A New Compact","desc":"The Compact is written anew with whoever rules the rebuilt south: shorter, and with the guest-fire's law written in.","icon":"scroll_treaty","x":60,"y":13,"days":70,"prerequisite":[["the_holds_answer"]],"mutually_exclusive":["break_the_holds_open","hold_by_the_sword"],"ai":{"base":50,"modifiers":[{"add":30,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"call":"zin_holds_offer_compacts"},{"call":"zin_holds_add_temper","args":{"value":-15}},{"call":"zin_frost_hall_centre_focus_large"}]},
+    {"key":"the_grain_ships","name":"The Grain Ships","desc":"Vindael's ships carry the south's grain north under a harbour compact, and the bread-price is paid on time.","icon":"ship_voyage","x":60,"y":14,"days":70,"prerequisite":[["a_new_compact"]],"ai":{"base":40},"filters":["political","navy"],"effects":[{"for_country":{"country":"Vindael","effects":[{"call":"zin_cold_add_lean","args":{"value":20}}]}},{"building":{"type":"naval_base","level":1,"where":"random_coastal"}}]},
+    {"key":"the_compact_rewritten","name":"The Compact Kept","desc":"The new Compact holds through its first hard winter. The holds are fed, and quiet.","icon":"charter_golden","x":60,"y":15,"days":105,"prerequisite":[["the_grain_ships"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_holds_add_temper","args":{"value":-10}},{"stability":0.05},{"political_power":50}]},
+    {"key":"the_hunger_remembered","name":"The Hunger Remembered","desc":"The fire-keepers write down the Hungry Compact beside the Forty Winters. Whatever the crown chose, the north remembers it.","icon":"book_lore","x":58,"y":16,"days":35,"prerequisite":[["the_freedmens_moot","udrav_hunted_down","the_compact_rewritten"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_cold_add_lean_all","args":{"value":3}},{"stability":0.02}]},
+    {"key":"the_giving_ice","name":"The Giving Ice","desc":"A run of mild summers. The ice gives back land it took before the crown was born, and takes back the ice roads.","icon":"ice_field","x":76,"y":11,"days":35,"available":[{"check":"zin_coldor_fifth_age_open"},{"after":"1775.1.1"}],"allow_branch":[{"check":"zin_coldor_fifth_age_open"}],"ai":{"base":40},"filters":["political"],"effects":[{"event":"mild_summers"}],"prerequisite":[["the_moot_tree_settlement"]]},
+    {"key":"the_mild_summers","name":"The Mild Summers","desc":"Barley ripens where only lichen grew. The steadings plant every field the thaw gives them.","icon":"farm_sowing","x":73,"y":12,"days":70,"prerequisite":[["the_giving_ice"]],"ai":{"base":40},"filters":["political","industry","stability","manpower"],"effects":[{"stability":0.03},{"manpower":5000},{"building":{"type":"infrastructure","level":1,"where":"random_owned"}},{"call":"zin_holds_add_temper","args":{"value":-3}}]},
+    {"key":"settle_the_wild_ice","name":"Settle the Wild Ice","desc":"The wild land the thaw opened is given to settlers by charter: freed Given, younger sons and the clans' poor.","icon":"lake_town","x":73,"y":13,"days":70,"prerequisite":[["the_mild_summers"]],"ai":{"base":40},"filters":["political","industry"],"effects":[{"building":{"type":"infrastructure","level":1,"where":"random_owned"}},{"call":"zin_pp_men_settle_open","needs":["hook:settle_wild"]},{"call":"zin_cold_add_lean_all","args":{"value":2}}]},
+    {"key":"the_ice_road_fails","name":"The Ice Road Fails","desc":"The sea-ice road to the keel-halls does not freeze this winter. The orcs cannot walk across it, and neither can anyone else.","icon":"shipwreck","x":75,"y":12,"days":70,"prerequisite":[["the_giving_ice"]],"ai":{"base":40},"filters":["political","navy"],"effects":[{"navy_experience":10},{"tooltip":"Grindok may carry the war into the keel-halls by sea."},{"call":"zin_cold_add_lean_all","args":{"value":2}}]},
+    {"key":"the_north_shore","name":"The North Shore","desc":"Grindok carries the war into the keel-halls by sea, and the crown sails with it.","icon":"galley_oars","x":75,"y":13,"days":105,"prerequisite":[["the_ice_road_fails"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","annexation"],"effects":[{"wargoal":{"target":"Portogalor","type":"take_state_focus"}},{"for_country":{"country":"realm:grindok","effects":[{"call":"zin_cold_add_lean","args":{"value":20}}]},"needs":["realm:grindok"]}]},
+    {"key":"the_thaw_finds","name":"The Thaw Finds","desc":"The thaw-edges give back halls of the Sunfields, older than any clan. Goerlon's finders dig, and the giants watch them dig.","icon":"quarry_stone","x":77,"y":12,"days":70,"prerequisite":[["the_giving_ice"]],"ai":{"base":40},"filters":["political"],"effects":[{"event":"thaw_finds"}]},
+    {"key":"tawrhalwes_hall","name":"Tawrhalwe's Hall","desc":"Under the ice at Tawrhalwe stands a hall with a sun carved over its door and a hearth that is still black.","icon":"castle_ice","x":77,"y":13,"days":105,"prerequisite":[["the_thaw_finds"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"flag":"zin_coldor_tawrhalwe_held"},{"stability":0.03},{"call":"zin_cold_add_lean_all","args":{"value":3}}]},
+    {"key":"the_white_dead_walk","name":"The White Dead Walk","desc":"The white dead walk farther from their field each mild summer. The steadings near it ask the crown for spears.","icon":"bones_risen","x":79,"y":12,"days":70,"prerequisite":[["the_giving_ice"]],"ai":{"base":40},"filters":["political","war_support","army"],"effects":[{"call":"zin_coldor_raise_steading_spears"},{"war_support":0.05},{"call":"zin_cold_add_lean_all","args":{"value":3}}]},
+    {"key":"olsuaon_asks_back","name":"Olsuaon Asks the Crown Back","desc":"The trolls' winters are shorter, and the white dead come up the massif. Olsuaon asks the crown back in.","icon":"troll_club","x":79,"y":13,"days":70,"prerequisite":[["the_white_dead_walk"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"for_country":{"country":"realm:olsuaon","effects":[{"call":"zin_cold_add_lean","args":{"value":20}}]},"needs":["realm:olsuaon"]},{"army_experience":5},{"call":"zin_cold_add_lean_all","args":{"value":2}}]},
+    {"key":"the_gift_kept","name":"The Ice's Gift Kept","desc":"The Giving Ice has given land, halls and old friends back to the north. The crown holds what it was given.","icon":"reliquary","x":75,"y":14,"days":105,"prerequisite":[["settle_the_wild_ice","tawrhalwes_hall"],["olsuaon_asks_back","the_north_shore"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"add_spirit":"giving_ice"},{"call":"zin_cold_update_reach"}]},
+    {"key":"erdaes_ships","name":"Ships from Beyond the Sea","desc":"Strange ships from across the sea come to the reefs of the north coast. Greefe's steersmen could guide them in.","icon":"ship_voyage","x":81,"y":11,"days":35,"available":[{"check":"zin_coldor_fifth_age_open"},{"flag":"zin_coldor_open_greefe_pilots"},{"after":"1780.1.1"}],"allow_branch":[{"check":"zin_coldor_fifth_age_open"}],"needs":["realm:greefe"],"ai":{"base":40},"filters":["political"],"effects":[{"event":"far_ships"}],"prerequisite":[["the_moot_tree_settlement"]]},
+    {"key":"the_reef_licence","name":"The Reef Warrant","desc":"No ship passes the northern reefs without one of Greefe's steersmen aboard, and no steersman sails without the crown's warrant.","icon":"sea_charts","x":81,"y":12,"days":70,"prerequisite":[["erdaes_ships"]],"ai":{"base":40},"filters":["political"],"effects":[{"for_country":{"country":"realm:greefe","effects":[{"call":"zin_cold_add_lean","args":{"value":15}}]},"needs":["realm:greefe"]},{"political_power":40}]},
+    {"key":"a_harbour_at_alorio","name":"A Harbour at Alorio","desc":"The far ships are given a harbour at Alorio, under the crown's law. Their goods come north, and the crown's go out.","icon":"harbour_lake","x":81,"y":13,"days":70,"prerequisite":[["the_reef_licence"]],"ai":{"base":40},"filters":["navy"],"effects":[{"building":{"type":"dockyard","level":1,"where":"random_coastal"}},{"building":{"type":"naval_base","level":1,"where":"random_coastal"}}]},
+    {"key":"the_wider_sea","name":"The Wider Sea","desc":"The north's captains learn the far ships' charts. The sea is wider than the songs said.","icon":"compass_rose","x":81,"y":14,"days":105,"prerequisite":[["a_harbour_at_alorio"]],"ai":{"base":40},"filters":["industry","navy"],"effects":[{"navy_experience":15},{"add_spirit":"wider_sea"}]},
+    {"key":"the_sun_crown_of_heulufaenn","name":"The Sun Crown of Heulufaenn","desc":"The oldest songs name a Sun Crown of the north, given to whoever kept the most fires lit. Tawrhalwe's hall is held, the embers were taken, and the songs are sung again.","icon":"crown_radiant","x":77,"y":14,"days":105,"prerequisite":[["tawrhalwes_hall"]],"available":[{"flag":"zin_deep_sun_crown_route"},{"flag":"zin_coldor_suns_measure"}],"ai":{"base":40},"filters":["political"],"effects":[{"flag":"zin_coldor_sun_crown_open"},{"call":"zin_cold_update_reach"},{"tooltip":"The crown may seek Horidor's blessing and call the clans to the Sun Crown."}]},
+    {"key":"horidors_blessing","name":"Horidor's Blessing","desc":"Horidor's cairn-chief names his price: the road belongs to the walkers, and no crown tolls it.","icon":"handshake_oath","x":77,"y":15,"days":70,"prerequisite":[["the_sun_crown_of_heulufaenn"]],"ai":{"base":40},"filters":["political"],"effects":[{"for_country":{"country":"Horidor","effects":[{"call":"zin_cold_add_lean","args":{"value":20}}]}},{"opinion":{"target":"Horidor","modifier":"opinion_friendship","both_ways":true}},{"flag":"zin_coldor_horidor_blessing"}]},
+    {"key":"the_walkers_road","name":"The Walkers' Road","desc":"The road through the Neck is free to every walker, as Horidor asked. The clans see the price the crown paid.","icon":"roads_paved","x":77,"y":16,"days":70,"prerequisite":[["horidors_blessing"]],"ai":{"base":40},"filters":["political","industry"],"effects":[{"call":"zin_cold_add_lean_all","args":{"value":5}},{"building":{"type":"infrastructure","level":1,"where":"random_owned"}}]},
+    {"key":"the_refusal_moot","name":"The Refusal Moot","desc":"Naepu calls the free clans to the Refusal Moot. They will decide whether the Sun Crown is a crown of all, or only of the willing.","icon":"rune_stone","x":77,"y":17,"days":35,"prerequisite":[["the_walkers_road"]],"ai":{"base":40},"filters":["political"],"effects":[{"event":"refusal_moot"}]},
+    {"key":"a_crown_of_all","name":"A Crown of All","desc":"Naepu and its league take the crown's protection. The Sun Crown is raised over every clan of the interior.","icon":"crown_hailed","x":76,"y":18,"days":105,"prerequisite":[["the_refusal_moot"]],"mutually_exclusive":["a_crown_of_the_willing"],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","stability","annexation"],"effects":[{"call":"zin_coldor_naepu_splits"},{"add_spirit":"sun_crown"},{"call":"zin_cold_update_reach"}]},
+    {"key":"a_crown_of_the_willing","name":"A Crown of the Willing","desc":"The Sun Crown is raised over the clans that took the ember, and no others. The free clans stay free.","icon":"crown_witnesses","x":78,"y":18,"days":105,"prerequisite":[["the_refusal_moot"]],"mutually_exclusive":["a_crown_of_all"],"ai":{"base":40,"modifiers":[{"add":20,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","stability"],"effects":[{"add_spirit":"sun_crown"},{"call":"zin_cold_add_lean_all","args":{"value":3}}]},
+    {"key":"close_the_last_bridge","name":"Close the Last Bridge","desc":"The south's new master demands the holds' dead. The crown breaks every Compact and holds the bridges against him.","icon":"frozen_gate","x":70,"y":11,"days":70,"mutually_exclusive":["the_dark_compact"],"available":[{"check":"zin_coldor_fifth_age_open"},{"check":"zin_coldor_dark_ending"}],"allow_branch":[{"check":"zin_coldor_fifth_age_open"},{"check":"zin_coldor_dark_ending"}],"ai":{"base":40},"filters":["political","war_support","army"],"effects":[{"call":"zin_holds_end_rights"},{"building":{"type":"bunker","level":2,"where":"capital"}},{"war_support":0.1},{"call":"zin_holds_add_temper","args":{"value":-10}},{"call":"zin_frost_hall_guest_focus_small"}],"prerequisite":[["the_moot_tree_settlement"]]},
+    {"key":"the_dark_compact","name":"The Dark Compact","desc":"The south's new master offers a Compact of his own: the holds' dead for his grain. The crown signs.","icon":"black_compact","x":68,"y":11,"days":70,"mutually_exclusive":["close_the_last_bridge"],"available":[{"check":"zin_coldor_fifth_age_open"},{"check":"zin_coldor_dark_ending"}],"allow_branch":[{"check":"zin_coldor_fifth_age_open"},{"check":"zin_coldor_dark_ending"}],"ai":{"base":10},"filters":["political"],"effects":[{"political_power":100},{"call":"zin_holds_add_temper","args":{"value":15}},{"call":"zin_cold_add_lean_all","args":{"value":-10}}],"prerequisite":[["the_moot_tree_settlement"]]}
+  ],
+  "pending": "coldor_places.json"
+}

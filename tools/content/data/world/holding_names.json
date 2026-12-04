@@ -1,0 +1,43 @@
+{
+ "schema": "zin-holding-names/1",
+ "decision": "K101 (the overseas holdings) and K102 (earthly names in the realms of men); proposed until the owner accepts them.",
+ "note": "The names of the overseas holdings. modules/world_names.mjs reads the holdings of the map in the mod from tools/politics/data/realm_holdings.json (regenerated after every map write, so no id is kept here), takes the holder's largest holding state (by provinces, then by position) and its largest town (by points, then by position), and names them here when the map tool gave them a formula name. A recipe is element keys of languages.json composed by the generator's own rules (composeRecipe), tried in order; a plain name is written as it stands. A name the generator, the banned list or the registry refuses moves on to the next recipe; a holding left unnamed is listed in the report's holdingsUnnamed. The meaning is the gloss of the name document. The Gunwaithic coast (Waith) and the Leren shore (vaith) are left out: they read as the retired -waith names (K27).",
+ "holders": {
+  "AEN": {
+   "state": { "plain": ["Crownquay"], "meaning": "the crown's quay, the last of Aenor's First Age trade stations in the West" },
+   "port": { "plain": ["Lastwater"], "meaning": "the last water: Aenoran ships watered here on the crossing to the western shore" }
+  },
+  "LER": {
+   "state": { "recipes": ["warden +im", "deep harbour"], "meaning": "the watchers' place, where the whales are watched" },
+   "port": { "recipes": ["fish harbour", "tide harbour"], "meaning": "the fish harbour, the pilots' whale quay" }
+  },
+  "SAO": {
+   "state": { "recipes": ["house island", "salt house"], "meaning": "the counting-house isle" },
+   "port": { "recipes": ["red harbour", "salt harbour"], "meaning": "the red harbour, the dye quay" }
+  },
+  "CRG": {
+   "state": { "recipes": ["bright island", "red island"], "meaning": "the bright isle, for the red silk that does not fade" },
+   "port": { "recipes": ["lord harbour", "lamp harbour"], "meaning": "the lord's harbour, the consuls' quay" }
+  },
+  "BEN": {
+   "state": { "recipes": ["black coast", "black harbour"], "meaning": "the black coast, the black-sail shore" },
+   "port": { "recipes": ["silver harbour", "iron harbour"], "meaning": "the silver harbour, the ransom quay" }
+  },
+  "FNG": {
+   "state": { "recipes": ["strait coast", "shoal coast"], "meaning": "the strait coast, the pilots' shore" },
+   "port": { "recipes": ["lamp harbour", "tower harbour"], "meaning": "the lamp harbour, the pilots' station" }
+  },
+  "SNT": {
+   "state": { "recipes": ["snow coast"], "meaning": "the snow coast, the winter shore" },
+   "port": { "recipes": ["gold town", "ship harbour"], "meaning": "the gold town, the prize market" }
+  },
+  "VAT": {
+   "state": { "recipes": ["tide coast", "hall coast"], "meaning": "the tide coast, the shore of the halls" },
+   "port": { "recipes": ["current hall", "wave hall"], "meaning": "the current hall, the pilots' hall" }
+  },
+  "TAM": {
+   "state": { "recipes": ["reef coast", "reef hall"], "meaning": "the reef coast" },
+   "port": { "recipes": ["star hall", "tide hall"], "meaning": "the star hall, the steering hall" }
+  }
+ }
+}

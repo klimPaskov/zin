@@ -1,0 +1,1044 @@
+{
+  "schema_version": "1.0.0",
+  "server_package": "@meshy-ai/meshy-mcp-server",
+  "server_version": "0.6.7",
+  "server_git_head": "0f4c10a3c37f74a2625a922aeaff03b2f878887f",
+  "compatibility_sdk_version": "1.29.0",
+  "verified_at": "2026-10-31T17:21:47Z",
+  "schema_source": "published_runtime_tools_list_without_authenticated_provider_calls",
+  "schema_revision": "meshy-0.6.7-published-tools-list",
+  "required_tools": {
+    "meshy_check_balance": {
+      "required_arguments": [],
+      "optional_arguments": [
+        "response_format"
+      ],
+      "paid": false,
+      "input_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "response_format": {
+            "default": "markdown",
+            "description": "markdown (default) or json",
+            "enum": [
+              "markdown",
+              "json"
+            ],
+            "type": "string"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "meshy_image_to_3d": {
+      "accepted_ai_models": [
+        "meshy-6-lite",
+        "meshy-6",
+        "meshy-7",
+        "meshy-7.1",
+        "latest",
+        "meshy-t2",
+        "meshy-t2.5"
+      ],
+      "required_arguments": [],
+      "required_argument_groups": [
+        [
+          "file_path",
+          "image_url",
+          "input_task_id"
+        ]
+      ],
+      "input_image_exclusivity": [
+        "file_path",
+        "image_url",
+        "input_task_id"
+      ],
+      "optional_arguments": [
+        "ai_model",
+        "alpha_thumbnail",
+        "auto_size",
+        "decimation_mode",
+        "enable_pbr",
+        "file_path",
+        "geometry_resolution",
+        "hd_texture",
+        "image_enhancement",
+        "image_url",
+        "input_task_id",
+        "model_type",
+        "multi_view_thumbnails",
+        "origin_at",
+        "pose_mode",
+        "remove_lighting",
+        "response_format",
+        "save_pre_remeshed_model",
+        "should_remesh",
+        "should_texture",
+        "symmetry_mode",
+        "target_formats",
+        "target_polycount",
+        "texture_image_url",
+        "texture_prompt",
+        "texture_resolution",
+        "topology",
+        "ultra_mode"
+      ],
+      "multi_view_thumbnails": false,
+      "paid": true,
+      "input_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "ai_model": {
+            "anyOf": [
+              {
+                "enum": [
+                  "meshy-6-lite",
+                  "meshy-6",
+                  "meshy-7",
+                  "meshy-7.1",
+                  "latest"
+                ],
+                "type": "string"
+              },
+              {
+                "enum": [
+                  "meshy-t2",
+                  "meshy-t2.5"
+                ],
+                "type": "string"
+              }
+            ],
+            "description": "'latest' (default, = Meshy 7.1) or 'meshy-7.1' (best), 'meshy-6', 'meshy-6-lite' (fast, cheap, 2K textures only); 'meshy-7' is deprecated. With model_type smart-topology: 'meshy-t2' (the default there) or 'meshy-t2.5' (newest, sharper detail for game assets)."
+          },
+          "alpha_thumbnail": {
+            "description": "Also return a transparent-background preview (alpha_thumbnail_url).",
+            "type": "boolean"
+          },
+          "auto_size": {
+            "description": "AI-estimate the real-world height and resize to it (default false).",
+            "type": "boolean"
+          },
+          "decimation_mode": {
+            "description": "Adaptive decimation 1 (ultra) \u2013 4 (low); overrides target_polycount.",
+            "maximum": 4,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "enable_pbr": {
+            "default": false,
+            "description": "Also make metallic/roughness/normal maps.",
+            "type": "boolean"
+          },
+          "file_path": {
+            "description": "Absolute path to a local .jpg/.jpeg/.png/.webp; the server encodes it.",
+            "type": "string"
+          },
+          "geometry_resolution": {
+            "description": "Ultra geometry pass: standard (default), 2k or 4k (finest); meshy-7.1/latest with model_type standard only, +5 credits.",
+            "enum": [
+              "standard",
+              "2k",
+              "4k"
+            ],
+            "type": "string"
+          },
+          "hd_texture": {
+            "description": "Deprecated: use texture_resolution '4k'.",
+            "type": "boolean"
+          },
+          "image_enhancement": {
+            "description": "Optimize the input image (meshy-6/7.1/latest); false keeps deliberate styling.",
+            "type": "boolean"
+          },
+          "image_url": {
+            "description": "Public image URL. For local files use file_path.",
+            "type": "string"
+          },
+          "input_task_id": {
+            "description": "A SUCCEEDED text-to-image / image-to-image task with exactly one image, used as the input.",
+            "type": "string"
+          },
+          "model_type": {
+            "description": "standard (default); smart-topology (ai_model meshy-t2 or meshy-t2.5): a clean, part-separated, triangle-only mesh made directly at target_polycount, ignoring remesh/decimation. lowpoly (Meshy T1) is retired: use smart-topology with meshy-t2.5.",
+            "enum": [
+              "standard",
+              "smart-topology"
+            ],
+            "type": "string"
+          },
+          "multi_view_thumbnails": {
+            "description": "Also return front/back/left/right thumbnails.",
+            "type": "boolean"
+          },
+          "origin_at": {
+            "description": "'bottom' or 'center' (default bottom with auto_size).",
+            "enum": [
+              "bottom",
+              "center"
+            ],
+            "type": "string"
+          },
+          "pose_mode": {
+            "description": "'a-pose' or 't-pose'; use 't-pose' when the model will be rigged or animated.",
+            "enum": [
+              "a-pose",
+              "t-pose"
+            ],
+            "type": "string"
+          },
+          "remove_lighting": {
+            "description": "Remove highlights/shadows from the base color (meshy-6 only; API default true there).",
+            "type": "boolean"
+          },
+          "response_format": {
+            "default": "markdown",
+            "description": "markdown (default) or json",
+            "enum": [
+              "markdown",
+              "json"
+            ],
+            "type": "string"
+          },
+          "save_pre_remeshed_model": {
+            "description": "Also keep the GLB from before remeshing (with should_remesh).",
+            "type": "boolean"
+          },
+          "should_remesh": {
+            "description": "Remesh to target_polycount / topology (default false).",
+            "type": "boolean"
+          },
+          "should_texture": {
+            "description": "Generate textures (default true); false gives a cheaper untextured mesh.",
+            "type": "boolean"
+          },
+          "symmetry_mode": {
+            "description": "Deprecated: has no effect.",
+            "enum": [
+              "off",
+              "auto",
+              "on"
+            ],
+            "type": "string"
+          },
+          "target_formats": {
+            "description": "Formats to produce (default: all but 3mf; list '3mf' to get it). Fewer formats finish faster.",
+            "items": {
+              "enum": [
+                "glb",
+                "obj",
+                "fbx",
+                "stl",
+                "usdz",
+                "3mf"
+              ],
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "target_polycount": {
+            "description": "Standard: remesh target 100\u2013300,000, needs should_remesh true. Smart Topology: meshy-t2 100\u201315,000 (default 4,000), meshy-t2.5 100\u201330,000 (default 15,000).",
+            "maximum": 300000,
+            "minimum": 100,
+            "type": "integer"
+          },
+          "texture_image_url": {
+            "description": "Image URL to guide texturing.",
+            "format": "uri",
+            "type": "string"
+          },
+          "texture_prompt": {
+            "description": "Text to guide texturing (max 800 characters).",
+            "maxLength": 800,
+            "type": "string"
+          },
+          "texture_resolution": {
+            "description": "Base color texture: 2k (default), 4k or 8k (+5 credits; PBR maps stay 4K, no emission map). 4k/8k not on meshy-6-lite.",
+            "enum": [
+              "2k",
+              "4k",
+              "8k"
+            ],
+            "type": "string"
+          },
+          "topology": {
+            "description": "quad or triangle (default).",
+            "enum": [
+              "quad",
+              "triangle"
+            ],
+            "type": "string"
+          },
+          "ultra_mode": {
+            "description": "Deprecated: use geometry_resolution '2k'.",
+            "type": "boolean"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "meshy_get_task_status": {
+      "required_arguments": [
+        "task_id"
+      ],
+      "optional_arguments": [
+        "response_format",
+        "task_type",
+        "timeout_seconds",
+        "wait"
+      ],
+      "timeout_argument": "timeout_seconds",
+      "paid": false,
+      "input_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "response_format": {
+            "default": "markdown",
+            "description": "markdown (default) or json",
+            "enum": [
+              "markdown",
+              "json"
+            ],
+            "type": "string"
+          },
+          "task_id": {
+            "description": "Task ID",
+            "minLength": 1,
+            "type": "string"
+          },
+          "task_type": {
+            "description": "Optional: if omitted or wrong, the server finds the task and reports its real type.",
+            "enum": [
+              "text-to-3d",
+              "image-to-3d",
+              "multi-image-to-3d",
+              "remesh",
+              "retexture",
+              "rigging",
+              "animation",
+              "text-to-image",
+              "image-to-image",
+              "convert",
+              "resize",
+              "uv-unwrap",
+              "multi-color-print",
+              "print-analyze",
+              "print-repair",
+              "print-split",
+              "text-to-motion",
+              "creative-lab-figure-prototype",
+              "creative-lab-figure-build",
+              "creative-lab-lamp-prototype",
+              "creative-lab-lamp-build",
+              "creative-lab-keychain-prototype",
+              "creative-lab-keychain-build",
+              "creative-lab-fridge-magnet-prototype",
+              "creative-lab-fridge-magnet-build",
+              "creative-lab-vinyl-figure-prototype",
+              "creative-lab-vinyl-figure-build",
+              "creative-lab-brick-figure-prototype",
+              "creative-lab-brick-figure-build",
+              "creative-lab-keycap-prototype",
+              "creative-lab-keycap-build",
+              "creative-lab-fidget-pixel-prototype",
+              "creative-lab-fidget-pixel-build",
+              "creative-lab-fidget-collapsible"
+            ],
+            "type": "string"
+          },
+          "timeout_seconds": {
+            "default": 300,
+            "description": "Max wait for this call when wait=true; the task keeps running after it.",
+            "maximum": 300,
+            "minimum": 10,
+            "type": "integer"
+          },
+          "wait": {
+            "default": true,
+            "description": "true (default): poll until it finishes; false: return the current status.",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "task_id"
+        ],
+        "type": "object"
+      }
+    },
+    "meshy_download_model": {
+      "required_arguments": [
+        "task_id"
+      ],
+      "optional_arguments": [
+        "format",
+        "include_textures",
+        "parent_task_id",
+        "print_height_mm",
+        "print_ready",
+        "save_to",
+        "task_type"
+      ],
+      "paid": false,
+      "input_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "format": {
+            "description": "Model format (default glb; omit for every Creative Lab part).",
+            "enum": [
+              "glb",
+              "fbx",
+              "usdz",
+              "stl",
+              "obj",
+              "blend",
+              "3mf"
+            ],
+            "type": "string"
+          },
+          "include_textures": {
+            "default": true,
+            "description": "Also save the texture maps",
+            "type": "boolean"
+          },
+          "parent_task_id": {
+            "description": "Earlier task of the same chain (e.g. the preview of a refine); saves into its project folder.",
+            "type": "string"
+          },
+          "print_height_mm": {
+            "description": "Height in mm with print_ready (default 75; '15 cm' \u2192 150).",
+            "type": "number"
+          },
+          "print_ready": {
+            "description": "OBJ only: rotate Y-up to Z-up, scale to print_height_mm, center, bottom at Z=0. Changes only the local file (free); meshy_resize (1 credit) rescales the model on Meshy.",
+            "type": "boolean"
+          },
+          "save_to": {
+            "description": "Absolute file path to save to instead of meshy_output/{timestamp}_{prompt}_{id}/",
+            "type": "string"
+          },
+          "task_id": {
+            "description": "Task ID",
+            "minLength": 1,
+            "type": "string"
+          },
+          "task_type": {
+            "description": "Optional: if omitted or wrong, the server finds the task and reports its real type.",
+            "enum": [
+              "text-to-3d",
+              "image-to-3d",
+              "multi-image-to-3d",
+              "remesh",
+              "retexture",
+              "rigging",
+              "animation",
+              "text-to-image",
+              "image-to-image",
+              "convert",
+              "resize",
+              "uv-unwrap",
+              "multi-color-print",
+              "print-analyze",
+              "print-repair",
+              "print-split",
+              "text-to-motion",
+              "creative-lab-figure-prototype",
+              "creative-lab-figure-build",
+              "creative-lab-lamp-prototype",
+              "creative-lab-lamp-build",
+              "creative-lab-keychain-prototype",
+              "creative-lab-keychain-build",
+              "creative-lab-fridge-magnet-prototype",
+              "creative-lab-fridge-magnet-build",
+              "creative-lab-vinyl-figure-prototype",
+              "creative-lab-vinyl-figure-build",
+              "creative-lab-brick-figure-prototype",
+              "creative-lab-brick-figure-build",
+              "creative-lab-keycap-prototype",
+              "creative-lab-keycap-build",
+              "creative-lab-fidget-pixel-prototype",
+              "creative-lab-fidget-pixel-build",
+              "creative-lab-fidget-collapsible"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "task_id"
+        ],
+        "type": "object"
+      }
+    },
+    "meshy_remesh": {
+      "input_exclusivity": [
+        "input_task_id",
+        "model_url"
+      ],
+      "required_arguments": [],
+      "optional_arguments": [
+        "alpha_thumbnail",
+        "auto_size",
+        "convert_format_only",
+        "decimation_mode",
+        "input_task_id",
+        "model_url",
+        "origin_at",
+        "resize_height",
+        "resize_longest_side",
+        "response_format",
+        "target_formats",
+        "target_polycount",
+        "topology"
+      ],
+      "target_polycount_max": 300000,
+      "paid": true,
+      "input_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "alpha_thumbnail": {
+            "description": "Also return a transparent-background preview (alpha_thumbnail_url).",
+            "type": "boolean"
+          },
+          "auto_size": {
+            "description": "Deprecated: use meshy_resize.",
+            "type": "boolean"
+          },
+          "convert_format_only": {
+            "description": "Deprecated: use meshy_convert.",
+            "type": "boolean"
+          },
+          "decimation_mode": {
+            "description": "Adaptive decimation 1 (ultra) \u2013 4 (low); overrides target_polycount.",
+            "maximum": 4,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "input_task_id": {
+            "description": "A SUCCEEDED text-to-3d (preview or refine), image-to-3d or retexture task",
+            "minLength": 1,
+            "type": "string"
+          },
+          "model_url": {
+            "description": "Public URL of a .glb / .gltf / .obj / .fbx / .stl model (max 400 MB), or a GLB data URI (max 100 MB)",
+            "format": "uri",
+            "type": "string"
+          },
+          "origin_at": {
+            "description": "Deprecated: use meshy_resize.",
+            "enum": [
+              "bottom",
+              "center"
+            ],
+            "type": "string"
+          },
+          "resize_height": {
+            "description": "Deprecated: use meshy_resize.",
+            "type": "number"
+          },
+          "resize_longest_side": {
+            "description": "Deprecated: use meshy_resize.",
+            "type": "number"
+          },
+          "response_format": {
+            "default": "markdown",
+            "description": "markdown (default) or json",
+            "enum": [
+              "markdown",
+              "json"
+            ],
+            "type": "string"
+          },
+          "target_formats": {
+            "default": [
+              "glb"
+            ],
+            "description": "Formats to produce (default ['glb']).",
+            "items": {
+              "enum": [
+                "glb",
+                "fbx",
+                "obj",
+                "usdz",
+                "blend",
+                "stl",
+                "3mf"
+              ],
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "target_polycount": {
+            "description": "100\u2013300,000 (default 30,000)",
+            "maximum": 300000,
+            "minimum": 100,
+            "type": "integer"
+          },
+          "topology": {
+            "description": "quad or triangle (default)",
+            "enum": [
+              "quad",
+              "triangle"
+            ],
+            "type": "string"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "meshy_rig": {
+      "input_exclusivity": [
+        "input_task_id",
+        "model_url"
+      ],
+      "required_arguments": [],
+      "optional_arguments": [
+        "height_meters",
+        "input_task_id",
+        "model_url",
+        "response_format",
+        "texture_image_url"
+      ],
+      "paid": true,
+      "deprecated_arguments": [
+        "texture_image_url"
+      ],
+      "input_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "height_meters": {
+            "default": 1.7,
+            "description": "Character height in meters; helps scaling",
+            "type": "number"
+          },
+          "input_task_id": {
+            "description": "A SUCCEEDED task with a textured humanoid model",
+            "minLength": 1,
+            "type": "string"
+          },
+          "model_url": {
+            "description": "Public URL of a textured humanoid .glb (max 400 MB), or a GLB data URI (max 100 MB)",
+            "format": "uri",
+            "type": "string"
+          },
+          "response_format": {
+            "default": "markdown",
+            "description": "markdown (default) or json",
+            "enum": [
+              "markdown",
+              "json"
+            ],
+            "type": "string"
+          },
+          "texture_image_url": {
+            "$ref": "#/properties/model_url",
+            "description": "Deprecated: leave it out when the model has its own textures (Meshy models and most GLBs do), which the rig keeps. Sending it makes this image the only texture and drops the PBR maps. Only for a model_url GLB without textures: its UV-unwrapped base color (.png, max 20 MB)"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "meshy_convert": {
+      "input_exclusivity": [
+        "input_task_id",
+        "model_url"
+      ],
+      "required_arguments": [
+        "target_formats"
+      ],
+      "required_argument_groups": [
+        [
+          "input_task_id",
+          "model_url"
+        ]
+      ],
+      "optional_arguments": [
+        "input_task_id",
+        "model_url",
+        "response_format"
+      ],
+      "paid": true,
+      "input_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "input_task_id": {
+            "description": "A SUCCEEDED task with a model. Wins over model_url.",
+            "minLength": 1,
+            "type": "string"
+          },
+          "model_url": {
+            "description": "Public URL of a .glb / .gltf / .obj / .fbx / .stl model (max 400 MB), or a GLB data URI (max 100 MB).",
+            "format": "uri",
+            "type": "string"
+          },
+          "response_format": {
+            "default": "markdown",
+            "description": "markdown (default) or json",
+            "enum": [
+              "markdown",
+              "json"
+            ],
+            "type": "string"
+          },
+          "target_formats": {
+            "description": "Formats to produce",
+            "items": {
+              "enum": [
+                "glb",
+                "fbx",
+                "obj",
+                "usdz",
+                "blend",
+                "stl",
+                "3mf"
+              ],
+              "type": "string"
+            },
+            "minItems": 1,
+            "type": "array"
+          }
+        },
+        "required": [
+          "target_formats"
+        ],
+        "type": "object"
+      }
+    },
+    "meshy_animate": {
+      "required_arguments": [
+        "rig_task_id"
+      ],
+      "optional_arguments": [
+        "action_id",
+        "action_ids",
+        "motion_task_id",
+        "post_process",
+        "response_format"
+      ],
+      "paid": true,
+      "pilot_action_id": 4,
+      "verified_action_ids": {
+        "idle": 0,
+        "attack": 4,
+        "death": 8
+      },
+      "verified_action_library": "https://docs.meshy.ai/en/api/animation-library",
+      "required_argument_groups": [
+        [
+          "action_id",
+          "action_ids",
+          "motion_task_id"
+        ]
+      ],
+      "input_exclusivity": [
+        "action_id",
+        "action_ids",
+        "motion_task_id"
+      ],
+      "input_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "action_id": {
+            "description": "One preset action; find ids with meshy_list_animations (free), never guess.",
+            "type": "integer"
+          },
+          "action_ids": {
+            "description": "1\u201310 unique preset ids, returned as ONE file with one clip per action, in this order (e.g. for a game-engine state machine).",
+            "items": {
+              "type": "integer"
+            },
+            "maxItems": 10,
+            "minItems": 1,
+            "type": "array"
+          },
+          "motion_task_id": {
+            "description": "A SUCCEEDED meshy_text_to_motion task (biped rigs only; within 3 days, before the clip expires).",
+            "minLength": 1,
+            "type": "string"
+          },
+          "post_process": {
+            "additionalProperties": false,
+            "description": "Optional post-processing",
+            "properties": {
+              "fps": {
+                "description": "Target FPS for change_fps",
+                "enum": [
+                  24,
+                  25,
+                  30,
+                  60
+                ],
+                "type": "number"
+              },
+              "operation_type": {
+                "description": "change_fps (with fps), fbx2usdz or extract_armature",
+                "enum": [
+                  "change_fps",
+                  "fbx2usdz",
+                  "extract_armature"
+                ],
+                "type": "string"
+              }
+            },
+            "required": [
+              "operation_type"
+            ],
+            "type": "object"
+          },
+          "response_format": {
+            "default": "markdown",
+            "description": "markdown (default) or json",
+            "enum": [
+              "markdown",
+              "json"
+            ],
+            "type": "string"
+          },
+          "rig_task_id": {
+            "description": "The SUCCEEDED rigging task",
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "rig_task_id"
+        ],
+        "type": "object"
+      }
+    }
+  },
+  "optional_tools": {
+    "meshy_text_to_motion": {
+      "required_arguments": [
+        "prompt",
+        "duration"
+      ],
+      "optional_arguments": [
+        "mode",
+        "response_format"
+      ],
+      "paid": true,
+      "input_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "duration": {
+            "description": "Clip length in seconds: 2\u201310 in steps of 0.5.",
+            "maximum": 10,
+            "minimum": 2,
+            "multipleOf": 0.5,
+            "type": "number"
+          },
+          "mode": {
+            "description": "'prime' (default): highest quality, FBX. 'swift': faster and cheaper, BVH.",
+            "enum": [
+              "prime",
+              "swift"
+            ],
+            "type": "string"
+          },
+          "prompt": {
+            "description": "The motion, e.g. 'jumps over a gap and lands in a crouch' (max 400 characters).",
+            "maxLength": 400,
+            "minLength": 1,
+            "type": "string"
+          },
+          "response_format": {
+            "default": "markdown",
+            "description": "markdown (default) or json",
+            "enum": [
+              "markdown",
+              "json"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "prompt",
+          "duration"
+        ],
+        "type": "object"
+      }
+    },
+    "meshy_list_animations": {
+      "required_arguments": [],
+      "optional_arguments": [
+        "action_ids",
+        "category",
+        "response_format",
+        "search",
+        "sub_category"
+      ],
+      "paid": false,
+      "input_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "action_ids": {
+            "description": "Resolve these ids (up to 200); ids that no longer exist are simply absent.",
+            "items": {
+              "type": "integer"
+            },
+            "maxItems": 200,
+            "minItems": 1,
+            "type": "array"
+          },
+          "category": {
+            "description": "Only this category.",
+            "enum": [
+              "WalkAndRun",
+              "BodyMovements",
+              "DailyActions",
+              "Fighting",
+              "Dancing"
+            ],
+            "type": "string"
+          },
+          "response_format": {
+            "default": "markdown",
+            "description": "markdown (default) or json",
+            "enum": [
+              "markdown",
+              "json"
+            ],
+            "type": "string"
+          },
+          "search": {
+            "description": "Case-insensitive substring of the animation name or key, e.g. 'walk', 'punch', 'dance'.",
+            "minLength": 1,
+            "type": "string"
+          },
+          "sub_category": {
+            "description": "Only this sub-category, e.g. 'AttackingwithWeapon'. Names repeat across categories, so pair it with category to be exact.",
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "meshy_list_tasks": {
+      "required_arguments": [],
+      "optional_arguments": [
+        "limit",
+        "offset",
+        "phase",
+        "response_format",
+        "sort_by",
+        "status",
+        "task_type",
+        "task_types"
+      ],
+      "paid": false,
+      "input_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "limit": {
+            "default": 20,
+            "description": "Results per page, 1\u2013100",
+            "maximum": 100,
+            "minimum": 1,
+            "type": "integer"
+          },
+          "offset": {
+            "default": 0,
+            "description": "Results to skip",
+            "minimum": 0,
+            "type": "integer"
+          },
+          "phase": {
+            "description": "Only tasks in this phase",
+            "enum": [
+              "draft",
+              "generate",
+              "texture",
+              "stylize",
+              "animate"
+            ],
+            "type": "string"
+          },
+          "response_format": {
+            "default": "markdown",
+            "description": "markdown (default) or json",
+            "enum": [
+              "markdown",
+              "json"
+            ],
+            "type": "string"
+          },
+          "sort_by": {
+            "default": "-created_at",
+            "description": "'-created_at' newest first (default) or '+created_at'",
+            "enum": [
+              "+created_at",
+              "-created_at"
+            ],
+            "type": "string"
+          },
+          "status": {
+            "description": "Only tasks with this status",
+            "enum": [
+              "PENDING",
+              "IN_PROGRESS",
+              "SUCCEEDED",
+              "FAILED",
+              "CANCELED"
+            ],
+            "type": "string"
+          },
+          "task_type": {
+            "description": "One task type to list (same names as meshy_get_task_status).",
+            "enum": [
+              "text-to-3d",
+              "image-to-3d",
+              "multi-image-to-3d",
+              "remesh",
+              "retexture",
+              "rigging",
+              "animation",
+              "text-to-image",
+              "image-to-image",
+              "convert",
+              "resize",
+              "uv-unwrap",
+              "multi-color-print",
+              "print-analyze",
+              "print-repair",
+              "print-split",
+              "text-to-motion",
+              "creative-lab-figure-prototype",
+              "creative-lab-figure-build",
+              "creative-lab-lamp-prototype",
+              "creative-lab-lamp-build",
+              "creative-lab-keychain-prototype",
+              "creative-lab-keychain-build",
+              "creative-lab-fridge-magnet-prototype",
+              "creative-lab-fridge-magnet-build",
+              "creative-lab-vinyl-figure-prototype",
+              "creative-lab-vinyl-figure-build",
+              "creative-lab-brick-figure-prototype",
+              "creative-lab-brick-figure-build",
+              "creative-lab-keycap-prototype",
+              "creative-lab-keycap-build",
+              "creative-lab-fidget-pixel-prototype",
+              "creative-lab-fidget-pixel-build",
+              "creative-lab-fidget-collapsible"
+            ],
+            "type": "string"
+          },
+          "task_types": {
+            "description": "Task types to list, merged with task_type. Default: text-to-3d, image-to-3d, multi-image-to-3d, text-to-image, image-to-image.",
+            "items": {
+              "$ref": "#/properties/task_type"
+            },
+            "minItems": 1,
+            "type": "array"
+          }
+        },
+        "type": "object"
+      }
+    }
+  },
+  "forbidden_provider_inputs": [
+    "multi_view_board",
+    "side_profile_sheet",
+    "turnaround_collage",
+    "secret_in_arguments"
+  ],
+  "qualification": "tools/list establishes published schema availability only; authenticated balance, paid operations and app-owned launcher behavior remain unprobed."
+}

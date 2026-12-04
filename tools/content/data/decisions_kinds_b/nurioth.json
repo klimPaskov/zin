@@ -1,0 +1,210 @@
+{
+ "tree": "shared_nurioth",
+ "category": {
+  "id": "zin_kind_nurioth_heat_and_hearth",
+  "icon": "GFX_idea_zin_foundry_fire",
+  "priority": 5,
+  "name": "The Heat and the Hearth",
+  "desc": "The skins of the folk hold [?zin_nurioth_heat|0] of a possible [?zin_nurioth_heat_max|0] heat, the loom-halls hold [?zin_nurioth_cloth|0] bolts of cinder cloth, and the realm has seated [?zin_nurioth_spread|0] vent-holds of the [?zin_nurioth_spread_cap|0] its cap allows. Heat is the strength of the folk and the danger of them: above ninety the skins split.",
+  "visible": [
+   "has_country_flag = zin_nurioth_decisions_open"
+  ]
+ },
+ "loc": {
+  "zin_kind_nurioth_tip_warm": "The Heat of the skins stands above 25.",
+  "zin_kind_nurioth_tip_hot": "The Heat of the skins stands above 50.",
+  "zin_kind_nurioth_tip_white": "The Heat of the skins stands above 75.",
+  "zin_kind_nurioth_tip_not_white": "The skins are not already white-hot.",
+  "zin_kind_nurioth_tip_skin_1": "The realm has moulted exactly once.",
+  "zin_kind_nurioth_tip_skin_2": "The realm has moulted exactly twice.",
+  "zin_kind_nurioth_tip_skin_3": "The realm has moulted exactly three times.",
+  "zin_kind_nurioth_tip_skins_two": "The realm has moulted at least twice.",
+  "zin_kind_nurioth_tip_hearth": "The Hearth-Keepers have been chosen.",
+  "zin_kind_nurioth_tip_ember": "The Ember-Walkers have been chosen.",
+  "zin_kind_nurioth_tip_shed_open": "A skin has been shed and hung in the loom-hall.",
+  "zin_kind_nurioth_tip_has_bolts": "At least 5 bolts of cinder cloth are stored.",
+  "zin_kind_nurioth_tip_bolts_10": "At least 10 bolts of cinder cloth are stored.",
+  "zin_kind_nurioth_tip_crust_road": "The first causeway has been laid across the lava.",
+  "zin_kind_nurioth_tip_vent_roads": "The roads to the vents have been cut.",
+  "zin_kind_nurioth_tip_spread_room": "The realm holds fewer vent-holds than its cap allows.",
+  "zin_kind_nurioth_tip_two_holds": "The realm holds at least two vent-holds.",
+  "zin_kind_nurioth_tip_three_holds": "The realm holds at least three vent-holds.",
+  "zin_kind_nurioth_tip_may_wake": "The belt has begun to wake of itself, or the folk have roused it.",
+  "zin_kind_nurioth_tip_not_awake": "The belt has not yet wakened.",
+  "zin_kind_nurioth_tip_awake": "The fire under the belt has wakened.",
+  "zin_kind_nurioth_tip_not_settled": "The Long Hearth has not been taken.",
+  "zin_kind_nurioth_tip_stoke_rested": "The vents have not been stoked in the last 35 days.",
+  "zin_kind_nurioth_tip_rest_rested": "The folk have not rested in the ash in the last 70 days.",
+  "zin_kind_nurioth_tip_shed_rested": "No skin has been shed in the last 105 days.",
+  "zin_kind_nurioth_tip_loom_rested": "The looms have not been worked in the last 35 days.",
+  "zin_kind_nurioth_tip_brood_rested": "No brood has been seated in the last 140 days.",
+  "zin_kind_nurioth_fx_stoke": "The Heat rises by 15, or by 20 once the White Moult is taken.",
+  "zin_kind_nurioth_fx_rest": "The Heat falls by 20, or by 40 for the Hearth-Keepers.",
+  "zin_kind_nurioth_fx_shed": "The Heat falls by 25 and 5 bolts of cinder cloth are stored, or 10 once the White Moult is taken.",
+  "zin_kind_nurioth_fx_looms_market": "Five bolts are sold: 75 political influence is gained, 100 once the guild seal is known, and Dunorum thinks better of the realm.",
+  "zin_kind_nurioth_fx_looms_mail": "Five bolts are cut into cloaks: 200 arms are issued, 300 once the guild seal is known.",
+  "zin_kind_nurioth_fx_looms_plain": "Five bolts are woven into 100 arms.",
+  "zin_kind_nurioth_fx_brood": "The Spread rises by one, the Heat falls by 25 (15 once the Belt Road is laid), a road is improved and 1000 of the young leave the realm.",
+  "zin_kind_nurioth_fx_rouse": "The belt wakes for every hall of the kind, and the Heat falls by 25."
+ },
+ "decisions": [
+  {
+   "id": "zin_kind_nurioth_stoke_the_vents",
+   "icon": "GFX_idea_zin_foundry_fire",
+   "name": "Stoke the Vents",
+   "desc": "The bellows-gangs open the lower vents and feed them with dry ash until the halls above them glow, and the skins of the folk drink the heat in. It is a month before the vents can be stoked again, and the elders count the days.",
+   "cost": 25,
+   "visible": [
+    "has_country_flag = zin_nurioth_decisions_open"
+   ],
+   "available": [
+    "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_stoke_rested\n\tNOT = { has_country_flag = zin_nurioth_stoked }\n}",
+    "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_not_white\n\tNOT = { zin_shared_nurioth_white = yes }\n}"
+   ],
+   "complete_effect": [
+    "custom_effect_tooltip = zin_kind_nurioth_fx_stoke",
+    "if = {\n\tlimit = { has_country_flag = zin_nurioth_white_skin }\n\tset_temp_variable = { zin_arg_number = 20 }\n\tzin_shared_nurioth_heat = yes\n}\nelse = {\n\tset_temp_variable = { zin_arg_number = 15 }\n\tzin_shared_nurioth_heat = yes\n}",
+    "set_country_flag = {\n\tflag = zin_nurioth_stoked\n\tdays = 35\n}"
+   ],
+   "ai_will_do": [
+    "base = 0",
+    "modifier = {\n\tadd = 30\n\tNOT = { zin_shared_nurioth_warm = yes }\n}",
+    "modifier = {\n\tadd = 15\n\tzin_shared_nurioth_warm = yes\n\tNOT = { zin_shared_nurioth_hot = yes }\n\tOR = {\n\t\thas_completed_focus = zin_shared_nurioth_the_first_moult\n\t\thas_completed_focus = zin_shared_nurioth_ash_baths\n\t}\n}"
+   ]
+  },
+  {
+   "id": "zin_kind_nurioth_rest_in_the_ash",
+   "icon": "GFX_idea_zin_ashen_waste",
+   "name": "Rest in the Ash",
+   "desc": "The halls are emptied and the folk lie in the cool grey ash of the old vents, still and silent, until the white goes out of their skins. Nothing is made and nothing is marched for a week, and the hall-masters are told to find this restful.",
+   "cost": 25,
+   "visible": [
+    "has_country_flag = zin_nurioth_decisions_open"
+   ],
+   "available": [
+    "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_rest_rested\n\tNOT = { has_country_flag = zin_nurioth_rested }\n}",
+    "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_warm\n\tzin_shared_nurioth_warm = yes\n}"
+   ],
+   "complete_effect": [
+    "custom_effect_tooltip = zin_kind_nurioth_fx_rest",
+    "set_temp_variable = { zin_arg_number = -20 }\nzin_shared_nurioth_heat = yes",
+    "set_country_flag = {\n\tflag = zin_nurioth_rested\n\tdays = 70\n}"
+   ],
+   "ai_will_do": [
+    "base = 0",
+    "modifier = {\n\tadd = 40\n\tzin_shared_nurioth_white = yes\n\tNOT = { has_country_flag = zin_nurioth_unsplit }\n}",
+    "modifier = {\n\tadd = 10\n\tzin_shared_nurioth_hot = yes\n\tNOT = { has_country_flag = zin_nurioth_white_skin }\n\tNOT = { has_war = yes }\n}"
+   ]
+  },
+  {
+   "id": "zin_kind_nurioth_shed_the_skin",
+   "icon": "GFX_idea_zin_reliquary",
+   "name": "Shed the Skin",
+   "desc": "A hall that is too hot for comfort may shed a skin early, without a moult's rite, and hang the husk in the loom-hall for the weavers. The folk are lighter afterwards, and rather quieter.",
+   "cost": 50,
+   "visible": [
+    "has_country_flag = zin_nurioth_shed_open"
+   ],
+   "available": [
+    "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_shed_rested\n\tNOT = { has_country_flag = zin_nurioth_shed_recently }\n}",
+    "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_hot\n\tzin_shared_nurioth_hot = yes\n}"
+   ],
+   "complete_effect": [
+    "custom_effect_tooltip = zin_kind_nurioth_fx_shed",
+    "set_temp_variable = { zin_arg_number = -25 }\nzin_shared_nurioth_heat = yes",
+    "if = {\n\tlimit = { has_country_flag = zin_nurioth_white_skin }\n\tset_temp_variable = { zin_arg_number = 10 }\n\tzin_shared_nurioth_cloth = yes\n}\nelse = {\n\tset_temp_variable = { zin_arg_number = 5 }\n\tzin_shared_nurioth_cloth = yes\n}",
+    "set_country_flag = {\n\tflag = zin_nurioth_shed_recently\n\tdays = 105\n}"
+   ],
+   "ai_will_do": [
+    "base = 0",
+    "modifier = {\n\tadd = 25\n\tzin_shared_nurioth_hot = yes\n}",
+    "modifier = {\n\tadd = 15\n\tzin_shared_nurioth_white = yes\n}"
+   ]
+  },
+  {
+   "id": "zin_kind_nurioth_work_the_looms",
+   "icon": "GFX_idea_zin_workshop_tools",
+   "name": "Work the Looms",
+   "desc": "The weavers draw heat from the nearest vent, spin five bolts of black thread into cloth and take their pick of how it is used. What the cloth becomes depends on which hall the realm has chosen to be.",
+   "cost": 25,
+   "visible": [
+    "has_country_flag = zin_nurioth_looms_open"
+   ],
+   "available": [
+    "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_loom_rested\n\tNOT = { has_country_flag = zin_nurioth_loomed }\n}",
+    "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_has_bolts\n\tzin_shared_nurioth_has_bolts = yes\n}",
+    "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_warm\n\tzin_shared_nurioth_warm = yes\n}"
+   ],
+   "complete_effect": [
+    "if = {\n\tlimit = { has_country_flag = zin_nurioth_cloth_market }\n\tcustom_effect_tooltip = zin_kind_nurioth_fx_looms_market\n\tadd_political_power = 75\n\tif = {\n\t\tlimit = { has_country_flag = zin_nurioth_cloth_guild }\n\t\tadd_political_power = 25\n\t}\n\tadd_opinion_modifier = {\n\t\ttarget = DNR\n\t\tmodifier = zin_shared_nurioth_cinder_cloth_bought\n\t}\n\treverse_add_opinion_modifier = {\n\t\ttarget = DNR\n\t\tmodifier = zin_shared_nurioth_cinder_cloth_bought\n\t}\n}\nelse_if = {\n\tlimit = { has_country_flag = zin_nurioth_cloth_mail }\n\tcustom_effect_tooltip = zin_kind_nurioth_fx_looms_mail\n\tadd_equipment_to_stockpile = {\n\t\ttype = zin_arms_equipment\n\t\tamount = 200\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_nurioth_cloth_guild }\n\t\tadd_equipment_to_stockpile = {\n\t\t\ttype = zin_arms_equipment\n\t\t\tamount = 100\n\t\t}\n\t}\n}\nelse = {\n\tcustom_effect_tooltip = zin_kind_nurioth_fx_looms_plain\n\tadd_equipment_to_stockpile = {\n\t\ttype = zin_arms_equipment\n\t\tamount = 100\n\t}\n}",
+    "set_temp_variable = { zin_arg_number = -5 }\nzin_shared_nurioth_cloth = yes",
+    "set_country_flag = {\n\tflag = zin_nurioth_loomed\n\tdays = 35\n}"
+   ],
+   "ai_will_do": [
+    "base = 10",
+    "modifier = {\n\tadd = 20\n\thas_country_flag = zin_nurioth_cloth_market\n}",
+    "modifier = {\n\tadd = 20\n\thas_country_flag = zin_nurioth_cloth_mail\n\thas_war = yes\n}"
+   ]
+  },
+  {
+   "id": "zin_kind_nurioth_seat_a_brood",
+   "icon": "GFX_idea_zin_scout_lantern",
+   "name": "Seat a Brood",
+   "desc": "A brood of the young is marched along the belt road to the nearest free vent, and the elder who leads it is given a drum and a long list of warnings. A new hall of black stone stands there by the next season, and the old halls are a little quieter.",
+   "cost": 75,
+   "visible": [
+    "has_country_flag = zin_nurioth_brood_open"
+   ],
+   "available": [
+    "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_awake\n\thas_global_flag = zin_nurioth_awake\n}",
+    "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_spread_room\n\tzin_shared_nurioth_spread_room = yes\n}",
+    "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_hot\n\tzin_shared_nurioth_hot = yes\n}",
+    "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_not_settled\n\tNOT = { has_country_flag = zin_nurioth_long_hearth }\n}",
+    "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_brood_rested\n\tNOT = { has_country_flag = zin_nurioth_brood_recently }\n}",
+    "has_manpower > 2000"
+   ],
+   "complete_effect": [
+    "custom_effect_tooltip = zin_kind_nurioth_fx_brood",
+    "set_temp_variable = { zin_arg_number = 1 }\nzin_shared_nurioth_spread = yes",
+    "if = {\n\tlimit = { has_country_flag = zin_nurioth_belt_road }\n\tset_temp_variable = { zin_arg_number = -15 }\n\tzin_shared_nurioth_heat = yes\n}\nelse = {\n\tset_temp_variable = { zin_arg_number = -25 }\n\tzin_shared_nurioth_heat = yes\n}",
+    "add_manpower = -1000",
+    "random_owned_state = {\n\tadd_building_construction = {\n\t\ttype = infrastructure\n\t\tlevel = 1\n\t\tinstant_build = yes\n\t}\n}",
+    "set_country_flag = {\n\tflag = zin_nurioth_brood_recently\n\tdays = 140\n}"
+   ],
+   "ai_will_do": [
+    "base = 0",
+    "modifier = {\n\tadd = 25\n\tOR = {\n\t\toriginal_tag = NUA\n\t\toriginal_tag = NUU\n\t}\n}",
+    "modifier = {\n\tadd = 15\n\toriginal_tag = ASH\n}",
+    "modifier = {\n\tfactor = 0\n\toriginal_tag = RON\n}",
+    "modifier = {\n\tfactor = 0.5\n\toriginal_tag = HLS\n}",
+    "modifier = {\n\tfactor = 0\n\tNOT = { has_country_flag = zin_nurioth_woken }\n}"
+   ]
+  },
+  {
+   "id": "zin_kind_nurioth_rouse_the_belt",
+   "icon": "GFX_idea_zin_ember_desert",
+   "name": "Rouse the Belt",
+   "desc": "The white-skinned elders go down to the deepest vent together and pour their own heat into it, and the fire under the belt, which was going to wake in its own time, wakes in theirs. Every hall of the salamander kind hears the hum at once.",
+   "cost": 150,
+   "visible": [
+    "has_country_flag = zin_nurioth_shed_open",
+    "NOT = { has_global_flag = zin_nurioth_awake }"
+   ],
+   "available": [
+    "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_skins_two\n\tzin_shared_nurioth_skins_two = yes\n}",
+    "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_white\n\tzin_shared_nurioth_white = yes\n}",
+    "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_not_awake\n\tNOT = { has_global_flag = zin_nurioth_awake }\n}"
+   ],
+   "complete_effect": [
+    "custom_effect_tooltip = zin_kind_nurioth_fx_rouse",
+    "set_global_flag = zin_nurioth_awake",
+    "zin_shared_nurioth_wake_halls = yes",
+    "set_temp_variable = { zin_arg_number = -25 }\nzin_shared_nurioth_heat = yes"
+   ],
+   "ai_will_do": [
+    "base = 0",
+    "modifier = {\n\tadd = 10\n\tOR = {\n\t\toriginal_tag = NUA\n\t\toriginal_tag = NUU\n\t}\n}"
+   ]
+  }
+ ]
+}

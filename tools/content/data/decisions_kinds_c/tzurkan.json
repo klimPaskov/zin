@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "groups": [
+  {
+   "tree": "shared_tzurkan",
+   "category": {
+    "id": "zin_kind_tzurkan_maze",
+    "icon": "GFX_idea_zin_fort_wall",
+    "priority": 5,
+    "name": "The Maze and the Horns",
+    "desc": "The horned folk keep their year in turnings: walls to raise, judgements to give, tolls to take and gates to open or keep shut. Each deed is open once its focus is taken, and each one adds to the turnings of the maze.",
+    "visible": [
+     "has_country_flag = zin_shared_tzurkan_walled"
+    ]
+   },
+   "loc": {
+    "zin_kind_tzurkan_wall_rested_tt": "No wall has been raised in the last six months.",
+    "zin_kind_tzurkan_court_rested_tt": "The horn court has not sat in the last six months.",
+    "zin_kind_tzurkan_toll_rested_tt": "No toll has been taken in the last six months.",
+    "zin_kind_tzurkan_gate_rested_tt": "No gate has been opened in the last six months.",
+    "zin_kind_tzurkan_turnings_tt": "The maze has more than twenty turnings."
+   },
+   "decisions": [
+    {
+     "id": "zin_kind_tzurkan_raise_a_wall",
+     "icon": "GFX_idea_zin_quarry_stone",
+     "name": "Raise a Wall",
+     "desc": "The masons are called out, a new wall is chalked on the floor of a gorge and by the end of the season it has a turning in it that nobody had planned.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_tzurkan_maze_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_tzurkan_wall_rested_tt\n\tNOT = { has_country_flag = zin_kind_tzurkan_wall_raised }\n}"
+     ],
+     "complete_effect": [
+      "random_owned_state = {\n\tadd_building_construction = {\n\t\ttype = bunker\n\t\tlevel = 1\n\t\tinstant_build = no\n\t\tprovince = {\n\t\t\tall_provinces = yes\n\t\t\tlimit_to_victory_point = yes\n\t\t}\n\t}\n}",
+      "add_to_variable = { zin_tzurkan_turnings = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_tzurkan_stone_turnings }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_tzurkan_thorn_turnings }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_tzurkan_maze_of_the_horned }\n\tadd_to_variable = { zin_tzurkan_turnings = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_tzurkan_wall_raised\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8"
+     ]
+    },
+    {
+     "id": "zin_kind_tzurkan_sit_the_horn_court",
+     "icon": "GFX_idea_zin_council_table",
+     "name": "Sit the Horn Court",
+     "desc": "The court sits in its ring of stone seats, the staff is struck on the floor and the grievances of the quarter are heard one by one. The judgements are slow, loud and for the most part kept.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_tzurkan_court_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_tzurkan_court_rested_tt\n\tNOT = { has_country_flag = zin_kind_tzurkan_court_sat }\n}"
+     ],
+     "complete_effect": [
+      "add_stability = 0.05",
+      "add_to_variable = { zin_tzurkan_turnings = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_tzurkan_rule_of_the_long_horn }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_tzurkan_rule_of_the_broken_horn }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_tzurkan_court_of_horns }\n\tadd_to_variable = { zin_tzurkan_turnings = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_tzurkan_court_sat\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8",
+      "modifier = {\n\tadd = 12\n\thas_stability < 0.55\n}"
+     ]
+    },
+    {
+     "id": "zin_kind_tzurkan_take_the_toll",
+     "icon": "GFX_idea_zin_toll_house",
+     "name": "Take the Toll",
+     "desc": "A party that wandered into the maze is led out by the nearest guide, charged the posted price and sent on its way with a drawing of the way back.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_tzurkan_toll_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_tzurkan_toll_rested_tt\n\tNOT = { has_country_flag = zin_kind_tzurkan_toll_taken }\n}"
+     ],
+     "complete_effect": [
+      "add_equipment_to_stockpile = {\n\ttype = zin_arms_equipment\n\tamount = 50\n}",
+      "add_to_variable = { zin_tzurkan_turnings = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_tzurkan_fair_toll }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_tzurkan_heavy_toll }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_tzurkan_toll_roads }\n\tadd_to_variable = { zin_tzurkan_turnings = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_tzurkan_toll_taken\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8"
+     ]
+    },
+    {
+     "id": "zin_kind_tzurkan_open_a_gate",
+     "icon": "GFX_idea_zin_frozen_gate",
+     "name": "Open a Gate",
+     "desc": "One of the gate-stones is rolled back at dawn and the horns sound three notes, and for a day the maze is a place that can be visited. By evening the guests are asking what time the gate shuts.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_tzurkan_gates_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_tzurkan_gate_rested_tt\n\tNOT = { has_country_flag = zin_kind_tzurkan_gate_opened }\n}",
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_tzurkan_turnings_tt\n\tcheck_variable = { zin_tzurkan_turnings > 20 }\n}"
+     ],
+     "complete_effect": [
+      "add_stability = 0.05",
+      "add_to_variable = { zin_tzurkan_turnings = 5 }",
+      "set_country_flag = {\n\tflag = zin_kind_tzurkan_gate_opened\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 5",
+      "modifier = {\n\tadd = 10\n\tNOT = { has_war = yes }\n}"
+     ]
+    }
+   ]
+  }
+ ]
+}

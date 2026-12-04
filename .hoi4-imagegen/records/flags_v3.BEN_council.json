@@ -1,0 +1,586 @@
+{
+  "asset_id": "flags_v3.BEN_council",
+  "family": "flag",
+  "generated_at": "2026-11-28T14:08:26Z",
+  "last_install": {
+    "approval_id": "apr-0376160c0349eb90",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/BEN_council.tga",
+        "pixels_sha256": "60d072c7994b87c1927e7c7015204a962978ee1cad0c567e4c48aee3d8325249",
+        "sha256": "6796d10a227f5671d35f58aff9b35669473c8d8488b1876497f02b836cb71a3b"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/BEN_council.tga",
+        "pixels_sha256": "e90a8f08aa30ad0449311a25ca9ca95cf0d88a6290eddcbe2388de97bf8f9a95",
+        "sha256": "47bbf423c591ca0ed12a519e7886f4f9d90ad85430d58ae867a7e4bb5cb9c296"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/BEN_council.tga",
+        "pixels_sha256": "7285377347bbb60905ef32d7a309f8d74877776df34f3e2b814dae4577589658",
+        "sha256": "42ebd0ed06c78323d6b62484c9d121a4d5dce52049f6cc7b244bb72b355d480d"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.BEN_democratic-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.BEN_council",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "2ce20ff27c2a93d221cdfe868ffe3db8ac90cb32fe669de86cb734a420fb01e2",
+        "plan_id": "plan-2ce20ff27c2a93d2",
+        "provider": "chatgpt_login"
+      },
+      "hash": "abc8cc5ac3240e16182d5532564f45bbf8c71052b4a73ef3baf6255ec1519da5",
+      "kind": "plan_created",
+      "prev": "63a4847ccd8dc03899edc377282aba1e2d4e9698e68103791139b2a55a757027",
+      "seq": 31654,
+      "ts": "2026-11-27T17:36:53Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.BEN_council",
+      "data": {
+        "asset_id": "flags_v3.BEN_council",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-BEN_democratic-v1",
+        "job_id": "job-2477456884de",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Light flag of Benan, a realm of Corsair lords of the Isles, painted in the manner of Barbary corsair and Mediterranean galley flags (16th century). Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. Paint flat, even colours exactly as named, edge to edge: no glow, halo, light rays or vignette, no darkening toward the edges, and no black where the flag names another colour. The flag:Rust-red field with a broad gold border; at the centre two great black keys crossed in saltire, wards up..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "ec337e30a818bdbf425e80ff59f9ddbec5e8e63a59a7e753909335d7c79d3142",
+        "template": {
+          "asset": "BEN_council",
+          "asset_id": "flags_v3.BEN_council",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-BEN_democratic-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "2ce20ff27c2a93d221cdfe868ffe3db8ac90cb32fe669de86cb734a420fb01e2",
+          "plan_id": "plan-2ce20ff27c2a93d2",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "e5f1d850eeb8ed2e2beae86dfc9a66a3a326a964a92363974822bd999691469d",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_13r.jpg",
+              "role": "style_anchor",
+              "sha256": "0b9a3db47dd9a21ef9f4da8e7edb4ca0e9c43207f5f6b02271f4d42a038db2e1"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_2v.jpg",
+              "role": "style_anchor",
+              "sha256": "13fc07304f404125e456242500ac4f0ecd0c70f756cf2606eebde457a95c544f"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_6v.jpg",
+              "role": "style_anchor",
+              "sha256": "de89660f40286a39b6bb2be5b8498d423fe5c7a4aa258a8a1b2871efb4c1fb1c"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_9v.jpg",
+              "role": "style_anchor",
+              "sha256": "66bb5b41c04080ed69f12ea59152f771571d8a8e4dad1ee59c2fba96359d43fa"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_16v.jpg",
+              "role": "style_anchor",
+              "sha256": "97a0dd85b5f872c14d2a876a67156759124727255969959aa3f655fd91f2f6ad"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_36v.jpg",
+              "role": "style_anchor",
+              "sha256": "fb9cc27e60f03dc73b22640a6a71944301ee487055e0e29ab86f8ce9769f688d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_43v.jpg",
+              "role": "style_anchor",
+              "sha256": "3464f78e2fc7a778dd64adb734a495cb715989daf131ecfa47a2cc7f71cd7feb"
+            }
+          ],
+          "request_hash": "ec337e30a818bdbf425e80ff59f9ddbec5e8e63a59a7e753909335d7c79d3142",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "5f0b031d3f2bc060fc30cbdbf86615f744374c55774f7865a282e8c963d6273b",
+      "kind": "job_intent",
+      "prev": "50629feca535bdccbcd6701630be430700423bb83f38dcc6c8b72d52af7fa7f7",
+      "seq": 31658,
+      "ts": "2026-11-27T17:36:55Z"
+    },
+    {
+      "artifact_id": "flags_v3.BEN_democratic-v1",
+      "asset_id": "flags_v3.BEN_council",
+      "data": {
+        "asset": "BEN_council",
+        "asset_id": "flags_v3.BEN_council",
+        "candidate_id": "flags_v3.BEN_democratic-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-BEN_democratic-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1586x992; image quality: low; image background: opaque; image output_format: png; revised prompt: Create exactly one 16:10 wide rectangular national flag image, completely filling the canvas edge-to-edge. Flat frontal view, no pole, no folds, no shadow, no outside margin. The entire flag has a vivid even rust-red field (deep vermilion / rusty red, not brown or grey) with a broad solid gold border running along all four edges, inset about 8% of the flag dimensions, clean rectangular corners. Center a pair of large black antique heraldic keys crossed diagonally in saltire, occupying most of the central field. Both keys have long slender shafts and clearly visible elaborate rounded bows at the upper ends, and broad squared stepped wards at the upper ends (wards point upward, toward the top of the flag); cross the shafts at their midpoints, one diagonal descending from upper left to lower right and the other from lower left to upper right. Make both keys visibly black, with minimal restrained gold/ochre fine accents and lively hand-drawn variable-weight dark outline, period manuscript / 16th-century Mediterranean galley banner heraldic painting style. Lively stylized hand-painted contours and slight artisanal irregularity, flat saturated even colors, no photorealism. Composition must read as two crossed keys even when tiny. Keep all shapes fully inside field and border, no extra symbols, no text, no crescents, birds, people, or scenery. No parchment, texture, damage, weave, gradients, glow, vignette, or aged discoloration.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/BEN_democratic-v1.png",
+        "pixels_sha256": "bef80589702b0edb01e963d619d3d5dcc5848e4d4210e2a7f4f435d95ecd12e1",
+        "plan_hash": "2ce20ff27c2a93d221cdfe868ffe3db8ac90cb32fe669de86cb734a420fb01e2",
+        "plan_id": "plan-2ce20ff27c2a93d2",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "e5f1d850eeb8ed2e2beae86dfc9a66a3a326a964a92363974822bd999691469d",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_01da3701cc1b4910016b09bfb82d0887d28aefa192d66470df",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_13r.jpg",
+            "role": "style_anchor",
+            "sha256": "0b9a3db47dd9a21ef9f4da8e7edb4ca0e9c43207f5f6b02271f4d42a038db2e1"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_2v.jpg",
+            "role": "style_anchor",
+            "sha256": "13fc07304f404125e456242500ac4f0ecd0c70f756cf2606eebde457a95c544f"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_6v.jpg",
+            "role": "style_anchor",
+            "sha256": "de89660f40286a39b6bb2be5b8498d423fe5c7a4aa258a8a1b2871efb4c1fb1c"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_9v.jpg",
+            "role": "style_anchor",
+            "sha256": "66bb5b41c04080ed69f12ea59152f771571d8a8e4dad1ee59c2fba96359d43fa"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_16v.jpg",
+            "role": "style_anchor",
+            "sha256": "97a0dd85b5f872c14d2a876a67156759124727255969959aa3f655fd91f2f6ad"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_36v.jpg",
+            "role": "style_anchor",
+            "sha256": "fb9cc27e60f03dc73b22640a6a71944301ee487055e0e29ab86f8ce9769f688d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_43v.jpg",
+            "role": "style_anchor",
+            "sha256": "3464f78e2fc7a778dd64adb734a495cb715989daf131ecfa47a2cc7f71cd7feb"
+          }
+        ],
+        "request_hash": "ec337e30a818bdbf425e80ff59f9ddbec5e8e63a59a7e753909335d7c79d3142",
+        "sha256": "3f22aa2ce06f4e7fc855ce7a6b557f1a7292c865957030dab3c65040f656b553",
+        "size": [
+          1586,
+          992
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 6324,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 321,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 6645
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "12088b72812c822785680f7430542261d428be761b3086dad383a45483bb2676",
+      "kind": "generated",
+      "prev": "a7be092636e0440f99ef3572169fd2023e96b06ddddd9a55524a85b8b44299ad",
+      "seq": 31736,
+      "ts": "2026-11-27T17:38:55Z"
+    },
+    {
+      "artifact_id": "flags_v3.BEN_democratic-v1",
+      "asset_id": "flags_v3.BEN_council",
+      "data": {
+        "candidate_id": "flags_v3.BEN_democratic-v1",
+        "job_id": "job-2477456884de",
+        "outcome": "completed"
+      },
+      "hash": "b6442a0e69ef7861d73d8e7e9c68611c12697b0f82fd49a57b1cc70b51cde2a1",
+      "kind": "job_ended",
+      "prev": "12088b72812c822785680f7430542261d428be761b3086dad383a45483bb2676",
+      "seq": 31737,
+      "ts": "2026-11-27T17:38:55Z"
+    },
+    {
+      "artifact_id": "flags_v3.BEN_democratic-v1-p1",
+      "asset_id": "flags_v3.BEN_council",
+      "data": {
+        "artifact_id": "flags_v3.BEN_democratic-v1-p1",
+        "asset_id": "flags_v3.BEN_council",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/BEN_democratic-v1-p1_medium.png",
+            "pixels_sha256": "e90a8f08aa30ad0449311a25ca9ca95cf0d88a6290eddcbe2388de97bf8f9a95",
+            "sha256": "a710c50ff48e847f18d55b617f38ffaeec2814fcd5d9cf79e5c74ed5226eadfc",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/BEN_democratic-v1-p1_small.png",
+            "pixels_sha256": "7285377347bbb60905ef32d7a309f8d74877776df34f3e2b814dae4577589658",
+            "sha256": "6d7fcc089e117e8f73eca561dd56d652267a4cf5e8dc2faa9ab573a60470876b",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/BEN_democratic-v1-p1.png",
+        "pixels_sha256": "60d072c7994b87c1927e7c7015204a962978ee1cad0c567e4c48aee3d8325249",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "bef80589702b0edb01e963d619d3d5dcc5848e4d4210e2a7f4f435d95ecd12e1",
+              "name": "flag_ladder",
+              "output_sha256": "60d072c7994b87c1927e7c7015204a962978ee1cad0c567e4c48aee3d8325249"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "e0ab42fe662f2805e2aff9d0debd02d57cd3104af5e69f3ad69305e0c8f0531f",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.BEN_democratic-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "bef80589702b0edb01e963d619d3d5dcc5848e4d4210e2a7f4f435d95ecd12e1",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "bef80589702b0edb01e963d619d3d5dcc5848e4d4210e2a7f4f435d95ecd12e1",
+            "output_size": [
+              1586,
+              992
+            ]
+          }
+        ]
+      },
+      "hash": "a5a4ec3755088e4d5d7daaac8e5f226b6e78c277c4877701e831b8773d3c257c",
+      "kind": "processed",
+      "prev": "b6442a0e69ef7861d73d8e7e9c68611c12697b0f82fd49a57b1cc70b51cde2a1",
+      "seq": 31738,
+      "ts": "2026-11-27T17:38:56Z"
+    },
+    {
+      "artifact_id": "flags_v3.BEN_democratic-v1-p1",
+      "asset_id": "flags_v3.BEN_council",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "edge_density",
+                  "z": 1.62
+                },
+                {
+                  "dimension": "hue_red",
+                  "z": 1.601
+                },
+                {
+                  "dimension": "lab_b_mean",
+                  "z": 1.54
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 0.978
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 0.98, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "dd7f262933d11c383c240bafab0099061d1391cf6621aae7de0dbce284472624",
+        "status": "pass",
+        "target": "flags_v3.BEN_democratic-v1-p1",
+        "warnings": 0
+      },
+      "hash": "9e63b2779d9583d61a8392fe3749c79bdf7f401fbf01fa8f02005e47c092780f",
+      "kind": "validated",
+      "prev": "f9d67d34c6cfc8308af64774d07ecdc35e68f6bf4e28a4b8a49ec14317a081f2",
+      "seq": 31749,
+      "ts": "2026-11-27T17:39:06Z"
+    },
+    {
+      "artifact_id": "flags_v3.BEN_democratic-v1-p1",
+      "asset_id": "flags_v3.BEN_council",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "dd7f262933d11c383c240bafab0099061d1391cf6621aae7de0dbce284472624",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_BEN_democratic-v1-p1-preview-v1.png",
+        "sheet_sha256": "dbb854342603426a84eb15c115159a73eedc144f4b32a0c960865bca4f4c5a8f",
+        "target": "flags_v3.BEN_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "29194d995231a8a2ab4b0a7ee12e70755ee4a363b582f75ce5f68b8e9e9459ce",
+      "kind": "previewed",
+      "prev": "1e48adbc014290f410a2531c0a65af39890050bd1636908b660c4a55f3930f2f",
+      "seq": 52685,
+      "ts": "2026-11-28T14:04:31Z"
+    },
+    {
+      "artifact_id": "flags_v3.BEN_democratic-v1-p1",
+      "asset_id": "flags_v3.BEN_council",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-0376160c0349eb90",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "dd7f262933d11c383c240bafab0099061d1391cf6621aae7de0dbce284472624",
+        "target": "flags_v3.BEN_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "7dbd029d714878961e4cd6a54c404d4b950d98244e25f08caf789cd5fcc9d727",
+      "kind": "reviewed",
+      "prev": "29194d995231a8a2ab4b0a7ee12e70755ee4a363b582f75ce5f68b8e9e9459ce",
+      "seq": 52686,
+      "ts": "2026-11-28T14:04:34Z"
+    },
+    {
+      "artifact_id": "flags_v3.BEN_democratic-v1-p1",
+      "asset_id": "flags_v3.BEN_council",
+      "data": {
+        "approval_id": "apr-0376160c0349eb90",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/BEN_council.tga",
+            "pixels_sha256": "60d072c7994b87c1927e7c7015204a962978ee1cad0c567e4c48aee3d8325249",
+            "sha256": "6796d10a227f5671d35f58aff9b35669473c8d8488b1876497f02b836cb71a3b"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/BEN_council.tga",
+            "pixels_sha256": "e90a8f08aa30ad0449311a25ca9ca95cf0d88a6290eddcbe2388de97bf8f9a95",
+            "sha256": "47bbf423c591ca0ed12a519e7886f4f9d90ad85430d58ae867a7e4bb5cb9c296"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/BEN_council.tga",
+            "pixels_sha256": "7285377347bbb60905ef32d7a309f8d74877776df34f3e2b814dae4577589658",
+            "sha256": "42ebd0ed06c78323d6b62484c9d121a4d5dce52049f6cc7b244bb72b355d480d"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.BEN_democratic-v1-p1"
+      },
+      "hash": "266bbda0f8802c7806f49b973a25a31d282750c9bd62b55a596617f942f8eb1a",
+      "kind": "installed",
+      "prev": "5b6e4f241eb04d08491ff71e017486344f977dfd3749d2cd3238fab599fc9b37",
+      "seq": 52702,
+      "ts": "2026-11-28T14:08:25Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

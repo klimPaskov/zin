@@ -1,0 +1,91 @@
+{
+  "action": "zin_giants_host_defend",
+  "anim": "export/anim/zin_giants_host_defend.anim",
+  "anim_bytes": 29011,
+  "anim_text": "export/anim/zin_giants_host_defend.txt",
+  "armature": "Armature.001",
+  "armature_world_scale": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "blend": "blender/checkpoints/unit_death_grounded.blend",
+  "export_transforms": {
+    "animation_translation_channels": {
+      "action": "zin_giants_host_defend",
+      "factor": 0.040843456983566284,
+      "keyframes": 2322,
+      "location_fcurves": 72,
+      "policy": "scale_local_bone_translation_channels_with_armature_data_bake"
+    },
+    "armature": "Armature.001",
+    "armature_data_scale_factor": 0.040843456983566284,
+    "armature_world_scale_after": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "armature_world_scale_before": [
+      0.040843456983566284,
+      0.040843456983566284,
+      0.040843456983566284
+    ],
+    "mesh_world_scales_after": {
+      "char1.001": [
+        0.040843456983566284,
+        0.040843456983566284,
+        0.040843456983566284
+      ]
+    },
+    "policy": "bake_uniform_armature_object_scale_into_armature_data_and_preserve_mesh_world_transform"
+  },
+  "exporter_report": {
+    "channels": [
+      "logging:io_pdx",
+      "python_warnings"
+    ],
+    "error_count": 0,
+    "log_records_seen": 31,
+    "reason": null,
+    "records": [],
+    "status": "captured",
+    "warning_count": 0
+  },
+  "fps": 24,
+  "frame_end": 34,
+  "frame_start": 0,
+  "initial_root_world_pose": {
+    "changes": {},
+    "child_and_sample_fields_preserved": true,
+    "expected_world_initial_roots": {
+      "Hips": {
+        "q": [
+          -0.6418620944023132,
+          0.117728091776371,
+          0.0992535725235939,
+          0.7512003183364868
+        ],
+        "t": [
+          -0.10473556816577911,
+          9.213030815124512,
+          0.023424994200468063
+        ]
+      }
+    },
+    "frame_start": 0,
+    "policy": "initial root t/q use identical locked POSE-to-WORLD conversion as samples; child/sample payload retained",
+    "retained_fields_sha256": "74DE25F2638B9615359B180945172D743BEC82E222731F7811DFCA3D2B34AE7E",
+    "serialized_readback_passed": true
+  },
+  "scale_normalization": {
+    "initial_scale_values_changed": 2,
+    "initial_translation_values_changed": 0,
+    "policy": "normalize_exported_bone_scales_and_preserve_mesh_unit_translations",
+    "remaining_non_unit_initial_scales": 0,
+    "remaining_non_unit_sample_scales": 0,
+    "sample_scale_values_changed": 70,
+    "sample_translation_values_changed": 0,
+    "translation_scale": 1.0
+  },
+  "warnings": []
+}

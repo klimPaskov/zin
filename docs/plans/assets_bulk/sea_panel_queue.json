@@ -1,0 +1,65 @@
+{
+ "about": "The sea region panel's remaining base-game textures (ui-d's list, F14 / K130, 28 November 2026; interface/naval_strategic_region_view.gui). Each is redrawn in the kit's style (carved walnut, gilt, woad; no round frames), one per request, at the same size and frame count so the .gui does not change; the sprites keep their names, only the textures change. Drawn after the 429 hold, behind the owner's open first tens. Route: hoi4.image_icon or image_interface by family; frames as separate requests composed into the strip.",
+ "items": [
+  {
+   "n": 1,
+   "sprite": "GFX_naval_access_rule",
+   "file": "gfx/interface/strategicnavy/naval_access_rule.dds",
+   "size": [
+    31,
+    33
+   ],
+   "frames": 3,
+   "subject": "the three naval access rules as three small pictograms: allowed, avoid, blocked",
+   "status": "todo"
+  },
+  {
+   "n": 2,
+   "sprite": "naval_access_rule_highlight",
+   "file": "gfx/interface/strategicnavy/naval_access_rule_highlight.dds",
+   "size": [
+    32,
+    32
+   ],
+   "frames": 1,
+   "subject": "the mark of the chosen rule: four separate gilt corner brackets of carved walnut and gilt in the four corners of a square, not joined, so the centre stays open (square, no round frame)",
+   "status": "todo",
+   "note": "Drawn as unjoined corner brackets: hoi4-imagegen 0.4.8 keys only from the image border, so a closed frame keeps its centre (issue 36). No hand keying."
+  },
+  {
+   "n": 3,
+   "sprite": "GFX_sunk_ships_button",
+   "size": [
+    37,
+    36
+   ],
+   "frames": 1,
+   "subject": "the logbook button: a wreck on the sea",
+   "status": "passed (lane 3, 29 November 2026)"
+  },
+  {
+   "n": 4,
+   "sprite": "GFX_naval_dominance_texticon",
+   "size": [
+    28,
+    16
+   ],
+   "frames": 1,
+   "subject": "a small ship by the control bar",
+   "status": "todo"
+  },
+  {
+   "n": 5,
+   "sprite": "GFX_strategicnavy_progress_frame",
+   "size": [
+    191,
+    20
+   ],
+   "frames": 1,
+   "subject": "the control bar's frame, with its fills progress_good, enemy, neutral and disabled (strategicnavy/progress_*.dds) and GFX_vertical_marker (16 x 12, the ratio marker)",
+   "status": "todo",
+   "note": "The fills go through crop_to_aspect 183:11. The 191 x 20 frame is a closed frame and waits for hoi4-imagegen-mcp issue 36 (the key reaches enclosed regions), after the 5 December reset."
+  }
+ ],
+ "not_needed": "GFX_naval_region_window_bg and GFX_naval_region_header are hidden by the override; the weather picture (413 x 70, GFX_terrain_default and the weather strips) belongs to the terrain strips' family; the four box and four ratio cells are ZIN art already."
+}

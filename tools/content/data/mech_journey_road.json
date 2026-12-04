@@ -1,0 +1,148 @@
+{
+ "schema": "zin.mech_journey_road.v1",
+ "spec": "docs/plans/einar_watch/k134_itinerary.md (A, E1, E2; accepted by the lead 14 November 2026), tranche K1",
+ "note": "Stage 8 as a road of legs from the hall at Yeldenne to Dragon Mountain. days: the time from the last arrival to this one, at the standard story pace (scaled by global.zin_story_pace). host: a country key of mech_journey_einar.json countries, or sea (no host, at sea), stage8 (the built Selen landfall: the stage 8 host and zin_einar.80), forest (zin_einar_to_the_forest), keeper (the Keeper of Dragon Mountain), mirolon (the built warning at Miherta, zin_einar.171). place: a state the watch shows instead of the host's capital. A leg whose host is gone or capitulated is skipped, and the next leg takes half its days. The order and the days follow the novel's dated itinerary (docs/novel/journey_maps/README.md, Book Two; the lead's ruling of 23 November 2026), and the whole road keeps its length so that the Return keeps its date. event: a journey event fired to the leg's host on arrival; events: events fired to a named country on arrival; skipIfFlag: the leg is skipped (no host, no event) when that global flag is set. global.zin_einar_road_extra_days (set by an event) is added once to the next leg's days. effects: effects run on arrival; leaveOnFlag: the leg begins at once when that global flag is set (he leaves Alerhia on Afrit's eastern proclamation).",
+ "legs": [
+  {
+   "stop": "sonargur",
+   "host": "lerendor",
+   "days": 77,
+   "why": "from Tannak to the Speakers' Hall at Lorvik, 1753.5.8 (the novel's itinerary, Book Two)",
+   "event": 210
+  },
+  {
+   "stop": "cowl_strand",
+   "host": "lerendor",
+   "place": 2476,
+   "days": 10,
+   "why": "a Leren grave-watch ship up the Rim Sea, the Crown's test (the game's detour on the historical choice of .210; the novel spends these days on Blackton and the Black Road)",
+   "event": 211,
+   "skipIfFlag": "zin_einar_road_skip_cowl"
+  },
+  {
+   "stop": "sonargur",
+   "host": "lerendor",
+   "days": 10,
+   "why": "back with the proof",
+   "event": 213,
+   "skipIfFlag": "zin_einar_road_skip_cowl"
+  },
+  {
+   "stop": "cocanoor",
+   "host": "goldoroth",
+   "days": 12,
+   "why": "over the Dark Channel at the dark King's summons; Kerath's hall, 1753.6.9 (the novel's itinerary, Book Two)",
+   "event": 215
+  },
+  {
+   "stop": "notbuton",
+   "host": "dondor",
+   "days": 27,
+   "why": "over the Northern Dark Strait to Aen's old garrison; Ardun, 1753.7.6 (the novel's itinerary, Book Two)",
+   "event": 214
+  },
+  {
+   "stop": "organ_cape",
+   "host": "sea",
+   "days": 21,
+   "why": "out of the Dark Lands by sea: Dun's toll-boat over the Gaelmael and Fotan's ferry round the Organ cape (the novel: Hennek's ship out of Blackton past the black isles, 1753.7.27)",
+   "events": [
+    {
+     "id": 216,
+     "to": "dun"
+    },
+    {
+     "id": 217,
+     "to": "fotan"
+    }
+   ]
+  },
+  {
+   "stop": "enliras",
+   "host": "andosEnda",
+   "days": 28,
+   "why": "ashore at Filion, across the water from Enliras, where Andos Enda's Water-Court shelters him one night, 1753.8.24 (the novel's landfall at Filion, then the road by Teste)",
+   "event": 218,
+   "place": 288
+  },
+  {
+   "stop": "umbethaleth",
+   "host": "nurlaeth",
+   "days": 20,
+   "why": "the fen road to the Still Court, 1753.9.13 (the novel's itinerary, Book Two)",
+   "event": 219,
+   "skipIfFlag": "zin_einar_road_skip_fens"
+  },
+  {
+   "stop": "gektor_camp",
+   "host": "magicalForest",
+   "days": 13,
+   "place": "var:global.zin_site_gektor_camp",
+   "why": "south into the heart of the Magical Lands, where Gektor, the forest's guest, is camped with his household at a rite in the hills by Braghratz, 1753.9.26 (K137; the novel's itinerary, Book Two)",
+   "event": 222
+  },
+  {
+   "stop": "magical_lands",
+   "host": "forest",
+   "days": 34,
+   "place": "var:global.zin_site_lumorniel",
+   "why": "Gektor's tasks, then south to Varner at Lumorniel in the Gaelyariel heights, 1753.10.30, where he winters (the novel's itinerary, Book Two)"
+  },
+  {
+   "stop": "kingson_gate",
+   "host": "magicalForest",
+   "days": 146,
+   "place": 1018,
+   "why": "west through the Magical Forest to the Kingson Gate of the Wall, with Varner walking beside him, 1754.3.25 (K149; the novel's itinerary, Book Two)",
+   "event": 238
+  },
+  {
+   "stop": "beyond_wall",
+   "host": "kingson",
+   "days": 4,
+   "place": 990,
+   "why": "through the Kingson Pass, where the old thing waits and Glo's light buys the way forward, down to Torenor and Bastian, 1754.3.29 (K146, K150; the novel's itinerary, Book Two)",
+   "event": 239
+  },
+  {
+   "stop": "landfall",
+   "host": "stage8",
+   "days": 19,
+   "why": "down the Wall's west foot to the Weald of Selen and its rangers, 1754.4.17 (the novel's itinerary, Book Two)"
+  },
+  {
+   "stop": "mirolon",
+   "host": "mirolon",
+   "days": 241,
+   "why": "the warnings in the Middle Lands (Orsevel, the Vale of the Aenar, Parim and the Impostor), then Herez and the goblin road under the Wall to Miherta, to warn Mirolon of Volgan, 1754.12.14 (the novel's itinerary, Book Two)"
+  },
+  {
+   "stop": "dragon_mountain",
+   "host": "keeper",
+   "days": 88,
+   "why": "by the Zilin valleys to the roosts; the keepers' word; the first ask, 1755.3.12 (no event: the keepers give their word; the novel's itinerary, Book Two)"
+  },
+  {
+   "stop": "dragon_mountain",
+   "host": "keeper",
+   "days": 86,
+   "why": "the long ask at the roosts, over Herez and back, where Sulvar takes his saddle, 1755.6.6 (the novel's itinerary, Book Two)",
+   "event": 88
+  },
+  {
+   "stop": "porrenva",
+   "host": "alerhia",
+   "days": 85,
+   "why": "by Lyrion's Singing Grove and the Rift Narrows east to Alerhia's quay, about 1755.8.30 (the novel: Lyrion 1755.6.29 to 8.14, the Rift 8.17; Alerhia is Book Three's)",
+   "event": 221
+  },
+  {
+   "stop": "hirolon",
+   "host": "hiloron",
+   "days": 208,
+   "why": "west across the Middle Lands to the giants' hills, who knew Aen (K146); he leaves Alerhia on Afrit's eastern proclamation",
+   "event": 241,
+   "leaveOnFlag": "zin_afrit_king_of_east"
+  }
+ ]
+}

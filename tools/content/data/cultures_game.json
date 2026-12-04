@@ -1,0 +1,1676 @@
+{
+  "schema": "zin-cultures-game/1",
+  "status": "Draft",
+  "owner": "docs/specs/02_lore/08_world_in_game.md",
+  "note": "Game data of the culture and faith layer (tools/content/modules/cultures.mjs). Names, tiers, languages, faiths and palettes come from world/cultures.json and country assignments from world/country_cultures.json; this file holds what the game adds: spirits, modifiers, hooks, text and the mappings other modules read. Every value is a proposed design target that can be tuned here. Modifier keys are checked against the installed game; values are checked against `bounds`.",
+  "limits": {
+    "culture_modifiers": [3, 5],
+    "faith_modifiers": [2, 4],
+    "secondary_factor": 0.5,
+    "text_max_chars": 260,
+    "max_pair_similarity": 0.6,
+    "max_minority_total": 0.6,
+    "owner_second_share": 0.25,
+    "festival_days": 7
+  },
+  "bounds": {
+    "default": [-0.12, 0.12],
+    "modifiers": {
+      "army_leader_start_level": [0, 1],
+      "female_random_admiral_chance": [0, 0.5],
+      "trade_opinion_factor": [-0.3, 0.3],
+      "opinion_gain_monthly_factor": [-0.3, 0.3],
+      "justify_war_goal_time": [-0.3, 0.3],
+      "acclimatization_cold_climate_gain_factor": [-0.3, 0.3],
+      "heat_attrition_factor": [-0.25, 0.25],
+      "winter_attrition_factor": [-0.25, 0.25],
+      "army_leader_cost_factor": [-0.25, 0.25],
+      "special_project_speed_factor": [-0.2, 0.2],
+      "supply_consumption_factor": [-0.15, 0.15],
+      "training_time_army_factor": [-0.2, 0.2],
+      "drift_defence_factor": [-0.2, 0.2],
+      "required_garrison_factor": [-0.2, 0.2],
+      "resistance_damage_to_garrison": [-0.15, 0.15],
+      "equipment_capture_factor": [-0.2, 0.2],
+      "enemy_attrition": [-0.15, 0.15],
+      "political_power_gain": [-0.1, 0.1],
+      "land_reinforce_rate": [-0.15, 0.15],
+      "conscription_factor": [-0.1, 0.1],
+      "monthly_population": [-0.1, 0.1],
+      "navy_max_range_factor": [-0.2, 0.2],
+      "planning_speed": [-0.15, 0.15],
+      "recon_factor": [-0.15, 0.15],
+      "dig_in_speed_factor": [-0.15, 0.15],
+      "production_factory_efficiency_gain_factor": [-0.15, 0.15]
+    }
+  },
+  "idea_category": { "tier1": "country", "tier2": "country", "tier3": "hidden_ideas", "secondary": "hidden_ideas", "faith": "country" },
+  "portrait_pools": { "per_sex_by_tier": { "1": 6, "2": 4, "3": 2 }, "per_sex_overrides": { "goblin_warrens": 1 } },
+  "flag_shapes": { "default": "rect", "leren_sea_kings": "swallowtail", "free_crowns_north": "swallowtail", "steppe_rider": "pennant" },
+  "kin": [["vale_folk", "lake_aenoran"]],
+  "no_language_cultures": ["zols_dead", "mycid_rings", "barrow_kings", "shore_ghosts", "ash_wraiths", "moon_clans", "blood_houses", "the_kaar", "abyss_folk", "devil_bound", "gektor_household", "zhen_arcanists", "mukrom_galleries"],
+  "magic_attitudes": ["respected", "regulated", "wary", "distrusted", "neutral", "natural", "core", "none"],
+  "resistance_levels": { "none": 0, "passive": 0, "low": 0.1, "medium": 0.25, "strong": 0.4, "total": 0.6 },
+  "resistance_rules": { "other_culture": 0.2, "great_folk_under_common_folk": 0.1, "other_faith": 0.05 },
+  "great_folk_peoples": [
+    "elves",
+    "sun_elves",
+    "demons",
+    "dark_elves"
+  ],
+  "common_folk_peoples": ["men", "dwarves"],
+  "language_ids": {
+    "aenoran": 1, "ainic": 2, "dondric": 3, "leren": 4, "mirolic": 5, "grave_rite": 6, "orran": 7, "alerhic": 8,
+    "coldic": 9, "gunwaithic": 10, "noric": 11, "stabilic": 12, "tritonic": 13, "yonic": 14, "galic": 15, "sunhot": 16,
+    "sylvan": 17, "gigantic": 18, "goblin": 19, "infernal": 20, "longspeech": 21, "orcish": 22, "trollish": 23, "yetic": 24,
+    "dwarvish": 25, "gnomish": 26, "hearthspeech": 27, "pack_tongue": 28, "lowspeech": 29, "baazir": 30, "chalgwyn": 31, "chorwyn": 32,
+    "esiroth": 33, "gwyrrith": 34, "hoolshiin": 35, "iselwen": 36, "lumwen": 37, "meqqar": 38, "nurioth": 39, "nuurlen": 40,
+    "rundhrem": 41, "selaar": 42, "shemaar": 43, "streimai": 44, "suunaq": 45, "tzurkan": 46, "ulazek": 47, "ushkaal": 48,
+    "venkir": 49,
+    "umbric": 50
+  },
+  "cultures": {
+    "lake_aenoran": {
+      "id": 1, "adjective": "Lake Aenoran", "icon": "crown_bell", "magic": "regulated",
+      "spirit": "Peace of the One Crown",
+      "spirit_desc": "No lord may wage war for his own quarrel, and written law binds every house. Scribes, bells and barges keep the Lake's realms learned and slow to anger.",
+      "text": "Farmers, bargemen and scribes of the Great Lake, the best-fed folk of Aoaz. They keep written law and ring a bell for every order.",
+      "modifier": { "research_speed_factor": 0.05, "army_org_factor": 0.04, "production_speed_buildings_factor": 0.05, "justify_war_goal_time": 0.1 },
+      "flag": { "motif": "lamp", "alt": ["bell", "crown"] }, "building": "lake_stone", "music": "choral_bells", "unit_group": "aenoran_blue"
+    },
+    "selen_ranger": {
+      "id": 2, "adjective": "Selen", "icon": "oak_arrows", "magic": "wary",
+      "spirit": "The Quiet Law",
+      "spirit_desc": "No bow is drawn in the Hallow Month, and no ranger shoots from rank. The woods are known, and the rangers wait in them.",
+      "text": "Rangers of the Selen woods, ruled by moots. They ask the wood before they loose an arrow.",
+      "modifier": { "army_core_defence_factor": 0.08, "recon_factor": 0.1, "dig_in_speed_factor": 0.1, "army_org_factor": -0.03 },
+      "flag": { "motif": "arrows", "alt": ["oak"] }, "building": "forest_timber", "music": "woodland", "unit_group": "ranger_green"
+    },
+    "steppe_rider": {
+      "id": 3, "adjective": "Steppe Rider", "icon": "horse_head", "magic": "wary",
+      "spirit": "The Rider's Oath-Law",
+      "spirit_desc": "A dispute is paid in mares, and a rider's herd feeds his host. Riders go far and build little.",
+      "text": "Horse-lords of Konori and Hunhun. Their land belongs to the herds, and their word to the horse they swear on.",
+      "modifier": { "cavalry_attack_factor": 0.1, "army_speed_factor": 0.04, "supply_consumption_factor": -0.05, "production_speed_buildings_factor": -0.08 },
+      "flag": { "motif": "horse_head", "alt": ["horse_hair_standard"] }, "building": "felt_tents", "music": "steppe_drums", "unit_group": "steppe_riders"
+    },
+    "vale_folk": {
+      "id": 4, "adjective": "Vale-Folk", "icon": "tower_key", "magic": "neutral",
+      "spirit": "The Watch-Family Posts",
+      "spirit_desc": "A post passes to the eldest of a watch-family, and a breach of watch is a hanging matter. The passes are held with patience and drill.",
+      "text": "Watch-families of the ringed vale of Kingson and the South Pass. They keep the passes in the king's name.",
+      "modifier": { "max_dig_in_factor": 0.1, "army_defence_factor": 0.05, "required_garrison_factor": -0.1, "army_speed_factor": -0.03 },
+      "flag": { "motif": "tower", "alt": ["key"] }, "building": "wall_grey", "music": "choral_bells", "unit_group": "aenoran_blue"
+    },
+    "march_folk": {
+      "id": 5, "adjective": "March-Folk", "icon": "beacon_plough", "magic": "wary",
+      "spirit": "Beacon and Plough",
+      "spirit_desc": "Free farmers raise a levy at the beacon's call. Every farm is a post, and every beacon buys a day.",
+      "text": "Free farmers of the southern marches, led by elected speakers. They plough with a sling at the belt.",
+      "modifier": { "conscription_factor": 0.05, "monthly_population": 0.05, "planning_speed": 0.1, "army_org_factor": -0.03 },
+      "flag": { "motif": "beacon", "alt": [] }, "building": "march_palisade", "music": "woodland", "unit_group": "aenoran_blue"
+    },
+    "isle_houses": {
+      "id": 6, "adjective": "Isle-House", "icon": "lighthouse_wave", "magic": "respected",
+      "spirit": "The Tide-Mother's Law",
+      "spirit_desc": "The eldest woman of each house speaks for it, and daughters inherit. The island houses learn the sea early and watch it long.",
+      "text": "Seafaring houses of Aenoro, led by their eldest women. They know the central sea as a neighbour.",
+      "modifier": { "navy_org_factor": 0.08, "naval_speed_factor": 0.05, "experience_gain_navy_factor": 0.1, "female_random_admiral_chance": 0.3 },
+      "flag": { "motif": "wave", "alt": ["oar", "lighthouse"] }, "building": "harbour_stone", "music": "sea_horns", "unit_group": "aenoran_blue"
+    },
+    "veiled_folk": {
+      "id": 7, "adjective": "Veiled", "icon": "knot_veil", "magic": "wary",
+      "spirit": "The Cord-Mothers' Hush",
+      "spirit_desc": "Debts and feuds are tied and untied on the cord, and strangers are not welcome. No charter has ever been read here.",
+      "text": "A veiled people of the Cursed Lands. They trade little and forgive nothing.",
+      "modifier": { "army_core_defence_factor": 0.08, "enemy_attrition": 0.1, "resistance_damage_to_garrison": 0.1, "trade_opinion_factor": -0.25 },
+      "flag": { "motif": "knot", "alt": [] }, "building": "turf_halls", "music": "woodland", "unit_group": "forest_tribes"
+    },
+    "redbark_tribes": {
+      "id": 8, "adjective": "Redbark", "icon": "red_antlers", "magic": "wary",
+      "spirit": "The Red Raid",
+      "spirit_desc": "Clans choose a war-chief for each raid and fight light and fast. They take iron where they find it and refuse every charter.",
+      "text": "Clans of the Bloody Forest, led by cord-mothers. They paint themselves red and bow to no crown.",
+      "modifier": { "army_speed_factor": 0.05, "equipment_capture_factor": 0.1, "army_defence_factor": -0.05, "resistance_damage_to_garrison": 0.08 },
+      "flag": { "motif": "antlers", "alt": ["knot"] }, "building": "tree_halls", "music": "woodland", "unit_group": "forest_tribes"
+    },
+    "leren_sea_kings": {
+      "id": 9, "adjective": "Leren", "icon": "ship_crown", "magic": "wary",
+      "spirit": "The Speakers' Tolls",
+      "spirit_desc": "Shipowners vote the taxes, and the strait pays its tolls. The Leren read the sea as a ledger.",
+      "text": "Sea-lords of the Narrow Strait. One High Crown rules two realms, and a Speakers' Hall counts the ships.",
+      "modifier": { "navy_org_factor": 0.06, "experience_gain_navy_factor": 0.1, "trade_opinion_factor": 0.15, "political_power_gain": 0.05 },
+      "flag": { "motif": "ship", "alt": ["crown", "waves"] }, "building": "quay_timber", "music": "sea_horns", "unit_group": "north_sea"
+    },
+    "free_crowns_north": {
+      "id": 10, "adjective": "Free Crown", "icon": "beast_crown", "magic": "wary",
+      "spirit": "The Crown-Sharing Marriages",
+      "spirit_desc": "Neighbouring kings marry across their borders and take their feuds to Eekedor. Wars start slowly, and levies stay small.",
+      "text": "Small kingdoms of the inland North, each ruled by a king with a council of landowners.",
+      "modifier": { "opinion_gain_monthly_factor": 0.2, "justify_war_goal_time": 0.1, "army_core_defence_factor": 0.04, "conscription_factor": -0.03 },
+      "flag": { "motif": "beast", "alt": ["tree"] }, "building": "hill_fort", "music": "sea_horns", "unit_group": "north_sea"
+    },
+    "dondor_brutes": {
+      "id": 11, "adjective": "Dondor", "icon": "axe_chain", "magic": "distrusted",
+      "spirit": "The Blood-Price",
+      "spirit_desc": "A death is paid for in iron or in blood. Axe-men fight in mail behind shield walls and trust no spell.",
+      "text": "Clan-moot kings and iron-halls of Dondor. They tax the iron road and leave magic to the Fire-speakers.",
+      "modifier": { "army_infantry_attack_factor": 0.06, "army_defence_factor": 0.04, "special_project_speed_factor": -0.15, "research_speed_factor": -0.03 },
+      "flag": { "motif": "axe", "alt": ["chain"] }, "building": "iron_hall", "music": "iron_drums", "unit_group": "iron_brute"
+    },
+    "mirolon_wardens": {
+      "id": 12, "adjective": "Mirolon", "icon": "beacon_lake", "magic": "respected",
+      "spirit": "The Beacon Roll",
+      "spirit_desc": "Every tower keeps a lamp lit toward the south, and every warden keeps a night watch. Scouts and couriers see a host long before it comes.",
+      "text": "Wardens of the lake and the northern passes, chosen for life by their captains.",
+      "modifier": { "recon_factor": 0.12, "planning_speed": 0.1, "max_dig_in_factor": 0.06, "special_project_speed_factor": 0.1 },
+      "flag": { "motif": "beacon", "alt": ["lamp"] }, "building": "stilt_beacon", "music": "warden_horns", "unit_group": "warden_blue"
+    },
+    "ember_freeholds": {
+      "id": 13, "adjective": "Ember Coast", "icon": "salt_boat", "magic": "wary",
+      "spirit": "Salt and Silence",
+      "spirit_desc": "Freeholders bury quickly, tax lightly and avoid war. The sun and the salt have made them hard.",
+      "text": "Salt-pan and fishing freeholds of the Ember Lands coast. They do not speak of what lies to the south.",
+      "modifier": { "heat_attrition_factor": -0.15, "war_support_factor": -0.05, "trade_opinion_factor": 0.1, "army_org_factor": -0.03 },
+      "flag": { "motif": "boat", "alt": ["salt_pan"] }, "building": "mud_brick_sea", "music": "warden_horns", "unit_group": "warden_blue"
+    },
+    "winter_crown": {
+      "id": 14, "adjective": "Winter-Crown", "icon": "fire_crown", "magic": "wary",
+      "spirit": "The Hearth-Law",
+      "spirit_desc": "No feud may be carried past a shared fire. The Long Dark is met by clans bound together.",
+      "text": "The Winter Crown of the Cold Lands and its clan-fire keepers. They count the year in dark and light.",
+      "modifier": { "winter_attrition_factor": -0.2, "acclimatization_cold_climate_gain_factor": 0.25, "stability_factor": 0.03, "army_org_factor": 0.03 },
+      "flag": { "motif": "snowflake", "alt": ["wolf", "crown"] }, "building": "frost_stone", "music": "northern_throat", "unit_group": "winter_crown"
+    },
+    "ice_clans": {
+      "id": 15, "adjective": "Ice Clan", "icon": "sled_beast", "magic": "respected",
+      "spirit": "The Winter Moot",
+      "spirit_desc": "Feuds are settled before the Long Dark begins. The clans move fast on ice and live hard on little.",
+      "text": "Reindeer clans and sled-bands of the Cold Lands, ruled by chieftains of the moot.",
+      "modifier": { "winter_attrition_factor": -0.15, "org_loss_when_moving": -0.1, "conscription_factor": 0.04, "production_speed_buildings_factor": -0.05 },
+      "flag": { "motif": "clan_beast", "alt": [] }, "building": "turf_hall", "music": "northern_throat", "unit_group": "winter_crown"
+    },
+    "melkgard_warlords": {
+      "id": 16, "adjective": "Melkgard", "icon": "tower_chain", "magic": "distrusted",
+      "spirit": "The Oath-Companies",
+      "spirit_desc": "The best sworn man inherits the hall, not the eldest son. Mailed foot hold the mountain forts.",
+      "text": "Warlords of the iron forts, bound by oath-companies. They suspect every hedge-wise.",
+      "modifier": { "army_org_factor": 0.05, "army_infantry_defence_factor": 0.05, "stability_factor": -0.04, "army_leader_cost_factor": -0.15 },
+      "flag": { "motif": "tower", "alt": ["chain"] }, "building": "black_fort", "music": "iron_drums", "unit_group": "iron_brute"
+    },
+    "vindael_seafarers": {
+      "id": 17, "adjective": "Vindael", "icon": "ship_windrose", "magic": "respected",
+      "spirit": "The Ship-Share",
+      "spirit_desc": "Land is held by share in a ship, and a Council of Captains elects its Speaker. Vindael ships range far for timber and whalebone.",
+      "text": "Captains of the Vindael headlands. They read the wind the way others read letters.",
+      "modifier": { "naval_speed_factor": 0.05, "navy_max_range_factor": 0.1, "experience_gain_navy_factor": 0.08, "trade_opinion_factor": 0.1 },
+      "flag": { "motif": "ship", "alt": ["wind_rose"] }, "building": "harbour_wood", "music": "sea_horns", "unit_group": "winter_crown"
+    },
+    "gunwyn_clans": {
+      "id": 18, "adjective": "Gunwyn", "icon": "stag_stone", "magic": "respected",
+      "spirit": "The Lawspeaker's Memory",
+      "spirit_desc": "Oaths are sworn at the stone and remembered by the Lawspeaker. Clan bands ride and fight for kin and for wergild.",
+      "text": "Hill clans of Gunwyn, whose kings are acclaimed at a standing stone. The chiefs hold the real power.",
+      "modifier": { "army_attack_factor": 0.04, "cavalry_attack_factor": 0.06, "conscription_factor": 0.05, "stability_factor": -0.03 },
+      "flag": { "motif": "stag_stone_ring", "alt": ["plaid"] }, "building": "hill_ring_fort", "music": "western_pipes", "unit_group": "western_clan"
+    },
+    "girdon_wardens": {
+      "id": 19, "adjective": "Girdon", "icon": "bridge_river", "magic": "respected",
+      "spirit": "The River Court",
+      "spirit_desc": "Ford-wardens judge the river towns and keep every bridge in repair. A river militia digs in fast on its own bank.",
+      "text": "Ford-wardens and bridge-towns of the Girdon rivers.",
+      "modifier": { "dig_in_speed_factor": 0.1, "production_speed_buildings_factor": 0.06, "army_core_defence_factor": 0.05, "army_speed_factor": -0.02 },
+      "flag": { "motif": "bridge", "alt": [] }, "building": "bridge_town", "music": "western_pipes", "unit_group": "western_clan"
+    },
+    "western_guilds": {
+      "id": 20, "adjective": "Guildman", "icon": "guild_chain", "magic": "regulated",
+      "spirit": "The Guild Book",
+      "spirit_desc": "Contracts are sworn on the guild book and enforced by the guild council. The towns hire their wars and pay for their workshops.",
+      "text": "Guild towns of the western coast. They trade across the central sea and hire others to fight.",
+      "modifier": { "trade_opinion_factor": 0.2, "production_factory_efficiency_gain_factor": 0.1, "conscription_factor": -0.05, "special_project_speed_factor": 0.05 },
+      "flag": { "motif": "craft_symbol", "alt": [] }, "building": "guild_canal", "music": "western_pipes", "unit_group": "western_clan"
+    },
+    "buldor_companies": {
+      "id": 21, "adjective": "Buldor", "icon": "banner_company", "magic": "neutral",
+      "spirit": "The Company Contract",
+      "spirit_desc": "A company is its banner and its contract. Veterans drill quickly and cost much to keep.",
+      "text": "Hired companies of Buldor, who recruit from every clan. A fallen banner ends a company.",
+      "modifier": { "training_time_army_factor": -0.15, "experience_gain_army_factor": 0.1, "conscription_factor": -0.06, "army_leader_cost_factor": -0.1 },
+      "flag": { "motif": "company_banner", "alt": [] }, "building": "barracks", "music": "western_pipes", "unit_group": "western_clan"
+    },
+    "chart_islanders": {
+      "id": 22, "adjective": "Chart-Islander", "icon": "compass_chart", "magic": "respected",
+      "spirit": "The Chartmakers' Gift",
+      "spirit_desc": "To chart a reef is a gift to every sailor to come. The chart-houses trade pearls and knowledge.",
+      "text": "Wayfinders and chart-houses of Maelwen's Isles. They sell their charts and keep their reefs.",
+      "modifier": { "navy_max_range_factor": 0.15, "trade_opinion_factor": 0.12, "research_speed_factor": 0.03, "naval_speed_factor": 0.04 },
+      "flag": { "motif": "compass_rose", "alt": [] }, "building": "stilt_harbour", "music": "sea_horns", "unit_group": "island_marines"
+    },
+    "corsair_lords": {
+      "id": 23, "adjective": "Corsair", "icon": "black_blade", "magic": "wary",
+      "spirit": "The Ransom Law",
+      "spirit_desc": "A captive is ransomed or lost to the sea. Corsair lords take what they can and sell it back.",
+      "text": "Sword-lords of the cliff harbours. The isle's best captain wears its crown.",
+      "modifier": { "equipment_capture_factor": 0.15, "naval_speed_factor": 0.05, "stability_factor": -0.04, "trade_opinion_factor": -0.15 },
+      "flag": { "motif": "blade", "alt": [] }, "building": "cliff_harbour", "music": "sea_horns", "unit_group": "island_marines"
+    },
+    "noris_riders": {
+      "id": 24, "adjective": "Noric", "icon": "well_camel", "magic": "respected",
+      "spirit": "The Well-Law",
+      "spirit_desc": "Water is never refused, and one who seals a well is cast out. Camel-riders cross the sand where armies thirst.",
+      "text": "Camel warriors of the Noris desert, led by the well-lords. They count their seasons by caravans.",
+      "modifier": { "heat_attrition_factor": -0.2, "supply_consumption_factor": -0.08, "cavalry_attack_factor": 0.06, "army_speed_factor": 0.03 },
+      "flag": { "motif": "well", "alt": ["camel", "stars"] }, "building": "mud_wind_tower", "music": "desert_reeds", "unit_group": "desert_riders"
+    },
+    "caravan_princes": {
+      "id": 25, "adjective": "Caravan", "icon": "scale_coin", "magic": "regulated",
+      "spirit": "The Bench of Houses",
+      "spirit_desc": "A bench of merchant houses chooses the Prince and keeps the purse. Contracts are sealed, and hired companies fight them.",
+      "text": "Merchant houses of Stabilo who rule the caravan roads. Their law is contract and their weights are honest.",
+      "modifier": { "trade_opinion_factor": 0.25, "production_speed_buildings_factor": 0.05, "political_power_gain": 0.05, "conscription_factor": -0.05 },
+      "flag": { "motif": "scale", "alt": ["coin"] }, "building": "bronze_colonnade", "music": "lyre_bronze", "unit_group": "bronze_merchants"
+    },
+    "river_kings": {
+      "id": 26, "adjective": "River-King", "icon": "river_stair", "magic": "respected",
+      "spirit": "The Scribe-Council",
+      "spirit_desc": "Temple scribes record the flood and the king's decrees. The river lends grain, and the temples lend their wizards.",
+      "text": "Kings of the river lands, named for their rivers and advised by temple scribes.",
+      "modifier": { "monthly_population": 0.08, "research_speed_factor": 0.03, "special_project_speed_factor": 0.1, "army_speed_factor": -0.02 },
+      "flag": { "motif": "river", "alt": ["stair"] }, "building": "stair_temple", "music": "lyre_bronze", "unit_group": "bronze_merchants"
+    },
+    "lake_road_cities": {
+      "id": 27, "adjective": "Lake Road", "icon": "lantern_fish", "magic": "neutral",
+      "spirit": "The Road of Lanterns",
+      "spirit_desc": "Fishers and merchants share the water and the law. The lake towns grow with every caravan.",
+      "text": "Lake towns on the road from the East to the Great Wall. They have kings in Ostoroth and speakers in Mora.",
+      "modifier": { "trade_opinion_factor": 0.15, "monthly_population": 0.04, "production_speed_buildings_factor": 0.04, "army_defence_factor": -0.03 },
+      "flag": { "motif": "fish", "alt": ["lantern"] }, "building": "stilt_lantern", "music": "lyre_bronze", "unit_group": "bronze_merchants"
+    },
+    "red_lands_tribunes": {
+      "id": 28, "adjective": "Red Lands", "icon": "kiln_red", "magic": "neutral",
+      "spirit": "The Tribune's Year",
+      "spirit_desc": "A tribune holds office for one year and swears his oath again. The kilns never cool.",
+      "text": "Clay-working villages of the Red Lands, led by tribunes chosen by the village heads.",
+      "modifier": { "production_speed_buildings_factor": 0.06, "drift_defence_factor": 0.1, "conscription_factor": 0.03, "army_attack_factor": -0.03 },
+      "flag": { "motif": "kiln", "alt": [] }, "building": "kiln_brick", "music": "lyre_bronze", "unit_group": "bronze_merchants"
+    },
+    "southern_islanders": {
+      "id": 29, "adjective": "Southern Islander", "icon": "shell_canoe", "magic": "respected",
+      "spirit": "The Feast and the Elder",
+      "spirit_desc": "Each harbour shares its catch at the feast, and its elder's word ends a dispute. War is rare and soon over.",
+      "text": "Reef and lagoon islanders of the south. They count their dead as waves on the reef.",
+      "modifier": { "stability_factor": 0.04, "monthly_population": 0.05, "war_support_factor": -0.06, "naval_speed_factor": 0.03 },
+      "flag": { "motif": "shell", "alt": [] }, "building": "stilt_reef", "music": "sea_horns", "unit_group": "island_marines"
+    },
+    "zilin_pilgrims": {
+      "id": 30, "adjective": "Zilin", "icon": "lamp_gate", "magic": "respected",
+      "spirit": "The Hostel Rule",
+      "spirit_desc": "No weapon passes the hostel gate, and every traveller finds a bed and a lamp. The pilgrim valleys heal what the roads break.",
+      "text": "Keepers of the pilgrim hostels in the Zilin Hills. They copy books, make salves and welcome all.",
+      "modifier": { "land_reinforce_rate": 0.1, "stability_factor": 0.04, "trade_opinion_factor": 0.1, "army_attack_factor": -0.05 },
+      "flag": { "motif": "lamp", "alt": [] }, "building": "lake_stone", "music": "choral_bells", "unit_group": "aenoran_blue"
+    },
+    "goodin_sunfolk": {
+      "id": 31, "adjective": "Sunfolk", "icon": "sun_town", "magic": "respected",
+      "spirit": "The Guest-Town Peace",
+      "spirit_desc": "Guest-towns shelter every pilgrim, and their elders settle disputes by agreement. The Sunfolk do not march to war.",
+      "text": "Farmers of the sunlit guest-towns who live among the Sunhot elves.",
+      "modifier": { "army_speed_factor": -0.05, "monthly_population": 0.04, "war_support_factor": -0.06, "heat_attrition_factor": -0.1, "stability_factor": 0.03 },
+      "flag": { "motif": "sun", "alt": [] }, "building": "sun_brick", "music": "gong_flute", "unit_group": "sun_elven"
+    },
+    "forest_council_elves": {
+      "id": 32, "adjective": "Council Elven", "icon": "leaf_harp", "magic": "natural",
+      "spirit": "The Council of Houses",
+      "spirit_desc": "The houses vote, the First Speaker serves for centuries, and the book of precedents is renewed each hundred years. The council is slow, learned and gentle.",
+      "text": "The great elven houses of the Magical Forest. They hold no crown and keep a book of precedents.",
+      "modifier": { "research_speed_factor": 0.06, "army_org_factor": 0.05, "special_project_speed_factor": 0.12, "stability_factor": 0.03 },
+      "flag": { "motif": "leaf", "alt": ["tree", "harp"] }, "building": "living_tree", "music": "elven_voices", "unit_group": "elven"
+    },
+    "hill_kingdom_elves": {
+      "id": 33, "adjective": "Hill-Kingdom Elven", "icon": "dragon_roost", "magic": "natural",
+      "spirit": "The Hall of Judgments",
+      "spirit_desc": "A hall's book of judgments is read aloud each spring. Hill rangers walk the ledges and read the signs of dragons.",
+      "text": "Elves of the hill halls, ruled by queens and kings whom the hall-keepers accept. They know dragon-craft best.",
+      "modifier": { "experience_gain_army_factor": 0.06, "special_project_speed_factor": 0.1, "army_core_defence_factor": 0.06, "org_loss_when_moving": -0.08 },
+      "flag": { "motif": "roost", "alt": [] }, "building": "hillside_hall", "music": "elven_voices", "unit_group": "elven"
+    },
+    "lake_elves": {
+      "id": 34, "adjective": "Lake-Elven", "icon": "lake_wave", "magic": "natural",
+      "spirit": "The Water-Court",
+      "spirit_desc": "A court of the water-houses judges disputes about weirs and boats. Dowsers and healers keep the lake-fevers away.",
+      "text": "Boat-archers and healers of the elven lakes, led by the Speaker of the water-houses.",
+      "modifier": { "land_reinforce_rate": 0.08, "trade_opinion_factor": 0.08, "special_project_speed_factor": 0.06, "naval_speed_factor": 0.04 },
+      "flag": { "motif": "wave", "alt": [] }, "building": "water_garden", "music": "elven_voices", "unit_group": "elven"
+    },
+    "pass_wardens": {
+      "id": 35, "adjective": "Pass-Warden", "icon": "pass_lamp", "magic": "natural",
+      "spirit": "The Watch-Roll",
+      "spirit_desc": "Each fort keeps a roll of its watch-houses, and a pass stays closed until the warden's vigil breaks. Little passes, and little is sold.",
+      "text": "Mountain archers and ropemen who have held the Nolorim passes for centuries.",
+      "modifier": { "dig_in_speed_factor": 0.12, "army_core_defence_factor": 0.06, "recon_factor": 0.06, "trade_opinion_factor": -0.1 },
+      "flag": { "motif": "pass", "alt": [] }, "building": "pass_fort_elf", "music": "elven_voices", "unit_group": "elven"
+    },
+    "rift_coast_elves": {
+      "id": 36, "adjective": "Rift-Coast", "icon": "lantern_tower", "magic": "natural",
+      "spirit": "The Lantern Towers",
+      "spirit_desc": "Light-singers on the towers signal any crossing of the rift. Lantern, dye and salt cross the water to the river kings.",
+      "text": "Sea-archers and lantern-keepers of the Rift coast, led by the wardens of each shore.",
+      "modifier": { "navy_org_factor": 0.05, "trade_opinion_factor": 0.1, "planning_speed": 0.08, "experience_gain_navy_factor": 0.06 },
+      "flag": { "motif": "lantern", "alt": [] }, "building": "shore_tower", "music": "elven_voices", "unit_group": "elven"
+    },
+    "gala_court": {
+      "id": 37, "adjective": "Gala", "icon": "sun_water", "magic": "natural",
+      "spirit": "The King's Memory",
+      "spirit_desc": "The king reigns as long as he wills, and the keepers' rolls hold his law. Gala remembers Dardan and does not forget.",
+      "text": "The ageless court of Gala under High Lord Lerion. They keep their dead in memory and their counsel quiet.",
+      "modifier": { "special_project_speed_factor": 0.15, "stability_factor": 0.04, "war_support_factor": -0.05, "army_leader_start_level": 1 },
+      "flag": { "motif": "sun_over_water", "alt": [] }, "building": "white_gold_hall", "music": "elven_voices", "unit_group": "sun_elven"
+    },
+    "sunhot_light": {
+      "id": 38, "adjective": "Sunhot", "icon": "sun_door", "magic": "natural",
+      "spirit": "The Keepers of Noon",
+      "spirit_desc": "The tall guards stand in doorways and do not march. Warmth heals, and light turns the stranger aside.",
+      "text": "Sunhot elves of the Lands of Light, led by a Radiant Speaker whom the sanctuaries choose.",
+      "modifier": { "land_reinforce_rate": 0.1, "army_defence_factor": 0.05, "war_support_factor": -0.05, "special_project_speed_factor": 0.08, "stability_factor": 0.03 },
+      "flag": { "motif": "rising_sun", "alt": [] }, "building": "sun_sanctuary", "music": "gong_flute", "unit_group": "sun_elven"
+    },
+    "sunhot_western": {
+      "id": 39, "adjective": "Sanctuary", "icon": "door_sun", "magic": "natural",
+      "spirit": "The Open Door",
+      "spirit_desc": "No weapon passes a sanctuary door, and every pilgrim road is kept open. The realms argue at the Council and seldom fight.",
+      "text": "Sunhot realms of the western sanctuaries, each led by a Speaker its sanctuary chooses.",
+      "modifier": { "trade_opinion_factor": 0.12, "stability_factor": 0.04, "opinion_gain_monthly_factor": 0.15, "war_support_factor": -0.05 },
+      "flag": { "motif": "sun", "alt": [] }, "building": "sun_sanctuary", "music": "gong_flute", "unit_group": "sun_elven"
+    },
+    "sunhot_isles": {
+      "id": 40, "adjective": "Isle Sunhot", "icon": "chain_sun", "magic": "natural",
+      "spirit": "The Council of the Chain",
+      "spirit_desc": "Quarrelling isles send their quarrel to the Lands of Light. Sea-law and sanctuary-law keep the harbours at peace.",
+      "text": "Sunhot elves of the eastern isles, who sit at the Council of the Chain.",
+      "modifier": { "naval_speed_factor": 0.03, "trade_opinion_factor": 0.1, "land_reinforce_rate": 0.06, "justify_war_goal_time": 0.15 },
+      "flag": { "motif": "sun_over_waves", "alt": [] }, "building": "shore_sanctuary", "music": "gong_flute", "unit_group": "sun_elven"
+    },
+    "volcano_clans": {
+      "id": 41, "adjective": "Volcano Clan", "icon": "ring_flame", "magic": "respected",
+      "spirit": "The Warking's Ring",
+      "spirit_desc": "A warking holds the throne until a stronger orc breaks him in the ring. Hooked axes and war-beasts follow whoever wins.",
+      "text": "Orc clans of the fire-mountain, led by a warking whom the chiefs acclaim.",
+      "modifier": { "army_attack_factor": 0.06, "conscription_factor": 0.08, "army_org_factor": -0.04, "equipment_capture_factor": 0.1 },
+      "flag": { "motif": "flame_mountain", "alt": [] }, "building": "black_cliff_city", "music": "iron_drums", "unit_group": "orc_horde"
+    },
+    "iron_clans": {
+      "id": 42, "adjective": "Iron Clan", "icon": "anvil_horn", "magic": "respected",
+      "spirit": "The Free Moot of the Holds",
+      "spirit_desc": "Each hold keeps its iron and sends its chief to the moot to settle tolls and prices. Mail and chain go out by the bar.",
+      "text": "Orc holds of the iron hills. A shared battle-horn calls their levies.",
+      "modifier": { "production_factory_efficiency_gain_factor": 0.1, "army_infantry_defence_factor": 0.05, "trade_opinion_factor": 0.1, "army_org_factor": -0.03 },
+      "flag": { "motif": "anvil", "alt": [] }, "building": "hold_town", "music": "iron_drums", "unit_group": "orc_horde"
+    },
+    "wild_holds": {
+      "id": 43, "adjective": "Wild Hold", "icon": "bone_charm", "magic": "wary",
+      "spirit": "The Hold's Own Way",
+      "spirit_desc": "A hold has a chief by strength and splits when it grows too big. Raiders trust charms and sell nothing.",
+      "text": "Orc holds of the wild hills, with no council and no priest.",
+      "modifier": { "army_speed_factor": 0.04, "conscription_factor": 0.05, "trade_opinion_factor": -0.2, "army_defence_factor": -0.04 },
+      "flag": { "motif": "charm", "alt": [] }, "building": "burrow", "music": "iron_drums", "unit_group": "orc_horde"
+    },
+    "sea_orcs": {
+      "id": 44, "adjective": "Sea-Orc", "icon": "hook_skull", "magic": "wary",
+      "spirit": "The Tide-Ring",
+      "spirit_desc": "A sea-chief rules by voyages won, and captains meet in council on the Lestern Isles. Boarders with hooks take ships whole.",
+      "text": "Orc boarders of the skerries and the cliff harbours.",
+      "modifier": { "navy_org_factor": 0.04, "experience_gain_navy_factor": 0.08, "equipment_capture_factor": 0.08, "stability_factor": -0.03 },
+      "flag": { "motif": "skull", "alt": [] }, "building": "cliff_harbour_orc", "music": "iron_drums", "unit_group": "orc_horde"
+    },
+    "goblin_warrens": {
+      "id": 45, "adjective": "Goblin", "icon": "lamp_hole", "magic": "neutral",
+      "spirit": "The Loud and the Clever",
+      "spirit_desc": "The loudest, cleverest goblin leads until someone cleverer arrives. Traps, slings and tunnels do the fighting.",
+      "text": "Tunnel-dwelling goblins of the Dark Lands, in the warm warrens of Burnikit and under the orc holds. They sell lamps and traps to those above.",
+      "modifier": { "enemy_attrition": 0.1, "dig_in_speed_factor": 0.1, "conscription_factor": 0.06, "army_attack_factor": -0.05 },
+      "flag": { "motif": "lamp", "alt": [] }, "building": "warren", "music": "iron_drums", "unit_group": "orc_horde"
+    },
+    "troll_tribes": {
+      "id": 46, "adjective": "Troll", "icon": "boulder_heap", "magic": "none",
+      "spirit": "The Eldest Unbeaten",
+      "spirit_desc": "The oldest troll who has not been beaten leads, and the loser feeds the tribe. They throw stones and fear fire.",
+      "text": "Bog-dwelling trolls of the Troll Forest, who heap stones at their borders.",
+      "modifier": { "supply_consumption_factor": -0.1, "army_infantry_attack_factor": 0.04, "research_speed_factor": -0.05, "stability_factor": -0.03 },
+      "flag": { "motif": "boulder", "alt": [] }, "building": "cave_heap", "music": "slow_bass", "unit_group": "troll"
+    },
+    "hill_giants": {
+      "id": 47, "adjective": "Hirolon Giant", "icon": "cairn_giant", "magic": "none",
+      "spirit": "The Cairn-Count",
+      "spirit_desc": "A dispute is judged by which side can name the older cairn. Giants quarry stone and raise walls that outlast kings.",
+      "text": "Giants of Hirolon who count years by stones, led by a High Chief of the cairn-keepers.",
+      "modifier": { "production_speed_buildings_factor": 0.08, "max_dig_in_factor": 0.08, "stability_factor": 0.03, "conscription_factor": -0.05 },
+      "flag": { "motif": "stone", "alt": [] }, "building": "giant_hall", "music": "slow_bass", "unit_group": "giant"
+    },
+    "ice_giants": {
+      "id": 48, "adjective": "Nivaros Giant", "icon": "ice_throne", "magic": "natural",
+      "spirit": "The Frost-Throne",
+      "spirit_desc": "A Frost-King sits an ice throne chosen by the cairn-keepers. The cold itself is an old and patient ally.",
+      "text": "Giants of Nivaros who carve ice and ivory. They honour the cold as an elder spirit.",
+      "modifier": { "winter_attrition_factor": -0.15, "army_defence_factor": 0.04, "acclimatization_cold_climate_gain_factor": 0.2, "production_speed_buildings_factor": -0.05 },
+      "flag": { "motif": "throne", "alt": [] }, "building": "ice_hall", "music": "slow_bass", "unit_group": "giant"
+    },
+    "yeti_clans": {
+      "id": 49, "adjective": "Yeti", "icon": "song_mountain", "magic": "natural",
+      "spirit": "The Far-Carrying Song",
+      "spirit_desc": "The clan follows the Eldest whose song carries furthest. Yeti hold the mountain at dusk and raid in winter.",
+      "text": "Furred clans of the Yeti Lands. Their names are sung at the winter gathering.",
+      "modifier": { "army_morale_factor": 0.05, "army_org_factor": 0.04, "heat_attrition_factor": 0.1, "recon_factor": 0.06 },
+      "flag": { "motif": "mountain", "alt": [] }, "building": "cave_home", "music": "northern_throat", "unit_group": "yeti"
+    },
+    "kilinti_ents": {
+      "id": 50, "adjective": "Ent", "icon": "moot_tree", "magic": "natural",
+      "spirit": "The Last-Speaking Moot",
+      "spirit_desc": "The Eldest speaks last, and a moot may take three years to say one sentence. The forest is slow to rouse and nearly impossible to break.",
+      "text": "The ents of Kilinti Forest. A few men live at its edge and keep its accounts.",
+      "modifier": { "army_core_defence_factor": 0.08, "army_speed_factor": -0.05, "stability_factor": 0.05, "justify_war_goal_time": 0.3 },
+      "flag": { "motif": "tree", "alt": [] }, "building": "grove", "music": "slow_bass", "unit_group": "ent"
+    },
+    "grave_hosts": {
+      "id": 51, "adjective": "Grave-Host", "icon": "drum_skull", "magic": "core",
+      "spirit": "The Dirge-Drum",
+      "spirit_desc": "The hosts march to the drum and answer to Volgan. They count their dead by name and do not leave the field.",
+      "text": "The dead and the living of Volgan's Dominion, led by his chosen captains. Mass hosts follow the dirge-drum.",
+      "modifier": { "army_org_factor": 0.05, "war_support_factor": 0.05, "opinion_gain_monthly_factor": -0.2, "research_speed_factor": -0.04 },
+      "flag": { "motif": "eye_gate", "alt": [] }, "building": "black_fortress", "music": "dread", "unit_group": "dead"
+    },
+    "zols_dead": {
+      "id": 52, "adjective": "Kusger", "icon": "black_sigil", "magic": "core",
+      "spirit": "Hosts Without Number",
+      "spirit_desc": "Numbered hosts march where Zol wills, and ordinary weapons do not end them. They build nothing and learn nothing.",
+      "text": "The Kusger keep the black north for Zol, and his numbered hosts, the Eshbein, march where he wills. No tongue is recorded for them, and no rite.",
+      "modifier": { "army_defence_factor": 0.06, "army_org_factor": 0.05, "research_speed_factor": -0.08, "production_speed_buildings_factor": -0.1 },
+      "flag": { "motif": "black_sigil", "alt": [] }, "building": "black_ruin", "music": "dread", "unit_group": "dead"
+    },
+    "netherborn": {
+      "id": 53, "adjective": "Netherborn", "icon": "horn_pact", "magic": "core",
+      "spirit": "The Pact-Name",
+      "spirit_desc": "Each lord keeps a pact and a pact-name, and oaths are sealed in blood and ash. The Netherborn are few and fearless.",
+      "text": "The demon realms of the Nether, each ruled by a Lord or Queen bound to a pact.",
+      "modifier": { "army_morale_factor": 0.05, "army_attack_factor": 0.04, "justify_war_goal_time": -0.15, "opinion_gain_monthly_factor": -0.15 },
+      "flag": { "motif": "horn", "alt": [] }, "building": "obsidian_hall", "music": "dread", "unit_group": "demon"
+    },
+    "wall_delvers": {
+      "id": 54, "adjective": "Delving-Clan", "icon": "anvil_arch", "magic": "wary",
+      "spirit": "Contracts Cut in Stone",
+      "spirit_desc": "Every bargain of the clans is cut into the wall of the deep hall, and a broken word is a feud of the whole line. The high road is kept, the powder is sold, and the secret of it is not.",
+      "text": "Dwarves of the clan-halls under Lunhrim, who keep the high road for the crown in Parim and sell it iron and black powder.",
+      "modifier": { "production_factory_efficiency_gain_factor": 0.08, "max_dig_in_factor": 0.08, "army_defence_factor": 0.04, "trade_opinion_factor": -0.1 },
+      "flag": { "motif": "anvil", "alt": ["arch"] }, "building": "rock_gate_hall", "music": "delving_hammers", "unit_group": "dwarf_hold"
+    },
+    "west_delvers": {
+      "id": 55, "adjective": "Western Hold", "icon": "forge_flame_tower", "magic": "wary",
+      "spirit": "The Outer Gate",
+      "spirit_desc": "Men may trade in the outer halls above the valleys, and no man goes below them. What the deep forges cast, the holds sell, and the bombards of the West are theirs.",
+      "text": "Dwarves of the western holds in the Herlitz, Dusty, Bolpor and Boldor Mountains: smiths, gunners and hard bargainers.",
+      "modifier": { "production_factory_efficiency_gain_factor": 0.06, "trade_opinion_factor": 0.1, "army_attack_factor": 0.03, "army_speed_factor": -0.03 },
+      "flag": { "motif": "forge_flame", "alt": ["tower"] }, "building": "outer_gate_hall", "music": "delving_hammers", "unit_group": "dwarf_hold"
+    },
+    "north_delvers": {
+      "id": 56, "adjective": "High Hold", "icon": "peak_gate", "magic": "wary",
+      "spirit": "The Hill Pact",
+      "spirit_desc": "The lord of the White Hall keeps the pact with the hill council of Heodwa: iron for the hill folk's grain, and the High Gate shut to every other army.",
+      "text": "Dwarves of the High Mountains under the snowline, wrapped in furs above ground, who cast bombards for the ships of Sonargur.",
+      "modifier": { "winter_attrition_factor": -0.1, "production_factory_efficiency_gain_factor": 0.05, "army_core_defence_factor": 0.06, "conscription_factor": -0.05 },
+      "flag": { "motif": "peak", "alt": ["gate"] }, "building": "snowline_gate", "music": "delving_hammers", "unit_group": "dwarf_hold"
+    },
+    "hearth_folk": {
+      "id": 57, "adjective": "Hearth-Folk", "icon": "round_door", "magic": "neutral",
+      "spirit": "The Table Kept Full",
+      "spirit_desc": "Six meals a day, a full larder and a door that is never locked to a neighbour. The small folk have no wish to see the world, and the world has seldom found the way to their valleys.",
+      "text": "The small folk of Dobbum and Tirlan, farmers of sheltered valleys kept from the world by the passes and the strong realms around them.",
+      "modifier": { "monthly_population": 0.06, "stability_factor": 0.05, "war_support_factor": -0.08, "production_speed_buildings_factor": 0.04 },
+      "flag": { "motif": "round_door", "alt": ["field"] }, "building": "bank_house", "music": "hearth_fiddles", "unit_group": "small_folk"
+    },
+    "holt_gnomes": {
+      "id": 58, "adjective": "Holt-Gnome", "icon": "gold_pot", "magic": "natural",
+      "spirit": "The Pot of Gold",
+      "spirit_desc": "Every gnome keeps a pot, and the one whose pot is full is crowned. Gold given away returns as luck and gold taken comes back as grief, and the villages are very hard to find.",
+      "text": "The gnomes of the Deodolor Hills beside Parim, who live in hidden holts inside trees and under the hills.",
+      "modifier": { "army_core_defence_factor": 0.06, "recon_factor": 0.08, "trade_opinion_factor": 0.08, "conscription_factor": -0.06 },
+      "flag": { "motif": "pot", "alt": ["cap"] }, "building": "root_house", "music": "woodland", "unit_group": "small_folk"
+    },
+    "road_warrens": {
+      "id": 59, "adjective": "Road-Warren", "icon": "laden_pack", "magic": "wary",
+      "spirit": "Half the Family on the Road",
+      "spirit_desc": "Half of every warren is always away with packs on their backs, and what comes home is owed to the cave. A cheeky customer is owed a beating, and every customer knows it.",
+      "text": "The dwarf goblins of the southern hills near Lerendor: road-bands, cave-markets and the iron their smiths are given.",
+      "modifier": { "supply_consumption_factor": -0.06, "army_speed_factor": 0.04, "trade_opinion_factor": 0.06, "army_defence_factor": -0.04 },
+      "flag": { "motif": "pack", "alt": ["boss_mark"] }, "building": "cave_market", "music": "iron_drums", "unit_group": "goblin_warren"
+    },
+    "baelim": {
+      "id": 60, "adjective": "Baelim", "icon": "root_crown", "magic": "natural",
+      "spirit": "The Stand Is a Wall",
+      "spirit_desc": "The Baelim do not march, and a moot of the stand can last a season. When a stand moves, it moves as a wall, and the axe that began the quarrel is not seen again.",
+      "text": "The tree people of the Aenor Forest: walking stands of bark and needle that answer to the slow word of the Eldest.",
+      "modifier": { "army_core_defence_factor": 0.1, "army_speed_factor": -0.08, "justify_war_goal_time": 0.2, "enemy_attrition": 0.08 },
+      "flag": { "motif": "tree_roots", "alt": [] }, "building": "living_stand", "music": "slow_bass", "unit_group": "ent"
+    },
+    "mycid_rings": {
+      "id": 61, "adjective": "Mycid", "icon": "spore_ring", "magic": "natural",
+      "spirit": "The Spore Season",
+      "spirit_desc": "Strangers find the air of the fungal shore hard to breathe in summer. What the mycids want, and how they choose it, nobody beyond the rift has learned.",
+      "text": "The mycids of the Mushroom Forest on the rift coast, a people of whom little is known beyond their trade in spores.",
+      "modifier": { "enemy_attrition": 0.12, "required_garrison_factor": -0.1, "monthly_population": 0.04 },
+      "flag": { "motif": "cap_ring", "alt": [] }, "building": "fungal_ring", "music": "slow_bass", "unit_group": "elven"
+    },
+    "kingdom_forest_elves": {
+      "id": 62, "adjective": "Kingdom Forest", "icon": "crowned_tree_road", "magic": "natural",
+      "spirit": "Guides of the Kingson Road",
+      "spirit_desc": "One elven house never went east, and lives in hidden halls on the road to the Kingson Pass. Its bowmen guide whoever they judge worth guiding and lose the others in the trees.",
+      "text": "The elves of the Kingdom Forests in the Middle Lands, a lost house of the western kin.",
+      "modifier": { "recon_factor": 0.1, "org_loss_when_moving": -0.08, "experience_gain_army_factor": 0.06, "conscription_factor": -0.05 },
+      "flag": { "motif": "crowned_tree", "alt": ["road"] }, "building": "hidden_hall", "music": "elven_voices", "unit_group": "elven"
+    },
+    "roost_keepers": {
+      "id": 63, "adjective": "Roost-Keeper", "icon": "dragon_wing", "magic": "natural",
+      "spirit": "Chosen by the Dragons",
+      "spirit_desc": "No one is born a keeper: the dragons of the mountain suffer a few to come near, and those few keep the roosts. They smell of smoke and do not fear fire.",
+      "text": "The keepers of the dragon roosts on Dragon Mountain, a fellowship of a few hundred wild-haired elves.",
+      "modifier": { "army_morale_factor": 0.05, "special_project_speed_factor": 0.08, "recon_factor": 0.06, "stability_factor": -0.03 },
+      "flag": { "motif": "dragon_wing", "alt": ["hill"] }, "building": "roost_shelter", "music": "elven_voices", "unit_group": "elven"
+    },
+    "god_forest_keepers": {
+      "id": 64, "adjective": "Keeper", "icon": "branch_gate", "magic": "natural",
+      "spirit": "The Closed Gate",
+      "spirit_desc": "The Keepers let nobody through the God Forest without leave, and they give leave rarely. What they keep there is their own affair.",
+      "text": "The keepers of the God Forest in the Lands of the Sun, a single household that is seldom seen.",
+      "modifier": { "army_core_defence_factor": 0.08, "stability_factor": 0.04, "trade_opinion_factor": -0.12, "required_garrison_factor": -0.08 },
+      "flag": { "motif": "branch_gate", "alt": ["sun"] }, "building": "open_glade", "music": "gong_flute", "unit_group": "sun_elven"
+    },
+    "strait_folk": {
+      "id": 65, "adjective": "Strait", "icon": "toll_chain", "magic": "regulated",
+      "spirit": "The Strait Toll",
+      "spirit_desc": "Fotan lives on the chain across the water, and every ship that passes pays, Leren or Aenoran. Its lords refused the Charters to keep the toll, and they lean to the north for it.",
+      "text": "The Leren and Aenoran houses of Fotan on the Narrow Strait, married into each other for generations.",
+      "modifier": { "trade_opinion_factor": 0.12, "navy_org_factor": 0.04, "political_power_gain": 0.04, "army_defence_factor": -0.03 },
+      "flag": { "motif": "chain", "alt": ["wave"] }, "building": "toll_tower", "music": "sea_horns", "unit_group": "aenoran_blue"
+    },
+    "hilofrim_herders": {
+      "id": 66, "adjective": "Hilofrim", "icon": "sheep_cairn", "magic": "respected",
+      "spirit": "Tenants of the Giants",
+      "spirit_desc": "The herders graze the giants' hills by the Old Promise and guide armies over the saddle when the High Chief asks. In return, nothing that comes up the valley comes twice.",
+      "text": "The hill-herders of Hilofrim, tenants of the giants of Hirolon.",
+      "modifier": { "supply_consumption_factor": -0.05, "planning_speed": 0.06, "monthly_population": 0.04 },
+      "flag": { "motif": "sheep", "alt": ["cairn"] }, "building": "hill_farm", "music": "woodland", "unit_group": "aenoran_blue"
+    },
+    "teste_valley_folk": {
+      "id": 67, "adjective": "Teste", "icon": "furrow_leaf", "magic": "natural",
+      "spirit": "Under Herrodon's Shield",
+      "spirit_desc": "The farms of the Teste Vale descend from the refugees of the Third Age, and the elves of Herrodon have taught their sons the bow for many lifetimes of men.",
+      "text": "Farmers of the Teste Vale in the Magical Lands, who keep elven manners and an elven protector.",
+      "modifier": { "land_reinforce_rate": 0.06, "recon_factor": 0.05, "production_speed_buildings_factor": 0.04, "conscription_factor": 0.03 },
+      "flag": { "motif": "furrow", "alt": ["leaf"] }, "building": "vale_timber_farm", "music": "woodland", "unit_group": "aenoran_blue"
+    },
+    "quay_folk": {
+      "id": 68, "adjective": "Quay", "icon": "ferry_boat", "magic": "neutral",
+      "spirit": "Who Crosses the Narrows",
+      "spirit_desc": "Every boat at the Rift Narrows belongs to a quay-house, and every quay-house takes in whoever works its boats. Men, elves and mycid traders haggle on one quay in many tongues.",
+      "text": "The free port of Luv-zhise at the Rift Narrows, ruled by the heads of its quay-houses.",
+      "modifier": { "trade_opinion_factor": 0.15, "naval_speed_factor": 0.04, "opinion_gain_monthly_factor": 0.1, "army_attack_factor": -0.04 },
+      "flag": { "motif": "ferry", "alt": ["shores"] }, "building": "stilt_quay", "music": "lyre_bronze", "unit_group": "bronze_merchants"
+    },
+    "reindeer_clans": {
+      "id": 69, "adjective": "Reindeer-Clan", "icon": "antler_head", "magic": "respected",
+      "spirit": "The Herd Is the Clan",
+      "spirit_desc": "A clan is as rich as its herd, and the herd goes where the moss is. The chiefs meet once a year at the winter moot and otherwise follow the reindeer.",
+      "text": "The herding clans of Kvittumm, the white hills of the Cold Lands.",
+      "modifier": { "winter_attrition_factor": -0.12, "army_speed_factor": 0.05, "cavalry_attack_factor": 0.04, "production_speed_buildings_factor": -0.06 },
+      "flag": { "motif": "antlers", "alt": [] }, "building": "hide_tent", "music": "northern_throat", "unit_group": "winter_crown"
+    },
+    "woqood_sealers": {
+      "id": 70, "adjective": "Sealer", "icon": "harpoon", "magic": "respected",
+      "spirit": "The Crew Is the Family",
+      "spirit_desc": "On the snow coast a boat's crew is a family, and the clan-moot is a meeting of boats. The sealers know the ice better than any sailor of the south.",
+      "text": "The sealers' clans of Woqood on the snow coast of the East Lands.",
+      "modifier": { "acclimatization_cold_climate_gain_factor": 0.2, "navy_org_factor": 0.03, "winter_attrition_factor": -0.08, "trade_opinion_factor": 0.05 },
+      "flag": { "motif": "harpoon", "alt": [] }, "building": "whalebone_hall", "music": "northern_throat", "unit_group": "winter_crown"
+    },
+    "naamis_sea_crown": {
+      "id": 71, "adjective": "Naamis", "icon": "crown_waves", "magic": "respected",
+      "spirit": "The Treaty with Noris",
+      "spirit_desc": "Naamis keeps its own crown and its own coast, and stands beside Noris by treaty when the riders of the desert ride. Its harbours are the north plain's door to the sea.",
+      "text": "The coast folk of Naamis on the north plain of the East Lands.",
+      "modifier": { "navy_org_factor": 0.05, "naval_speed_factor": 0.03, "cavalry_attack_factor": 0.04, "opinion_gain_monthly_factor": 0.08 },
+      "flag": { "motif": "crown", "alt": ["waves"] }, "building": "white_harbour", "music": "desert_reeds", "unit_group": "desert_riders"
+    },
+    "orato_fishers": {
+      "id": 72, "adjective": "Orato", "icon": "fish_black_sail", "magic": "neutral",
+      "spirit": "The Island Watch",
+      "spirit_desc": "The fishers of Orato watch the sea from their isles and tell the lord of the boats what passes. Some of what they report, the coast does not believe.",
+      "text": "The island fishers of Orato off the coast of the East Lands.",
+      "modifier": { "experience_gain_navy_factor": 0.06, "monthly_population": 0.03, "stability_factor": 0.03 },
+      "flag": { "motif": "fish", "alt": ["sail"] }, "building": "isle_hut", "music": "sea_horns", "unit_group": "island_marines"
+    },
+    "miaed_pass_lords": {
+      "id": 73, "adjective": "Miaed", "icon": "pass_fire", "magic": "wary",
+      "spirit": "The Lords of the Pass-Forts",
+      "spirit_desc": "The lords of the forts elect the Lord of Erdozan, and every lord adopts the heir he trusts. No caravan crosses the Hardtmuth without their fires and their price.",
+      "text": "The pass-lords of Miaed in the Hardtmuth passes and on the road of the south coast.",
+      "modifier": { "heat_attrition_factor": -0.12, "dig_in_speed_factor": 0.08, "trade_opinion_factor": 0.08, "army_leader_cost_factor": -0.1 },
+      "flag": { "motif": "fire", "alt": ["pass"] }, "building": "pass_fort_desert", "music": "desert_reeds", "unit_group": "desert_riders"
+    },
+    "wahatud_oasis_folk": {
+      "id": 74, "adjective": "Wahatud", "icon": "well_palms", "magic": "neutral",
+      "spirit": "Water Shared Makes Kin",
+      "spirit_desc": "Each oasis is a clan, and every quarrel over water goes to the Well-Moot at the greatest well. A stranger who is given water is kin until he leaves.",
+      "text": "The oasis-folk of the Sun Desert, guides and camel riders of the dune sea.",
+      "modifier": { "heat_attrition_factor": -0.15, "supply_consumption_factor": -0.06, "opinion_gain_monthly_factor": 0.12 },
+      "flag": { "motif": "well", "alt": ["palms"] }, "building": "oasis_brick", "music": "desert_reeds", "unit_group": "desert_riders"
+    },
+    "king_warrens": {
+      "id": 75, "adjective": "King's Warren", "icon": "crowned_lamp", "magic": "distrusted",
+      "spirit": "The Lamp Truce",
+      "spirit_desc": "The hobgoblin king rules his own warrens and no others, and keeps a truce of lamps with the delvers of the range. Wurgh riders hunt the Forests of Darkhere below, and the warrens sell what they find.",
+      "text": "The goblins and hobgoblins of the Cursed and Giant Mountains, under the hobgoblin king of Glimzig.",
+      "modifier": { "enemy_attrition": 0.08, "conscription_factor": 0.06, "army_infantry_defence_factor": 0.04, "equipment_capture_factor": 0.08 },
+      "flag": { "motif": "lamp", "alt": ["crown"] }, "building": "throne_cave", "music": "iron_drums", "unit_group": "goblin_warren"
+    },
+    "spring_warrens": {
+      "id": 76, "adjective": "Spring-Warren", "icon": "steam_lamp", "magic": "distrusted",
+      "spirit": "The Warm Springs",
+      "spirit_desc": "Goblins avoid the deep cold, but the springs of the southern valleys keep their warrens warm through the long winters. Their bone-hound riders know every path of the valleys.",
+      "text": "The goblins of Glimkit in the warm-spring valleys of the southern Cold Lands.",
+      "modifier": { "winter_attrition_factor": -0.1, "recon_factor": 0.06, "conscription_factor": 0.05, "army_org_factor": -0.04 },
+      "flag": { "motif": "lamp_water", "alt": [] }, "building": "spring_warren", "music": "iron_drums", "unit_group": "goblin_warren"
+    },
+    "ogre_clans": {
+      "id": 77, "adjective": "Ogre", "icon": "club_cauldron", "magic": "none",
+      "spirit": "The Biggest Rules",
+      "spirit_desc": "An ogre clan obeys its biggest member until a bigger one grows. They are few, slow and very strong, and the orcs of the Darks are glad of them at the moot.",
+      "text": "The ogre clans of the Darks and the caves of the Dark Lands.",
+      "modifier": { "army_infantry_attack_factor": 0.06, "army_speed_factor": -0.06, "conscription_factor": -0.06 },
+      "flag": { "motif": "club", "alt": ["cauldron"] }, "building": "ogre_hall", "music": "iron_drums", "unit_group": "orc_horde"
+    },
+    "plateau_soldiery": {
+      "id": 78, "adjective": "Plateau", "icon": "black_company", "magic": "core",
+      "spirit": "The Companies of the Plateau",
+      "spirit_desc": "Orc, ogre and goblin companies drill on the southern plateau under officers who keep their own counsel. Nobody asks a soldier of the plateau where he was born.",
+      "text": "The living soldiery of the southern plateau, orcs for the most part.",
+      "modifier": { "training_time_army_factor": -0.1, "army_org_factor": 0.04, "war_support_factor": 0.04, "stability_factor": -0.04 },
+      "flag": { "motif": "scar_mark", "alt": [] }, "building": "plateau_barracks", "music": "iron_drums", "unit_group": "orc_horde"
+    },
+    "cairn_giants": {
+      "id": 79, "adjective": "Cairn-Giant", "icon": "three_cairn", "magic": "none",
+      "spirit": "The Line of Cairns",
+      "spirit_desc": "The oldest giant keeps the line of cairns by the Giant River, and every cairn names one of the dead. No king rules the Giant Forest, and no army has found a reason to enter it twice.",
+      "text": "The giants of the Giant Forest beyond the Borderline of Giants in the Dark Lands.",
+      "modifier": { "army_core_defence_factor": 0.08, "max_dig_in_factor": 0.06, "stability_factor": 0.04, "conscription_factor": -0.06 },
+      "flag": { "motif": "cairn", "alt": [] }, "building": "cairn_hall", "music": "slow_bass", "unit_group": "giant"
+    },
+    "height_yeti": {
+      "id": 80, "adjective": "Height-Clan", "icon": "hum_mark", "magic": "natural",
+      "spirit": "The Hum Across the Snow",
+      "spirit_desc": "The height clans hum from cave to cave across miles of snow, and no envoy reaches them unless an eldest of the shelf vouches for him.",
+      "text": "The yeti of Ghaahu, on the north-east snow plain among the Cold Mountains.",
+      "modifier": { "winter_attrition_factor": -0.15, "army_org_factor": 0.04, "opinion_gain_monthly_factor": -0.1, "recon_factor": 0.05 },
+      "flag": { "motif": "hum", "alt": [] }, "building": "hum_cave_height", "music": "northern_throat", "unit_group": "yeti"
+    },
+    "nether_houses": {
+      "id": 81, "adjective": "Nether", "icon": "trident_flames", "magic": "core",
+      "spirit": "Houses Bound by Pacts",
+      "spirit_desc": "The houses of the Nether are bound by pacts, not by blood, and the King of Demons keeps every pact-name. Thralls work the burning shore below the Halls.",
+      "text": "The demon houses of the Nether, the burning island south of the Ember Lands.",
+      "modifier": { "army_attack_factor": 0.05, "army_morale_factor": 0.04, "political_power_gain": 0.04, "opinion_gain_monthly_factor": -0.12 },
+      "flag": { "motif": "trident", "alt": ["flame"] }, "building": "nether_hall", "music": "dread", "unit_group": "demon"
+    },
+    "veshazel_court": {
+      "id": 82, "adjective": "Ash Court", "icon": "ash_flame", "magic": "core",
+      "spirit": "Sworn to Neither",
+      "spirit_desc": "The lord of the Ash Court keeps a pact-name of his own and is sworn to no other power. His fire-casters keep the ash fields, and his thralls keep everything else.",
+      "text": "The demon lordship of Veshazel on the Goldoroth Ash Fields.",
+      "modifier": { "army_defence_factor": 0.05, "equipment_capture_factor": 0.06, "resistance_damage_to_garrison": 0.08, "stability_factor": -0.04 },
+      "flag": { "motif": "ash_flame", "alt": [] }, "building": "ash_tower", "music": "dread", "unit_group": "demon"
+    },
+    "barrow_kings": {
+      "id": 83, "adjective": "Kuthar", "icon": "barrow_crown", "magic": "core",
+      "spirit": "The Mound Holds",
+      "spirit_desc": "A barrow-king is sustained only inside his barrow-lands, and his host with him. Beyond the last mound the dead grow faint, and the king does not follow.",
+      "text": "Dead kings of fallen realms who still hold court in their barrow-fields and keep the oaths they swore alive.",
+      "modifier": { "army_core_defence_factor": 0.1, "enemy_attrition": 0.08, "monthly_population": -0.1, "max_dig_in_factor": 0.06 },
+      "flag": { "motif": "mound", "alt": ["crown"] }, "building": "barrow_court", "music": "dread", "unit_group": "barrow_host"
+    },
+    "shore_ghosts": {
+      "id": 84, "adjective": "Nyelith", "icon": "still_lamp", "magic": "core",
+      "spirit": "The Stillness Keeps",
+      "spirit_desc": "The souls of the Lost Lands are held back from Zol by the stillness of the black sea. Where the stillness reaches they keep the shore, and where it ends they fade.",
+      "text": "The ghosts of the Lost Lands under the Herrodon crest, where old Filion stood. They speak the tongue they spoke alive.",
+      "modifier": { "enemy_attrition": 0.1, "army_defence_factor": 0.08, "required_garrison_factor": -0.1, "conscription_factor": -0.1 },
+      "flag": { "motif": "shore", "alt": ["lamp"] }, "building": "drowned_archive", "music": "dread", "unit_group": "ghost"
+    },
+    "quiet_school": {
+      "id": 85, "adjective": "Taxum", "icon": "bound_book", "magic": "core",
+      "spirit": "The Readers Keep Their Books",
+      "spirit_desc": "The Taxum keep libraries of the dead and the arts that go with them. In Aenor they serve the crown as physicians and archivists, and their graveyards are the neatest in the Vale.",
+      "text": "Quiet scholars of graves and old books in the Stone Forest and on the isle of Unlo, physicians and archivists to the realms that shelter them.",
+      "modifier": { "research_speed_factor": 0.06, "special_project_speed_factor": 0.1, "conscription_factor": -0.08, "political_power_gain": 0.04 },
+      "flag": { "motif": "book", "alt": ["cord"] }, "building": "quiet_library", "music": "dread", "unit_group": "quiet_school"
+    },
+    "grove_keepers": {
+      "id": 86, "adjective": "Chalgwyn", "icon": "spring_leaf", "magic": "natural",
+      "spirit": "The Spring Remembers",
+      "spirit_desc": "A grove-keeper owes the spring water, silence and a share of every harvest, and the spring keeps the grove. A spring whose spirit is taken runs thin, and the keepers never forgive the taker.",
+      "text": "The keepers of the spirit groves, who live beside the small spirits of springs and trees and speak to them in the wild speech.",
+      "modifier": { "recon_factor": 0.08, "stability_factor": 0.05, "trade_opinion_factor": 0.08, "supply_consumption_factor": -0.05 },
+      "flag": { "motif": "spring", "alt": ["leaf"] }, "building": "grove_ring", "music": "woodland", "unit_group": "grove_wardens"
+    },
+    "glacier_trolls": {
+      "id": 87, "adjective": "Koldrok", "icon": "rime_fist", "magic": "none",
+      "spirit": "Ice in the Blood",
+      "spirit_desc": "Ice trolls grow a shell of rime in winter and shed it at the thaw. In the long dark they walk where nothing else can, and in summer they sleep under the glaciers.",
+      "text": "The ice trolls of the glaciers and the spires, kin of the forest trolls, who come down in winter for meat and iron.",
+      "modifier": { "winter_attrition_factor": -0.15, "army_attack_factor": 0.06, "acclimatization_cold_climate_gain_factor": 0.2, "conscription_factor": -0.06 },
+      "flag": { "motif": "glacier", "alt": ["boulder"] }, "building": "ice_cave", "music": "slow_bass", "unit_group": "ice_troll"
+    },
+    "frost_giants": {
+      "id": 88, "adjective": "Tiruun", "icon": "ice_toll", "magic": "natural",
+      "spirit": "Glacier Patience",
+      "spirit_desc": "The frost giants measure time by the glacier's step and charge a toll on every high road they keep, in meat, iron or song. They are slow to anger and slower to forgive.",
+      "text": "Frost and glacier giants of the high passes and snowfields, who keep the high roads and charge for them.",
+      "modifier": { "trade_opinion_factor": 0.1, "winter_attrition_factor": -0.1, "army_defence_factor": 0.06, "conscription_factor": -0.08 },
+      "flag": { "motif": "pass", "alt": ["cairn"] }, "building": "glacier_hall", "music": "slow_bass", "unit_group": "frost_giant"
+    },
+    "stone_giants": {
+      "id": 89, "adjective": "Groonar", "icon": "hurled_stone", "magic": "none",
+      "spirit": "Stone Sleep",
+      "spirit_desc": "Stone giants sleep for whole seasons in the hills and wake to count their cairns. Whatever wakes them angry, they bury.",
+      "text": "Stone giants of the Giant Forest and the Hapos Mountains, who keep to their holds and stone any army that enters.",
+      "modifier": { "army_core_defence_factor": 0.1, "max_dig_in_factor": 0.08, "army_speed_factor": -0.06, "enemy_attrition": 0.06 },
+      "flag": { "motif": "standing_stone", "alt": [] }, "building": "stone_hold", "music": "slow_bass", "unit_group": "stone_giant"
+    },
+    "reed_serpents": {
+      "id": 90, "adjective": "Gwyrrith", "icon": "twin_fang", "magic": "natural",
+      "spirit": "The Twofold Fang",
+      "spirit_desc": "Every Gwyrrith carries a venom and its cure in the same fang and will sell either. The reed paths they keep are known to nobody else.",
+      "text": "Serpent-bodied folk of the reed fens and mangroves, who ferry, heal and poison for a price.",
+      "modifier": { "recon_factor": 0.1, "enemy_attrition": 0.08, "trade_opinion_factor": 0.06, "army_attack_factor": -0.05 },
+      "flag": { "motif": "serpent", "alt": ["reed"] }, "building": "reed_house", "music": "reed_hiss", "unit_group": "serpent_folk"
+    },
+    "tide_dwellers": {
+      "id": 91, "adjective": "Streimai", "icon": "wreck_claim", "magic": "respected",
+      "spirit": "The Tide Takes Its Share",
+      "spirit_desc": "What the sea gives up belongs to the tide-folk, and whoever they pilot home pays them. They live between the tide-lines and are never far from deep water.",
+      "text": "Tide-dwellers of the outer isles, at home in the water and on the rocks, who claim every wreck and pilot every strait.",
+      "modifier": { "navy_org_factor": 0.06, "naval_speed_factor": 0.08, "equipment_capture_factor": 0.1, "army_speed_factor": -0.06 },
+      "flag": { "motif": "wave", "alt": ["anchor"] }, "building": "tide_hall", "music": "sea_horns", "unit_group": "tide_folk"
+    },
+    "bog_covens": {
+      "id": 92, "adjective": "Ulazek", "icon": "knotted_cord", "magic": "respected",
+      "spirit": "The Coven Cords",
+      "spirit_desc": "Every coven keeps a cord for each household it serves, knotted at every birth, cure and death. A cut cord is the worst curse they know.",
+      "text": "Bog witches who keep covens in the fens and the swamp isles. Villages buy their cures, fear their curses and owe them more than they say.",
+      "modifier": { "special_project_speed_factor": 0.1, "opinion_gain_monthly_factor": 0.1, "enemy_attrition": 0.06, "conscription_factor": -0.08 },
+      "flag": { "motif": "cord", "alt": ["moon"] }, "building": "bog_hut", "music": "coven_chant", "unit_group": "coven"
+    },
+    "shell_folk": {
+      "id": 93, "adjective": "Meqqar", "icon": "spiral_shell", "magic": "neutral",
+      "spirit": "The Moulting Year",
+      "spirit_desc": "A Meqqar is a living vapour that grows by leaving its shell for a larger one, and in the week between it is a cloud that any wind can scatter. They guard their moulting grounds as other peoples guard their cities.",
+      "text": "The Sulvaith, living vapour of the salt and hot lakes, who dwell in the shells of their dead and sell salt, lake-crabs and passage.",
+      "modifier": { "army_defence_factor": 0.08, "trade_opinion_factor": 0.08, "dig_in_speed_factor": 0.1, "conscription_factor": -0.05 },
+      "flag": { "motif": "shell", "alt": ["salt"] }, "building": "shell_heap", "music": "sea_horns", "unit_group": "shell_folk"
+    },
+    "cliff_harpies": {
+      "id": 94, "adjective": "Venkir", "icon": "storm_talon", "magic": "wary",
+      "spirit": "The Shriek Before the Storm",
+      "spirit_desc": "Harpies fly before the storm and fall on whatever it drives ashore. A roost owns its cliff, the sky above it and the sea below as far as the shriek carries.",
+      "text": "Winged cliff-folk of the sea isles and the rim cliffs, raiders of ships and coast towns who take their tribute in eggs and iron.",
+      "modifier": { "army_speed_factor": 0.08, "recon_factor": 0.1, "equipment_capture_factor": 0.08, "army_defence_factor": -0.06 },
+      "flag": { "motif": "talon", "alt": ["cliff"] }, "building": "cliff_roost", "music": "wind_shrieks", "unit_group": "harpy"
+    },
+    "night_libraries": {
+      "id": 95, "adjective": "Orveil", "icon": "empty_hood", "magic": "respected",
+      "spirit": "Counsel at Dusk",
+      "spirit_desc": "The Unlit sell counsel to any court that asks at dusk and keep every answer they have given inside them as a whisper. They keep silent on what they were not asked.",
+      "text": "The Orveil, hoods of living night in the old forests, who keep night libraries in the hollow trees and sell counsel, star-readings and silence.",
+      "modifier": { "research_speed_factor": 0.08, "planning_speed": 0.08, "recon_factor": 0.06, "army_attack_factor": -0.06 },
+      "flag": { "motif": "hood", "alt": ["star"] }, "building": "hollow_library", "music": "night_flutes", "unit_group": "night_reader"
+    },
+    "moth_folk": {
+      "id": 96, "adjective": "Nuurlen", "icon": "silk_wing", "magic": "natural",
+      "spirit": "The Wing-Dust",
+      "spirit_desc": "Moth-folk shed a dust from their wings that blinds and soothes. In the silk season their swarms close the forest roads, and caravans wait or pay.",
+      "text": "Winged moth-folk of the Flaming Forests and the Light Forests of Yang, who herd the silk moths and spin the red silk that does not fade.",
+      "modifier": { "trade_opinion_factor": 0.1, "production_factory_efficiency_gain_factor": 0.06, "army_defence_factor": -0.05, "stability_factor": 0.04 },
+      "flag": { "motif": "moth", "alt": ["flame"] }, "building": "silk_loft", "music": "gong_flute", "unit_group": "moth_folk"
+    },
+    "roc_riders": {
+      "id": 97, "adjective": "Baazir", "icon": "raabaaz_egg", "magic": "respected",
+      "spirit": "The Raabaaz Bond",
+      "spirit_desc": "Every Baazir rider is bonded to one raabaaz from the egg, and neither takes another. A rider who loses the bird walks for the rest of his life.",
+      "text": "Riders of the great raabaaz birds, who keep eyries in the high mountains and sell their eyes to whoever pays.",
+      "modifier": { "recon_factor": 0.12, "army_speed_factor": 0.06, "planning_speed": 0.06, "conscription_factor": -0.08 },
+      "flag": { "motif": "bird", "alt": ["mountain"] }, "building": "eyrie", "music": "steppe_drums", "unit_group": "roc_rider"
+    },
+    "salamander_folk": {
+      "id": 98, "adjective": "Nurioth", "icon": "cinder_coil", "magic": "natural",
+      "spirit": "Born in the Cinders",
+      "spirit_desc": "Salamander folk hatch in the vents and moult in fire. Heat that kills an army is their home, and where they settle the ground stays warm.",
+      "text": "Salamander folk of the vents, lava fields and fire mountains, who weave cinder-cloth and walk the lava paths.",
+      "modifier": { "heat_attrition_factor": -0.15, "army_attack_factor": 0.06, "monthly_population": 0.04, "winter_attrition_factor": 0.1 },
+      "flag": { "motif": "flame", "alt": ["lizard"] }, "building": "vent_hall", "music": "fire_drums", "unit_group": "salamander"
+    },
+    "scorpion_nomads": {
+      "id": 99, "adjective": "Suunaq", "icon": "sand_sting", "magic": "wary",
+      "spirit": "Under the Cold Moon",
+      "spirit_desc": "Scorpion folk march by night and lie under the sand by day. A caravan that pays them crosses safely, and one that does not is found in the spring.",
+      "text": "Scorpion-bodied nomads of the dune seas and red deserts, who raid caravans by night and sell safe passage by day.",
+      "modifier": { "heat_attrition_factor": -0.12, "army_attack_factor": 0.08, "supply_consumption_factor": -0.08, "equipment_capture_factor": 0.08 },
+      "flag": { "motif": "scorpion", "alt": ["moon"] }, "building": "dune_burrow", "music": "desert_reeds", "unit_group": "scorpion_folk"
+    },
+    "ash_wraiths": {
+      "id": 100, "adjective": "Zhavesh", "icon": "ash_veil", "magic": "core",
+      "spirit": "Smoke and Cinder",
+      "spirit_desc": "Ash wraiths are bound to the fire that made them and drift with its smoke. They hunger for heat and leave cold ash where they have fed.",
+      "text": "Wraiths of ash and smoke in the burned lands, bound to the fires that made them, who hiss in the words of whatever burned.",
+      "modifier": { "enemy_attrition": 0.1, "army_defence_factor": 0.06, "monthly_population": -0.1, "heat_attrition_factor": -0.1 },
+      "flag": { "motif": "smoke", "alt": ["flame"] }, "building": "ash_field", "music": "dread", "unit_group": "ash_wraith"
+    },
+    "glass_born": {
+      "id": 101, "adjective": "Hoolshiin", "icon": "fulgurite", "magic": "natural",
+      "spirit": "Born of the Strike",
+      "spirit_desc": "Where lightning strikes the sand, glass forms, and sometimes the glass rises. The glass-born remember the strike that made them and trust nobody who did not see it.",
+      "text": "Folk of living glass, born where lightning strikes the white sands, who guard their glass fields and reflect what threatens them.",
+      "modifier": { "army_core_defence_factor": 0.08, "heat_attrition_factor": -0.1, "conscription_factor": -0.1, "special_project_speed_factor": 0.06 },
+      "flag": { "motif": "lightning", "alt": ["mirror"] }, "building": "glass_spire", "music": "glass_bells", "unit_group": "glass_born"
+    },
+    "antler_folk": {
+      "id": 102, "adjective": "Selaar", "icon": "shed_crown", "magic": "natural",
+      "spirit": "The Rut and the Peace",
+      "spirit_desc": "In the rut, when their bone grows brittle and edged, the Ossaruun fight each other and anyone who enters their forests. For the rest of the year they keep the herd peace.",
+      "text": "The Ossaruun, thickets of living bone who keep herds of deer in the deep woods, fight in the rut and keep a hard peace the rest of the year.",
+      "modifier": { "army_attack_factor": 0.08, "recon_factor": 0.06, "army_core_defence_factor": 0.06, "opinion_gain_monthly_factor": -0.1 },
+      "flag": { "motif": "bone_crown", "alt": ["oak"] }, "building": "bone_lodge", "music": "woodland", "unit_group": "antler_folk"
+    },
+    "spider_brood": {
+      "id": 103, "adjective": "Ushkaal", "icon": "web_crown", "magic": "natural",
+      "spirit": "Silk in the Canopy",
+      "spirit_desc": "The brood strings its roads through the jungle canopy and hears every step below. Nothing crosses the deep jungle that the Brood-Mother does not know of.",
+      "text": "The Kaathrel, living threads of the deep jungle spun from a Brood-Mother, who harvest venom and silk and suffer no strangers.",
+      "modifier": { "recon_factor": 0.1, "enemy_attrition": 0.1, "army_speed_factor": 0.05, "opinion_gain_monthly_factor": -0.15 },
+      "flag": { "motif": "web", "alt": ["thread"] }, "building": "web_hall", "music": "slow_bass", "unit_group": "spider_brood"
+    },
+    "deep_moles": {
+      "id": 104, "adjective": "Rundhrem", "icon": "ore_claw", "magic": "neutral",
+      "spirit": "The Blind Tunnel",
+      "spirit_desc": "Deep-moles dig by touch and smell and are blinded by the sun. Their under-roads run beneath the dwarves' and the goblins', and they sell passage to both.",
+      "text": "Mole-folk of the ore hills, who dig the deepest under-roads in Aoaz and trade ore with anyone who brings a light they can bear.",
+      "modifier": { "production_factory_efficiency_gain_factor": 0.06, "dig_in_speed_factor": 0.1, "max_dig_in_factor": 0.06, "recon_factor": -0.08 },
+      "flag": { "motif": "claw", "alt": ["ore"] }, "building": "mole_gallery", "music": "delving_hammers", "unit_group": "deep_mole"
+    },
+    "lantern_hive": {
+      "id": 105, "adjective": "Lumwen", "icon": "glow_bug", "magic": "natural",
+      "spirit": "One Light, Many Bodies",
+      "spirit_desc": "A Lumwen hive thinks as one and glows as one. Its lights guide the ferrymen in the fog for a price, and on swarm-nights they guide nobody.",
+      "text": "A hive of glowing lantern-bug folk at Mushroom Head, bound by spores, who light the fog for the ferrymen of the rift.",
+      "modifier": { "stability_factor": 0.08, "army_org_factor": 0.06, "research_speed_factor": -0.05, "trade_opinion_factor": 0.06 },
+      "flag": { "motif": "lantern", "alt": ["spore"] }, "building": "spore_hive", "music": "hive_hum", "unit_group": "lantern_swarm"
+    },
+    "maze_folk": {
+      "id": 106, "adjective": "Tzurkan", "icon": "maze_horn", "magic": "none",
+      "spirit": "Horns at the Gate",
+      "spirit_desc": "The Tzurkan build mazes across the gullies and gorges they hold and charge a toll to lead travellers through. Whoever enters unled is theirs.",
+      "text": "Bull-headed folk of the gullies and gorges, who build stone mazes across every way through their land and hold court at the centre.",
+      "modifier": { "army_core_defence_factor": 0.08, "army_attack_factor": 0.06, "max_dig_in_factor": 0.08, "trade_opinion_factor": -0.1 },
+      "flag": { "motif": "horns", "alt": ["maze"] }, "building": "maze_court", "music": "iron_drums", "unit_group": "bull_folk"
+    },
+    "horse_folk": {
+      "id": 107, "adjective": "Esiroth", "icon": "running_hoof", "magic": "wary",
+      "spirit": "The Running Herd",
+      "spirit_desc": "The Esiroth are horse below the waist and rider above it, and they never sit still. A herd moves with the grass, and so do its wars.",
+      "text": "Horse-bodied folk of the grasslands, who move with the grazing and hire their spears to any prince who grants them pasture.",
+      "modifier": { "army_speed_factor": 0.1, "cavalry_attack_factor": 0.08, "org_loss_when_moving": -0.1, "production_speed_buildings_factor": -0.08 },
+      "flag": { "motif": "horse", "alt": ["grass"] }, "building": "herd_camp", "music": "steppe_drums", "unit_group": "horse_folk"
+    },
+    "forge_giants": {
+      "id": 108, "adjective": "Dunorar", "icon": "forge_eye", "magic": "respected",
+      "spirit": "The Single Eye",
+      "spirit_desc": "Forge giants see with one eye and judge metal with it better than any smith with two. They work to commission and keep the price of every blade in their heads.",
+      "text": "One-eyed forge giants of the fire mountains, who forge giant blades at the lava's edge and take commissions from any realm that can pay.",
+      "modifier": { "production_factory_efficiency_gain_factor": 0.1, "trade_opinion_factor": 0.06, "heat_attrition_factor": -0.08, "conscription_factor": -0.1 },
+      "flag": { "motif": "eye", "alt": ["anvil"] }, "building": "lava_forge", "music": "delving_hammers", "unit_group": "forge_giant"
+    },
+    "wild_revellers": {
+      "id": 109, "adjective": "Chorwyn", "icon": "goat_pipe", "magic": "natural",
+      "spirit": "Pipe and Hoof",
+      "spirit_desc": "The goat-legged folk dance through the summer and raid through the autumn, and their pipes carry further than any horn. A village that joins the revel is spared.",
+      "text": "Goat-legged wild folk of the hill forests, who keep revels, pipe-songs and wine raids, and shelter whatever flees into their woods.",
+      "modifier": { "army_morale_factor": 0.06, "war_support_factor": 0.06, "army_speed_factor": 0.05, "stability_factor": -0.08 },
+      "flag": { "motif": "pipe", "alt": ["vine"] }, "building": "revel_glade", "music": "western_pipes", "unit_group": "goat_folk"
+    },
+    "moon_clans": {
+      "id": 110, "adjective": "Ulvkarn", "icon": "wolf_moon", "magic": "wary",
+      "spirit": "The Bitten Oath",
+      "spirit_desc": "Whoever is bitten belongs to the clan and takes a new name at the first full moon. At the full moon the clans run, and nothing in their forests is safe.",
+      "text": "Clans of men under the wolf-curse, who run as wolves at the full moon, raid from the deep forests and take in everyone they bite.",
+      "modifier": { "army_attack_factor": 0.08, "army_speed_factor": 0.06, "monthly_population": 0.04, "stability_factor": -0.08 },
+      "flag": { "motif": "wolf", "alt": ["moon"] }, "building": "wolf_lodge", "music": "northern_throat", "unit_group": "moon_bound"
+    },
+    "blood_houses": {
+      "id": 111, "adjective": "Rudthel", "icon": "blood_mask", "magic": "respected",
+      "spirit": "The Unaging Houses",
+      "spirit_desc": "The blood nobles do not grow old, and their houses are older than the realms around them. They rule from behind masks and loans and feed only on those who owe them.",
+      "text": "Ancient houses of pale nobles who drink blood and do not age, and rule from behind masks, loans and the courts of men.",
+      "modifier": { "political_power_gain": 0.06, "opinion_gain_monthly_factor": 0.12, "conscription_factor": -0.1, "army_leader_cost_factor": -0.12 },
+      "flag": { "motif": "mask", "alt": ["chalice"] }, "building": "night_manor", "music": "night_strings", "unit_group": "blood_court"
+    },
+    "stone_gaze_mothers": {
+      "id": 112, "adjective": "Tzorrin", "icon": "veiled_eye", "magic": "respected",
+      "spirit": "The Stone Garden",
+      "spirit_desc": "A stone-gaze mother turns to stone whatever meets her eyes unveiled. Her garden is full of those who came to see her, and she keeps all their names.",
+      "text": "Veiled matriarchs of the Tinta Hills, whose gaze turns the living to stone, keepers of the Low Country's memory and of gardens of statues.",
+      "modifier": { "army_defence_factor": 0.1, "enemy_attrition": 0.08, "drift_defence_factor": 0.12, "stability_factor": 0.04 },
+      "flag": { "motif": "veil", "alt": ["eye"] }, "building": "statue_garden", "music": "woodland", "unit_group": "stone_gaze"
+    },
+    "lion_guardians": {
+      "id": 113, "adjective": "Shemaar", "icon": "winged_lion", "magic": "respected",
+      "spirit": "The Sworn Watch",
+      "spirit_desc": "The lion-guardians are sworn to their watches and to the riddles that open them. They let pass whoever answers, and nothing else.",
+      "text": "Winged lion-guardians of the desert plateaus, sworn to sealed tombs and old watches, who ask a riddle of every traveller.",
+      "modifier": { "army_defence_factor": 0.08, "recon_factor": 0.08, "max_dig_in_factor": 0.06, "conscription_factor": -0.1 },
+      "flag": { "motif": "lion", "alt": ["wing"] }, "building": "tomb_plateau", "music": "desert_reeds", "unit_group": "lion_guardian"
+    },
+    "the_kaar": {
+      "id": 114, "adjective": "Kaar", "icon": "sand_kaar", "magic": "neutral",
+      "spirit": "Gold Remembered",
+      "spirit_desc": "The Kaar gather gold into their caves and do not die of age. They are peaceful until disturbed and then very angry, and arrows hardly mark them.",
+      "text": "Golems of sand, clay and iron: the hoolkaar of the Noris Desert and the barzkaar of the Kalioth. What they are is not known.",
+      "modifier": { "army_core_defence_factor": 0.12, "supply_consumption_factor": -0.12, "monthly_population": -0.1, "army_speed_factor": -0.08 },
+      "flag": { "motif": "golem", "alt": ["gold"] }, "building": "golem_cave", "music": "slow_bass", "unit_group": "golem"
+    },
+    "mukrom_galleries": {
+      "id": 125, "adjective": "Mukrom", "icon": "night_wing_mukrom", "magic": "none",
+      "spirit": "The Night-Caves",
+      "spirit_desc": "The mukrom drop from the galleries of the Wall's east face at night and are gone before a torch is lit. No one has held their caves, and no one has spoken with them.",
+      "text": "The winged mountain beasts of the night-caves on the Wall's east face, the mukkahrom of the dwarves. They keep no speech, no faith and no court; the flock is the realm.",
+      "modifier": { "army_core_defence_factor": 0.1, "enemy_attrition": 0.08, "recon_factor": 0.1 },
+      "flag": { "motif": "roost", "alt": ["talon"] }, "building": "cliff_roost", "music": "wind_shrieks", "unit_group": "harpy",
+      "unused": "No realm holds it before the joint apply of roster v2, where the Mukrom Galleries (MUK) take it (answer 350)."
+    },
+    "abyss_folk": {
+      "id": 115, "adjective": "Abyssal", "icon": "abyss_horn", "magic": "neutral",
+      "spirit": "The Ledges of the Abyss",
+      "spirit_desc": "Roka's people keep apart on the ledges and galleries of the Abyss and come together only at Roka's hall. They fight with horn, fist and heel.",
+      "text": "The rhinoceros-headed folk of the Abyss in the Ember Lands, eight to fourteen men tall, who serve Roka in his great castle.",
+      "modifier": { "army_attack_factor": 0.1, "army_defence_factor": 0.08, "conscription_factor": -0.1, "army_speed_factor": -0.08 },
+      "flag": { "motif": "horn", "alt": ["hammer"] }, "building": "abyss_ledge", "music": "slow_bass", "unit_group": "abyss_folk"
+    },
+    "devil_bound": {
+      "id": 116, "adjective": "Ergosi", "icon": "caldera_chain", "magic": "core",
+      "spirit": "Bound to the Body",
+      "spirit_desc": "A devil is bound to its body and can be killed, and a slain devil returns only through the lava rite with its skull. The devil of Ergos guards its caldera as a body guards its heart.",
+      "text": "A devil, once a Lesser Spirit of an Old God, that escaped to Aoaz and holds the Ergos caldera and the Throat below it with its thralls.",
+      "modifier": { "army_attack_factor": 0.08, "enemy_attrition": 0.1, "stability_factor": -0.1, "political_power_gain": 0.06 },
+      "flag": { "motif": "caldera", "alt": ["chain"] }, "building": "caldera_hold", "music": "dread", "unit_group": "devil"
+    },
+    "gektor_household": {
+      "id": 117, "adjective": "Semposi", "icon": "olive_terrace", "magic": "respected",
+      "spirit": "The Terrace Wage",
+      "spirit_desc": "The hill pays its pressers, carters and guards in the local coin on the day the pressing goes down the road, and keeps its measures true. The terrace-holders are friendly, respectful and very sure of their terraces.",
+      "text": "The hill-folk of Sempos in the Corogon Highlands: olive-growers, pressers, scribes and carters.",
+      "modifier": { "special_project_speed_factor": 0.12, "trade_opinion_factor": 0.08, "equipment_capture_factor": 0.08, "political_power_gain": 0.04 },
+      "flag": { "motif": "tree", "alt": [] }, "building": "spirit_vault", "music": "western_pipes", "unit_group": "hired_band"
+    },
+    "zhen_arcanists": {
+      "id": 118, "adjective": "Zhen", "icon": "clay_seal", "magic": "respected",
+      "spirit": "The Clay Word",
+      "spirit_desc": "The arcanists of the Zhen Hills make wardens of clay and seal them with words, and sell wards against magic to the realms around them. What they are, they do not say.",
+      "text": "The arcanists of the Zhen Hills at the north foot of the Lozo Heights. Travellers' tales do not agree on what they are.",
+      "modifier": { "special_project_speed_factor": 0.1, "research_speed_factor": 0.06, "army_core_defence_factor": 0.06, "conscription_factor": -0.08 },
+      "flag": { "motif": "seal", "alt": ["clay"] }, "building": "clay_works", "music": "lyre_bronze", "unit_group": "clay_warden"
+    },
+    "sun_rim_march": {
+      "id": 119, "adjective": "Shachihata", "icon": "sun_rim", "magic": "core",
+      "spirit": "The Line of Sun",
+      "spirit_desc": "The Shachihata hold the rim where the Line of Sun burns, huge and few, at the edge of the burning lands beyond every map.",
+      "text": "The Shachihata, huge and powerful demons and very rare, who keep a march on the Line of Sun at the edge of the burning lands.",
+      "modifier": { "army_attack_factor": 0.1, "army_org_factor": 0.06, "conscription_factor": -0.1, "heat_attrition_factor": -0.12 },
+      "flag": { "motif": "sun", "alt": ["horns"] }, "building": "sun_rim_fort", "music": "dread", "unit_group": "demon"
+    },
+    "nuril": {
+      "id": 120, "adjective": "Nuril", "icon": "weir_stakes", "magic": "core",
+      "spirit": "The Held Souls",
+      "spirit_desc": "No soul of the Nuril goes to Lao. Their dead stay behind the Night Weir, and the living fight knowing that death sends them nowhere.",
+      "text": "The dark elves of Nurlaeth, elves corrupted by the shadow of the Old God of Death, whose souls are barred from Lao.",
+      "modifier": { "army_morale_factor": 0.08, "enemy_attrition": 0.08, "recon_factor": 0.08, "monthly_population": -0.08 },
+      "flag": { "motif": "weir", "alt": ["boat"] }, "building": "fen_weir_hall", "music": "night_strings", "unit_group": "elven"
+    },
+    "crag_warrens": {
+      "id": 121, "adjective": "Crag-Warren", "icon": "rope_lamp", "magic": "neutral",
+      "spirit": "The Rope Pays",
+      "spirit_desc": "Every rope-way has a goblin at the top, and every traveller pays at the bottom. Whoever climbs without paying meets a falling stone.",
+      "text": "Goblins who left the tunnels for the cliffs, live on ledges above the snowline and string rope-ways between the crags.",
+      "modifier": { "enemy_attrition": 0.1, "recon_factor": 0.08, "org_loss_when_moving": -0.06, "army_attack_factor": -0.05 },
+      "flag": { "motif": "rope_lamp", "alt": ["ledge"] }, "building": "ledge_warren", "music": "iron_drums", "unit_group": "goblin_warren"
+    },
+    "white_loch_folk": {
+      "id": 122, "adjective": "White-Loch", "icon": "ice_sledge", "magic": "wary",
+      "spirit": "The Sledge Kept Ready",
+      "spirit_desc": "The clans came over the ice with nothing but their sledges, and every hall still keeps one ready by the door. They fish through the ice and hunt the slopes of the Wall.",
+      "text": "Coldic ice-clans who crossed the frozen northern sea in the Second Age and settled the white lake under the Great Wall.",
+      "modifier": { "winter_attrition_factor": -0.15, "acclimatization_cold_climate_gain_factor": 0.15, "recon_factor": 0.06, "production_speed_buildings_factor": -0.04 },
+      "flag": { "motif": "sledge", "alt": ["fish"] }, "building": "ice_lake_hall", "music": "northern_throat", "unit_group": "winter_crown"
+    },
+    "stayed_houses": {
+      "id": 123, "adjective": "Stayed-House", "icon": "rooted_door", "magic": "natural",
+      "spirit": "The Houses That Stayed",
+      "spirit_desc": "When the other houses went east, these stayed in the old forests of the Middle Lands. Aenor has never cleared their woods, and they have never asked its leave.",
+      "text": "The elven houses of the Middle Lands that never went east: the north-coast forest, the Ulgus and the Noloreh shore.",
+      "modifier": { "army_defence_factor": 0.06, "recon_factor": 0.08, "stability_factor": 0.04, "conscription_factor": -0.05 },
+      "flag": { "motif": "tree", "alt": ["door"] }, "building": "forest_hall_west", "music": "elven_voices", "unit_group": "elven"
+    },
+    "ashgrove_houses": {
+      "id": 124, "adjective": "Ashgrove", "icon": "seedling_stump", "magic": "natural",
+      "spirit": "The Replanting",
+      "spirit_desc": "Every elf of the Ashgrove plants a tree in the burned land and tends it for life. They remember the fire and the hand that lit it.",
+      "text": "The elven houses of the Fallen Forest, which burned in the Third Age war against Elzon, replanting it a tree at a time.",
+      "modifier": { "production_speed_buildings_factor": 0.06, "army_defence_factor": 0.06, "stability_factor": 0.04, "army_attack_factor": -0.04 },
+      "flag": { "motif": "seedling", "alt": ["tree"] }, "building": "ash_grove_hall", "music": "elven_voices", "unit_group": "elven"
+    }
+  },
+  "faiths": {
+    "deliverer": {
+      "id": 1, "icon": "lamp_loaf", "clergy": "Confessors",
+      "spirit_desc": "Believers keep a lamp and a loaf for the stranger and give a tenth of the first harvest to the Houses of the First Light. The Houses are clinic, granary and school.",
+      "text": "The faith of the One God, who works through His Chosen, the Deliverer. Its confessors call the Twelve false, heal and feed in the Houses of the First Light, and promise the glory of the First Men to those who kneel.",
+      "modifier": { "stability_factor": 0.04, "land_reinforce_rate": 0.05, "research_speed_factor": 0.02 },
+      "festivals": [{ "id": "lamp_lighting", "name": "The Lamp-Lighting", "month": "Thaw" }, { "id": "day_of_deliverance", "name": "The Day of Deliverance", "month": "Mistfall" }, { "id": "jubilee", "name": "The Thousand-Year Jubilee", "month": null, "days": 14 }],
+      "holy_sites": ["site_parim", "site_zilin_hills"]
+    },
+    "lamp_furrow": {
+      "id": 2, "icon": "lamp_rain", "clergy": null,
+      "spirit_desc": "Households honour the gods in two images, a lamp that never goes out and rain over a ploughed field. The mother keeps the lamp and the village keeps the rain-stone.",
+      "text": "The folk faith of most households in the Middle Lands and beyond. It has no priests.",
+      "modifier": { "army_morale_factor": 0.03, "monthly_population": 0.04, "stability_factor": 0.02 },
+      "festivals": [{ "id": "thaw_lamp", "name": "The Thaw Lamp", "month": "Thaw" }, { "id": "rain_feast", "name": "The Rain-Feast", "month": "Rainwake" }, { "id": "harvest_home", "name": "Harvest Home", "month": "Harvest" }, { "id": "longnight_vigil", "name": "The Star Vigil", "month": "Longnight" }],
+      "holy_sites": []
+    },
+    "green_lords": {
+      "id": 3, "icon": "green_lord", "clergy": "Tree-wardens",
+      "spirit_desc": "Every old wood has a Lord of the Green who must be asked before an arrow is loosed. No bow is drawn in the Hallow Month.",
+      "text": "A faith of woods and rangers, led by tree-wardens whom the moot chooses.",
+      "modifier": { "supply_consumption_factor": -0.04, "army_morale_factor": 0.03, "special_project_speed_factor": 0.04 },
+      "festivals": [{ "id": "hallow_month", "name": "The Hallow Month", "month": "Fallowing" }, { "id": "green_waking", "name": "The Green-Waking", "month": "Thaw" }, { "id": "three_arrows", "name": "The Three Arrows", "month": "Highsun" }],
+      "holy_sites": ["site_selen", "forest_selen"]
+    },
+    "horse_oath": {
+      "id": 4, "icon": "horse_sky", "clergy": "Oath-riders",
+      "spirit_desc": "A rider swears on a horse, and the horse carries the oath to the sky. An oath broken is a horse lost.",
+      "text": "The faith of the steppe riders, witnessed by old riders called oath-riders.",
+      "modifier": { "army_morale_factor": 0.04, "cavalry_defence_factor": 0.05, "stability_factor": 0.02 },
+      "festivals": [{ "id": "gathering", "name": "The Gathering", "month": "Highsun" }, { "id": "foaling", "name": "The Foaling", "month": "Thaw" }, { "id": "last_ride", "name": "The Last Ride", "month": "Mistfall" }],
+      "holy_sites": ["site_hunhun", "site_konori"]
+    },
+    "pass_vigil": {
+      "id": 5, "icon": "names_wall", "clergy": "Watch-chaplains",
+      "spirit_desc": "The passes are a promise to the dead of the Third Age, and every post is holy. Watch-chaplains keep the roll of the fallen.",
+      "text": "A faith of duty on the passes of the Great Wall range and the marches.",
+      "modifier": { "army_morale_factor": 0.04, "max_dig_in_factor": 0.05, "war_support_factor": 0.03 },
+      "festivals": [{ "id": "accord_day", "name": "The Accord-Day", "month": null }, { "id": "night_watch", "name": "The Night Watch", "month": "Longnight" }, { "id": "reading_of_names", "name": "The Reading of Names", "month": null }],
+      "holy_sites": ["site_kingson", "pass_kingson_gate"]
+    },
+    "isle_tide": {
+      "id": 6, "icon": "tide_chamber", "clergy": "Tide-mothers",
+      "spirit_desc": "The dead go out with the tide and return with it. Each house names its ancestors in the tide-chamber at the flood.",
+      "text": "The ancestor-faith of Aenoro, kept by the tide-mothers.",
+      "modifier": { "navy_org_factor": 0.04, "stability_factor": 0.03 },
+      "festivals": [{ "id": "spring_tide", "name": "The Spring Tide", "month": "Thaw" }, { "id": "boat_burning", "name": "The Boat-Burning", "month": "Emberleaf" }, { "id": "drowned_night", "name": "Drowned Night", "month": null }],
+      "holy_sites": ["site_asgard"]
+    },
+    "old_knots": {
+      "id": 7, "icon": "cord_knot", "clergy": "Cord-mothers",
+      "spirit_desc": "Names are tied into a cord, and the dead are never untied. A stolen name is a cut cord.",
+      "text": "The oldest faith of the Orran folk, kept by cord-mothers.",
+      "modifier": { "stability_factor": 0.04, "resistance_damage_to_garrison": 0.06 },
+      "festivals": [{ "id": "the_tying", "name": "The Tying", "month": "Rainwake" }, { "id": "untying_of_the_year", "name": "The Untying of the Year", "month": "Longnight" }],
+      "holy_sites": ["forest_bloody", "waste_cursed_lands"]
+    },
+    "strait_litany": {
+      "id": 8, "icon": "litany_ship", "clergy": "Litany-singers",
+      "spirit_desc": "A litany is sung at every tide, naming the ships lost that year. The Leren sing to the gods and to the storm that took them.",
+      "text": "The sea-faith of the Narrow Strait, with a litany-singer in each fleet.",
+      "modifier": { "experience_gain_navy_factor": 0.05, "war_support_factor": 0.03, "navy_org_factor": 0.02 },
+      "festivals": [{ "id": "ship_blessing", "name": "The Ship-Blessing", "month": "Thaw" }, { "id": "reading_of_the_lost", "name": "The Reading of the Lost", "month": "Longnight" }],
+      "holy_sites": ["site_sonargur"]
+    },
+    "winter_hearth": {
+      "id": 9, "icon": "clan_fire", "clergy": "Fire-keepers",
+      "spirit_desc": "In the Long Dark each house lets its fire go out and relights it from the clan fire. No family is alone with its cold.",
+      "text": "The ancestor-faith of the cold north, kept by fire-keepers.",
+      "modifier": { "stability_factor": 0.04, "winter_attrition_factor": -0.08, "army_org_factor": 0.02 },
+      "festivals": [{ "id": "relighting", "name": "The Relighting", "month": "Thaw" }, { "id": "frost_moot", "name": "The Frost Moot", "month": null }, { "id": "dead_night", "name": "The Dead Night", "month": null }],
+      "holy_sites": ["site_fandanar"]
+    },
+    "storm_court": {
+      "id": 10, "icon": "storm_tokens", "clergy": "Wind-readers",
+      "spirit_desc": "Storms are the court of the sea. Captains and warlords bargain with the spirits of wind and water.",
+      "text": "A faith of wind-readers and storm-speakers.",
+      "modifier": { "naval_speed_factor": 0.04, "experience_gain_navy_factor": 0.04, "stability_factor": -0.02 },
+      "festivals": [{ "id": "the_calm", "name": "The Calm", "month": "Highsun" }, { "id": "first_gale", "name": "The First Gale", "month": "Fallowing" }],
+      "holy_sites": ["region_windwaith", "site_isengard"]
+    },
+    "clan_stones": {
+      "id": 11, "icon": "standing_stone", "clergy": "Lawspeakers",
+      "spirit_desc": "An oath sworn at a standing stone binds the stone, the swearer and the clan. The Lawspeaker remembers every oath.",
+      "text": "The law-faith of the western hills, spoken by lawspeakers who are judges and priests together.",
+      "modifier": { "stability_factor": 0.03, "opinion_gain_monthly_factor": 0.1, "justify_war_goal_time": 0.05 },
+      "festivals": [{ "id": "ring_moot", "name": "The Ring-Moot", "month": "Highsun" }, { "id": "truce_day", "name": "The Truce-Day", "month": "Thaw" }],
+      "holy_sites": ["pass_grey_ford", "site_gunwaith"]
+    },
+    "river_wardens": {
+      "id": 12, "icon": "river_loaf", "clergy": "Ford-wardens",
+      "spirit_desc": "Each river has a keeper that mistakes the town for a guest. The wardens feed it a loaf at the flood and keep the ford clear.",
+      "text": "A faith of ford-wardens, who are also magistrates.",
+      "modifier": { "production_speed_buildings_factor": 0.04, "dig_in_speed_factor": 0.05 },
+      "festivals": [{ "id": "first_flood", "name": "The First Flood", "month": "Rainwake" }, { "id": "bridge_night", "name": "The Bridge-Night", "month": null }],
+      "holy_sites": ["site_girdon"]
+    },
+    "guild_hall": {
+      "id": 13, "icon": "guild_hall", "clergy": "Guild-chaplains",
+      "spirit_desc": "Each guild honours one god under a craft-aspect and keeps a patron-day and a hall. Contracts are sworn on the guild book.",
+      "text": "A faith of crafts, kept in the great halls of Kradlon and Corogon.",
+      "modifier": { "production_factory_efficiency_gain_factor": 0.05, "trade_opinion_factor": 0.08 },
+      "festivals": [{ "id": "fair_of_contracts", "name": "The Fair of Contracts", "month": "Goldfield" }],
+      "holy_sites": ["site_kradlon"]
+    },
+    "company_banner": {
+      "id": 14, "icon": "banner_soul", "clergy": "Banner-chaplains",
+      "spirit_desc": "A company's banner is its soul, and sworn men pray before it. A fallen banner ends the company.",
+      "text": "The soldiers' faith of Buldor, led by banner-chaplains.",
+      "modifier": { "army_morale_factor": 0.05, "training_time_army_factor": -0.05 },
+      "festivals": [{ "id": "unfurling", "name": "The Unfurling", "month": "Thaw" }, { "id": "last_muster", "name": "The Last Muster", "month": "Mistfall" }],
+      "holy_sites": []
+    },
+    "tide_charts": {
+      "id": 15, "icon": "wayfinder_chart", "clergy": "Master-wayfinders",
+      "spirit_desc": "To chart a reef is a gift to every sailor to come. A chart-house honours its first wayfinder and the reefs that spared him.",
+      "text": "The wayfinders' faith of Maelwen's Isles.",
+      "modifier": { "research_speed_factor": 0.03, "navy_max_range_factor": 0.08 },
+      "festivals": [{ "id": "charting_day", "name": "The Charting Day", "month": "Rainwake" }, { "id": "drowned_names", "name": "The Drowned Names", "month": null }],
+      "holy_sites": ["region_tritons_islands"]
+    },
+    "ransom_tide": {
+      "id": 16, "icon": "ransom_tide", "clergy": "Tide-judges",
+      "spirit_desc": "The tide returns every ship. A captive who is ransomed is under the god of the harbour, and one who is not is under the sea.",
+      "text": "The law-faith of the corsair isles, kept by tide-judges.",
+      "modifier": { "equipment_capture_factor": 0.08, "political_power_gain": 0.03 },
+      "festivals": [{ "id": "ransoming", "name": "The Ransoming", "month": "Emberleaf" }, { "id": "black_flag_night", "name": "Black Flag Night", "month": null }],
+      "holy_sites": []
+    },
+    "well_oath": {
+      "id": 17, "icon": "seven_wells", "clergy": "Well-lords and well-wives",
+      "spirit_desc": "A well is a promise from the earth. Sharing water makes kin, and one who poisons a well is cast from every tribe.",
+      "text": "The desert law-faith of Noris, kept by well-lords and well-wives.",
+      "modifier": { "supply_consumption_factor": -0.04, "opinion_gain_monthly_factor": 0.1, "stability_factor": 0.03 },
+      "festivals": [{ "id": "first_water", "name": "The First Water", "month": "Rainwake" }, { "id": "night_of_stars", "name": "The Night of Stars", "month": "Highsun" }, { "id": "caravan_blessing", "name": "The Caravan Blessing", "month": null }],
+      "holy_sites": ["site_noris"]
+    },
+    "scale_creed": {
+      "id": 18, "icon": "honest_scale", "clergy": "Weighers",
+      "spirit_desc": "An honest weight pleases the gods. A false weight is the worst crime, and every temple keeps its scales.",
+      "text": "The trade-faith of Stabilo, kept by weighers who also judge contracts.",
+      "modifier": { "trade_opinion_factor": 0.12, "stability_factor": 0.03, "production_factory_efficiency_gain_factor": 0.03 },
+      "festivals": [{ "id": "the_weighing", "name": "The Weighing", "month": "Harvest" }, { "id": "opening_of_the_roads", "name": "The Opening of the Roads", "month": "Thaw" }],
+      "holy_sites": ["site_postondoroth"]
+    },
+    "flood_stair": {
+      "id": 19, "icon": "flood_temple", "clergy": "Temple scribes and flood-priests",
+      "spirit_desc": "The river is the oldest god we can see. Tall temples honour the gods above the flood-line, and the river below it.",
+      "text": "The faith of the river kings, who honour the River and their ancestors before the twelve; flood-priests and temple scribes serve it.",
+      "modifier": { "research_speed_factor": 0.03, "monthly_population": 0.04, "stability_factor": 0.02 },
+      "festivals": [{ "id": "the_rising", "name": "The Rising", "month": null }, { "id": "the_falling", "name": "The Falling", "month": null }, { "id": "kings_walk", "name": "The King's Walk", "month": null }],
+      "holy_sites": ["site_alerhia"]
+    },
+    "lake_litany": {
+      "id": 20, "icon": "lake_lantern", "clergy": "Lake-readers",
+      "spirit_desc": "The lakes keep the memory of the caravans. Merchants and fishers pray together at the water.",
+      "text": "The lake-shrine faith of the Lake Road cities, read by lake-readers.",
+      "modifier": { "trade_opinion_factor": 0.08, "stability_factor": 0.03 },
+      "festivals": [{ "id": "fish_fair", "name": "The Fish-Fair", "month": "Goldfield" }, { "id": "lantern_float", "name": "The Lantern Float", "month": "Longnight" }],
+      "holy_sites": ["site_mora", "site_ostoroth"]
+    },
+    "red_hearth": {
+      "id": 21, "icon": "clay_mother", "clergy": "Kiln-mothers",
+      "spirit_desc": "The red clay is the bone of the first mothers. Each house re-fires its clay mother every spring.",
+      "text": "The clay-faith of the Red Lands, kept by kiln-mothers.",
+      "modifier": { "production_speed_buildings_factor": 0.05, "stability_factor": 0.03 },
+      "festivals": [{ "id": "refiring", "name": "The Refiring", "month": "Thaw" }, { "id": "clay_night", "name": "The Clay Night", "month": null }],
+      "holy_sites": ["site_avalon"]
+    },
+    "wave_tally": {
+      "id": 22, "icon": "reef_tally", "clergy": "Tally-keepers",
+      "spirit_desc": "Each island counts its dead as waves on the reef. A shrine repeats a name long forgotten, and the islanders say the name is needed.",
+      "text": "The ancestor-faith of the southern reefs, kept by tally-keepers.",
+      "modifier": { "stability_factor": 0.03, "naval_speed_factor": 0.03 },
+      "festivals": [{ "id": "reef_opening", "name": "The Reef-Opening", "month": "Rainwake" }, { "id": "calling_of_names", "name": "The Calling of Names", "month": null }],
+      "holy_sites": ["region_islands_south"]
+    },
+    "noon_pilgrimage": {
+      "id": 23, "icon": "noon_sun", "clergy": "Keepers of the Noon",
+      "spirit_desc": "The Lands of the Sun are the nearest place to the divine realm that mortals call Lao. The sanctuaries give rest to every pilgrim.",
+      "text": "The faith of the Sunhot sanctuaries, kept by sanctuary-wardens and Keepers of the Noon.",
+      "modifier": { "stability_factor": 0.04, "opinion_gain_monthly_factor": 0.12, "war_support_factor": -0.03 },
+      "festivals": [{ "id": "noon_day", "name": "Noon-Day", "month": "Highsun" }, { "id": "gathering_at_the_sea", "name": "The Gathering at the Sea", "month": null }, { "id": "dreaming_night", "name": "The Dreaming Night", "month": null }],
+      "holy_sites": ["site_godland", "site_heaven", "site_flame", "lake_sun"]
+    },
+    "kindred_song": {
+      "id": 24, "icon": "world_song", "clergy": "Loremasters and song-wardens",
+      "spirit_desc": "The elves hold that the world was sung and that to listen well is a duty. No elf claims to know the one true telling.",
+      "text": "The reverence of the elves, kept by loremasters and song-wardens.",
+      "modifier": { "research_speed_factor": 0.05, "army_org_factor": 0.03, "special_project_speed_factor": 0.05 },
+      "festivals": [{ "id": "first_leaf", "name": "The First Leaf", "month": "Thaw" }, { "id": "long_listening", "name": "The Long Listening", "month": "Longnight" }, { "id": "dragon_watch", "name": "The Dragon-Watch", "month": null }],
+      "holy_sites": ["site_magical_forest", "forest_living"]
+    },
+    "rain_mirror": {
+      "id": 25, "icon": "first_rain_mirror", "clergy": "Keepers of the Mirror",
+      "spirit_desc": "The Gala keep a spring where the past and the possible may be glimpsed. They do not trust a vision shown too plainly.",
+      "text": "The vigil of Gala, kept by the keepers of the Mirror.",
+      "modifier": { "stability_factor": 0.03, "special_project_speed_factor": 0.06, "war_support_factor": -0.03 },
+      "festivals": [{ "id": "first_rain", "name": "The First Rain", "month": "Rainwake" }, { "id": "reading_of_dardan", "name": "The Reading of the Dead of Dardan", "month": "Mistfall" }],
+      "holy_sites": ["site_mirror_first_rain", "site_gala"]
+    },
+    "skull_fire": {
+      "id": 26, "icon": "skull_flame", "clergy": "Fire-Speakers",
+      "spirit_desc": "The clan honours its dead on a cairn of skulls and its mountain with a fire that never goes out. Orcs do not say what lives in the mountain.",
+      "text": "The ancestor-faith of the orc clans, led by Fire-Speakers.",
+      "modifier": { "army_attack_factor": 0.03, "army_morale_factor": 0.04, "conscription_factor": 0.03 },
+      "festivals": [{ "id": "ember_night", "name": "The Ember-Night", "month": null }, { "id": "tithe_of_iron", "name": "The Tithe of Iron", "month": null }],
+      "holy_sites": ["site_cocanoor", "volcano_goldoroth"]
+    },
+    "hold_luck": {
+      "id": 27, "icon": "lucky_stone", "clergy": "Charm-wives",
+      "spirit_desc": "The holds trust charms, bones and lucky stones, and honour the spirit of whatever place they live in. Every priest is suspect.",
+      "text": "The luck-faith of the wild holds, kept by charm-wives.",
+      "modifier": { "army_speed_factor": 0.03, "trade_opinion_factor": -0.1, "stability_factor": -0.02 },
+      "festivals": [{ "id": "the_thawing", "name": "The Thawing", "month": "Thaw" }, { "id": "bone_casting", "name": "The Bone-Casting", "month": null }],
+      "holy_sites": []
+    },
+    "tide_skull": {
+      "id": 28, "icon": "salt_skull", "clergy": "Salt-priests",
+      "spirit_desc": "Sea orcs sink a skull in the first catch of each season and pay the sea a tithe of salt.",
+      "text": "The sea-faith of the orc skerries, kept by salt-priests.",
+      "modifier": { "navy_org_factor": 0.03, "equipment_capture_factor": 0.05 },
+      "festivals": [{ "id": "first_catch", "name": "The First Catch", "month": null }, { "id": "black_tide", "name": "The Black Tide", "month": null }],
+      "holy_sites": []
+    },
+    "warren_luck": {
+      "id": 29, "icon": "warren_lamp", "clergy": null,
+      "spirit_desc": "A warren trusts the luck of its lamp. A lamp gone out is a warren doomed.",
+      "text": "The lamp-faith of the goblin warrens. The loudest goblin keeps the lamp.",
+      "modifier": { "conscription_factor": 0.04, "enemy_attrition": 0.05 },
+      "festivals": [{ "id": "lamp_night", "name": "Lamp-Night", "month": null }],
+      "holy_sites": []
+    },
+    "stone_hunger": {
+      "id": 30, "icon": "stone_hunger", "clergy": null,
+      "spirit_desc": "The trolls honour the stone that feeds them and the hunger that drives them. Their dead are laid in bogs.",
+      "text": "The faith of the troll tribes. It has no priests.",
+      "modifier": { "supply_consumption_factor": -0.05, "army_morale_factor": 0.03 },
+      "festivals": [{ "id": "eldests_rest", "name": "The Eldest's Rest", "month": null }],
+      "holy_sites": ["forest_troll"]
+    },
+    "giant_cairn": {
+      "id": 31, "icon": "cairn_stones", "clergy": "Stone-keepers",
+      "spirit_desc": "A giant leaves one stone for each year of life. The great cairns are the giants' memory.",
+      "text": "The cairn-faith of the giants of Hirolon, Nivaros and the Giant Forest, kept by stone-keepers.",
+      "modifier": { "stability_factor": 0.04, "production_speed_buildings_factor": 0.03 },
+      "festivals": [{ "id": "stone_laying", "name": "The Stone-Laying", "month": "Thaw" }, { "id": "frost_hour", "name": "The Frost-Hour", "month": null }],
+      "holy_sites": ["site_hiloron"]
+    },
+    "yeti_hum": {
+      "id": 32, "icon": "hum_cave", "clergy": "Hum-keepers",
+      "spirit_desc": "The mountain hums, and the hum must be answered at dusk. A clan with no hum is lost.",
+      "text": "The faith of the yeti, kept by hum-keepers in the caves.",
+      "modifier": { "army_org_factor": 0.03, "winter_attrition_factor": -0.08 },
+      "festivals": [{ "id": "winter_hum", "name": "The Winter Hum", "month": "Longnight" }],
+      "holy_sites": ["hills_yeti_lands"]
+    },
+    "ent_slow": {
+      "id": 33, "icon": "moot_grove", "clergy": null,
+      "spirit_desc": "The ents answer to the grove and the grove to the season. Men see no rite, and a moot may take three years to say one sentence.",
+      "text": "The faith of Kilinti, which has no priests. The Eldest speaks last.",
+      "modifier": { "stability_factor": 0.04, "justify_war_goal_time": 0.1, "army_core_defence_factor": 0.03 },
+      "festivals": [{ "id": "ent_moot", "name": "The Ent-Moot", "month": "Thaw", "days": 14 }],
+      "holy_sites": ["site_kilinti"]
+    },
+    "grave_cult": {
+      "id": 34, "icon": "names_gate", "clergy": "Necromantic orders",
+      "spirit_desc": "The hosts keep a rite of Names and Gates, and many worship Volgan as a god.",
+      "text": "The dark rite of the Dominion, kept by necromantic orders and the wardens of the Gates.",
+      "modifier": { "war_support_factor": 0.04, "army_morale_factor": 0.04, "army_org_factor": 0.02 },
+      "festivals": [{ "id": "muster_of_names", "name": "The Muster of Names", "month": null }, { "id": "opening_of_the_gates", "name": "The Opening of the Gates", "month": null }],
+      "holy_sites": ["site_nafeher"]
+    },
+    "pact_rite": {
+      "id": 35, "icon": "pact_ash", "clergy": "Pact-heralds",
+      "spirit_desc": "Every lord keeps a pact and a pact-name known only to the pact. Oaths are sealed in blood and ash.",
+      "text": "The dark rite of the Nether, kept by pact-heralds.",
+      "modifier": { "army_morale_factor": 0.04, "army_attack_factor": 0.02, "opinion_gain_monthly_factor": -0.1 },
+      "festivals": [{ "id": "ash_night", "name": "The Ash Night", "month": null }],
+      "holy_sites": ["site_nether", "site_demon_dolon", "site_nezer"]
+    },
+    "mourning_dust": {
+      "id": 36, "icon": "salt_grave", "clergy": "Grave-wives",
+      "spirit_desc": "The dead are buried quickly and deep, with salt, and nothing is said of Zol or Volgan at the grave. Their gods are the gods of safe harbours.",
+      "text": "The mourning customs of the Ember Lands coast, kept by grave-wives.",
+      "modifier": { "stability_factor": 0.04, "war_support_factor": -0.03 },
+      "festivals": [{ "id": "salt_day", "name": "The Salt Day", "month": null }],
+      "holy_sites": []
+    },
+    "warden_vigil": {
+      "id": 37, "icon": "vigil_lamp", "clergy": "Vigil-captains",
+      "spirit_desc": "Mirolon honours the gods as watchers. Every warden keeps a night vigil each month, and every tower keeps its lamp toward the south.",
+      "text": "The watch-faith of Mirolon, led by vigil-captains.",
+      "modifier": { "recon_factor": 0.06, "army_morale_factor": 0.03, "planning_speed": 0.05 },
+      "festivals": [{ "id": "long_watch", "name": "The Long Watch", "month": null }, { "id": "beacon_night", "name": "The Beacon-Night", "month": null }],
+      "holy_sites": ["site_mirolon", "lake_mirolon"]
+    },
+    "hearth_iron": {
+      "id": 38, "icon": "iron_bar", "clergy": "Iron-keepers",
+      "spirit_desc": "A bar of iron is kept at every hearth and passed to the eldest son. Old feuds are settled over the bar.",
+      "text": "The iron-faith of Dondor, kept by smiths called iron-keepers.",
+      "modifier": { "stability_factor": 0.03, "army_defence_factor": 0.03, "production_factory_efficiency_gain_factor": 0.03 },
+      "festivals": [{ "id": "the_forging", "name": "The Forging", "month": "Thaw" }, { "id": "iron_night", "name": "The Iron Night", "month": null }],
+      "holy_sites": ["site_notbuton"]
+    },
+    "none": {
+      "id": 39, "name": "No Faith Recorded", "icon": null, "clergy": null,
+      "spirit_desc": null,
+      "text": "No faith is recorded.",
+      "modifier": {},
+      "festivals": [],
+      "holy_sites": []
+    },
+    "deep_reckoning": {
+      "id": 40, "icon": "founders_wall", "clergy": "Masters of the Forge",
+      "spirit_desc": "Every hold keeps the reckoning of its founders cut in stone, and a broken contract is a sin against both Irumas of the forge and Ailtal of the oath.",
+      "text": "The faith of the dwarves, who honour two of the twelve above the others and read their reckonings in stone.",
+      "modifier": { "production_factory_efficiency_gain_factor": 0.04, "stability_factor": 0.03, "justify_war_goal_time": 0.1 },
+      "festivals": [{ "id": "first_strike", "name": "The First Strike", "month": null }, { "id": "settling_of_accounts", "name": "The Settling of Accounts", "month": "Longnight" }],
+      "holy_sites": []
+    },
+    "hearth_table": {
+      "id": 41, "icon": "set_table", "clergy": null,
+      "spirit_desc": "A place is laid at every table for Lumae of the hearth, Aurlan of the harvest and Vaelei of births, and no other god is asked into the house.",
+      "text": "The household faith of the small folk; the eldest of the house lays the gods' place.",
+      "modifier": { "monthly_population": 0.04, "stability_factor": 0.03 },
+      "festivals": [{ "id": "first_furrow", "name": "The First Furrow", "month": "Thaw" }, { "id": "long_table", "name": "The Long Table", "month": "Harvest" }],
+      "holy_sites": []
+    },
+    "full_pot": {
+      "id": 42, "icon": "tally_rim", "clergy": "The village kings",
+      "spirit_desc": "Gold freely given returns as good fortune, and gold taken returns as ill. Naisa of fortune keeps the account, and the village kings keep the tally.",
+      "text": "The faith of the gnomes of Olodor, for whom luck is a debt.",
+      "modifier": { "trade_opinion_factor": 0.06, "political_power_gain": 0.03 },
+      "festivals": [{ "id": "crowning", "name": "A Crowning", "month": null }],
+      "holy_sites": []
+    },
+    "road_due": {
+      "id": 43, "icon": "salt_pinch", "clergy": null,
+      "spirit_desc": "The road gives and the boss takes: what a traveller brings home is owed to the cave, and the spirits of the road are thanked with a pinch of salt.",
+      "text": "The custom of the dwarf goblins' road-bands, to whom the twelve are the gods of townsfolk.",
+      "modifier": { "supply_consumption_factor": -0.04, "army_speed_factor": 0.02 },
+      "festivals": [{ "id": "homecoming", "name": "The Homecoming", "month": "Mistfall" }],
+      "holy_sites": []
+    },
+    "standing_silence": {
+      "id": 44, "icon": "silent_stand", "clergy": null,
+      "text": "The Baelim keep silence for the felled and the burned; what they listen for under the roots, nobody knows.",
+      "modifier": {},
+      "festivals": [],
+      "holy_sites": []
+    },
+    "pass_fires": {
+      "id": 45, "icon": "fire_tower", "clergy": "Fire-keepers of the passes",
+      "spirit_desc": "Fires burn on the passes for the spirits of the high road, who lead the caravans through the sand-storms. The gods of strangers are respected and not asked.",
+      "text": "The faith of the pass-lords of Miaed.",
+      "modifier": { "heat_attrition_factor": -0.06, "supply_consumption_factor": -0.03 },
+      "festivals": [{ "id": "rekindling", "name": "The Rekindling", "month": "Fallowing" }],
+      "holy_sites": []
+    },
+    "water_share": {
+      "id": 46, "icon": "shared_well", "clergy": "The well-keepers",
+      "spirit_desc": "Water shared makes kin and water refused makes enemies. The oasis-folk honour the wells and the dead who dug them, and pray to no god of the coast.",
+      "text": "The faith of the oasis-folk of Wahatud.",
+      "modifier": { "opinion_gain_monthly_factor": 0.08, "stability_factor": 0.03 },
+      "festivals": [{ "id": "sharing", "name": "The Sharing", "month": "Rainwake" }],
+      "holy_sites": []
+    },
+    "barrow_oath": {
+      "id": 47, "icon": "mound_oath", "clergy": "Mound-wardens",
+      "spirit_desc": "The dead kings keep the oaths they swore alive, and the mound holds them while the oath holds. An oath-breaker is buried outside the barrow-field.",
+      "text": "The oath of the barrow-kings and their hosts, kept by the mound-wardens.",
+      "modifier": { "stability_factor": 0.04, "army_core_defence_factor": 0.03 },
+      "festivals": [{ "id": "open_door", "name": "The Night of the Open Door", "month": null }],
+      "holy_sites": []
+    },
+    "held_breath": {
+      "id": 48, "icon": "held_breath", "clergy": null,
+      "spirit_desc": "The ghosts of the shore keep the stillness, and the stillness keeps them. Why it holds them, they do not say.",
+      "text": "The stillness of the Lost Lands, kept by the souls it holds.",
+      "modifier": { "army_defence_factor": 0.03, "enemy_attrition": 0.04 },
+      "festivals": [],
+      "holy_sites": []
+    },
+    "quiet_office": {
+      "id": 49, "icon": "quiet_office", "clergy": "Readers",
+      "spirit_desc": "The dead are owed order: a name read, a grave kept, a book closed. The readers keep the old offices in silence.",
+      "text": "The offices of the Quiet School, kept by its readers.",
+      "modifier": { "research_speed_factor": 0.03, "stability_factor": 0.03 },
+      "festivals": [{ "id": "reading_of_names", "name": "The Reading of Names", "month": "Longnight" }],
+      "holy_sites": []
+    },
+    "spring_keeping": {
+      "id": 50, "icon": "spring_cup", "clergy": "Spring-keepers",
+      "spirit_desc": "Every spring has a spirit and every grove a spring. The keepers give the spring water, silence and a share of each harvest.",
+      "text": "The faith of the grove-keepers, kept at the springs.",
+      "modifier": { "stability_factor": 0.03, "land_reinforce_rate": 0.04 },
+      "festivals": [{ "id": "first_water", "name": "The First Water", "month": "Thaw" }],
+      "holy_sites": []
+    },
+    "shed_skin": {
+      "id": 51, "icon": "shed_skin", "clergy": "Skin-keepers",
+      "spirit_desc": "The old coils lie under the fens, and every shed skin returns to them. A skin kept is a debt kept.",
+      "text": "The faith of the reed-serpent folk.",
+      "modifier": { "land_reinforce_rate": 0.05, "monthly_population": 0.03 },
+      "festivals": [{ "id": "the_moult", "name": "The Moult", "month": "Rainwake" }],
+      "holy_sites": []
+    },
+    "deep_kinship": {
+      "id": 52, "icon": "deep_kin", "clergy": "Tide-singers",
+      "spirit_desc": "Below the tide halls live the deep kin, whom no tide-dweller has seen and every tide-dweller feeds. A drowning is a gift to them.",
+      "text": "The faith of the tide-dwellers, sung by the tide-singers.",
+      "modifier": { "navy_max_range_factor": 0.1, "stability_factor": 0.03 },
+      "festivals": [{ "id": "low_water", "name": "The Low Water", "month": "Fallowing" }],
+      "holy_sites": []
+    },
+    "bog_due": {
+      "id": 53, "icon": "bog_due", "clergy": "Coven-mothers",
+      "spirit_desc": "The bog gives peat, reeds and cures, and takes its due: a gift each season, sometimes a life. The covens decide what the due is.",
+      "text": "The faith of the bog covens.",
+      "modifier": { "special_project_speed_factor": 0.04, "stability_factor": 0.03 },
+      "festivals": [{ "id": "the_sinking", "name": "The Sinking", "month": "Mistfall" }],
+      "holy_sites": []
+    },
+    "empty_shell": {
+      "id": 54, "icon": "empty_shell", "clergy": "Shell-wardens",
+      "spirit_desc": "An empty shell is a house waiting for its next owner, and the shell-folk honour their dead by living in them. To break a shell is to murder twice.",
+      "text": "The faith of the shell-folk.",
+      "modifier": { "monthly_population": 0.04, "army_morale_factor": 0.03 },
+      "festivals": [{ "id": "great_moult", "name": "The Great Moult", "month": "Highsun" }],
+      "holy_sites": []
+    },
+    "storm_wing": {
+      "id": 55, "icon": "storm_wing", "clergy": "Wind-mothers",
+      "spirit_desc": "The harpies ride the storms and owe them: every roost throws one egg to the wind each spring. A harpy who dies in a storm is carried, not lost.",
+      "text": "The faith of the cliff harpies.",
+      "modifier": { "army_morale_factor": 0.04, "war_support_factor": 0.04 },
+      "festivals": [{ "id": "egg_to_the_wind", "name": "The Egg to the Wind", "month": "Thaw" }],
+      "holy_sites": []
+    },
+    "kept_silence": {
+      "id": 56, "icon": "kept_silence", "clergy": "Silent readers",
+      "spirit_desc": "What is known need not be said. The Unlit keep the readings of the stars in silence and speak only to the one who asks the right question.",
+      "text": "The faith of the Orveil.",
+      "modifier": { "research_speed_factor": 0.03, "political_power_gain": 0.04 },
+      "festivals": [{ "id": "night_of_stars", "name": "The Long Night of Stars", "month": "Longnight" }],
+      "holy_sites": []
+    },
+    "flame_dance": {
+      "id": 57, "icon": "flame_dance", "clergy": "Dance-leaders",
+      "spirit_desc": "The moth-folk dance around fire to prove they are its masters and not its moths. A dancer who burns was not one of them.",
+      "text": "The faith of the moth-folk.",
+      "modifier": { "war_support_factor": 0.04, "army_morale_factor": 0.03 },
+      "festivals": [{ "id": "night_of_lamps", "name": "The Night of Lamps", "month": "Emberleaf" }],
+      "holy_sites": []
+    },
+    "egg_oath": {
+      "id": 58, "icon": "egg_oath", "clergy": "Eyrie-keepers",
+      "spirit_desc": "A rider swears on the egg before it hatches and keeps the oath for the bird's whole life. Stealing an egg is the one crime the eyries never forgive.",
+      "text": "The oath of the roc riders.",
+      "modifier": { "army_morale_factor": 0.04, "army_org_factor": 0.03 },
+      "festivals": [{ "id": "the_hatching", "name": "The Hatching", "month": "Rainwake" }],
+      "holy_sites": []
+    },
+    "kindling": {
+      "id": 59, "icon": "kindling", "clergy": "Ember-bearers",
+      "spirit_desc": "Every salamander carries an ember from the vent it hatched in. When the ember goes out the line ends, and when it is given away the fire spreads.",
+      "text": "The faith of the salamander folk.",
+      "modifier": { "war_support_factor": 0.03, "monthly_population": 0.03 },
+      "festivals": [{ "id": "kindling_night", "name": "The Kindling Night", "month": "Emberleaf" }],
+      "holy_sites": []
+    },
+    "cold_moon": {
+      "id": 60, "icon": "cold_moon", "clergy": "Moon-watchers",
+      "spirit_desc": "The sun burns and the moon keeps. The scorpion folk pray to nothing by day and to the moon by night, and never kill under a full moon.",
+      "text": "The faith of the scorpion nomads.",
+      "modifier": { "army_morale_factor": 0.03, "supply_consumption_factor": -0.04 },
+      "festivals": [{ "id": "full_moon_truce", "name": "The Full Moon Truce", "month": null }],
+      "holy_sites": []
+    },
+    "binding_fire": {
+      "id": 61, "icon": "binding_fire", "clergy": null,
+      "spirit_desc": "The fire that made a wraith holds it. While it burns the wraith remains, and when it goes out the wraith goes with it.",
+      "text": "The binding of the ash wraiths to their fires.",
+      "modifier": { "army_defence_factor": 0.03, "stability_factor": 0.03 },
+      "festivals": [],
+      "holy_sites": []
+    },
+    "mirror_ward": {
+      "id": 62, "icon": "mirror_ward", "clergy": null,
+      "spirit_desc": "A glass-born sees itself in every other and will not strike its own reflection. What is not reflected is not kin.",
+      "text": "The law of the glass-born.",
+      "modifier": { "army_defence_factor": 0.03, "stability_factor": 0.04 },
+      "festivals": [{ "id": "storm_season", "name": "The Storm Season", "month": "Highsun" }],
+      "holy_sites": []
+    },
+    "the_shedding": {
+      "id": 63, "icon": "shedding", "clergy": "Grove-elders",
+      "spirit_desc": "Every crown is shed. The Ossaruun hang their shed crowns of bone in their holy groves, and the oldest groves are white with bone.",
+      "text": "The faith of the Ossaruun.",
+      "modifier": { "stability_factor": 0.04, "army_org_factor": 0.03 },
+      "festivals": [{ "id": "the_shedding", "name": "The Shedding", "month": "Fallowing" }],
+      "holy_sites": []
+    },
+    "brood_due": {
+      "id": 64, "icon": "brood_due", "clergy": null,
+      "spirit_desc": "The Brood-Mother is fed first. Every hunter brings her a share, and the brood holds that a Mother who starves will eat the brood.",
+      "text": "The faith of the Kaathrel brood.",
+      "modifier": { "monthly_population": 0.04, "army_org_factor": 0.03 },
+      "festivals": [{ "id": "brood_hatching", "name": "The Hatching of the Brood", "month": "Rainwake" }],
+      "holy_sites": []
+    },
+    "kind_dark": {
+      "id": 65, "icon": "kind_dark", "clergy": "Tunnel-wardens",
+      "spirit_desc": "Light burns and the dark keeps. The deep-moles honour the dark that hides them and close every tunnel that lets in the sun.",
+      "text": "The faith of the deep-moles.",
+      "modifier": { "production_factory_efficiency_gain_factor": 0.03, "stability_factor": 0.03 },
+      "festivals": [{ "id": "the_closing", "name": "The Closing", "month": "Longnight" }],
+      "holy_sites": []
+    },
+    "spore_bond": {
+      "id": 66, "icon": "spore_bond", "clergy": null,
+      "spirit_desc": "The hive is one because the spores make it one. A Lumwen cut from the bond goes dark, and the hive mourns it as dead.",
+      "text": "The bond of the lantern hive.",
+      "modifier": { "stability_factor": 0.04, "monthly_population": 0.03 },
+      "festivals": [{ "id": "swarm_night", "name": "Swarm-Night", "month": "Highsun" }],
+      "holy_sites": []
+    },
+    "the_centre": {
+      "id": 67, "icon": "maze_centre", "clergy": "Centre-keepers",
+      "spirit_desc": "Every maze has a centre and every centre a keeper. The first maze was built to keep something in, and its builders forgot what.",
+      "text": "The faith of the maze-folk.",
+      "modifier": { "army_org_factor": 0.03, "army_defence_factor": 0.03 },
+      "festivals": [{ "id": "opening_of_gates", "name": "The Opening of the Gates", "month": null }],
+      "holy_sites": []
+    },
+    "open_grass": {
+      "id": 68, "icon": "open_grass", "clergy": "Herd-singers",
+      "spirit_desc": "No fence holds a herd, and no herd fences the grass. The horse-folk pray at the horizon and bury their dead standing, facing the next pasture.",
+      "text": "The faith of the horse-folk.",
+      "modifier": { "army_morale_factor": 0.03, "supply_consumption_factor": -0.04 },
+      "festivals": [{ "id": "spring_grazing", "name": "The Spring Grazing", "month": "Rainwake" }],
+      "holy_sites": []
+    },
+    "eye_fire": {
+      "id": 69, "icon": "eye_fire", "clergy": "Forge-elders",
+      "spirit_desc": "The forge's fire and the giant's eye are one fire. The forge giants swear by it and judge every metal in its light.",
+      "text": "The faith of the forge giants.",
+      "modifier": { "production_factory_efficiency_gain_factor": 0.03, "army_morale_factor": 0.03 },
+      "festivals": [{ "id": "the_quenching", "name": "The Quenching", "month": "Goldfield" }],
+      "holy_sites": []
+    },
+    "wild_sanctuary": {
+      "id": 70, "icon": "wild_sanctuary", "clergy": "Revel-masters",
+      "spirit_desc": "Whatever flees into the wild woods is the woods' guest, and the revellers guard their guests against kings. The revel is a prayer that the woods stay wild.",
+      "text": "The faith of the wild revellers.",
+      "modifier": { "war_support_factor": 0.04, "opinion_gain_monthly_factor": 0.06 },
+      "festivals": [{ "id": "wine_night", "name": "The Wine Night", "month": "Harvest" }],
+      "holy_sites": []
+    },
+    "moon_claim": {
+      "id": 71, "icon": "moon_claim", "clergy": "Moon-callers",
+      "spirit_desc": "The moon claims the bitten, and the clan keeps what the moon claims. The clans fear silver and will not name it.",
+      "text": "The faith of the moon-cursed clans.",
+      "modifier": { "army_morale_factor": 0.04, "war_support_factor": 0.03 },
+      "festivals": [{ "id": "running_moon", "name": "The Running Moon", "month": null }],
+      "holy_sites": []
+    },
+    "night_court": {
+      "id": 72, "icon": "night_court", "clergy": "Court-heralds",
+      "spirit_desc": "The houses answer to the Night Court and to no crown. Its law is short: feed only on the debtor, never be seen to feed, never hunt another house's guests.",
+      "text": "The law of the blood houses.",
+      "modifier": { "political_power_gain": 0.03, "stability_factor": 0.03 },
+      "festivals": [{ "id": "masked_night", "name": "The Masked Night", "month": "Mistfall" }],
+      "holy_sites": []
+    },
+    "mothers_memory": {
+      "id": 73, "icon": "mothers_memory", "clergy": "The Eldest Mother",
+      "spirit_desc": "What the mothers decided stands, as it did in the Low Country, and whatever stood against them stands in their gardens, in stone.",
+      "text": "The memory of the stone-gaze mothers.",
+      "modifier": { "stability_factor": 0.04, "army_core_defence_factor": 0.03 },
+      "festivals": [{ "id": "the_veiling", "name": "The Veiling", "month": "Mistfall" }],
+      "holy_sites": []
+    },
+    "sealed_word": {
+      "id": 74, "icon": "sealed_word", "clergy": null,
+      "spirit_desc": "What was sealed was sealed by a word, and only the word unseals it. The lion-guardians keep the riddle and forget the answer.",
+      "text": "The oath of the lion-guardians.",
+      "modifier": { "army_morale_factor": 0.03, "stability_factor": 0.04 },
+      "festivals": [{ "id": "riddle_night", "name": "The Riddle Night", "month": null }],
+      "holy_sites": []
+    },
+    "night_weir": {
+      "id": 75, "icon": "night_weir", "clergy": "Weir-keepers",
+      "spirit_desc": "No soul of the Nuril goes to Lao. Their dead are laid in the weir-houses and named at every council, and the living fight knowing that death sends them nowhere.",
+      "text": "The pact-faith of the dark elves, who hold their souls back from Lao behind the Night Weir.",
+      "modifier": { "stability_factor": 0.05, "war_support_factor": 0.05 },
+      "festivals": [{ "id": "naming_of_the_held", "name": "The Naming of the Held", "month": "Longnight" }],
+      "holy_sites": []
+    }
+  }
+}

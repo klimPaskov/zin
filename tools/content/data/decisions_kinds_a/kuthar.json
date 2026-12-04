@@ -1,0 +1,260 @@
+{
+  "tree": "shared_kuthar",
+  "category": {
+    "id": "zin_kind_kuthar_the_barrow_court",
+    "icon": "GFX_idea_zin_grave_field",
+    "priority": 5,
+    "name": "The Barrow-Court",
+    "desc": "The Hold of the mound stands at [?zin_kuthar_hold|0] of a hundred, with [?zin_kuthar_oaths|0] oaths kept and [?zin_kuthar_kings_woken|0] of the three kings woken. The lamps burn thin below 25 and full from 60, and the dead are strong exactly as long as the Hold is.",
+    "visible": [
+      "has_country_flag = zin_shared_kuthar_started"
+    ]
+  },
+  "loc": {
+    "zin_kind_kuthar_tip_hold_steady": "The mound is not wearing thin: the Hold stands at 25 or more.",
+    "zin_kind_kuthar_tip_hold_full": "Every lamp is lit: the Hold stands at 60 or more.",
+    "zin_kind_kuthar_tip_hold_over_forty": "The Hold stands above 40.",
+    "zin_kind_kuthar_tip_hold_under_sixty": "The Hold stands below 60 and has room to rise.",
+    "zin_kind_kuthar_tip_neighbour": "A living court still keeps the lands beside the barrow-field.",
+    "zin_kind_kuthar_tip_neighbour_peace": "A living court keeps the lands beside the barrow-field, and the barrow-court is not yet at war with it.",
+    "zin_kind_kuthar_tip_cross_once": "The barrow-court has not crossed the kerb against this neighbour in the last year.",
+    "zin_kind_kuthar_tip_host_risen": "The host has risen and is still in the field.",
+    "zin_kind_kuthar_tip_kings_left": "Fewer than three kings have been woken.",
+    "zin_kind_kuthar_tip_tithe": "The living neighbour pays up the kerb-road and thinks the better of the barrow-court for paying on the day.",
+    "zin_kind_kuthar_tip_tithe_iron": "The tithe comes in iron as well: 100 grave arms, and the Hold falls by 5.",
+    "zin_kind_kuthar_tip_judgement": "The Hold rises by 5. It rises by 5 more once the court is whole and by 5 more under Kerb Law.",
+    "zin_kind_kuthar_tip_judgement_fee": "The Second Seat takes a fee from the living cases it hears, and the price of the sitting comes back.",
+    "zin_kind_kuthar_tip_goods": "The Hold falls by 5 for every good that leaves the mound.",
+    "zin_kind_kuthar_tip_goods_deep": "The goldsmiths strike 100 grave arms from the old gold, and the Hold falls by 5 more.",
+    "zin_kind_kuthar_tip_herald": "A herald is abroad for 180 days and brings an answer home. The Hold falls by 10, unless the crown is set on its kerb. The Hold's spirit stands aside until he is home.",
+    "zin_kind_kuthar_tip_ferry": "The ferry-penny brings in 50 authority.",
+    "zin_kind_kuthar_tip_wake": "A king is woken for 180 days and one more of the three is spent. The Hold falls by 20, or by 10 once the king has been named. The Hold's spirit stands aside while he sits at the head of the host.",
+    "zin_kind_kuthar_tip_vigil": "The Hold rises by 10, or by 15 once the kings sleep well.",
+    "zin_kind_kuthar_tip_cross": "War is declared on the neighbour for the claimed states, and the Hold falls by 5.",
+    "zin_kind_kuthar_tip_recall": "The host rides a second time for 180 days and the Hold falls by 25. The living neighbour will not forget it for three years. The Hold's spirit stands aside until the host is home.",
+    "zin_kind_kuthar_tip_nothing_carried": "Nothing is carried out of the mound: no herald is abroad, no king is woken and the host is at home."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_kuthar_take_the_barrow_tithe",
+      "icon": "GFX_idea_zin_tribute_chest",
+      "name": "Take the Barrow-Tithe",
+      "cost": 40,
+      "desc": "The carts of the living neighbour come up to the kerb with the tithe, and the wardens count the sacks twice, once for the king and once for the carter, who would like it known that he lost none on the way.",
+      "visible": [
+        "has_country_flag = zin_shared_kuthar_tribute_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kuthar_tip_neighbour\n\tOR = {\n\t\tAND = {\n\t\t\toriginal_tag = RHV\n\t\t\tcountry_exists = HER\n\t\t}\n\t\tAND = {\n\t\t\toriginal_tag = KNO\n\t\t\tcountry_exists = REN\n\t\t}\n\t\tAND = {\n\t\t\toriginal_tag = VRH\n\t\t\tcountry_exists = KVI\n\t\t}\n\t\tAND = {\n\t\t\toriginal_tag = NGH\n\t\t\tcountry_exists = BLK\n\t\t}\n\t\tAND = {\n\t\t\toriginal_tag = STO\n\t\t\tcountry_exists = PLL\n\t\t}\n\t}\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kuthar_tip_hold_steady\n\tNOT = { zin_shared_kuthar_hold_thin = yes }\n}"
+      ],
+      "complete_effect": [
+        "add_political_power = 50",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_kuthar_tithe_paid }\n\tadd_political_power = 25\n}",
+        "set_temp_variable = { zin_arg_which = 1 }\nzin_shared_kuthar_neighbour_opinion = yes",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_kuthar_tithe_dear }\n\tset_temp_variable = { zin_kd_amount = constant:zin_kind_equipment.kuthar_tithe_arms }\n\tadd_equipment_to_stockpile = {\n\t\ttype = zin_grave_arms_equipment\n\t\tamount = zin_kd_amount\n\t}\n\tset_temp_variable = { zin_arg_value = -5 }\n\tzin_shared_kuthar_hold_add = yes\n\tcustom_effect_tooltip = zin_kind_kuthar_tip_tithe_iron\n}",
+        "custom_effect_tooltip = zin_kind_kuthar_tip_tithe"
+      ],
+      "days_remove": 120,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tNOT = { zin_shared_kuthar_hold_thin = yes }\n}",
+        "modifier = {\n\tadd = 15\n\tzin_shared_kuthar_hold_full = yes\n}",
+        "modifier = {\n\tfactor = 0.2\n\thas_war = yes\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_kuthar_hold_thin = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_kuthar_sit_in_judgement",
+      "icon": "GFX_idea_zin_council_table",
+      "name": "Sit in Judgement",
+      "cost": 25,
+      "desc": "The king hears the quarrels of the field from the bench the barrow-builders cut for him, slowly and once. Whoever loses has learnt that there is no second hearing, and whoever wins has learnt the same.",
+      "visible": [
+        "has_country_flag = zin_shared_kuthar_seat_open"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_value = 5 }\nif = {\n\tlimit = { has_country_flag = zin_shared_kuthar_court_done }\n\tadd_to_temp_variable = { zin_arg_value = 5 }\n}\nif = {\n\tlimit = { has_country_flag = zin_shared_kuthar_kerb_law }\n\tadd_to_temp_variable = { zin_arg_value = 5 }\n}\nzin_shared_kuthar_hold_add = yes",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_kuthar_seat_second }\n\tadd_political_power = 25\n\tcustom_effect_tooltip = zin_kind_kuthar_tip_judgement_fee\n}",
+        "custom_effect_tooltip = zin_kind_kuthar_tip_judgement"
+      ],
+      "days_remove": 60,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tcheck_variable = { zin_kuthar_hold < 60 }\n}",
+        "modifier = {\n\tadd = 20\n\tcheck_variable = { zin_kuthar_hold < 25 }\n}",
+        "modifier = {\n\tfactor = 0\n\tcheck_variable = { zin_kuthar_hold > 59 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_kuthar_sell_a_grave_good",
+      "icon": "GFX_idea_zin_coin_chest",
+      "name": "Sell a Grave-Good",
+      "cost": 40,
+      "desc": "A cup, a collar or a boat-shaped brooch is carried out of the mound by night and sold in a market two days off, and the wardens enter it in a book that nobody has opened since. The buyer is told that the gold was found in a field, and for once that is nearly true.",
+      "visible": [
+        "has_country_flag = zin_shared_kuthar_goods_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kuthar_tip_hold_over_forty\n\tcheck_variable = { zin_kuthar_hold > 40 }\n}"
+      ],
+      "complete_effect": [
+        "add_political_power = 75",
+        "set_temp_variable = { zin_arg_value = -5 }\nif = {\n\tlimit = { has_country_flag = zin_shared_kuthar_goods_deep }\n\tset_temp_variable = { zin_kd_amount = constant:zin_kind_equipment.kuthar_goods_arms }\n\tadd_equipment_to_stockpile = {\n\t\ttype = zin_grave_arms_equipment\n\t\tamount = zin_kd_amount\n\t}\n\tset_temp_variable = { zin_arg_value = -10 }\n\tcustom_effect_tooltip = zin_kind_kuthar_tip_goods_deep\n}\nzin_shared_kuthar_hold_add = yes",
+        "custom_effect_tooltip = zin_kind_kuthar_tip_goods"
+      ],
+      "days_remove": 75,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 20\n\tcheck_variable = { zin_kuthar_hold > 40 }\n}",
+        "modifier = {\n\tadd = 25\n\thas_political_power < 100\n}",
+        "modifier = {\n\tfactor = 0.3\n\tcheck_variable = { zin_kuthar_hold < 51 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_kuthar_send_the_herald",
+      "icon": "GFX_idea_zin_envoy",
+      "name": "Send the Herald",
+      "cost": 25,
+      "desc": "The herald goes out in the king's name in his old coat, reading the king's claims in the flat voice he reads everything in. The living lords are usually polite about it, and most of them turn out to be away when he calls.",
+      "visible": [
+        "has_country_flag = zin_shared_kuthar_herald_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kuthar_tip_hold_over_forty\n\tcheck_variable = { zin_kuthar_hold > 40 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kuthar_tip_nothing_carried\n\tNOT = { has_idea = zin_shared_kuthar_heralds_abroad }\n\tNOT = { has_idea = zin_shared_kuthar_host_risen }\n\tNOT = { has_idea = zin_shared_kuthar_king_woken }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_kuthar_carry_out = yes",
+        "add_timed_idea = {\n\tidea = zin_shared_kuthar_heralds_abroad\n\tdays = 180\n}",
+        "country_event = {\n\tid = zin_shared_kuthar.7\n\tdays = 181\n}",
+        "country_event = {\n\tid = zin_shared_kuthar.3\n\tdays = 180\n}",
+        "if = {\n\tlimit = {\n\t\tNOT = { has_country_flag = zin_shared_kuthar_crown_set }\n\t}\n\tset_temp_variable = { zin_arg_value = -10 }\n\tzin_shared_kuthar_hold_add = yes\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_kuthar_ferry_penny }\n\tadd_political_power = 50\n\tcustom_effect_tooltip = zin_kind_kuthar_tip_ferry\n}",
+        "custom_effect_tooltip = zin_kind_kuthar_tip_herald"
+      ],
+      "days_remove": 365,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_kuthar_hold > 40 }\n}",
+        "modifier = {\n\tadd = 10\n\thas_country_flag = zin_shared_kuthar_herald_sent\n}",
+        "modifier = {\n\tadd = 10\n\thas_country_flag = zin_shared_kuthar_bargain_struck\n}",
+        "modifier = {\n\tfactor = 0.2\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_kuthar_wake_the_king",
+      "icon": "GFX_idea_zin_dead_crown",
+      "name": "Wake the King",
+      "cost": 50,
+      "desc": "A king is woken by his name, called three times at the mouth of his hall, and comes out at the head of his old household in the gold he was buried in. He is told the news of the last few centuries on the way, and has views on most of it.",
+      "visible": [
+        "has_country_flag = zin_shared_kuthar_waking_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kuthar_tip_hold_full\n\tzin_shared_kuthar_hold_full = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kuthar_tip_kings_left\n\tcheck_variable = { zin_kuthar_kings_woken < 3 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kuthar_tip_nothing_carried\n\tNOT = { has_idea = zin_shared_kuthar_heralds_abroad }\n\tNOT = { has_idea = zin_shared_kuthar_host_risen }\n\tNOT = { has_idea = zin_shared_kuthar_king_woken }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_kuthar_carry_out = yes",
+        "add_timed_idea = {\n\tidea = zin_shared_kuthar_king_woken\n\tdays = 180\n}",
+        "country_event = {\n\tid = zin_shared_kuthar.7\n\tdays = 181\n}",
+        "add_to_variable = { zin_kuthar_kings_woken = 1 }",
+        "set_temp_variable = { zin_arg_value = -20 }\nif = {\n\tlimit = { has_country_flag = zin_shared_kuthar_waking_named }\n\tset_temp_variable = { zin_arg_value = -10 }\n}\nzin_shared_kuthar_hold_add = yes",
+        "custom_effect_tooltip = zin_kind_kuthar_tip_wake"
+      ],
+      "days_remove": 365,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\thas_war = yes\n}",
+        "modifier = {\n\tadd = 30\n\thas_country_flag = zin_shared_kuthar_march_open\n}",
+        "modifier = {\n\tadd = 15\n\thas_country_flag = zin_shared_kuthar_waking_named\n}",
+        "modifier = {\n\tfactor = 0.1\n\thas_war = no\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_kuthar_hold_thin = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_kuthar_keep_the_vigil",
+      "icon": "GFX_idea_zin_lantern_chain",
+      "name": "Keep the Vigil",
+      "cost": 25,
+      "desc": "The wardens sit up the whole night with the lamps trimmed, one to each king, and report to nobody in the morning because there is nobody to report to. The mound has been known to take it kindly.",
+      "visible": [
+        "has_country_flag = zin_shared_kuthar_vigil_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kuthar_tip_hold_under_sixty\n\tcheck_variable = { zin_kuthar_hold < 60 }\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_value = 10 }\nif = {\n\tlimit = { has_country_flag = zin_shared_kuthar_vigil_deep }\n\tset_temp_variable = { zin_arg_value = 15 }\n}\nzin_shared_kuthar_hold_add = yes",
+        "custom_effect_tooltip = zin_kind_kuthar_tip_vigil"
+      ],
+      "days_remove": 60,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tcheck_variable = { zin_kuthar_hold < 60 }\n}",
+        "modifier = {\n\tadd = 20\n\tcheck_variable = { zin_kuthar_hold < 25 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_kuthar_cross_the_kerb",
+      "icon": "GFX_idea_zin_grave_host",
+      "name": "Cross the Kerb",
+      "cost": 25,
+      "desc": "The host goes over the kerb in its old ranks, and word goes to the neighbour's court that the king would like his old lands back, and would like them promptly. The neighbour's marshals remark that this is the first time they have been given notice by the dead.",
+      "visible": [
+        "has_country_flag = zin_shared_kuthar_march_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kuthar_tip_cross_once\n\tNOT = { has_country_flag = zin_kind_kuthar_crossed_recently }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kuthar_tip_host_risen\n\thas_idea = zin_shared_kuthar_host_risen\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kuthar_tip_hold_steady\n\tNOT = { zin_shared_kuthar_hold_thin = yes }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kuthar_tip_neighbour_peace\n\tOR = {\n\t\tAND = {\n\t\t\toriginal_tag = RHV\n\t\t\tcountry_exists = HER\n\t\t\tNOT = { has_war_with = HER }\n\t\t}\n\t\tAND = {\n\t\t\toriginal_tag = KNO\n\t\t\tcountry_exists = REN\n\t\t\tNOT = { has_war_with = REN }\n\t\t}\n\t\tAND = {\n\t\t\toriginal_tag = VRH\n\t\t\tcountry_exists = KVI\n\t\t\tNOT = { has_war_with = KVI }\n\t\t}\n\t\tAND = {\n\t\t\toriginal_tag = NGH\n\t\t\tcountry_exists = BLK\n\t\t\tNOT = { has_war_with = BLK }\n\t\t}\n\t\tAND = {\n\t\t\toriginal_tag = STO\n\t\t\tcountry_exists = PLL\n\t\t\tNOT = { has_war_with = PLL }\n\t\t}\n\t}\n}"
+      ],
+      "complete_effect": [
+        "if = {\n\tlimit = {\n\t\toriginal_tag = RHV\n\t\tcountry_exists = HER\n\t}\n\tdeclare_war_on = {\n\t\ttarget = HER\n\t\ttype = take_claimed_state\n\t}\n}\nif = {\n\tlimit = {\n\t\toriginal_tag = KNO\n\t\tcountry_exists = REN\n\t}\n\tdeclare_war_on = {\n\t\ttarget = REN\n\t\ttype = take_claimed_state\n\t}\n}\nif = {\n\tlimit = {\n\t\toriginal_tag = VRH\n\t\tcountry_exists = KVI\n\t}\n\tdeclare_war_on = {\n\t\ttarget = KVI\n\t\ttype = take_claimed_state\n\t}\n}\nif = {\n\tlimit = {\n\t\toriginal_tag = NGH\n\t\tcountry_exists = BLK\n\t}\n\tdeclare_war_on = {\n\t\ttarget = BLK\n\t\ttype = take_claimed_state\n\t}\n}\nif = {\n\tlimit = {\n\t\toriginal_tag = STO\n\t\tcountry_exists = PLL\n\t}\n\tdeclare_war_on = {\n\t\ttarget = PLL\n\t\ttype = take_claimed_state\n\t}\n}",
+        "set_temp_variable = { zin_arg_value = -5 }\nzin_shared_kuthar_hold_add = yes",
+        "custom_effect_tooltip = zin_kind_kuthar_tip_cross",
+        "set_country_flag = { flag = zin_kind_kuthar_crossed_recently days = 365 }"
+      ],
+      "days_remove": 30,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 60\n\thas_idea = zin_shared_kuthar_host_risen\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_kuthar_hold_thin = yes\n}",
+        "modifier = {\n\tfactor = 0\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_kuthar_recall_the_host",
+      "icon": "GFX_idea_zin_dead_ranks_far",
+      "name": "Recall the Host",
+      "cost": 50,
+      "desc": "The wardens ask for the host a second time, and the host comes, though the old men say that a ride remembered is better than a ride repeated. The mound will want its dead back when the season is out, and has said so.",
+      "visible": [
+        "has_country_flag = zin_shared_kuthar_host_recallable"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kuthar_tip_hold_full\n\tzin_shared_kuthar_hold_full = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kuthar_tip_nothing_carried\n\tNOT = { has_idea = zin_shared_kuthar_heralds_abroad }\n\tNOT = { has_idea = zin_shared_kuthar_host_risen }\n\tNOT = { has_idea = zin_shared_kuthar_king_woken }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_kuthar_carry_out = yes",
+        "add_timed_idea = {\n\tidea = zin_shared_kuthar_host_risen\n\tdays = 180\n}",
+        "country_event = {\n\tid = zin_shared_kuthar.7\n\tdays = 181\n}",
+        "country_event = {\n\tid = zin_shared_kuthar.5\n\tdays = 180\n}",
+        "set_temp_variable = { zin_arg_value = -25 }\nzin_shared_kuthar_hold_add = yes",
+        "set_temp_variable = { zin_arg_which = 5 }\nzin_shared_kuthar_neighbour_opinion = yes",
+        "custom_effect_tooltip = zin_kind_kuthar_tip_recall"
+      ],
+      "days_remove": 730,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\thas_war = yes\n}",
+        "modifier = {\n\tadd = 15\n\thas_country_flag = zin_shared_kuthar_march_open\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_kuthar_hold_thin = yes\n}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "tree": "shared_venkir",
+  "category": {
+    "id": "zin_kind_venkir_roost_book",
+    "icon": "GFX_idea_zin_birth_rolls",
+    "priority": 5,
+    "name": "The Roost Book",
+    "desc": "The roost-mothers keep the count on knotted cords: [?zin_venkir_eggs|0] eggs lie in the home roosts under a cap of [?zin_venkir_roost_cap|0], and [?zin_venkir_ties|0] eggs are in a neighbour's keeping under a cap of [?zin_venkir_tie_cap|0]. [?zin_venkir_raids_left|0] raids are left in the season. An egg is a fledgling and a fledgling is a levy, but a gale, a raid or a spilled ledge takes the egg first.",
+    "visible": [
+      "has_country_flag = zin_venkir_decisions_open"
+    ]
+  },
+  "loc": {
+    "zin_kind_venkir_tip_clutch_sitting": "At least 25 eggs lie in the home roosts.",
+    "zin_kind_venkir_tip_clutch_full": "At least 50 eggs lie in the home roosts.",
+    "zin_kind_venkir_tip_ties_knit": "At least 10 eggs are in a neighbour's keeping.",
+    "zin_kind_venkir_tip_ties_wide": "At least 20 eggs are in a neighbour's keeping.",
+    "zin_kind_venkir_tip_storm_book": "The Storm-Book has been kept (Storm Riders).",
+    "zin_kind_venkir_tip_calendar": "The Wind Calendar has been cut (Shrieking Raids).",
+    "zin_kind_venkir_tip_rolls": "The Ledge Rolls have been cut (Roost Right).",
+    "zin_kind_venkir_tip_ledger": "The Egg-Ledger has been opened (Egg-Tribute).",
+    "zin_kind_venkir_tip_roost_room": "The home roosts are below the roost cap.",
+    "zin_kind_venkir_tip_ties_room": "The eggs in a neighbour's keeping are below the tie cap.",
+    "zin_kind_venkir_tip_raid_ready": "The raid season is open, a raid is left in it and at least 10 eggs lie in the home roosts.",
+    "zin_kind_venkir_tip_seat_eggs": "The realm holds the eggs of others, or at least 25 eggs lie in the home roosts.",
+    "zin_kind_venkir_tip_tend_rested": "The roosts have not been tended in the last 35 days.",
+    "zin_kind_venkir_tip_fledge_rested": "No brood has been fledged in the last 70 days.",
+    "zin_kind_venkir_tip_strike_rested": "No coast has been struck in the last 21 days.",
+    "zin_kind_venkir_tip_seat_rested": "No egg has been seated in the last 70 days.",
+    "zin_kind_venkir_tip_sea_rested": "No sea lane has been struck in the last 42 days.",
+    "zin_kind_venkir_tip_fort_rested": "No ledge-fort has been raised in the last 105 days.",
+    "zin_kind_venkir_tend_tt": "Lays 5 eggs in the home roosts.",
+    "zin_kind_venkir_tend_mothers": "The Roost-Mothers Law lays 5 eggs more.",
+    "zin_kind_venkir_tend_sitting": "The Sitting Law lays 5 eggs more.",
+    "zin_kind_venkir_fledge_tt": "Spends 10 eggs: they fledge into 600 levy and 10 experience for the army.",
+    "zin_kind_venkir_fledge_halls": "The Hatching Halls add four hundred levy.",
+    "zin_kind_venkir_strike_tt": "Spends a raid of the season and 10 eggs (5 more under the Roost-Mothers Law, 5 fewer for the Ledge Duels and the Quiet Stoop, never fewer than 5). Brings 500 arms and 10 experience for the army. The coast sends an answer in 14 days.",
+    "zin_kind_venkir_strike_dawn": "The Dawn Stoop brings 1000 arms more.",
+    "zin_kind_venkir_strike_courts": "The Law of the Courts brings 1000 arms more.",
+    "zin_kind_venkir_strike_drilled": "The Stoop Drill brings 15 experience more.",
+    "zin_kind_venkir_strike_toll": "The Salt-Toll brings 50 weight at the moot.",
+    "zin_kind_venkir_strike_season": "The Long Season brings 25 weight at the moot.",
+    "zin_kind_venkir_strike_landings": "The Night Landings bring home four hundred levy.",
+    "zin_kind_venkir_strike_fostered": "The foster-halls take offence: 5 eggs leave the ties.",
+    "zin_kind_venkir_strike_quiet": "The Quiet Stoop: the coast sends no answer.",
+    "zin_kind_venkir_seat_hostage": "Takes a neighbour's egg into the roosts: 5 eggs join the ties and 25 weight is gained at the moot.",
+    "zin_kind_venkir_seat_price": "The Price of an Egg brings 50 weight more.",
+    "zin_kind_venkir_seat_fostered": "Sends 5 eggs from the home roosts to a neighbour's hall: they join the ties.",
+    "zin_kind_venkir_seat_oaths": "The Egg-Kin Oaths bring 25 weight at the moot.",
+    "zin_kind_venkir_sea_tt": "Spends a raid of the season and 5 eggs (5 more under the Roost-Mothers Law, never fewer than 5). Brings 100 weight at the moot and 20 navy experience. A sea lane sends no rider.",
+    "zin_kind_venkir_sea_hawks": "The Lane-Hawks bring 50 weight more.",
+    "zin_kind_venkir_sea_stacks": "The Far Stacks bring 25 navy experience more.",
+    "zin_kind_venkir_fort_tt": "Spends 10 eggs and raises a coastal fort on the cliffs of a coastal state.",
+    "zin_kind_venkir_fort_ladders": "The Ladder-Stones raise it by one more level.",
+    "zin_kind_venkir_fort_wall": "The Wall of Wings adds a fort at the capital."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_venkir_tend_the_roosts",
+      "icon": "GFX_idea_zin_farm_sowing",
+      "name": "Tend the Roosts",
+      "cost": 25,
+      "desc": "The old hens walk the shelves at dawn with a basket of fish-heads and a cold hand, turning the eggs that have been left to chill. A roost that has been walked lays better.",
+      "visible": [
+        "has_country_flag = zin_venkir_decisions_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_tend_rested\n\tNOT = { has_country_flag = zin_venkir_tend_rested }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_roost_room\n\tcheck_variable = { zin_venkir_eggs < zin_venkir_roost_cap }\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_venkir_tend_tt",
+        "if = {\n\tlimit = { has_country_flag = zin_venkir_mothers }\n\tcustom_effect_tooltip = zin_kind_venkir_tend_mothers\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_venkir_sitting }\n\tcustom_effect_tooltip = zin_kind_venkir_tend_sitting\n}",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = 5 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_mothers }\n\t\tadd_to_temp_variable = { zin_arg_number = 5 }\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_sitting }\n\t\tadd_to_temp_variable = { zin_arg_number = 5 }\n\t}\n\tzin_shared_venkir_clutch = yes\n\tset_country_flag = { flag = zin_venkir_tend_rested days = 35 }\n}"
+      ],
+      "ai_will_do": [
+        "base = 10",
+        "modifier = {\n\tadd = 40\n\tzin_shared_venkir_clutch_thin = yes\n}",
+        "modifier = {\n\tadd = -10\n\tzin_shared_venkir_clutch_full = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_venkir_fledge_the_brood",
+      "icon": "GFX_idea_zin_levy_muster",
+      "name": "Fledge the Brood",
+      "cost": 50,
+      "desc": "The oldest eggs are carried to the fledging ledge and the hens stand back. What leaves the ledge in the first hour is the realm's next levy, and what does not is counted in the evening.",
+      "visible": [
+        "has_country_flag = zin_venkir_decisions_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_fledge_rested\n\tNOT = { has_country_flag = zin_venkir_fledge_rested }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_clutch_sitting\n\tzin_shared_venkir_clutch_sitting = yes\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_venkir_fledge_tt",
+        "if = {\n\tlimit = { has_country_flag = zin_venkir_halls }\n\tcustom_effect_tooltip = zin_kind_venkir_fledge_halls\n}",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = -10 }\n\tzin_shared_venkir_clutch = yes\n\tadd_manpower = 600\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_halls }\n\t\tadd_manpower = 400\n\t}\n\tarmy_experience = 10\n\tset_country_flag = { flag = zin_venkir_fledge_rested days = 70 }\n}"
+      ],
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\thas_war = yes\n}",
+        "modifier = {\n\tadd = 20\n\tzin_shared_venkir_clutch_teeming = yes\n}",
+        "modifier = {\n\tadd = 10\n\tzin_shared_venkir_clutch_full = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_venkir_strike_a_coast",
+      "icon": "GFX_idea_zin_griffin_rider",
+      "name": "Strike a Coast",
+      "cost": 25,
+      "desc": "The wings go out along the post's notch, hit a beach before the horn is blown and come home with what a beach has in it. A coast that has been struck always sends a rider, and the roost-mothers always count the eggs that did not return.",
+      "visible": [
+        "has_country_flag = zin_venkir_raids_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_raid_ready\n\tzin_shared_venkir_raid_ready = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_strike_rested\n\tNOT = { has_country_flag = zin_venkir_strike_rested }\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_venkir_strike_tt",
+        "if = {\n\tlimit = { has_country_flag = zin_venkir_dawn }\n\tcustom_effect_tooltip = zin_kind_venkir_strike_dawn\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_venkir_courts }\n\tcustom_effect_tooltip = zin_kind_venkir_strike_courts\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_venkir_drilled }\n\tcustom_effect_tooltip = zin_kind_venkir_strike_drilled\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_venkir_salt_toll }\n\tcustom_effect_tooltip = zin_kind_venkir_strike_toll\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_venkir_long_season }\n\tcustom_effect_tooltip = zin_kind_venkir_strike_season\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_venkir_landings }\n\tcustom_effect_tooltip = zin_kind_venkir_strike_landings\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_venkir_fostered }\n\tcustom_effect_tooltip = zin_kind_venkir_strike_fostered\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_venkir_quiet }\n\tcustom_effect_tooltip = zin_kind_venkir_strike_quiet\n}",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = 10 }\n\tzin_shared_venkir_raid = yes\n\tadd_equipment_to_stockpile = { type = zin_arms_equipment amount = 500 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_dawn }\n\t\tadd_equipment_to_stockpile = { type = zin_arms_equipment amount = 1000 }\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_courts }\n\t\tadd_equipment_to_stockpile = { type = zin_arms_equipment amount = 1000 }\n\t}\n\tarmy_experience = 10\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_drilled }\n\t\tarmy_experience = 15\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_salt_toll }\n\t\tadd_political_power = 50\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_long_season }\n\t\tadd_political_power = 25\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_landings }\n\t\tadd_manpower = 400\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_fostered }\n\t\tset_temp_variable = { zin_arg_number = -5 }\n\t\tzin_shared_venkir_ties = yes\n\t}\n\tif = {\n\t\tlimit = { NOT = { has_country_flag = zin_venkir_quiet } }\n\t\tcountry_event = { id = zin_shared_venkir.3 days = 14 }\n\t}\n\tset_country_flag = { flag = zin_venkir_strike_rested days = 21 }\n}"
+      ],
+      "ai_will_do": [
+        "base = 20",
+        "modifier = {\n\tadd = -30\n\thas_country_flag = zin_venkir_fostered\n}",
+        "modifier = {\n\tadd = 20\n\thas_country_flag = zin_venkir_hostage\n}",
+        "modifier = {\n\tadd = 10\n\tzin_shared_venkir_clutch_full = yes\n}",
+        "modifier = {\n\tadd = -20\n\tzin_shared_venkir_clutch_thin = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_venkir_seat_an_egg",
+      "icon": "GFX_idea_zin_tribute_chest",
+      "name": "Seat an Egg",
+      "cost": 25,
+      "desc": "A basket goes up or down the coast under a white cloth, and an egg that was in one hall is in another. The ledger-hen writes the day, the hall and the weight of the shell, and nobody at the handing-over says what it is for.",
+      "visible": [
+        "has_country_flag = zin_venkir_tribute_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_ties_room\n\tcheck_variable = { zin_venkir_ties < zin_venkir_tie_cap }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_seat_rested\n\tNOT = { has_country_flag = zin_venkir_seat_rested }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_seat_eggs\n\tOR = {\n\t\thas_country_flag = zin_venkir_hostage\n\t\tzin_shared_venkir_clutch_sitting = yes\n\t}\n}"
+      ],
+      "complete_effect": [
+        "if = {\n\tlimit = { has_country_flag = zin_venkir_hostage }\n\tcustom_effect_tooltip = zin_kind_venkir_seat_hostage\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_venkir_fostered }\n\tcustom_effect_tooltip = zin_kind_venkir_seat_fostered\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_venkir_egg_price }\n\tcustom_effect_tooltip = zin_kind_venkir_seat_price\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_venkir_kin_oaths }\n\tcustom_effect_tooltip = zin_kind_venkir_seat_oaths\n}",
+        "hidden_effect = {\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_hostage }\n\t\tset_temp_variable = { zin_arg_number = 5 }\n\t\tzin_shared_venkir_ties = yes\n\t\tadd_political_power = 25\n\t\tif = {\n\t\t\tlimit = { has_country_flag = zin_venkir_egg_price }\n\t\t\tadd_political_power = 50\n\t\t}\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_fostered }\n\t\tset_temp_variable = { zin_arg_number = -5 }\n\t\tzin_shared_venkir_clutch = yes\n\t\tset_temp_variable = { zin_arg_number = 5 }\n\t\tzin_shared_venkir_ties = yes\n\t\tif = {\n\t\t\tlimit = { has_country_flag = zin_venkir_kin_oaths }\n\t\t\tadd_political_power = 25\n\t\t}\n\t}\n\tset_country_flag = { flag = zin_venkir_seat_rested days = 70 }\n}"
+      ],
+      "ai_will_do": [
+        "base = 20",
+        "modifier = {\n\tadd = 20\n\tNOT = { zin_shared_venkir_ties_knit = yes }\n}",
+        "modifier = {\n\tadd = -15\n\tzin_shared_venkir_ties_wide = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_venkir_strike_the_sea_lanes",
+      "icon": "GFX_idea_zin_corsair_raider",
+      "name": "Strike the Sea Lanes",
+      "cost": 50,
+      "desc": "The sea-wings go out past the last stack and sit on the masts of the first sail they find. The captain pays in coin, the wing takes a feather from the mast, and the next captain knows the lane has an owner.",
+      "visible": [
+        "has_country_flag = zin_venkir_sea_wings"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_raid_ready\n\tzin_shared_venkir_raid_ready = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_sea_rested\n\tNOT = { has_country_flag = zin_venkir_sea_rested }\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_venkir_sea_tt",
+        "if = {\n\tlimit = { has_country_flag = zin_venkir_lane_hawks }\n\tcustom_effect_tooltip = zin_kind_venkir_sea_hawks\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_venkir_far_stacks }\n\tcustom_effect_tooltip = zin_kind_venkir_sea_stacks\n}",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = 5 }\n\tzin_shared_venkir_raid = yes\n\tadd_political_power = 100\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_lane_hawks }\n\t\tadd_political_power = 50\n\t}\n\tnavy_experience = 20\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_far_stacks }\n\t\tnavy_experience = 25\n\t}\n\tset_country_flag = { flag = zin_venkir_sea_rested days = 42 }\n}"
+      ],
+      "ai_will_do": [
+        "base = 20",
+        "modifier = {\n\tadd = 10\n\tzin_shared_venkir_clutch_full = yes\n}",
+        "modifier = {\n\tadd = -20\n\tzin_shared_venkir_clutch_thin = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_venkir_raise_a_ledge_fort",
+      "icon": "GFX_idea_zin_fort_wall",
+      "name": "Raise a Ledge-Fort",
+      "cost": 75,
+      "desc": "A cliff-wing is set to cut a new fort into the ledge above a landing beach: slabs on pegs, a gallery for the slingers, and a stair that ends in a drop. It is finished when the first hen refuses to walk down it.",
+      "visible": [
+        "has_country_flag = zin_venkir_cliff_guard"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_fort_rested\n\tNOT = { has_country_flag = zin_venkir_fort_rested }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_clutch_sitting\n\tzin_shared_venkir_clutch_sitting = yes\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_venkir_fort_tt",
+        "if = {\n\tlimit = { has_country_flag = zin_venkir_ladder_stones }\n\tcustom_effect_tooltip = zin_kind_venkir_fort_ladders\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_venkir_wall_of_wings }\n\tcustom_effect_tooltip = zin_kind_venkir_fort_wall\n}",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = -10 }\n\tzin_shared_venkir_clutch = yes\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_ladder_stones }\n\t\trandom_owned_state = {\n\t\t\tlimit = { is_coastal = yes }\n\t\t\tadd_building_construction = {\n\t\t\t\ttype = coastal_bunker\n\t\t\t\tlevel = 2\n\t\t\t\tinstant_build = yes\n\t\t\t\tprovince = {\n\t\t\t\t\tall_provinces = yes\n\t\t\t\t\tlimit_to_coastal = yes\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n\tif = {\n\t\tlimit = { NOT = { has_country_flag = zin_venkir_ladder_stones } }\n\t\trandom_owned_state = {\n\t\t\tlimit = { is_coastal = yes }\n\t\t\tadd_building_construction = {\n\t\t\t\ttype = coastal_bunker\n\t\t\t\tlevel = 1\n\t\t\t\tinstant_build = yes\n\t\t\t\tprovince = {\n\t\t\t\t\tall_provinces = yes\n\t\t\t\t\tlimit_to_coastal = yes\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_wall_of_wings }\n\t\tcapital_scope = {\n\t\t\tadd_building_construction = {\n\t\t\t\ttype = bunker\n\t\t\t\tlevel = 1\n\t\t\t\tinstant_build = yes\n\t\t\t\tprovince = {\n\t\t\t\t\tall_provinces = yes\n\t\t\t\t\tlimit_to_victory_point = yes\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n\tset_country_flag = { flag = zin_venkir_fort_rested days = 105 }\n}"
+      ],
+      "ai_will_do": [
+        "base = 10",
+        "modifier = {\n\tadd = 20\n\thas_war = yes\n}",
+        "modifier = {\n\tadd = 10\n\tzin_shared_venkir_clutch_teeming = yes\n}"
+      ]
+    }
+  ]
+}

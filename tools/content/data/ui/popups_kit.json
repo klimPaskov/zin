@@ -1,0 +1,395 @@
+{
+  "note": "The kit lane's generic popups of popupwindow.gui, merged into the court's entry (modules/ui_military.mjs loadCourtWindows). The two default popups (a plain confirmation and a plain information popup) were held on 17 November 2026 after build 20 crashed with the kit slider named as their text boxes' scrollbartype; a text box takes only a scrollbarType, so they keep the base game's plain text slider and are built. Focus Completed, research finished and facility captured replace the base game's grey slab, its grey inset and its header and foot ribbons with the kit frame, a title plate, a well and court tablets (the base game's rule pass left these three on grey, interface round 3, lane C, 23 November 2026).",
+  "overrides": {
+    "interface/popupwindow.gui": {
+      "owns": [
+        "default_confirmation_popup",
+        "default_info_popup_window",
+        "focus_finished_popup_window",
+        "research_finished_popup_window",
+        "facility_captured_popup_window",
+        "surrendered_country_popup",
+        "exile_country_popup",
+        "new_exiled_hosted_popup",
+        "political_goal_popup_window"
+      ],
+      "layout": {
+    "surrendered_country_popup/title": {"position":"{ x = 120 y = 32 }"},
+    "surrendered_country_popup/ok_button": {"position":"{ x = 198 y = 265 }"},
+    "surrendered_country_popup/message": {"position":"{ x = 62 y = 82 }"},
+    "exile_country_popup/title": {"position":"{ x = 120 y = 32 }"},
+    "exile_country_popup/ok_button": {"position":"{ x = 198 y = 265 }"},
+    "new_exiled_hosted_popup/title": {"position":"{ x = 120 y = 32 }"},
+    "new_exiled_hosted_popup/ok_button": {"position":"{ x = 198 y = 375 }"},
+    "new_exiled_hosted_popup/message": {"position":"{ x = 71 y = 90 }"},
+    "political_goal_popup_window/title": {"position":"{ x = 60 y = 24 }"},
+    "political_goal_popup_window/description": {"position":"{ x = 60 y = 85 }"},
+    "political_goal_popup_window/reward": {"position":"{ x = 53 y = 125 }"},
+    "political_goal_popup_window/ok_button": {"position":"{ x = 188 y = 320 }"},
+        "default_confirmation_popup": {
+          "size": "{ width = 480 height = 360 }"
+        },
+        "default_confirmation_popup/Background": {
+          "quadTextureSprite": "GFX_zin_plate_480x360"
+        },
+        "default_confirmation_popup/title": {
+          "position": "{ x = 60 y = 10 }",
+          "maxWidth": 360,
+          "text_color_code": "Y"
+        },
+        "default_confirmation_popup/description": {
+          "position": "{ x = 40 y = 78 }",
+          "maxWidth": 400,
+          "maxHeight": 168,
+          "text_color_code": "b"
+        },
+        "default_confirmation_popup/decline_button": {
+          "quadTextureSprite": "GFX_zin_court_tablet_160x36",
+          "size": "{ x = 160 y = 36 }",
+          "position": "{ x = 72 y = 276 }",
+          "buttonFont": "hoi_18mbs"
+        },
+        "default_confirmation_popup/accept_button": {
+          "quadTextureSprite": "GFX_zin_court_tablet_160x36",
+          "size": "{ x = 160 y = 36 }",
+          "position": "{ x = 248 y = 276 }",
+          "buttonFont": "hoi_18mbs"
+        },
+        "default_info_popup_window": {
+          "size": "{ width = 584 height = 298 }"
+        },
+        "default_info_popup_window/Background": {
+          "quadTextureSprite": "GFX_zin_plate_584x298"
+        },
+        "default_info_popup_window/title": {
+          "position": "{ x = 112 y = 17 }",
+          "font": "hoi_24header",
+          "maxWidth": 360,
+          "maxHeight": 26,
+          "text_color_code": "Y"
+        },
+        "default_info_popup_window/description": {
+          "position": "{ x = 40 y = 78 }",
+          "maxWidth": 504,
+          "maxHeight": 104,
+          "text_color_code": "b"
+        },
+        "default_info_popup_window/ok_button": {
+          "quadTextureSprite": "GFX_zin_court_tablet_180x36",
+          "size": "{ x = 180 y = 36 }",
+          "position": "{ x = 202 y = 214 }",
+          "buttonFont": "hoi_18mbs"
+        },
+        "focus_finished_popup_window": {
+          "size": "{ width = 500 height = 300 }",
+          "position": "{ x = -250 y = -150 }"
+        },
+        "focus_finished_popup_window/Background": {
+          "quadTextureSprite": "GFX_zin_plate_500x300"
+        },
+        "focus_finished_popup_window/diplo_popup_header_bg": {
+          "spriteType": "GFX_zin_technology_blank"
+        },
+        "focus_finished_popup_window/diplo_popup_bottom": {
+          "spriteType": "GFX_zin_technology_blank"
+        },
+        "focus_finished_popup_window/title": {
+          "position": "{ x = 80 y = 17 }",
+          "font": "hoi_24header",
+          "maxWidth": 340,
+          "maxHeight": 26,
+          "text_color_code": "Y"
+        },
+        "focus_finished_popup_window/focus_popup_bg": {
+          "spriteType": "GFX_zin_technology_blank"
+        },
+        "focus_finished_popup_window/symbol": {
+          "position": "{ x = 250 y = 112 }"
+        },
+        "focus_finished_popup_window/focus_name": {
+          "position": "{ x = 40 y = 164 }",
+          "maxWidth": 420,
+          "maxHeight": 30,
+          "text_color_code": "W"
+        },
+        "focus_finished_popup_window/details_button": {
+          "quadTextureSprite": "GFX_zin_court_tablet_160x36",
+          "size": "{ x = 160 y = 36 }",
+          "position": "{ x = 60 y = 216 }",
+          "buttonFont": "hoi_18mbs"
+        },
+        "focus_finished_popup_window/ok_button": {
+          "quadTextureSprite": "GFX_zin_court_tablet_160x36",
+          "size": "{ x = 160 y = 36 }",
+          "position": "{ x = 280 y = 216 }",
+          "buttonFont": "hoi_18mbs"
+        },
+        "research_finished_popup_window": {
+          "size": "{ width = 500 height = 300 }",
+          "position": "{ x = -250 y = -150 }"
+        },
+        "research_finished_popup_window/Background": {
+          "quadTextureSprite": "GFX_zin_plate_500x300"
+        },
+        "research_finished_popup_window/diplo_popup_header_bg": {
+          "spriteType": "GFX_zin_technology_blank"
+        },
+        "research_finished_popup_window/diplo_popup_bottom": {
+          "spriteType": "GFX_zin_technology_blank"
+        },
+        "research_finished_popup_window/title": {
+          "position": "{ x = 80 y = 17 }",
+          "font": "hoi_24header",
+          "maxWidth": 340,
+          "maxHeight": 26,
+          "text_color_code": "Y"
+        },
+        "research_finished_popup_window/paper_background": {
+          "position": "{ x = 32 y = 62 }",
+          "size": "{ width = 436 height = 140 }"
+        },
+        "research_finished_popup_window/paper_background/Background": {
+          "quadTextureSprite": "GFX_zin_kit_well",
+          "spriteType": null
+        },
+        "research_finished_popup_window/tech_icon": {
+          "position": "{ x = 250 y = 112 }",
+          "scale": 1.5
+        },
+        "research_finished_popup_window/design_team_icon": {
+          "position": "{ x = 400 y = 112 }"
+        },
+        "research_finished_popup_window/facility_icon": {
+          "position": "{ x = 400 y = 112 }"
+        },
+        "research_finished_popup_window/equipment_icon": {
+          "position": "{ x = 350 y = 120 }",
+          "scale": 1.4
+        },
+        "research_finished_popup_window/carrier_fighter_icon": {
+          "position": "{ x = 356 y = 120 }",
+          "scale": 1.4
+        },
+        "research_finished_popup_window/tech_name": {
+          "position": "{ x = 40 y = 164 }",
+          "maxWidth": 420,
+          "maxHeight": 30,
+          "text_color_code": "W"
+        },
+        "research_finished_popup_window/details_button": {
+          "quadTextureSprite": "GFX_zin_court_tablet_160x36",
+          "size": "{ x = 160 y = 36 }",
+          "position": "{ x = 60 y = 216 }",
+          "buttonFont": "hoi_18mbs"
+        },
+        "research_finished_popup_window/ok_button": {
+          "quadTextureSprite": "GFX_zin_court_tablet_160x36",
+          "size": "{ x = 160 y = 36 }",
+          "position": "{ x = 280 y = 216 }",
+          "buttonFont": "hoi_18mbs"
+        },
+        "facility_captured_popup_window": {
+          "size": "{ width = 500 height = 300 }",
+          "position": "{ x = -250 y = -150 }"
+        },
+        "facility_captured_popup_window/Background": {
+          "quadTextureSprite": "GFX_zin_plate_500x300"
+        },
+        "facility_captured_popup_window/diplo_popup_header_bg": {
+          "spriteType": "GFX_zin_technology_blank"
+        },
+        "facility_captured_popup_window/diplo_popup_bottom": {
+          "spriteType": "GFX_zin_technology_blank"
+        },
+        "facility_captured_popup_window/title": {
+          "position": "{ x = 80 y = 17 }",
+          "font": "hoi_24header",
+          "maxWidth": 340,
+          "maxHeight": 26,
+          "text_color_code": "Y"
+        },
+        "facility_captured_popup_window/paper_background": {
+          "position": "{ x = 32 y = 62 }",
+          "size": "{ width = 436 height = 140 }"
+        },
+        "facility_captured_popup_window/paper_background/Background": {
+          "quadTextureSprite": "GFX_zin_kit_well",
+          "spriteType": null
+        },
+        "facility_captured_popup_window/from_country_icon": {
+          "position": "{ x = 280 y = 100 }"
+        },
+        "facility_captured_popup_window/facility_icon": {
+          "position": "{ x = 220 y = 102 }"
+        },
+        "facility_captured_popup_window/description": {
+          "position": "{ x = 40 y = 146 }",
+          "maxWidth": 420,
+          "maxHeight": 48,
+          "text_color_code": "W"
+        },
+        "facility_captured_popup_window/ok_button": {
+          "quadTextureSprite": "GFX_zin_court_tablet_180x36",
+          "size": "{ x = 180 y = 36 }",
+          "position": "{ x = 160 y = 216 }",
+          "centerposition": null,
+          "buttonFont": "hoi_18mbs"
+        }
+      },
+      "insert": [
+        {
+          "container": "default_confirmation_popup",
+          "names": [
+            "zin_confirm_title",
+            "zin_confirm_title_bg"
+          ],
+          "lines": [
+            "\t\tcontainerWindowType = {",
+            "\t\t\tname = \"zin_confirm_title\"",
+            "\t\t\tposition = { x = 60 y = 10 }",
+            "\t\t\tsize = { width = 360 height = 40 }",
+            "\t\t\tbackground = {",
+            "\t\t\t\tname = \"zin_confirm_title_bg\"",
+            "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_title\"",
+            "\t\t\t\talwaystransparent = yes",
+            "\t\t\t}",
+            "\t\t}"
+          ]
+        },
+        {
+          "container": "default_info_popup_window",
+          "names": [
+            "zin_info_title",
+            "zin_info_title_bg"
+          ],
+          "lines": [
+            "\t\tcontainerWindowType = {",
+            "\t\t\tname = \"zin_info_title\"",
+            "\t\t\tposition = { x = 112 y = 10 }",
+            "\t\t\tsize = { width = 360 height = 40 }",
+            "\t\t\tbackground = {",
+            "\t\t\t\tname = \"zin_info_title_bg\"",
+            "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_title\"",
+            "\t\t\t\talwaystransparent = yes",
+            "\t\t\t}",
+            "\t\t}"
+          ]
+        },
+        {
+          "container": "default_confirmation_popup",
+          "names": [
+            "zin_confirm_text",
+            "zin_confirm_text_bg"
+          ],
+          "lines": [
+            "\t\tcontainerWindowType = {",
+            "\t\t\tname = \"zin_confirm_text\"",
+            "\t\t\tposition = { x = 32 y = 62 }",
+            "\t\t\tsize = { width = 416 height = 200 }",
+            "\t\t\tbackground = {",
+            "\t\t\t\tname = \"zin_confirm_text_bg\"",
+            "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_vellum\"",
+            "\t\t\t\talwaystransparent = yes",
+            "\t\t\t}",
+            "\t\t}"
+          ]
+        },
+        {
+          "container": "default_info_popup_window",
+          "names": [
+            "zin_info_text",
+            "zin_info_text_bg"
+          ],
+          "lines": [
+            "\t\tcontainerWindowType = {",
+            "\t\t\tname = \"zin_info_text\"",
+            "\t\t\tposition = { x = 32 y = 62 }",
+            "\t\t\tsize = { width = 520 height = 136 }",
+            "\t\t\tbackground = {",
+            "\t\t\t\tname = \"zin_info_text_bg\"",
+            "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_vellum\"",
+            "\t\t\t\talwaystransparent = yes",
+            "\t\t\t}",
+            "\t\t}"
+          ]
+        },
+        {
+          "container": "focus_finished_popup_window",
+          "names": [
+            "zin_focus_finished_popup_window_title",
+            "zin_focus_finished_popup_window_title_bg"
+          ],
+          "lines": [
+            "\t\tcontainerWindowType = {",
+            "\t\t\tname = \"zin_focus_finished_popup_window_title\"",
+            "\t\t\tposition = { x = 60 y = 10 }",
+            "\t\t\tsize = { width = 380 height = 40 }",
+            "\t\t\tbackground = {",
+            "\t\t\t\tname = \"zin_focus_finished_popup_window_title_bg\"",
+            "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_title\"",
+            "\t\t\t\talwaystransparent = yes",
+            "\t\t\t}",
+            "\t\t}"
+          ]
+        },
+        {
+          "container": "focus_finished_popup_window",
+          "names": [
+            "zin_focus_finished_popup_window_well",
+            "zin_focus_finished_popup_window_well_bg"
+          ],
+          "lines": [
+            "\t\tcontainerWindowType = {",
+            "\t\t\tname = \"zin_focus_finished_popup_window_well\"",
+            "\t\t\tposition = { x = 32 y = 62 }",
+            "\t\t\tsize = { width = 436 height = 140 }",
+            "\t\t\tbackground = {",
+            "\t\t\t\tname = \"zin_focus_finished_popup_window_well_bg\"",
+            "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+            "\t\t\t\talwaystransparent = yes",
+            "\t\t\t}",
+            "\t\t}"
+          ]
+        },
+        {
+          "container": "research_finished_popup_window",
+          "names": [
+            "zin_research_finished_popup_window_title",
+            "zin_research_finished_popup_window_title_bg"
+          ],
+          "lines": [
+            "\t\tcontainerWindowType = {",
+            "\t\t\tname = \"zin_research_finished_popup_window_title\"",
+            "\t\t\tposition = { x = 60 y = 10 }",
+            "\t\t\tsize = { width = 380 height = 40 }",
+            "\t\t\tbackground = {",
+            "\t\t\t\tname = \"zin_research_finished_popup_window_title_bg\"",
+            "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_title\"",
+            "\t\t\t\talwaystransparent = yes",
+            "\t\t\t}",
+            "\t\t}"
+          ]
+        },
+        {
+          "container": "facility_captured_popup_window",
+          "names": [
+            "zin_facility_captured_popup_window_title",
+            "zin_facility_captured_popup_window_title_bg"
+          ],
+          "lines": [
+            "\t\tcontainerWindowType = {",
+            "\t\t\tname = \"zin_facility_captured_popup_window_title\"",
+            "\t\t\tposition = { x = 60 y = 10 }",
+            "\t\t\tsize = { width = 380 height = 40 }",
+            "\t\t\tbackground = {",
+            "\t\t\t\tname = \"zin_facility_captured_popup_window_title_bg\"",
+            "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_title\"",
+            "\t\t\t\talwaystransparent = yes",
+            "\t\t\t}",
+            "\t\t}"
+          ]
+        }
+      ]
+    }
+  }
+}

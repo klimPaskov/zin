@@ -1,0 +1,586 @@
+{
+  "asset_id": "flags_v3.PLL_crown",
+  "family": "flag",
+  "generated_at": "2026-11-28T13:57:00Z",
+  "last_install": {
+    "approval_id": "apr-4bd07a7064fe9339",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/PLL_crown.tga",
+        "pixels_sha256": "6202e9855c75586ce42defa58d55461e6d1de654c824d477b6831cab7516fcbd",
+        "sha256": "f9dad1de963be0dab6ad138bdc51d716118b4eabf3c8f922847aa9d69b36e614"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/PLL_crown.tga",
+        "pixels_sha256": "279db66ccf055f0411806d524577018823e25fa782adbb16a7da5257a481ea7d",
+        "sha256": "044580143e93aab5d3f1f8fb3ef1bf94fb9c37047182dd8b5af8cd3c63275d30"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/PLL_crown.tga",
+        "pixels_sha256": "4b91b30b5a99b42676abf2547abb9717c1b273573bcc5083d6ad08412dcc6f4f",
+        "sha256": "eb0e2bc0264b356eec30dc2692c7adea72ac46837ae5140df445468a456a72b7"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.PLL_fascism-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.PLL_crown",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "342d9216aafd7b9a05dca3941473b12d4c99bd8601423e1cfe82c0ecc96f8c5a",
+        "plan_id": "plan-342d9216aafd7b9a",
+        "provider": "chatgpt_login"
+      },
+      "hash": "d1a74139d31741ca35b033458f7788c9798cdfa2b86cc5417cf579933b9892ff",
+      "kind": "plan_created",
+      "prev": "6d8339d0cb97ffc08b825066b2bd6f1da7fdb6c2e29a30a87dcaadd8e8c4a4f7",
+      "seq": 31190,
+      "ts": "2026-11-27T17:25:26Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.PLL_crown",
+      "data": {
+        "asset_id": "flags_v3.PLL_crown",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-PLL_fascism-v1",
+        "job_id": "job-13c96b2d82a9",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Dominion flag of Pollos, a realm of Chart-islanders of Maelwen's Isles, painted in the manner of Catalan and Genoese portolan charts (14th century). Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. Paint flat, even colours exactly as named, edge to edge: no glow, halo, light rays or vignette, no darkening toward the edges, and no black where the flag names another colour. The flag:Impaled sea-green and gold: on the green half a sail-cream crown, on the gold half one great sea-green key, wards up..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "6dc909bb3092498c2ed1b0cb2153ad6b1a0c72b107306338997235f95e0e5ae3",
+        "template": {
+          "asset": "PLL_crown",
+          "asset_id": "flags_v3.PLL_crown",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-PLL_fascism-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "342d9216aafd7b9a05dca3941473b12d4c99bd8601423e1cfe82c0ecc96f8c5a",
+          "plan_id": "plan-342d9216aafd7b9a",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "413279866245c93cbd794ea8b413ee5f731b90cd2bbd3caa51e8bb8ea74aef00",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_13r.jpg",
+              "role": "style_anchor",
+              "sha256": "0b9a3db47dd9a21ef9f4da8e7edb4ca0e9c43207f5f6b02271f4d42a038db2e1"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_2v.jpg",
+              "role": "style_anchor",
+              "sha256": "13fc07304f404125e456242500ac4f0ecd0c70f756cf2606eebde457a95c544f"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_6v.jpg",
+              "role": "style_anchor",
+              "sha256": "de89660f40286a39b6bb2be5b8498d423fe5c7a4aa258a8a1b2871efb4c1fb1c"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_9v.jpg",
+              "role": "style_anchor",
+              "sha256": "66bb5b41c04080ed69f12ea59152f771571d8a8e4dad1ee59c2fba96359d43fa"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_16v.jpg",
+              "role": "style_anchor",
+              "sha256": "97a0dd85b5f872c14d2a876a67156759124727255969959aa3f655fd91f2f6ad"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_36v.jpg",
+              "role": "style_anchor",
+              "sha256": "fb9cc27e60f03dc73b22640a6a71944301ee487055e0e29ab86f8ce9769f688d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_43v.jpg",
+              "role": "style_anchor",
+              "sha256": "3464f78e2fc7a778dd64adb734a495cb715989daf131ecfa47a2cc7f71cd7feb"
+            }
+          ],
+          "request_hash": "6dc909bb3092498c2ed1b0cb2153ad6b1a0c72b107306338997235f95e0e5ae3",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "4238d61a04284eb58fd29573f66cd2af2c913f53dda3cc8ffd1d80949ea38df8",
+      "kind": "job_intent",
+      "prev": "b59b3caffebcfc5662dd7da1aa26fdf778a63c46536443ae99ea4d4da6cfc54d",
+      "seq": 31197,
+      "ts": "2026-11-27T17:25:31Z"
+    },
+    {
+      "artifact_id": "flags_v3.PLL_fascism-v1",
+      "asset_id": "flags_v3.PLL_crown",
+      "data": {
+        "asset": "PLL_crown",
+        "asset_id": "flags_v3.PLL_crown",
+        "candidate_id": "flags_v3.PLL_fascism-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-PLL_fascism-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1774x887; image quality: low; image background: opaque; image output_format: png; revised prompt: Create exactly one Hearts of Iron IV national flag, full bleed edge-to-edge rectangle, wide 2:1 aspect ratio, seen perfectly flat and straight-on. No frame, margin, pole, setting, folds, shadows, texture, ground, perspective, damage, text, or symbols beyond those specified. The whole field is impaled vertically into two equal halves: left half rich sea-green, right half rich gold. Flat, even, saturated named colors, with no gradients or dark edge shading. On the left sea-green half, one large sail-cream heraldic crown, centered, clearly readable, stylized medieval crown with three prominent fleur-like points, fine hand-drawn dark brown outlines of varied weight and a few simple interior details. On the right gold half, one great sea-green key centered and large, vertical with its wards upward: key bow at bottom and long shaft rising upward to a substantial pair of wards/teeth at the top, clearly unmistakable heraldic key silhouette; hand-drawn dark brown outline, restrained engraved line detail. Both charges should be bold, large, and balanced, each occupying most of its half while leaving a clean field margin, legible at tiny flag size. Style: vivid 14th-century Catalan/Genoese portolan chart banner / medieval roll of arms, lively slightly irregular ink outlines, heraldic stylization and rich flat paint, restrained hand-painted modeling only inside the forms. Strong graphic composition. No parchment look, no aged palette, no black field, no glow, halo, rays, vignette, clip-art/vector smoothness, or extra ornaments.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/PLL_fascism-v1.png",
+        "pixels_sha256": "baa12655835e506aeeae6b03f5f4f9e74c18351caefb6d2036455a82cb9fecc7",
+        "plan_hash": "342d9216aafd7b9a05dca3941473b12d4c99bd8601423e1cfe82c0ecc96f8c5a",
+        "plan_id": "plan-342d9216aafd7b9a",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "413279866245c93cbd794ea8b413ee5f731b90cd2bbd3caa51e8bb8ea74aef00",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_0b1a36b63ee4e466016b09bd0bb3f887d291e2592ff299380d",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_13r.jpg",
+            "role": "style_anchor",
+            "sha256": "0b9a3db47dd9a21ef9f4da8e7edb4ca0e9c43207f5f6b02271f4d42a038db2e1"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_2v.jpg",
+            "role": "style_anchor",
+            "sha256": "13fc07304f404125e456242500ac4f0ecd0c70f756cf2606eebde457a95c544f"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_6v.jpg",
+            "role": "style_anchor",
+            "sha256": "de89660f40286a39b6bb2be5b8498d423fe5c7a4aa258a8a1b2871efb4c1fb1c"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_9v.jpg",
+            "role": "style_anchor",
+            "sha256": "66bb5b41c04080ed69f12ea59152f771571d8a8e4dad1ee59c2fba96359d43fa"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_16v.jpg",
+            "role": "style_anchor",
+            "sha256": "97a0dd85b5f872c14d2a876a67156759124727255969959aa3f655fd91f2f6ad"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_36v.jpg",
+            "role": "style_anchor",
+            "sha256": "fb9cc27e60f03dc73b22640a6a71944301ee487055e0e29ab86f8ce9769f688d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_43v.jpg",
+            "role": "style_anchor",
+            "sha256": "3464f78e2fc7a778dd64adb734a495cb715989daf131ecfa47a2cc7f71cd7feb"
+          }
+        ],
+        "request_hash": "6dc909bb3092498c2ed1b0cb2153ad6b1a0c72b107306338997235f95e0e5ae3",
+        "sha256": "632e3a6138f225db4152a8f71fcd86a09b9758e0e6996b977b01586c0011f600",
+        "size": [
+          1774,
+          887
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 6375,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 344,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 6719
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "f71c11d02c3df988f9d557a106f89ca571ab925774f5c6fe7675ee99709972ca",
+      "kind": "generated",
+      "prev": "29a16dfb1fa771524bcff41dbae10c9633ebf2466b163298fb287b51fd03e4e0",
+      "seq": 31336,
+      "ts": "2026-11-27T17:29:13Z"
+    },
+    {
+      "artifact_id": "flags_v3.PLL_fascism-v1",
+      "asset_id": "flags_v3.PLL_crown",
+      "data": {
+        "candidate_id": "flags_v3.PLL_fascism-v1",
+        "job_id": "job-13c96b2d82a9",
+        "outcome": "completed"
+      },
+      "hash": "fd64b6540126d11b3c6912b5add89499ba196f1069ce68e6026a26b3d4bf7069",
+      "kind": "job_ended",
+      "prev": "78bfa342c5eba694589e5697a4f99a9225877cd747c09a5b011c7929e1282d28",
+      "seq": 31338,
+      "ts": "2026-11-27T17:29:13Z"
+    },
+    {
+      "artifact_id": "flags_v3.PLL_fascism-v1-p1",
+      "asset_id": "flags_v3.PLL_crown",
+      "data": {
+        "artifact_id": "flags_v3.PLL_fascism-v1-p1",
+        "asset_id": "flags_v3.PLL_crown",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/PLL_fascism-v1-p1_medium.png",
+            "pixels_sha256": "279db66ccf055f0411806d524577018823e25fa782adbb16a7da5257a481ea7d",
+            "sha256": "d8a4da45102974644b2b6779b3d1f8c890fa53a282096eeb4e35164ff3093c95",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/PLL_fascism-v1-p1_small.png",
+            "pixels_sha256": "4b91b30b5a99b42676abf2547abb9717c1b273573bcc5083d6ad08412dcc6f4f",
+            "sha256": "0023828325680da2139d5e036cfa1fa61b0cb80206e3c313375ee6340f4d7555",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/PLL_fascism-v1-p1.png",
+        "pixels_sha256": "6202e9855c75586ce42defa58d55461e6d1de654c824d477b6831cab7516fcbd",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "baa12655835e506aeeae6b03f5f4f9e74c18351caefb6d2036455a82cb9fecc7",
+              "name": "flag_ladder",
+              "output_sha256": "6202e9855c75586ce42defa58d55461e6d1de654c824d477b6831cab7516fcbd"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "73f1b959a03e0d08c2415130bd40865ab619ffdc74f5f8d53604eb3ddd06de73",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.PLL_fascism-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "baa12655835e506aeeae6b03f5f4f9e74c18351caefb6d2036455a82cb9fecc7",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "baa12655835e506aeeae6b03f5f4f9e74c18351caefb6d2036455a82cb9fecc7",
+            "output_size": [
+              1774,
+              887
+            ]
+          }
+        ]
+      },
+      "hash": "13f010c2a8b5c7afdbead7775f200e10c1f761dbd1424777b5ea57a444cf496f",
+      "kind": "processed",
+      "prev": "94408e416c9f0c14ebe4af5bd7ce34ea334b94ffdf028f56a1ee2d60c9a6e568",
+      "seq": 31340,
+      "ts": "2026-11-27T17:29:17Z"
+    },
+    {
+      "artifact_id": "flags_v3.PLL_fascism-v1-p1",
+      "asset_id": "flags_v3.PLL_crown",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "hue_yellow",
+                  "z": 3.194
+                },
+                {
+                  "dimension": "edge_density",
+                  "z": 1.446
+                },
+                {
+                  "dimension": "lab_a_mean",
+                  "z": -1.226
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.07
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.07, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "5e4a512845e11f7e3c1ca013eac0893cf683be8ad2d1275384a6e62b4ca276af",
+        "status": "pass",
+        "target": "flags_v3.PLL_fascism-v1-p1",
+        "warnings": 0
+      },
+      "hash": "06b862a56f9ad9402f6e6572d5baf9a4358d708bfc747425a084d537314bea79",
+      "kind": "validated",
+      "prev": "b0520b42543b098fe499fa40d122a777ee5724855a638b42faae6c260e35e130",
+      "seq": 31342,
+      "ts": "2026-11-27T17:29:26Z"
+    },
+    {
+      "artifact_id": "flags_v3.PLL_fascism-v1-p1",
+      "asset_id": "flags_v3.PLL_crown",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "5e4a512845e11f7e3c1ca013eac0893cf683be8ad2d1275384a6e62b4ca276af",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_PLL_fascism-v1-p1-preview-v1.png",
+        "sheet_sha256": "5c7846dbef3efc01bea2623500676cba559a6e6d75e6a4ba590139f90b132af1",
+        "target": "flags_v3.PLL_fascism-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "0c61c9f1f1d8182fc0c8ce718e3ff7b4722bfb98843ee3d2400c54cd84b83619",
+      "kind": "previewed",
+      "prev": "0a75c7067f5a8c02e67f2d9c365b3bc7d42051a188b600d47356acd2f2584fab",
+      "seq": 52634,
+      "ts": "2026-11-28T13:52:42Z"
+    },
+    {
+      "artifact_id": "flags_v3.PLL_fascism-v1-p1",
+      "asset_id": "flags_v3.PLL_crown",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-4bd07a7064fe9339",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "5e4a512845e11f7e3c1ca013eac0893cf683be8ad2d1275384a6e62b4ca276af",
+        "target": "flags_v3.PLL_fascism-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "a8761b6cb72f7d54944f3db1a10319cc59e5ae99f47407001220a82501ec5c32",
+      "kind": "reviewed",
+      "prev": "0c61c9f1f1d8182fc0c8ce718e3ff7b4722bfb98843ee3d2400c54cd84b83619",
+      "seq": 52635,
+      "ts": "2026-11-28T13:52:45Z"
+    },
+    {
+      "artifact_id": "flags_v3.PLL_fascism-v1-p1",
+      "asset_id": "flags_v3.PLL_crown",
+      "data": {
+        "approval_id": "apr-4bd07a7064fe9339",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/PLL_crown.tga",
+            "pixels_sha256": "6202e9855c75586ce42defa58d55461e6d1de654c824d477b6831cab7516fcbd",
+            "sha256": "f9dad1de963be0dab6ad138bdc51d716118b4eabf3c8f922847aa9d69b36e614"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/PLL_crown.tga",
+            "pixels_sha256": "279db66ccf055f0411806d524577018823e25fa782adbb16a7da5257a481ea7d",
+            "sha256": "044580143e93aab5d3f1f8fb3ef1bf94fb9c37047182dd8b5af8cd3c63275d30"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/PLL_crown.tga",
+            "pixels_sha256": "4b91b30b5a99b42676abf2547abb9717c1b273573bcc5083d6ad08412dcc6f4f",
+            "sha256": "eb0e2bc0264b356eec30dc2692c7adea72ac46837ae5140df445468a456a72b7"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.PLL_fascism-v1-p1"
+      },
+      "hash": "3643c57b45446f7f4f50cfa64260a5083e728e2dbd12eae383f2ac1c6d16fb75",
+      "kind": "installed",
+      "prev": "0be857676e49b1a203b245212594d89a67cc99a0b8b32dcc6c8ae3049ad42934",
+      "seq": 52651,
+      "ts": "2026-11-28T13:56:59Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

@@ -1,0 +1,676 @@
+{
+  "asset_id": "flags_v3.TOL",
+  "family": "flag",
+  "generated_at": "2026-11-27T15:07:48Z",
+  "last_install": {
+    "approval_id": "apr-e37a2ab259b80831",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/TOL.tga",
+        "pixels_sha256": "2dc3624828ed5acd4b6e702ed1f61a0f9525b2e20d4410fcfd0d3c6948a6e2d2",
+        "sha256": "e683a78ff921aa68553616833bfcbe949377e73ef87e21ceab09842cd35972eb"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/TOL.tga",
+        "pixels_sha256": "1377e32a6b2d18590b90b60dd60db7d9d5007b3de895bcaf0526834710b5134f",
+        "sha256": "30ade69e246abc25d2f47c55920143d32211f6ebaefd1b37ddb29f4139d68c36"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/TOL.tga",
+        "pixels_sha256": "c75afa210021dd26209b3e54e8fd0c0384242dad8f9f0949483aa85e42f16735",
+        "sha256": "d6db24992c25e69ab5c8480b80713fb6789f2f64082aaa43210b538a48b0bccd"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.TOL-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": "flags_v3.TOL-v1",
+      "asset_id": "flags_v3.TOL",
+      "data": {
+        "asset": "TOL",
+        "asset_id": "flags_v3.TOL",
+        "candidate_id": "flags_v3.TOL-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": 0.0,
+          "basis": "imported file, no provider call",
+          "estimated_usd": 0.0,
+          "funding": "local",
+          "reserved_usd": 0.0,
+          "usage_unknown": false
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": null,
+        "model": "import",
+        "note": "imported from docs/assets/flags_v2_prod/source_png/prod_731-v2.png",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/TOL-v1.png",
+        "pixels_sha256": "cf8c62b84099b9f96d471cece366e1dc58e219724c65b0c28fe9f12fcf7c9342",
+        "plan_hash": null,
+        "plan_id": null,
+        "profile": {
+          "hash": "ba1a1e0fa616dc19f693f4b40c8fb831cbd1163778bfd7882005b1711e9e6eaf",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d"
+        },
+        "prompt_sha256": "",
+        "provider": "import",
+        "provider_request_id": null,
+        "references": [],
+        "request_hash": "f19bdb9a780da0fcd73ea20a9d9add44befd7b5794ebcfa185fdef3812099605",
+        "sha256": "f19bdb9a780da0fcd73ea20a9d9add44befd7b5794ebcfa185fdef3812099605",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": null,
+        "version": 1
+      },
+      "hash": "967427ba4d059210c5cefb3bfa5e6da414cadaf50efe78bc80b2baadbf39cd2d",
+      "kind": "imported",
+      "prev": "338b2792d8a05f805c35e7fb95ef37b2a8f9b6236a4f05feed8966a023126b64",
+      "seq": 25663,
+      "ts": "2026-11-27T14:55:40Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL-v1-p1",
+      "asset_id": "flags_v3.TOL",
+      "data": {
+        "artifact_id": "flags_v3.TOL-v1-p1",
+        "asset_id": "flags_v3.TOL",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/TOL-v1-p1_medium.png",
+            "pixels_sha256": "1377e32a6b2d18590b90b60dd60db7d9d5007b3de895bcaf0526834710b5134f",
+            "sha256": "7bc1b51d68382c63d33c4858bda25a047e5123759bfe48fbbcd8917f2214b720",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/TOL-v1-p1_small.png",
+            "pixels_sha256": "c75afa210021dd26209b3e54e8fd0c0384242dad8f9f0949483aa85e42f16735",
+            "sha256": "8876deb60470eaa94f4cd8a58bc5e36ecbd9cdb26c669de787852206261fb673",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/TOL-v1-p1.png",
+        "pixels_sha256": "2dc3624828ed5acd4b6e702ed1f61a0f9525b2e20d4410fcfd0d3c6948a6e2d2",
+        "profile": {
+          "hash": "ba1a1e0fa616dc19f693f4b40c8fb831cbd1163778bfd7882005b1711e9e6eaf",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "8e2488d1c41227511d7031ff158e471f992d640f4c377834a372765149d2f92e",
+              "name": "flag_ladder",
+              "output_sha256": "2dc3624828ed5acd4b6e702ed1f61a0f9525b2e20d4410fcfd0d3c6948a6e2d2"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "6b990592f878ae68b1d9f83672b1d6a36a326e623041d439f1ab284107e5c28d",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.TOL-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "cf8c62b84099b9f96d471cece366e1dc58e219724c65b0c28fe9f12fcf7c9342",
+            "op": {
+              "height": 26,
+              "op": "crop_to_aspect",
+              "width": 41
+            },
+            "output_sha256": "8e2488d1c41227511d7031ff158e471f992d640f4c377834a372765149d2f92e",
+            "output_size": [
+              1536,
+              974
+            ]
+          },
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "8e2488d1c41227511d7031ff158e471f992d640f4c377834a372765149d2f92e",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "8e2488d1c41227511d7031ff158e471f992d640f4c377834a372765149d2f92e",
+            "output_size": [
+              1536,
+              974
+            ]
+          }
+        ]
+      },
+      "hash": "15405f0f83ce58d2d1299c64ba6ace93f9d4aa7a3f264bdfa9fa6fbc63a28812",
+      "kind": "processed",
+      "prev": "967427ba4d059210c5cefb3bfa5e6da414cadaf50efe78bc80b2baadbf39cd2d",
+      "seq": 25664,
+      "ts": "2026-11-27T14:55:41Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL-v1-p1",
+      "asset_id": "flags_v3.TOL",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "hue_blue",
+                  "z": 2.115
+                },
+                {
+                  "dimension": "edge_density",
+                  "z": 2.071
+                },
+                {
+                  "dimension": "lab_b_mean",
+                  "z": -1.634
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.024
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.02, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "ba1a1e0fa616dc19f693f4b40c8fb831cbd1163778bfd7882005b1711e9e6eaf",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d"
+        },
+        "sha256": "4726ef2b1ccfdb2ca53954233f7dd7accdfdf3275c597246ee492e3089428822",
+        "status": "pass",
+        "target": "flags_v3.TOL-v1-p1",
+        "warnings": 0
+      },
+      "hash": "1cc502a0193902e0b66ced0ced12f4df06d8c4c89aab1cc10964e7a3575bf25f",
+      "kind": "validated",
+      "prev": "5f260b6ea21ce3e1cdc0a5bcd318125a9a3e82b61c2b9ca8f4fea43c9eb8bf23",
+      "seq": 25667,
+      "ts": "2026-11-27T14:55:47Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL-v1-p1",
+      "asset_id": "flags_v3.TOL",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark"
+        ],
+        "sha256": "4726ef2b1ccfdb2ca53954233f7dd7accdfdf3275c597246ee492e3089428822",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_TOL-v1-p1-preview-v1.png",
+        "sheet_sha256": "06b6d159ae42b2126d0e2aeaf21fec3566affee582ce5f0ab8bde415c62923f2",
+        "target": "flags_v3.TOL-v1-p1",
+        "vanilla_check": {
+          "checked_ranges": [
+            {
+              "checked": true,
+              "feature": "saturation_mean",
+              "max": 1.5,
+              "median": 0.6735,
+              "min": -0.5
+            },
+            {
+              "checked": true,
+              "feature": "alpha_coverage",
+              "max": 1.03,
+              "median": 1.0,
+              "min": 0.97
+            },
+            {
+              "checked": true,
+              "feature": "border_opacity",
+              "max": 1.03,
+              "median": 1.0,
+              "min": 0.97
+            },
+            {
+              "checked": true,
+              "feature": "subject_span",
+              "max": 1.03,
+              "median": 1.0,
+              "min": 0.97
+            },
+            {
+              "checked": true,
+              "feature": "subject_center_x",
+              "max": 0.53,
+              "median": 0.5,
+              "min": 0.47
+            },
+            {
+              "checked": true,
+              "feature": "subject_center_y",
+              "max": 0.53,
+              "median": 0.5,
+              "min": 0.47
+            },
+            {
+              "checked": true,
+              "feature": "subject_aspect",
+              "max": 1.6569,
+              "median": 1.5769,
+              "min": 1.4969
+            },
+            {
+              "checked": true,
+              "feature": "box_fill",
+              "max": 1.04,
+              "median": 1.0,
+              "min": 0.96
+            },
+            {
+              "checked": true,
+              "feature": "hull_fill",
+              "max": 1.04,
+              "median": 1.0,
+              "min": 0.96
+            },
+            {
+              "checked": true,
+              "feature": "mirror_symmetry",
+              "max": 1.04,
+              "median": 1.0,
+              "min": 0.96
+            },
+            {
+              "checked": true,
+              "feature": "top_band_saturation",
+              "max": 1.5,
+              "median": 0.8546,
+              "min": -0.5
+            },
+            {
+              "checked": true,
+              "feature": "mid_tone_share",
+              "max": 1.3725,
+              "median": 0.2114,
+              "min": -0.4575
+            },
+            {
+              "checked": true,
+              "feature": "ellipse_fill",
+              "max": 1.04,
+              "median": 1.0,
+              "min": 0.96
+            }
+          ],
+          "compared_with": "the whole family",
+          "family": "flag",
+          "features": {
+            "alpha_coverage": 1.0,
+            "backdrop_glow": 0.2889,
+            "backdrop_lightness": 16.8098,
+            "backdrop_yellow": -56.8921,
+            "border_opacity": 1.0,
+            "box_fill": 1.0,
+            "bright_share": 0.2026,
+            "dark_share": 0.0,
+            "edge_density": 0.4283,
+            "ellipse_fill": 1.0,
+            "hull_fill": 1.0,
+            "lightness_mean": 39.8964,
+            "lightness_spread": 31.5827,
+            "mid_tone_share": 0.7678,
+            "mirror_symmetry": 1.0,
+            "outline_share": 0.8333,
+            "palette_colours": 13.0,
+            "rim_warm_metal_share": 0.0,
+            "saturation_mean": 0.6506,
+            "saturation_spread": 0.4206,
+            "soft_alpha_share": 0.0,
+            "subject_aspect": 1.5769,
+            "subject_center_x": 0.5,
+            "subject_center_y": 0.5,
+            "subject_span": 1.0,
+            "top_band_saturation": 0.7405,
+            "value_mean": 0.6039,
+            "value_spread": 0.1896,
+            "warm_metal_share": 0.0002
+          },
+          "game_version": "1.20.0.0",
+          "outside": [],
+          "reference_set": {
+            "kind": "vanilla",
+            "rule": "vanilla_match_v2"
+          },
+          "status": "pass",
+          "subfamily": null,
+          "vanilla_images": 400,
+          "version": "vanilla_match_v2"
+        },
+        "vanilla_sheet": {
+          "layout": "top row: the candidate (under the light bar) then the vanilla references at native size on dark; bottom row: the same, enlarged",
+          "note": "Written outside the mod: the sheet can hold vanilla pixels, and the tool never copies vanilla art into a mod.",
+          "path": "C:\\Users\\klimp\\AppData\\Local\\hoi4-imagegen\\cache\\vanilla-compare\\100a2bdda9cf\\flags_v3_TOL-v1-p1-preview-vanilla-da9cb5b6.png",
+          "reference_set": {
+            "kind": "vanilla",
+            "rule": "vanilla_match_v2"
+          },
+          "references": [
+            {
+              "frame": null,
+              "path": "C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV/gfx/flags/MAY_communism.tga",
+              "sha256": "d1c558e5e5d88c5a02e76590a55eda83ea005be2fe8dca843fb671d538dbb887"
+            },
+            {
+              "frame": null,
+              "path": "C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV/gfx/flags/NOR_communism.tga",
+              "sha256": "0632dee929d5ff171df0a7c96a7286836a335114141f0826edf16cc03bda553f"
+            },
+            {
+              "frame": null,
+              "path": "C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV/gfx/flags/ZIM_democratic.tga",
+              "sha256": "c050854cc6b325d1e4e56a45fa9cc8af518a688e249bc5daa23150616df7c333"
+            },
+            {
+              "frame": null,
+              "path": "C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV/gfx/flags/CHI_democratic.tga",
+              "sha256": "68f68d507752fc5e545f034e9c3fea456e16b8eb834bc5da3ed59546311f2b14"
+            },
+            {
+              "frame": null,
+              "path": "C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV/gfx/flags/DEN_communism.tga",
+              "sha256": "dd752d7cee4b30bf5fbb8940145d0147ff4131a465a908bcd9ae3500277325c9"
+            },
+            {
+              "frame": null,
+              "path": "C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV/gfx/flags/PER_fascism.tga",
+              "sha256": "daf7e82dbf62089ac88fc974b5d95f13ab94896cd27b7a9fc865c1e3cea2c9a1"
+            }
+          ],
+          "scale": 3,
+          "sha256": "da9cb5b6e8725615c0426390cc8bceb425646fbb49248e34446edd9ca16e3119",
+          "size": [
+            1834,
+            244
+          ]
+        }
+      },
+      "hash": "bae025593765a4aecbd256f8cff6659b2c8f54e458fc62b87f72f2e5cd2caf9e",
+      "kind": "previewed",
+      "prev": "a8306039d55af53302d08954a9545d7f2ead71aa7b94c8e4e86179b7f59ea180",
+      "seq": 25833,
+      "ts": "2026-11-27T15:07:09Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL-v1-p1",
+      "asset_id": "flags_v3.TOL",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-e37a2ab259b80831",
+        "family": "flag",
+        "notes": "c220 concept 20, accepted by the owner (answer 247); checked at full size, 41x26 and 10x7 on c220_1 to c220_3",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "4726ef2b1ccfdb2ca53954233f7dd7accdfdf3275c597246ee492e3089428822",
+        "target": "flags_v3.TOL-v1-p1",
+        "vanilla_check": {
+          "checked_ranges": [
+            {
+              "checked": true,
+              "feature": "saturation_mean",
+              "max": 1.5,
+              "median": 0.6735,
+              "min": -0.5
+            },
+            {
+              "checked": true,
+              "feature": "alpha_coverage",
+              "max": 1.03,
+              "median": 1.0,
+              "min": 0.97
+            },
+            {
+              "checked": true,
+              "feature": "border_opacity",
+              "max": 1.03,
+              "median": 1.0,
+              "min": 0.97
+            },
+            {
+              "checked": true,
+              "feature": "subject_span",
+              "max": 1.03,
+              "median": 1.0,
+              "min": 0.97
+            },
+            {
+              "checked": true,
+              "feature": "subject_center_x",
+              "max": 0.53,
+              "median": 0.5,
+              "min": 0.47
+            },
+            {
+              "checked": true,
+              "feature": "subject_center_y",
+              "max": 0.53,
+              "median": 0.5,
+              "min": 0.47
+            },
+            {
+              "checked": true,
+              "feature": "subject_aspect",
+              "max": 1.6569,
+              "median": 1.5769,
+              "min": 1.4969
+            },
+            {
+              "checked": true,
+              "feature": "box_fill",
+              "max": 1.04,
+              "median": 1.0,
+              "min": 0.96
+            },
+            {
+              "checked": true,
+              "feature": "hull_fill",
+              "max": 1.04,
+              "median": 1.0,
+              "min": 0.96
+            },
+            {
+              "checked": true,
+              "feature": "mirror_symmetry",
+              "max": 1.04,
+              "median": 1.0,
+              "min": 0.96
+            },
+            {
+              "checked": true,
+              "feature": "top_band_saturation",
+              "max": 1.5,
+              "median": 0.8546,
+              "min": -0.5
+            },
+            {
+              "checked": true,
+              "feature": "mid_tone_share",
+              "max": 1.3725,
+              "median": 0.2114,
+              "min": -0.4575
+            },
+            {
+              "checked": true,
+              "feature": "ellipse_fill",
+              "max": 1.04,
+              "median": 1.0,
+              "min": 0.96
+            }
+          ],
+          "compared_with": "the whole family",
+          "family": "flag",
+          "features": {
+            "alpha_coverage": 1.0,
+            "backdrop_glow": 0.2889,
+            "backdrop_lightness": 16.8098,
+            "backdrop_yellow": -56.8921,
+            "border_opacity": 1.0,
+            "box_fill": 1.0,
+            "bright_share": 0.2026,
+            "dark_share": 0.0,
+            "edge_density": 0.4283,
+            "ellipse_fill": 1.0,
+            "hull_fill": 1.0,
+            "lightness_mean": 39.8964,
+            "lightness_spread": 31.5827,
+            "mid_tone_share": 0.7678,
+            "mirror_symmetry": 1.0,
+            "outline_share": 0.8333,
+            "palette_colours": 13.0,
+            "rim_warm_metal_share": 0.0,
+            "saturation_mean": 0.6506,
+            "saturation_spread": 0.4206,
+            "soft_alpha_share": 0.0,
+            "subject_aspect": 1.5769,
+            "subject_center_x": 0.5,
+            "subject_center_y": 0.5,
+            "subject_span": 1.0,
+            "top_band_saturation": 0.7405,
+            "value_mean": 0.6039,
+            "value_spread": 0.1896,
+            "warm_metal_share": 0.0002
+          },
+          "game_version": "1.20.0.0",
+          "outside": [],
+          "reference_set": {
+            "kind": "vanilla",
+            "rule": "vanilla_match_v2"
+          },
+          "status": "pass",
+          "subfamily": null,
+          "vanilla_images": 400,
+          "version": "vanilla_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "pass"
+        },
+        "verdict": "approved"
+      },
+      "hash": "c31cf5b0ccc6a5896f2caf9c246cd6d3c587640f7fe642d1c930c2dec1ca3744",
+      "kind": "reviewed",
+      "prev": "bae025593765a4aecbd256f8cff6659b2c8f54e458fc62b87f72f2e5cd2caf9e",
+      "seq": 25834,
+      "ts": "2026-11-27T15:07:10Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL-v1-p1",
+      "asset_id": "flags_v3.TOL",
+      "data": {
+        "approval_id": "apr-e37a2ab259b80831",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/TOL.tga",
+            "pixels_sha256": "2dc3624828ed5acd4b6e702ed1f61a0f9525b2e20d4410fcfd0d3c6948a6e2d2",
+            "sha256": "e683a78ff921aa68553616833bfcbe949377e73ef87e21ceab09842cd35972eb"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/TOL.tga",
+            "pixels_sha256": "1377e32a6b2d18590b90b60dd60db7d9d5007b3de895bcaf0526834710b5134f",
+            "sha256": "30ade69e246abc25d2f47c55920143d32211f6ebaefd1b37ddb29f4139d68c36"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/TOL.tga",
+            "pixels_sha256": "c75afa210021dd26209b3e54e8fd0c0384242dad8f9f0949483aa85e42f16735",
+            "sha256": "d6db24992c25e69ab5c8480b80713fb6789f2f64082aaa43210b538a48b0bccd"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.TOL-v1-p1"
+      },
+      "hash": "69167a9812dbca94409f6729de9d383639f68ebe86ecce3e6f8b14b667c2b3bc",
+      "kind": "installed",
+      "prev": "22e5b8e852c33dd7b481858bbb95078d56afaf32a726c0d85747961617ad9a98",
+      "seq": 25847,
+      "ts": "2026-11-27T15:07:48Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

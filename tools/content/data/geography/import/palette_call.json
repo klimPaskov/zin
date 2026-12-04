@@ -1,0 +1,139 @@
+{
+ "tool": "hoi4_map_rewrite",
+ "arguments": {
+  "workspaceId": "zin",
+  "preview": true,
+  "operations": [
+   {
+    "id": "world",
+    "kind": "create_world",
+    "width": 5120,
+    "height": 2560,
+    "edge": {
+     "mode": "wall",
+     "polarPx": 0,
+     "wallTerrain": "auto"
+    },
+    "reference": {
+     "imagePath": ".tmp/drawing_surface/create_world_input.png",
+     "palette": [
+      {
+       "kind": "sea",
+       "color": {
+        "r": 20,
+        "g": 60,
+        "b": 200
+       }
+      },
+      {
+       "kind": "plains",
+       "color": {
+        "r": 130,
+        "g": 205,
+        "b": 60
+       }
+      },
+      {
+       "kind": "forest",
+       "color": {
+        "r": 20,
+        "g": 120,
+        "b": 40
+       }
+      },
+      {
+       "kind": "desert",
+       "color": {
+        "r": 235,
+        "g": 205,
+        "b": 40
+       }
+      },
+      {
+       "kind": "mountain",
+       "color": {
+        "r": 150,
+        "g": 150,
+        "b": 150
+       }
+      },
+      {
+       "kind": "snow",
+       "color": {
+        "r": 245,
+        "g": 245,
+        "b": 250
+       }
+      },
+      {
+       "kind": "lake",
+       "color": {
+        "r": 40,
+        "g": 170,
+        "b": 240
+       }
+      },
+      {
+       "kind": "volcano",
+       "color": {
+        "r": 200,
+        "g": 30,
+        "b": 30
+       }
+      },
+      {
+       "kind": "hills",
+       "color": {
+        "r": 150,
+        "g": 90,
+        "b": 40
+       }
+      },
+      {
+       "kind": "marsh",
+       "color": {
+        "r": 0,
+        "g": 95,
+        "b": 95
+       }
+      },
+      {
+       "kind": "jungle",
+       "color": {
+        "r": 40,
+        "g": 190,
+        "b": 160
+       }
+      },
+      {
+       "kind": "impassable_mountain",
+       "color": {
+        "r": 90,
+        "g": 72,
+        "b": 72
+       }
+      }
+     ],
+     "paletteMatch": "exact",
+     "fit": "frame"
+    },
+    "geographyPath": ".tmp/drawing_surface/geography.json",
+    "relief": {
+     "painted": {
+      "falloffPx": 24
+     }
+    },
+    "partitionTuning": {
+     "lakeArea": 27000
+    },
+    "look": "vanilla-temperate",
+    "inheritedContinents": "drop",
+    "permanentSnow": {
+     "iceCapLatitude": 0.97,
+     "peakHeight": 230,
+     "paintedHeight": 250
+    }
+   }
+  ]
+ }
+}

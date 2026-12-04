@@ -1,0 +1,124 @@
+diff --git a/tools/content/data/ui/reskin.json b/tools/content/data/ui/reskin.json
+index f66bf36ff..59bf35881 100644
+--- a/tools/content/data/ui/reskin.json
++++ b/tools/content/data/ui/reskin.json
+@@ -29395,7 +29395,7 @@
+ {"name":"GFX_transport_plane_equipment_medium","disposition":"U","reason":"content_technology_picture"},
+ {"name":"GFX_trench_warfare_medium","disposition":"U","reason":"content_technology_picture"},
+ {"name":"GFX_trigger_no","disposition":"R","family":"texticons","sheet":"icons-text-2","cells":["tx_trigger_no"],"fit":"contain","alpha":"cell","luma":"free","tranche":10},
+-{"name":"GFX_trigger_yes","disposition":"R","family":"texticons","sheet":"icons-text-3","cells":["tx_trigger_yes"],"fit":"contain","alpha":"cell","luma":"free","tranche":10},
++{"name":"GFX_trigger_yes","disposition":"R","family":"texticons","sheet":"icons-text-2","cells":["tx_trigger_yes"],"fit":"contain","alpha":"cell","luma":"free","tranche":10},
+ {"name":"GFX_troop_transport_target_icon","disposition":"U","reason":"content_landmark"},
+ {"name":"GFX_tut_10_img_1","disposition":"H","reason":"hidden_dlc"},
+ {"name":"GFX_tut_1_img_1","disposition":"H","reason":"hidden_dlc"},
+diff --git a/tools/content/data/ui/sheets/icons-resources.json b/tools/content/data/ui/sheets/icons-resources.json
+index 3d2fe0fbd..1380606fd 100644
+--- a/tools/content/data/ui/sheets/icons-resources.json
++++ b/tools/content/data/ui/sheets/icons-resources.json
+@@ -23,7 +23,8 @@
+    "key": "res_02",
+    "subject": "a resource icon, Timber: a stack of logs",
+    "lum": "mid",
+-   "luma": 125.7
++   "luma": 125.7,
++   "design": "dark"
+   },
+   {
+    "key": "res_03",
+@@ -35,13 +36,15 @@
+    "key": "res_04",
+    "subject": "a resource icon, Stone: a quarried block",
+    "lum": "mid",
+-   "luma": 102.5
++   "luma": 102.5,
++   "design": "dark"
+   },
+   {
+    "key": "res_05",
+    "subject": "a resource icon, Iron: an ingot",
+    "lum": "mid",
+-   "luma": 107
++   "luma": 107,
++   "design": "dark"
+   },
+   {
+    "key": "res_06",
+@@ -54,7 +57,8 @@
+    "key": "res_07",
+    "subject": "a resource icon, Grain: a wheat sheaf",
+    "lum": "mid",
+-   "luma": 124.3
++   "luma": 124.3,
++   "design": "dark"
+   }
+  ],
+  "tranche": 8
+diff --git a/tools/content/data/ui/sheets/icons-text-2.json b/tools/content/data/ui/sheets/icons-text-2.json
+index c9d7c5982..821c464d2 100644
+--- a/tools/content/data/ui/sheets/icons-text-2.json
++++ b/tools/content/data/ui/sheets/icons-text-2.json
+@@ -86,12 +86,6 @@
+    "lum": "dark",
+    "luma": 73
+   },
+-  {
+-   "key": "tx_naval_dominance_texticon",
+-   "subject": "a small inline glyph meaning \"naval dominance texticon\"",
+-   "lum": "dark",
+-   "luma": 82.5
+-  },
+   {
+    "key": "tx_navy_experience_20x20",
+    "subject": "a small inline glyph meaning \"navy experience 20x20\"",
+@@ -235,6 +229,11 @@
+    "subject": "a small inline glyph meaning \"trigger no\"",
+    "lum": "dark",
+    "luma": 82.2
++  },
++  {
++   "key": "tx_trigger_yes",
++   "subject": "a small inline glyph meaning \"trigger yes\"",
++   "lum": "dark"
+   }
+  ],
+  "tranche": 10
+diff --git a/tools/content/data/ui/sheets/icons-text-3.json b/tools/content/data/ui/sheets/icons-text-3.json
+index 200aaeb2f..e867e5a06 100644
+--- a/tools/content/data/ui/sheets/icons-text-3.json
++++ b/tools/content/data/ui/sheets/icons-text-3.json
+@@ -12,12 +12,6 @@
+  "group": "texticons",
+  "needs": [],
+  "cells": [
+-  {
+-   "key": "tx_trigger_yes",
+-   "subject": "a small inline glyph meaning \"trigger yes\"",
+-   "lum": "dark",
+-   "luma": 82
+-  },
+   {
+    "key": "tx_unit_amphibious_tank_icon_small_1",
+    "subject": "a small inline glyph meaning \"unit amphibious tank\", state 1 of 2",
+diff --git a/tools/content/data/ui/sheets/icons-topbar.json b/tools/content/data/ui/sheets/icons-topbar.json
+index 9279efb4b..8e4642808 100644
+--- a/tools/content/data/ui/sheets/icons-topbar.json
++++ b/tools/content/data/ui/sheets/icons-topbar.json
+@@ -170,18 +170,6 @@
+    "lum": "dark",
+    "luma": 60
+   },
+-  {
+-   "key": "tb_international_market_normal",
+-   "subject": "a toolbar button plate with an emblem of a coin purse, at rest, no lettering",
+-   "lum": "dark",
+-   "luma": 46.6
+-  },
+-  {
+-   "key": "tb_international_market_hover",
+-   "subject": "a toolbar button plate with an emblem of a coin purse, one step brighter, no lettering",
+-   "lum": "dark",
+-   "luma": 67.1
+-  },
+   {
+    "key": "tb_production_normal",
+    "subject": "a toolbar button plate with an emblem of an anvil, at rest, no lettering",

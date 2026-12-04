@@ -1,0 +1,1992 @@
+{
+ "about": "Sample states of the windows a lane renders for the owner (tools/ui_preview/README.md). Per window: `values` (an engine-bound element's text as \"<element>.text\", a variable or a scripted-localisation token by name, `<element>.visible`, `.frame`), `lists` (a native or dynamic list's rows; each row may name its `entryContainer` and give row-scoped element values), `visibility`, `localisation` and `scenario` (date, country, flags). A value is a plain string, or { \"text\": ..., \"tone\": \"neutral\" | \"safe\" | \"warning\" | \"crisis\" } to draw it in that tone's colour code (lib/value_colours.mjs), as the game does. Values are plausible for Aenor in early 1748, the start. Render-stage only: nothing here reaches the mod.",
+ "defaults": {
+  "country": {
+   "tag": "AEN"
+  },
+  "date": "1748.3.1"
+ },
+ "windows": {
+  "countrytradeview": {
+   "about": "Commerce at the start: Aenor's six goods (gathered, brought in, sent out, spells, work lines, spare; one short), five realms that trade with it, the Trade Steward's budget of 6 guild workshops. The realm filter's rows are the engine's and are left for the economy lane (a finding until then). The Priority button reads \"Order\" from tools/content/data/text/trade.windows.json, which the full build turns into a replacement key; until it is applied, the scenario carries the word.",
+   "values": {
+    "auto_import_budget_txt.text": {
+     "text": "6",
+     "tone": "neutral"
+    }
+   },
+   "lists": {
+    "trade_grid": [
+     {
+      "id": 1,
+      "entryContainer": "country_trade_entry",
+      "countryScope": true,
+      "countryTag": "KIL",
+      "ideology": "neutrality",
+      "country.text": "Kilinti",
+      "exported.text": {
+       "text": "3",
+       "tone": "neutral"
+      },
+      "available_export.text": {
+       "text": "6",
+       "tone": "neutral"
+      },
+      "convoys.text": {
+       "text": "1",
+       "tone": "neutral"
+      }
+     },
+     {
+      "id": 2,
+      "entryContainer": "country_trade_entry",
+      "countryScope": true,
+      "countryTag": "DLD",
+      "ideology": "neutrality",
+      "country.text": "Daldar",
+      "exported.text": {
+       "text": "2",
+       "tone": "neutral"
+      },
+      "available_export.text": {
+       "text": "4",
+       "tone": "neutral"
+      },
+      "convoys.text": {
+       "text": "1",
+       "tone": "neutral"
+      }
+     },
+     {
+      "id": 3,
+      "entryContainer": "country_trade_entry",
+      "countryScope": true,
+      "countryTag": "GOL",
+      "ideology": "neutrality",
+      "country.text": "Goldoroth",
+      "exported.text": {
+       "text": "0",
+       "tone": "neutral"
+      },
+      "available_export.text": {
+       "text": "9",
+       "tone": "neutral"
+      },
+      "convoys.text": {
+       "text": "0",
+       "tone": "neutral"
+      }
+     },
+     {
+      "id": 4,
+      "entryContainer": "country_trade_entry",
+      "countryScope": true,
+      "countryTag": "HNH",
+      "ideology": "neutrality",
+      "country.text": "Hunhun",
+      "exported.text": {
+       "text": "1",
+       "tone": "neutral"
+      },
+      "available_export.text": {
+       "text": "3",
+       "tone": "neutral"
+      },
+      "convoys.text": {
+       "text": "1",
+       "tone": "neutral"
+      }
+     },
+     {
+      "id": 5,
+      "entryContainer": "country_trade_entry",
+      "countryScope": true,
+      "countryTag": "DND",
+      "ideology": "neutrality",
+      "country.text": "Dondor",
+      "exported.text": {
+       "text": "0",
+       "tone": "neutral"
+      },
+      "available_export.text": {
+       "text": "5",
+       "tone": "neutral"
+      },
+      "convoys.text": {
+       "text": "0",
+       "tone": "neutral"
+      }
+     }
+    ],
+    "resources/resources_grid": [
+     {
+      "id": 1,
+      "entryContainer": "resources_info_entry",
+      "resources_icon.frame": 1,
+      "produced.text": {
+       "text": "24",
+       "tone": "neutral"
+      },
+      "imported.text": {
+       "text": "0",
+       "tone": "neutral"
+      },
+      "exported.text": {
+       "text": "2",
+       "tone": "neutral"
+      },
+      "special_project.text": {
+       "text": "0",
+       "tone": "neutral"
+      },
+      "production_line.text": {
+       "text": "14",
+       "tone": "neutral"
+      },
+      "needed.text": {
+       "text": "+8",
+       "tone": "safe"
+      },
+      "balance.text": {
+       "text": "+8",
+       "tone": "safe"
+      }
+     },
+     {
+      "id": 2,
+      "entryContainer": "resources_info_entry",
+      "resources_icon.frame": 2,
+      "produced.text": {
+       "text": "11",
+       "tone": "neutral"
+      },
+      "imported.text": {
+       "text": "4",
+       "tone": "neutral"
+      },
+      "exported.text": {
+       "text": "0",
+       "tone": "neutral"
+      },
+      "special_project.text": {
+       "text": "0",
+       "tone": "neutral"
+      },
+      "production_line.text": {
+       "text": "13",
+       "tone": "neutral"
+      },
+      "needed.text": {
+       "text": "+2",
+       "tone": "safe"
+      },
+      "balance.text": {
+       "text": "+2",
+       "tone": "safe"
+      }
+     },
+     {
+      "id": 3,
+      "entryContainer": "resources_info_entry",
+      "resources_icon.frame": 3,
+      "produced.text": {
+       "text": "6",
+       "tone": "neutral"
+      },
+      "imported.text": {
+       "text": "0",
+       "tone": "neutral"
+      },
+      "exported.text": {
+       "text": "0",
+       "tone": "neutral"
+      },
+      "special_project.text": {
+       "text": "2",
+       "tone": "neutral"
+      },
+      "production_line.text": {
+       "text": "3",
+       "tone": "neutral"
+      },
+      "needed.text": {
+       "text": "+1",
+       "tone": "safe"
+      },
+      "balance.text": {
+       "text": "+1",
+       "tone": "safe"
+      }
+     },
+     {
+      "id": 4,
+      "entryContainer": "resources_info_entry",
+      "resources_icon.frame": 4,
+      "produced.text": {
+       "text": "9",
+       "tone": "neutral"
+      },
+      "imported.text": {
+       "text": "2",
+       "tone": "neutral"
+      },
+      "exported.text": {
+       "text": "0",
+       "tone": "neutral"
+      },
+      "special_project.text": {
+       "text": "0",
+       "tone": "neutral"
+      },
+      "production_line.text": {
+       "text": "10",
+       "tone": "neutral"
+      },
+      "needed.text": {
+       "text": "+1",
+       "tone": "safe"
+      },
+      "balance.text": {
+       "text": "+1",
+       "tone": "safe"
+      }
+     },
+     {
+      "id": 5,
+      "entryContainer": "resources_info_entry",
+      "resources_icon.frame": 5,
+      "produced.text": {
+       "text": "3",
+       "tone": "neutral"
+      },
+      "imported.text": {
+       "text": "0",
+       "tone": "neutral"
+      },
+      "exported.text": {
+       "text": "0",
+       "tone": "neutral"
+      },
+      "special_project.text": {
+       "text": "0",
+       "tone": "neutral"
+      },
+      "production_line.text": {
+       "text": "5",
+       "tone": "neutral"
+      },
+      "needed.text": {
+       "text": "-2",
+       "tone": "crisis"
+      },
+      "balance.text": {
+       "text": "-2",
+       "tone": "crisis"
+      }
+     },
+     {
+      "id": 6,
+      "entryContainer": "resources_info_entry",
+      "resources_icon.frame": 6,
+      "produced.text": {
+       "text": "14",
+       "tone": "neutral"
+      },
+      "imported.text": {
+       "text": "0",
+       "tone": "neutral"
+      },
+      "exported.text": {
+       "text": "4",
+       "tone": "neutral"
+      },
+      "special_project.text": {
+       "text": "0",
+       "tone": "neutral"
+      },
+      "production_line.text": {
+       "text": "6",
+       "tone": "neutral"
+      },
+      "needed.text": {
+       "text": "+4",
+       "tone": "safe"
+      },
+      "balance.text": {
+       "text": "+4",
+       "tone": "safe"
+      }
+     }
+    ],
+    "filters/resources_grid": [
+     {
+      "id": 1,
+      "entryContainer": "resources_filter_entry",
+      "icon.frame": 1
+     },
+     {
+      "id": 2,
+      "entryContainer": "resources_filter_entry",
+      "icon.frame": 2
+     },
+     {
+      "id": 3,
+      "entryContainer": "resources_filter_entry",
+      "icon.frame": 3
+     },
+     {
+      "id": 4,
+      "entryContainer": "resources_filter_entry",
+      "icon.frame": 4
+     },
+     {
+      "id": 5,
+      "entryContainer": "resources_filter_entry",
+      "icon.frame": 5
+     },
+     {
+      "id": 6,
+      "entryContainer": "resources_filter_entry",
+      "icon.frame": 6
+     }
+    ],
+    "country_filters_grid": [
+     {
+      "id": 1,
+      "entryContainer": "filter_entry",
+      "name.text": "Beyond the Rift"
+     },
+     {
+      "id": 2,
+      "entryContainer": "filter_entry",
+      "name.text": "The Cold West"
+     },
+     {
+      "id": 3,
+      "entryContainer": "filter_entry",
+      "name.text": "The Heartlands"
+     },
+     {
+      "id": 4,
+      "entryContainer": "filter_entry",
+      "name.text": "League"
+     },
+     {
+      "id": 5,
+      "entryContainer": "filter_entry",
+      "name.text": "Vassal"
+     }
+    ]
+   },
+   "localisation": {
+    "TRADE_AUTO_IMPORT_PRIORITY_OPEN": "Order"
+   }
+  },
+  "zin_court_window": {
+   "about": "The Golden Court (lib/mech_court_gui.mjs), its first tab, Aenor at the start: the court in the ordinary rot (70 of 100), the temples' favour at 65, the Golden Cause at 20 and the King's ornament, the King sound. The defined texts are given as the game resolves them (lib/value_colours.mjs tones: warning amber, safe gold).",
+   "values": {
+    "zin_court_corr_figure": "§O70§! of 100",
+    "zin_court_corr_word": "§OThe ordinary rot§!\\n30 to 80",
+    "zin_court_temple_figure": "§O65§! of 100",
+    "zin_court_temple_label": "Temple Favour",
+    "zin_court_temple_word": "How many offices are held by friends of the temples.",
+    "zin_aenor_lost_cause": "20",
+    "zin_court_cause_path": "It is the King's ornament.",
+    "zin_court_health_word": "§Ysound§!",
+    "zin_ui_corr_rise": 29,
+    "zin_ui_temple_rise": 34,
+    "zin_ui_cause_rise": 77
+   },
+   "visibility": {
+    "zin_court_window": true,
+    "zin_court_corr_figure": true,
+    "zin_court_corr_pillar": true,
+    "zin_court_corr_pillar_shaft": true,
+    "zin_court_corr_pillar_fill": true,
+    "zin_court_corr_pillar_plaque": true,
+    "zin_court_corr_label": true,
+    "zin_court_corr_word": true,
+    "zin_court_temple_figure": true,
+    "zin_court_temple_pillar": true,
+    "zin_court_temple_pillar_shaft": true,
+    "zin_court_temple_pillar_fill": true,
+    "zin_court_temple_pillar_plaque": true,
+    "zin_court_temple_label": true,
+    "zin_court_temple_word": true,
+    "zin_court_cause_figure": true,
+    "zin_court_cause_pillar": true,
+    "zin_court_cause_pillar_shaft": true,
+    "zin_court_cause_pillar_fill": true,
+    "zin_court_cause_pillar_plaque": true,
+    "zin_court_cause_label": true,
+    "zin_court_cause_word": true,
+    "zin_court_note_plaque": true,
+    "zin_court_note": true,
+    "zin_court_health": true,
+    "zin_court_avg": false,
+    "zin_court_dominions_head_1": false,
+    "zin_court_dominions_head_2": false,
+    "zin_court_dominions_head_3": false,
+    "zin_court_dominions_1_1": false,
+    "zin_court_dominions_1_2": false,
+    "zin_court_dominions_1_3": false,
+    "zin_court_dominions_2_1": false,
+    "zin_court_dominions_2_2": false,
+    "zin_court_dominions_2_3": false,
+    "zin_court_dominions_3_1": false,
+    "zin_court_dominions_3_2": false,
+    "zin_court_dominions_3_3": false,
+    "zin_court_dominions_4_1": false,
+    "zin_court_dominions_4_2": false,
+    "zin_court_dominions_4_3": false,
+    "zin_court_dominions_5_1": false,
+    "zin_court_dominions_5_2": false,
+    "zin_court_dominions_5_3": false,
+    "zin_court_dominions_6_1": false,
+    "zin_court_dominions_6_2": false,
+    "zin_court_dominions_6_3": false,
+    "zin_court_ruling": false,
+    "zin_court_c_court": false,
+    "zin_court_c_court_meter": false,
+    "zin_court_c_court_meter_groove": false,
+    "zin_court_c_court_meter_fill": false,
+    "zin_court_c_court_meter_mark_1": false,
+    "zin_court_c_court_meter_mark_2": false,
+    "zin_court_c_faithful": false,
+    "zin_court_c_faithful_meter": false,
+    "zin_court_c_faithful_meter_groove": false,
+    "zin_court_c_faithful_meter_fill": false,
+    "zin_court_c_faithful_meter_mark_1": false,
+    "zin_court_c_faithful_meter_mark_2": false,
+    "zin_court_c_dominions": false,
+    "zin_court_c_dominions_meter": false,
+    "zin_court_c_dominions_meter_groove": false,
+    "zin_court_c_dominions_meter_fill": false,
+    "zin_court_c_dominions_meter_mark_1": false,
+    "zin_court_c_dominions_meter_mark_2": false,
+    "zin_court_c_host": false,
+    "zin_court_c_host_meter": false,
+    "zin_court_c_host_meter_groove": false,
+    "zin_court_c_host_meter_fill": false,
+    "zin_court_c_host_meter_mark_1": false,
+    "zin_court_c_host_meter_mark_2": false,
+    "zin_court_thirty": false,
+    "zin_court_crown_head": false,
+    "zin_court_crown_afrit_dead": false,
+    "zin_court_crown_named": false,
+    "zin_court_crown_returned": false,
+    "zin_court_crown_parim": false,
+    "zin_court_crown_date": false,
+    "zin_court_page": false,
+    "zin_court_page_prev": false,
+    "zin_court_page_next": false,
+    "zin_court_tab_1": false,
+    "zin_court_tab_1_on": true,
+    "zin_court_tab_2": true,
+    "zin_court_tab_2_on": false,
+    "zin_court_tab_3": true,
+    "zin_court_tab_3_on": false,
+    "zin_court_tab_4": true,
+    "zin_court_tab_4_on": false
+   }
+  },
+  "zin_realm_window": {
+   "about": "The realm page as Aenor sees it at the start (modules/ui.mjs; the panels' main-window place, 840 wide): its people, its alignment and its rule, the texts the realm's scripted localisation picks for Aenor (Men; the ruling party fascism, ZIN's Dominion; King Edranel the Golden, leader ideology zin_dom_court).",
+   "scenario": {
+    "flags": {
+     "zin_realm_open": true
+    }
+   },
+   "visibility": {
+    "zin_realm_window": true
+   },
+   "values": {
+    "ROOT.GetName": "Aenor",
+    "ROOT.zin_people_name": "Men",
+    "ROOT.zin_people_text": "Mortal folk: numerous, adaptable and short-lived.",
+    "ROOT.zin_alignment_name": "Dominion",
+    "ROOT.GetLeader": "King Edranel the Golden",
+    "ROOT.zin_stance_name": "Golden Court",
+    "ROOT.zin_stance_text": "A court of gold, favour and sold offices."
+   }
+  },
+  "countrydeploymentview": {
+   "about": "Raise & Muster at the start (b1 d9): the six deployment lines the list always shows, and nothing mustering, so the notice and the picture stand under them. The icons the engine sets per line (spear, anvil, wagon, hood, helm, ship) are not set by a sample and draw the base picture.",
+   "values": {},
+   "lists": {
+    "deployments_list_gridbox": [
+     {
+      "id": 1,
+      "entryContainer": "deploy_entry",
+      "name.text": "Reinforcements"
+     },
+     {
+      "id": 2,
+      "entryContainer": "deploy_entry",
+      "name.text": "Upgrades"
+     },
+     {
+      "id": 3,
+      "entryContainer": "deploy_entry",
+      "name.text": "Pack Trains"
+     },
+     {
+      "id": 4,
+      "entryContainer": "deploy_entry",
+      "name.text": "Schemes"
+     },
+     {
+      "id": 5,
+      "entryContainer": "deploy_entry",
+      "name.text": "Garrisons"
+     },
+     {
+      "id": 6,
+      "entryContainer": "deploy_entry",
+      "name.text": "Forays"
+     }
+    ]
+   }
+  },
+  "templatedeploymentwindow": {
+   "about": "Host Rolls at the start (b1 d9): six host rolls, none retired, the special forces count 0 of 24; the symbol picker is closed.",
+   "values": {
+    "special_forces_cap.text": {
+     "text": "0/24",
+     "tone": "neutral"
+    }
+   },
+   "visibility": {
+    "div_templ_custom_icon_view": false
+   },
+   "lists": {
+    "templates_grid": [
+     {
+      "id": 1,
+      "entryContainer": "named_division_template_entry",
+      "name.text": "Wall Garrison",
+      "template_cap.text": {
+       "text": "0/10",
+       "tone": "neutral"
+      }
+     },
+     {
+      "id": 2,
+      "entryContainer": "named_division_template_entry",
+      "name.text": "Line Host",
+      "template_cap.text": {
+       "text": "0/10",
+       "tone": "neutral"
+      }
+     },
+     {
+      "id": 3,
+      "entryContainer": "named_division_template_entry",
+      "name.text": "Knight Host",
+      "template_cap.text": {
+       "text": "0/10",
+       "tone": "neutral"
+      }
+     },
+     {
+      "id": 4,
+      "entryContainer": "named_division_template_entry",
+      "name.text": "Siege Park",
+      "template_cap.text": {
+       "text": "0/10",
+       "tone": "neutral"
+      }
+     },
+     {
+      "id": 5,
+      "entryContainer": "named_division_template_entry",
+      "name.text": "Riders",
+      "template_cap.text": {
+       "text": "0/10",
+       "tone": "neutral"
+      }
+     },
+     {
+      "id": 6,
+      "entryContainer": "named_division_template_entry",
+      "name.text": "Levy Garrison",
+      "template_cap.text": {
+       "text": "0/10",
+       "tone": "neutral"
+      }
+     }
+    ]
+   }
+  },
+  "countrylogisticsview": {
+   "about": "Carriage at the start (b1 d10): four gear lines, the resource strip, nothing produced yet (arms and bows are short).",
+   "values": {},
+   "lists": {
+    "materiel_grid": [
+     {
+      "id": 1,
+      "entryContainer": "logistics_overview_land_equipment_entry",
+      "equipment_type.text": "Arms",
+      "produced.text": {
+       "text": "0.0",
+       "tone": "neutral"
+      },
+      "needs.text": {
+       "text": "274",
+       "tone": "neutral"
+      },
+      "balance.text": {
+       "text": "-274.9",
+       "tone": "crisis"
+      },
+      "in_stock.text": {
+       "text": "+17.5K",
+       "tone": "neutral"
+      }
+     },
+     {
+      "id": 2,
+      "entryContainer": "logistics_overview_land_equipment_entry",
+      "equipment_type.text": "Bows and Crossbows",
+      "produced.text": {
+       "text": "0.0",
+       "tone": "neutral"
+      },
+      "needs.text": {
+       "text": "124",
+       "tone": "neutral"
+      },
+      "balance.text": {
+       "text": "-124.9",
+       "tone": "crisis"
+      },
+      "in_stock.text": {
+       "text": "+4.0K",
+       "tone": "neutral"
+      }
+     },
+     {
+      "id": 3,
+      "entryContainer": "logistics_overview_land_equipment_entry",
+      "equipment_type.text": "Wagon Trains",
+      "produced.text": {
+       "text": "0.0",
+       "tone": "neutral"
+      },
+      "needs.text": {
+       "text": "0.0",
+       "tone": "neutral"
+      },
+      "balance.text": {
+       "text": "0.0",
+       "tone": "neutral"
+      },
+      "in_stock.text": {
+       "text": "+267",
+       "tone": "neutral"
+      }
+     },
+     {
+      "id": 4,
+      "entryContainer": "logistics_overview_naval_equipment_entry",
+      "equipment_type.text": "Merchant Fleets",
+      "produced.text": {
+       "text": "0.0",
+       "tone": "neutral"
+      },
+      "needs.text": {
+       "text": "0.0",
+       "tone": "neutral"
+      },
+      "balance.text": {
+       "text": "0.0",
+       "tone": "neutral"
+      },
+      "in_stock.text": {
+       "text": "+70",
+       "tone": "neutral"
+      }
+     }
+    ],
+    "resources_grid": [
+     {
+      "id": 1,
+      "entryContainer": "logistics_overview_resource_item",
+      "icon.frame": 1,
+      "value.text": {
+       "text": "0",
+       "tone": "neutral"
+      }
+     },
+     {
+      "id": 2,
+      "entryContainer": "logistics_overview_resource_item",
+      "icon.frame": 2,
+      "value.text": {
+       "text": "0",
+       "tone": "neutral"
+      }
+     },
+     {
+      "id": 3,
+      "entryContainer": "logistics_overview_resource_item",
+      "icon.frame": 3,
+      "value.text": {
+       "text": "0",
+       "tone": "neutral"
+      }
+     },
+     {
+      "id": 4,
+      "entryContainer": "logistics_overview_resource_item",
+      "icon.frame": 4,
+      "value.text": {
+       "text": "0",
+       "tone": "neutral"
+      }
+     },
+     {
+      "id": 5,
+      "entryContainer": "logistics_overview_resource_item",
+      "icon.frame": 5,
+      "value.text": {
+       "text": "46",
+       "tone": "neutral"
+      }
+     },
+     {
+      "id": 6,
+      "entryContainer": "logistics_overview_resource_item",
+      "icon.frame": 6,
+      "value.text": {
+       "text": "0",
+       "tone": "neutral"
+      }
+     },
+     {
+      "id": 7,
+      "entryContainer": "logistics_overview_resource_item",
+      "icon.frame": 7,
+      "value.text": {
+       "text": "-32",
+       "tone": "crisis"
+      }
+     }
+    ]
+   }
+  },
+  "countrytechnologyview": {
+   "about": "Study at the start (b1 d4): four empty study slots, no scholars' groups, limited bonuses 0 and study speed +24 per cent.",
+   "values": {
+    "limited_research_bonus_value.text": {
+     "text": "0",
+     "tone": "neutral"
+    },
+    "research_speed_value.text": {
+     "text": "+24%",
+     "tone": "safe"
+    }
+   },
+   "visibility": {
+    "research_groups_grid": false
+   },
+   "lists": {
+    "research_slots_grid": [
+     {
+      "id": 1,
+      "entryContainer": "research_slot_entry",
+      "title.text": "Choose an art to study"
+     },
+     {
+      "id": 2,
+      "entryContainer": "research_slot_entry",
+      "title.text": "Choose an art to study"
+     },
+     {
+      "id": 3,
+      "entryContainer": "research_slot_entry",
+      "title.text": "Choose an art to study"
+     },
+     {
+      "id": 4,
+      "entryContainer": "research_slot_entry",
+      "title.text": "Choose an art to study"
+     }
+    ]
+   }
+  },
+  "focus_finished_popup_window": {
+   "about": "Focus Completed as b1 d33 shows it: the title and the focus's name (the focus picture is the engine's and draws the unknown one).",
+   "values": {
+    "title.text": "Focus Completed",
+    "focus_name.text": "The Golden Court"
+   }
+  },
+  "EventWindow": {
+   "about": "The event window (modules/ui_dialogs.mjs EVENT_WINDOW, data/ui/event_window_c.json) as the owner saw it in 'The Claimants' (zin_realm.13, events/zin_realm.txt): its title, its text, its picture and its three options.",
+   "values": {
+    "Title.text": "The Claimants",
+    "Description.text": "The claimants have come to court with their banners, their lawyers and rather more armed men than a lawsuit needs. The council of the realm may choose among them, a captain with a host behind him may settle it by taking the crown, and the claimants are ready to settle it in the field if nobody else will.",
+    "event_picture.image": "GFX_zin_evt_generic_court"
+   },
+   "lists": {
+    "options_grid": [
+     {
+      "id": 0,
+      "entryContainer": "event_option_entry",
+      "Name.text": "Let the council choose the best of them."
+     },
+     {
+      "id": 1,
+      "entryContainer": "event_option_entry",
+      "Name.text": "Let the captain-general take the crown."
+     },
+     {
+      "id": 2,
+      "entryContainer": "event_option_entry",
+      "Name.text": "Let the claimants settle it in the field."
+     }
+    ]
+   }
+  },
+  "topbar": {
+   "about": "The top bar of Aenor at the start (lane A, owner answer 208): the seven values and the five lesser values as the concept shows them, the longest date the engine writes in the Taveron's months (its full month names) (localisation/replace/00_zin_calendar_l_english.yml), one decision waiting; the other button counters and their circles are off, as the game hides a zero; the game runs (the paused date's red overlay is off, as the concept draws it); and the music controls' slide-out is closed, as it is until the playlist button opens it.",
+   "values": {
+    "pol_power.text": "198",
+    "stability.text": "74%",
+    "war_support.text": "48%",
+    "manpower.text": "107.59K",
+    "industrial_capacity.text": "122",
+    "fuel_value.text": ">5.0 y",
+    "supply_value.text": "100%",
+    "convoys_count.text": "70",
+    "command_power_value.text": "36",
+    "experience_value.text": "150",
+    "navy_experience_value.text": "100",
+    "air_experience_value.text": "0",
+    "DateText.text": "23:00, 28 Glernaen, 1748",
+    "decisionview_amount_to_take_items.text": "3"
+   },
+   "visibility": {
+    "initiative_text": false,
+    "intelview_ops_prepared_or_completed_items": false,
+    "prototype_rewards_aquired": false,
+    "non_delivering_contract_amount": false,
+    "reopen_ingame_lobby_label": false,
+    "toggle_music_commands_win": false,
+    "intelview_ops_prepared_or_completed_bg": false,
+    "prototype_rewards_aquired_bg": false,
+    "non_delivering_contract_amount_bg": false,
+    "pause_button_date_paused": false
+   }
+  },
+  "EventWindow_long": {
+   "about": "The event window with an overlong text and six options (owner answer 219; render.mjs EventWindow --sample EventWindow_long): the text scrolls on the kit's text slider, the options start under the text plate.",
+   "values": {
+    "Title.text": "The Claimants",
+    "Description.text": "The claimants have come to court with their banners, their lawyers and rather more armed men than a lawsuit needs. The council of the realm may choose among them, a captain with a host behind him may settle it by taking the crown, and the claimants are ready to settle it in the field if nobody else will. The old king's will names no heir; his seal lies broken in the chancery and three copies of his last letter say three different things. The merchants of the river towns have closed their counting houses until the matter is decided, and the bishops have called a fast that nobody is keeping. Whatever the council decides, someone in this hall will not accept it.",
+    "event_picture.image": "GFX_zin_evt_generic_court"
+   },
+   "lists": {
+    "options_grid": [
+     {
+      "id": 0,
+      "entryContainer": "event_option_entry",
+      "Name.text": "Let the council choose the best of them."
+     },
+     {
+      "id": 1,
+      "entryContainer": "event_option_entry",
+      "Name.text": "Let the captain-general take the crown."
+     },
+     {
+      "id": 2,
+      "entryContainer": "event_option_entry",
+      "Name.text": "Let the claimants settle it in the field."
+     },
+     {
+      "id": 3,
+      "entryContainer": "event_option_entry",
+      "Name.text": "Divide the realm among the three of them."
+     },
+     {
+      "id": 4,
+      "entryContainer": "event_option_entry",
+      "Name.text": "Send for the old king's brother from exile."
+     },
+     {
+      "id": 5,
+      "entryContainer": "event_option_entry",
+      "Name.text": "Call the great assembly of every town and hold."
+     }
+    ]
+   }
+  },
+  "countrydiplomacyview": {
+   "about": "Lane D: the diplomacy window's country list, its actions and its filters, so the opinion figures show on the grounds they stand on. The values are plausible for Aenor at the start (answer 201).",
+   "values": {},
+   "lists": {
+    "countries_grid": [
+     {
+      "id": 1,
+      "entryContainer": "diplomacy_country_list_country_entry",
+      "countryScope": true,
+      "countryTag": "KIL",
+      "ideology": "neutrality",
+      "name.text": "Kilinti",
+      "our_opinion.text": "+60",
+      "their_opinion.text": "+45"
+     },
+     {
+      "id": 2,
+      "entryContainer": "diplomacy_country_list_country_entry",
+      "countryScope": true,
+      "countryTag": "DLD",
+      "ideology": "neutrality",
+      "name.text": "Daldar",
+      "our_opinion.text": "+25",
+      "their_opinion.text": "+10"
+     },
+     {
+      "id": 3,
+      "entryContainer": "diplomacy_country_list_country_entry",
+      "countryScope": true,
+      "countryTag": "GOL",
+      "ideology": "neutrality",
+      "name.text": "Goldoroth",
+      "our_opinion.text": "-20",
+      "their_opinion.text": "-35"
+     },
+     {
+      "id": 4,
+      "entryContainer": "diplomacy_country_list_country_entry",
+      "countryScope": true,
+      "countryTag": "HNH",
+      "ideology": "neutrality",
+      "name.text": "Hunhun",
+      "our_opinion.text": "+5",
+      "their_opinion.text": "0"
+     },
+     {
+      "id": 5,
+      "entryContainer": "diplomacy_country_list_country_entry",
+      "countryScope": true,
+      "countryTag": "DND",
+      "ideology": "neutrality",
+      "name.text": "Dondor",
+      "our_opinion.text": "-60",
+      "their_opinion.text": "-80"
+     },
+     {
+      "id": 6,
+      "entryContainer": "diplomacy_country_list_country_entry",
+      "countryScope": true,
+      "countryTag": "KIL",
+      "ideology": "neutrality",
+      "name.text": "Kilinti",
+      "our_opinion.text": "+60",
+      "their_opinion.text": "+45"
+     }
+    ],
+    "actions_grid": [
+     {
+      "id": 1,
+      "entryContainer": "diplomacy_action_entry",
+      "name.text": "Send Envoys"
+     },
+     {
+      "id": 2,
+      "entryContainer": "diplomacy_action_entry",
+      "name.text": "Declare War"
+     },
+     {
+      "id": 3,
+      "entryContainer": "diplomacy_action_entry",
+      "name.text": "Offer a Pact"
+     },
+     {
+      "id": 4,
+      "entryContainer": "diplomacy_action_entry",
+      "name.text": "Request Passage"
+     },
+     {
+      "id": 5,
+      "entryContainer": "diplomacy_action_entry",
+      "name.text": "Open Trade"
+     }
+    ],
+    "filters_grid": [
+     {
+      "id": 1,
+      "entryContainer": "diplomacy_country_list_filter_entry",
+      "name.text": "Neighbours"
+     },
+     {
+      "id": 2,
+      "entryContainer": "diplomacy_country_list_filter_entry",
+      "name.text": "Allies"
+     },
+     {
+      "id": 3,
+      "entryContainer": "diplomacy_country_list_filter_entry",
+      "name.text": "Rivals"
+     }
+    ]
+   }
+  },
+  "theatre_selection_window": {
+   "about": "Lane D: the theatre selector's list, three theatres with their groups, so its row and its figures can be judged.",
+   "values": {},
+   "lists": {
+    "elements_list": [
+     {
+      "id": 1,
+      "entryContainer": "theatre_selection_entry",
+      "name.text": "Waters of Tarwe-Doun"
+     },
+     {
+      "id": 2,
+      "entryContainer": "theatre_selection_entry",
+      "name.text": "Waters of Brenn-Sudd"
+     },
+     {
+      "id": 3,
+      "entryContainer": "theatre_selection_entry",
+      "name.text": "Waters of Garth-Tanu"
+     }
+    ]
+   }
+  },
+  "country_doctrine_view": {
+   "about": "Lane D: the doctrines window's track grid, two tracks, so the bonus figures show on the grounds they stand on.",
+   "values": {},
+   "lists": {
+    "tracks_grid": [
+     {
+      "id": 1,
+      "entryContainer": "doctrine_track_item",
+      "bonus_text.text": "-10%"
+     },
+     {
+      "id": 2,
+      "entryContainer": "doctrine_track_item",
+      "bonus_text.text": "+15%"
+     }
+    ]
+   }
+  },
+  "mainmenu_single_player": {
+   "about": "Lane C: the opening screen's Single Player panel. The Continue button's two flags (the last played realm's, filled by the engine from the last save) are left out of the picture: the sample has no save to read them from, and an unfilled flag icon draws as a dark blot.",
+   "values": {},
+   "visibility": {
+    "sp_continue_flag_left": false,
+    "sp_continue_flag_left_overlay": false,
+    "sp_continue_flag_right": false,
+    "sp_continue_flag_right_overlay": false
+   }
+  },
+  "country_doctrine_view_start": {
+   "about": "Lane C: the doctrines window as a realm opens it at the start (1 Thaw 4A 1748): The Shield Wall chosen, the four land tracks on their own backgrounds, no subdoctrine chosen (the slot's medallion, name and bonus are not drawn, the mastery count is 0). The seal and the caption stand in the empty slots (modules/ui_doctrine_slot.mjs). Stand-in: the game sets the tracks container's size by code, so the render stage lays it in its scratch copy (stage step doctrinestandin, never the mod's file); the track backgrounds are named per row as the game names them from each track's definition.",
+   "values": {
+    "grand_doctrine_name.text": "The Shield Wall",
+    "grand_doctrine_icon.image": "GFX_zin_gd_shield_wall_medium",
+    "rewards_grid.visible": false
+   },
+   "visibility": {
+    "no_grand_doctrine_info": false,
+    "grand_doctrine": true,
+    "preview_container": false,
+    "milestone_preview_highlight": false,
+    "sub_doctrine_icon": false,
+    "sub_doctrine_name": false,
+    "bonus_container": false,
+    "bonus_text": false,
+    "lock_icon": false
+   },
+   "localisation": {
+    "zin_doctrine_slot_caption": "Chosen with experience",
+    "zin_doctrine_slot_tt": "Each track holds one sub-doctrine, chosen with experience. A choice costs 100 experience."
+   },
+   "lists": {
+    "tracks_grid": [
+     { "id": 1, "entryContainer": "doctrine_track_item", "track_name.text": "Foot", "track_bg_image.image": "GFX_zin_track_foot_bg", "milestone_bg_icon.image": "GFX_zin_doctrine_decor_land", "milestone_icon.image": "GFX_zin_track_foot_icon", "mastery_text.text": "0" },
+     { "id": 2, "entryContainer": "doctrine_track_item", "track_name.text": "Siege", "track_bg_image.image": "GFX_zin_track_siege_bg", "milestone_bg_icon.image": "GFX_zin_doctrine_decor_land", "milestone_icon.image": "GFX_zin_track_siege_icon", "mastery_text.text": "0" },
+     { "id": 3, "entryContainer": "doctrine_track_item", "track_name.text": "Mounted and Kin", "track_bg_image.image": "GFX_zin_track_mounted_bg", "milestone_bg_icon.image": "GFX_zin_doctrine_decor_land", "milestone_icon.image": "GFX_zin_track_mounted_icon", "mastery_text.text": "0" },
+     { "id": 4, "entryContainer": "doctrine_track_item", "track_name.text": "Command", "track_bg_image.image": "GFX_zin_track_command_bg", "milestone_bg_icon.image": "GFX_zin_doctrine_decor_land", "milestone_icon.image": "GFX_zin_track_command_icon", "mastery_text.text": "0" }
+    ]
+   }
+  },
+  "country_doctrine_view_chosen": {
+   "about": "Lane C: the same window with a subdoctrine chosen in every slot (the engine's medallion, name and bonus drawn): the proof that nothing of the seal shows past the medallion. Stand-in: the game sets the tracks container's size by code, so the render stage lays it in its scratch copy (stage step doctrinestandin, never the mod's file); the track backgrounds are named per row as the game names them from each track's definition.",
+   "values": {
+    "grand_doctrine_name.text": "The Shield Wall",
+    "grand_doctrine_icon.image": "GFX_zin_gd_shield_wall_medium",
+    "rewards_grid.visible": false
+   },
+   "visibility": {
+    "no_grand_doctrine_info": false,
+    "grand_doctrine": true,
+    "preview_container": false,
+    "milestone_preview_highlight": false
+   },
+   "localisation": {
+    "zin_doctrine_slot_caption": "Chosen with experience",
+    "zin_doctrine_slot_tt": "Each track holds one sub-doctrine, chosen with experience. A choice costs 100 experience."
+   },
+   "lists": {
+    "tracks_grid": [
+     { "id": 1, "entryContainer": "doctrine_track_item", "track_name.text": "Foot", "track_bg_image.image": "GFX_zin_track_foot_bg", "milestone_bg_icon.image": "GFX_zin_doctrine_decor_land", "milestone_icon.image": "GFX_zin_track_foot_icon", "mastery_text.text": "40", "sub_doctrine_name.text": "Shield and Spear", "sub_doctrine_icon.image": "GFX_zin_sub_shield_and_spear_medium", "bonus_text.text": "+5%" },
+     { "id": 2, "entryContainer": "doctrine_track_item", "track_name.text": "Siege", "track_bg_image.image": "GFX_zin_track_siege_bg", "milestone_bg_icon.image": "GFX_zin_doctrine_decor_land", "milestone_icon.image": "GFX_zin_track_siege_icon", "mastery_text.text": "0", "sub_doctrine_name.text": "Siege Trains", "sub_doctrine_icon.image": "GFX_zin_sub_siege_trains_medium", "bonus_text.text": "+5%" },
+     { "id": 3, "entryContainer": "doctrine_track_item", "track_name.text": "Mounted and Kin", "track_bg_image.image": "GFX_zin_track_mounted_bg", "milestone_bg_icon.image": "GFX_zin_doctrine_decor_land", "milestone_icon.image": "GFX_zin_track_mounted_icon", "mastery_text.text": "0", "sub_doctrine_name.text": "Heavy Charge", "sub_doctrine_icon.image": "GFX_zin_sub_heavy_charge_medium", "bonus_text.text": "+5%" },
+     { "id": 4, "entryContainer": "doctrine_track_item", "track_name.text": "Command", "track_bg_image.image": "GFX_zin_track_command_bg", "milestone_bg_icon.image": "GFX_zin_doctrine_decor_land", "milestone_icon.image": "GFX_zin_track_command_icon", "mastery_text.text": "0", "sub_doctrine_name.text": "War Councils", "sub_doctrine_icon.image": "GFX_zin_sub_war_councils_medium", "bonus_text.text": "+5%" }
+    ]
+   }
+  },
+  "EventWindow_News": {
+   "about": "The news window (modules/ui_dialogs.mjs EVENT_WINDOW_NEWS) as b2 showed it (d30): 'The Kingdom of Light' (zin_afrit.21), its picture, text and one option.",
+   "values": {
+    "Title.text": "The Kingdom of Light",
+    "Description.text": "The temples of the Deliverer have proclaimed the Kingdom of Light: one realm of men under the One God, whose Chosen is Aurevan of the hermitage. The preachers say the Twelve were only old stories, and that the glory of the First Men will return to those who kneel. The Auric, the star in its circle, hangs over every House of the First Light, and bells rang for it from dawn to evening prayer.",
+    "event_picture.image": "GFX_zin_news_beat_veil_coronation_news"
+   },
+   "lists": {
+    "options_grid": [
+     {
+      "id": 0,
+      "entryContainer": "event_option_entry",
+      "Name.text": "A kingdom of light, they call it."
+     }
+    ]
+   }
+  },
+  "countrystateview": {
+   "about": "Lane B: the State view of Parim, Aenor's capital at the start (history/states/1011-Parim.txt): a metropolis of 10 slots with 3 arms works and 5 civilian works built, infrastructure 5, an eyrie of 2, victory points 25. Parim has no resources, no foreign claims, so those lists are hidden as play shows them. As b2 showed the real view (d60): the province line, the engine labels and the province buildings at nothing built; the condition icons, which the engine lays at the picture's right end and the renderer at their 0,0 over the province name, are hidden in the render only.",
+   "values": {
+    "state_name.text": "Parim",
+    "shared_slot_count.text": "8/10",
+    "victory_points.text": "25",
+    "owner.text": "State Owner",
+    "manpower.text": "1.18M",
+    "province.text": "Province: Town",
+    "state_claims.visible": false,
+    "state_resources_entries.visible": false,
+    "province_custom_icon_building_entries.visible": false,
+    "claims.text": "Foreign Claims",
+    "modifiers_mud_icon.visible": false,
+    "modifiers_snow_icons.visible": false,
+    "modifiers_weather_icons.visible": false,
+    "temperature_icons.visible": false,
+    "impassability_icon.visible": false,
+    "flooded_icon.visible": false,
+    "unplanned_offensive_icon.visible": false,
+    "the_great_wall_icon.visible": false
+   },
+   "lists": {
+    "state_building_entries": [
+     {
+      "id": 1,
+      "entryContainer": "state_building_entry",
+      "building_picture.frame": 3,
+      "level.text": "5",
+      "damage_bar.visible": false
+     },
+     {
+      "id": 2,
+      "entryContainer": "state_building_entry",
+      "building_picture.frame": 5,
+      "level.text": "2",
+      "damage_bar.visible": false
+     }
+    ],
+    "state_shared_slot_building_entries": [
+     {
+      "id": 1,
+      "entryContainer": "state_shared_slot_building_entry",
+      "damage_bar.visible": false,
+      "remove.visible": false,
+      "building_status_overlay.visible": false,
+      "building_picture.frame": 2
+     },
+     {
+      "id": 2,
+      "entryContainer": "state_shared_slot_building_entry",
+      "damage_bar.visible": false,
+      "remove.visible": false,
+      "building_status_overlay.visible": false,
+      "building_picture.frame": 2
+     },
+     {
+      "id": 3,
+      "entryContainer": "state_shared_slot_building_entry",
+      "damage_bar.visible": false,
+      "remove.visible": false,
+      "building_status_overlay.visible": false,
+      "building_picture.frame": 2
+     },
+     {
+      "id": 4,
+      "entryContainer": "state_shared_slot_building_entry",
+      "damage_bar.visible": false,
+      "remove.visible": false,
+      "building_status_overlay.visible": false,
+      "building_picture.frame": 1
+     },
+     {
+      "id": 5,
+      "entryContainer": "state_shared_slot_building_entry",
+      "damage_bar.visible": false,
+      "remove.visible": false,
+      "building_status_overlay.visible": false,
+      "building_picture.frame": 1
+     },
+     {
+      "id": 6,
+      "entryContainer": "state_shared_slot_building_entry",
+      "damage_bar.visible": false,
+      "remove.visible": false,
+      "building_status_overlay.visible": false,
+      "building_picture.frame": 1
+     },
+     {
+      "id": 7,
+      "entryContainer": "state_shared_slot_building_entry",
+      "damage_bar.visible": false,
+      "remove.visible": false,
+      "building_status_overlay.visible": false,
+      "building_picture.frame": 1
+     },
+     {
+      "id": 8,
+      "entryContainer": "state_shared_slot_building_entry",
+      "damage_bar.visible": false,
+      "remove.visible": false,
+      "building_status_overlay.visible": false,
+      "building_picture.frame": 1
+     },
+     {
+      "id": 9,
+      "entryContainer": "state_shared_slot_building_entry",
+      "damage_bar.visible": false,
+      "remove.visible": false,
+      "building_status_overlay.visible": false,
+      "building_picture.visible": false
+     },
+     {
+      "id": 10,
+      "entryContainer": "state_shared_slot_building_entry",
+      "damage_bar.visible": false,
+      "remove.visible": false,
+      "building_status_overlay.visible": false,
+      "building_picture.visible": false
+     }
+    ],
+    "state_owners": [
+     {
+      "id": 1,
+      "entryContainer": "state_stakeholder_entry",
+      "countryScope": true,
+      "countryTag": "AEN",
+      "flag_border_thick.visible": false,
+      "flag_exclamation_mark.visible": false
+     }
+    ],
+    "province_building_entries": [
+     {
+      "id": 1,
+      "entryContainer": "province_building_entry",
+      "building_picture.frame": 15,
+      "level.text": "0/1",
+      "damage_bar.visible": false
+     },
+     {
+      "id": 2,
+      "entryContainer": "province_building_entry",
+      "building_picture.frame": 7,
+      "level.text": "0/8",
+      "damage_bar.visible": false
+     }
+    ]
+   }
+  },
+  "countrystateview_clayridge": {
+   "about": "Lane B: the State view of Clayridge, an Aenor state at the start (history/states/857-Eastern Middle Lands II.txt): rural, 2 slots with one civilian work, infrastructure 2, steel 7, victory points 4, and a claim by Infous, so the resource and claim lists show filled. As b2 showed the real view (d60): the province line, the engine labels and the province buildings at nothing built; the condition icons, which the engine lays at the picture's right end and the renderer at their 0,0 over the province name, are hidden in the render only.",
+   "values": {
+    "state_name.text": "Clayridge",
+    "shared_slot_count.text": "1/2",
+    "victory_points.text": "4",
+    "owner.text": "State Owner",
+    "manpower.text": "124.59K",
+    "province.text": "Province: Plains",
+    "province_custom_icon_building_entries.visible": false,
+    "claims.text": "Foreign Claims",
+    "modifiers_mud_icon.visible": false,
+    "modifiers_snow_icons.visible": false,
+    "modifiers_weather_icons.visible": false,
+    "temperature_icons.visible": false,
+    "impassability_icon.visible": false,
+    "flooded_icon.visible": false,
+    "unplanned_offensive_icon.visible": false,
+    "the_great_wall_icon.visible": false
+   },
+   "lists": {
+    "state_building_entries": [
+     {
+      "id": 1,
+      "entryContainer": "state_building_entry",
+      "building_picture.frame": 3,
+      "level.text": "2",
+      "damage_bar.visible": false
+     }
+    ],
+    "state_shared_slot_building_entries": [
+     {
+      "id": 1,
+      "entryContainer": "state_shared_slot_building_entry",
+      "damage_bar.visible": false,
+      "remove.visible": false,
+      "building_status_overlay.visible": false,
+      "building_picture.frame": 1
+     },
+     {
+      "id": 2,
+      "entryContainer": "state_shared_slot_building_entry",
+      "damage_bar.visible": false,
+      "remove.visible": false,
+      "building_status_overlay.visible": false,
+      "building_picture.visible": false
+     }
+    ],
+    "state_resources_entries": [
+     {
+      "id": 1,
+      "entryContainer": "state_resource_entry",
+      "resource.frame": 5,
+      "amount.text": "7"
+     }
+    ],
+    "state_owners": [
+     {
+      "id": 1,
+      "entryContainer": "state_stakeholder_entry",
+      "countryScope": true,
+      "countryTag": "AEN",
+      "flag_border_thick.visible": false,
+      "flag_exclamation_mark.visible": false
+     }
+    ],
+    "state_claims": [
+     {
+      "id": 1,
+      "entryContainer": "claim_entry",
+      "countryScope": true,
+      "countryTag": "IFO"
+     }
+    ],
+    "province_building_entries": [
+     {
+      "id": 1,
+      "entryContainer": "province_building_entry",
+      "building_picture.frame": 15,
+      "level.text": "0/1",
+      "damage_bar.visible": false
+     },
+     {
+      "id": 2,
+      "entryContainer": "province_building_entry",
+      "building_picture.frame": 7,
+      "level.text": "0/8",
+      "damage_bar.visible": false
+     }
+    ]
+   }
+  },
+  "countryproductionlineview": {
+   "about": "Lane B: Craft at the start: Aenor's one work line (history/units/AEN_world.txt: Forged Blades, the first arms, on 1 workshop at 50 efficiency, 1 steel a workshop) and its resource strip (46 steel over its 124 states, 1 in use, the other goods none). The line's output is a plausible figure for 0.5 a piece.",
+   "values": {},
+   "lists": {
+    "resource_strip_container/resources_grid": [
+     {
+      "id": 1,
+      "entryContainer": "resource_strip_item",
+      "icon.frame": 1,
+      "value.text": "0",
+      "energy_ratio_anim.visible": false
+     },
+     {
+      "id": 2,
+      "entryContainer": "resource_strip_item",
+      "icon.frame": 2,
+      "value.text": "0",
+      "energy_ratio_anim.visible": false
+     },
+     {
+      "id": 3,
+      "entryContainer": "resource_strip_item",
+      "icon.frame": 3,
+      "value.text": "0",
+      "energy_ratio_anim.visible": false
+     },
+     {
+      "id": 4,
+      "entryContainer": "resource_strip_item",
+      "icon.frame": 4,
+      "value.text": "0",
+      "energy_ratio_anim.visible": false
+     },
+     {
+      "id": 5,
+      "entryContainer": "resource_strip_item",
+      "icon.frame": 5,
+      "value.text": "45",
+      "energy_ratio_anim.visible": false
+     },
+     {
+      "id": 6,
+      "entryContainer": "resource_strip_item",
+      "icon.frame": 6,
+      "value.text": "0",
+      "energy_ratio_anim.visible": false
+     },
+     {
+      "id": 7,
+      "entryContainer": "resource_strip_item",
+      "icon.frame": 7,
+      "value.text": "0",
+      "energy_ratio_anim.visible": false
+     }
+    ],
+    "item_grid": [
+     {
+      "id": 1,
+      "entryContainer": "production_military_line_entry",
+      "countryScope": true,
+      "countryTag": "AEN",
+      "priority.text": "1",
+      "name.text": "Forged Blades",
+      "general_name.text": "Arms",
+      "equipment_button.image": "GFX_zin_arms_equipment_1_medium",
+      "speed.text": "4.50",
+      "factories_used_txt.text": "1",
+      "total_need.visible": false,
+      "need_state_icon.visible": false,
+      "has_mio_background.visible": false,
+      "prod_line_glow.visible": false,
+      "convert.visible": false
+     }
+    ]
+   }
+  },
+  "career_profile_mod_achievements_section": {
+   "about": "The Deeds list as the career profile draws it: the section the engine lays inside the awards panel, with the nine deeds of the deep past (their own names and words); the engine sets each deed's icon from gfx/achievements, which the sample does not, so the icons draw the base picture, and the padlock overlay shows only on a deed the game rules rule out.",
+   "values": {
+    "section_title.text": "ZIN"
+   },
+   "lists": {
+    "achievements": [
+     {
+      "id": 1,
+      "entryContainer": "mod_achievement_item",
+      "name.text": "The Knots and the Stones Agree",
+      "description.text": "As an heir of the drowned low country, bring the cords and the cairn's count together and raise the stone from the Mothers' Mound, with every keeping asked for and none taken by force."
+     },
+     {
+      "id": 2,
+      "entryContainer": "mod_achievement_item",
+      "name.text": "Mothers' Rule Again",
+      "description.text": "As the Cursed Lands or the Bloody Forest, form the Moot of Mothers without ever speaking the river names or taking Parim."
+     },
+     {
+      "id": 3,
+      "entryContainer": "mod_achievement_item",
+      "name.text": "A Bridge Nobody Fought For",
+      "description.text": "As Alerhia, raise the Bridge Kingdom by the first day of 4A 1760 without ever joining the eastern coalition."
+     },
+     {
+      "id": 4,
+      "entryContainer": "mod_achievement_item",
+      "name.text": "The Oath of 2A 12 Kept",
+      "description.text": "As Erco, melt the diadem in the wall and still stand after the eastern invasion, in 4A 1760 or later."
+     },
+     {
+      "id": 5,
+      "entryContainer": "mod_achievement_item",
+      "name.text": "The Dark Crown That Outlived Its Master",
+      "description.text": "As Erco, raise the Kalioth Crown, pay the Old Tribute, and keep the crown after Volgan's body is destroyed."
+     },
+     {
+      "id": 6,
+      "entryContainer": "mod_achievement_item",
+      "name.text": "Four Doors, One King, No Key",
+      "description.text": "As a delving hold, see a Deep King chosen and the seal sworn, with all four holds standing in 4A 1760 or later."
+     },
+     {
+      "id": 7,
+      "entryContainer": "mod_achievement_item",
+      "name.text": "A Harbour of the Living Again",
+      "description.text": "As Adel or Nondondor, relight the Cursed Square without any sickness coming out of the wrecks, and proclaim the Sea-Roads."
+     },
+     {
+      "id": 8,
+      "entryContainer": "mod_achievement_item",
+      "name.text": "Sun Over the Ice",
+      "description.text": "As Coldor, take the Sun Crown and hold the Neck Road through the Western Crossing, without Melkgard ever holding the hearth-stone."
+     },
+     {
+      "id": 9,
+      "entryContainer": "mod_achievement_item",
+      "name.text": "The Door Shut Again",
+      "description.text": "As the Deep King's hold, open a Sea-Door, wake what lies below, and shut the door again before it is too late."
+     }
+    ]
+   },
+   "visibility": {
+    "unavailable_overlay": false
+   }
+  },
+  "zin_mantle_display_window": {
+  "about": "Lane D: the Mantle of Aen display (modules/ui_mantle.mjs) in the middle of the Second Mantling: seven crowns, seven different standings (Leimon free, Arcedor claimant, Merandor sworn to the Heir, Eronola folded, Avenora crowned, Torenor Mantled, Aenoro sworn to the Lamp), so every plaque form shows.",
+  "scenario": {
+   "flags": {
+    "zin_mantle_open": true,
+    "zin_mantle_holder": true,
+    "zin_mantle_proclaimed": false
+   },
+   "variables": {
+    "global.zin_mantle_count": 1,
+    "global.zin_mantle_needed": 4,
+    "global.zin_mantle_right_1": 40,
+    "global.zin_mantle_standing_1": 2,
+    "global.zin_mantle_right_2": 30,
+    "global.zin_mantle_standing_2": 5,
+    "global.zin_mantle_right_3": 60,
+    "global.zin_mantle_standing_3": 4,
+    "global.zin_mantle_right_4": 0,
+    "global.zin_mantle_standing_4": 0,
+    "global.zin_mantle_right_5": 70,
+    "global.zin_mantle_standing_5": 1,
+    "global.zin_mantle_right_6": 100,
+    "global.zin_mantle_standing_6": 6,
+    "global.zin_mantle_right_7": 50,
+    "global.zin_mantle_standing_7": 3
+   }
+  },
+  "values": {
+   "zin_mantle_arch_count.text": "1 of 7 mantled",
+   "zin_mantle_arch_needed.text": "4 needed",
+   "zin_mantle_p1_value.text": "40",
+   "zin_mantle_p1_word.text": "Free",
+   "zin_mantle_p2_value.text": "30",
+   "zin_mantle_p2_word.text": "Claimant",
+   "zin_mantle_p3_value.text": "60",
+   "zin_mantle_p3_word.text": "Heir",
+   "zin_mantle_p4_value.text": "0",
+   "zin_mantle_p4_word.text": "Folded",
+   "zin_mantle_p5_value.text": "70",
+   "zin_mantle_p5_word.text": "Crowned",
+   "zin_mantle_p6_value.text": "100",
+   "zin_mantle_p6_word.text": "Mantled",
+   "zin_mantle_p7_value.text": "50",
+   "zin_mantle_p7_word.text": "Lamp"
+  }
+ },
+ "zin_mantle_display_proclaimed": {
+  "about": "Lane D: the same display once the Second Mantling is proclaimed: seven crowns Mantled, the closed ring and the banner.",
+  "scenario": {
+   "flags": {
+    "zin_mantle_open": true,
+    "zin_mantle_holder": true,
+    "zin_mantle_proclaimed": true
+   },
+   "variables": {
+    "global.zin_mantle_count": 7,
+    "global.zin_mantle_needed": 4,
+    "global.zin_mantle_right_1": 100,
+    "global.zin_mantle_standing_1": 6,
+    "global.zin_mantle_right_2": 100,
+    "global.zin_mantle_standing_2": 6,
+    "global.zin_mantle_right_3": 100,
+    "global.zin_mantle_standing_3": 6,
+    "global.zin_mantle_right_4": 100,
+    "global.zin_mantle_standing_4": 6,
+    "global.zin_mantle_right_5": 100,
+    "global.zin_mantle_standing_5": 6,
+    "global.zin_mantle_right_6": 100,
+    "global.zin_mantle_standing_6": 6,
+    "global.zin_mantle_right_7": 100,
+    "global.zin_mantle_standing_7": 6
+   }
+  },
+  "values": {
+   "zin_mantle_arch_count.text": "7 of 7 mantled",
+   "zin_mantle_arch_needed.text": "4 needed",
+   "zin_mantle_p1_value.text": "100",
+   "zin_mantle_p1_word.text": "Mantled",
+   "zin_mantle_p2_value.text": "100",
+   "zin_mantle_p2_word.text": "Mantled",
+   "zin_mantle_p3_value.text": "100",
+   "zin_mantle_p3_word.text": "Mantled",
+   "zin_mantle_p4_value.text": "100",
+   "zin_mantle_p4_word.text": "Mantled",
+   "zin_mantle_p5_value.text": "100",
+   "zin_mantle_p5_word.text": "Mantled",
+   "zin_mantle_p6_value.text": "100",
+   "zin_mantle_p6_word.text": "Mantled",
+   "zin_mantle_p7_value.text": "100",
+   "zin_mantle_p7_word.text": "Mantled"
+  }
+ },
+ "countrystateview_f14": {
+  "about": "Lane D, F14: the province panel (countrystateview) as the playtest of 28 November showed it: Isabaelot of Lerendor, a plains province, two unlocked slots of 25 (one building, one open), the five building counters of the capture, one owner flag, one foreign claim, 73.97K people and one state modifier.",
+  "values": {
+   "state_name.text": "Isabaelot",
+   "province.text": "Province: Plains",
+   "manpower.text": "73.97K",
+   "shared_slot_count.text": "2/25 Unlocked Slots",
+   "owner.text": "State Owner",
+   "claims.text": "Foreign Claims",
+   "victory_points.text": "0",
+   "energy_text.text": "0",
+   "state_modifiers.text": "State Modifiers",
+   "state_claims.visible": true,
+   "state_resources_entries.visible": false,
+   "province_building_entries.visible": true,
+   "province_custom_icon_building_entries.visible": false
+  },
+  "lists": {
+   "state_building_entries": [
+    {
+     "id": 1,
+     "entryContainer": "state_building_entry",
+     "building_picture.frame": 1,
+     "level.text": "2/5",
+     "damage_bar.visible": false
+    },
+    {
+     "id": 2,
+     "entryContainer": "state_building_entry",
+     "building_picture.frame": 2,
+     "level.text": "0/0",
+     "damage_bar.visible": false
+    },
+    {
+     "id": 3,
+     "entryContainer": "state_building_entry",
+     "building_picture.frame": 3,
+     "level.text": "0/0",
+     "damage_bar.visible": false
+    },
+    {
+     "id": 4,
+     "entryContainer": "state_building_entry",
+     "building_picture.frame": 4,
+     "level.text": "0/4",
+     "damage_bar.visible": false
+    },
+    {
+     "id": 5,
+     "entryContainer": "state_building_entry",
+     "building_picture.frame": 5,
+     "level.text": "1/5",
+     "damage_bar.visible": false
+    }
+   ],
+   "state_shared_slot_building_entries": [
+    {
+     "id": 1,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 3
+    },
+    {
+     "id": 2,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 3,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 4,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 5,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 6,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 7,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 8,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 9,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 10,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 11,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 12,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 13,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 14,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 15,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 16,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 17,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 18,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 19,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 20,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 21,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 22,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 23,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 24,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    },
+    {
+     "id": 25,
+     "entryContainer": "state_shared_slot_building_entry",
+     "damage_bar.visible": false,
+     "remove.visible": false,
+     "building_status_overlay.visible": false,
+     "building_picture.frame": 2
+    }
+   ],
+   "state_owners": [
+    {
+     "id": 1,
+     "entryContainer": "state_stakeholder_entry",
+     "countryTag": "LER"
+    }
+   ],
+   "state_claims": [
+    {
+     "id": 1,
+     "entryContainer": "state_stakeholder_entry",
+     "countryTag": "KIL"
+    }
+   ],
+   "province_building_entries": [
+    {
+     "id": 1,
+     "entryContainer": "province_building_entry",
+     "building_picture.frame": 1,
+     "level.text": "0/1",
+     "damage_bar.visible": false
+    },
+    {
+     "id": 2,
+     "entryContainer": "province_building_entry",
+     "building_picture.frame": 2,
+     "level.text": "0/8",
+     "damage_bar.visible": false
+    }
+   ]
+  }
+ },
+ "navalregionview": {
+  "about": "Lane D, F14: the sea region panel (navalregionview) in a storm: the Leren Sea with our twelve ships and four convoys, a fifth of the air and fifteen in a hundred of the mines ours, the enemy with three to eight ships and a twentieth of the air.",
+  "values": {
+   "region_name.text": "Leren Sea",
+   "ship_text.text": "12",
+   "convoys_text.text": "4",
+   "plane_text.text": "20%",
+   "mine_text.text": "15%",
+   "enemy_ship_text.text": "3-8",
+   "enemy_convoys_text.text": "0",
+   "enemy_plane_text.text": "5%",
+   "enemy_mine_text.text": "0%",
+   "naval_access_text.text": "Access"
+  }
+ },
+ "new_faction_window": {
+   "about": "Lane D: the charter chooser with three charters, so the well, its slider and the charter cards show on their grounds.",
+   "values": {},
+   "lists": {
+    "faction_template_grid": [
+     {
+      "id": 1,
+      "entryContainer": "new_faction_template_item",
+      "name.text": "The Hearth League",
+      "manifest_name.text": "Bound by Hearth and Hand",
+      "manifest_desc.text": "A pact of neighbours who open their roads and shut their gates to one another's foes.",
+      "rule_text.text": "Open roads",
+      "goal_text.text": "Hold the Marches"
+     },
+     {
+      "id": 2,
+      "entryContainer": "new_faction_template_item",
+      "name.text": "The Deep Accord",
+      "manifest_name.text": "What the Mountain Keeps",
+      "manifest_desc.text": "Halls that share their ore and their grudges in equal measure.",
+      "rule_text.text": "Shared forges",
+      "goal_text.text": "Reclaim the Deeps"
+     },
+     {
+      "id": 3,
+      "entryContainer": "new_faction_template_item",
+      "name.text": "The Tide Compact",
+      "manifest_name.text": "Wind at Our Backs",
+      "manifest_desc.text": "Harbour-lords who answer one another's beacons across the grey water.",
+      "rule_text.text": "Free harbours",
+      "goal_text.text": "Rule the Sea-Roads"
+     }
+    ]
+   }
+  },
+  "career_profile_general_view": {
+   "about": "The Annals window as the main menu opens it, on its Deeds tab; the panel is the engine's tab area (the deeds list is the section's own render).",
+   "values": {},
+   "visibility": {
+    "message_overlay": false
+   }
+  },
+  "playthrough_overview_window": {
+   "about": "The Annals window as the pause menu opens it: the Deeds tab and The Reckoning, the buttons of the end of a reign.",
+   "values": {},
+   "visibility": {
+    "message_overlay": false
+   }
+  }
+ }
+}

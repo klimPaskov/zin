@@ -1,0 +1,1060 @@
+{
+ "about": "The court lane's own art (interface round 3, K181 and K182; docs/plans/interface_r3/court_windows.md): pieces cut from the accepted sheets in art/source/ui/court/ (provenance in art/source/provenance.jsonl) by modules/ui_court.mjs buildCourtArt, each by crop and resize only. A piece's box is in sheet pixels; `fit` contain keeps the piece's aspect inside its size (transparent around it), fill stretches it to the size. A cornered piece is a nine-slice: its texture is `size`, its border fixed, drawn at `draw` (the engine draws a nine-slice at the size its .gfx gives). A piece marked `pending` is not built. A piece with `shadows` redefines a base game sprite name on purpose: the engine is to draw the court tile in its place; the plain seat at the base game texture (data/ui/w4_icons.json, sheet icons-court-seat) is what shows if the engine keeps the base game definition. A piece with `boxes` is a plain strip of frames, each box laid out at `size` by its nine regions (`srcBorder` in sheet pixels to `border`); `effect` is a sprite's effectFile. `sheetStagedBy` names the module that stages a sheet another module owns. `kept` lists accepted sources the court retired from the build: each is staged as it is (its sha256 checked) so its picture stays in art/source, and nothing is cut from it.",
+ "dir": "gfx/interface/zin/court",
+ "manifest": "art/source/court_manifest.json",
+ "pieces": [
+  {
+   "key": "league_goals",
+   "sprite": "GFX_zin_court_league_goals",
+   "file": "ui/court/league_section_emblems.png",
+   "box": {
+    "left": 73,
+    "top": 5,
+    "width": 343,
+    "height": 506
+   },
+   "size": [
+    32,
+    32
+   ],
+   "fit": "contain",
+   "use": "League, the Goals tab: a beacon brazier"
+  },
+  {
+   "key": "league_rules",
+   "sprite": "GFX_zin_court_league_rules",
+   "file": "ui/court/league_section_emblems.png",
+   "box": {
+    "left": 492,
+    "top": 67,
+    "width": 485,
+    "height": 436
+   },
+   "size": [
+    32,
+    32
+   ],
+   "fit": "contain",
+   "use": "League, the Rules tab: a charter with three seals"
+  },
+  {
+   "key": "league_study",
+   "sprite": "GFX_zin_court_league_study",
+   "file": "ui/court/league_section_emblems.png",
+   "box": {
+    "left": 1002,
+    "top": 1,
+    "width": 461,
+    "height": 527
+   },
+   "size": [
+    32,
+    32
+   ],
+   "fit": "contain",
+   "use": "League, the Study tab: books with an armillary sphere"
+  },
+  {
+   "key": "league_campaigns",
+   "sprite": "GFX_zin_court_league_campaigns",
+   "file": "ui/court/league_section_emblems.png",
+   "box": {
+    "left": 135,
+    "top": 544,
+    "width": 539,
+    "height": 479
+   },
+   "size": [
+    32,
+    32
+   ],
+   "fit": "contain",
+   "use": "League, the Campaigns tab: crossed spears behind a war banner"
+  },
+  {
+   "key": "league_intrigue",
+   "sprite": "GFX_zin_court_league_intrigue",
+   "file": "ui/court/league_section_emblems.png",
+   "box": {
+    "left": 782,
+    "top": 548,
+    "width": 587,
+    "height": 459
+   },
+   "size": [
+    32,
+    32
+   ],
+   "fit": "contain",
+   "use": "League, the Intrigue tab: a mask over a dagger"
+  },
+  {
+   "key": "branch_card",
+   "sprite": "GFX_zin_court_branch_card",
+   "file": "ui/court/whisper_branch_card.png",
+   "box": {
+    "left": 1,
+    "top": 49,
+    "width": 1535,
+    "height": 926
+   },
+   "size": [
+    124,
+    75
+   ],
+   "fit": "fill",
+   "kind": "cornered",
+   "border": [
+    10,
+    10
+   ],
+   "draw": [
+    96,
+    76
+   ],
+   "use": "Court of Whispers, each branch's card (upgrade_button/background_button)"
+  },
+  {
+   "key": "seat_political_advisor",
+   "sprite": "GFX_idea_slot_political_advisor",
+   "file": "ui/court/empty_seat_emblems.png",
+   "box": {
+    "left": 0,
+    "top": 28,
+    "width": 451,
+    "height": 441
+   },
+   "size": [
+    48,
+    48
+   ],
+   "fit": "fill",
+   "use": "the political adviser's empty seat",
+   "shadows": "redefines the base game sprite of the same name (countrypoliticsview.gfx, texture select_advisor.dds): the asset check reports SPRITE_SHADOWS_VANILLA for it, as expected; do not clear the warning by deleting the redefinition (the lead, 16 November 2026)"
+  },
+  {
+   "key": "seat_theorist",
+   "sprite": "GFX_idea_slot_theorist",
+   "file": "ui/court/empty_seat_emblems.png",
+   "box": {
+    "left": 542,
+    "top": 28,
+    "width": 451,
+    "height": 441
+   },
+   "size": [
+    48,
+    48
+   ],
+   "fit": "fill",
+   "use": "the theorist's empty seat",
+   "shadows": "redefines the base game sprite of the same name (countrypoliticsview.gfx, texture select_advisor.dds): the asset check reports SPRITE_SHADOWS_VANILLA for it, as expected; do not clear the warning by deleting the redefinition (the lead, 16 November 2026)"
+  },
+  {
+   "key": "seat_army_chief",
+   "sprite": "GFX_idea_slot_army_chief",
+   "file": "ui/court/empty_seat_emblems.png",
+   "box": {
+    "left": 1084,
+    "top": 28,
+    "width": 452,
+    "height": 441
+   },
+   "size": [
+    48,
+    48
+   ],
+   "fit": "fill",
+   "use": "the chief of the host's empty seat",
+   "shadows": "redefines the base game sprite of the same name (countrypoliticsview.gfx, texture select_advisor.dds): the asset check reports SPRITE_SHADOWS_VANILLA for it, as expected; do not clear the warning by deleting the redefinition (the lead, 16 November 2026)"
+  },
+  {
+   "key": "seat_navy_chief",
+   "sprite": "GFX_idea_slot_navy_chief",
+   "file": "ui/court/empty_seat_emblems.png",
+   "box": {
+    "left": 0,
+    "top": 552,
+    "width": 451,
+    "height": 443
+   },
+   "size": [
+    48,
+    48
+   ],
+   "fit": "fill",
+   "use": "the chief of the fleet's empty seat",
+   "shadows": "redefines the base game sprite of the same name (countrypoliticsview.gfx, texture select_advisor.dds): the asset check reports SPRITE_SHADOWS_VANILLA for it, as expected; do not clear the warning by deleting the redefinition (the lead, 16 November 2026)"
+  },
+  {
+   "key": "seat_air_chief",
+   "sprite": "GFX_idea_slot_air_chief",
+   "file": "ui/court/empty_seat_emblems.png",
+   "box": {
+    "left": 542,
+    "top": 552,
+    "width": 451,
+    "height": 443
+   },
+   "size": [
+    48,
+    48
+   ],
+   "fit": "fill",
+   "use": "the chief of the eyries' empty seat",
+   "shadows": "redefines the base game sprite of the same name (countrypoliticsview.gfx, texture select_advisor.dds): the asset check reports SPRITE_SHADOWS_VANILLA for it, as expected; do not clear the warning by deleting the redefinition (the lead, 16 November 2026)"
+  },
+  {
+   "key": "seat_high_command",
+   "sprite": "GFX_idea_slot_high_command",
+   "file": "ui/court/empty_seat_emblems.png",
+   "box": {
+    "left": 1084,
+    "top": 552,
+    "width": 452,
+    "height": 443
+   },
+   "size": [
+    48,
+    48
+   ],
+   "fit": "fill",
+   "use": "the high command's empty seat",
+   "shadows": "redefines the base game sprite of the same name (countrypoliticsview.gfx, texture select_advisor.dds): the asset check reports SPRITE_SHADOWS_VANILLA for it, as expected; do not clear the warning by deleting the redefinition (the lead, 16 November 2026)"
+  },
+  {
+   "key": "league_tab",
+   "sprite": "GFX_zin_court_league_tab",
+   "file": "ui/kit/kit_tabs_rows.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "boxes": [
+    {
+     "left": 779,
+     "top": 186,
+     "width": 348,
+     "height": 112
+    },
+    {
+     "left": 45,
+     "top": 186,
+     "width": 348,
+     "height": 112
+    }
+   ],
+   "srcBorder": [
+    47,
+    37
+   ],
+   "size": [
+    96,
+    40
+   ],
+   "border": [
+    24,
+    13
+   ],
+   "use": "League, each section tab: the kit tab_engine art (frame 1 the open tab, frame 2 a closed one, the boxes of data/ui/kit.json cells.tab_engine) as a plain two-frame strip at 96 x 40, which the engine switches (it picks no frame of a nine-slice)"
+  },
+  {
+   "key": "market_tab",
+   "sprite": "GFX_zin_court_market_tab",
+   "file": "ui/kit/kit_tabs_rows.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "boxes": [
+    {
+     "left": 45,
+     "top": 186,
+     "width": 348,
+     "height": 112
+    },
+    {
+     "left": 779,
+     "top": 186,
+     "width": 348,
+     "height": 112
+    }
+   ],
+   "srcBorder": [
+    47,
+    37
+   ],
+   "size": [
+    176,
+    36
+   ],
+   "border": [
+    24,
+    12
+   ],
+   "use": "The Great Fairs, Buy Gear and Sell Gear: the kit tab art in the base game market tabs' order (frame 1 a closed tab, frame 2 the open one; gfx/interface/international_market/Access_&_buy_equipment.dds), a plain two-frame strip at 176 x 36"
+  },
+  {
+   "key": "tablet_324x36",
+   "sprite": "GFX_zin_court_tablet_324x36",
+   "file": "ui/kit/kit_tablet.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "boxes": [
+    {
+     "left": 51,
+     "top": 130,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 347,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 559,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 769,
+     "width": 1435,
+     "height": 134
+    }
+   ],
+   "srcBorder": [
+    100,
+    40
+   ],
+   "size": [
+    324,
+    36
+   ],
+   "border": [
+    28,
+    12
+   ],
+   "effect": "gfx/FX/buttonstate_nodownordisableeffect.lua",
+   "use": "Crown and Council, the three action tablets (occupied lands, Sworn Regencies, subjects): the kit tablet (data/ui/kit.json cells.tablet: normal, hover, pressed, disabled) as a plain four-frame strip at 324 x 36; the no-disable shader (as the base game's _no_disable sprites) so a disabled button shows the kit's dimmed frame, not the shader's grey"
+  },
+  {
+   "key": "tablet_144x32",
+   "sprite": "GFX_zin_court_tablet_144x32",
+   "file": "ui/kit/kit_tablet.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "boxes": [
+    {
+     "left": 51,
+     "top": 130,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 347,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 559,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 769,
+     "width": 1435,
+     "height": 134
+    }
+   ],
+   "srcBorder": [
+    100,
+    40
+   ],
+   "size": [
+    144,
+    32
+   ],
+   "border": [
+    28,
+    12
+   ],
+   "effect": "gfx/FX/buttonstate_nodownordisableeffect.lua",
+   "use": "League, Claim Leadership and Members: the kit tablet (data/ui/kit.json cells.tablet: normal, hover, pressed, disabled) as a plain four-frame strip at 144 x 32; the no-disable shader (as the base game's _no_disable sprites) so a disabled button shows the kit's dimmed frame, not the shader's grey"
+  },
+  {
+   "key": "row_231x74",
+   "sprite": "GFX_zin_court_row_231x74",
+   "file": "ui/kit/kit_tabs_rows.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "boxes": [
+    {
+     "left": 83,
+     "top": 565,
+     "width": 1372,
+     "height": 88
+    },
+    {
+     "left": 83,
+     "top": 845,
+     "width": 1372,
+     "height": 88
+    }
+   ],
+   "srcBorder": [
+    55,
+    28
+   ],
+   "size": [
+    231,
+    74
+   ],
+   "border": [
+    16,
+    10
+   ],
+   "use": "Council of Captains, the spirit picker's entries (GFX_idea_entry_bg_2: normal, selected): the kit row as a plain strip at 231 x 74, the engine's frame order kept"
+  },
+  {
+   "key": "row_462x75",
+   "sprite": "GFX_zin_court_row_462x75",
+   "file": "ui/kit/kit_tabs_rows.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "boxes": [
+    {
+     "left": 83,
+     "top": 565,
+     "width": 1372,
+     "height": 88
+    },
+    {
+     "left": 83,
+     "top": 845,
+     "width": 1372,
+     "height": 88
+    }
+   ],
+   "srcBorder": [
+    55,
+    28
+   ],
+   "size": [
+    462,
+    75
+   ],
+   "border": [
+    16,
+    10
+   ],
+   "use": "Crown and Council, the adviser picker's entries (GFX_idea_entry_bg_3: normal, selected): the kit row as a plain strip at 462 x 75, the engine's frame order kept"
+  },
+  {
+   "key": "row_519x89",
+   "sprite": "GFX_zin_court_row_519x89",
+   "file": "ui/kit/kit_tabs_rows.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "boxes": [
+    {
+     "left": 83,
+     "top": 565,
+     "width": 1372,
+     "height": 88
+    },
+    {
+     "left": 83,
+     "top": 845,
+     "width": 1372,
+     "height": 88
+    }
+   ],
+   "srcBorder": [
+    55,
+    28
+   ],
+   "size": [
+    519,
+    89
+   ],
+   "border": [
+    16,
+    10
+   ],
+   "use": "Court of Whispers, the scheme entries (GFX_operation_entry_bg: normal, lit): the kit row as a plain strip at 519 x 89, the engine's frame order kept"
+  },
+  {
+   "key": "row_selected_516x87",
+   "sprite": "GFX_zin_court_row_selected_516x87",
+   "file": "ui/kit/kit_tabs_rows.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "boxes": [
+    {
+     "left": 83,
+     "top": 845,
+     "width": 1372,
+     "height": 88
+    }
+   ],
+   "srcBorder": [
+    55,
+    28
+   ],
+   "size": [
+    516,
+    87
+   ],
+   "border": [
+    16,
+    10
+   ],
+   "use": "Court of Whispers, the chosen cipher target (GFX_cryptology_country_entry_selected_bg): the kit row as a plain strip at 516 x 87, the engine's frame order kept"
+  },
+  {
+   "key": "tactic_button",
+   "sprite": "GFX_preferred_tactic_button",
+   "file": "ui/kit/kit_tablet.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "srcBorder": [
+    100,
+    40
+   ],
+   "border": [
+    28,
+    12
+   ],
+   "boxes": [
+    {
+     "left": 51,
+     "top": 130,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 347,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 559,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 769,
+     "width": 1435,
+     "height": 134
+    }
+   ],
+   "size": [
+    96,
+    46
+   ],
+   "effect": "gfx/FX/buttonstate_nodownordisableeffect.lua",
+   "use": "Council of Captains, the preferred tactic: the kit tablet (normal, hover, pressed, disabled) as a plain four-frame strip at 96 x 46, seated on the seat vellum",
+   "shadows": "redefines the base game sprite of the same name (countryofficercorpview.gfx), which the engine draws on this button whatever the .gui names (build 15): the asset check reports SPRITE_SHADOWS_VANILLA for it, as expected"
+  },
+  {
+   "key": "spirit_enabled",
+   "sprite": "GFX_officer_corp_spirit_bg_enabled",
+   "file": "ui/kit/kit_tablet.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "srcBorder": [
+    100,
+    40
+   ],
+   "border": [
+    28,
+    12
+   ],
+   "boxes": [
+    {
+     "left": 51,
+     "top": 130,
+     "width": 1435,
+     "height": 134
+    }
+   ],
+   "size": [
+    150,
+    56
+   ],
+   "use": "Council of Captains, an open spirit seat: the kit tablet at 150 x 56, centred where the engine centres the seat",
+   "shadows": "redefines the base game sprite of the same name (countryofficercorpview.gfx), which the engine draws on this button whatever the .gui names (build 15): the asset check reports SPRITE_SHADOWS_VANILLA for it, as expected"
+  },
+  {
+   "key": "spirit_clicked",
+   "sprite": "GFX_officer_corp_spirit_bg_clicked",
+   "file": "ui/kit/kit_tablet.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "srcBorder": [
+    100,
+    40
+   ],
+   "border": [
+    28,
+    12
+   ],
+   "boxes": [
+    {
+     "left": 51,
+     "top": 347,
+     "width": 1435,
+     "height": 134
+    }
+   ],
+   "size": [
+    150,
+    56
+   ],
+   "use": "Council of Captains, an open spirit seat, pressed: the kit tablet at 150 x 56, centred where the engine centres the seat",
+   "shadows": "redefines the base game sprite of the same name (countryofficercorpview.gfx), which the engine draws on this button whatever the .gui names (build 15): the asset check reports SPRITE_SHADOWS_VANILLA for it, as expected"
+  },
+  {
+   "key": "spirit_disabled",
+   "sprite": "GFX_officer_corp_spirit_bg_disabled",
+   "file": "ui/kit/kit_plates.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "srcBorder": [
+    78,
+    55
+   ],
+   "border": [
+    14,
+    12
+   ],
+   "boxes": [
+    {
+     "left": 410,
+     "top": 738,
+     "width": 716,
+     "height": 166
+    }
+   ],
+   "size": [
+    150,
+    56
+   ],
+   "use": "Council of Captains, a closed spirit seat: the kit well at 150 x 56 (a quiet woad recess with its thin gilt rim, like the council's empty seats), centred where the engine centres the seat; build 27 (d17) drew it as the kit tablet's grey disabled frame, which read as a broken plate",
+   "shadows": "redefines the base game sprite of the same name (countryofficercorpview.gfx), which the engine draws on this button whatever the .gui names (build 15): the asset check reports SPRITE_SHADOWS_VANILLA for it, as expected"
+  },
+  {
+   "key": "spirit_disabled_clicked",
+   "sprite": "GFX_officer_corp_spirit_bg_disabled_clicked",
+   "file": "ui/kit/kit_plates.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "srcBorder": [
+    78,
+    55
+   ],
+   "border": [
+    14,
+    12
+   ],
+   "boxes": [
+    {
+     "left": 410,
+     "top": 738,
+     "width": 716,
+     "height": 166
+    }
+   ],
+   "size": [
+    150,
+    56
+   ],
+   "use": "Council of Captains, a closed spirit seat, pressed: the texture of spirit_disabled (the engine state looks the same)",
+   "shadows": "redefines the base game sprite of the same name (countryofficercorpview.gfx), which the engine draws on this button whatever the .gui names (build 15): the asset check reports SPRITE_SHADOWS_VANILLA for it, as expected",
+   "texture": "spirit_disabled"
+  },
+  {
+   "key": "spirit_bad_enabled",
+   "sprite": "GFX_officer_corp_spirit_bg_bad_enabled",
+   "file": "ui/kit/kit_tablet.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "srcBorder": [
+    100,
+    40
+   ],
+   "border": [
+    28,
+    12
+   ],
+   "boxes": [
+    {
+     "left": 51,
+     "top": 559,
+     "width": 1435,
+     "height": 134
+    }
+   ],
+   "size": [
+    150,
+    56
+   ],
+   "use": "Council of Captains, a spirit seat with a harmful spirit: the kit tablet at 150 x 56, centred where the engine centres the seat",
+   "shadows": "redefines the base game sprite of the same name (countryofficercorpview.gfx), which the engine draws on this button whatever the .gui names (build 15): the asset check reports SPRITE_SHADOWS_VANILLA for it, as expected"
+  },
+  {
+   "key": "spirit_bad_clicked",
+   "sprite": "GFX_officer_corp_spirit_bg_bad_clicked",
+   "file": "ui/kit/kit_tablet.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "srcBorder": [
+    100,
+    40
+   ],
+   "border": [
+    28,
+    12
+   ],
+   "boxes": [
+    {
+     "left": 51,
+     "top": 559,
+     "width": 1435,
+     "height": 134
+    }
+   ],
+   "size": [
+    150,
+    56
+   ],
+   "use": "Council of Captains, a spirit seat with a harmful spirit, pressed: the texture of spirit_bad_enabled (the engine state looks the same)",
+   "shadows": "redefines the base game sprite of the same name (countryofficercorpview.gfx), which the engine draws on this button whatever the .gui names (build 15): the asset check reports SPRITE_SHADOWS_VANILLA for it, as expected",
+   "texture": "spirit_bad_enabled"
+  },
+  {
+   "key": "tablet_508x99",
+   "sprite": "GFX_zin_court_tablet_508x99",
+   "file": "ui/kit/kit_tablet.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "boxes": [
+    {
+     "left": 51,
+     "top": 130,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 347,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 559,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 769,
+     "width": 1435,
+     "height": 134
+    }
+   ],
+   "srcBorder": [
+    100,
+    40
+   ],
+   "size": [
+    508,
+    99
+   ],
+   "border": [
+    44,
+    18
+   ],
+   "effect": "gfx/FX/buttonstate_nodownordisableeffect.lua",
+   "use": "Court of Whispers, Found the Court: the kit tablet (normal, hover, pressed, disabled) as a plain four-frame strip at 508 x 99, the no-disable shader so a refused founding shows the kit's dimmed frame"
+  },
+  {
+   "key": "tablet_180x36",
+   "sprite": "GFX_zin_court_tablet_180x36",
+   "file": "ui/kit/kit_tablet.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "boxes": [
+    {
+     "left": 51,
+     "top": 130,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 347,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 559,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 769,
+     "width": 1435,
+     "height": 134
+    }
+   ],
+   "srcBorder": [
+    100,
+    40
+   ],
+   "size": [
+    180,
+    36
+   ],
+   "border": [
+    28,
+    12
+   ],
+   "effect": "gfx/FX/buttonstate_nodownordisableeffect.lua",
+   "use": "the court's popups (popupwindow.gui): the kit tablet (normal, hover, pressed, disabled) as a plain four-frame strip at 180 x 36; the no-disable shader so a disabled button shows the kit's dimmed frame"
+  },
+  {
+   "key": "tablet_160x36",
+   "sprite": "GFX_zin_court_tablet_160x36",
+   "file": "ui/kit/kit_tablet.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "boxes": [
+    {
+     "left": 51,
+     "top": 130,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 347,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 559,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 769,
+     "width": 1435,
+     "height": 134
+    }
+   ],
+   "srcBorder": [
+    100,
+    40
+   ],
+   "size": [
+    160,
+    36
+   ],
+   "border": [
+    28,
+    12
+   ],
+   "effect": "gfx/FX/buttonstate_nodownordisableeffect.lua",
+   "use": "the court's popups (popupwindow.gui): the kit tablet (normal, hover, pressed, disabled) as a plain four-frame strip at 160 x 36; the no-disable shader so a disabled button shows the kit's dimmed frame"
+  },
+  {
+   "key": "tablet_260x40",
+   "sprite": "GFX_zin_court_tablet_260x40",
+   "file": "ui/kit/kit_tablet.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "boxes": [
+    {
+     "left": 51,
+     "top": 130,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 347,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 559,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 769,
+     "width": 1435,
+     "height": 134
+    }
+   ],
+   "srcBorder": [
+    100,
+    40
+   ],
+   "size": [
+    260,
+    40
+   ],
+   "border": [
+    28,
+    12
+   ],
+   "effect": "gfx/FX/buttonstate_nodownordisableeffect.lua",
+   "use": "the court's popups and the peace conference: the kit tablet (normal, hover, pressed, disabled) as a plain four-frame strip at 260 x 40; the no-disable shader"
+  },
+  {
+   "key": "tablet_140x36",
+   "sprite": "GFX_zin_court_tablet_140x36",
+   "file": "ui/kit/kit_tablet.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "boxes": [
+    {
+     "left": 51,
+     "top": 130,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 347,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 559,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 769,
+     "width": 1435,
+     "height": 134
+    }
+   ],
+   "srcBorder": [
+    100,
+    40
+   ],
+   "size": [
+    140,
+    36
+   ],
+   "border": [
+    28,
+    12
+   ],
+   "effect": "gfx/FX/buttonstate_nodownordisableeffect.lua",
+   "use": "the court's popups and the peace conference: the kit tablet (normal, hover, pressed, disabled) as a plain four-frame strip at 140 x 36; the no-disable shader"
+  },
+  {
+   "key": "pc_action_46",
+   "sprite": "GFX_zin_court_pc_action",
+   "file": "ui/kit/kit_tablet.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "boxes": [
+    {
+     "left": 51,
+     "top": 130,
+     "width": 1435,
+     "height": 134
+    },
+    {
+     "left": 51,
+     "top": 559,
+     "width": 1435,
+     "height": 134
+    }
+   ],
+   "srcBorder": [
+    100,
+    40
+   ],
+   "size": [
+    46,
+    46
+   ],
+   "border": [
+    10,
+    10
+   ],
+   "use": "the peace conference, the nine demand actions: the kit tablet's woad and crimson cells as a two-frame seat at 46 x 46 in the base game's order (GFX_icon_button_46x46: frame 1 the action, frame 2 the chosen one)"
+  },
+  {
+   "key": "pc_tab",
+   "sprite": "GFX_zin_court_pc_tab",
+   "file": "ui/kit/kit_tabs_rows.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "boxes": [
+    {
+     "left": 45,
+     "top": 186,
+     "width": 348,
+     "height": 112
+    },
+    {
+     "left": 779,
+     "top": 186,
+     "width": 348,
+     "height": 112
+    }
+   ],
+   "srcBorder": [
+    47,
+    37
+   ],
+   "size": [
+    150,
+    34
+   ],
+   "border": [
+    24,
+    12
+   ],
+   "use": "the peace conference, the victors and beneficiaries tabs: the kit tab art in the base game sort buttons' order (GFX_sort_button_140x29: frame 1 a closed tab, frame 2 the open one), a plain two-frame strip at 150 x 34"
+  },
+  {
+   "key": "study_row",
+   "sprite": "GFX_research_line_bg",
+   "file": "ui/kit/kit_vellum.png",
+   "sheetStagedBy": "modules/ui_kit.mjs (the kit stages its sheets)",
+   "boxes": [
+    {
+     "left": 71,
+     "top": 328,
+     "width": 842,
+     "height": 391
+    }
+   ],
+   "srcBorder": [
+    61,
+    57
+   ],
+   "size": [
+    486,
+    82
+   ],
+   "border": [
+    28,
+    28
+   ],
+   "use": "Study, each study slot's card (concept A, K208): the kit vellum as a plain card at 486 x 82 in its 90 px slot, so the four cards stand 8 px apart on the woad; the slot square carries the kit slot's rim and the texts are ink",
+   "shadows": "redefines the base game sprite of the same name (countrytechnologyview.gfx, research_line_bg.dds), which the engine draws on each study row whatever the .gui names (build 21: the reskin's slate plate, 46 60 69, showed under the rows instead of the kit well): the asset check reports SPRITE_SHADOWS_VANILLA for it, as expected"
+  }
+ ],
+ "kept": [
+  {
+   "file": "ui/pictograms/advisor_plus.png",
+   "sha256": "f98290bd659c40df80357802272600ec938460ddfcc3529598fe77f0e88c543b",
+   "was": "gfx/interface/officer_corp/select_advisor.dds",
+   "approval": "hoi4.image_review apr-bc645efca88865ea (claude-k82-pictograms); docs/plans/owner_review_20261105/pictograms_log.md",
+   "why": "The hooded advisor drew every empty council seat alike (the build 13 captures). The lead ruled on 16 November 2026: the six offices take their own tiles (interface/zin_court.gfx) and select_advisor.dds takes the plain empty seat (sheet icons-court-seat); this picture leaves the build and its source stays."
+  }
+ ]
+}

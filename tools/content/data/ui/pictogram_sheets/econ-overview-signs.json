@@ -1,0 +1,60 @@
+{
+ "id": "econ-overview-signs",
+ "grid": [
+  4,
+  2
+ ],
+ "model": "gpt-6-luna",
+ "provider": "chatgpt_login",
+ "candidate": "economy_windows.overview_signs-v1",
+ "artifact": "economy_windows.overview_signs-v1",
+ "processed": "docs/assets/economy_windows/source_png/overview_signs-v1.png",
+ "sha256": "2e47841205ae4cfb7116ef4798828522d2a82edd3ccd7937ba137d7fe7cebd60",
+ "providerRequest": "resp_0df19140c2c3c626016afa5c046af087d298fe26cbe002d906",
+ "plan": "plan-9b80b9ea2ca1d6c2",
+ "idempotencyKey": "zin-econ-overview-signs-20261116-v1",
+ "anchors": [
+  "docs/assets/economy_windows/source_png/overview_modifiers_host_r3-v1.png"
+ ],
+ "approval": "lead ruling of 16 November 2026 (objects per meaning, every corner sign its own 10 x 10 layer; cut when the 1x picture passes the economy lane's eye)",
+ "reviewer": "lead",
+ "reviewedAt": "2026-11-16T09:00:00.000Z",
+ "prompt": "Create one Hearts of Iron IV GUI texture: An asset sheet of 8 separate small interface signs, in an exact grid of 4 columns and 2 rows in reading order, each sign centred in its own square cell and filling most of it, with wide empty transparent gutters, nothing touching another sign or a cell edge. Real transparent background everywhere (alpha), no drawn checkerboard. These signs are laid in the corner of tiny game icons and shown at only 10 by 10 pixels, so each is the simplest possible bold, solid, chunky glyph: one flat colour fill with a very heavy near-black outline (the outline about a tenth of the sign's width), no inner detail, no texture, no gradient, no shading, square in proportion, as heavy as the outlines of the attached icon sheet. Fill pale gold (#E8C35A) unless stated. Items:\n1 a plus: two short thick bars crossing\n2 a chevron pointing up: one thick inverted V\n3 a chevron pointing down, filled red (#C8342C): one thick V\n4 an hourglass: two solid triangles meeting point to point, a thick bar at top and bottom\n5 a crescent moon, thick\n6 an open eye: a solid almond with a large dark round pupil\n7 a kite shield, solid, pointed at the bottom\n8 a flame: one solid teardrop flame with a single inner tongue\nNo text, letters, numerals, logos or heraldry; no circle, ring, badge or plate behind any sign; no scenery.\n\nRequirements:\n- Take the frame, outline and overall form from the style anchor images, not from a fixed family form; the size, transparency, margin and readability requirements here still apply.\n- The exact size is 1536x1024 pixels, and the texture fills it the way the element it is made for does.\n- Real transparent background (alpha), not a drawn checkerboard.\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: text; letters or numbers; watermark or signature; a drawn checkerboard pattern; a scene or a single object; perspective.\n\nProduce exactly one image.",
+ "derivation": "hoi4-imagegen economy_windows.overview_signs-v1, the raw candidate copied byte-identical (real alpha from the generator; no processing step)",
+ "note": "Economy lane, interface round 3 (K182): the army, navy and air overviews' stat icons, the modifier icons the engine draws by code in their stat cells.",
+ "cells": [
+  {
+   "key": "ovm_sign_plus",
+   "subject": "a plus: more, a larger limit"
+  },
+  {
+   "key": "ovm_sign_up",
+   "subject": "a chevron up: faster, better"
+  },
+  {
+   "key": "ovm_sign_down",
+   "subject": "a red chevron down: a loss"
+  },
+  {
+   "key": "ovm_sign_hourglass",
+   "subject": "an hourglass: time"
+  },
+  {
+   "key": "ovm_sign_moon",
+   "subject": "a crescent moon: night"
+  },
+  {
+   "key": "ovm_sign_eye",
+   "subject": "an open eye: spotting"
+  },
+  {
+   "key": "ovm_sign_shield",
+   "subject": "a kite shield: cover, guarding"
+  },
+  {
+   "key": "ovm_sign_flame",
+   "subject": "a flame: striking, burning"
+  }
+ ],
+ "textures": {}
+}

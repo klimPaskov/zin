@@ -1,0 +1,22 @@
+{
+  "_doc": "The one pointer to the newest world map that review pictures and terrain checks read (tools/world/current_world.py). While the map is being rebuilt, the newest terrain lives on a scratch mod root, not in the mod's own map/; every picture the owner judges and every check that judges borders against the land reads this root, never the mod's map/ directly. The map lane moves the pointer in the same change that writes a newer accepted terrain; when the rebuild is written into the mod, root becomes \".\".",
+  "root": "C:/zpilot/mods/zinpilot",
+  "terrain": "relief E4 with the map rebuild pilot's coasts and states",
+  "set": "2026-11-22",
+  "next": "the owner's pick of relief V6 or V7 (owner answer 125), written to a root by the map lane",
+  "holders": "tools/content/data/world/ownership_v2.json",
+  "holdersLabel": "roster v2 pass 13e, accepted (owner answer 158)",
+  "_holdersDoc": "The newest realm ownership ({\"holder\": [[state, realm], ...]}) that pictures draw realms from. The roster lane moves it in the same change that commits a newer candidate or folds one into tools/content/data/world/ownership_v2.json; the map root's own history/states hold the old roster and are never a picture's source of owners.",
+  "readers": [
+    "tools/migrations/roster_v2_relief_picture.py",
+    "tools/migrations/roster_v2_terrain.py",
+    "tools/migrations/roster_v2_crests.py",
+    "tools/migrations/roster_v2_corridors.py",
+    "tools/migrations/roster_v2_ownership_picture.py",
+    "docs/novel/journey_maps/make_maps.py",
+    "docs/plans/world_regions/regions.py",
+    "docs/plans/world_regions/crest.py",
+    "docs/plans/world_scale/sheet.py",
+    "docs/plans/world_scale/measure.py"
+  ]
+}

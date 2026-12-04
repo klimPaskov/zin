@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "hoi4_3d_model_jobs_zin_ship_galley",
+  "asset_id": "zin.model.unit.zin_ship_galley",
+  "asset_slug": "zin_ship_galley",
+  "asset_kind": "ship",
+  "profile": "static_ship",
+  "owner_id": "hoi4_3d_model_jobs",
+  "title": "Galley of Aenor",
+  "status": "pdx_exported",
+  "source": {
+    "mode": "image_to_3d_single_input",
+    "concept": "refs/original/galley_aenor_concept.png",
+    "concept_sha256": "DB4DF75E2ED33D588594EEC9A00348076FBF873FB809C718D326283172E43462",
+    "concept_provenance": "docs/assets/zin_surfaces/provenance.jsonl (concept-galley_aenor)",
+    "provider_model": "meshy",
+    "provider_glb": "docs/assets/zin_surfaces/galley_aenor_b/provider/downloads/galley_aenor_b.glb (git-ignored paid download)",
+    "provider_glb_bytes": 12927832,
+    "provider_glb_sha256": "16467CE7A0246C1AF6E841BFB1CC44569994435694DF3F448E619F029381DE4C",
+    "provider_receipts": "provider/"
+  },
+  "blender_plan": {
+    "fit": "y 7.0 m (vanilla destroyer 7.687 m)",
+    "entity_scale": 1.3,
+    "shader": "PdxMeshAdvanced",
+    "spec": "blender/build_spec.json",
+    "no_regeneration": true,
+    "scripted_fixes": "see runtime/handoff.md"
+  },
+  "exports": {
+    "mesh": "gfx/models/units/zin/zin_ship_galley/zin_ship_galley.mesh",
+    "mesh_bytes": 2323557,
+    "mesh_sha256": "64AAAF369C777D298549BAAC661E18E737D41300E8678E48167F440CD5E81B33",
+    "animations": {
+      "idle": "gfx/models/units/zin/zin_ship_galley/zin_ship_galley_idle.anim"
+    },
+    "textures": [
+      "gfx/models/units/zin/zin_ship_galley/zin_ship_galley_diffuse.dds",
+      "gfx/models/units/zin/zin_ship_galley/zin_ship_galley_normal.dds",
+      "gfx/models/units/zin/zin_ship_galley/zin_ship_galley_specular.dds"
+    ]
+  },
+  "runtime": {
+    "actual_registration": null,
+    "in_game_evidence": null,
+    "live_consumer": null,
+    "proposed_identifiers": {
+      "pdxmesh": "zin_ship_galley_mesh",
+      "meshsettings": "zin_ship_galleyShape",
+      "model_dir": "gfx/models/units/zin/zin_ship_galley/",
+      "entity_scale": 1.3,
+      "animation": "zin_ship_galley_idle_animation"
+    }
+  },
+  "updated_at": "2026-11-08T20:08:58Z"
+}

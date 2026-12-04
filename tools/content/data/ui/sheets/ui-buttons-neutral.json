@@ -1,0 +1,136 @@
+{
+ "id": "ui-buttons-neutral",
+ "family": "chrome_controls",
+ "theme": "neutral",
+ "kind": "grid",
+ "aspect": "3:2",
+ "grid": [
+  5,
+  3
+ ],
+ "ground": "black",
+ "matte": "none",
+ "cellBorder": 0.14,
+ "references": [
+  "docs/plans/ui_overhaul/directions/direction_a_components.png",
+  "docs/plans/ui_overhaul/directions/direction_c_components.png"
+ ],
+ "preamble": "Clean, quiet game-interface texture art for a fantasy grand-strategy game, painted but restrained: matte surfaces, very fine and low-contrast material texture visible only at close view, flat even diffuse light, every plate lit uniformly from edge to edge with no vignette, no gradient, no glare, no darker or lighter corners, no wear marks, no stains. The neutral family of buttons: plain matte plates with no studs, rivets, knobs or corner ornaments, one thin bronze edge at most, and no gold, gilt or yellow metal anywhere.",
+ "tail": "No cast shadows outside the plates, no text, no letters, no numbers, no runes, no figures, no faces, no animal heads, no crosses, no sun discs, no skulls, no crowns, no modern objects. No signature or maker's mark. The corners and the bottom edge of the image hold only the plain black ground. No gold, no gilt, no yellow highlights, no studs, no rivets, no knobs.",
+ "layoutNote": "Every cell holds one empty wide rectangular button plate about three times as wide as tall, centred in its cell with black around it, all plates the same size and shape; each row shows the same button in five states left to right, so the states differ only as described. No label on any button.",
+ "cells": [
+  {
+   "key": "iron_normal",
+   "subject": "a button of blackened iron plate with no studs, rivets or corner ornament, its only edge a single thin muted-bronze line (#8C7A5C), its face #222526, at rest, a flat matte face with its thin edge line",
+   "border": 0.16,
+   "lum": "dark",
+   "luma": 33.5
+  },
+  {
+   "key": "iron_hover",
+   "subject": "a button of blackened iron plate with no studs, rivets or corner ornament, its only edge a single thin muted-bronze line (#8C7A5C), its face #2C3031, the face one step lighter and the edge line a touch brighter",
+   "border": 0.16,
+   "lum": "dark",
+   "luma": 45.9
+  },
+  {
+   "key": "iron_pressed",
+   "subject": "a button of blackened iron plate with no studs, rivets or corner ornament, its only edge a single thin muted-bronze line (#8C7A5C), its face #1A1C1D, the face one step darker, inset, with a soft shadow along its top edge, and no edge highlight",
+   "border": 0.16,
+   "lum": "dark",
+   "luma": 26.8
+  },
+  {
+   "key": "iron_disabled",
+   "subject": "a button of blackened iron plate with no studs, rivets or corner ornament, its only edge a single thin muted-bronze line (#8C7A5C), its face #333333, disabled: the face desaturated to a flat dull grey, no edge line, matte and lifeless",
+   "border": 0.16,
+   "lum": "dark",
+   "luma": 51
+  },
+  {
+   "key": "iron_selected",
+   "subject": "a button of blackened iron plate with no studs, rivets or corner ornament, its only edge a single thin muted-bronze line (#8C7A5C), its face #222526, selected: the face as at rest, its thin edge line a slightly brighter bronze (#B39A6E) with a faint inner light along the top; no frame, no gilt",
+   "border": 0.16,
+   "lum": "dark",
+   "luma": 36.2
+  },
+  {
+   "key": "bronze_normal",
+   "subject": "a button of matte muted bronze plate with no studs, rivets or corner ornament, its only edge a single thin darker bronze line, its face #5E4E38, at rest, a flat matte face with its thin edge line",
+   "border": 0.16,
+   "lum": "dark",
+   "luma": 72.2,
+   "design": "mid"
+  },
+  {
+   "key": "bronze_hover",
+   "subject": "a button of matte muted bronze plate with no studs, rivets or corner ornament, its only edge a single thin darker bronze line, its face #6E5C40, the face one step lighter and the edge line a touch brighter",
+   "border": 0.16,
+   "lum": "dark",
+   "luma": 87.4,
+   "design": "mid"
+  },
+  {
+   "key": "bronze_pressed",
+   "subject": "a button of matte muted bronze plate with no studs, rivets or corner ornament, its only edge a single thin darker bronze line, its face #4A3D2A, the face one step darker, inset, with a soft shadow along its top edge, and no edge highlight",
+   "border": 0.16,
+   "lum": "dark",
+   "luma": 57,
+   "design": "mid"
+  },
+  {
+   "key": "bronze_disabled",
+   "subject": "a button of matte muted bronze plate with no studs, rivets or corner ornament, its only edge a single thin darker bronze line, its face #333333, disabled: the face desaturated to a flat dull grey, no edge line, matte and lifeless",
+   "border": 0.16,
+   "lum": "dark",
+   "luma": 51.8,
+   "design": "mid"
+  },
+  {
+   "key": "bronze_selected",
+   "subject": "a button of matte muted bronze plate with no studs, rivets or corner ornament, its only edge a single thin darker bronze line, its face #5E4E38, selected: the face as at rest, its thin edge line a slightly brighter bronze (#B39A6E) with a faint inner light along the top; no frame, no gilt",
+   "border": 0.16,
+   "lum": "dark",
+   "luma": 70.8,
+   "design": "mid"
+  },
+  {
+   "key": "pale_normal",
+   "subject": "a button of pale stone-grey enamel plate (#D3CCC0) with no studs, rivets or corner ornament, its only edge a single thin dark bronze line, its face #D3CCC0, at rest, a flat matte face with its thin edge line",
+   "border": 0.16,
+   "lum": "light",
+   "luma": 189.4
+  },
+  {
+   "key": "pale_hover",
+   "subject": "a button of pale stone-grey enamel plate (#D3CCC0) with no studs, rivets or corner ornament, its only edge a single thin dark bronze line, its face #DCD6CB, the face one step lighter and the edge line a touch brighter",
+   "border": 0.16,
+   "lum": "light",
+   "luma": 199.3
+  },
+  {
+   "key": "pale_pressed",
+   "subject": "a button of pale stone-grey enamel plate (#D3CCC0) with no studs, rivets or corner ornament, its only edge a single thin dark bronze line, its face #A8A196, the face one step darker, inset, with a soft shadow along its top edge, and no edge highlight",
+   "border": 0.16,
+   "lum": "mid",
+   "luma": 138.6,
+   "design": "light"
+  },
+  {
+   "key": "pale_disabled",
+   "subject": "a button of pale stone-grey enamel plate (#D3CCC0) with no studs, rivets or corner ornament, its only edge a single thin dark bronze line, its face #8F8C88, disabled: the face desaturated to a flat dull grey, no edge line, matte and lifeless",
+   "border": 0.16,
+   "lum": "mid",
+   "luma": 125.3,
+   "design": "light"
+  },
+  {
+   "key": "pale_selected",
+   "subject": "a button of pale stone-grey enamel plate (#D3CCC0) with no studs, rivets or corner ornament, its only edge a single thin dark bronze line, its face #D3CCC0, selected: the face as at rest, its thin edge line a slightly brighter bronze (#B39A6E) with a faint inner light along the top; no frame, no gilt",
+   "border": 0.16,
+   "lum": "light",
+   "luma": 180.6
+  }
+ ],
+ "tranche": 3
+}

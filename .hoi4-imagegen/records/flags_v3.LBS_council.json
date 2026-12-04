@@ -1,0 +1,586 @@
+{
+  "asset_id": "flags_v3.LBS_council",
+  "family": "flag",
+  "generated_at": "2026-11-28T16:52:32Z",
+  "last_install": {
+    "approval_id": "apr-1859e925e35457d1",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/LBS_council.tga",
+        "pixels_sha256": "ea9c8849c52c08dc50be61f52f297dc8ac6f95bca9e95a704541b3f24a4935ae",
+        "sha256": "08aa3f68145c704c69b68172a5433e6edebbad6e53feff2c9001a121ed711b86"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/LBS_council.tga",
+        "pixels_sha256": "0ae06d2f1e0aebeaebba53970bb883dd131522c394d5f90bc192971e1db7aab7",
+        "sha256": "7a34963e32bb4b3e0a21cc26b2b7d630cee463ced1534b331326377979926a5a"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/LBS_council.tga",
+        "pixels_sha256": "5c7b9ff4eecb7cb1eacdcc9f38cd5a27be728116e97d28efb06b041edb2f23f3",
+        "sha256": "2a3156356674260966206702626c680534826d206cf3559729b18b60ddfadd99"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.LBS_democratic-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.LBS_council",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "5cba02e87701ee0b1225b79867adf3892b85347f26542f222650dc3728fe84b1",
+        "plan_id": "plan-5cba02e87701ee0b",
+        "provider": "chatgpt_login"
+      },
+      "hash": "7acf499072ca0878f2d6cfd6ce466fbd086ffbd2a86f1fbb29002f427cc9e540",
+      "kind": "plan_created",
+      "prev": "6fd7d4635183e8b31445acb633fa3abc6a8aa4091ab254d63f5643bf80787761",
+      "seq": 37003,
+      "ts": "2026-11-27T19:50:52Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.LBS_council",
+      "data": {
+        "asset_id": "flags_v3.LBS_council",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-LBS_democratic-v1",
+        "job_id": "job-5bf14e7472b3",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Light flag of Lebshiin, a realm of hoolshiin, painted in the manner of Gothic stained glass (Chartres and Sainte-Chapelle, 12th-13th century), as for the other glass-born. Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. Paint flat, even colours exactly as named, edge to edge: no glow, halo, light rays or vignette, no darkening toward the edges, and no black where the flag names another colour. The flag: Field impaled glass blue and desert gold. On each half stands one tall lancet window of lit glass, the two mirror images of one another. Its field is exactly as named, flat and even out to every edge: Field impaled glass blue and desert gold.\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "cc5d940d2a3a89bdc34f0edc34e7f62d26ce0f56809daf7b1df59a099b403235",
+        "template": {
+          "asset": "LBS_council",
+          "asset_id": "flags_v3.LBS_council",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-LBS_democratic-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "5cba02e87701ee0b1225b79867adf3892b85347f26542f222650dc3728fe84b1",
+          "plan_id": "plan-5cba02e87701ee0b",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "6504cfe7affa6623988609a8801996d6d8bbd175bcec76bf96805d30caad9f4d",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/zafarnama_1436_china_campaign.jpg",
+              "role": "style_anchor",
+              "sha256": "2d9fb5f1d60f975f884c2c47a97a7412ba9910c0ddf04b6edb0bdbad62e0f862"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/zafarnama_1533_amlu_khan.jpg",
+              "role": "style_anchor",
+              "sha256": "1d44235123bcce9d399f43552ff24948ae295b315c9d1f941419a9740df4e2bc"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/mongol_banner_redraw_c1310.png",
+              "role": "style_anchor",
+              "sha256": "d5408fd94d45ed253a80999ec61e6449eb713244cdedd791c54ee94bacd87a95"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f022.jpg",
+              "role": "style_anchor",
+              "sha256": "947fb8c49de5ccb776300644b24c4560b43386429293f315d7ffb92b0c315adf"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f053.jpg",
+              "role": "style_anchor",
+              "sha256": "60fcb3c1bbbb3f793f9817eaeca7af53df1b359c2bc86a3bedce8a4461b7a0e1"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_flag_c1490_1701_redraw.png",
+              "role": "style_anchor",
+              "sha256": "aa2dbcb3ab8c0426892ee38f16f139824fcd93a2ea811d3d5653ff37497c640d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/golden_horde_catalan_1375.png",
+              "role": "style_anchor",
+              "sha256": "9a60b92828ca782f74ca99117544cfced8f94909c611be33f3fb1aeb059b98c1"
+            }
+          ],
+          "request_hash": "cc5d940d2a3a89bdc34f0edc34e7f62d26ce0f56809daf7b1df59a099b403235",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "330bde3efdcd9ccf60990eb3ac9880a6de93afc661d6d3bc43f8b32fbf4932d5",
+      "kind": "job_intent",
+      "prev": "597b745aad137a10790560352d0966514818c6b483ddcd0593efb47fd02708b3",
+      "seq": 37007,
+      "ts": "2026-11-27T19:50:56Z"
+    },
+    {
+      "artifact_id": "flags_v3.LBS_democratic-v1",
+      "asset_id": "flags_v3.LBS_council",
+      "data": {
+        "asset": "LBS_council",
+        "asset_id": "flags_v3.LBS_council",
+        "candidate_id": "flags_v3.LBS_democratic-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-LBS_democratic-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: low; image background: opaque; image output_format: png; revised prompt: Create exactly one Hearts of Iron IV national flag, wide 3:2 horizontal rectangle, completely filling image edge to edge, straight-on flat, no surrounding area. Field vertically impaled exactly half glass blue on viewer-left and half desert gold on viewer-right, solid evenly flat colors to every edge. Center composition: two very large tall lancet stained-glass windows, one standing on each field half, mirror images across the center seam. Each lancet is tall slender Gothic pointed arch window with clear prominent leaded tracery, small trefoil-like crown in pointed head and a few broad colored glass panes. Depict genuine luminous-looking colored glass by strong jewel-toned flat panes and fine lead cames, but no glow, light rays, transparency, or holes. The blue-side window uses saturated jewel glass blue with accents of ruby red, gold, and pale ivory; gold-side window mirrored, using rich blue, ruby, gold and ivory panes. Windows occupy most of height and nearly the full width of each half, clear readable silhouette even when tiny. Medieval Gothic stained glass of Chartres and Sainte-Chapelle, 12th-13th century, translated into lively hand-drawn manuscript heraldic illustration: carefully varied thin dark lead outlines, restrained hand-drawn irregularity, flat rich color, high detail but bold legibility. Keep colors on flag field perfectly even and opaque, no textures, no gradients, no vignette, no shadow, no cloth folds, no pole, no frame, no border, no lettering. Full rectangle only.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/LBS_democratic-v1.png",
+        "pixels_sha256": "e61e3480f4aa89c7a280fc558c85e8499912d3c15842067440e9ea848f70ad2e",
+        "plan_hash": "5cba02e87701ee0b1225b79867adf3892b85347f26542f222650dc3728fe84b1",
+        "plan_id": "plan-5cba02e87701ee0b",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "6504cfe7affa6623988609a8801996d6d8bbd175bcec76bf96805d30caad9f4d",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_06d2192a8152f335016b09df236df487d2bab222cc14aad770",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/zafarnama_1436_china_campaign.jpg",
+            "role": "style_anchor",
+            "sha256": "2d9fb5f1d60f975f884c2c47a97a7412ba9910c0ddf04b6edb0bdbad62e0f862"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/zafarnama_1533_amlu_khan.jpg",
+            "role": "style_anchor",
+            "sha256": "1d44235123bcce9d399f43552ff24948ae295b315c9d1f941419a9740df4e2bc"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/mongol_banner_redraw_c1310.png",
+            "role": "style_anchor",
+            "sha256": "d5408fd94d45ed253a80999ec61e6449eb713244cdedd791c54ee94bacd87a95"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f022.jpg",
+            "role": "style_anchor",
+            "sha256": "947fb8c49de5ccb776300644b24c4560b43386429293f315d7ffb92b0c315adf"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f053.jpg",
+            "role": "style_anchor",
+            "sha256": "60fcb3c1bbbb3f793f9817eaeca7af53df1b359c2bc86a3bedce8a4461b7a0e1"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_flag_c1490_1701_redraw.png",
+            "role": "style_anchor",
+            "sha256": "aa2dbcb3ab8c0426892ee38f16f139824fcd93a2ea811d3d5653ff37497c640d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/golden_horde_catalan_1375.png",
+            "role": "style_anchor",
+            "sha256": "9a60b92828ca782f74ca99117544cfced8f94909c611be33f3fb1aeb059b98c1"
+          }
+        ],
+        "request_hash": "cc5d940d2a3a89bdc34f0edc34e7f62d26ce0f56809daf7b1df59a099b403235",
+        "sha256": "a689b479fa2184c0c2e5a87a064f7565ac2471933ab0b94a5f33f3764c786a12",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 12213,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 331,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 12544
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "5e48af31eb3c209514bf7a80aa9b78c69f788791aa0859b58c0dc171ee4ca02d",
+      "kind": "generated",
+      "prev": "34ab8c756fb1a29b56c5ca9c8fdffe447383e229e95bad90206cbd69eb9e7d87",
+      "seq": 37108,
+      "ts": "2026-11-27T19:53:35Z"
+    },
+    {
+      "artifact_id": "flags_v3.LBS_democratic-v1",
+      "asset_id": "flags_v3.LBS_council",
+      "data": {
+        "candidate_id": "flags_v3.LBS_democratic-v1",
+        "job_id": "job-5bf14e7472b3",
+        "outcome": "completed"
+      },
+      "hash": "527112baf72fd47705398c1e596fc90e8ca9642a5893c64f7308a2c5fe51debd",
+      "kind": "job_ended",
+      "prev": "5e48af31eb3c209514bf7a80aa9b78c69f788791aa0859b58c0dc171ee4ca02d",
+      "seq": 37109,
+      "ts": "2026-11-27T19:53:35Z"
+    },
+    {
+      "artifact_id": "flags_v3.LBS_democratic-v1-p1",
+      "asset_id": "flags_v3.LBS_council",
+      "data": {
+        "artifact_id": "flags_v3.LBS_democratic-v1-p1",
+        "asset_id": "flags_v3.LBS_council",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/LBS_democratic-v1-p1_medium.png",
+            "pixels_sha256": "0ae06d2f1e0aebeaebba53970bb883dd131522c394d5f90bc192971e1db7aab7",
+            "sha256": "e665c5fbca2285465b5919b071cf98eafba1fa9fdc782d0e108ab1cfc8fe45d3",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/LBS_democratic-v1-p1_small.png",
+            "pixels_sha256": "5c7b9ff4eecb7cb1eacdcc9f38cd5a27be728116e97d28efb06b041edb2f23f3",
+            "sha256": "157a35748b8bab3be03f11cbcdb6cd87457a4dd3f4c20b194e380af2f2b32f3d",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/LBS_democratic-v1-p1.png",
+        "pixels_sha256": "ea9c8849c52c08dc50be61f52f297dc8ac6f95bca9e95a704541b3f24a4935ae",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "e61e3480f4aa89c7a280fc558c85e8499912d3c15842067440e9ea848f70ad2e",
+              "name": "flag_ladder",
+              "output_sha256": "ea9c8849c52c08dc50be61f52f297dc8ac6f95bca9e95a704541b3f24a4935ae"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "342a2200160ad2316900b01c292da476a0def49d57db6f5da658febc79985c2a",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.LBS_democratic-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "e61e3480f4aa89c7a280fc558c85e8499912d3c15842067440e9ea848f70ad2e",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "e61e3480f4aa89c7a280fc558c85e8499912d3c15842067440e9ea848f70ad2e",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "85224676468cee8692bc9039c18b354b68d23f75ad78d9a48d473eb848c76835",
+      "kind": "processed",
+      "prev": "e17799e352ee8a7856e804f52283097f30cd710a9cd0adb24a6a17aed17ac88b",
+      "seq": 37111,
+      "ts": "2026-11-27T19:53:39Z"
+    },
+    {
+      "artifact_id": "flags_v3.LBS_democratic-v1-p1",
+      "asset_id": "flags_v3.LBS_council",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "edge_density",
+                  "z": 2.313
+                },
+                {
+                  "dimension": "lab_b_std",
+                  "z": 2.277
+                },
+                {
+                  "dimension": "hue_yellow",
+                  "z": 1.961
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.018
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.02, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "a6646d1da32bbfc141d37707ffa98036aeffc1b04d8a6469da5258b9f87eab17",
+        "status": "pass",
+        "target": "flags_v3.LBS_democratic-v1-p1",
+        "warnings": 0
+      },
+      "hash": "5f8449d6b8b90fa1ebb17fa3071ef09305e260904ec5f3bda7981b8a5b19950a",
+      "kind": "validated",
+      "prev": "c52233e8260584e9f1928df93683c9a083bc98b441bc9194c07983675c6df9bd",
+      "seq": 37125,
+      "ts": "2026-11-27T19:53:54Z"
+    },
+    {
+      "artifact_id": "flags_v3.LBS_democratic-v1-p1",
+      "asset_id": "flags_v3.LBS_council",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "a6646d1da32bbfc141d37707ffa98036aeffc1b04d8a6469da5258b9f87eab17",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_LBS_democratic-v1-p1-preview-v1.png",
+        "sheet_sha256": "1c8ea2262941874ef0f649d65e0005cdb5d51bc6fbb952be4c0068ddbce6d18c",
+        "target": "flags_v3.LBS_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "5dee1ec2388175df5dc7c0fafefe55da3b96163e6b5a4cf05b4f933244c7bcbf",
+      "kind": "previewed",
+      "prev": "2ee66a7ad5dd74855d4241b97ce78428ffc6644cd6242f4092351ec15385ef06",
+      "seq": 54018,
+      "ts": "2026-11-28T16:49:51Z"
+    },
+    {
+      "artifact_id": "flags_v3.LBS_democratic-v1-p1",
+      "asset_id": "flags_v3.LBS_council",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-1859e925e35457d1",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "a6646d1da32bbfc141d37707ffa98036aeffc1b04d8a6469da5258b9f87eab17",
+        "target": "flags_v3.LBS_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "85941683abece35ffb76d89ee574efc90a35cbae036a6da9b7f286133e301549",
+      "kind": "reviewed",
+      "prev": "5dee1ec2388175df5dc7c0fafefe55da3b96163e6b5a4cf05b4f933244c7bcbf",
+      "seq": 54019,
+      "ts": "2026-11-28T16:49:53Z"
+    },
+    {
+      "artifact_id": "flags_v3.LBS_democratic-v1-p1",
+      "asset_id": "flags_v3.LBS_council",
+      "data": {
+        "approval_id": "apr-1859e925e35457d1",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/LBS_council.tga",
+            "pixels_sha256": "ea9c8849c52c08dc50be61f52f297dc8ac6f95bca9e95a704541b3f24a4935ae",
+            "sha256": "08aa3f68145c704c69b68172a5433e6edebbad6e53feff2c9001a121ed711b86"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/LBS_council.tga",
+            "pixels_sha256": "0ae06d2f1e0aebeaebba53970bb883dd131522c394d5f90bc192971e1db7aab7",
+            "sha256": "7a34963e32bb4b3e0a21cc26b2b7d630cee463ced1534b331326377979926a5a"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/LBS_council.tga",
+            "pixels_sha256": "5c7b9ff4eecb7cb1eacdcc9f38cd5a27be728116e97d28efb06b041edb2f23f3",
+            "sha256": "2a3156356674260966206702626c680534826d206cf3559729b18b60ddfadd99"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.LBS_democratic-v1-p1"
+      },
+      "hash": "1470bb0e674ceb8db6faf1552a9a61e8f575d2876c66ed3d59d0c0f48a3a8a86",
+      "kind": "installed",
+      "prev": "3a9f2313cbd8c6e61c80a7dc8bac7cbaa09757458c18ee7381ed57bbc33f0db4",
+      "seq": 54067,
+      "ts": "2026-11-28T16:52:31Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

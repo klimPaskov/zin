@@ -1,0 +1,21 @@
+{
+ "note": "The flag-setter gate (checks/flag_setters.mjs; the lead's ruling of 28 November 2026): a flag read in common/, events/ or interface/ that nothing in the build sets fails the build. `allow` holds only flags the engine or a name built where the scan cannot follow sets them, each with its reason. `open` holds one entry per known gap the lead has ruled on, each with its owner and reason: those are named on every build and do not fail it; any other flag with no setter fails. A prefix entry ends in * (none in `open`).",
+ "allow": [],
+ "open": [
+  {
+   "flag": "zin_pp_fifth_age",
+   "owner": "peoples systems",
+   "reason": "The Fifth Age flag is set by modules/peoples_systems.mjs, built only with ZIN_PEOPLES=1 (the lead, 28 November 2026). The same allowance stands in data/story_wiring.json."
+  },
+  {
+   "flag": "zin_regional_drak_guns_open",
+   "owner": "tier B",
+   "reason": "Set by Drak's Thunder Salt gun focus, left out while hook:thunder_salt is not ready; the decisions behind it stay closed. The same allowance stands in data/story_wiring.json."
+  },
+  {
+   "flag": "zin_beasts_of_zol",
+   "owner": "roster v2 (the joint apply)",
+   "reason": "The Bloody Forest's beasts (owner answers 10 and 37): the roster sets the flag when the forest becomes Zol's beasts, in the roster v2 joint apply; until then the beasts' nights and invasions stay still. data/story_wiring.json carries the same allowance."
+  }
+ ]
+}

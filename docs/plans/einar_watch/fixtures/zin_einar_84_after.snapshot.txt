@@ -1,0 +1,144 @@
+add_namespace = zin_einar
+country_event = {
+	id = zin_einar.84
+	title = zin_einar.84.t
+	desc = {
+		text = zin_einar.84.d_found
+		trigger = {
+			has_country_flag = zin_einar_shelter_found
+		}
+	}
+	desc = {
+		text = zin_einar.84.d
+		trigger = {
+			NOT = {
+				has_country_flag = zin_einar_shelter_found
+			}
+		}
+	}
+	picture = GFX_zin_evt_beat_impostor_hunt
+	is_triggered_only = yes
+	timeout_days = 30
+	trigger = {
+		has_global_flag = zin_einar_hunt_active
+		zin_einar_is_host = yes
+		NOT = {
+			any_country = { has_country_flag = zin_einar_crown_shelters }
+		}
+	}
+	immediate = {
+		clr_country_flag = zin_einar_shelter_found
+		if = {
+			limit = {
+				zin_watch_council_sees_him = yes
+			}
+			random_list = {
+				40 = {
+					set_country_flag = zin_einar_shelter_found
+				}
+				60 = {
+				}
+			}
+		}
+		else = {
+			if = {
+				limit = {
+					check_variable = { zin_footholds > 2.999 }
+				}
+				random_list = {
+					25 = {
+						set_country_flag = zin_einar_shelter_found
+					}
+					75 = {
+					}
+				}
+			}
+			else = {
+				random_list = {
+					15 = {
+						set_country_flag = zin_einar_shelter_found
+					}
+					85 = {
+					}
+				}
+			}
+		}
+	}
+	option = {
+		name = zin_einar.84.a
+		trigger = {
+			has_country_flag = zin_einar_shelter_found
+		}
+		ai_chance = {
+			base = 80
+			modifier = {
+				add = 20
+				zin_rules_is_historical = yes
+			}
+			modifier = {
+				add = -5
+				zin_story_rules_plausible = yes
+				NOT = { zin_story_rules_plausible_diverged = yes }
+			}
+			modifier = {
+				add = -20
+				zin_story_rules_plausible_diverged = yes
+			}
+		}
+		custom_effect_tooltip = zin_einar.84.a_tip
+		add_political_power = -50
+		hidden_effect = {
+			clr_country_flag = zin_einar_shelter_found
+		}
+	}
+	option = {
+		name = zin_einar.84.b
+		trigger = {
+			has_country_flag = zin_einar_shelter_found
+		}
+		ai_chance = {
+			base = 20
+			modifier = {
+				factor = 0
+				zin_rules_is_historical = yes
+			}
+			modifier = {
+				add = 5
+				zin_story_rules_plausible = yes
+				NOT = { zin_story_rules_plausible_diverged = yes }
+			}
+			modifier = {
+				add = 20
+				zin_story_rules_plausible_diverged = yes
+			}
+		}
+		custom_effect_tooltip = zin_einar.84.b_tip
+		hidden_effect = {
+			clr_country_flag = zin_einar_shelter_found
+			zin_einar_clear_host = yes
+			zin_einar_to_the_forest = yes
+		}
+	}
+	option = {
+		name = zin_einar.84.c
+		trigger = {
+			NOT = { has_country_flag = zin_einar_shelter_found }
+		}
+		ai_chance = {
+			base = 100
+			modifier = {
+				add = 0
+				zin_rules_is_historical = yes
+			}
+			modifier = {
+				add = -25
+				zin_story_rules_plausible = yes
+				NOT = { zin_story_rules_plausible_diverged = yes }
+			}
+			modifier = {
+				add = -40
+				zin_story_rules_plausible_diverged = yes
+			}
+		}
+	}
+}

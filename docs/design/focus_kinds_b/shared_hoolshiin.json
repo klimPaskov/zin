@@ -1,0 +1,3665 @@
+{
+ "id": "shared_hoolshiin",
+ "tier": "shared",
+ "countries": [],
+ "kinds": [
+  "hoolshiin"
+ ],
+ "summary": "The glass-born of Khrazael and Lebshiin (proposed lore): the Charge of banked strokes and the Glass Count of living born, the Glass Hearts (how the born are raised and ordered), Lightning Birth (wait for the storms or call them), the Mirror Ward (defence by reflecting, split by isle and dune) and the convergence lane The Whole Stroke. A home-keeping people that fights only for the states it claims.",
+ "spirits": {
+  "glass_hearts": {
+   "name": "The Glass Hearts",
+   "desc": "A born of [ROOT.GetName] does not break easily and does not bend at all, and a realm made of such hearts is slow to rouse and slow to forgive. It is also small: every born has to be struck out of the sand one at a time.",
+   "modifier": {
+    "army_core_defence_factor": 0.1,
+    "conscription_factor": -0.1
+   }
+  },
+  "clear_court": {
+   "name": "The Clear Court",
+   "desc": "Every born that stands in the field of [ROOT.GetName] has been rung three times and tuned to a note the Court can recognise, and the realm has the quiet of a hall where nobody speaks out of turn.",
+   "modifier": {
+    "army_core_defence_factor": 0.15,
+    "stability_factor": 0.1,
+    "political_power_gain": 0.05
+   }
+  },
+  "smoked_court": {
+   "name": "The Smoked Field",
+   "desc": "The born of [ROOT.GetName] rise where the sky puts them and stand where they rose, and the field is full of dark glass that nobody has tuned. It is a crowded field, and a touchy one.",
+   "modifier": {
+    "recruitable_population_factor": 0.15,
+    "army_morale_factor": 0.05,
+    "stability_factor": -0.05
+   }
+  },
+  "cracked_glass": {
+   "name": "The Cracked Glass",
+   "desc": "The sky overreached, and the hearts that bore the fire have a line through them that rings flat. The Ringers speak in whispers, the Court sits late and nobody in [ROOT.GetName] is quite sure which born will hold.",
+   "icon": "crown_broken",
+   "modifier": {
+    "stability_factor": -0.15,
+    "army_org_factor": -0.1,
+    "political_power_gain": -0.1
+   }
+  },
+  "whole_glass": {
+   "name": "The Whole Glass",
+   "desc": "The count, the banked fire and the wards of [ROOT.GetName] are read as one page now, and the Court has stopped arguing about which of them matters most. A realm of whole glass is very hard to crack and very slow to say why.",
+   "modifier": {
+    "army_core_defence_factor": 0.2,
+    "stability_factor": 0.1,
+    "army_morale_factor": 0.1
+   }
+  },
+  "waiting_sands": {
+   "name": "The Waiting Sands",
+   "desc": "The Ringers of [ROOT.GetName] take the sky as it comes, and the realm has the unhurried manner of people who have never once been early. Their patience is a kind of wealth, and strangers pay for it without knowing.",
+   "modifier": {
+    "stability_factor": 0.1,
+    "political_power_gain": 0.1
+   }
+  },
+  "waiting_sands_2": {
+   "name": "The Sands Remember",
+   "desc": "Every season of strokes is in the long book, and the Ringers can say before the first bell which field will ring and which will not. Nothing in [ROOT.GetName] is a surprise any more, least of all to its walls.",
+   "modifier": {
+    "stability_factor": 0.1,
+    "political_power_gain": 0.15,
+    "army_core_defence_factor": 0.05
+   }
+  },
+  "called_sky": {
+   "name": "The Called Sky",
+   "desc": "The rods of [ROOT.GetName] have been sung to, and the sky has learned the way. The realm is quick and well defended, and a little afraid of its own weather.",
+   "modifier": {
+    "army_defence_factor": 0.1,
+    "stability_factor": -0.05
+   }
+  },
+  "called_sky_2": {
+   "name": "The Sky Obeys",
+   "desc": "A storm that has been called three times does not arrive as a storm any more: it arrives as a guest, and it leaves when the Ringers have thanked it. The walls of [ROOT.GetName] have not yet decided how to feel about that.",
+   "modifier": {
+    "army_defence_factor": 0.15,
+    "army_org_factor": 0.1,
+    "stability_factor": -0.05
+   }
+  },
+  "mirror_lit": {
+   "name": "The Mirrors Lit",
+   "desc": "The sheets along the ward line of [ROOT.GetName] are full of banked fire, and anything that comes near them sees its own army looking back with its own spears. The light lasts a season at most.",
+   "modifier": {
+    "army_core_defence_factor": 0.2,
+    "army_org_factor": 0.1,
+    "dig_in_speed_factor": 0.2
+   }
+  }
+ },
+ "events": {
+  "unringing_born": {
+   "n": 1,
+   "title": "A Born That Will Not Ring",
+   "picture": "hermitage",
+   "desc": "One heart in the Struck Field gives no note when the bell is struck against it, and the Ringers cannot say whether it is dead, unfinished or listening. The whole field has gone quiet around it.",
+   "options": [
+    {
+     "name": "Let it stand until it chooses.",
+     "effects": [
+      {
+       "call": "zin_shared_hoolshiin_glass_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "tooltip": "Five born join the Glass Count."
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Ring it a third time, with the rods behind the bell.",
+     "effects": [
+      {
+       "call": "zin_shared_hoolshiin_charge_change",
+       "args": {
+        "number": -10
+       }
+      },
+      {
+       "call": "zin_shared_hoolshiin_glass_change",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "tooltip": "The third ringing spends 10 strokes from the rods and brings 10 born to the count."
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "not": [
+           {
+            "check": "zin_shared_hoolshiin_charge_birth"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_hoolshiin_glass_thin"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Break it and sow the sand again.",
+     "effects": [
+      {
+       "call": "zin_shared_hoolshiin_glass_change",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "call": "zin_shared_hoolshiin_charge_change",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "tooltip": "A broken heart gives back its fire: 10 strokes enter the rods and 5 born leave the count."
+      }
+     ],
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_hoolshiin_glass_thin"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_hoolshiin_charge_ward"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "storm_season": {
+   "n": 2,
+   "title": "The Season of Strokes",
+   "picture": "ember_lands_storm",
+   "desc": "The dark comes up from the south with its cloud behind it, and the rods begin to sing a day before the first stroke. The Ringers have counted the rods and the born, and they are waiting to be told how much of the sky to take.",
+   "options": [
+    {
+     "name": "Let the rods take what they can hold.",
+     "effects": [
+      {
+       "call": "zin_shared_hoolshiin_charge_change",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_hoolshiin_season_kept"
+         }
+        ],
+        "then": [
+         {
+          "event": {
+           "key": "storm_season",
+           "days": 91
+          }
+         }
+        ],
+        "else": [
+         {
+          "event": {
+           "key": "storm_season",
+           "days": 140
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Open the field and let the sky choose.",
+     "effects": [
+      {
+       "call": "zin_shared_hoolshiin_charge_change",
+       "args": {
+        "number": 25
+       }
+      },
+      {
+       "tooltip": "The field takes 25 strokes. Past 100 in the rods the sky overreaches."
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_hoolshiin_season_kept"
+         }
+        ],
+        "then": [
+         {
+          "event": {
+           "key": "storm_season",
+           "days": 91
+          }
+         }
+        ],
+        "else": [
+         {
+          "event": {
+           "key": "storm_season",
+           "days": 140
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_hoolshiin_charge_ward"
+         }
+        ]
+       },
+       {
+        "add": 20,
+        "if": [
+         {
+          "not": [
+           {
+            "check": "zin_shared_hoolshiin_charge_birth"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Stand the unrung in the open and ask for a birth.",
+     "effects": [
+      {
+       "call": "zin_shared_hoolshiin_glass_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "call": "zin_shared_hoolshiin_charge_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "political_power": -25
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_hoolshiin_season_kept"
+         }
+        ],
+        "then": [
+         {
+          "event": {
+           "key": "storm_season",
+           "days": 91
+          }
+         }
+        ],
+        "else": [
+         {
+          "event": {
+           "key": "storm_season",
+           "days": 140
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_hoolshiin_glass_thin"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_hoolshiin_charge_danger"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "overcharge_strike": {
+   "n": 3,
+   "title": "The Sky Overreaches",
+   "picture": "ember_lands_storm",
+   "desc": "More fire came down than the rods could hold, and it has gone looking for somewhere to go. The Ringers have heard that sound before, and nobody in the field is smiling.",
+   "options": [
+    {
+     "name": "Let it burn through the field.",
+     "effects": [
+      {
+       "variable": {
+        "name": "zin_hoolshiin_charge",
+        "set": 60
+       }
+      },
+      {
+       "call": "zin_shared_hoolshiin_glass_change",
+       "args": {
+        "number": -10
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_hoolshiin_storm_oath"
+         }
+        ],
+        "then": [
+         {
+          "call": "zin_shared_hoolshiin_glass_change",
+          "args": {
+           "number": 5
+          }
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_hoolshiin_field_open"
+         }
+        ],
+        "then": [
+         {
+          "call": "zin_shared_hoolshiin_glass_change",
+          "args": {
+           "number": -5
+          }
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "spirit": "glass_hearts"
+         }
+        ],
+        "then": [
+         {
+          "swap_spirit": [
+           "glass_hearts",
+           "cracked_glass"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "spirit": "clear_court"
+         }
+        ],
+        "then": [
+         {
+          "swap_spirit": [
+           "clear_court",
+           "cracked_glass"
+          ]
+         },
+         {
+          "flag": "zin_hoolshiin_was_clear"
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "spirit": "smoked_court"
+         }
+        ],
+        "then": [
+         {
+          "swap_spirit": [
+           "smoked_court",
+           "cracked_glass"
+          ]
+         },
+         {
+          "flag": "zin_hoolshiin_was_smoked"
+         }
+        ]
+       }
+      },
+      {
+       "tooltip": "The rods are left at 60 strokes. Born are lost from the count, and the realm takes the Cracked Glass until the glass is mended."
+      }
+     ],
+     "ai_chance": {
+      "base": 10
+     }
+    },
+    {
+     "name": "Ground it through the born that can bear it.",
+     "effects": [
+      {
+       "variable": {
+        "name": "zin_hoolshiin_charge",
+        "set": 30
+       }
+      },
+      {
+       "call": "zin_shared_hoolshiin_glass_change",
+       "args": {
+        "number": -20
+       }
+      },
+      {
+       "tooltip": "The rods are left at 30 strokes and 20 born leave the count, but the glass does not crack."
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "check": "zin_shared_hoolshiin_glass_thin"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Pour it into the mirror-frames.",
+     "effects": [
+      {
+       "political_power": -75
+      },
+      {
+       "variable": {
+        "name": "zin_hoolshiin_charge",
+        "set": 40
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_hoolshiin_first_mirror"
+         }
+        ],
+        "then": [
+         {
+          "call": "zin_shared_hoolshiin_glass_change",
+          "args": {
+           "number": -5
+          }
+         }
+        ],
+        "else": [
+         {
+          "call": "zin_shared_hoolshiin_glass_change",
+          "args": {
+           "number": -15
+          }
+         }
+        ]
+       }
+      },
+      {
+       "tooltip": "The rods are left at 40 strokes. A realm with mirrors loses 5 born, a realm without them 15, and the glass does not crack."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "flag": "zin_hoolshiin_first_mirror"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "mirror_trial": {
+   "n": 4,
+   "title": "The Gate Asks to See",
+   "picture": "generic_war",
+   "desc": "A company from the next shore has come up to the Struck Field under a white cloth and says it wishes to see the wards for itself. The Ringers have not decided whether that is a courtesy or a count of spears.",
+   "options": [
+    {
+     "name": "Show them the first mirror and nothing else.",
+     "effects": [
+      {
+       "political_power": 25
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Let the warded born step out and stand beside it.",
+     "effects": [
+      {
+       "call": "zin_shared_hoolshiin_glass_change",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "army_experience": 20
+      },
+      {
+       "flag": "zin_hoolshiin_mirror_shown"
+      },
+      {
+       "tooltip": "Five born leave the count to stand in the open, and the host learns from the day."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_hoolshiin_glass_thin"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Turn the sky on the field before them.",
+     "effects": [
+      {
+       "call": "zin_shared_hoolshiin_charge_change",
+       "args": {
+        "number": -30
+       }
+      },
+      {
+       "political_power": 75
+      },
+      {
+       "flag": "zin_hoolshiin_mirror_proved"
+      },
+      {
+       "tooltip": "The rods give up 30 strokes. The company goes home and tells the shore what it saw."
+      }
+     ],
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "add": 30,
+        "if": [
+         {
+          "check": "zin_shared_hoolshiin_charge_danger"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "not": [
+           {
+            "check": "zin_shared_hoolshiin_charge_ward"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "the_great_stroke": {
+   "n": 5,
+   "title": "The Great Stroke",
+   "picture": "ember_lands_storm",
+   "desc": "The three works of the Ringers stand finished, and the sky above [ROOT.GetName] has begun to gather as it did before the first of the born. The Court may let it fall, take it or turn it away, and the glass will remember whichever it does.",
+   "options": [
+    {
+     "name": "Let the old stroke lie.",
+     "effects": [
+      {
+       "political_power": 50
+      },
+      {
+       "stability": 0.05
+      },
+      {
+       "flag": "zin_hoolshiin_stroke_left"
+      }
+     ],
+     "ai_chance": {
+      "base": 20
+     }
+    },
+    {
+     "name": "Wake the struck fields.",
+     "effects": [
+      {
+       "call": "zin_shared_hoolshiin_glass_change",
+       "args": {
+        "number": 30
+       }
+      },
+      {
+       "variable": {
+        "name": "zin_hoolshiin_charge",
+        "set": 0
+       }
+      },
+      {
+       "manpower": 5000
+      },
+      {
+       "flag": "zin_hoolshiin_fields_woken"
+      },
+      {
+       "tooltip": "Every banked stroke is spent: 30 born join the count and the fields send out a host."
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_hoolshiin_glass_host"
+         }
+        ]
+       },
+       {
+        "factor": 2,
+        "if": [
+         {
+          "check": "zin_shared_hoolshiin_glass_thin"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Seal the struck fields.",
+     "effects": [
+      {
+       "building": {
+        "type": "bunker",
+        "level": 2,
+        "where": "capital"
+       }
+      },
+      {
+       "building": {
+        "type": "bunker",
+        "level": 1,
+        "where": "random_owned"
+       }
+      },
+      {
+       "stability": 0.1
+      },
+      {
+       "flag": "zin_hoolshiin_fields_sealed"
+      },
+      {
+       "tooltip": "The fields are shut under glass: the realm keeps its banked strokes and raises its walls."
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "check": "zin_shared_hoolshiin_glass_host"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "reprisal_petition": {
+   "n": 6,
+   "title": "The Born Ask for Names",
+   "picture": "houses",
+   "desc": "A deputation of the smoked and the clear, who agree on nothing else, has come to the Court to ask that the raiders who stood on the struck fields be named in the gate-hall. They are being very polite about it, which is a thing the Court has learned to fear.",
+   "options": [
+    {
+     "name": "Let the Court wait out a night.",
+     "effects": [
+      {
+       "stability": 0.05
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Name them in the gate-hall.",
+     "effects": [
+      {
+       "war_support": 0.1
+      },
+      {
+       "army_experience": 15
+      },
+      {
+       "flag": "zin_hoolshiin_names_read"
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "check": "zin_shared_hoolshiin_glass_host"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "at_war": true
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Send the born out to see the fields for themselves.",
+     "effects": [
+      {
+       "call": "zin_shared_hoolshiin_glass_change",
+       "args": {
+        "number": -10
+       }
+      },
+      {
+       "army_experience": 25
+      },
+      {
+       "manpower": 3000
+      },
+      {
+       "tooltip": "Ten born leave the count and the host that marches with them learns from the road."
+      }
+     ],
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_hoolshiin_glass_thin"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "scripted_effects": {
+  "zin_shared_hoolshiin_charge_change": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Changes the banked charge by zin_arg_number and keeps it between 0 and 100. A rise past 100 fills the rods to the top and calls the overreaching stroke (event 3) once per 30 days.\nadd_to_variable = { zin_hoolshiin_charge = zin_arg_number }\nif = {\n\tlimit = { check_variable = { zin_hoolshiin_charge < 0 } }\n\tset_variable = { zin_hoolshiin_charge = 0 }\n}\nif = {\n\tlimit = { check_variable = { zin_hoolshiin_charge > 100 } }\n\tset_variable = { zin_hoolshiin_charge = 100 }\n\tif = {\n\t\tlimit = { NOT = { has_country_flag = zin_hoolshiin_strike_pending } }\n\t\tset_country_flag = { flag = zin_hoolshiin_strike_pending days = 30 }\n\t\tcountry_event = zin_shared_hoolshiin.3\n\t}\n}"
+    }
+   ]
+  },
+  "zin_shared_hoolshiin_glass_change": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Changes the Glass Count (living born) by zin_arg_number and keeps it between 0 and 120.\nadd_to_variable = { zin_hoolshiin_glass = zin_arg_number }\nif = {\n\tlimit = { check_variable = { zin_hoolshiin_glass < 0 } }\n\tset_variable = { zin_hoolshiin_glass = 0 }\n}\nif = {\n\tlimit = { check_variable = { zin_hoolshiin_glass > 120 } }\n\tset_variable = { zin_hoolshiin_glass = 120 }\n}"
+    }
+   ]
+  },
+  "zin_shared_hoolshiin_birth": {
+   "effects": [
+    {
+     "call": "zin_shared_hoolshiin_charge_change",
+     "args": {
+      "number": -20
+     }
+    },
+    {
+     "call": "zin_shared_hoolshiin_glass_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_hoolshiin_ringers_sworn"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_hoolshiin_charge_change",
+        "args": {
+         "number": -10
+        }
+       },
+       {
+        "call": "zin_shared_hoolshiin_glass_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_hoolshiin_field_open"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_hoolshiin_charge_change",
+        "args": {
+         "number": 10
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_hoolshiin_birth_stroke"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_hoolshiin_glass_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_hoolshiin_ground": {
+   "effects": [
+    {
+     "call": "zin_shared_hoolshiin_charge_change",
+     "args": {
+      "number": -30
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_hoolshiin_long_cool"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_hoolshiin_glass_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_hoolshiin_call_storm": {
+   "effects": [
+    {
+     "call": "zin_shared_hoolshiin_charge_change",
+     "args": {
+      "number": 35
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_hoolshiin_great_calling"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_hoolshiin_charge_change",
+        "args": {
+         "number": 10
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_hoolshiin_calling_rods"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_hoolshiin_glass_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_hoolshiin_walk_field": {
+   "effects": [
+    {
+     "call": "zin_shared_hoolshiin_charge_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "call": "zin_shared_hoolshiin_glass_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_hoolshiin_dawn_walk"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_hoolshiin_glass_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_hoolshiin_muster": {
+   "effects": [
+    {
+     "call": "zin_shared_hoolshiin_glass_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "manpower": 5000
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_hoolshiin_fields_woken"
+       }
+      ],
+      "then": [
+       {
+        "manpower": 3000
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_hoolshiin_turn_strike": {
+   "effects": [
+    {
+     "call": "zin_shared_hoolshiin_charge_change",
+     "args": {
+      "number": -40
+     }
+    },
+    {
+     "army_experience": 15
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_hoolshiin_mirror_court"
+       }
+      ],
+      "then": [
+       {
+        "timed_spirit": {
+         "key": "mirror_lit",
+         "days": 105
+        }
+       }
+      ],
+      "else": [
+       {
+        "timed_spirit": {
+         "key": "mirror_lit",
+         "days": 63
+        }
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "scripted_triggers": {
+  "zin_shared_hoolshiin_charge_birth": {
+   "conditions": [
+    {
+     "raw": "# A birth or a grounding can be paid for: at least 30 banked.\ncheck_variable = { var = zin_hoolshiin_charge value = 30 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_hoolshiin_charge_ward": {
+   "conditions": [
+    {
+     "raw": "# Enough banked for the wards and the great births: at least 60.\ncheck_variable = { var = zin_hoolshiin_charge value = 60 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_hoolshiin_charge_danger": {
+   "conditions": [
+    {
+     "raw": "# The rods are nearly full and the next stroke may overreach: at least 80.\ncheck_variable = { var = zin_hoolshiin_charge value = 80 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_hoolshiin_glass_ward": {
+   "conditions": [
+    {
+     "raw": "# Enough born to spare some for the ward-stones: at least 30.\ncheck_variable = { var = zin_hoolshiin_glass value = 30 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_hoolshiin_glass_host": {
+   "conditions": [
+    {
+     "raw": "# A host of born: at least 40.\ncheck_variable = { var = zin_hoolshiin_glass value = 40 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_hoolshiin_glass_thin": {
+   "conditions": [
+    {
+     "raw": "# Too few born to stand a siege: fewer than 15.\ncheck_variable = { var = zin_hoolshiin_glass value = 15 compare = less_than }"
+    }
+   ]
+  }
+ },
+ "ai_strategies": [
+  {
+   "country": "Khrazael",
+   "type": "antagonize",
+   "target": "Vengaron",
+   "value": 30,
+   "if": [
+    {
+     "flag": "zin_hoolshiin_reprisal_claims"
+    }
+   ]
+  },
+  {
+   "country": "Lebshiin",
+   "type": "antagonize",
+   "target": "Atssuun",
+   "value": 30,
+   "if": [
+    {
+     "flag": "zin_hoolshiin_reprisal_claims"
+    }
+   ]
+  },
+  {
+   "country": "Finingrenros",
+   "type": "antagonize",
+   "target": "Ashnuur",
+   "value": 30,
+   "if": [
+    {
+     "flag": "zin_hoolshiin_reprisal_claims"
+    }
+   ]
+  },
+  {
+   "country": "Khrazael",
+   "type": "prepare_for_war",
+   "target": "Vengaron",
+   "value": 20,
+   "if": [
+    {
+     "flag": "zin_hoolshiin_reprisal_claims"
+    },
+    {
+     "check": "zin_shared_hoolshiin_glass_host"
+    },
+    {
+     "not": [
+      {
+       "check": "zin_shared_hoolshiin_charge_danger"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "country": "Lebshiin",
+   "type": "prepare_for_war",
+   "target": "Atssuun",
+   "value": 20,
+   "if": [
+    {
+     "flag": "zin_hoolshiin_reprisal_claims"
+    },
+    {
+     "check": "zin_shared_hoolshiin_glass_host"
+    },
+    {
+     "not": [
+      {
+       "check": "zin_shared_hoolshiin_charge_danger"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "country": "Finingrenros",
+   "type": "prepare_for_war",
+   "target": "Ashnuur",
+   "value": 20,
+   "if": [
+    {
+     "flag": "zin_hoolshiin_reprisal_claims"
+    },
+    {
+     "check": "zin_shared_hoolshiin_glass_host"
+    },
+    {
+     "not": [
+      {
+       "check": "zin_shared_hoolshiin_charge_danger"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "focuses": [
+  {
+   "key": "first_stroke",
+   "name": "The First Stroke",
+   "desc": "The sand of [ROOT.GetName] remembers the stroke that stood the first of the born up out of it, and the Ringers say the sky has not forgotten either. The realm begins with a few born, a little fire in the rods and a long habit of waiting.",
+   "icon": "storm_veil",
+   "x": 9,
+   "y": 0,
+   "days": 35,
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "variable": {
+      "name": "zin_hoolshiin_charge",
+      "set": 20
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_hoolshiin_glass",
+      "set": 20
+     }
+    },
+    {
+     "add_spirit": "glass_hearts"
+    },
+    {
+     "flag": "zin_hoolshiin_decisions_open"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "Opens the Book of the Stroke in the decision list: the banked strokes (0 to 100) and the Glass Count of living born are kept there. A birth spends strokes, and a rod filled past 100 overreaches."
+    }
+   ]
+  },
+  {
+   "key": "bank_first_strokes",
+   "name": "Bank the First Strokes",
+   "desc": "The Ringers plant their rods in the dunes and let the first storms of the season fill them. Nothing is spent, nothing is born and the realm waits, which it does well.",
+   "icon": "crystal_green",
+   "x": 7,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "first_stroke"
+    ]
+   ],
+   "mutually_exclusive": [
+    "raise_first_born"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Lebshiin"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Khrazael"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_hoolshiin_charge_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_skies"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_banked_start"
+    },
+    {
+     "tooltip": "Fifteen strokes enter the rods. A full rod is a store and a danger both."
+    }
+   ]
+  },
+  {
+   "key": "raise_first_born",
+   "name": "Raise the First Born",
+   "desc": "A stroke came in the night and the Ringers do not mean to waste it. They spend what the rods hold on the first new born of the generation, and the Struck Field rings with it for three days.",
+   "icon": "birth_rolls",
+   "x": 11,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "first_stroke"
+    ]
+   ],
+   "mutually_exclusive": [
+    "bank_first_strokes"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Khrazael"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Lebshiin"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "manpower"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_hoolshiin_charge_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "call": "zin_shared_hoolshiin_glass_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "manpower": 2000
+    },
+    {
+     "flag": "zin_hoolshiin_raised_start"
+    },
+    {
+     "tooltip": "Ten born join the count and ten strokes leave the rods. The next storm is a long way off."
+    }
+   ]
+  },
+  {
+   "key": "the_struck_shore",
+   "name": "The Struck Shore",
+   "desc": "Whatever the Ringers chose, strangers will come to see the glass, and strangers who see glass want to carry it away. [ROOT.GetName] draws its line at the edge of the Struck Field and holds the field and nothing beyond it.",
+   "icon": "cliff_edge",
+   "x": 9,
+   "y": 2,
+   "days": 70,
+   "prerequisite": [
+    [
+     "bank_first_strokes",
+     "raise_first_born"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Khrazael"
+       }
+      ],
+      "then": [
+       {
+        "building": {
+         "type": "coastal_bunker",
+         "level": 1,
+         "where": "random_coastal"
+        }
+       }
+      ],
+      "else": [
+       {
+        "building": {
+         "type": "infrastructure",
+         "level": 1,
+         "where": "capital"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_shore_held"
+    },
+    {
+     "tooltip": "The realm holds its own states and claims no others until a later focus names them."
+    }
+   ]
+  },
+  {
+   "key": "count_the_born",
+   "name": "The Count of the Born",
+   "desc": "The Ringers walk the Struck Field and write the colour of every heart in the long book: clear for the calm, smoked for the grieving, banded for the old. The count turns out to be longer than anyone had said aloud.",
+   "icon": "heir_rolls",
+   "x": 3,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_struck_shore"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_hoolshiin_glass_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_count_kept"
+    },
+    {
+     "tooltip": "Ten born that nobody had counted join the Glass Count."
+    }
+   ]
+  },
+  {
+   "key": "ringing_court",
+   "name": "The Ringing Court",
+   "desc": "The Ringers take the rule of the realm. Every born is rung three times, once at rising, once at coming of age and once at the end, and no born stands in the field that the Court has not tuned.",
+   "icon": "hymn_choir",
+   "x": 1,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "count_the_born"
+    ]
+   ],
+   "mutually_exclusive": [
+    "open_field"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Lebshiin"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Khrazael"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political",
+    "stability"
+   ],
+   "effects": [
+    {
+     "swap_spirit": [
+      "glass_hearts",
+      "clear_court"
+     ]
+    },
+    {
+     "flag": "zin_hoolshiin_ringers_sworn"
+    },
+    {
+     "tooltip": "Each birth costs 10 more strokes and brings 5 more born, and the glass comes up clear. The Clear Court replaces the Glass Hearts."
+    }
+   ]
+  },
+  {
+   "key": "open_field",
+   "name": "The Open Field",
+   "desc": "The Ringers' hall is too slow for a realm this small. Let the born stand wherever the stroke put them, and let the Court count them afterwards.",
+   "icon": "farm_sowing",
+   "x": 5,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "count_the_born"
+    ]
+   ],
+   "mutually_exclusive": [
+    "ringing_court"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Khrazael"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Lebshiin"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political",
+    "manpower"
+   ],
+   "effects": [
+    {
+     "swap_spirit": [
+      "glass_hearts",
+      "smoked_court"
+     ]
+    },
+    {
+     "flag": "zin_hoolshiin_field_open"
+    },
+    {
+     "tooltip": "Each birth costs 10 fewer strokes. Smoked glass cracks harder: a stroke that overreaches costs 5 more born. The Smoked Field replaces the Glass Hearts."
+    }
+   ]
+  },
+  {
+   "key": "the_tuning_hall",
+   "name": "The Tuning Hall",
+   "desc": "A hall of glass bells is cut into the white rock, one bell for every born, and the Ringers learn to know a heart by its note across the whole field. The learning goes into the book, and the book is worth something to anyone who can read it.",
+   "icon": "university_hall",
+   "x": 1,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "ringing_court"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_tuning_hall"
+    }
+   ]
+  },
+  {
+   "key": "the_unringed_hosts",
+   "name": "The Unringed Hosts",
+   "desc": "A host of unringed born stands up in the field on the morning after a great stroke, and nobody has to call them: they stand between the field and the road until the Court sends them home. They have not been rung, and they are not asked to forgive.",
+   "icon": "levy_muster",
+   "x": 5,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "open_field"
+    ]
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "manpower"
+   ],
+   "effects": [
+    {
+     "manpower": 3000
+    },
+    {
+     "call": "zin_shared_hoolshiin_glass_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_unringed_hosts"
+    },
+    {
+     "tooltip": "Fifteen born join the Glass Count."
+    }
+   ]
+  },
+  {
+   "key": "the_choir_of_rods",
+   "name": "The Choir of Rods",
+   "desc": "The bells are joined to the planted rods, and the whole field is rung at once at the turn of the season. Some born rise to it clear, and some do not rise at all.",
+   "icon": "rune_stone",
+   "x": 1,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_tuning_hall"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_hoolshiin_glass_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "event": "unringing_born"
+    },
+    {
+     "tooltip": "Five born rise to the choir. One heart in the field does not."
+    }
+   ]
+  },
+  {
+   "key": "the_smoked_vigil",
+   "name": "The Smoked Vigil",
+   "desc": "The smoked born keep a vigil on the edge of the field with their backs to it and their faces to the road. They do not speak, and strangers who walk past them tend to walk faster.",
+   "icon": "eye_watchful",
+   "x": 5,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_unringed_hosts"
+    ]
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "army_experience": 10
+    },
+    {
+     "flag": "zin_hoolshiin_smoked_vigil"
+    }
+   ]
+  },
+  {
+   "key": "the_clear_ranks",
+   "name": "The Clear Ranks",
+   "desc": "The born rung clear stand in ranks of nine, because nine is a number the bells agree on. They are few, and the host that has to stand against them is never told how few.",
+   "icon": "sword_shield",
+   "x": 1,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_choir_of_rods"
+    ]
+   ],
+   "ai": {
+    "base": 25
+   },
+   "filters": [
+    "army",
+    "manpower"
+   ],
+   "effects": [
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "manpower": 2000
+    },
+    {
+     "call": "zin_shared_hoolshiin_charge_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "call": "zin_shared_hoolshiin_glass_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "The ranks cost 10 strokes from the rods and add 5 born to the count."
+    }
+   ]
+  },
+  {
+   "key": "the_standing_field",
+   "name": "The Standing Field",
+   "desc": "Where the unringed stand, the sand has begun to fuse into a floor of its own. Nobody builds a wall in such a field, because the field is the wall, and the carts of the realm run on it.",
+   "icon": "fort_wall",
+   "x": 5,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_smoked_vigil"
+    ]
+   ],
+   "ai": {
+    "base": 25
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 500
+     }
+    },
+    {
+     "call": "zin_shared_hoolshiin_charge_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "call": "zin_shared_hoolshiin_glass_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "tooltip": "The field takes 10 strokes from the rods and holds 10 more born."
+    }
+   ]
+  },
+  {
+   "key": "the_hall_of_the_born",
+   "name": "The Hall of the Born",
+   "desc": "The Ringers cut a hall for the whole count, where every born that wishes to may stand beside its kin, and the scattered fields of [ROOT.GetName] become one court. What the born say in it is law, because nobody else is quite sure how to answer them.",
+   "icon": "reliquary",
+   "x": 3,
+   "y": 8,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_clear_ranks",
+     "the_standing_field"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_hoolshiin_tip_glass_host\n\tzin_shared_hoolshiin_glass_host = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political",
+    "manpower"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_hoolshiin_glass_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "building": {
+      "type": "arms_factory",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_hoolshiin_hall_raised"
+    },
+    {
+     "tooltip": "Opens the decision to muster the born: a standing call that spends part of the count for a host."
+    }
+   ]
+  },
+  {
+   "key": "read_the_sky",
+   "name": "Reading the Sky",
+   "desc": "Every Ringer can tell a stroke from a storm and a storm from a smell of rain, and the old ones can say a day ahead where the glass will come up. [ROOT.GetName] puts them on the rooftops with a book and a bell.",
+   "icon": "storm_sea",
+   "x": 9,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_struck_shore"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_skies"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "call": "zin_shared_hoolshiin_charge_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_sky_read"
+    },
+    {
+     "tooltip": "Adds 5 strokes to the rods."
+    }
+   ]
+  },
+  {
+   "key": "wait_for_the_storms",
+   "name": "Wait for the Storms",
+   "desc": "The sky is patient, and so are the born. The Ringers will take what falls on the field in its own season, and they will not bring a stroke down for the sake of a birth.",
+   "icon": "hermitage_hills",
+   "x": 7,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "read_the_sky"
+    ]
+   ],
+   "mutually_exclusive": [
+    "call_the_storms"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Lebshiin"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Khrazael"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "add_spirit": "waiting_sands"
+    },
+    {
+     "flag": "zin_hoolshiin_sky_waited"
+    },
+    {
+     "event": {
+      "key": "storm_season",
+      "days": 35
+     }
+    },
+    {
+     "tooltip": "A storm season returns of its own accord and fills the rods. Opens the decision to walk the Struck Field at dawn."
+    }
+   ]
+  },
+  {
+   "key": "call_the_storms",
+   "name": "Call the Storms",
+   "desc": "A born is a stroke well used, and there are rods enough in the dunes to call one. The Ringers set them on the high ground in the dark, and the sky answers at a cost nobody wants to write in the book.",
+   "icon": "staff_arcane",
+   "x": 11,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "read_the_sky"
+    ]
+   ],
+   "mutually_exclusive": [
+    "wait_for_the_storms"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Khrazael"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Lebshiin"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "add_spirit": "called_sky"
+    },
+    {
+     "call": "zin_shared_hoolshiin_charge_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "political_power": -50
+    },
+    {
+     "flag": "zin_hoolshiin_sky_called"
+    },
+    {
+     "tooltip": "Opens the decision to call a storm: it fills the rods quickly and overfills them just as quickly."
+    }
+   ]
+  },
+  {
+   "key": "the_patient_fields",
+   "name": "The Patient Fields",
+   "desc": "Fields of fused sand are laid out where the strokes have fallen for as long as the realm remembers, and each season the Ringers tend them like a crop. A field tended long enough rings when a storm comes.",
+   "icon": "granary",
+   "x": 7,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "wait_for_the_storms"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_beacons"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "call": "zin_shared_hoolshiin_charge_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_patient_fields"
+    },
+    {
+     "tooltip": "Adds 10 strokes to the rods."
+    }
+   ]
+  },
+  {
+   "key": "the_calling_rods",
+   "name": "The Calling Rods",
+   "desc": "Rods of fused glass, tuned by the Ringers to a note the sky cannot quite ignore, are sunk along the high dunes in rows. A rod that sings in the dark has already half decided to be struck, and the tuning learned in the Ringers' hall is what makes it sing.",
+   "icon": "beacon",
+   "x": 11,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "call_the_storms"
+    ]
+   ],
+   "available": [
+    {
+     "or": [
+      {
+       "focus_done": "ringing_court"
+      },
+      {
+       "focus_done": "open_field"
+      }
+     ]
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "research",
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_skies"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "call": "zin_shared_hoolshiin_charge_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_calling_rods"
+    },
+    {
+     "tooltip": "Every called storm now brings 5 born to the count as well."
+    }
+   ]
+  },
+  {
+   "key": "the_season_of_strokes",
+   "name": "The Season of Strokes",
+   "desc": "The Ringers name the season and ring it in: the first bell at the first dark cloud, the last when the rods are drained. After that the storms stop being a surprise and start being a calendar.",
+   "icon": "book_lore",
+   "x": 7,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_patient_fields"
+    ]
+   ],
+   "ai": {
+    "base": 25
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "flag": "zin_hoolshiin_season_kept"
+    },
+    {
+     "call": "zin_shared_hoolshiin_glass_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "call": "zin_shared_hoolshiin_charge_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "tooltip": "The storm season returns every 91 days instead of every 140."
+    }
+   ]
+  },
+  {
+   "key": "the_great_calling",
+   "name": "The Great Calling",
+   "desc": "The rods are sung together at midnight, every Ringer in the realm on the one note, and the sky is invited to look down. It has always come, and no Ringer has ever liked what came with it.",
+   "icon": "wizard_tower",
+   "x": 11,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_calling_rods"
+    ]
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "check": "zin_shared_hoolshiin_charge_danger"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_hoolshiin_charge_change",
+     "args": {
+      "number": 25
+     }
+    },
+    {
+     "political_power": -25
+    },
+    {
+     "flag": "zin_hoolshiin_great_calling"
+    },
+    {
+     "tooltip": "A called storm now fills the rods by 45 instead of 35."
+    }
+   ]
+  },
+  {
+   "key": "the_dawn_fields",
+   "name": "The Dawn Fields",
+   "desc": "On the morning after a storm the whole field is walked at dawn, and every new hollow rod in the sand is dug up with a spoon of bone and set in a cradle. Most are only glass. Some are not.",
+   "icon": "sun_flowers",
+   "x": 7,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_season_of_strokes"
+    ]
+   ],
+   "ai": {
+    "base": 25
+   },
+   "filters": [
+    "manpower"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_hoolshiin_glass_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_dawn_walk"
+    },
+    {
+     "manpower": 2000
+    },
+    {
+     "tooltip": "Walking the Struck Field at dawn now brings 10 born instead of 5."
+    }
+   ]
+  },
+  {
+   "key": "the_storm_oath",
+   "name": "The Storm Oath",
+   "desc": "The Ringers swear before the rods that no stroke will be called for a born that cannot be rung, and the oath is cut into the glass so that the sky may read it too. It has never been known to forgive a broken one.",
+   "icon": "bracelet_seal",
+   "x": 11,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_great_calling"
+    ]
+   ],
+   "ai": {
+    "base": 25
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_hoolshiin_charge_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "call": "zin_shared_hoolshiin_glass_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "army_experience": 15
+    },
+    {
+     "flag": "zin_hoolshiin_storm_oath"
+    },
+    {
+     "tooltip": "A stroke that overreaches now costs 5 fewer born."
+    }
+   ]
+  },
+  {
+   "key": "the_birth_stroke",
+   "name": "The Birth Stroke",
+   "desc": "At the turn of the generation the Ringers spend the whole of the banked fire on one great birth: forty rods rung at once, and the field rises. A realm that has done it once speaks of weather differently ever after.",
+   "icon": "miracle_light",
+   "x": 9,
+   "y": 8,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_dawn_fields",
+     "the_storm_oath"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_hoolshiin_tip_charge_ward\n\tzin_shared_hoolshiin_charge_ward = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "manpower",
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_hoolshiin_charge_change",
+     "args": {
+      "number": -40
+     }
+    },
+    {
+     "call": "zin_shared_hoolshiin_glass_change",
+     "args": {
+      "number": 20
+     }
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_hoolshiin_sky_waited"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "waiting_sands",
+         "waiting_sands_2"
+        ]
+       }
+      ],
+      "else": [
+       {
+        "swap_spirit": [
+         "called_sky",
+         "called_sky_2"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_birth_stroke"
+    },
+    {
+     "tooltip": "The great birth spends 40 strokes and brings 20 born. Every later birth brings 5 more."
+    }
+   ]
+  },
+  {
+   "key": "grind_the_first_mirror",
+   "name": "Grind the First Mirror",
+   "desc": "The Ringers grind a sheet of clear glass until the sky can see itself in it, and the first strangers who come to the gate are shown it before they are shown anything else. Most of them step back.",
+   "icon": "mirror_rain",
+   "x": 15,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_struck_shore"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "army",
+    "research"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_wards"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_first_mirror"
+    }
+   ]
+  },
+  {
+   "key": "the_sea_mirrors",
+   "name": "The Sea Mirrors",
+   "desc": "On Fornia the mirrors are set on the black rocks facing the water, and ships that come in at dusk find the sun already waiting for them on the sea. The harbour is small, and nobody has yet been rude to it twice.",
+   "icon": "lighthouse",
+   "x": 13,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "grind_the_first_mirror"
+    ]
+   ],
+   "allow_branch": [
+    {
+     "country": "Khrazael"
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army",
+    "navy"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "coastal_bunker",
+      "level": 2,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_walls"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_sea_mirrors"
+    }
+   ]
+  },
+  {
+   "key": "the_dune_mirrors",
+   "name": "The Dune Mirrors",
+   "desc": "Open sand is a poor place for a wall and a good place for a mirror. Sheets of glass are staked into the crests to throw the noon at the roads below, and the caravans have learned to arrive after dark.",
+   "icon": "ashen_waste",
+   "x": 17,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "grind_the_first_mirror"
+    ]
+   ],
+   "allow_branch": [
+    {
+     "not": [
+      {
+       "country": "Khrazael"
+      }
+     ]
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_walls"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_dune_mirrors"
+    }
+   ]
+  },
+  {
+   "key": "the_ward_stones",
+   "name": "The Ward-Stones",
+   "desc": "Born that wish to are set into the mirror-frames as ward-stones: glass beside glass, a heart in the wall and the wall in the heart. They do not die of it, but they do not come back to the field.",
+   "icon": "ward_circle",
+   "x": 15,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_sea_mirrors",
+     "the_dune_mirrors"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_hoolshiin_tip_glass_ward\n\tzin_shared_hoolshiin_glass_ward = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "check": "zin_shared_hoolshiin_glass_thin"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_hoolshiin_glass_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_walls"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_ward_stones"
+    },
+    {
+     "tooltip": "Ten born leave the count to stand in the wards."
+    }
+   ]
+  },
+  {
+   "key": "the_answering_wall",
+   "name": "The Answering Wall",
+   "desc": "A wall of mirror-frames goes up behind the gate, and whatever the sky throws at it comes back out of the glass the way it went in. The Ringers say it is only fair.",
+   "icon": "spear_levy",
+   "x": 13,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_ward_stones"
+    ]
+   ],
+   "ai": {
+    "base": 25,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Khrazael"
+       }
+      ],
+      "then": [
+       {
+        "building": {
+         "type": "coastal_bunker",
+         "level": 1,
+         "where": "random_coastal"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "army_experience": 10
+    },
+    {
+     "flag": "zin_hoolshiin_turn_open"
+    },
+    {
+     "tooltip": "Opens the decision to turn the strike: it spends banked strokes to harden every wall for a season."
+    }
+   ]
+  },
+  {
+   "key": "the_envoys_mirror",
+   "name": "The Envoy's Mirror",
+   "desc": "Every envoy is led through a hall of mirrors before he is led to the Ringers, and he leaves it a little less certain of his errand. The realm signs what it is asked to sign, provided it is asked politely and from a distance.",
+   "icon": "envoy",
+   "x": 17,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_ward_stones"
+    ]
+   ],
+   "ai": {
+    "base": 20
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Lebshiin"
+       },
+       {
+        "exists": "Miaed"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Miaed"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Khrazael"
+       },
+       {
+        "exists": "Olen"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Olen"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Finingrenros"
+       },
+       {
+        "exists": "Wahatud"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Wahatud"
+       }
+      ]
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_hoolshiin_envoys_seen"
+    },
+    {
+     "tooltip": "The realm signs a pact of no aggression with its nearest neighbour. It joins no alliance."
+    }
+   ]
+  },
+  {
+   "key": "the_hollow_mirrors",
+   "name": "The Hollow Mirrors",
+   "desc": "Mirrors are hung hollow-side out along the ward line, and a storm that comes near gathers in them like water in a bowl. They are very bright, and every Ringer who has looked into one for long has stopped doing it.",
+   "icon": "scout_lantern",
+   "x": 13,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_answering_wall"
+    ]
+   ],
+   "ai": {
+    "base": 20
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_hoolshiin_charge_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_skies"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_hollow_mirrors"
+    },
+    {
+     "tooltip": "The hollow mirrors hold 15 strokes of their own that the rods can draw on."
+    }
+   ]
+  },
+  {
+   "key": "the_trial_of_the_mirror",
+   "name": "The Trial of the Mirror",
+   "desc": "A company from the next shore, or an envoy with a larger escort than he admits to, comes to the field to see whether the wards are real. The Ringers let them look, and the mirrors are lit for the occasion.",
+   "icon": "scroll_treaty",
+   "x": 17,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_envoys_mirror"
+    ]
+   ],
+   "ai": {
+    "base": 20
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "event": "mirror_trial"
+    },
+    {
+     "timed_spirit": {
+      "key": "mirror_lit",
+      "days": 63
+     }
+    },
+    {
+     "army_experience": 10
+    }
+   ]
+  },
+  {
+   "key": "the_mirror_court",
+   "name": "The Mirror Court",
+   "desc": "The wards of [ROOT.GetName] are set under one court of mirrors, and the court has the right to say no to a stroke before it says yes to a war. The Ringers keep the keys, and the keys are made of glass.",
+   "icon": "seal_royal",
+   "x": 15,
+   "y": 8,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_hollow_mirrors",
+     "the_trial_of_the_mirror"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_hoolshiin_tip_charge_ward\n\tzin_shared_hoolshiin_charge_ward = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Khrazael"
+       }
+      ],
+      "then": [
+       {
+        "building": {
+         "type": "coastal_bunker",
+         "level": 2,
+         "where": "random_coastal"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_mirror_court"
+    },
+    {
+     "tooltip": "Turning the strike now lights the mirrors for 105 days instead of 63."
+    }
+   ]
+  },
+  {
+   "key": "the_whole_stroke",
+   "name": "The Whole Stroke",
+   "desc": "The three works of the Ringers are done, and for the first time the count, the banked fire and the wards can be read as a single page. What is written on it is the realm [ROOT.GetName] will be, and the Court does not mean to write it twice.",
+   "icon": "crown_witnesses",
+   "x": 9,
+   "y": 9,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_birth_stroke"
+    ]
+   ],
+   "available": [
+    {
+     "focus_done": "the_hall_of_the_born"
+    },
+    {
+     "focus_done": "the_mirror_court"
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_hoolshiin_whole"
+    },
+    {
+     "political_power": 100
+    },
+    {
+     "tooltip": "Opens the last works of the realm: its claims, its long patience and its last stroke."
+    }
+   ]
+  },
+  {
+   "key": "the_claimed_glass",
+   "name": "The Claimed Glass",
+   "desc": "The Ringers lay out on the table every field that was ever struck and then lost, and the Court says: these were ours. [ROOT.GetName] does not march for them, but the claim is now written in glass, which is harder to rub out than ink.",
+   "icon": "grey_ford",
+   "x": 7,
+   "y": 10,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_whole_stroke"
+    ]
+   ],
+   "ai": {
+    "base": 15,
+    "modifiers": [
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "annexation"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Khrazael"
+       },
+       {
+        "exists": "Vengaron"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Vengaron"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Lebshiin"
+       },
+       {
+        "exists": "Atssuun"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Atssuun"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Finingrenros"
+       },
+       {
+        "exists": "Ashnuur"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Ashnuur"
+       }
+      ]
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_reprisal_claims"
+    },
+    {
+     "event": {
+      "key": "reprisal_petition",
+      "days": 7
+     }
+    },
+    {
+     "tooltip": "The realm claims the states of the raiders on the next shore. It will fight for those claims and for nothing else."
+    }
+   ]
+  },
+  {
+   "key": "the_long_cool",
+   "name": "The Long Cool",
+   "desc": "Hot glass cracks, and every born knows it: anger is allowed, but only after a night has cooled it. [ROOT.GetName] writes the Long Cool into its law, and a quarrel that survives the night is a quarrel that was meant.",
+   "icon": "ice_field",
+   "x": 11,
+   "y": 10,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_whole_stroke"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "stability",
+    "political"
+   ],
+   "effects": [
+    {
+     "stability": 0.1
+    },
+    {
+     "political_power": 100
+    },
+    {
+     "call": "zin_shared_hoolshiin_charge_change",
+     "args": {
+      "number": -20
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_long_cool"
+    },
+    {
+     "tooltip": "The rods cool by 20 strokes. Grounding a stroke now spares 5 born."
+    }
+   ]
+  },
+  {
+   "key": "the_reprisal_roll",
+   "name": "The Reprisal Roll",
+   "desc": "The Court writes the names of every raider who ever stood on a struck field and reads them aloud at the gate once a year, until none are left to answer. A name read aloud in the gate-hall is a name that will be sought.",
+   "icon": "war_drums",
+   "x": 7,
+   "y": 11,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_claimed_glass"
+    ]
+   ],
+   "ai": {
+    "base": 15,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "flag": "zin_hoolshiin_names_read"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "manpower"
+   ],
+   "effects": [
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 1500
+     }
+    },
+    {
+     "manpower": 3000
+    },
+    {
+     "army_experience": 20
+    },
+    {
+     "flag": "zin_hoolshiin_reprisal_roll"
+    }
+   ]
+  },
+  {
+   "key": "the_mended_glass",
+   "name": "The Mended Glass",
+   "desc": "Whatever the sky has cracked, the Ringers fuse again in the kiln of the first stroke, one heart at a time with the bells silent. The mended born are a little darker than they were and a good deal stiller.",
+   "icon": "healer_herbs",
+   "x": 11,
+   "y": 11,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_long_cool"
+    ]
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "spirit": "cracked_glass"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "cracked_glass"
+       },
+       {
+        "flag": "zin_hoolshiin_was_clear"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "cracked_glass",
+         "clear_court"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "cracked_glass"
+       },
+       {
+        "flag": "zin_hoolshiin_was_smoked"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "cracked_glass",
+         "smoked_court"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "cracked_glass"
+       },
+       {
+        "not": [
+         {
+          "flag": "zin_hoolshiin_was_clear"
+         }
+        ]
+       },
+       {
+        "not": [
+         {
+          "flag": "zin_hoolshiin_was_smoked"
+         }
+        ]
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "cracked_glass",
+         "glass_hearts"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "call": "zin_shared_hoolshiin_glass_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_mended"
+    },
+    {
+     "tooltip": "A Cracked Glass is mended into the form it had before the stroke, and ten born join the count."
+    }
+   ]
+  },
+  {
+   "key": "the_court_of_glass",
+   "name": "The Court of Glass",
+   "desc": "The Ringers, the Hall and the Mirror Court sit at one table for the first time, and the table is a single sheet of glass cut from the first field. [ROOT.GetName] is a whole realm now, and it finds that being whole is quieter than being brave.",
+   "icon": "silent_throne",
+   "x": 9,
+   "y": 12,
+   "days": 140,
+   "prerequisite": [
+    [
+     "the_reprisal_roll"
+    ],
+    [
+     "the_mended_glass"
+    ]
+   ],
+   "available": [
+    {
+     "not": [
+      {
+       "spirit": "cracked_glass"
+      }
+     ]
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political",
+    "stability"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "clear_court"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "clear_court",
+         "whole_glass"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "smoked_court"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "smoked_court",
+         "whole_glass"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "building": {
+      "type": "arms_factory",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "political_power": 100
+    },
+    {
+     "call": "zin_shared_hoolshiin_glass_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_court_of_glass"
+    },
+    {
+     "tooltip": "The Whole Glass replaces the Clear Court or the Smoked Field."
+    }
+   ]
+  },
+  {
+   "key": "the_isle_wardens",
+   "name": "The Isle Wardens",
+   "desc": "The wardens of the isle are made a standing office: eight Ringers on eight rocks, each with a bell, a mirror and the right to say no to a ship.",
+   "icon": "warship_sail",
+   "x": 7,
+   "y": 13,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_court_of_glass"
+    ]
+   ],
+   "allow_branch": [
+    {
+     "country": "Khrazael"
+    }
+   ],
+   "ai": {
+    "base": 25
+   },
+   "filters": [
+    "navy",
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "coastal_bunker",
+      "level": 2,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "building": {
+      "type": "dockyard",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_galleys"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "navy_experience": 15
+    },
+    {
+     "flag": "zin_hoolshiin_isle_wardens"
+    }
+   ]
+  },
+  {
+   "key": "the_dune_wardens",
+   "name": "The Dune Wardens",
+   "desc": "The wardens of the dune roads ride out on the long beasts of the caravan trade and know every well, every wind-line and every company that has paid the toll of staying on its own side of the glass.",
+   "icon": "camel_rider",
+   "x": 11,
+   "y": 13,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_court_of_glass"
+    ]
+   ],
+   "allow_branch": [
+    {
+     "not": [
+      {
+       "country": "Khrazael"
+      }
+     ]
+    }
+   ],
+   "ai": {
+    "base": 25
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_mounts"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "equipment": {
+      "type": "zin_mounts_equipment",
+      "amount": 500
+     }
+    },
+    {
+     "flag": "zin_hoolshiin_dune_wardens"
+    }
+   ]
+  },
+  {
+   "key": "the_last_stroke",
+   "name": "The Last Stroke",
+   "desc": "The sky above [ROOT.GetName] gathers one more time as it did before the first born, and the Court comes out to the Struck Field to meet it. What the realm decides there will be the last thing the Ringers write in the long book.",
+   "icon": "crown_radiant",
+   "x": 9,
+   "y": 14,
+   "days": 140,
+   "prerequisite": [
+    [
+     "the_isle_wardens",
+     "the_dune_wardens"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event": "the_great_stroke"
+    },
+    {
+     "flag": "zin_hoolshiin_last_stroke"
+    }
+   ]
+  }
+ ]
+}

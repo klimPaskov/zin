@@ -1,0 +1,77 @@
+{
+  "tranche": "R22b",
+  "worker": "hoi4_portrait_creator (named-figures lane)",
+  "accepted": [
+    {
+      "sprite": "GFX_zin_portrait_men_sunhot_light_male_1",
+      "out": "art/source/portraits/v5/men/men_sunhot_light_male_1.png",
+      "candidate_id": "k126_dress_and_sex.men_sunhot_light_male_1-v2",
+      "sha256": "5473cdf8873c288cc116ba801636b38085f34c9bd4c1b0389960d57d7cb4eff6",
+      "references": [
+        "docs/reference/originals/k118_refs/men/pool_sunhot_light_male_1/pool_sunhot_light_male_1_a.png",
+        "docs/reference/originals/k118_refs/men/pool_sunhot_light_male_1/pool_sunhot_light_male_1_b.png",
+        "docs/reference/originals/k118_refs/men/pool_sunhot_light_male_2/pool_sunhot_light_male_2_a.png",
+        "docs/reference/originals/k118_refs/men/pool_sunhot_light_male_2/pool_sunhot_light_male_2_b.png",
+        "art/source/design_refs/bastian_v2_b.png"
+      ],
+      "reference_urls": [
+        "https://static.wikia.nocookie.net/lotr/images/e/e1/Haradrim.jpg/revision/latest?cb=20061224135823",
+        "https://www.artchive.com/wp-content/uploads/2024/04/portrait-of-a-peasant-ilya-repin-1889.jpg",
+        "https://static.wikia.nocookie.net/lotr/images/3/35/Haradrim_archers.webp/revision/latest/scale-to-width-down/1000?cb=20210509064134",
+        "https://static.wikia.nocookie.net/lotr/images/c/c2/Third_Age_Haradrim.webp/revision/latest/scale-to-width-down/1000?cb=20210515142052"
+      ],
+      "kind": "generate"
+    },
+    {
+      "sprite": "GFX_zin_portrait_men_sunhot_light_male_2",
+      "out": "art/source/portraits/v5/men/men_sunhot_light_male_2.png",
+      "candidate_id": "k126_dress_and_sex.men_sunhot_light_male_2-v2",
+      "sha256": "f22da63473ead5c607f03e0e332354b0970bd21fe0c77897d494dedc5223221f",
+      "references": [
+        "docs/reference/originals/k118_refs/men/pool_sunhot_light_male_2/pool_sunhot_light_male_2_a.png",
+        "docs/reference/originals/k118_refs/men/pool_sunhot_light_male_2/pool_sunhot_light_male_2_b.png",
+        "docs/reference/originals/k118_refs/men/pool_sunhot_light_male_1/pool_sunhot_light_male_1_a.png",
+        "docs/reference/originals/k118_refs/men/pool_sunhot_light_male_1/pool_sunhot_light_male_1_b.png",
+        "art/source/design_refs/bastian_v2_b.png"
+      ],
+      "reference_urls": [
+        "https://static.wikia.nocookie.net/lotr/images/3/35/Haradrim_archers.webp/revision/latest/scale-to-width-down/1000?cb=20210509064134",
+        "https://static.wikia.nocookie.net/lotr/images/c/c2/Third_Age_Haradrim.webp/revision/latest/scale-to-width-down/1000?cb=20210515142052",
+        "https://static.wikia.nocookie.net/lotr/images/e/e1/Haradrim.jpg/revision/latest?cb=20061224135823",
+        "https://www.artchive.com/wp-content/uploads/2024/04/portrait-of-a-peasant-ilya-repin-1889.jpg"
+      ],
+      "kind": "generate"
+    }
+  ],
+  "discarded": [
+    {
+      "candidate_id": "k126_dress_and_sex.men_sunhot_light_male_1-v1",
+      "sha256": "8067be17020c78d65e55e982f8f6d9fdaec084d7b71b56d9211fdd969bd2e7c1",
+      "discarded": "Drawn with only the style anchor and no K118 references of its own."
+    },
+    {
+      "candidate_id": "k126_dress_and_sex.men_sunhot_light_male_2-v1",
+      "sha256": "2f0e0a2d0a589a280abc5f0ef92f3f43b8aa08daf24c23d3ba9f60a4b6626d0b",
+      "discarded": "Drawn with only the style anchor and no K118 references of its own."
+    },
+    {
+      "candidate_id": "k126_dress_and_sex.men_sunhot_light_male_1-v3",
+      "sha256": "b7a954da4a92f6af342724a1fc09e94c55ecde4e1e61ad2a6199e1491b11c9b2",
+      "discarded": "Drawn with no style pack, so the backend applied the plain studio backdrop (K129 forbids it)."
+    }
+  ],
+  "alternatives": [
+    {
+      "candidate_id": "k126_dress_and_sex.men_sunhot_light_male_1-v4",
+      "candidate": "docs/assets/k126_dress_and_sex/source_png/men_sunhot_light_male_1-v4.png",
+      "sha256": "ebb475b48290ce227bc33dafa3a36aac0089869272858befc0b4a2b3b1ce78f5",
+      "note": "Drawn with only its own two K118 references and the style anchor; not shipped; a drop-in replacement if the lead prefers the K118-clean version."
+    },
+    {
+      "candidate_id": "k126_dress_and_sex.men_sunhot_light_male_2-v3",
+      "candidate": "docs/assets/k126_dress_and_sex/source_png/men_sunhot_light_male_2-v3.png",
+      "sha256": "9f14959487985b1f628a3a0805eea2a657a096ac3c1b08bcf2ab95265ab52687",
+      "note": "Drawn with only its own two K118 references and the style anchor; not shipped; a drop-in replacement if the lead prefers the K118-clean version."
+    }
+  ]
+}

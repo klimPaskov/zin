@@ -1,0 +1,2833 @@
+{
+ "source": "Owner answer 230 (27 November 2026): many more achievements. Built by tools/content/modules/achievements.mjs; system page docs/achievements.md. Conditions read only hooks the mod's script sets (tools/content/achievements.test.mjs checks them).",
+ "uniqueId": "zin_aoaz",
+ "startBefore": "1748.3.2",
+ "knowledge": {
+  "zin_ach_knows_einar": {
+   "note": "the realm has met Einar, heard his tale, or dealt with him: a flag of the journey, the watch or a court that took him in, a regard he holds for it, or a place in the watch. A truth once learned stays learned.",
+   "any": [
+    "has_country_flag = zin_watch_heard_tale",
+    "has_country_flag = zin_watch_knows_name",
+    "has_country_flag = zin_selen_heard_of_heir",
+    "has_country_flag = zin_einar_heeded",
+    "has_country_flag = zin_einar_summoned",
+    "has_country_flag = zin_einar_aligned",
+    "has_country_flag = zin_einar_sworn",
+    "has_country_flag = zin_einar_coalition_member",
+    "has_country_flag = zin_einar_confed_member",
+    "has_country_flag = zin_einar_hosted_stage2",
+    "has_country_flag = zin_einar_crown_shelters",
+    "has_country_flag = zin_einar_shelter_found",
+    "has_country_flag = zin_einar_denounced_him",
+    "has_country_flag = zin_einar_accepted_peace",
+    "has_country_flag = zin_einar_refused_crown",
+    "has_country_flag = zin_einar_stood_in_water",
+    "has_country_flag = zin_einar_port_betrayed",
+    "has_country_flag = zin_einar_reef_island",
+    "has_country_flag = zin_aenor_einar_crowned_here",
+    "has_country_flag = zin_hirolon_stood_with_einar",
+    "has_country_flag = zin_einar_gala_turned_away",
+    "has_country_flag = zin_einar_safe_harbour",
+    "has_country_flag = zin_leren_companies_with_einar",
+    "has_country_flag = zin_east_companies_with_einar",
+    "has_variable = zin_einar_regard",
+    "zin_watch_in_watch = yes"
+   ]
+  }
+ },
+ "sections": [
+  {
+   "key": "endings",
+   "title": "The Ends of the Age",
+   "note": "one for each ending of the age, earned by the realm that brings it",
+   "items": [
+    {
+     "id": "zin_ach_the_heir_comes_home",
+     "name": "The Heir Comes Home",
+     "desc": "Swear to Einar yourself, crown him King of Aenor in your own court, and let the age end with the Golden Cause.",
+     "tier": "hard",
+     "realm": "any realm that crowns Einar",
+     "for": "any",
+     "happened": [
+      "has_global_flag = zin_ending_lost_cause",
+      "has_country_flag = zin_aenor_einar_crowned_here",
+      "OR = { has_country_flag = zin_einar_sworn has_country_flag = zin_einar_coalition_member }",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a plain iron circlet set down on an oak stump, one green leaf caught in it"
+    },
+    {
+     "id": "zin_ach_ash_over_parim",
+     "name": "Ash Over Parim",
+     "desc": "As Volgan's Puvulan, raise a host greater than the First Age and end the age as the Children of Volgan: Parim in your hand or a client's, the body unbroken, the heir uncrowned.",
+     "tier": "very_hard",
+     "realm": "Puvulan",
+     "for": [
+      "PUV"
+     ],
+     "happened": [
+      "has_global_flag = zin_ending_children_of_volgan",
+      "has_completed_focus = zin_volgan_a_host_greater"
+     ],
+     "icon": "a white city's spire half buried in falling ash under a red sky"
+    },
+    {
+     "id": "zin_ach_ashes_make_a_throne",
+     "name": "Ashes Make a Throne",
+     "desc": "As the Worshipdom, proclaim the Deliverer chosen of the One God and see him rule Aoaz from the Ashen Throne.",
+     "tier": "very_hard",
+     "realm": "the Worshipdom",
+     "for": [
+      "WOR"
+     ],
+     "happened": [
+      "has_global_flag = zin_ending_ashen_throne",
+      "has_completed_focus = zin_worshipdom_new_god_of_men"
+     ],
+     "icon": "a tall throne of grey ash with a sunburst halo behind it"
+    },
+    {
+     "id": "zin_ach_not_one_bell_rings",
+     "name": "Not One Bell Rings",
+     "desc": "As Umbravel, march death south and let the dead hold the world until the Silent World falls on Aoaz.",
+     "tier": "legendary",
+     "realm": "Umbravel",
+     "for": [
+      "ZOL"
+     ],
+     "happened": [
+      "has_global_flag = zin_ending_silent_world",
+      "has_completed_focus = zin_zol_death_marches_south"
+     ],
+     "icon": "a cracked temple bell hanging still in black fog"
+    },
+    {
+     "id": "zin_ach_the_gilt_never_fades",
+     "name": "The Gilt Never Fades",
+     "desc": "As Aenor, make the Golden King reborn in glory, keep him alive and on his throne, and see the age judged for the Golden Court.",
+     "tier": "very_hard",
+     "realm": "Aenor",
+     "for": [
+      "AEN"
+     ],
+     "happened": [
+      "has_global_flag = zin_ending_golden_court",
+      "NOT = { has_global_flag = zin_golden_king_dead }",
+      "has_completed_focus = zin_aenor_golden_king_reborn"
+     ],
+     "icon": "a gilded crown on a velvet cushion, a little gold leaf flaking off"
+    },
+    {
+     "id": "zin_ach_both_shores_of_the_strait",
+     "name": "Both Shores of the Strait",
+     "desc": "As Lerendor, choose supremacy over the Treaty of the Narrow Strait, build the Leren hegemony, and end the age as master of both shores.",
+     "tier": "hard",
+     "realm": "Lerendor",
+     "for": [
+      "LER"
+     ],
+     "happened": [
+      "has_global_flag = zin_ending_strait_master",
+      "has_country_flag = zin_leren_route_supremacy",
+      "has_completed_focus = zin_lerendor_the_leren_hegemony"
+     ],
+     "icon": "a whale-prowed ship between two cliff towers, a chain across the water"
+    },
+    {
+     "id": "zin_ach_a_western_hand_on_parim",
+     "name": "A Western Hand on Parim",
+     "desc": "As Gunwyn, cross the sea, rule Parim as the Western Regency, and end the age with a western crown over the lake.",
+     "tier": "hard",
+     "realm": "Gunwyn",
+     "for": [
+      "GNW"
+     ],
+     "happened": [
+      "has_global_flag = zin_ending_western_crown",
+      "has_completed_focus = zin_gunwaith_the_western_regency"
+     ],
+     "icon": "a western clan spear planted beside a lake city's gate"
+    },
+    {
+     "id": "zin_ach_one_east_no_false_god",
+     "name": "One East, No False God",
+     "desc": "As Noris or Stabilo, unite the East under your own seat with the Deliverer dead or never its king.",
+     "tier": "hard",
+     "realm": "Noris or Stabilo",
+     "for": [
+      "NRS",
+      "STA"
+     ],
+     "happened": [
+      "has_global_flag = zin_ending_eastern_king",
+      "OR = { has_completed_focus = zin_noris_one_east_under_ushqaar has_completed_focus = zin_stabilo_one_east_under_postondoroth }"
+     ],
+     "icon": "two caravan roads meeting under one well-crown, a broken sun mask in the sand"
+    },
+    {
+     "id": "zin_ach_the_long_summer_of_parim",
+     "name": "The Long Summer of Parim",
+     "desc": "As Aenor, make the kingdom of plenty, let no power end the age before its time runs out, and hold Parim and eighty states when it does.",
+     "tier": "hard",
+     "realm": "Aenor",
+     "for": [
+      "AEN"
+     ],
+     "happened": [
+      "has_global_flag = zin_ending_unfinished",
+      "any_controlled_state = { zin_is_site_parim = yes }",
+      "check_variable = { num_owned_states > 79 }",
+      "has_completed_focus = zin_aenor_kingdom_of_plenty"
+     ],
+     "icon": "a lake city under a late golden sun, its banners hanging still"
+    }
+   ]
+  },
+  {
+   "key": "aenor_fall",
+   "title": "The Fall of Aenor",
+   "note": "the crowns, the Oak Oath, the Lamp and the court",
+   "items": [
+    {
+     "id": "zin_ach_one_oak_many_crowns",
+     "name": "One Oak, Many Crowns",
+     "desc": "Swear to Einar, then take the Oak Oath while twelve crowns stand sworn under the Oath-Oak, and not one of them brought in by the sword.",
+     "tier": "very_hard",
+     "realm": "any realm of the fall",
+     "for": "any",
+     "happened": [
+      "has_country_flag = zin_oak_oath_sworn",
+      "check_variable = { global.zin_oak_sworn > 11 }",
+      "NOT = { any_country = { has_country_flag = zin_oak_chartered_by_sword } }",
+      "OR = { has_country_flag = zin_einar_sworn has_country_flag = zin_einar_coalition_member }",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a great oak with twelve small crowns hung from its branches"
+    },
+    {
+     "id": "zin_ach_the_lamp_over_the_lake",
+     "name": "The Lamp Over the Lake",
+     "desc": "As the Worshipdom, proclaim the Kingdom of Light before 4A 1757 and hold Parim and Selen with eight sworn realms beneath you.",
+     "tier": "very_hard",
+     "realm": "the Worshipdom",
+     "for": [
+      "WOR"
+     ],
+     "happened": [
+      "has_cosmetic_tag = zin_kingdom_of_light",
+      "date < 1757.1.1",
+      "any_controlled_state = { zin_is_site_parim = yes }",
+      "any_controlled_state = { zin_is_site_selen = yes }",
+      "num_subjects > 7"
+     ],
+     "icon": "a hanging temple lamp shining over still lake water"
+    },
+    {
+     "id": "zin_ach_the_mask_before_the_feast",
+     "name": "The Mask Before the Feast",
+     "desc": "As Aenor, find the hidden hand and tear the Deliverer's mask off before the Kingdom of Light is proclaimed, keep the Golden King alive, and still hold Parim in 4A 1756.",
+     "tier": "very_hard",
+     "realm": "Aenor",
+     "for": [
+      "AEN"
+     ],
+     "happened": [
+      "has_global_flag = zin_afrit_unmasked_early",
+      "NOT = { has_global_flag = zin_golden_king_dead }",
+      "date > 1755.12.31",
+      "any_controlled_state = { zin_is_site_parim = yes }",
+      "has_completed_focus = zin_aenor_the_hidden_hand"
+     ],
+     "icon": "a golden sun mask split in two on a feast table"
+    },
+    {
+     "id": "zin_ach_parim_alone",
+     "name": "Parim Alone",
+     "desc": "As Aenor, keep a crown for no king, come through the War of the Last Crowns with five states or fewer and without the Lamp, and crown Einar in Parim yourself.",
+     "tier": "very_hard",
+     "realm": "Aenor",
+     "for": [
+      "AEN"
+     ],
+     "happened": [
+      "has_global_flag = zin_war_of_last_crowns",
+      "has_country_flag = zin_aenor_einar_crowned_here",
+      "NOT = { has_global_flag = zin_kingdom_of_light }",
+      "check_variable = { num_owned_states < 6 }",
+      "has_completed_focus = zin_aenor_crown_kept_for_no_king",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a single lake city on its island, every bridge to the shore burned"
+    },
+    {
+     "id": "zin_ach_no_crack_in_the_gilt",
+     "name": "No Crack in the Gilt",
+     "desc": "As Aenor, make the Oath reborn and reach 4A 1758 with forty states or more and the union never broken by the Great Crack.",
+     "tier": "hard",
+     "realm": "Aenor",
+     "for": [
+      "AEN"
+     ],
+     "happened": [
+      "date > 1757.12.31",
+      "check_variable = { num_owned_states > 39 }",
+      "NOT = { has_global_flag = zin_fall_great_crack }",
+      "has_completed_focus = zin_aenor_concord_reborn"
+     ],
+     "icon": "a gilded seal of the union, whole, on a ribbon of many colours"
+    },
+    {
+     "id": "zin_ach_the_king_who_lived",
+     "name": "The King Who Lived",
+     "desc": "As Aenor, find the poison in the cup, expose the plot against the Golden King, and keep him alive past the last day of 4A 1759.",
+     "tier": "very_hard",
+     "realm": "Aenor",
+     "for": [
+      "AEN"
+     ],
+     "happened": [
+      "has_global_flag = zin_golden_king_plot_exposed",
+      "NOT = { has_global_flag = zin_golden_king_dead }",
+      "date > 1759.12.31",
+      "has_completed_focus = zin_aenor_poison_in_the_cup"
+     ],
+     "icon": "a poisoned cup knocked over on a golden table"
+    },
+    {
+     "id": "zin_ach_died_in_his_bed",
+     "name": "Died in His Bed",
+     "desc": "As Aenor, set the King's tasters at his table and keep the Council from him until he dies of old age.",
+     "tier": "hard",
+     "realm": "Aenor",
+     "for": [
+      "AEN"
+     ],
+     "happened": [
+      "has_global_flag = zin_golden_king_old_age",
+      "has_completed_focus = zin_aenor_the_kings_tasters"
+     ],
+     "icon": "a royal bed with drawn curtains and a single candle burnt down"
+    },
+    {
+     "id": "zin_ach_the_remount_paid",
+     "name": "The Remount Paid",
+     "desc": "As Konori, wear the crown of grass and iron, win the old grudge with Hunhun by bringing it under you or ending it, and swear the Oak Oath.",
+     "tier": "hard",
+     "realm": "Konori",
+     "for": [
+      "KON"
+     ],
+     "happened": [
+      "has_country_flag = zin_oak_oath_sworn",
+      "OR = { NOT = { country_exists = HNH } HNH = { is_subject_of = ROOT } }",
+      "has_completed_focus = zin_regional_konori_a_crown_of_grass_and_iron"
+     ],
+     "icon": "a grass-plains horse with a new saddle and an old brand"
+    },
+    {
+     "id": "zin_ach_the_prince_who_waited",
+     "name": "The Prince Who Waited",
+     "desc": "As Arcedor, take Parim after the Kingdom of Light is proclaimed and kneel to no lamp.",
+     "tier": "very_hard",
+     "realm": "Arcedor",
+     "for": [
+      "ARO"
+     ],
+     "happened": [
+      "has_global_flag = zin_kingdom_of_light",
+      "any_controlled_state = { zin_is_site_parim = yes }",
+      "is_subject = no",
+      "NOT = { has_global_flag = zin_ending_ashen_throne }"
+     ],
+     "icon": "a young prince in plain armour at a lake gate, a lamp smashed at his feet",
+     "possible": [
+      "NOT = { any_controlled_state = { zin_is_site_parim = yes } }"
+     ]
+    },
+    {
+     "id": "zin_ach_two_fields_and_a_crown",
+     "name": "Two Fields and a Crown",
+     "desc": "Start as an Oath dominion of two states or fewer, swear the Oak Oath before 4A 1758, and hold six states of your own.",
+     "tier": "very_hard",
+     "realm": "an Oath dominion of two states",
+     "for": [
+      "ARO",
+      "ERO",
+      "FOT",
+      "FRE",
+      "IFO",
+      "KLU",
+      "LEI",
+      "PAZ"
+     ],
+     "possible": [
+      "check_variable = { num_owned_states < 3 }"
+     ],
+     "happened": [
+      "has_country_flag = zin_oak_oath_sworn",
+      "date < 1758.1.1",
+      "check_variable = { num_owned_states > 5 }"
+     ],
+     "icon": "two small fields under one oak, a little crown hung on a low branch"
+    },
+    {
+     "id": "zin_ach_kneeling_without_a_blow",
+     "name": "Kneeling Without a Blow",
+     "desc": "As the Worshipdom, have the King kneel to the Deliverer before 4A 1755, before a single sword is drawn in the Middle Lands.",
+     "tier": "hard",
+     "realm": "the Worshipdom",
+     "for": [
+      "WOR"
+     ],
+     "happened": [
+      "has_completed_focus = zin_worshipdom_a_kingdom_without_war",
+      "date < 1755.1.1",
+      "has_war = no"
+     ],
+     "icon": "an empty crown laid on temple steps, a sheathed sword beside it"
+    },
+    {
+     "id": "zin_ach_the_free_dominions",
+     "name": "The Free Dominions",
+     "desc": "As Noleksun, raise the league of the free dominions and stand free of every crown at the coronation.",
+     "tier": "hard",
+     "realm": "Noleksun",
+     "for": [
+      "NOL"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_noleksun_league_of_free_dominions",
+      "has_global_flag = zin_einar_crowned",
+      "is_subject = no",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "eight small banners planted in a ring on a hill"
+    },
+    {
+     "id": "zin_ach_a_voice_for_the_oath",
+     "name": "A Voice for the Oath",
+     "desc": "As Selen, speak for the Oath's realms, keep Harion's heirs, and hide the stranger until his name is known.",
+     "tier": "hard",
+     "realm": "Selen",
+     "for": [
+      "SEL"
+     ],
+     "happened": [
+      "has_country_flag = zin_selen_voice_of_dominions",
+      "has_completed_focus = zin_regional_selen_harions_heirs",
+      "has_completed_focus = zin_regional_selen_keep_him_hidden",
+      "has_global_flag = zin_einar_named",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a ranger's green cloak over a speaking-staff"
+    }
+   ]
+  },
+  {
+   "key": "great_realms",
+   "title": "The Great Realms",
+   "note": "one road for each great power off the beaten path",
+   "items": [
+    {
+     "id": "zin_ach_not_a_step_north",
+     "name": "Not a Step North",
+     "desc": "As Mirolon, never let the Ember host take the realm, see Volgan's body broken, and stand free in 4A 1758 as the Free South.",
+     "tier": "very_hard",
+     "realm": "Mirolon",
+     "for": [
+      "MIR"
+     ],
+     "happened": [
+      "has_completed_focus = zin_mirolon_the_free_south",
+      "NOT = { has_global_flag = zin_mirolon_fallen }",
+      "has_global_flag = zin_volgan_body_destroyed",
+      "date > 1757.12.31"
+     ],
+     "icon": "a watchtower on a pass, a red ember stopped at its foot"
+    },
+    {
+     "id": "zin_ach_out_of_the_shadow",
+     "name": "Out of the Shadow",
+     "desc": "As Goldoroth, be freed from Zol's shadow and make the King's Peace instead of the endless horde.",
+     "tier": "hard",
+     "realm": "Goldoroth",
+     "for": [
+      "GOL"
+     ],
+     "happened": [
+      "has_global_flag = zin_goldoroth_freed",
+      "has_completed_focus = zin_goldoroth_the_kings_peace"
+     ],
+     "icon": "a dark iron crown with green light breaking through its cracks"
+    },
+    {
+     "id": "zin_ach_every_bar_at_its_hearth",
+     "name": "Every Bar at Its Hearth",
+     "desc": "As Dondor, answer the War of the Hearth-Iron by taking Cocanoor, the dark king's own seat, before 4A 1752.",
+     "tier": "hard",
+     "realm": "Dondor",
+     "for": [
+      "DND"
+     ],
+     "happened": [
+      "has_global_flag = zin_first_war_hearth_iron",
+      "any_controlled_state = { zin_is_site_cocanoor = yes }",
+      "date < 1752.1.1"
+     ],
+     "icon": "an iron bar laid across a glowing hearth",
+     "possible": [
+      "NOT = { any_controlled_state = { zin_is_site_cocanoor = yes } }"
+     ]
+    },
+    {
+     "id": "zin_ach_the_runaways_come_home",
+     "name": "The Runaways Come Home",
+     "desc": "As Coldor, raise One Banner of the Ice and bring Melkgard to heel, as a subject or gone, before 4A 1754.",
+     "tier": "hard",
+     "realm": "Coldor",
+     "for": [
+      "CLD"
+     ],
+     "happened": [
+      "has_completed_focus = zin_coldor_one_banner_of_the_ice",
+      "OR = { NOT = { country_exists = MLK } MLK = { is_subject_of = ROOT } }",
+      "date < 1754.1.1"
+     ],
+     "icon": "a white banner over a fire kept in a stone ring of snow"
+    },
+    {
+     "id": "zin_ach_under_one_bough",
+     "name": "Under One Bough",
+     "desc": "As the Magical Forest, raise the Kindred of the Woods, lead it, and see the woods endure with no feud between Herrodon and Andos Enda.",
+     "tier": "hard",
+     "realm": "the Magical Forest",
+     "for": [
+      "MAG"
+     ],
+     "happened": [
+      "has_global_flag = zin_elves_kindred_formed",
+      "has_country_flag = zin_elves_kindred_leader",
+      "has_completed_focus = zin_magical_forest_woods_endure",
+      "NOT = { has_global_flag = zin_elves_feud }"
+     ],
+     "icon": "one silver bough sheltering many small elven lanterns"
+    },
+    {
+     "id": "zin_ach_lerion_sees_the_crowning",
+     "name": "Lerion Sees the Crowning",
+     "desc": "As Gala, keep High Lord Lerion alive until Einar is crowned.",
+     "tier": "very_hard",
+     "realm": "Gala",
+     "for": [
+      "GAA"
+     ],
+     "happened": [
+      "has_global_flag = zin_einar_crowned",
+      "NOT = { has_global_flag = zin_lerion_dead }",
+      "has_completed_focus = zin_gala_what_death_cannot_end",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "an elven circlet resting on a rain-wet stone under a pale sun"
+    },
+    {
+     "id": "zin_ach_the_servant_stays",
+     "name": "The Servant Stays",
+     "desc": "As Umbravel, set your servants to war, send Kusven forth, and never let him be forced back, to the last day of 4A 1759.",
+     "tier": "very_hard",
+     "realm": "Umbravel",
+     "for": [
+      "ZOL"
+     ],
+     "happened": [
+      "has_global_flag = zin_kusven_forth",
+      "NOT = { has_global_flag = zin_kusven_withdrawn }",
+      "date > 1759.12.31",
+      "has_completed_focus = zin_zol_servants_at_war"
+     ],
+     "icon": "a tall black-robed spirit standing in a field of grey grass, unmoving"
+    },
+    {
+     "id": "zin_ach_the_old_alliance_kept",
+     "name": "The Old Alliance Kept",
+     "desc": "As Lerendor, honour the Treaty of the Narrow Strait when Aenor calls, and never withdraw from it.",
+     "tier": "hard",
+     "realm": "Lerendor",
+     "for": [
+      "LER"
+     ],
+     "happened": [
+      "has_global_flag = zin_leren_treaty_honoured",
+      "has_completed_focus = zin_lerendor_the_old_alliance_restored",
+      "NOT = { has_global_flag = zin_leren_withdrawal }"
+     ],
+     "icon": "two hands clasped across a narrow sea, a whale and a lake gull above them"
+    },
+    {
+     "id": "zin_ach_ships_for_the_old_enemy",
+     "name": "Ships for the Old Enemy",
+     "desc": "As Gunwyn, weigh the warning from the east, choose the relief, and sail to the defence of Aenor, the realm the West hated longest.",
+     "tier": "hard",
+     "realm": "Gunwyn",
+     "for": [
+      "GNW"
+     ],
+     "happened": [
+      "has_global_flag = zin_west_route_relief",
+      "has_global_flag = zin_western_relief_sailed",
+      "NOT = { has_global_flag = zin_west_parim_taken }",
+      "has_completed_focus = zin_gunwaith_weigh_the_warning"
+     ],
+     "icon": "western sails crossing toward a lake city, Aenor's banner on their mast"
+    },
+    {
+     "id": "zin_ach_the_plain_goes_dark",
+     "name": "The Plain Goes Dark",
+     "desc": "As Goldoroth, raise a horde without end and hold the Dondor plain and its seat in 4A 1755.",
+     "tier": "very_hard",
+     "realm": "Goldoroth",
+     "for": [
+      "GOL"
+     ],
+     "happened": [
+      "has_completed_focus = zin_goldoroth_horde_without_end",
+      "any_controlled_state = { zin_is_site_notbuton = yes }",
+      "NOT = { has_global_flag = zin_goldoroth_freed }",
+      "date > 1754.12.31"
+     ],
+     "icon": "black banners over a burning plain at dusk"
+    },
+    {
+     "id": "zin_ach_master_of_the_clans",
+     "name": "Master of the Clans",
+     "desc": "As Goldoroth, become master of every orc clan of the Fire-Mountain and make Goldoroth one kingdom.",
+     "tier": "hard",
+     "realm": "Goldoroth",
+     "for": [
+      "GOL"
+     ],
+     "happened": [
+      "has_country_flag = zin_goldoroth_master_of_clans",
+      "has_country_flag = zin_goldoroth_one_kingdom"
+     ],
+     "icon": "four clan totems bound together under one dark crown"
+    },
+    {
+     "id": "zin_ach_the_houseless_king",
+     "name": "The King Without a House",
+     "desc": "As Coldor, give the stranger from the ice provisions and a guard, and see him crowned in the south.",
+     "tier": "very_hard",
+     "realm": "Coldor",
+     "for": [
+      "CLD"
+     ],
+     "happened": [
+      "has_completed_focus = zin_coldor_provisions_for_the_stranger",
+      "has_completed_focus = zin_coldor_the_houseless_king",
+      "has_global_flag = zin_einar_crowned",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a fur cloak and a loaf left by a hearth for a traveller"
+    },
+    {
+     "id": "zin_ach_fire_and_charter",
+     "name": "Fire and Charter",
+     "desc": "As Coldor, take the Open Hand and bring Melkgard to swear to the Kept Fire.",
+     "tier": "hard",
+     "realm": "Coldor",
+     "for": [
+      "CLD"
+     ],
+     "happened": [
+      "has_global_flag = zin_cold_isengard_sworn",
+      "has_completed_focus = zin_coldor_the_open_hand"
+     ],
+     "icon": "a charter sealed with soot under a white fire banner"
+    },
+    {
+     "id": "zin_ach_the_road_oath",
+     "name": "The Road-Oath",
+     "desc": "As Noris or Stabilo, make the caravan peace or free the roads, end the rivalry with the Road-Oath, and keep it until the coalition forms.",
+     "tier": "medium",
+     "realm": "Noris or Stabilo",
+     "for": [
+      "NRS",
+      "STA"
+     ],
+     "happened": [
+      "has_global_flag = zin_east_roads_concord",
+      "has_global_flag = zin_east_coalition_formed",
+      "NOT = { has_global_flag = zin_east_caravan_war }",
+      "OR = { has_completed_focus = zin_noris_the_caravan_peace has_completed_focus = zin_stabilo_the_free_roads }"
+     ],
+     "icon": "two caravan leaders' staffs crossed over a shared well"
+    },
+    {
+     "id": "zin_ach_the_east_turns_west",
+     "name": "The East Turns West",
+     "desc": "Lead the eastern coalition and turn it west across the Rift.",
+     "tier": "very_hard",
+     "realm": "any eastern realm",
+     "for": "any",
+     "happened": [
+      "has_country_flag = zin_east_coalition_leader",
+      "has_global_flag = zin_east_turns_west"
+     ],
+     "icon": "a coalition standard on a ship's prow facing a western sunset"
+    },
+    {
+     "id": "zin_ach_the_mirror_still_speaks",
+     "name": "The Mirror Still Speaks",
+     "desc": "As Gala, guard the Courtyard of Rain so well that the Mirror of First Rain is never stilled, to 4A 1758.",
+     "tier": "hard",
+     "realm": "Gala",
+     "for": [
+      "GAA"
+     ],
+     "happened": [
+      "has_completed_focus = zin_gala_guard_courtyard",
+      "NOT = { has_global_flag = zin_mirror_stilled }",
+      "date > 1757.12.31"
+     ],
+     "icon": "a round pool reflecting rain that falls upward"
+    },
+    {
+     "id": "zin_ach_the_shadowless_noon",
+     "name": "The Shadowless Noon",
+     "desc": "As the Lands of Light, raise the Shadowless Noon and be first among the sun realms.",
+     "tier": "medium",
+     "realm": "the Lands of Light",
+     "for": [
+      "LIG"
+     ],
+     "happened": [
+      "has_global_flag = zin_sun_noon_league",
+      "has_completed_focus = zin_regional_the_lands_of_light_raise_the_noon_league",
+      "has_completed_focus = zin_regional_the_lands_of_light_first_among_the_sun_realms"
+     ],
+     "icon": "a golden sun at noon with no shadow beneath it"
+    },
+    {
+     "id": "zin_ach_kingson_never_falls",
+     "name": "Kingson Never Falls",
+     "desc": "As Kingson, hold the gate on your plateau beyond the Wall, never bow, and stand free on the last day of 4A 1759.",
+     "tier": "very_hard",
+     "realm": "Kingson",
+     "for": [
+      "KIN"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_kingson_the_gate_holds",
+      "is_subject = no",
+      "date > 1759.12.31"
+     ],
+     "icon": "a mountain gate with its doors shut and a lit lamp above them"
+    },
+    {
+     "id": "zin_ach_shield_of_the_fallen_south",
+     "name": "Shield of the Fallen South",
+     "desc": "As Herez, shelter Mirolon after it falls, and stand as the southern shield of the Oath when the age ends.",
+     "tier": "very_hard",
+     "realm": "Herez",
+     "for": [
+      "HER"
+     ],
+     "happened": [
+      "has_country_flag = zin_herez_shelters_mirolon",
+      "has_global_flag = zin_mirolon_fallen",
+      "has_completed_focus = zin_regional_herez_southern_shield_of_the_concord",
+      "has_global_flag = zin_ending_reached"
+     ],
+     "icon": "a marcher shield over a refugee column on a mountain road"
+    }
+   ]
+  },
+  {
+   "key": "peoples_and_feats",
+   "title": "Feats of Map and War",
+   "note": "challenges any realm may try",
+   "items": [
+    {
+     "id": "zin_ach_from_one_hearth",
+     "name": "From One Hearth",
+     "desc": "Start with a single state and rule twenty before the age ends.",
+     "tier": "very_hard",
+     "realm": "any realm of one state",
+     "for": "any",
+     "possible": [
+      "check_variable = { num_owned_states < 2 }"
+     ],
+     "happened": [
+      "check_variable = { num_owned_states > 19 }",
+      "date < 1760.1.1"
+     ],
+     "icon": "a single hearth fire with twenty sparks rising from it"
+    },
+    {
+     "id": "zin_ach_four_seats_in_one_hand",
+     "name": "Four Seats in One Hand",
+     "desc": "Hold Parim, Nafeher, Šodolôro and Furvior at the same time.",
+     "tier": "legendary",
+     "realm": "any realm",
+     "for": "any",
+     "happened": [
+      "any_controlled_state = { zin_is_site_parim = yes }",
+      "any_controlled_state = { zin_is_site_nafeher = yes }",
+      "any_controlled_state = { zin_is_site_sodoloro = yes }",
+      "any_controlled_state = { zin_is_site_furvior = yes }"
+     ],
+     "icon": "four city seals of four lands gathered in one gauntlet",
+     "possible": [
+      "NOT = { any_controlled_state = { zin_is_site_parim = yes } }",
+      "NOT = { any_controlled_state = { zin_is_site_nafeher = yes } }",
+      "NOT = { any_controlled_state = { zin_is_site_sodoloro = yes } }",
+      "NOT = { any_controlled_state = { zin_is_site_furvior = yes } }"
+     ]
+    },
+    {
+     "id": "zin_ach_master_of_the_crown_sea",
+     "name": "Master of the Crown Sea",
+     "desc": "Hold naval control of the central sea while you hold Parim.",
+     "tier": "hard",
+     "realm": "any realm",
+     "for": "any",
+     "happened": [
+      "zin_controls_sea_central = yes",
+      "any_controlled_state = { zin_is_site_parim = yes }"
+     ],
+     "icon": "a fleet in a ring around a lake city on a sea",
+     "possible": [
+      "NOT = { any_controlled_state = { zin_is_site_parim = yes } }"
+     ]
+    },
+    {
+     "id": "zin_ach_every_road_pays_toll",
+     "name": "Every Road Pays Toll",
+     "desc": "Hold a state on each of the five great roads: the salt road, the gold road, the rift road, the lake road and the sand road.",
+     "tier": "very_hard",
+     "realm": "any realm",
+     "for": "any",
+     "happened": [
+      "any_controlled_state = { zin_is_site_road_salt = yes }",
+      "any_controlled_state = { zin_is_site_road_gold = yes }",
+      "any_controlled_state = { zin_is_site_road_rift = yes }",
+      "any_controlled_state = { zin_is_site_road_lake = yes }",
+      "any_controlled_state = { zin_is_site_road_sand = yes }"
+     ],
+     "icon": "five road-stones in a row, each with a toll coin",
+     "possible": [
+      "NOT = { any_controlled_state = { zin_is_site_road_salt = yes } }",
+      "NOT = { any_controlled_state = { zin_is_site_road_gold = yes } }",
+      "NOT = { any_controlled_state = { zin_is_site_road_rift = yes } }",
+      "NOT = { any_controlled_state = { zin_is_site_road_lake = yes } }",
+      "NOT = { any_controlled_state = { zin_is_site_road_sand = yes } }"
+     ]
+    },
+    {
+     "id": "zin_ach_the_great_wall_walker",
+     "name": "Walker on the Wall",
+     "desc": "Start without a foot on the Great Wall of Aenor, then hold every state of it at once.",
+     "tier": "very_hard",
+     "realm": "any realm",
+     "for": "any",
+     "happened": [
+      "any_controlled_state = { zin_is_site_great_wall = yes }",
+      "NOT = { any_state = { zin_is_site_great_wall = yes NOT = { is_controlled_by = ROOT } } }"
+     ],
+     "icon": "a banner on every peak of a mountain range",
+     "possible": [
+      "NOT = { any_controlled_state = { zin_is_site_great_wall = yes } }"
+     ]
+    },
+    {
+     "id": "zin_ach_both_shores_of_the_rift",
+     "name": "Both Shores of the Rift",
+     "desc": "Hold land on both shores of the Rift Sea at once.",
+     "tier": "hard",
+     "realm": "any realm",
+     "for": "any",
+     "happened": [
+      "any_controlled_state = { zin_is_site_rift_west = yes }",
+      "any_controlled_state = { zin_is_site_rift_east = yes }"
+     ],
+     "icon": "a bridge of ships across a wide sea",
+     "possible": [
+      "NOT = { any_controlled_state = { zin_is_site_rift_west = yes } }",
+      "NOT = { any_controlled_state = { zin_is_site_rift_east = yes } }"
+     ]
+    },
+    {
+     "id": "zin_ach_every_lake_port",
+     "name": "Every Lake Port",
+     "desc": "Start without a single port of the Great Lake, then hold every one of them at once.",
+     "tier": "very_hard",
+     "realm": "any realm without a lake port",
+     "for": "any",
+     "possible": [
+      "NOT = { any_controlled_state = { zin_is_site_great_lake_ports = yes } }"
+     ],
+     "happened": [
+      "any_controlled_state = { zin_is_site_great_lake_ports = yes }",
+      "NOT = { any_state = { zin_is_site_great_lake_ports = yes NOT = { is_controlled_by = ROOT } } }"
+     ],
+     "icon": "a ring of harbour lamps around a great lake"
+    },
+    {
+     "id": "zin_ach_the_dragon_mountain",
+     "name": "The Dragon Mountain",
+     "desc": "Hold Dragon Mountain, the roost the elves alone may command.",
+     "tier": "very_hard",
+     "realm": "any realm",
+     "for": "any",
+     "happened": [
+      "any_controlled_state = { zin_is_site_dragon_mountain = yes }"
+     ],
+     "icon": "a banner on a mountain peak with dragons wheeling around it",
+     "possible": [
+      "NOT = { any_controlled_state = { zin_is_site_dragon_mountain = yes } }"
+     ]
+    },
+    {
+     "id": "zin_ach_a_hundred_states",
+     "name": "A Hundred Holds",
+     "desc": "Start with fewer than thirty states and rule a hundred before the age ends.",
+     "tier": "very_hard",
+     "realm": "any realm of fewer than thirty states",
+     "for": "any",
+     "happened": [
+      "check_variable = { num_owned_states > 99 }",
+      "date < 1760.1.1"
+     ],
+     "icon": "a hundred tiny banners on a map table",
+     "possible": [
+      "check_variable = { num_owned_states < 30 }"
+     ]
+    },
+    {
+     "id": "zin_ach_a_small_realm_to_the_end",
+     "name": "Small and Unbowed",
+     "desc": "Start with three states or fewer and stand free, with ten states of your own, when the age ends.",
+     "tier": "hard",
+     "realm": "any realm of three states or fewer",
+     "for": "any",
+     "possible": [
+      "check_variable = { num_owned_states < 4 }"
+     ],
+     "happened": [
+      "has_global_flag = zin_ending_reached",
+      "is_subject = no",
+      "check_variable = { num_owned_states > 9 }"
+     ],
+     "icon": "a small shield standing in front of a great storm"
+    },
+    {
+     "id": "zin_ach_the_seats_of_the_great",
+     "name": "Seats of the Great",
+     "desc": "Hold Parim, Lorvik, Fandanar, Furvior and Postondoroth at once.",
+     "tier": "legendary",
+     "realm": "any realm",
+     "for": "any",
+     "happened": [
+      "any_controlled_state = { zin_is_site_parim = yes }",
+      "country_exists = LER",
+      "LER = { capital_scope = { is_controlled_by = ROOT } }",
+      "any_controlled_state = { zin_is_site_fandanar = yes }",
+      "any_controlled_state = { zin_is_site_furvior = yes }",
+      "any_controlled_state = { zin_is_site_postondoroth = yes }"
+     ],
+     "icon": "five capital seals on a single chain",
+     "possible": [
+      "NOT = { any_controlled_state = { zin_is_site_parim = yes } }",
+      "NOT = { any_controlled_state = { zin_is_site_fandanar = yes } }",
+      "NOT = { any_controlled_state = { zin_is_site_furvior = yes } }",
+      "NOT = { any_controlled_state = { zin_is_site_postondoroth = yes } }"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "heir_and_god",
+   "title": "The Heir and the False God",
+   "note": "Einar, his company, the watch, Afrit and his stolen things",
+   "items": [
+    {
+     "id": "zin_ach_none_left_on_the_road",
+     "name": "None Left on the Road",
+     "desc": "Swear to Einar, crown him in your own court with his company living, and Golbran and Varner both alive to see it.",
+     "tier": "legendary",
+     "realm": "any realm that crowns Einar",
+     "for": "any",
+     "happened": [
+      "has_country_flag = zin_aenor_einar_crowned_here",
+      "has_global_flag = zin_einar_companions_live",
+      "NOT = { has_global_flag = zin_golbran_dead }",
+      "NOT = { has_global_flag = zin_varner_dead }",
+      "OR = { has_country_flag = zin_einar_sworn has_country_flag = zin_einar_coalition_member }",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a long table with every chair filled, one crown in the middle"
+    },
+    {
+     "id": "zin_ach_the_cliff_never_came",
+     "name": "The Cliff Never Came",
+     "desc": "Swear to Einar and crown him in your own court without his ever being cast down or lost.",
+     "tier": "very_hard",
+     "realm": "any realm that crowns Einar",
+     "for": "any",
+     "happened": [
+      "has_country_flag = zin_aenor_einar_crowned_here",
+      "NOT = { has_global_flag = zin_einar_lost }",
+      "NOT = { has_global_flag = zin_einar_cast_down }",
+      "OR = { has_country_flag = zin_einar_sworn has_country_flag = zin_einar_coalition_member }",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a sheer cliff over a palace, its edge untouched by any footprint"
+    },
+    {
+     "id": "zin_ach_the_banner_without_a_king",
+     "name": "The Banner Without a King",
+     "desc": "After the heir falls and the Banner is raised, be the realm whose hunters slay the Deliverer.",
+     "tier": "legendary",
+     "realm": "any realm",
+     "for": "any",
+     "happened": [
+      "has_global_flag = zin_watch_banner_raised",
+      "has_global_flag = zin_afrit_slain_by_hunter",
+      "has_event_target = zin_afrit_slayer",
+      "event_target:zin_afrit_slayer = { tag = ROOT }",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a torn war banner on a broken spear, no crown above it"
+    },
+    {
+     "id": "zin_ach_the_false_god_falls",
+     "name": "The False God Falls",
+     "desc": "Hunt the Deliverer down outside the palace and be the realm that ends him.",
+     "tier": "very_hard",
+     "realm": "any realm",
+     "for": "any",
+     "happened": [
+      "has_global_flag = zin_afrit_slain_by_hunter",
+      "has_event_target = zin_afrit_slayer",
+      "event_target:zin_afrit_slayer = { tag = ROOT }"
+     ],
+     "icon": "a hunting spear through a golden sun mask"
+    },
+    {
+     "id": "zin_ach_four_stolen_things",
+     "name": "Four Stolen Things",
+     "desc": "Stand in Einar's coalition while the Deliverer loses all four of his stolen things: the ring, the crown, the bracelet and the necklace.",
+     "tier": "very_hard",
+     "realm": "any realm sworn to Einar",
+     "for": "any",
+     "happened": [
+      "has_country_flag = zin_einar_coalition_member",
+      "has_global_flag = zin_afrit_lost_ring",
+      "has_global_flag = zin_afrit_lost_crown",
+      "has_global_flag = zin_afrit_lost_bracelet",
+      "has_global_flag = zin_afrit_lost_necklace",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a ring, a crown, a bracelet and a necklace lying in the dust"
+    },
+    {
+     "id": "zin_ach_the_giants_stood_with_him",
+     "name": "The Giants Stood With Him",
+     "desc": "As Hirolon, stand with Einar when it matters and see him crowned with your host unbroken.",
+     "tier": "hard",
+     "realm": "Hirolon",
+     "for": [
+      "HIR"
+     ],
+     "happened": [
+      "has_country_flag = zin_hirolon_stood_with_einar",
+      "has_global_flag = zin_einar_crowned",
+      "has_completed_focus = zin_regional_hiloron_the_host_of_hiloron",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a giant's hand resting on a man's shoulder"
+    },
+    {
+     "id": "zin_ach_a_harbour_in_the_storm",
+     "name": "A Harbour in the Storm",
+     "desc": "As Adel, give the stranger a safe harbour from the storm and live to hear him crowned.",
+     "tier": "medium",
+     "realm": "Adel",
+     "for": [
+      "ADE"
+     ],
+     "happened": [
+      "has_country_flag = zin_einar_safe_harbour",
+      "has_global_flag = zin_einar_crowned",
+      "has_completed_focus = zin_regional_adel_the_federation_oath",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a lantern on a breakwater in a storm, a small boat inside the wall"
+    },
+    {
+     "id": "zin_ach_the_door_of_rain_stays_shut",
+     "name": "The Door of Rain Stays Shut",
+     "desc": "As Gala, let no word leave Gala, turn the stranger away from the Courtyard of Rain, and see the age end on any road but the Golden Cause.",
+     "tier": "very_hard",
+     "realm": "Gala",
+     "for": [
+      "GAA"
+     ],
+     "happened": [
+      "has_country_flag = zin_einar_gala_turned_away",
+      "has_global_flag = zin_ending_reached",
+      "NOT = { has_global_flag = zin_ending_lost_cause }",
+      "has_completed_focus = zin_gala_no_word_leaves",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a closed elven door with rain running down its carvings"
+    },
+    {
+     "id": "zin_ach_leren_steel_for_the_heir",
+     "name": "Leren Steel for the Heir",
+     "desc": "As Lerendor, send your companies to the heir, restore the old alliance, and see him crowned.",
+     "tier": "hard",
+     "realm": "Lerendor",
+     "for": [
+      "LER"
+     ],
+     "happened": [
+      "has_country_flag = zin_leren_companies_with_einar",
+      "has_completed_focus = zin_lerendor_the_old_alliance_restored",
+      "has_global_flag = zin_einar_crowned",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a whale-prowed ship unloading spears on a southern quay"
+    },
+    {
+     "id": "zin_ach_caravans_for_the_heir",
+     "name": "Caravans for the Heir",
+     "desc": "Send eastern companies to fight under Einar and see him crowned.",
+     "tier": "medium",
+     "realm": "any eastern realm",
+     "for": "any",
+     "happened": [
+      "has_country_flag = zin_east_companies_with_einar",
+      "has_global_flag = zin_einar_crowned",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a camel caravan carrying shields toward a western sunset"
+    },
+    {
+     "id": "zin_ach_the_war_king_lays_it_down",
+     "name": "The War-King Lays It Down",
+     "desc": "As Gunwyn, follow the stranger as war-king, make the Grey Ford truce lasting, and build the Western Peace.",
+     "tier": "medium",
+     "realm": "Gunwyn",
+     "for": [
+      "GNW"
+     ],
+     "happened": [
+      "has_global_flag = zin_einar_war_king",
+      "has_global_flag = zin_west_truce_permanent",
+      "has_completed_focus = zin_gunwaith_the_western_peace",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a war-king's torc laid on a ford stone"
+    },
+    {
+     "id": "zin_ach_the_seat_stays_empty",
+     "name": "The Seat Stays Empty",
+     "desc": "As Oxur, teach that Elzon will not rise, raise the Red Host, and owe Puvulan nothing.",
+     "tier": "hard",
+     "realm": "Oxur",
+     "for": [
+      "OXU"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_oxur_he_will_not_rise",
+      "has_completed_focus = zin_regional_oxur_the_red_host",
+      "NOT = { is_subject_of = PUV }"
+     ],
+     "icon": "a bone-white high-backed chair, empty, on oxblood red"
+    },
+    {
+     "id": "zin_ach_not_his_seat",
+     "name": "Not His Seat",
+     "desc": "As Noris, refuse the Deliverer's eastern crown and close the temple houses.",
+     "tier": "medium",
+     "realm": "Noris",
+     "for": [
+      "NRS"
+     ],
+     "happened": [
+      "has_country_flag = zin_afrit_refused_east",
+      "has_completed_focus = zin_noris_close_the_temple_houses"
+     ],
+     "icon": "a sun mask turned face down on a desert throne"
+    }
+   ]
+  },
+  {
+   "key": "dark_powers",
+   "title": "The Dark Powers",
+   "note": "Volgan, Umbravel, Glo and the things that wake",
+   "items": [
+    {
+     "id": "zin_ach_nafeher_never_burns",
+     "name": "Nafeher Never Burns",
+     "desc": "As Puvulan, keep Volgan's body whole and Nafeher in your hand through 4A 1759, and make the Dominion endure.",
+     "tier": "very_hard",
+     "realm": "Puvulan",
+     "for": [
+      "PUV"
+     ],
+     "happened": [
+      "has_completed_focus = zin_volgan_dominion_endures",
+      "NOT = { has_global_flag = zin_volgan_body_destroyed }",
+      "NOT = { has_global_flag = zin_dominion_nafeher_lost }",
+      "date > 1759.12.31"
+     ],
+     "icon": "a black citadel in a sea of embers, untouched"
+    },
+    {
+     "id": "zin_ach_the_ember_shields_the_living",
+     "name": "The Ember Shields the Living",
+     "desc": "As Puvulan, take the champion's road and stand at war against Umbravel's dead.",
+     "tier": "very_hard",
+     "realm": "Puvulan",
+     "for": [
+      "PUV"
+     ],
+     "happened": [
+      "has_completed_focus = zin_volgan_champion_of_men",
+      "has_war_with = ZOL"
+     ],
+     "icon": "a red-gemmed staff planted between living men and a grey tide of the dead"
+    },
+    {
+     "id": "zin_ach_the_dead_reach_lorvik",
+     "name": "The Dead Reach Lorvik",
+     "desc": "As Umbravel, march death south and take Lerendor's seat.",
+     "tier": "very_hard",
+     "realm": "Umbravel",
+     "for": [
+      "ZOL"
+     ],
+     "happened": [
+      "has_completed_focus = zin_zol_death_marches_south",
+      "country_exists = LER",
+      "LER = { capital_scope = { is_controlled_by = ROOT } }"
+     ],
+     "icon": "grey ships at a northern harbour, its lamps all out"
+    },
+    {
+     "id": "zin_ach_nothing_lands_at_lorvik",
+     "name": "Nothing Lands at Lorvik",
+     "desc": "As Lerendor, keep the watch on the black sea so well that Zol's dead never rise beyond the Dead Lands before 4A 1760.",
+     "tier": "hard",
+     "realm": "Lerendor",
+     "for": [
+      "LER"
+     ],
+     "happened": [
+      "has_completed_focus = zin_lerendor_the_watch_holds",
+      "NOT = { has_global_flag = zin_zol_rising }",
+      "date > 1759.12.31"
+     ],
+     "icon": "a lit beacon tower on a cliff over a black, empty sea"
+    },
+    {
+     "id": "zin_ach_two_foes_one_wall",
+     "name": "Two Foes, One Wall",
+     "desc": "As Goldoroth, face the dead on the dark shore and make a truce with Dondor against them while both crowns still stand.",
+     "tier": "hard",
+     "realm": "Goldoroth",
+     "for": [
+      "GOL"
+     ],
+     "happened": [
+      "has_global_flag = zin_dark_truce_against_dead",
+      "country_exists = DND",
+      "has_global_flag = zin_zol_rising",
+      "has_completed_focus = zin_goldoroth_dead_on_the_dark_shore"
+     ],
+     "icon": "two crossed banners, dark iron and hearth-iron, on one rampart"
+    },
+    {
+     "id": "zin_ach_the_hall_unbroken",
+     "name": "The Hall Unbroken",
+     "desc": "As Pertolor, keep the unyielding hall, and see Horos endure every attack upon it.",
+     "tier": "very_hard",
+     "realm": "Pertolor",
+     "for": [
+      "PRT"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_pertolor_the_unyielding_hall",
+      "has_global_flag = zin_horos_endures",
+      "NOT = { has_global_flag = zin_horos_dead }"
+     ],
+     "icon": "a frozen hall door with a blue sword-mark burned across it"
+    },
+    {
+     "id": "zin_ach_the_green_heart_sleeps",
+     "name": "The Green Heart Sleeps",
+     "desc": "As Coldor, keep watch on Mp'E and see Glo sealed away from every hand.",
+     "tier": "hard",
+     "realm": "Coldor",
+     "for": [
+      "CLD"
+     ],
+     "happened": [
+      "has_completed_focus = zin_coldor_the_empty_hall",
+      "has_global_flag = zin_glo_sealed"
+     ],
+     "icon": "a green crystal sealed in clear ice"
+    },
+    {
+     "id": "zin_ach_a_stolen_heart",
+     "name": "A Stolen Heart",
+     "desc": "Go to war for Glo, see Horos fall, and hold the castle's hall yourself.",
+     "tier": "very_hard",
+     "realm": "any realm",
+     "for": "any",
+     "happened": [
+      "has_country_flag = zin_glo_conqueror",
+      "has_global_flag = zin_horos_dead",
+      "any_controlled_state = { zin_is_site_yeldenne = yes }"
+     ],
+     "icon": "a green crystal torn from a giant suit of armour"
+    },
+    {
+     "id": "zin_ach_varner_walks_home",
+     "name": "Varner Walks Home",
+     "desc": "As the Magical Forest, seek the wizard, raise the old wards, and keep Varner alive until Einar is crowned.",
+     "tier": "very_hard",
+     "realm": "the Magical Forest",
+     "for": [
+      "MAG"
+     ],
+     "happened": [
+      "has_global_flag = zin_varner_wards_raised",
+      "has_global_flag = zin_einar_crowned",
+      "NOT = { has_global_flag = zin_varner_dead }",
+      "has_completed_focus = zin_magical_forest_seek_the_wizard",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a hooded spirit walking under silver trees at dawn"
+    },
+    {
+     "id": "zin_ach_the_refusal_broken",
+     "name": "The Refusal Broken",
+     "desc": "As the Magical Forest, march the Kindred out of the woods and see Volgan's body broken.",
+     "tier": "hard",
+     "realm": "the Magical Forest",
+     "for": [
+      "MAG"
+     ],
+     "happened": [
+      "has_global_flag = zin_elves_march",
+      "has_global_flag = zin_volgan_body_destroyed",
+      "has_completed_focus = zin_magical_forest_kindred_marches"
+     ],
+     "icon": "an elven war horn raised over a road out of the forest"
+    },
+    {
+     "id": "zin_ach_the_dead_north_taken",
+     "name": "The Dead North Taken",
+     "desc": "Take Šodolôro, the seat of Zol's most loyal servant.",
+     "tier": "legendary",
+     "realm": "any living realm",
+     "for": "any",
+     "possible": [
+      "NOT = { original_tag = ZOL }",
+      "NOT = { any_controlled_state = { zin_is_site_sodoloro = yes } }"
+     ],
+     "happened": [
+      "any_controlled_state = { zin_is_site_sodoloro = yes }"
+     ],
+     "icon": "a living banner on a black stone tower in grey snow"
+    },
+    {
+     "id": "zin_ach_nafeher_burns",
+     "name": "Nafeher Burns",
+     "desc": "Take Nafeher, Volgan's seat, before the War of the Last Crowns begins.",
+     "tier": "very_hard",
+     "realm": "any realm but Puvulan",
+     "for": "any",
+     "possible": [
+      "NOT = { original_tag = PUV }",
+      "NOT = { any_controlled_state = { zin_is_site_nafeher = yes } }"
+     ],
+     "happened": [
+      "any_controlled_state = { zin_is_site_nafeher = yes }",
+      "NOT = { has_global_flag = zin_war_of_last_crowns }"
+     ],
+     "icon": "a black citadel with its gate broken open and smoke rising"
+    },
+    {
+     "id": "zin_ach_cinders_owe_no_one",
+     "name": "Cinders Owe No One",
+     "desc": "As Khorvrath, hold a court of your own outside the Southern Dominion.",
+     "tier": "hard",
+     "realm": "Khorvrath",
+     "for": [
+      "KHO"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_demon_a_court_of_our_own",
+      "NOT = { is_subject_of = PUV }"
+     ],
+     "icon": "a demon court's throne of cooling cinders, chains broken at its foot"
+    },
+    {
+     "id": "zin_ach_dolon_for_dolon",
+     "name": "Dolon for Dolon",
+     "desc": "As Dolon, put Dolon first, leave the Dominion, and still stand in 4A 1758.",
+     "tier": "hard",
+     "realm": "Dolon",
+     "for": [
+      "DLN"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_dolon_dolon_for_dolon",
+      "NOT = { is_subject_of = PUV }",
+      "date > 1757.12.31"
+     ],
+     "icon": "a salt-crusted harbour chain hanging slack"
+    },
+    {
+     "id": "zin_ach_a_crown_not_a_chain",
+     "name": "A Crown, Not a Chain",
+     "desc": "As Nezer, wear a crown and not a chain: stand outside the Dominion with the Ember Coast enduring.",
+     "tier": "hard",
+     "realm": "Nezer",
+     "for": [
+      "NEZ"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_nezer_a_crown_not_a_chain",
+      "has_completed_focus = zin_regional_nezer_the_ember_coast_endures",
+      "NOT = { is_subject_of = PUV }"
+     ],
+     "icon": "a crown resting on a broken chain on volcanic sand"
+    },
+    {
+     "id": "zin_ach_every_bargain_kept",
+     "name": "Every Bargain Kept",
+     "desc": "As the Nether, keep every bargain and make the halls answer to one throne.",
+     "tier": "medium",
+     "realm": "the Nether",
+     "for": [
+      "NET"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_nether_every_bargain_kept",
+      "has_completed_focus = zin_regional_nether_the_halls_answer"
+     ],
+     "icon": "a demon's clawed hand and a mortal hand clasped over a burning seal"
+    },
+    {
+     "id": "zin_ach_the_forest_follows_the_heir",
+     "name": "The Forest Follows the Heir",
+     "desc": "As the Bloody Forest, Zol's beasts, turn to the heir's side and see him crowned.",
+     "tier": "very_hard",
+     "realm": "the Bloody Forest",
+     "for": [
+      "BLO"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_bloody_forest_the_forest_follows_the_heir",
+      "has_global_flag = zin_einar_crowned",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a red-leaved forest parting around a lone rider"
+    }
+   ]
+  },
+  {
+   "key": "first_wars",
+   "title": "The First Wars",
+   "note": "the four wars that burn on the first day",
+   "items": [
+    {
+     "id": "zin_ach_the_iron_road_ends_at_notbuton",
+     "name": "The Iron Road Ends at Ardun",
+     "desc": "As Goldoroth, win the War of the Hearth-Iron by taking Ardun before 4A 1751.",
+     "tier": "hard",
+     "realm": "Goldoroth",
+     "for": [
+      "GOL"
+     ],
+     "happened": [
+      "has_global_flag = zin_first_war_hearth_iron",
+      "any_controlled_state = { zin_is_site_notbuton = yes }",
+      "date < 1751.1.1"
+     ],
+     "icon": "a dark iron road running straight into a burning gate",
+     "possible": [
+      "NOT = { any_controlled_state = { zin_is_site_notbuton = yes } }"
+     ]
+    },
+    {
+     "id": "zin_ach_the_grey_ford_is_ours",
+     "name": "The Grey Ford Is Ours",
+     "desc": "As Gunwyn, answer the War of the Grey Ford by taking Girdon's own seat before 4A 1752.",
+     "tier": "hard",
+     "realm": "Gunwyn",
+     "for": [
+      "GNW"
+     ],
+     "happened": [
+      "has_global_flag = zin_first_war_grey_ford",
+      "country_exists = GIR",
+      "GIR = { capital_scope = { is_controlled_by = ROOT } }",
+      "date < 1752.1.1"
+     ],
+     "icon": "a clan spear planted mid-river on a grey ford"
+    },
+    {
+     "id": "zin_ach_the_river_will_not_bend",
+     "name": "The River Will Not Bend",
+     "desc": "As Girdon, answer the War of the Grey Ford by taking Gunwyn's own seat before 4A 1752.",
+     "tier": "hard",
+     "realm": "Girdon",
+     "for": [
+      "GIR"
+     ],
+     "happened": [
+      "has_global_flag = zin_first_war_grey_ford",
+      "country_exists = GNW",
+      "GNW = { capital_scope = { is_controlled_by = ROOT } }",
+      "date < 1752.1.1"
+     ],
+     "icon": "a warden's shield standing on the far bank of a river"
+    },
+    {
+     "id": "zin_ach_the_eighth_well_runs_dry",
+     "name": "The Eighth Well Runs Dry",
+     "desc": "As Stabilo, win the War of the Seven Wells by taking Furvior before 4A 1753.",
+     "tier": "very_hard",
+     "realm": "Stabilo",
+     "for": [
+      "STA"
+     ],
+     "happened": [
+      "has_global_flag = zin_first_war_seven_wells",
+      "any_controlled_state = { zin_is_site_furvior = yes }",
+      "date < 1753.1.1"
+     ],
+     "icon": "a bronze ox drinking from a desert well, the well-house banner torn",
+     "possible": [
+      "NOT = { any_controlled_state = { zin_is_site_furvior = yes } }"
+     ]
+    },
+    {
+     "id": "zin_ach_the_bronze_ox_falls",
+     "name": "The Bronze Ox Falls",
+     "desc": "As Noris, win the War of the Seven Wells by taking Postondoroth before 4A 1753.",
+     "tier": "very_hard",
+     "realm": "Noris",
+     "for": [
+      "NRS"
+     ],
+     "happened": [
+      "has_global_flag = zin_first_war_seven_wells",
+      "any_controlled_state = { zin_is_site_postondoroth = yes }",
+      "date < 1753.1.1"
+     ],
+     "icon": "a bronze ox statue toppled in a market square",
+     "possible": [
+      "NOT = { any_controlled_state = { zin_is_site_postondoroth = yes } }"
+     ]
+    },
+    {
+     "id": "zin_ach_the_runaway_crown",
+     "name": "The Runaway Crown",
+     "desc": "As Melkgard, win the War of the Runaways by taking Fandanar, the seat of the Kept Fire, before 4A 1752.",
+     "tier": "very_hard",
+     "realm": "Melkgard",
+     "for": [
+      "MLK"
+     ],
+     "happened": [
+      "has_global_flag = zin_first_war_runaways",
+      "any_controlled_state = { zin_is_site_fandanar = yes }",
+      "date < 1752.1.1"
+     ],
+     "icon": "an iron crown over a hearth fire that has gone out",
+     "possible": [
+      "NOT = { any_controlled_state = { zin_is_site_fandanar = yes } }"
+     ]
+    },
+    {
+     "id": "zin_ach_the_iron_hall_rules_the_ice",
+     "name": "The Iron Hall Rules the Ice",
+     "desc": "As Melkgard, rise as the heirs of Isenmar and bring Coldor under you, or end it.",
+     "tier": "very_hard",
+     "realm": "Melkgard",
+     "for": [
+      "MLK"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_isengard_heirs_of_isenmar",
+      "OR = { NOT = { country_exists = CLD } CLD = { is_subject_of = ROOT } }"
+     ],
+     "icon": "an iron hall standing on a glacier, a white banner kneeling before it"
+    }
+   ]
+  },
+  {
+   "key": "lands",
+   "title": "Realms of the Lands",
+   "note": "one for many of the smaller realms, each on its own road",
+   "items": [
+    {
+     "id": "zin_ach_the_forges_of_kradlon",
+     "name": "Arms for the West",
+     "desc": "As Kradlon, charter the guilds and arm the West before 4A 1752.",
+     "tier": "easy",
+     "realm": "Kradlon",
+     "for": [
+      "KRA"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_kradlon_charter_of_the_guilds",
+      "has_completed_focus = zin_regional_kradlon_arms_for_the_west",
+      "date < 1752.1.1"
+     ],
+     "icon": "a smith's hammer over a stack of spearheads"
+    },
+    {
+     "id": "zin_ach_bread_for_the_host",
+     "name": "Bread for the Host",
+     "desc": "As Lambin, feed the war-king's host and keep the Downs your own.",
+     "tier": "medium",
+     "realm": "Lambin",
+     "for": [
+      "LAB"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_lambin_bread_for_the_host",
+      "has_completed_focus = zin_regional_lambin_lambin_keeps_the_downs",
+      "is_subject = no"
+     ],
+     "icon": "a sheaf of wheat bound with a war-king's ribbon"
+    },
+    {
+     "id": "zin_ach_the_highest_bidder",
+     "name": "The Highest Bidder",
+     "desc": "As Buldor, sell your companies to the highest bidder and bring them all home again.",
+     "tier": "medium",
+     "realm": "Buldor",
+     "for": [
+      "BLD"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_buldor_the_highest_bidder",
+      "has_completed_focus = zin_regional_buldor_the_companies_come_home"
+     ],
+     "icon": "a purse of coins on a company's drum"
+    },
+    {
+     "id": "zin_ach_under_parims_charter",
+     "name": "Under Parim's Charter",
+     "desc": "As Corogon, the one loyal settlement, keep Parim's charter and send relief from the south sea.",
+     "tier": "hard",
+     "realm": "Corogon",
+     "for": [
+      "CRG"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_corogon_under_parims_charter",
+      "has_completed_focus = zin_regional_corogon_relief_from_the_south_sea"
+     ],
+     "icon": "a harbour seal of Aenor on a western quay"
+    },
+    {
+     "id": "zin_ach_the_five_towns_stand",
+     "name": "The Five Towns Stand",
+     "desc": "As Blackton, owe neither master nor tribute and keep the five towns standing to 4A 1755.",
+     "tier": "medium",
+     "realm": "Blackton",
+     "for": [
+      "BLK"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_blackton_neither_master_nor_tribute",
+      "has_completed_focus = zin_regional_blackton_the_five_towns_stand",
+      "date > 1754.12.31",
+      "is_subject = no"
+     ],
+     "icon": "five lanterns on a dark quay"
+    },
+    {
+     "id": "zin_ach_the_silver_hoard",
+     "name": "The Silver Hoard",
+     "desc": "As the Troll Forest, gather the silver hoard and answer to no one.",
+     "tier": "easy",
+     "realm": "the Troll Forest",
+     "for": [
+      "TRO"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_troll_forest_the_silver_hoard",
+      "has_completed_focus = zin_regional_troll_forest_the_forest_answers_none"
+     ],
+     "icon": "a troll squatting on a heap of silver under roots"
+    },
+    {
+     "id": "zin_ach_bordags_feast",
+     "name": "Bordag's Feast",
+     "desc": "As Bordon, hold Bordag's feast and lay the milestones of iron.",
+     "tier": "easy",
+     "realm": "Bordon",
+     "for": [
+      "BOR"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_bordon_bordags_feast",
+      "has_completed_focus = zin_regional_bordon_milestones"
+     ],
+     "icon": "an iron milestone with a feast table beside it"
+    },
+    {
+     "id": "zin_ach_the_strait_watch",
+     "name": "One Shore, One Watch",
+     "desc": "As Dondor, hold the Dark Strait watch and the shield of the plain, and see Goldoroth freed.",
+     "tier": "hard",
+     "realm": "Dondor",
+     "for": [
+      "DND"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_dondor_one_shore_one_watch",
+      "has_completed_focus = zin_regional_dondor_the_shield_holds",
+      "has_global_flag = zin_goldoroth_freed"
+     ],
+     "icon": "a hearth-iron bar set into a sea wall"
+    },
+    {
+     "id": "zin_ach_the_court_of_the_north",
+     "name": "The Court of the North",
+     "desc": "As Eekedor, seal the partnership with Lerendor and make the court of the north.",
+     "tier": "medium",
+     "realm": "Eekedor",
+     "for": [
+      "EEK"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_eekedor_the_partnership_sealed",
+      "has_completed_focus = zin_regional_eekedor_the_court_of_the_north"
+     ],
+     "icon": "a ledger and a crown on one table"
+    },
+    {
+     "id": "zin_ach_the_gateway_endures",
+     "name": "The Gateway Endures",
+     "desc": "As R'en, keep the gateway waters and the gateway standing to 4A 1758.",
+     "tier": "medium",
+     "realm": "R'en",
+     "for": [
+      "REN"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_r_en_masters_of_the_gateway_waters",
+      "has_completed_focus = zin_regional_r_en_the_gateway_endures",
+      "date > 1757.12.31"
+     ],
+     "icon": "a stone bastion over a narrow sea gate"
+    },
+    {
+     "id": "zin_ach_tolvael_answers_to_no_crown",
+     "name": "Tolvael Answers to No Crown",
+     "desc": "As Tolvael, answer to no crown and stand free on the last day of 4A 1759.",
+     "tier": "medium",
+     "realm": "Tolvael",
+     "for": [
+      "TLV"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_tolvael_answers_to_no_crown",
+      "is_subject = no",
+      "date > 1759.12.31"
+     ],
+     "icon": "a hall with many hearths and no throne"
+    },
+    {
+     "id": "zin_ach_no_crown_above_the_snow",
+     "name": "No Crown Above the Snow",
+     "desc": "As Nivaros, the giants of the ice, set no crown above the snow and send giants down the southern road.",
+     "tier": "medium",
+     "realm": "Nivaros",
+     "for": [
+      "NIV"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_titanos_no_crown_above_the_snow",
+      "has_completed_focus = zin_regional_titanos_giants_on_the_southern_road"
+     ],
+     "icon": "a giant's footprint in deep snow on a southern road"
+    },
+    {
+     "id": "zin_ach_the_free_harbours",
+     "name": "The Free Harbours Endure",
+     "desc": "As Vindael, keep the free harbours and send ships to the heir's host.",
+     "tier": "medium",
+     "realm": "Vindael",
+     "for": [
+      "VND"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_windwaith_the_free_harbours_endure",
+      "has_completed_focus = zin_regional_windwaith_convoys_to_the_heir",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a harbour mouth with a free-flag on each tower"
+    },
+    {
+     "id": "zin_ach_neither_crown_nor_iron",
+     "name": "Neither Crown nor Iron",
+     "desc": "As Fearno, bow to neither the Kept Fire nor Melkgard, and stand free in 4A 1756.",
+     "tier": "medium",
+     "realm": "Fearno",
+     "for": [
+      "FEA"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_fearno_neither_crown_nor_iron",
+      "is_subject = no",
+      "date > 1755.12.31"
+     ],
+     "icon": "a steading gate barred against two banners"
+    },
+    {
+     "id": "zin_ach_the_cairn_crown",
+     "name": "The Cairn Crown",
+     "desc": "As Horidor, raise the cairn crown and leave the Kept Fire to stand alone.",
+     "tier": "hard",
+     "realm": "Horidor",
+     "for": [
+      "HOR"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_horidor_the_cairn_crown",
+      "NOT = { is_subject_of = CLD }",
+      "NOT = { is_in_faction_with = CLD }"
+     ],
+     "icon": "a stone cairn with a crown of white stones"
+    },
+    {
+     "id": "zin_ach_one_crown_of_the_woods",
+     "name": "One Crown of the Woods",
+     "desc": "As Herrodon, end the old rivalry by wearing one crown over the woods of Herrodon and Andos Enda.",
+     "tier": "hard",
+     "realm": "Herrodon",
+     "for": [
+      "HRR"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_herrodon_one_crown_of_the_woods",
+      "OR = { NOT = { country_exists = ANE } ANE = { is_subject_of = ROOT } }"
+     ],
+     "icon": "two elven circlets twined into one"
+    },
+    {
+     "id": "zin_ach_the_groves_shared",
+     "name": "The Groves Shared",
+     "desc": "As Andos Enda, share the groves with Herrodon and keep the federation whole.",
+     "tier": "medium",
+     "realm": "Andos Enda",
+     "for": [
+      "ANE"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_andos_enda_groves_shared_with_herrodon",
+      "has_completed_focus = zin_regional_andos_enda_the_federation_endures",
+      "country_exists = HRR"
+     ],
+     "icon": "two trees with their branches grown together"
+    },
+    {
+     "id": "zin_ach_hold_every_pass",
+     "name": "Hold Every Pass",
+     "desc": "As Nolorim, hide the guest and hold every pass of the southern frontier.",
+     "tier": "medium",
+     "realm": "Nolorim",
+     "for": [
+      "NLR"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_nolorim_hide_the_guest",
+      "has_completed_focus = zin_regional_nolorim_hold_every_pass"
+     ],
+     "icon": "an elven beacon on a high pass in snow"
+    },
+    {
+     "id": "zin_ach_the_forest_heals",
+     "name": "The Forest Heals",
+     "desc": "As Kilinti, let the moot of the ents decide, and see the forest heal.",
+     "tier": "medium",
+     "realm": "Kilinti",
+     "for": [
+      "KIL"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_kilinti_the_moot_decides",
+      "has_completed_focus = zin_regional_kilinti_the_forest_heals"
+     ],
+     "icon": "a young shoot growing from an old ent's stump"
+    },
+    {
+     "id": "zin_ach_lord_of_the_rift_shores",
+     "name": "Lord of the Rift Shores",
+     "desc": "As Alerhia, master the Rift Sea and hold its shores on both sides.",
+     "tier": "hard",
+     "realm": "Alerhia",
+     "for": [
+      "ALR"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_alerhia_master_of_the_rift_sea",
+      "has_completed_focus = zin_regional_alerhia_lord_of_the_rift_shores",
+      "any_controlled_state = { zin_is_site_rift_west = yes }",
+      "any_controlled_state = { zin_is_site_rift_east = yes }"
+     ],
+     "icon": "a river crown over a wide sea with two shores"
+    },
+    {
+     "id": "zin_ach_the_southern_passes",
+     "name": "Hold the Southern Passes",
+     "desc": "As Miaed, hold the southern passes and ride the dunes.",
+     "tier": "medium",
+     "realm": "Miaed",
+     "for": [
+      "MIE"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_miaed_hold_the_southern_passes",
+      "has_completed_focus = zin_regional_miaed_riders_of_the_dunes"
+     ],
+     "icon": "a pass fort between two dunes"
+    },
+    {
+     "id": "zin_ach_the_richest_lake",
+     "name": "The Song Holds",
+     "desc": "As Mora, bind the singers' shore and sing for the whole lake.",
+     "tier": "easy",
+     "realm": "Mora",
+     "for": [
+      "MOA"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_mora_the_singers_shore",
+      "has_completed_focus = zin_regional_mora_the_lake_keepers"
+     ],
+     "icon": "a lake full of trading boats under a golden sky"
+    },
+    {
+     "id": "zin_ach_free_of_the_ledger",
+     "name": "No Master's Iron",
+     "desc": "As Drak, burn the book of arrears and end the debt to the league while Castronuro still stands in your hands.",
+     "tier": "hard",
+     "realm": "Drak",
+     "for": [
+      "DRA"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_drak_free_of_the_ledger",
+      "NOT = { is_subject_of = STA }",
+      "capital_scope = { is_owned_and_controlled_by = ROOT }"
+     ],
+     "icon": "a ledger torn in half on a desert wind"
+    },
+    {
+     "id": "zin_ach_ships_against_the_black_sails",
+     "name": "Ships Against the Black Sails",
+     "desc": "As Naamis, master the northern sea and turn your ships against the black sails of the dead.",
+     "tier": "hard",
+     "realm": "Naamis",
+     "for": [
+      "NAA"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_gondolin_masters_of_the_northern_sea",
+      "has_completed_focus = zin_regional_gondolin_ships_against_the_black_sails",
+      "has_global_flag = zin_zol_rising"
+     ],
+     "icon": "a white-sailed ship ramming a black-sailed one"
+    },
+    {
+     "id": "zin_ach_the_great_levy",
+     "name": "The Great Levy",
+     "desc": "As Plutondo, raise the great levy and the caravan porters.",
+     "tier": "easy",
+     "realm": "Plutondo",
+     "for": [
+      "PLO"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_plutondo_the_great_levy",
+      "has_completed_focus = zin_regional_plutondo_caravan_porters"
+     ],
+     "icon": "a column of porters under a levy banner"
+    },
+    {
+     "id": "zin_ach_masters_of_the_heights",
+     "name": "The Locks Come Home",
+     "desc": "As Ostoroth, bring the locks of Chaelis home and make the Canal Saraunate whole.",
+     "tier": "hard",
+     "realm": "Ostoroth",
+     "for": [
+      "OST"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_ostoroth_the_locks_of_chaelis",
+      "has_completed_focus = zin_regional_ostoroth_the_canal_saraunate"
+     ],
+     "icon": "a great canal lock with lake water pouring through"
+    },
+    {
+     "id": "zin_ach_the_union_endures",
+     "name": "The Union Endures",
+     "desc": "As Elvana, keep the union and the first market of the sun.",
+     "tier": "easy",
+     "realm": "Elvana",
+     "for": [
+      "ELV"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_elvana_the_union_endures",
+      "has_completed_focus = zin_regional_elvana_the_first_market_of_the_sun"
+     ],
+     "icon": "a sun-elf market under tall white arches"
+    },
+    {
+     "id": "zin_ach_the_long_sight",
+     "name": "The Long Sight",
+     "desc": "As Yeni Alang, keep the long sight and learn what the sky cannot show.",
+     "tier": "medium",
+     "realm": "Yeni Alang",
+     "for": [
+      "YEN"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_heaven_the_long_sight",
+      "has_completed_focus = zin_regional_heaven_what_the_sky_cannot_show"
+     ],
+     "icon": "a tall elf on a tower looking through a crystal lens"
+    },
+    {
+     "id": "zin_ach_masters_of_the_sun_sea",
+     "name": "Masters of the Sun-Sea",
+     "desc": "As Soyano, master the Sun-Sea and sail with the Shadowless Noon.",
+     "tier": "medium",
+     "realm": "Soyano",
+     "for": [
+      "SOY"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_hengyang_masters_of_the_sun_sea",
+      "has_completed_focus = zin_regional_hengyang_ships_with_the_league"
+     ],
+     "icon": "a golden-sailed ship on a bright sea"
+    },
+    {
+     "id": "zin_ach_the_tall_folks_trust",
+     "name": "The Tall Folk's Trust",
+     "desc": "As Goodin, earn the tall folk's trust and keep the steadings.",
+     "tier": "medium",
+     "realm": "Goodin",
+     "for": [
+      "GOO"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_goodin_the_tall_folks_trust",
+      "has_completed_focus = zin_regional_goodin_the_steadings_endure"
+     ],
+     "icon": "a small farmer and a towering sun-elf shaking hands"
+    },
+    {
+     "id": "zin_ach_a_crown_over_the_isles",
+     "name": "A Crown Over the Isles",
+     "desc": "As Halenor, take the isles by the sword and wear a crown over them with twelve states.",
+     "tier": "hard",
+     "realm": "Halenor",
+     "for": [
+      "HLN"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_halenor_a_crown_over_the_isles",
+      "check_variable = { num_owned_states > 11 }"
+     ],
+     "icon": "a storm crown over a ring of islands"
+    },
+    {
+     "id": "zin_ach_corsair_kings",
+     "name": "Corsair Kings",
+     "desc": "As Nondondor, take the banks by force and crown the corsairs.",
+     "tier": "medium",
+     "realm": "Nondondor",
+     "for": [
+      "NND"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_nondondor_the_banks_by_force",
+      "has_completed_focus = zin_regional_nondondor_corsair_kings"
+     ],
+     "icon": "a corsair's cutlass through a fishing-rights charter"
+    },
+    {
+     "id": "zin_ach_the_neutral_market",
+     "name": "The Neutral Market",
+     "desc": "As Pollos, keep the neutral market and stay out of every war to 4A 1756.",
+     "tier": "medium",
+     "realm": "Pollos",
+     "for": [
+      "PLL"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_pollos_the_neutral_market",
+      "has_war = no",
+      "date > 1755.12.31"
+     ],
+     "icon": "a pearl on a scale with two equal weights"
+    },
+    {
+     "id": "zin_ach_the_name_is_answered",
+     "name": "The Name Is Answered",
+     "desc": "As Enhis Is Rond, whose shrine repeats Aen's name, see the name answered and the heir crowned.",
+     "tier": "hard",
+     "realm": "Enhis Is Rond",
+     "for": [
+      "ENH"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_enhis_is_rond_the_name_is_answered",
+      "has_global_flag = zin_einar_crowned",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a small island shrine with a carved name glowing"
+    },
+    {
+     "id": "zin_ach_the_silent_reef",
+     "name": "The Silent Reef",
+     "desc": "As Nara, let the eldest speak and keep the silent reef.",
+     "tier": "medium",
+     "realm": "Nara",
+     "for": [
+      "NAR"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_nara_the_eldest_speaks",
+      "has_completed_focus = zin_regional_nara_the_silent_reef"
+     ],
+     "icon": "a still reef under moonlight with no waves"
+    },
+    {
+     "id": "zin_ach_the_road_to_gala",
+     "name": "The Road to Gala",
+     "desc": "As Howan, open the sea road to Gala and become a commonwealth.",
+     "tier": "medium",
+     "realm": "Howan",
+     "for": [
+      "HWN"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_howan_the_road_to_gala",
+      "has_completed_focus = zin_regional_howan_the_republic_of_howan"
+     ],
+     "icon": "a rice boat on a long sea road toward elven towers"
+    },
+    {
+     "id": "zin_ach_the_mound_at_low_water",
+     "name": "The Mound at Low Water",
+     "desc": "As Aenoro, rebuild the isle and walk to the mound at low water.",
+     "tier": "medium",
+     "realm": "Aenoro",
+     "for": [
+      "ORH"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_asgard_the_isle_rebuilt",
+      "has_completed_focus = zin_regional_asgard_the_mound_at_low_water"
+     ],
+     "icon": "a stone mound on wet sand at low tide"
+    },
+    {
+     "id": "zin_ach_the_great_ride",
+     "name": "The Great Ride",
+     "desc": "As Hunhun, ride the great ride and bring the riders home to the grass.",
+     "tier": "medium",
+     "realm": "Hunhun",
+     "for": [
+      "HNH"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_hunhun_the_great_ride",
+      "has_completed_focus = zin_regional_hunhun_home_to_the_grass"
+     ],
+     "icon": "a herd of riders on an endless grass plain"
+    },
+    {
+     "id": "zin_ach_the_veil_mended",
+     "name": "The Veil Mended",
+     "desc": "As the Cursed Lands, quiet the mounds and mend the veil.",
+     "tier": "hard",
+     "realm": "the Cursed Lands",
+     "for": [
+      "CUR"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_cursed_lands_the_mounds_are_quiet",
+      "has_completed_focus = zin_regional_cursed_lands_the_veil_mended"
+     ],
+     "icon": "a torn grey veil being stitched over a barrow"
+    },
+    {
+     "id": "zin_ach_the_end_keeps_the_refusal",
+     "name": "The End Keeps the Refusal",
+     "desc": "As Eldafaen at the edge of the world, keep the Refusal and the great watch.",
+     "tier": "medium",
+     "realm": "Eldafaen",
+     "for": [
+      "ELD"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_the_end_the_end_keeps_the_refusal",
+      "has_completed_focus = zin_regional_the_end_the_great_watch"
+     ],
+     "icon": "an elven watchtower at the edge of a misty sea"
+    },
+    {
+     "id": "zin_ach_the_man_who_walked_from_the_ice",
+     "name": "The Man Who Walked from the Ice",
+     "desc": "As the Yeti Lands, meet the man who walked from the ice, muster the great hunt, and see him crowned.",
+     "tier": "hard",
+     "realm": "the Yeti Lands",
+     "for": [
+      "YEI"
+     ],
+     "happened": [
+      "has_completed_focus = zin_regional_yeti_lands_the_man_who_walked_from_the_ice",
+      "has_completed_focus = zin_regional_yeti_lands_the_great_hunt_mustered",
+      "has_global_flag = zin_einar_crowned",
+      "zin_ach_knows_einar = yes"
+     ],
+     "icon": "a yeti looking down at human footprints leading out of the ice"
+    }
+   ]
+  },
+  {
+   "key": "peoples",
+   "title": "The Peoples",
+   "note": "one for each strange people and each kind that shares a tree",
+   "items": [
+    {
+     "id": "zin_ach_no_masters_in_the_hills",
+     "name": "No Masters in the Hills",
+     "desc": "As any orc realm, sit in the Free Moot of the Dark Lands and hold eight states of your own.",
+     "tier": "hard",
+     "realm": "any orc realm",
+     "for": {
+      "people": [
+       "orcs"
+      ]
+     },
+     "happened": [
+      "has_country_flag = zin_dark_moot_member",
+      "check_variable = { num_owned_states > 7 }"
+     ],
+     "icon": "a ring of standing stones with a broken iron yoke in its middle"
+    },
+    {
+     "id": "zin_ach_sung_home_across_the_ice",
+     "name": "Sung Home Across the Ice",
+     "desc": "As the Yeti Lands, gather the clans of the deep snow and sing the herds home across the Long Ice.",
+     "tier": "medium",
+     "realm": "the Yeti Lands",
+     "for": [
+      "YEI"
+     ],
+     "happened": [
+      "has_global_flag = zin_long_ice_sung_home",
+      "has_completed_focus = zin_regional_yeti_lands_the_clans_of_the_deep_snow"
+     ],
+     "icon": "a yeti's horn raised over a line of shaggy herd beasts on blue ice"
+    },
+    {
+     "id": "zin_ach_shed_and_send",
+     "name": "Shed and Send",
+     "desc": "As the Selaar bone-folk, count the tines and send what you shed out into the world.",
+     "tier": "medium",
+     "realm": "any Selaar realm",
+     "for": {
+      "people": [
+       "selaar"
+      ]
+     },
+     "happened": [
+      "has_country_flag = zin_shared_selaar_ending_open"
+     ],
+     "icon": "a shed antler wrapped in a trade-cord"
+    },
+    {
+     "id": "zin_ach_the_quiet_web",
+     "name": "The Quiet Web",
+     "desc": "As the Ushkaal, make the web whole and let it go quiet.",
+     "tier": "medium",
+     "realm": "any Ushkaal realm",
+     "for": {
+      "people": [
+       "ushkaal"
+      ]
+     },
+     "happened": [
+      "has_country_flag = zin_shared_ushkaal_ending_quiet"
+     ],
+     "icon": "a whole spider web hung with dew, no spider in it"
+    },
+    {
+     "id": "zin_ach_the_open_stair",
+     "name": "The Open Stair",
+     "desc": "As the Rundhrem deep-moles, finish the hollow reckoning and open the stair to the surface.",
+     "tier": "medium",
+     "realm": "any Rundhrem realm",
+     "for": {
+      "people": [
+       "rundhrem"
+      ]
+     },
+     "happened": [
+      "has_country_flag = zin_shared_rundhrem_ending_open"
+     ],
+     "icon": "a stone stair climbing out of the dark into daylight"
+    },
+    {
+     "id": "zin_ach_the_bright_hill",
+     "name": "The Bright Hill",
+     "desc": "As the Lumwen hive, keep the hill bright at midnight.",
+     "tier": "medium",
+     "realm": "any Lumwen realm",
+     "for": {
+      "people": [
+       "lumwen"
+      ]
+     },
+     "happened": [
+      "has_country_flag = zin_shared_lumwen_ending_bright"
+     ],
+     "icon": "a hill glowing with a thousand small lanterns"
+    },
+    {
+     "id": "zin_ach_the_guest_right",
+     "name": "The Guest-Right",
+     "desc": "As the Tzurkan of the maze, give the guest-right instead of finishing the wall.",
+     "tier": "medium",
+     "realm": "any Tzurkan realm",
+     "for": {
+      "people": [
+       "tzurkan"
+      ]
+     },
+     "happened": [
+      "has_country_flag = zin_shared_tzurkan_ending_guest"
+     ],
+     "icon": "an open maze gate with a bowl of bread in it"
+    },
+    {
+     "id": "zin_ach_the_green_peace",
+     "name": "The Green Peace",
+     "desc": "As the Esiroth of the plains, choose the green peace over the wide grass.",
+     "tier": "medium",
+     "realm": "any Esiroth realm",
+     "for": {
+      "people": [
+       "esiroth"
+      ]
+     },
+     "happened": [
+      "has_country_flag = zin_shared_esiroth_ending_peace"
+     ],
+     "icon": "a hoofprint in spring grass with a flower growing in it"
+    },
+    {
+     "id": "zin_ach_the_unbanked_fire",
+     "name": "The Unbanked Fire",
+     "desc": "As the one-eyed forge giants, bring the forge to full heat and never bank the fire.",
+     "tier": "medium",
+     "realm": "any Dunorar realm",
+     "for": {
+      "people": [
+       "dunorar"
+      ]
+     },
+     "happened": [
+      "has_country_flag = zin_shared_dunorar_ending_fire"
+     ],
+     "icon": "a giant's forge roaring under one great eye"
+    },
+    {
+     "id": "zin_ach_the_vine_crown",
+     "name": "The Vine Crown",
+     "desc": "As the Chorwyn wild folk, outlast the longest night and wear the vine crown.",
+     "tier": "medium",
+     "realm": "any Chorwyn realm",
+     "for": {
+      "people": [
+       "chorwyn"
+      ]
+     },
+     "happened": [
+      "has_country_flag = zin_shared_chorwyn_ending_crown"
+     ],
+     "icon": "a crown of vines and pipes on a goat-horned skull"
+    },
+    {
+     "id": "zin_ach_the_clean_dawn",
+     "name": "The Clean Dawn",
+     "desc": "As the wolf-cursed clans, hold the full moon moot and walk into a clean dawn, no pack unbound.",
+     "tier": "hard",
+     "realm": "any Ulvkarn realm",
+     "for": {
+      "people": [
+       "ulvkarn"
+      ]
+     },
+     "happened": [
+      "has_country_flag = zin_shared_ulvkarn_ending_dawn"
+     ],
+     "icon": "a wolf's shadow fading as the sun rises"
+    },
+    {
+     "id": "zin_ach_the_unmasked_house",
+     "name": "The Unmasked House",
+     "desc": "As the blood nobles, take off the mask and open the house to the day.",
+     "tier": "hard",
+     "realm": "any Rudthel realm",
+     "for": {
+      "people": [
+       "rudthel"
+      ]
+     },
+     "happened": [
+      "has_country_flag = zin_shared_rudthel_ending_open"
+     ],
+     "icon": "a porcelain mask lying on an open window sill in daylight"
+    },
+    {
+     "id": "zin_ach_the_mothers_return",
+     "name": "The Mothers' Return",
+     "desc": "As the stone-gaze mothers, let the moot be heard and bring the mothers home.",
+     "tier": "medium",
+     "realm": "any Tzorrin realm",
+     "for": {
+      "people": [
+       "tzorrin"
+      ]
+     },
+     "happened": [
+      "has_country_flag = zin_shared_tzorrin_ending_moot"
+     ],
+     "icon": "a garden of statues with one statue stepping down"
+    },
+    {
+     "id": "zin_ach_the_first_free_word",
+     "name": "The First Free Word",
+     "desc": "As the Kaar, the wrought guardians, unseal the word and speak the first free word.",
+     "tier": "hard",
+     "realm": "any Kaar realm",
+     "for": {
+      "people": [
+       "kaar"
+      ]
+     },
+     "happened": [
+      "has_country_flag = zin_shared_kaar_ending_free"
+     ],
+     "icon": "a clay guardian with a broken seal on its mouth"
+    },
+    {
+     "id": "zin_ach_the_tomb_opened",
+     "name": "The Tomb Opened",
+     "desc": "As the winged lion-guardians, set the last question and open the tomb you guarded.",
+     "tier": "hard",
+     "realm": "any Shemaar realm",
+     "for": {
+      "people": [
+       "shemaar"
+      ]
+     },
+     "happened": [
+      "has_country_flag = zin_shared_shemaar_ending_open"
+     ],
+     "icon": "a winged lion standing aside from an open tomb door"
+    },
+    {
+     "id": "zin_ach_the_long_count",
+     "name": "The Long Count",
+     "desc": "As a troll realm, finish all three counts of the hold and begin the Long Count.",
+     "tier": "hard",
+     "realm": "any troll realm",
+     "for": {
+      "people": [
+       "trolls"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_troll_lands_the_long_count"
+     ],
+     "icon": "a cave wall scratched with countless tally marks"
+    },
+    {
+     "id": "zin_ach_the_last_stone_of_the_age",
+     "name": "The Last Stone of the Age",
+     "desc": "As a giant realm, lay the last stone of the age.",
+     "tier": "hard",
+     "realm": "any giant realm",
+     "for": {
+      "people": [
+       "giants"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_giant_holds_the_last_stone_of_the_age"
+     ],
+     "icon": "a giant setting the top stone of a great cairn"
+    },
+    {
+     "id": "zin_ach_what_the_song_is_for",
+     "name": "What the Song Is For",
+     "desc": "As a yeti clan, learn what the song is for.",
+     "tier": "medium",
+     "realm": "any yeti realm",
+     "for": {
+      "people": [
+       "yeti"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_yeti_clans_what_the_song_is_for"
+     ],
+     "icon": "a yeti singing to a white mountain"
+    },
+    {
+     "id": "zin_ach_the_luckiest_warren",
+     "name": "The Luckiest Warren in Aoaz",
+     "desc": "As a goblin warren, become the luckiest warren in Aoaz.",
+     "tier": "medium",
+     "realm": "any goblin realm",
+     "for": {
+      "people": [
+       "goblins"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_warrens_a_warren_that_was_lucky"
+     ],
+     "icon": "a goblin holding up a four-leafed clover in a tunnel"
+    },
+    {
+     "id": "zin_ach_the_fire_that_is_kept",
+     "name": "The Fire That Is Kept",
+     "desc": "As an orc warband, keep the fire.",
+     "tier": "medium",
+     "realm": "any orc warband",
+     "for": {
+      "people": [
+       "orcs"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_orc_warbands_the_fire_that_is_kept"
+     ],
+     "icon": "an orc warband's fire burning in a ring of shields"
+    },
+    {
+     "id": "zin_ach_one_voice_at_the_gate",
+     "name": "One Voice at the Gate",
+     "desc": "As a dwarven hold, speak with one voice at the gate.",
+     "tier": "medium",
+     "realm": "any dwarven hold",
+     "for": {
+      "people": [
+       "dwarves"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_delving_holds_one_voice_at_the_gate"
+     ],
+     "icon": "a great carved door under a mountain with one horn above it"
+    },
+    {
+     "id": "zin_ach_come_home_safe",
+     "name": "Come Home Safe",
+     "desc": "As the small folk, bring everyone home safe.",
+     "tier": "easy",
+     "realm": "any small folk realm",
+     "for": {
+      "people": [
+       "small_folk"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_small_folk_come_home_safe"
+     ],
+     "icon": "a round door with a lamp in the window"
+    },
+    {
+     "id": "zin_ach_the_name_on_the_kerb",
+     "name": "The Name on the Kerb",
+     "desc": "As the Kuthar, cut the name on the kerb.",
+     "tier": "medium",
+     "realm": "any Kuthar realm",
+     "for": {
+      "people": [
+       "kuthar"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_kuthar_the_name_on_the_kerb"
+     ],
+     "icon": "a name chiselled into a well kerb"
+    },
+    {
+     "id": "zin_ach_the_year_entire",
+     "name": "The Year Entire",
+     "desc": "As the Nuurlen, keep the year entire.",
+     "tier": "medium",
+     "realm": "any Nuurlen realm",
+     "for": {
+      "people": [
+       "nuurlen"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_nuurlen_the_year_entire"
+     ],
+     "icon": "a ring of twelve carved stones, each a season mark"
+    },
+    {
+     "id": "zin_ach_the_shore_that_does_not_end",
+     "name": "The Shore That Does Not End",
+     "desc": "As the Nyelith, find the shore that does not end.",
+     "tier": "medium",
+     "realm": "any Nyelith realm",
+     "for": {
+      "people": [
+       "nyelith"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_nyelith_the_shore_that_does_not_end"
+     ],
+     "icon": "a grey shore curving away into mist forever"
+    },
+    {
+     "id": "zin_ach_the_last_stroke",
+     "name": "The Last Stroke",
+     "desc": "As the Hoolshiin, make the last stroke.",
+     "tier": "medium",
+     "realm": "any Hoolshiin realm",
+     "for": {
+      "people": [
+       "hoolshiin"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_hoolshiin_the_last_stroke"
+     ],
+     "icon": "a single oar stroke leaving a long wake"
+    },
+    {
+     "id": "zin_ach_the_quenching",
+     "name": "The Quenching",
+     "desc": "As the Zhavesh, choose the quenching over the long burning.",
+     "tier": "medium",
+     "realm": "any Zhavesh realm",
+     "for": {
+      "people": [
+       "zhavesh"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_zhavesh_the_quenching"
+     ],
+     "icon": "glowing glass hissing in a water trough"
+    },
+    {
+     "id": "zin_ach_the_last_binding",
+     "name": "The Last Binding",
+     "desc": "As the Ulazek of the bogs, close the ring and make the last binding.",
+     "tier": "hard",
+     "realm": "any Ulazek realm",
+     "for": {
+      "people": [
+       "ulazek"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_ulazek_the_last_binding"
+     ],
+     "icon": "a ring of reeds knotted shut over black water"
+    },
+    {
+     "id": "zin_ach_the_unbroken_belt",
+     "name": "The Unbroken Belt",
+     "desc": "As the Nurioth, keep the belt road unbroken.",
+     "tier": "medium",
+     "realm": "any Nurioth realm",
+     "for": {
+      "people": [
+       "nurioth"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_nurioth_the_unbroken_belt"
+     ],
+     "icon": "a belt of ember-coloured stones circling a mountain"
+    },
+    {
+     "id": "zin_ach_the_house_of_many_doors",
+     "name": "The House of Many Doors",
+     "desc": "As the Meqqar, build the house of many doors.",
+     "tier": "medium",
+     "realm": "any Meqqar realm",
+     "for": {
+      "people": [
+       "meqqar"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_meqqar_many_doors"
+     ],
+     "icon": "a shell house with dozens of round doors"
+    },
+    {
+     "id": "zin_ach_the_last_night_road",
+     "name": "The Last Night Road",
+     "desc": "As the Suunaq, walk the last night road.",
+     "tier": "medium",
+     "realm": "any Suunaq realm",
+     "for": {
+      "people": [
+       "suunaq"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_suunaq_the_last_night_road"
+     ],
+     "icon": "a road of moonlit sand with tail-marks along it"
+    },
+    {
+     "id": "zin_ach_the_hatching_halls",
+     "name": "The Hatching Halls",
+     "desc": "As the Venkir, build the hatching halls.",
+     "tier": "medium",
+     "realm": "any Venkir realm",
+     "for": {
+      "people": [
+       "venkir"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_venkir_the_hatching_halls"
+     ],
+     "icon": "a nest-hall carved in a cliff full of eggs"
+    },
+    {
+     "id": "zin_ach_the_undertow_charter",
+     "name": "The Undertow Charter",
+     "desc": "As the Streimai, write the undertow charter.",
+     "tier": "medium",
+     "realm": "any Streimai realm",
+     "for": {
+      "people": [
+       "streimai"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_streimai_undertow_charter"
+     ],
+     "icon": "a sealed charter drifting in a pull of water"
+    },
+    {
+     "id": "zin_ach_the_full_register",
+     "name": "The Full Register",
+     "desc": "As the Taxum, fill the register.",
+     "tier": "medium",
+     "realm": "any Taxum realm",
+     "for": {
+      "people": [
+       "taxum"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_taxum_the_full_register"
+     ],
+     "icon": "a heavy register book with every line filled"
+    },
+    {
+     "id": "zin_ach_the_year_book",
+     "name": "The Year Book",
+     "desc": "As the Iselwen readers, write the year book.",
+     "tier": "medium",
+     "realm": "any Iselwen realm",
+     "for": {
+      "people": [
+       "iselwen"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_iselwen_the_year_book"
+     ],
+     "icon": "an open book of years on a reading desk by night"
+    },
+    {
+     "id": "zin_ach_the_great_brood",
+     "name": "The Great Brood",
+     "desc": "As the Baazir, raise the great brood.",
+     "tier": "medium",
+     "realm": "any Baazir realm",
+     "for": {
+      "people": [
+       "baazir"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_baazir_the_great_brood"
+     ],
+     "icon": "a cliff eyrie full of hatchlings"
+    },
+    {
+     "id": "zin_ach_the_unbroken_roads",
+     "name": "The Unbroken Roads",
+     "desc": "As the Gwyrrith of the fens, keep the reed roads unbroken.",
+     "tier": "medium",
+     "realm": "any Gwyrrith realm",
+     "for": {
+      "people": [
+       "gwyrrith"
+      ]
+     },
+     "happened": [
+      "has_completed_focus = zin_shared_gwyrrith_reed_roads_unbroken"
+     ],
+     "icon": "a causeway of bound reeds across a fen"
+    },
+    {
+     "id": "zin_ach_the_power_stands",
+     "name": "The Power Stands",
+     "desc": "As one of the lone powers, stand alone and stand to the end.",
+     "tier": "hard",
+     "realm": "any lone power",
+     "for": [
+      "ABY",
+      "ERG",
+      "SHC",
+      "SMP"
+     ],
+     "happened": [
+      "has_completed_focus = zin_shared_lone_powers_the_power_stands"
+     ],
+     "icon": "a single dark tower on a wide plain"
+    }
+   ]
+  }
+ ]
+}

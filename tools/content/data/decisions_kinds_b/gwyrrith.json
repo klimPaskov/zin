@@ -1,0 +1,178 @@
+{
+  "tree": "shared_gwyrrith",
+  "category": {
+    "id": "zin_kind_gwyrrith_reed_count",
+    "icon": "GFX_idea_zin_lake_town",
+    "priority": 5,
+    "name": "The Reed Count",
+    "desc": "The fen belongs to those who know which reeds will bear a foot. The cord at the water gate shows [?zin_gwyrrith_reed_count|0] safe paths of a possible [?zin_gwyrrith_reed_cap|0]. Paths are walked, sold and burnt, and a count that sinks below the lowest mark lets the fen take the law with it.",
+    "visible": [
+      "has_country_flag = zin_gwyrrith_decisions_open"
+    ]
+  },
+  "loc": {
+    "zin_kind_gwyrrith_tip_reeds_walked": "The Reed Count stands above 30.",
+    "zin_kind_gwyrrith_tip_reeds_firm": "The Reed Count stands above 50.",
+    "zin_kind_gwyrrith_tip_reeds_wide": "The Reed Count stands above 70.",
+    "zin_kind_gwyrrith_tip_reeds_mended": "The Reed Count stands above 25.",
+    "zin_kind_gwyrrith_tip_ferry_chartered": "The Ferry-Charter has been sworn (Fen Ferries).",
+    "zin_kind_gwyrrith_tip_count_wide": "The Wide Count has been taken (Reed Paths).",
+    "zin_kind_gwyrrith_tip_heron_posts": "The Heron Posts have been raised (Reed Paths).",
+    "zin_kind_gwyrrith_tip_ferry_guild": "The Ferry-Guild has been sworn (Fen Ferries).",
+    "zin_kind_gwyrrith_tip_trade_chosen": "The fen has chosen the cure or the fang (Venom and Medicine).",
+    "zin_kind_gwyrrith_tip_war": "The fen is at war.",
+    "zin_kind_gwyrrith_walk_rested_tt": "The walkers have rested since the last walk.",
+    "zin_kind_gwyrrith_stake_rested_tt": "No path has been staked this season.",
+    "zin_kind_gwyrrith_passage_rested_tt": "No passage has been sold this season.",
+    "zin_kind_gwyrrith_burn_rested_tt": "The reeds have not been burnt in the last half year.",
+    "zin_kind_gwyrrith_cure_rested_tt": "No cure-house has been opened in the last season.",
+    "zin_kind_gwyrrith_fang_rested_tt": "The fangs have not been seasoned this season.",
+    "zin_kind_gwyrrith_walk_tt": "The Reed Count rises by 5, or by 10 once the Wide Count has been taken.",
+    "zin_kind_gwyrrith_stake_tt": "The Reed Count rises by 10 (15 once the Unbroken Roads are laid) and a road is built in a random state.",
+    "zin_kind_gwyrrith_sell_tt": "The Reed Count falls by 15 (10 under the Reeve's Toll-Law) and standing at court rises by 100 (125 once the Long Ferry runs).",
+    "zin_kind_gwyrrith_burn_tt": "The Reed Count falls by 15. The folk rally behind the burnt line: war spirit rises, 1000 more hands muster and the host gains experience.",
+    "zin_kind_gwyrrith_cure_tt": "The Reed Count rises by 5 and 1000 healed hands return to the muster. Calm rises by 5, and by 5 more once the fen has a name.",
+    "zin_kind_gwyrrith_fang_tt": "The Reed Count falls by 5, calm falls, war spirit rises and the host gains 20 experience (30 once the fen has a name)."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_gwyrrith_walk_the_reeds",
+      "icon": "GFX_idea_zin_scout_lantern",
+      "name": "Walk the Reeds",
+      "cost": 25,
+      "desc": "The walkers go out at first light with poles and a ball of twine and test every path that the cord names. What they find is written on the cord, and what they do not find is struck from it.",
+      "visible": [
+        "has_country_flag = zin_gwyrrith_decisions_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_walk_rested_tt\n\tNOT = { has_country_flag = zin_gwyrrith_walk_rested }\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_gwyrrith_walk_tt",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = 5 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_gwyrrith_count_wide }\n\t\tadd_to_temp_variable = { zin_arg_number = 5 }\n\t}\n\tzin_shared_gwyrrith_reeds_change = yes\n\tif = {\n\t\tlimit = { has_country_flag = zin_gwyrrith_count_wide }\n\t\tset_country_flag = { flag = zin_gwyrrith_walk_rested days = 70 }\n\t}\n\tif = {\n\t\tlimit = { NOT = { has_country_flag = zin_gwyrrith_count_wide } }\n\t\tset_country_flag = { flag = zin_gwyrrith_walk_rested days = 35 }\n\t}\n}"
+      ],
+      "ai_will_do": [
+        "base = 10",
+        "modifier = {\n\tadd = 40\n\tzin_shared_gwyrrith_reeds_thin = yes\n}",
+        "modifier = {\n\tadd = -10\n\tzin_shared_gwyrrith_reeds_wide = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_gwyrrith_stake_a_path",
+      "icon": "GFX_idea_zin_roads_paved",
+      "name": "Stake a New Path",
+      "cost": 50,
+      "desc": "A pair of stakers drives green poles into water that nobody has crossed, and the reed-cutters follow with their knives. A new path is a new road for trade and a new road for raiders.",
+      "visible": [
+        "has_country_flag = zin_gwyrrith_stake_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_stake_rested_tt\n\tNOT = { has_country_flag = zin_gwyrrith_stake_rested }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_tip_reeds_mended\n\tzin_shared_gwyrrith_reeds_mended = yes\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_gwyrrith_stake_tt",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = 10 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_gwyrrith_roads_unbroken }\n\t\tadd_to_temp_variable = { zin_arg_number = 5 }\n\t}\n\tzin_shared_gwyrrith_reeds_change = yes\n\trandom_owned_state = {\n\t\tadd_building_construction = {\n\t\t\ttype = infrastructure\n\t\t\tlevel = 1\n\t\t\tinstant_build = yes\n\t\t}\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_gwyrrith_coil_settled }\n\t\tset_country_flag = { flag = zin_gwyrrith_stake_rested days = 70 }\n\t}\n\tif = {\n\t\tlimit = { NOT = { has_country_flag = zin_gwyrrith_coil_settled } }\n\t\tset_country_flag = { flag = zin_gwyrrith_stake_rested days = 105 }\n\t}\n}"
+      ],
+      "ai_will_do": [
+        "base = 10",
+        "modifier = {\n\tadd = 15\n\tNOT = { zin_shared_gwyrrith_reeds_firm = yes }\n}",
+        "modifier = {\n\tadd = -10\n\tzin_shared_gwyrrith_reeds_wide = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_gwyrrith_sell_passage",
+      "icon": "GFX_idea_zin_toll_house",
+      "name": "Sell Passage",
+      "cost": 25,
+      "desc": "A ferry-master sells a great house the right to cross the fen on the fen's best paths for a season. The paths are marked for the buyer, and the fen walks them less carefully afterwards.",
+      "visible": [
+        "has_country_flag = zin_gwyrrith_passage_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_passage_rested_tt\n\tNOT = { has_country_flag = zin_gwyrrith_passage_rested }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_tip_reeds_walked\n\tzin_shared_gwyrrith_reeds_walked = yes\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_gwyrrith_sell_tt",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = -15 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_gwyrrith_toll_law }\n\t\tadd_to_temp_variable = { zin_arg_number = 5 }\n\t}\n\tzin_shared_gwyrrith_reeds_change = yes\n\tadd_political_power = 100\n\tif = {\n\t\tlimit = { has_country_flag = zin_gwyrrith_long_ferry }\n\t\tadd_political_power = 25\n\t}\n\tset_country_flag = { flag = zin_gwyrrith_passage_rested days = 105 }\n}"
+      ],
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tzin_shared_gwyrrith_reeds_firm = yes\n}",
+        "modifier = {\n\tadd = 15\n\tOR = {\n\t\toriginal_tag = SEU\n\t\toriginal_tag = NUW\n\t}\n}",
+        "modifier = {\n\tadd = -30\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_gwyrrith_burn_the_reeds",
+      "icon": "GFX_idea_zin_foundry_fire",
+      "name": "Burn the Reeds",
+      "cost": 25,
+      "desc": "The old women light the torches themselves. Behind the fire the folk are safe and in front of it nothing is, which is exactly what the fire is for.",
+      "visible": [
+        "has_country_flag = zin_gwyrrith_burn_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_burn_rested_tt\n\tNOT = { has_country_flag = zin_gwyrrith_burn_rested }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_tip_war\n\thas_war = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_tip_reeds_walked\n\tzin_shared_gwyrrith_reeds_walked = yes\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_gwyrrith_burn_tt",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = -15 }\n\tzin_shared_gwyrrith_reeds_change = yes\n\tadd_war_support = 0.1\n\tarmy_experience = 10\n\tadd_manpower = 1000\n\tset_country_flag = { flag = zin_gwyrrith_burn_rested days = 180 }\n}"
+      ],
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\thas_war = yes\n}",
+        "modifier = {\n\tadd = -30\n\tzin_shared_gwyrrith_reeds_thin = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_gwyrrith_open_a_cure_house",
+      "icon": "GFX_idea_zin_alms_bread",
+      "name": "Open a Cure-House",
+      "cost": 50,
+      "desc": "A new hall goes up on flat boats at the next landing, and the white reed flag is run up the pole. The sick come first and the grateful come after, and both are written in the ledger.",
+      "visible": [
+        "has_country_flag = zin_gwyrrith_cure_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_cure_rested_tt\n\tNOT = { has_country_flag = zin_gwyrrith_cure_rested }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_tip_reeds_mended\n\tzin_shared_gwyrrith_reeds_mended = yes\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_gwyrrith_cure_tt",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = 5 }\n\tzin_shared_gwyrrith_reeds_change = yes\n\tadd_stability = 0.05\n\tif = {\n\t\tlimit = { has_country_flag = zin_gwyrrith_name_known }\n\t\tadd_stability = 0.05\n\t}\n\tadd_manpower = 1000\n\tset_country_flag = { flag = zin_gwyrrith_cure_rested days = 70 }\n}"
+      ],
+      "ai_will_do": [
+        "base = 5",
+        "modifier = {\n\tadd = 20\n\tOR = {\n\t\toriginal_tag = MOH\n\t\toriginal_tag = ZIL\n\t}\n}",
+        "modifier = {\n\tadd = 15\n\thas_stability < 0.55\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_gwyrrith_season_the_fangs",
+      "icon": "GFX_idea_zin_potent_blade",
+      "name": "Season the Fangs",
+      "cost": 50,
+      "desc": "The hunters dip their points in the aged venom and go down to the brown reeds for a season. They come back thinner and quieter, and the reed beds they crossed are never quite the same.",
+      "visible": [
+        "has_country_flag = zin_gwyrrith_fang_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_fang_rested_tt\n\tNOT = { has_country_flag = zin_gwyrrith_fang_rested }\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_gwyrrith_fang_tt",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = -5 }\n\tzin_shared_gwyrrith_reeds_change = yes\n\tarmy_experience = 20\n\tif = {\n\t\tlimit = { has_country_flag = zin_gwyrrith_name_known }\n\t\tarmy_experience = 10\n\t}\n\tadd_war_support = 0.05\n\tadd_stability = -0.05\n\tset_country_flag = { flag = zin_gwyrrith_fang_rested days = 105 }\n}"
+      ],
+      "ai_will_do": [
+        "base = 5",
+        "modifier = {\n\tadd = 25\n\toriginal_tag = PEK\n}",
+        "modifier = {\n\tadd = 20\n\thas_war = yes\n}",
+        "modifier = {\n\tadd = -20\n\tzin_shared_gwyrrith_reeds_thin = yes\n}"
+      ]
+    }
+  ]
+}

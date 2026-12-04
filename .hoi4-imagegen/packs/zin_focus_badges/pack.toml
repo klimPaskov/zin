@@ -1,0 +1,51 @@
+schema = 1
+name = "zin_focus_badges"
+description = "ZIN focus badges (K159): sheets of twelve framed focus badges on a flat magenta key, cut along their own outline by tools/content/lib/badge_cut.mjs. Written by tools/content/modules/focus_art.mjs badge-pack from tools/content/data/focus_badges.json; do not edit."
+
+[families.gui_texture]
+look = "painted dark-fantasy grand-strategy national focus badges, hand-painted in oils and a little worn: deep bevelled frames of aged metal, stone, wood or horn with real depth and shadow, matte rather than polished, rich but not glossy colour, warm light from the upper left"
+form = [
+    "An asset sheet of national focus badges seen straight on, in the exact grid of 4 columns that the sheet's list gives, row by row, on a perfectly flat, uniform pure magenta (#FF00FF) background that fills the whole {w}x{h} canvas, with wide magenta gutters and a magenta margin at every edge.",
+    "Every badge is clearly wider than tall (about 9 wide to 8 tall), fills most of its own grid cell, and stands alone with its own irregular outline; nothing touches another badge or the edge of the canvas.",
+    "Each badge has a deep, many-layered frame of real depth and a strongly coloured core field; its subject is ONE big simple object with a bold silhouette that reads at 64 pixels, and breaks out of the frame at the top or the sides.",
+    "Badges of the same frame family share their family's materials but never the same outline: within a family every frame differs, like the base game's focus badges, never one plaque repeated.",
+    "The magenta is a flat key colour only: no shadow, glow, gradient, texture or reflection on it, and no magenta, pink, violet or purple anywhere inside a badge, not even in small berries, flowers, gems, cloth or shadows.",
+]
+negative = [
+    "a harp on any field",
+    "bunches of grapes or purple berries (purple cannot be cut from the magenta key)",
+    "a triskelion or triple spiral",
+    "a fleur-de-lis, even as a finial or crest on a frame",
+    "a scallop or fan shell, even as a crest or ornament on a frame (b050, b062 and b045: the sea and court frames grew scallop crests)",
+    "a ring of small stars or tokens on a blue field (a real flag)",
+    "a raised fist",
+    "a red disc on a white flag or pennant (a real flag)",
+    "a ship's spoked steering wheel (ships steer by tiller or steering-oar)",
+    "a Greek temple front of columns and a pediment",
+    "a hotel desk bell",
+    "a fisherman's yellow oilskin or sou'wester",
+    "a cross of any form",
+    "a crescent with a star",
+    "an eagle displayed or a double-headed eagle",
+    "a lion rampant on a shield",
+    "a shamrock",
+    "a thistle",
+    "a maple leaf",
+    "a hexagram",
+    "a pentagram",
+    "a hammer and sickle",
+    "a rising sun with rays as a flag",
+    "any real flag",
+    "a church gable or spire",
+    "a skull emblem",
+    "text, letters, numbers, runes or writing of any kind, even on ribbons, pages or banners",
+    "watermark or signature",
+    "a plain thin border or a plain rectangular plate",
+    "the same frame repeated",
+    "a polished, glossy, game-store sheen",
+    "magenta, pink or purple inside a badge",
+    "a drawn checkerboard pattern",
+]
+
+[families.gui_texture.processing]
+fill_canvas = true

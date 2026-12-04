@@ -1,0 +1,4424 @@
+{
+ "id": "regional_drak",
+ "tier": "regional",
+ "countries": [
+  "Drak"
+ ],
+ "pending": "tier_b_east_places.json",
+ "summary": "The forge-houses of Castronuro: Stabilo's client and the league's smiths, who owe forty years of ore and bread and swore never to wear a master's iron.",
+ "spirits": {
+  "never_a_masters_iron": {
+   "name": "Never a Master's Iron",
+   "desc": "No house of Castronuro wears another's iron, and the whole realm will fight to keep it so.",
+   "modifier": {
+    "army_core_defence_factor": 0.1,
+    "war_support_factor": 0.05
+   }
+  },
+  "sold_at_cost": {
+   "name": "Arms Sold at Cost",
+   "desc": "The league takes its arms at the price of the iron, and guards the forges that make them.",
+   "modifier": {
+    "political_power_gain": 0.1,
+    "consumer_goods_factor": 0.02
+   }
+  },
+  "hired_spears": {
+   "name": "Hired Spears",
+   "desc": "The forge-companies serve the league's wars for a price paid before they march.",
+   "modifier": {
+    "army_org_factor": 0.05,
+    "experience_gain_army_factor": 0.1
+   }
+  },
+  "drak_free": {
+   "name": "Drak Free",
+   "desc": "The book of arrears is ash, and the open collar flies on its own.",
+   "modifier": {
+    "stability_factor": 0.05,
+    "political_power_gain": 0.1
+   }
+  },
+  "hammer_war": {
+   "name": "The Hammer War",
+   "desc": "The forges roar through the night while the rising lasts.",
+   "modifier": {
+    "industrial_capacity_factory": 0.2,
+    "army_core_defence_factor": 0.1
+   }
+  },
+  "collar_cast_off": {
+   "name": "The Collar Cast Off",
+   "desc": "The debt is void and the league's claim on Drak is ended.",
+   "modifier": {
+    "stability_factor": 0.05,
+    "war_support_factor": 0.05
+   }
+  },
+  "kings_orders": {
+   "name": "The King's Orders",
+   "desc": "The King in the East pays for helms by the thousand.",
+   "modifier": {
+    "industrial_capacity_factory": 0.05,
+    "consumer_goods_factor": -0.02
+   }
+  },
+  "freed_tin": {
+   "name": "Tin of the Freed",
+   "desc": "The freed mines' tin goes into Castronuro's bronze.",
+   "modifier": {
+    "production_factory_max_efficiency_factor": 0.05
+   }
+  },
+  "no_masters": {
+   "name": "The No-Masters' Oath",
+   "desc": "No member of the league will be made a subject while the others live.",
+   "modifier": {
+    "army_core_defence_factor": 0.05,
+    "war_support_factor": 0.05
+   }
+  },
+  "shallow_furnace": {
+   "name": "The Shallow Furnace",
+   "desc": "The lowest shaft is filled with stone, and the lake realms sleep easier.",
+   "modifier": {
+    "stability_factor": 0.03,
+    "industrial_capacity_factory": -0.03
+   }
+  },
+  "lake_road_free": {
+   "name": "The Lake Road Free",
+   "desc": "Castronuro's arms pass the Lake Road without paying a toll.",
+   "modifier": {
+    "trade_opinion_factor": 0.1,
+    "political_power_gain": 0.05
+   }
+  },
+  "charcoal_bound": {
+   "name": "Charcoal from the Hills",
+   "desc": "The burners share in the forge's earnings, and the furnaces never cool.",
+   "modifier": {
+    "industrial_capacity_factory": 0.05
+   }
+  },
+  "grain_for_iron": {
+   "name": "Grain for Iron",
+   "desc": "Plutondo's grain comes down for Castronuro's iron, pound for pound.",
+   "modifier": {
+    "stability_factor": 0.03,
+    "consumer_goods_factor": -0.02
+   }
+  },
+  "moot_of_iron": {
+   "name": "The Moot of Iron",
+   "desc": "The buyers of the East have agreed the price for ten years.",
+   "modifier": {
+    "political_power_gain": 0.15
+   }
+  },
+  "smiths_law": {
+   "name": "The Smiths' Law",
+   "desc": "No man of Drak may be sold for a debt.",
+   "modifier": {
+    "stability_factor": 0.03,
+    "political_power_factor": 0.05
+   }
+  },
+  "sealed_blades": {
+   "name": "The Houses' Seal",
+   "desc": "Every blade bears its house, and buyers pay more for the mark.",
+   "modifier": {
+    "industrial_capacity_factory": 0.03,
+    "political_power_gain": 0.05
+   }
+  },
+  "siege_smiths": {
+   "name": "The Siege-Smiths",
+   "desc": "Engines of iron and oak from the smiths of Castronuro.",
+   "modifier": {
+    "planning_speed": 0.1,
+    "army_attack_factor": 0.03
+   }
+  },
+  "castronuro_walls": {
+   "name": "Castronuro Held",
+   "desc": "The walls of the forge-city are thick with slag and iron.",
+   "modifier": {
+    "army_core_defence_factor": 0.1
+   }
+  },
+  "wagons_of_arms": {
+   "name": "Arms on the Road",
+   "desc": "New arms go up the road each week and the broken ones come back.",
+   "modifier": {
+    "supply_consumption_factor": -0.05,
+    "equipment_capture_factor": 0.1
+   }
+  },
+  "forge_levy": {
+   "name": "The Forge Levy",
+   "desc": "The apprentices are under arms and the forges are quiet.",
+   "modifier": {
+    "conscription_factor": 0.1,
+    "industrial_capacity_factory": -0.1
+   },
+   "icon": "spear_levy"
+  },
+  "bronze_ox_command": {
+   "name": "The Bronze Ox's Command",
+   "desc": "One horn for the march and one for the stand.",
+   "modifier": {
+    "army_attack_factor": 0.05,
+    "army_defence_factor": 0.05
+   }
+  },
+  "free_forges": {
+   "name": "The Free Forges",
+   "desc": "Drak stands outside every crown of cities.",
+   "modifier": {
+    "stability_factor": 0.05,
+    "industrial_capacity_factory": 0.05
+   }
+  },
+  "gunsmiths_guild": {
+   "name": "The Gunsmiths' Guild",
+   "desc": "Masters of Castronuro teach abroad and send half their fee home.",
+   "modifier": {
+    "political_power_gain": 0.1
+   },
+   "needs": [
+    "hook:thunder_salt"
+   ]
+  },
+  "embargoed": {
+   "name": "Shut Out of the Iron Market",
+   "desc": "No forge of Castronuro will take our order this year.",
+   "modifier": {
+    "land_reinforce_rate": -0.2,
+    "industrial_capacity_factory": -0.03
+   },
+   "icon": "chain_broken"
+  },
+  "furnace_ore": {
+   "name": "The Furnace Fed",
+   "desc": "The lowest shafts give ore and sulphur this year.",
+   "modifier": {
+    "industrial_capacity_factory": 0.08,
+    "production_factory_efficiency_gain_factor": 0.05
+   },
+   "icon": "foundry_fire"
+  },
+  "high_iron": {
+   "name": "Iron Dear",
+   "desc": "The houses set a high price, and the East pays it, grumbling.",
+   "modifier": {
+    "political_power_gain": 0.2
+   },
+   "icon": "coin_chest"
+  },
+  "low_iron": {
+   "name": "Iron Cheap",
+   "desc": "The houses set a low price and the courts speak well of Castronuro.",
+   "modifier": {
+    "consumer_goods_factor": 0.03
+   },
+   "icon": "market_stalls"
+  }
+ },
+ "events": {
+  "the_oath_renewed": {
+   "n": 1,
+   "title": "The Open Collar at Castronuro",
+   "desc": "The house-masters stand bare-throated in the forge-yard while the Forge-Master reads the oath of the slave-smiths. At the last word the crowd breaks a collar of new iron at its hinge, and every smith strikes his anvil once.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "No master's iron.",
+     "ai_chance": {
+      "base": 100
+     },
+     "effects": [
+      {
+       "stability": 0.02
+      },
+      {
+       "political_power": 25
+      }
+     ]
+    }
+   ]
+  },
+  "houses_vote_orders": {
+   "n": 2,
+   "title": "The Houses Vote: The League's Orders",
+   "desc": "The league asks for a double order of mail before the winter. The house-masters say that their men cannot make it and eat, and that they will not make it and starve. The Forge-Master must say which order stands.",
+   "picture": "concord_council",
+   "options": [
+    {
+     "name": "Fill the league's order.",
+     "ai_chance": {
+      "base": 60
+     },
+     "effects": [
+      {
+       "call": "zin_stabilo_add_debt",
+       "args": {
+        "value": -5
+       }
+      },
+      {
+       "call": "zin_regional_drak_add_will",
+       "args": {
+        "value": 10
+       }
+      },
+      {
+       "political_power": 25
+      }
+     ]
+    },
+    {
+     "name": "Keep our own hours.",
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "rule": {
+           "name": "zin_rule_historical_path",
+           "option": "HISTORICAL"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     "effects": [
+      {
+       "call": "zin_stabilo_add_debt",
+       "args": {
+        "value": 3
+       }
+      },
+      {
+       "call": "zin_regional_drak_add_will",
+       "args": {
+        "value": -10
+       }
+      },
+      {
+       "stability": 0.02
+      }
+     ]
+    }
+   ]
+  },
+  "houses_vote_runaways": {
+   "n": 3,
+   "title": "The Houses Vote: The Runaways",
+   "desc": "Another band of runaways stands at the gate, and their former masters' men stand behind them. The houses are split over whether to bar the door.",
+   "picture": "concord_council",
+   "options": [
+    {
+     "name": "Take them in.",
+     "ai_chance": {
+      "base": 50
+     },
+     "effects": [
+      {
+       "manpower": 1500
+      },
+      {
+       "call": "zin_regional_drak_add_will",
+       "args": {
+        "value": 10
+       }
+      },
+      {
+       "opinion": {
+        "target": "Stabilo",
+        "modifier": "harbours_runaways"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Turn them away.",
+     "ai_chance": {
+      "base": 50,
+      "modifiers": [
+       {
+        "factor": 0.3,
+        "if": [
+         {
+          "rule": {
+           "name": "zin_rule_historical_path",
+           "option": "HISTORICAL"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     "effects": [
+      {
+       "call": "zin_regional_drak_add_will",
+       "args": {
+        "value": -5
+       }
+      },
+      {
+       "stability": -0.02
+      }
+     ]
+    }
+   ]
+  },
+  "houses_vote_prices": {
+   "n": 4,
+   "title": "The Houses Vote: The Price of Bread",
+   "desc": "Bread is dear in the forge-streets and the league's grain arrives late. The house-masters ask the Forge-Master to draw on the stores or to press the league for more.",
+   "picture": "court_feast",
+   "options": [
+    {
+     "name": "Open the stores.",
+     "ai_chance": {
+      "base": 50
+     },
+     "effects": [
+      {
+       "stability": 0.03
+      },
+      {
+       "political_power": -50
+      }
+     ]
+    },
+    {
+     "name": "Press the league.",
+     "ai_chance": {
+      "base": 50
+     },
+     "effects": [
+      {
+       "call": "zin_regional_drak_add_will",
+       "args": {
+        "value": 5
+       }
+      },
+      {
+       "call": "zin_stabilo_add_debt",
+       "args": {
+        "value": 2
+       }
+      },
+      {
+       "political_power": 25
+      }
+     ]
+    }
+   ]
+  },
+  "forge_rising_begins": {
+   "n": 5,
+   "title": "The Houses Are Not Quiet",
+   "desc": "At the evening meal the old smiths sit with their hands on the table and say nothing at all, which in Castronuro is the loudest thing a man can do. The talk in the streets is of caves in the hills and a day that will be named.",
+   "picture": "generic_wilds",
+   "options": [
+    {
+     "name": "Hear them.",
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 0.2,
+        "if": [
+         {
+          "rule": {
+           "name": "zin_rule_historical_path",
+           "option": "HISTORICAL"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     "effects": [
+      {
+       "call": "zin_regional_drak_add_will",
+       "args": {
+        "value": 10
+       }
+      },
+      {
+       "flag": "zin_regional_drak_rising_talk"
+      }
+     ]
+    },
+    {
+     "name": "Pay them for their patience.",
+     "ai_chance": {
+      "base": 60
+     },
+     "effects": [
+      {
+       "political_power": -50
+      },
+      {
+       "call": "zin_regional_drak_add_will",
+       "args": {
+        "value": -20
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "dunorum_asked": {
+   "n": 6,
+   "title": "Iron Tokens in the Hills",
+   "desc": "Envoys from Castronuro lay a broken hinge on the table and ask whether our miners will stand with theirs when the day comes. The league's silver sits in our coffers too.",
+   "picture": "generic_wilds",
+   "options": [
+    {
+     "name": "When the day comes, we stand with you.",
+     "ai_chance": {
+      "base": 55
+     },
+     "effects": [
+      {
+       "for_country": {
+        "country": "Drak",
+        "effects": [
+         {
+          "flag": "zin_regional_drak_dunorum_sworn"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "name": "We have mined for the league too long to quarrel with it.",
+     "ai_chance": {
+      "base": 45
+     }
+    }
+   ]
+  },
+  "noris_offer": {
+   "n": 7,
+   "title": "A Rider from Furvior",
+   "desc": "The camel-rider unrolls a letter under Noris's seal: no spear of Noris will touch Drak, if Drak lays down its spear first. The forge-houses must say whose war this is.",
+   "picture": "generic_peace",
+   "options": [
+    {
+     "name": "Refuse. We fight beside the league.",
+     "ai_chance": {
+      "base": 90
+     },
+     "effects": [
+      {
+       "stability": 0.02
+      }
+     ]
+    },
+    {
+     "name": "Accept the peace.",
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "rule": {
+           "name": "zin_rule_historical_path",
+           "option": "HISTORICAL"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     "effects": [
+      {
+       "call": "zin_regional_drak_separate_peace"
+      },
+      {
+       "call": "zin_stabilo_add_debt",
+       "args": {
+        "value": 15
+       }
+      },
+      {
+       "call": "zin_regional_drak_add_will",
+       "args": {
+        "value": 20
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "price_of_iron": {
+   "n": 8,
+   "title": "The Horn Calls the Price",
+   "desc": "The East's buyers wait in the market while the house-masters stand at the anvil. One stroke means iron dear; two strokes mean iron cheap.",
+   "picture": "strait_toll",
+   "options": [
+    {
+     "name": "One stroke: dear.",
+     "ai_chance": {
+      "base": 55
+     },
+     "effects": [
+      {
+       "call": "zin_regional_drak_price_dear"
+      }
+     ]
+    },
+    {
+     "name": "Two strokes: cheap.",
+     "ai_chance": {
+      "base": 35
+     },
+     "effects": [
+      {
+       "call": "zin_regional_drak_price_cheap"
+      }
+     ]
+    },
+    {
+     "name": "Let the horn rest.",
+     "ai_chance": {
+      "base": 10
+     }
+    }
+   ]
+  },
+  "arms_hidden_watch": {
+   "n": 9,
+   "title": "A Cart on the Hill Road",
+   "desc": "A league tally-man has stopped a charcoal cart on the hill road and pulled back the sacks. He says nothing at all, only writes, and rides back down toward Plaventa.",
+   "picture": "generic_wilds",
+   "options": [
+    {
+     "name": "Pay him to forget.",
+     "ai_chance": {
+      "base": 60
+     },
+     "effects": [
+      {
+       "political_power": -75
+      }
+     ]
+    },
+    {
+     "name": "Let him write.",
+     "ai_chance": {
+      "base": 40
+     },
+     "effects": [
+      {
+       "call": "zin_stabilo_add_debt",
+       "args": {
+        "value": 10
+       }
+      },
+      {
+       "call": "zin_regional_drak_add_will",
+       "args": {
+        "value": 5
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "furnace_waking": {
+   "n": 10,
+   "title": "The Furnace Wakes",
+   "desc": "In the night the springs boil and the mountain coughs ash into the forge-streets. The old smiths say they warned us, and the young ones say nothing.",
+   "picture": "ember_lands_storm",
+   "options": [
+    {
+     "name": "Walls up, stores sealed.",
+     "ai_chance": {
+      "base": 100
+     },
+     "effects": [
+      {
+       "call": "zin_regional_drak_waking"
+      }
+     ]
+    }
+   ]
+  },
+  "ore_contract_offer": {
+   "n": 11,
+   "title": "The Ore Contract",
+   "desc": "Castronuro asks us to sell our ore to its houses and to no other buyer for ten years, in return for fair weight and fixed prices.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Sign it.",
+     "ai_chance": {
+      "base": 70
+     },
+     "effects": [
+      {
+       "flag": "zin_regional_drak_contract_signed"
+      },
+      {
+       "opinion": {
+        "target": "Drak",
+        "modifier": "ore_contract_signed",
+        "both_ways": true
+       }
+      },
+      {
+       "political_power": 50
+      }
+     ]
+    },
+    {
+     "name": "We will sell where we please.",
+     "ai_chance": {
+      "base": 30
+     }
+    }
+   ]
+  },
+  "one_people_asked": {
+   "n": 12,
+   "title": "One People of the Furnace",
+   "desc": "Castronuro's house-masters come with a table, a bolt of cloth and a question: will the hill miners sit as kin among the forge-houses and share their law?",
+   "picture": "generic_peace",
+   "options": [
+    {
+     "name": "We have been kin for a hundred years.",
+     "ai_chance": {
+      "base": 60
+     },
+     "effects": [
+      {
+       "call": "zin_regional_drak_accept_union"
+      }
+     ]
+    },
+    {
+     "name": "Kin, but not one house.",
+     "ai_chance": {
+      "base": 40
+     }
+    }
+   ]
+  },
+  "sorkethia_asked": {
+   "n": 13,
+   "title": "A Broken Hinge from Castronuro",
+   "desc": "The smiths of Drak have risen and send a broken hinge to our hall: will the freed of the old mines march with them?",
+   "picture": "generic_war",
+   "options": [
+    {
+     "name": "Stand with them.",
+     "ai_chance": {
+      "base": 70
+     },
+     "effects": [
+      {
+       "call": "zin_regional_drak_join_rising"
+      }
+     ]
+    },
+    {
+     "name": "We cannot.",
+     "ai_chance": {
+      "base": 30
+     }
+    }
+   ]
+  },
+  "masterwork_trial": {
+   "n": 14,
+   "title": "The Masterwork Trial",
+   "desc": "Three house-masters lay their blades on the anvil. One is plain and unbreakable, one is bright and dear, and one has a hinge in it that no one has seen before.",
+   "picture": "court_feast",
+   "options": [
+    {
+     "name": "The plain blade.",
+     "ai_chance": {
+      "base": 50
+     },
+     "effects": [
+      {
+       "stability": 0.05
+      },
+      {
+       "call": "zin_regional_drak_add_will",
+       "args": {
+        "value": -10
+       }
+      }
+     ]
+    },
+    {
+     "name": "The bright blade.",
+     "ai_chance": {
+      "base": 30
+     },
+     "effects": [
+      {
+       "political_power": 100
+      },
+      {
+       "call": "zin_regional_drak_add_will",
+       "args": {
+        "value": 5
+       }
+      }
+     ]
+    },
+    {
+     "name": "The blade with the hinge.",
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 0.3,
+        "if": [
+         {
+          "rule": {
+           "name": "zin_rule_historical_path",
+           "option": "HISTORICAL"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     "effects": [
+      {
+       "call": "zin_regional_drak_add_will",
+       "args": {
+        "value": 15
+       }
+      },
+      {
+       "research": {
+        "categories": [
+         "zin_cat_arms"
+        ],
+        "bonus": 0.5,
+        "uses": 1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "kalioths_heir": {
+   "n": 15,
+   "title": "The Heir of the Kalioth",
+   "desc": "A man calling himself the heir of the Kalioth rides down the old mine road with a gilded collar in his hand. Castronuro and Erco agree to meet him there together.",
+   "picture": "generic_war",
+   "options": [
+    {
+     "name": "Break his collar.",
+     "ai_chance": {
+      "base": 100
+     },
+     "effects": [
+      {
+       "stability": 0.03
+      },
+      {
+       "war_support": 0.05
+      },
+      {
+       "opinion": {
+        "target": "Erco",
+        "modifier": "wardens_of_the_diadem",
+        "both_ways": true
+       }
+      },
+      {
+       "opinion": {
+        "target": "realm:sorkethia",
+        "modifier": "kin_of_the_freed",
+        "both_ways": true
+       },
+       "needs": [
+        "realm:sorkethia"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "the_bell": {
+   "n": 16,
+   "title": "The Bell of the Last Collar",
+   "desc": "The bell is cast in one pour and hung over the forge-yard. When it rings the first time, the old men take off their caps and the young ones do not know why.",
+   "picture": "generic_peace",
+   "options": [
+    {
+     "name": "Let it ring.",
+     "ai_chance": {
+      "base": 100
+     },
+     "effects": [
+      {
+       "political_power": 50
+      },
+      {
+       "stability": 0.02
+      }
+     ]
+    }
+   ]
+  },
+  "peace_made": {
+   "n": 17,
+   "title": "The Houses Come Home",
+   "desc": "The forge-companies file back through the east gate. The league's captains do not look at them as they pass.",
+   "picture": "generic_peace",
+   "options": [
+    {
+     "name": "Home to the anvils.",
+     "ai_chance": {
+      "base": 100
+     },
+     "effects": [
+      {
+       "stability": 0.03
+      }
+     ]
+    }
+   ]
+  },
+  "the_ledger_burned": {
+   "n": 18,
+   "title": "The Book of Arrears",
+   "desc": "The Forge-Master lays the ledger of forty years on the coals before the whole city. The league's overseer watches it curl, bows once, and asks for his horse.",
+   "picture": "generic_peace",
+   "options": [
+    {
+     "name": "Burn it to the last page.",
+     "ai_chance": {
+      "base": 100
+     },
+     "effects": [
+      {
+       "stability": 0.05
+      },
+      {
+       "war_support": 0.03
+      }
+     ]
+    }
+   ]
+  },
+  "erco_remembers": {
+   "n": 19,
+   "title": "A Chronicle from Castronuro",
+   "desc": "The smiths send a copy of the old slave chronicle, with the names of the houses that broke their collars. Our own forefathers are among them, and one of them is not praised.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Read it aloud in the hall.",
+     "ai_chance": {
+      "base": 70
+     },
+     "effects": [
+      {
+       "opinion": {
+        "target": "Drak",
+        "modifier": "kin_of_the_freed",
+        "both_ways": true
+       }
+      },
+      {
+       "stability": 0.02
+      }
+     ]
+    },
+    {
+     "name": "Lay it in the vault, unread.",
+     "ai_chance": {
+      "base": 30
+     },
+     "effects": [
+      {
+       "political_power": 25
+      }
+     ]
+    }
+   ]
+  },
+  "burners_share": {
+   "n": 20,
+   "title": "The Burners at the House Tables",
+   "desc": "The charcoal burners will sell us all they burn if they are seated at the house tables. The old masters do not care for their smell, and say so.",
+   "picture": "court_feast",
+   "options": [
+    {
+     "name": "Seat them.",
+     "ai_chance": {
+      "base": 60
+     },
+     "effects": [
+      {
+       "stability": 0.03
+      },
+      {
+       "building": {
+        "type": "industrial_complex",
+        "level": 1,
+        "where": "capital"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Pay them by weight instead.",
+     "ai_chance": {
+      "base": 40
+     },
+     "effects": [
+      {
+       "political_power": -25
+      },
+      {
+       "call": "zin_regional_drak_add_will",
+       "args": {
+        "value": -5
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "apprentices_arrive": {
+   "n": 21,
+   "title": "Apprentices for Castronuro",
+   "desc": "A letter from the forge-houses offers to take our sons as apprentices for three winters. They will come home knowing how our rivals make their mail.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Send them.",
+     "ai_chance": {
+      "base": 70
+     },
+     "effects": [
+      {
+       "opinion": {
+        "target": "Drak",
+        "modifier": "apprentice_house",
+        "both_ways": true
+       }
+      },
+      {
+       "research": {
+        "categories": [
+         "zin_cat_arms"
+        ],
+        "bonus": 0.5,
+        "uses": 1
+       }
+      }
+     ]
+    },
+    {
+     "name": "Keep our sons at home.",
+     "ai_chance": {
+      "base": 30
+     }
+    }
+   ]
+  },
+  "forge_levy_call": {
+   "n": 22,
+   "title": "The Spears of the Apprentices",
+   "desc": "The war captains ask for every apprentice who can lift a hammer. The house-masters answer that a forge with no apprentices makes no arms at all.",
+   "picture": "generic_war",
+   "options": [
+    {
+     "name": "Take them all.",
+     "ai_chance": {
+      "base": 40
+     },
+     "effects": [
+      {
+       "manpower": 8000
+      },
+      {
+       "timed_spirit": {
+        "key": "forge_levy",
+        "days": 730
+       }
+      }
+     ]
+    },
+    {
+     "name": "Take the unmarried only.",
+     "ai_chance": {
+      "base": 60
+     },
+     "effects": [
+      {
+       "manpower": 4000
+      },
+      {
+       "call": "zin_regional_drak_add_will",
+       "args": {
+        "value": -5
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "ox_command_offered": {
+   "n": 23,
+   "title": "One Horn for the March",
+   "desc": "Castronuro offers a joint command: one horn for the march and one for the stand, with its Forge-Master beside our captain. Its smiths will mend our arms as we go.",
+   "picture": "generic_war",
+   "options": [
+    {
+     "name": "Sound the horn together.",
+     "ai_chance": {
+      "base": 80
+     },
+     "effects": [
+      {
+       "timed_spirit": {
+        "key": "bronze_ox_command",
+        "days": 365
+       }
+      },
+      {
+       "opinion": {
+        "target": "Drak",
+        "modifier": "beside_the_ox",
+        "both_ways": true
+       }
+      }
+     ]
+    },
+    {
+     "name": "The league's captain commands alone.",
+     "ai_chance": {
+      "base": 20
+     },
+     "effects": [
+      {
+       "opinion": {
+        "target": "Drak",
+        "modifier": "sold_to_both_sides"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "collar_debate": {
+   "n": 24,
+   "title": "The Houses Debate the Crown",
+   "desc": "The house-masters sit late into the night on iron stools. One side speaks of bread and walls, the other of the open collar and the oath, and no one is willing to rise first.",
+   "picture": "concord_council",
+   "options": [
+    {
+     "name": "Hear the side of bread.",
+     "ai_chance": {
+      "base": 40
+     },
+     "effects": [
+      {
+       "call": "zin_stabilo_add_debt",
+       "args": {
+        "value": -5
+       }
+      },
+      {
+       "call": "zin_regional_drak_add_will",
+       "args": {
+        "value": 5
+       }
+      }
+     ]
+    },
+    {
+     "name": "Hear the side of the oath.",
+     "ai_chance": {
+      "base": 60,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "rule": {
+           "name": "zin_rule_historical_path",
+           "option": "HISTORICAL"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     "effects": [
+      {
+       "call": "zin_regional_drak_add_will",
+       "args": {
+        "value": -10
+       }
+      },
+      {
+       "war_support": 0.03
+      }
+     ]
+    }
+   ]
+  },
+  "free_forges_declared": {
+   "n": 25,
+   "title": "Drak Stays Outside",
+   "desc": "Castronuro's envoy says the forges will sell to the Compact and sit in none of its seats. The captains of the league grumble that they have never had a customer so proud.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Buy from them still.",
+     "ai_chance": {
+      "base": 80
+     },
+     "effects": [
+      {
+       "opinion": {
+        "target": "Drak",
+        "modifier": "bought_at_the_moot",
+        "both_ways": true
+       }
+      }
+     ]
+    },
+    {
+     "name": "Find other smiths.",
+     "ai_chance": {
+      "base": 20
+     },
+     "effects": [
+      {
+       "opinion": {
+        "target": "Drak",
+        "modifier": "sold_to_both_sides",
+        "both_ways": true
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "scripted_effects": {
+  "zin_regional_drak_add_will": {
+   "args": {
+    "value": "number"
+   },
+   "effects": [
+    {
+     "raw": "add_to_variable = { zin_drak_rising_will = zin_arg_value }\nclamp_variable = { var = zin_drak_rising_will min = 0 max = 100 }"
+    }
+   ]
+  },
+  "zin_regional_drak_add_heat": {
+   "args": {
+    "value": "number"
+   },
+   "effects": [
+    {
+     "raw": "add_to_variable = { zin_drak_furnace_heat = zin_arg_value }\nclamp_variable = { var = zin_drak_furnace_heat min = 0 max = 100 }"
+    }
+   ]
+  },
+  "zin_regional_drak_open": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { NOT = { has_variable = zin_drak_rising_will } }\n\tset_variable = { zin_drak_rising_will = 20 }\n\tset_variable = { zin_drak_furnace_heat = 0 }\n}"
+    }
+   ]
+  },
+  "zin_regional_drak_release": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { is_subject_of = STA }\n\tSTA = { end_puppet = ROOT }\n}"
+    },
+    {
+     "for_country": {
+      "country": "Stabilo",
+      "effects": [
+       {
+        "opinion": {
+         "target": "ROOT",
+         "modifier": "beside_the_ox"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_regional_drak_rise": {
+   "effects": [
+    {
+     "flag": "zin_regional_drak_rose"
+    },
+    {
+     "raw": "if = {\n\tlimit = { is_subject_of = STA }\n\tSTA = { end_puppet = ROOT }\n}\ndeclare_war_on = {\n\ttarget = STA\n\ttype = annex_everything\n}\nif = {\n\tlimit = { has_country_flag = zin_regional_drak_dunorum_sworn country_exists = DNR }\n\tDNR = { add_to_war = { targeted_alliance = ROOT enemy = STA } }\n}"
+    }
+   ]
+  },
+  "zin_regional_drak_cast_off": {
+   "effects": [
+    {
+     "flag": "zin_regional_drak_free"
+    },
+    {
+     "raw": "set_variable = { zin_stabilo_debt = 0 }"
+    }
+   ]
+  },
+  "zin_regional_drak_form_league": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { is_in_faction = no }\n\tcreate_faction = zin_regional_drak_freed_league_faction\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { country_exists = DNR DNR = { is_in_faction = no is_subject = no } is_faction_leader = yes }\n\tadd_to_faction = DNR\n}"
+    },
+    {
+     "invite": "realm:sorkethia",
+     "needs": [
+      "realm:sorkethia"
+     ]
+    }
+   ]
+  },
+  "zin_regional_drak_raise_companies": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { NOT = { has_template = \"Forge-Company\" } }\n\tdivision_template = {\n\t\tname = \"Forge-Company\"\n\t\tregiments = {\n\t\t\tzin_men_infantry = { x = 0 y = 0 }\n\t\t\tzin_men_infantry = { x = 0 y = 1 }\n\t\t\tzin_men_archers = { x = 1 y = 0 }\n\t\t}\n\t}\n}\ncapital_scope = {\n\tcreate_unit = {\n\t\tdivision = \"name = \\\"Forge-Company\\\" division_template = \\\"Forge-Company\\\" start_experience_factor = 0.2 start_equipment_factor = 1\"\n\t\towner = ROOT\n\t\tcount = 2\n\t}\n}"
+    }
+   ]
+  },
+  "zin_regional_drak_separate_peace": {
+   "effects": [
+    {
+     "raw": "white_peace = NRS\ncountry_event = { id = zin_regional_drak.17 days = 3 }"
+    }
+   ]
+  },
+  "zin_regional_drak_price_dear": {
+   "effects": [
+    {
+     "timed_spirit": {
+      "key": "high_iron",
+      "days": 365
+     }
+    },
+    {
+     "raw": "every_country = {\n\tlimit = { zin_east_is_court = yes NOT = { tag = ROOT } }\n\tadd_opinion_modifier = { target = ROOT modifier = zin_regional_drak_sold_to_both_sides }\n}"
+    }
+   ]
+  },
+  "zin_regional_drak_price_cheap": {
+   "effects": [
+    {
+     "timed_spirit": {
+      "key": "low_iron",
+      "days": 365
+     }
+    },
+    {
+     "raw": "every_country = {\n\tlimit = { zin_east_is_court = yes NOT = { tag = ROOT } }\n\tadd_opinion_modifier = { target = ROOT modifier = zin_regional_drak_apprentice_house }\n}"
+    }
+   ]
+  },
+  "zin_regional_drak_waking": {
+   "effects": [
+    {
+     "raw": "set_variable = { zin_drak_furnace_heat = 0 }\nif = {\n\tlimit = { has_country_flag = zin_regional_drak_waking_braved }\n\tcapital_scope = { damage_building = { type = industrial_complex damage = 1 } }\n\tadd_timed_idea = { idea = zin_regional_drak_furnace_ore days = 730 }\n}\nelse = {\n\tcapital_scope = {\n\t\tdamage_building = { type = industrial_complex damage = 2 }\n\t\tdamage_building = { type = arms_factory damage = 2 }\n\t\tdamage_building = { type = infrastructure damage = 2 }\n\t}\n\tadd_timed_idea = { idea = zin_regional_drak_furnace_ore days = 365 }\n}"
+    }
+   ]
+  },
+  "zin_regional_drak_accept_union": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { country_exists = DRA }\n\tDRA = { annex_country = { target = PREV transfer_troops = yes } }\n}"
+    }
+   ]
+  },
+  "zin_regional_drak_join_rising": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { DRA = { has_war_with = STA } }\n\tadd_to_war = { targeted_alliance = DRA enemy = STA }\n}"
+    }
+   ]
+  },
+  "zin_regional_drak_join_compact": {
+   "effects": [
+    {
+     "raw": "set_variable = { zin_stabilo_debt = 0 }\nif = {\n\tlimit = { country_exists = STA }\n\tSTA = {\n\t\tif = {\n\t\t\tlimit = { NOT = { is_faction_leader = yes } is_in_faction = no }\n\t\t\tcreate_faction_from_template = zin_faction_stabilo_pact\n\t\t}\n\t\tif = {\n\t\t\tlimit = { is_faction_leader = yes NOT = { is_in_faction_with = ROOT } }\n\t\t\tadd_to_faction = ROOT\n\t\t}\n\t\tif = {\n\t\t\tlimit = { NOT = { ROOT = { is_subject_of = PREV } } }\n\t\t\tpuppet = ROOT\n\t\t}\n\t}\n}"
+    },
+    {
+     "flag": "zin_regional_drak_in_compact"
+    }
+   ]
+  },
+  "zin_regional_drak_monthly": {
+   "effects": [
+    {
+     "call": "zin_regional_drak_open"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_drak_quenched }\n\tadd_to_variable = { zin_drak_furnace_heat = -1 }\n}\nelse = {\n\tadd_to_variable = { zin_drak_furnace_heat = -0.5 }\n}\nclamp_variable = { var = zin_drak_furnace_heat min = 0 max = 100 }"
+    },
+    {
+     "raw": "if = {\n\tlimit = { check_variable = { zin_drak_furnace_heat > 79 } NOT = { has_country_flag = zin_regional_drak_woke_recently } }\n\tset_country_flag = { flag = zin_regional_drak_woke_recently days = 1825 }\n\tcountry_event = zin_regional_drak.10\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { check_variable = { zin_stabilo_debt > 49 } }\n\tadd_to_variable = { zin_drak_rising_will = 0.3 }\n}\nif = {\n\tlimit = { has_country_flag = zin_regional_drak_collar_kept }\n\tadd_to_variable = { zin_drak_rising_will = 0.2 }\n}\nif = {\n\tlimit = { has_country_flag = zin_regional_drak_debt_courts }\n\tadd_to_variable = { zin_drak_rising_will = -0.2 }\n}\nif = {\n\tlimit = { has_country_flag = zin_regional_drak_never_a_masters_iron check_variable = { zin_drak_rising_will < 20 } }\n\tset_variable = { zin_drak_rising_will = 20 }\n}\nclamp_variable = { var = zin_drak_rising_will min = 0 max = 100 }"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_drak_vote_open check_variable = { zin_drak_rising_will > 59 } NOT = { has_country_flag = zin_regional_drak_rising_asked } NOT = { has_country_flag = zin_regional_drak_rose } is_subject_of = STA }\n\tset_country_flag = { flag = zin_regional_drak_rising_asked days = 730 }\n\tcountry_event = zin_regional_drak.5\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_drak_council NOT = { has_country_flag = zin_regional_drak_voted_recently } has_war = no }\n\tset_country_flag = { flag = zin_regional_drak_voted_recently days = 540 }\n\trandom_list = {\n\t\t40 = { country_event = zin_regional_drak.3 }\n\t\t30 = { country_event = zin_regional_drak.4 }\n\t\t30 = { country_event = zin_regional_drak.2 }\n\t}\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_drak_installments_open check_variable = { zin_stabilo_debt > 49 } is_subject_of = STA NOT = { has_country_flag = zin_regional_drak_price_called } }\n\tset_country_flag = { flag = zin_regional_drak_price_called days = 1095 }\n\tactivate_mission = zin_regional_drak_the_collars_price\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_drak_installments_open check_variable = { zin_stabilo_debt > 0 } NOT = { has_country_flag = zin_regional_drak_iron_mission } }\n\tset_country_flag = zin_regional_drak_iron_mission\n\tactivate_mission = zin_regional_drak_no_masters_iron\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_drak_spoils_pay is_subject_of = STA has_war = yes }\n\tadd_to_variable = { zin_stabilo_debt = -0.5 }\n\tif = { limit = { has_country_flag = zin_regional_drak_lend_companies } add_to_variable = { zin_stabilo_debt = -0.5 } }\n\tclamp_variable = { var = zin_stabilo_debt min = 0 max = 100 }\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_drak_price_open NOT = { has_country_flag = zin_regional_drak_priced_recently } NOT = { has_country_flag = zin_regional_drak_moot } }\n\tset_country_flag = { flag = zin_regional_drak_priced_recently days = 365 }\n\tcountry_event = zin_regional_drak.8\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_drak_hill_forges }\n\tadd_equipment_to_stockpile = { type = zin_arms_equipment amount = 50 }\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_drak_refuge has_war = yes capital_scope = { NOT = { is_controlled_by = ROOT } } }\n\trandom_owned_controlled_state = {\n\t\tPREV = { set_capital = { state = PREV } }\n\t}\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_drak_law_written check_variable = { zin_stabilo_debt > 0 } }\n\tadd_to_variable = { zin_stabilo_debt = -0.1 }\n\tclamp_variable = { var = zin_stabilo_debt min = 0 max = 100 }\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_drak_road_arms is_subject_of = STA has_war = yes check_variable = { zin_stabilo_debt > 0 } }\n\tadd_to_variable = { zin_stabilo_debt = -0.3 }\n\tclamp_variable = { var = zin_stabilo_debt min = 0 max = 100 }\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { zin_regional_drak_fifth_open = yes NOT = { has_country_flag = zin_regional_drak_band_seen } }\n\tset_country_flag = zin_regional_drak_band_seen\n\tmark_focus_tree_layout_dirty = yes\n}"
+    }
+   ]
+  }
+ },
+ "scripted_triggers": {
+  "zin_regional_drak_fifth_open": {
+   "conditions": [
+    {
+     "or": [
+      {
+       "global_flag": "zin_pp_fifth_age"
+      },
+      {
+       "global_flag": "zin_ending_lost_cause"
+      },
+      {
+       "global_flag": "zin_ending_children_of_volgan"
+      },
+      {
+       "global_flag": "zin_ending_ashen_throne"
+      },
+      {
+       "after": "1760.3.1"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "opinion_modifiers": {
+  "kin_of_the_freed": {
+   "value": 20,
+   "decay": 0.5,
+   "name": "Kin of the Freed"
+  },
+  "wardens_of_the_diadem": {
+   "value": 15,
+   "decay": 0.5,
+   "name": "Wardens of the Diadem"
+  },
+  "furnace_kept_shallow": {
+   "value": 15,
+   "decay": 0.5,
+   "name": "The Furnace Kept Shallow"
+  },
+  "bread_for_iron": {
+   "value": 15,
+   "decay": 0.5,
+   "name": "Bread for Iron"
+  },
+  "apprentice_house": {
+   "value": 5,
+   "decay": 0.2,
+   "name": "Our Sons at Castronuro"
+  },
+  "harbours_runaways": {
+   "value": -10,
+   "decay": 0.5,
+   "name": "Harbours Runaways"
+  },
+  "ore_contract_signed": {
+   "value": 20,
+   "decay": 0.5,
+   "name": "The Ore Contract"
+  },
+  "beside_the_ox": {
+   "value": 20,
+   "decay": 0.5,
+   "name": "Beside the Bronze Ox"
+  },
+  "bought_at_the_moot": {
+   "value": 10,
+   "decay": 0.3,
+   "name": "Bought at the Moot"
+  },
+  "embargoed_the_iron": {
+   "value": -30,
+   "decay": 0.5,
+   "name": "Shut Out of the Iron Market"
+  },
+  "sold_to_both_sides": {
+   "value": -15,
+   "decay": 0.5,
+   "name": "Sold Arms to Our Foes"
+  },
+  "smiths_hired": {
+   "value": 20,
+   "decay": 0.5,
+   "name": "Smiths of Castronuro at Work Here"
+  },
+  "guns_sold": {
+   "value": 10,
+   "decay": 0.3,
+   "name": "Tubes from Castronuro"
+  }
+ },
+ "ai_strategies": [
+  {
+   "country": "Drak",
+   "type": "befriend",
+   "target": "Stabilo",
+   "value": 15
+  },
+  {
+   "country": "Drak",
+   "type": "befriend",
+   "target": "Erco",
+   "value": 5
+  },
+  {
+   "country": "Drak",
+   "type": "befriend",
+   "target": "Plutondo",
+   "value": 5
+  }
+ ],
+ "focuses": [
+  {
+   "key": "the_debt_to_plaventa",
+   "name": "The Debt to Plaventa",
+   "desc": "Forty years of ore and bread stand in the ledger of the league. The Forge-Master sends for the book and has the figure read aloud in the forge-hall, so that no house can say it did not know.",
+   "icon": "ledger_coins",
+   "x": 18,
+   "y": 0,
+   "days": 35,
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_installments_open"
+    },
+    {
+     "call": "zin_regional_drak_open"
+    },
+    {
+     "tooltip": "Our debt to the league is counted: we may Pay an Installment, and Stabilo's side pays it down as we take cities in its wars."
+    }
+   ]
+  },
+  {
+   "key": "the_open_collar",
+   "name": "The Open Collar",
+   "desc": "The forge-houses stand with bare throats and swear the old oath again, the one the slave-smiths swore after Dardan. From this day the houses are asked on every great question.",
+   "icon": "chain_broken",
+   "x": 6,
+   "y": 0,
+   "days": 35,
+   "ai": {
+    "base": 80
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_vote_open"
+    },
+    {
+     "event": "the_oath_renewed"
+    }
+   ],
+   "available": [
+    {
+     "focus_done": "the_debt_to_plaventa"
+    }
+   ]
+  },
+  {
+   "key": "the_forge_houses",
+   "name": "The Forge-Houses",
+   "desc": "A council of house-masters is seated beside the Forge-Master. They sit on iron stools, and they do not like to be hurried.",
+   "icon": "council_table",
+   "x": 5,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_open_collar"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_council"
+    },
+    {
+     "event": "houses_vote_orders"
+    }
+   ]
+  },
+  {
+   "key": "the_broken_hinge",
+   "name": "The Broken Hinge",
+   "desc": "Over every forge-door a smith hangs an open collar, snapped at its hinge. No house of Castronuro will wear another's iron, and none will let a neighbour be forced into it.",
+   "icon": "anchor_rope",
+   "x": 11,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_open_collar"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "stability",
+    "war_support"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_never_a_masters_iron"
+    },
+    {
+     "add_spirit": "never_a_masters_iron"
+    }
+   ]
+  },
+  {
+   "key": "the_arms_ledger",
+   "name": "The Arms Ledger",
+   "desc": "Every blade and mail-ring that leaves Castronuro is entered against the debt. A season's whole work may be pledged to the league at once.",
+   "icon": "forge_anvil",
+   "x": 21,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_debt_to_plaventa"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_pledge_open"
+    },
+    {
+     "tooltip": "We may Pledge the Forges: a season's arms against the debt."
+    }
+   ]
+  },
+  {
+   "key": "spoils_of_the_wells",
+   "name": "Spoils of the Wells",
+   "desc": "The forge-companies march beside the league and are paid in what they carry home. Every city taken in the league's war is struck off the ledger.",
+   "icon": "sword_shield",
+   "x": 16,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_debt_to_plaventa"
+    ]
+   ],
+   "mutually_exclusive": [
+    "a_separate_peace"
+   ],
+   "available": [
+    {
+     "at_war": true
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_spoils_pay"
+    },
+    {
+     "army_experience": 10
+    }
+   ]
+  },
+  {
+   "key": "a_separate_peace",
+   "name": "A Separate Peace",
+   "desc": "A rider from the camel lands of Noris offers the forge-houses peace on their own account. The Forge-Master weighs a war that is not his against a debt that is.",
+   "icon": "banner_laid_down",
+   "x": 18,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_debt_to_plaventa"
+    ]
+   ],
+   "mutually_exclusive": [
+    "spoils_of_the_wells"
+   ],
+   "available": [
+    {
+     "at_war_with": "Noris"
+    }
+   ],
+   "ai": {
+    "base": 5,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political",
+    "war_support"
+   ],
+   "effects": [
+    {
+     "event": "noris_offer"
+    }
+   ]
+  },
+  {
+   "key": "the_measure_houses_court",
+   "name": "The Measure-Houses' Court",
+   "desc": "Castronuro's own advocate stands in the league's court and argues that the interest has been paid twice over. The Measure-houses listen, for they are not bad men, only exact ones.",
+   "icon": "scroll_treaty",
+   "x": 17,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "spoils_of_the_wells",
+     "a_separate_peace"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "raw": "has_opinion = { target = STA value > 0 }"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_stabilo_add_debt",
+        "args": {
+         "value": -10
+        }
+       },
+       {
+        "political_power": 25
+       }
+      ],
+      "else": [
+       {
+        "call": "zin_regional_drak_add_will",
+        "args": {
+         "value": 10
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "If Stabilo still thinks well of us, the debt falls by 10; if not, the houses take it badly."
+    }
+   ]
+  },
+  {
+   "key": "pay_by_the_spear",
+   "name": "Pay by the Spear",
+   "desc": "The houses hire their companies out to the league's wars at a price named in advance. Their pay goes to Plaventa before it ever reaches Castronuro.",
+   "icon": "spear_levy",
+   "x": 15,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "spoils_of_the_wells"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_lend_companies"
+    },
+    {
+     "army_experience": 10
+    },
+    {
+     "add_spirit": "hired_spears"
+    }
+   ]
+  },
+  {
+   "key": "the_caravan_war_spoils",
+   "name": "The Caravan War's Spoils",
+   "desc": "The two roads have come to blows. The plunder of a single caravan station is worth five years of bread to the forge-houses.",
+   "icon": "camel_rider",
+   "x": 15,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "pay_by_the_spear"
+    ]
+   ],
+   "available": [
+    {
+     "global_flag": "zin_east_caravan_war"
+    }
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_stabilo_add_debt",
+     "args": {
+      "value": -20
+     }
+    },
+    {
+     "political_power": 50
+    }
+   ]
+  },
+  {
+   "key": "free_of_the_ledger",
+   "name": "Free of the Ledger",
+   "desc": "The last page of the debt is turned. The Forge-Master walks to the gate of Castronuro and burns the book of arrears there, and the league's overseer is courteously shown out.",
+   "icon": "chain_broken",
+   "x": 17,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_measure_houses_court"
+    ]
+   ],
+   "available": [
+    {
+     "variable": {
+      "name": "zin_stabilo_debt",
+      "below": 1
+     }
+    }
+   ],
+   "ai": {
+    "base": 200
+   },
+   "filters": [
+    "political",
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_free"
+    },
+    {
+     "call": "zin_regional_drak_release"
+    },
+    {
+     "add_spirit": "drak_free"
+    },
+    {
+     "event": "the_ledger_burned"
+    }
+   ]
+  },
+  {
+   "key": "a_free_ally",
+   "name": "A Free Ally",
+   "desc": "A new treaty is written in which Plaventa promises its protection and asks for nothing but fair prices. Castronuro sells to the league as it would sell to any good customer.",
+   "icon": "handshake_oath",
+   "x": 17,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "free_of_the_ledger"
+    ]
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "for_country": {
+      "country": "Stabilo",
+      "effects": [
+       {
+        "guarantee": "ROOT"
+       }
+      ]
+     }
+    },
+    {
+     "non_aggression": "Stabilo"
+    },
+    {
+     "flag": "zin_regional_drak_market_prices"
+    },
+    {
+     "political_power": 50
+    }
+   ]
+  },
+  {
+   "key": "runaways_of_sorkethia",
+   "name": "Runaways of Sorkethia",
+   "desc": "Men who have slipped their masters' rolls come to the forge-doors at night. Castronuro takes them in as free smiths and asks nothing about their names.",
+   "icon": "footprints_snow",
+   "x": 1,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_open_collar"
+    ]
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "manpower",
+    "industry"
+   ],
+   "effects": [
+    {
+     "manpower": 4000
+    },
+    {
+     "building": {
+      "type": "arms_factory",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "call": "zin_regional_drak_add_will",
+     "args": {
+      "value": 5
+     }
+    },
+    {
+     "opinion": {
+      "target": "realm:sorkethia",
+      "modifier": "kin_of_the_freed",
+      "both_ways": true
+     },
+     "needs": [
+      "realm:sorkethia"
+     ]
+    },
+    {
+     "flag": "zin_regional_drak_runaways_taken"
+    }
+   ]
+  },
+  {
+   "key": "arms_hidden",
+   "name": "Arms Hidden",
+   "desc": "A season's blades go up the hill roads under charcoal sacks and are laid in dry caves. The league's tally-men count what is shown to them.",
+   "icon": "mine_cart",
+   "x": 0,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "runaways_of_sorkethia"
+    ]
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 2500
+     }
+    },
+    {
+     "flag": "zin_regional_drak_arms_hidden"
+    },
+    {
+     "event": {
+      "key": "arms_hidden_watch",
+      "days": 120
+     }
+    }
+   ]
+  },
+  {
+   "key": "dunorums_hills_rise",
+   "name": "Dunorum's Hills Rise",
+   "desc": "Envoys climb to the furnace hills with a broken hinge of iron as their token. They ask the miners whether they will stand with Castronuro on the day.",
+   "icon": "mountain_pass",
+   "x": 2,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "runaways_of_sorkethia"
+    ]
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "event_for": {
+      "country": "Dunorum",
+      "key": "dunorum_asked"
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_forge_rising",
+   "name": "The Forge-Rising",
+   "desc": "The forges are banked, the collar-bearers are turned out, and the forge-houses take down their old spears. Castronuro will not wait for the last installment.",
+   "icon": "orc_axe",
+   "x": 1,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "arms_hidden"
+    ],
+    [
+     "dunorums_hills_rise"
+    ]
+   ],
+   "available": [
+    {
+     "variable": {
+      "name": "zin_drak_rising_will",
+      "above": 59
+     }
+    },
+    {
+     "exists": "Stabilo"
+    }
+   ],
+   "ai": {
+    "base": 15,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "war_support",
+    "army"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_drak_rise"
+    },
+    {
+     "event_for": {
+      "country": "realm:sorkethia",
+      "key": "sorkethia_asked"
+     },
+     "needs": [
+      "realm:sorkethia"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the_hammer_war",
+   "name": "The Hammer War",
+   "desc": "Castronuro's hammers do not stop day or night. Boys who have never seen a battle hold the tongs while their fathers hold the walls.",
+   "icon": "giant_hammer",
+   "x": 1,
+   "y": 4,
+   "days": 21,
+   "prerequisite": [
+    [
+     "the_forge_rising"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "industry",
+    "war_support"
+   ],
+   "effects": [
+    {
+     "add_spirit": "hammer_war"
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "raw": "activate_mission = zin_regional_drak_the_gate_holds"
+    }
+   ]
+  },
+  {
+   "key": "the_collar_cast_off",
+   "name": "The Collar Cast Off",
+   "desc": "The war is done and the forge-houses are their own. The debt is not paid and never will be, and no man in Castronuro will pretend otherwise.",
+   "icon": "crown_broken",
+   "x": 1,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_hammer_war"
+    ]
+   ],
+   "available": [
+    {
+     "at_war": false
+    },
+    {
+     "is_subject": false
+    },
+    {
+     "flag": "zin_regional_drak_rose"
+    }
+   ],
+   "ai": {
+    "base": 200
+   },
+   "filters": [
+    "stability",
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_drak_cast_off"
+    },
+    {
+     "add_spirit": "collar_cast_off"
+    },
+    {
+     "remove_spirit": "hammer_war"
+    }
+   ]
+  },
+  {
+   "key": "arms_at_cost",
+   "name": "Arms at Cost",
+   "desc": "The houses agree to sell the league its arms at the price of the iron and not a copper more. Plaventa is delighted, and sends soldiers to see that Castronuro stays safe.",
+   "icon": "coin_chest",
+   "x": 28,
+   "y": 0,
+   "days": 35,
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political",
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_collar_kept"
+    },
+    {
+     "for_country": {
+      "country": "Stabilo",
+      "effects": [
+       {
+        "guarantee": "ROOT"
+       }
+      ]
+     }
+    },
+    {
+     "add_spirit": "sold_at_cost"
+    },
+    {
+     "political_power": 75
+    }
+   ],
+   "available": [
+    {
+     "focus_done": "the_debt_to_plaventa"
+    }
+   ]
+  },
+  {
+   "key": "the_leagues_armoury",
+   "name": "The League's Armoury",
+   "desc": "The league's orders arrive on wagon after wagon with gold in the first. Two new houses of the trade open their doors in Castronuro.",
+   "icon": "workshop_tools",
+   "x": 30,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "arms_at_cost"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "call": "zin_regional_drak_add_will",
+     "args": {
+      "value": -10
+     }
+    }
+   ]
+  },
+  {
+   "key": "faith_in_the_deliverers_friends",
+   "name": "Faith in the Deliverer's Friends",
+   "desc": "When Stabilo kneels, Drak kneels behind it. The Forge-Master walks the temple floor beside the league's envoys and takes the bread offered there.",
+   "icon": "censer",
+   "x": 28,
+   "y": 1,
+   "days": 14,
+   "prerequisite": [
+    [
+     "arms_at_cost"
+    ]
+   ],
+   "mutually_exclusive": [
+    "our_court_kneels_to_no_god"
+   ],
+   "available": [
+    {
+     "global_flag": "zin_afrit_king_of_east"
+    }
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 0.3,
+      "if": [
+       {
+        "or": [
+         {
+          "check": "zin_rules_ai_branch_east_refuse_afrit"
+         },
+         {
+          "check": "zin_rules_ai_branch_east_unite_without_afrit"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_east_pledged"
+    },
+    {
+     "call": "zin_afrit_add_footholds",
+     "args": {
+      "value": 1
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_kings_forges",
+   "name": "The King's Forges",
+   "desc": "The King in the East orders helms by the thousand and pays in coin that does not run short. A second master's iron is on the forge, and some of the old smiths spit in it.",
+   "icon": "reliquary",
+   "x": 28,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "faith_in_the_deliverers_friends"
+    ]
+   ],
+   "available": [
+    {
+     "global_flag": "zin_afrit_king_of_east"
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "add_spirit": "kings_orders"
+    },
+    {
+     "call": "zin_regional_drak_add_will",
+     "args": {
+      "value": 10
+     }
+    },
+    {
+     "political_power": 50
+    }
+   ]
+  },
+  {
+   "key": "our_court_kneels_to_no_god",
+   "name": "Our Court Kneels to No God",
+   "desc": "Castronuro will not take the Deliverer's bread, even if Plaventa does. The league's orders stop that same week.",
+   "icon": "banner_plain",
+   "x": 26,
+   "y": 1,
+   "days": 14,
+   "prerequisite": [
+    [
+     "arms_at_cost"
+    ]
+   ],
+   "mutually_exclusive": [
+    "faith_in_the_deliverers_friends"
+   ],
+   "available": [
+    {
+     "global_flag": "zin_afrit_king_of_east"
+    }
+   ],
+   "ai": {
+    "base": 10,
+    "modifiers": [
+     {
+      "factor": 4,
+      "if": [
+       {
+        "or": [
+         {
+          "check": "zin_rules_ai_branch_east_refuse_afrit"
+         },
+         {
+          "check": "zin_rules_ai_branch_east_unite_without_afrit"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 0.2,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political",
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_east_route_resist"
+    },
+    {
+     "call": "zin_afrit_add_footholds",
+     "args": {
+      "value": -1
+     }
+    },
+    {
+     "call": "zin_stabilo_add_debt",
+     "args": {
+      "value": 15
+     }
+    },
+    {
+     "call": "zin_regional_drak_add_will",
+     "args": {
+      "value": 30
+     }
+    }
+   ]
+  },
+  {
+   "key": "count_the_temple_gold",
+   "name": "Count the Temple Gold",
+   "desc": "The house-masters send their own tally-men into the Faith's lending-houses to see where the gold goes. They come back with long faces and longer lists.",
+   "icon": "ledger_coins",
+   "x": 4,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_forge_houses"
+    ]
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "or": [
+         {
+          "check": "zin_rules_ai_branch_east_refuse_afrit"
+         },
+         {
+          "check": "zin_rules_ai_branch_east_unite_without_afrit"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_east_court_audit"
+    },
+    {
+     "call": "zin_afrit_add_footholds",
+     "args": {
+      "value": -1
+     }
+    },
+    {
+     "political_power": 50
+    }
+   ]
+  },
+  {
+   "key": "the_kalioth_remembered",
+   "name": "The Kalioth Remembered",
+   "desc": "An old chronicle of the slave-smiths is unrolled on the forge-hall floor. It names the houses that broke their collars and the hands that forged them.",
+   "icon": "book_lore",
+   "x": 11,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_broken_hinge"
+    ]
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_arms"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "opinion": {
+      "target": "Erco",
+      "modifier": "kin_of_the_freed",
+      "both_ways": true
+     }
+    },
+    {
+     "opinion": {
+      "target": "realm:sorkethia",
+      "modifier": "kin_of_the_freed",
+      "both_ways": true
+     },
+     "needs": [
+      "realm:sorkethia"
+     ]
+    },
+    {
+     "event_for": {
+      "country": "Erco",
+      "key": "erco_remembers"
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_rolls_read_together",
+   "name": "The Rolls Read Together",
+   "desc": "Each year the houses of Castronuro and the freed villages sit with the slave rolls between them. Any family found on a master's side of the page is not received again.",
+   "icon": "birth_rolls",
+   "x": 10,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_kalioth_remembered"
+    ]
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "non_aggression": "realm:sorkethia",
+     "needs": [
+      "realm:sorkethia"
+     ]
+    },
+    {
+     "flag": "zin_regional_drak_rolls_read"
+    },
+    {
+     "call": "zin_regional_drak_add_will",
+     "args": {
+      "value": 5
+     }
+    },
+    {
+     "political_power": 40
+    }
+   ],
+   "available": [
+    {
+     "flag": "zin_regional_drak_runaways_taken"
+    }
+   ]
+  },
+  {
+   "key": "the_walled_diadem",
+   "name": "The Walled Diadem",
+   "desc": "Erco walled up the diadem of the Kalioth and never let it out. Castronuro sends smiths to mend the wall and swears to keep it closed.",
+   "icon": "ring_doors",
+   "x": 12,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_kalioth_remembered"
+    ]
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "non_aggression": "Erco"
+    },
+    {
+     "opinion": {
+      "target": "Erco",
+      "modifier": "wardens_of_the_diadem",
+      "both_ways": true
+     }
+    },
+    {
+     "flag": "zin_regional_drak_diadem_oath"
+    }
+   ]
+  },
+  {
+   "key": "the_freed_league",
+   "name": "The Freed League",
+   "desc": "Those who broke their masters stand together under one open collar. Whoever wears a master's iron may not enter.",
+   "icon": "banner_league",
+   "x": 11,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_rolls_read_together"
+    ]
+   ],
+   "available": [
+    {
+     "is_subject": false
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_drak_form_league"
+    }
+   ]
+  },
+  {
+   "key": "the_slave_mines_tin",
+   "name": "The Slave-Mines' Tin",
+   "desc": "The villages of the old mines still dig, free now and paid. Their tin and silver go into Castronuro's bronze.",
+   "icon": "quarry_stone",
+   "x": 9,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_rolls_read_together"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "add_spirit": "freed_tin"
+    },
+    {
+     "opinion": {
+      "target": "realm:sorkethia",
+      "modifier": "kin_of_the_freed",
+      "both_ways": true
+     },
+     "needs": [
+      "realm:sorkethia"
+     ]
+    },
+    {
+     "flag": "zin_regional_drak_tin_comes"
+    },
+    {
+     "tooltip": "A pledge of the forges needs fewer arms: the freed mines' tin goes into them."
+    }
+   ]
+  },
+  {
+   "key": "the_no_masters_oath",
+   "name": "The No-Masters' Oath",
+   "desc": "Each member of the league swears on its own hinge that none of them will be made another's subject. A threat to one is read out in every hall at once.",
+   "icon": "bridge_oaths",
+   "x": 11,
+   "y": 5,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_freed_league"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_no_masters"
+    },
+    {
+     "add_spirit": "no_masters"
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "guarantee": "Erco"
+    },
+    {
+     "guarantee": "Dunorum"
+    }
+   ]
+  },
+  {
+   "key": "the_ore_of_dunorum",
+   "name": "The Ore of Dunorum",
+   "desc": "The miners above Castronuro sell their ore by the cartload. The houses ask them to sell it to no one else, and to put their marks to the promise.",
+   "icon": "mine_cart",
+   "x": 35,
+   "y": 0,
+   "days": 35,
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "industry",
+    "political"
+   ],
+   "effects": [
+    {
+     "event_for": {
+      "country": "Dunorum",
+      "key": "ore_contract_offer"
+     }
+    },
+    {
+     "flag": "zin_regional_drak_ore_contract"
+    },
+    {
+     "political_power": 25
+    }
+   ],
+   "available": [
+    {
+     "focus_done": "the_debt_to_plaventa"
+    }
+   ]
+  },
+  {
+   "key": "dig_the_furnace_deeper",
+   "name": "Dig the Furnace Deeper",
+   "desc": "The great furnace is sunk another fathom into the hill, where the rock is warm to the hand. The old smiths say the mountain has a temper.",
+   "icon": "foundry_fire",
+   "x": 33,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_ore_of_dunorum"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_furnace_quenched"
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_furnace_open"
+    },
+    {
+     "tooltip": "We may Dig the Furnace Deeper: ore and sulphur for a year, and the hill grows warmer. When it grows too warm, the Furnace wakes."
+    }
+   ]
+  },
+  {
+   "key": "the_sulphur_seam",
+   "name": "The Sulphur Seam",
+   "desc": "The shafts break into yellow rock that stinks and burns. The smiths do not yet know what it is for, but they keep it dry.",
+   "icon": "crystal_green",
+   "x": 33,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "dig_the_furnace_deeper"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_sulphur"
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "call": "zin_regional_drak_add_heat",
+     "args": {
+      "value": 5
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_waking_braved",
+   "name": "The Waking Braved",
+   "desc": "The houses learn to read the hill: the hot springs, the cracked well, the dead birds. When it wakes, the forge-floors will be empty and the stores will be walled.",
+   "icon": "dragon_mountain",
+   "x": 33,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_sulphur_seam"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_waking_braved"
+    },
+    {
+     "tooltip": "A Furnace Waking will spare half its damage and give twice the ore that follows it."
+    }
+   ]
+  },
+  {
+   "key": "the_furnace_quenched",
+   "name": "The Furnace Quenched",
+   "desc": "A letter from Mora begs the forge-houses not to stir the deep. The houses answer it with a treaty and fill the lowest shaft with stone.",
+   "icon": "ward_circle",
+   "x": 35,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_ore_of_dunorum"
+    ]
+   ],
+   "mutually_exclusive": [
+    "dig_the_furnace_deeper"
+   ],
+   "ai": {
+    "base": 10,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_quenched"
+    },
+    {
+     "opinion": {
+      "target": "Mora",
+      "modifier": "furnace_kept_shallow",
+      "both_ways": true
+     }
+    },
+    {
+     "add_spirit": "shallow_furnace"
+    }
+   ]
+  },
+  {
+   "key": "the_lakes_thanks",
+   "name": "The Lake's Thanks",
+   "desc": "The lake realms hold a feast for the smiths who let their depths be. Castronuro's arms go down the Lake Road without paying a toll.",
+   "icon": "harbour_lake",
+   "x": 35,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_furnace_quenched"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "opinion": {
+      "target": "Mora",
+      "modifier": "furnace_kept_shallow",
+      "both_ways": true
+     }
+    },
+    {
+     "opinion": {
+      "target": "Ostoroth",
+      "modifier": "furnace_kept_shallow",
+      "both_ways": true
+     }
+    },
+    {
+     "add_spirit": "lake_road_free"
+    },
+    {
+     "non_aggression": "Mora"
+    }
+   ]
+  },
+  {
+   "key": "the_brow_lamps",
+   "name": "The Brow-Lamps",
+   "desc": "Dunorum's miners go out at night with lamps bound to their brows. Where they walk, a road is soon laid.",
+   "icon": "scout_lantern",
+   "x": 37,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_ore_of_dunorum"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "flag": "zin_regional_drak_brow_lamps"
+    },
+    {
+     "tooltip": "We may Lay a Hill Road."
+    }
+   ]
+  },
+  {
+   "key": "charcoal_from_the_hills",
+   "name": "Charcoal from the Hills",
+   "desc": "The charcoal burners are given a share of the forge's earnings and a place at the house tables. The furnaces have never burned so steadily.",
+   "icon": "timber_mill",
+   "x": 37,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_brow_lamps"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "add_spirit": "charcoal_bound"
+    },
+    {
+     "event": "burners_share"
+    }
+   ]
+  },
+  {
+   "key": "the_hill_forges",
+   "name": "The Hill Forges",
+   "desc": "Small forges are raised in valleys that no road reaches. The league's overseers count the houses they can see.",
+   "icon": "workshop_tools",
+   "x": 36,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "charcoal_from_the_hills"
+    ]
+   ],
+   "ai": {
+    "base": 25
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "arms_factory",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_regional_drak_hill_forges"
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 500
+     }
+    },
+    {
+     "tooltip": "Each month the hidden forges send arms that no tally-man counts."
+    }
+   ]
+  },
+  {
+   "key": "the_refuge_in_the_hills",
+   "name": "The Refuge in the Hills",
+   "desc": "Stores, anvils and the house seals are carried up to the hidden forges. If Castronuro falls, the realm will not.",
+   "icon": "pass_fort",
+   "x": 38,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "charcoal_from_the_hills"
+    ]
+   ],
+   "ai": {
+    "base": 25
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_refuge"
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "war_support": 0.03
+    },
+    {
+     "tooltip": "If Castronuro is taken in war, the court moves into the hills."
+    }
+   ]
+  },
+  {
+   "key": "one_people_of_the_furnace",
+   "name": "One People of the Furnace",
+   "desc": "The forge-houses and the hill miners sit at one table and are asked whether they are one people. Many say they have been for a hundred years.",
+   "icon": "handshake_oath",
+   "x": 37,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_hill_forges"
+    ],
+    [
+     "the_refuge_in_the_hills"
+    ]
+   ],
+   "available": [
+    {
+     "exists": "Dunorum"
+    },
+    {
+     "is_subject": false
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "annexation"
+   ],
+   "effects": [
+    {
+     "event_for": {
+      "country": "Dunorum",
+      "key": "one_people_asked"
+     }
+    }
+   ]
+  },
+  {
+   "key": "plutondos_grain",
+   "name": "Plutondo's Grain",
+   "desc": "The granary lords of Plutondo trade bread for iron, pound for pound. Castronuro will not go hungry in a bad year again.",
+   "icon": "granary",
+   "x": 20,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_arms_ledger"
+    ]
+   ],
+   "ai": {
+    "base": 45
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "opinion": {
+      "target": "Plutondo",
+      "modifier": "bread_for_iron",
+      "both_ways": true
+     }
+    },
+    {
+     "non_aggression": "Plutondo"
+    },
+    {
+     "add_spirit": "grain_for_iron"
+    }
+   ]
+  },
+  {
+   "key": "castronuros_market",
+   "name": "Castronuro's Market",
+   "desc": "A market is opened at the east gate where any merchant may buy, whether or not the league likes his face.",
+   "icon": "market_stalls",
+   "x": 20,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "plutondos_grain"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "arms_factory",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "flag": "zin_regional_drak_open_market"
+    },
+    {
+     "political_power": 40
+    },
+    {
+     "tooltip": "Our dealers in arms are paid more for their orders."
+    }
+   ]
+  },
+  {
+   "key": "arms_for_both",
+   "name": "Arms for Both",
+   "desc": "A smith is a smith. When two courts of the East are at war, Castronuro sells to both and keeps a straight face.",
+   "icon": "coin_chest",
+   "x": 19,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "castronuros_market"
+    ]
+   ],
+   "ai": {
+    "base": 25
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_arms_both_open"
+    },
+    {
+     "tooltip": "We may sell Arms for Both Sides when two courts of the East are at war."
+    }
+   ]
+  },
+  {
+   "key": "the_gold_road_forges",
+   "name": "The Gold Road's Forges",
+   "desc": "Forges are set up at the Gold Road's stations, where caravans stop to mend. Every wagon that passes leaves a little of its silver behind.",
+   "icon": "caravan",
+   "x": 21,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "castronuros_market"
+    ]
+   ],
+   "ai": {
+    "base": 25
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "call": "zin_east_add_road_influence",
+     "args": {
+      "road": "gold",
+      "value": 3
+     }
+    },
+    {
+     "political_power": 25
+    }
+   ]
+  },
+  {
+   "key": "smiths_for_hire",
+   "name": "Smiths for Hire",
+   "desc": "A court asks for smiths to mend its armour and arm its guard, and Castronuro sends them with a bill. They are not allowed to teach.",
+   "icon": "guild_hall",
+   "x": 19,
+   "y": 5,
+   "days": 35,
+   "prerequisite": [
+    [
+     "arms_for_both"
+    ]
+   ],
+   "ai": {
+    "base": 25
+   },
+   "filters": [
+    "industry",
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_hire_open"
+    },
+    {
+     "tooltip": "We may Hire Out the Smiths to a court of the East."
+    }
+   ]
+  },
+  {
+   "key": "the_price_of_iron",
+   "name": "The Price of Iron",
+   "desc": "Each year the houses name a price for the East's iron. Every court holds its breath until the horn sounds.",
+   "icon": "toll_house",
+   "x": 23,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_arms_ledger"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_price_open"
+    },
+    {
+     "event": {
+      "key": "price_of_iron",
+      "days": 30
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_iron_embargo",
+   "name": "The Shut Forges",
+   "desc": "A realm that has wronged Castronuro may find that no forge in it will take its order for a year.",
+   "icon": "chain_broken",
+   "x": 23,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_price_of_iron"
+    ]
+   ],
+   "ai": {
+    "base": 15,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_embargo_open"
+    },
+    {
+     "tooltip": "We may Shut the Forges against a court of the East."
+    }
+   ]
+  },
+  {
+   "key": "the_iron_market_moot",
+   "name": "The Iron Market's Moot",
+   "desc": "The buyers of arms from every court meet under Castronuro's roof and agree the price for ten years. Whatever the horn calls, they will pay it.",
+   "icon": "council_table",
+   "x": 23,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_iron_embargo"
+    ]
+   ],
+   "ai": {
+    "base": 20
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_moot"
+    },
+    {
+     "add_spirit": "moot_of_iron"
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "opinion": {
+      "target": "Stabilo",
+      "modifier": "bought_at_the_moot",
+      "both_ways": true
+     }
+    },
+    {
+     "opinion": {
+      "target": "Noris",
+      "modifier": "bought_at_the_moot",
+      "both_ways": true
+     }
+    },
+    {
+     "opinion": {
+      "target": "Ostoroth",
+      "modifier": "bought_at_the_moot",
+      "both_ways": true
+     }
+    },
+    {
+     "tooltip": "The horn no longer calls a price: the moot has fixed it."
+    }
+   ]
+  },
+  {
+   "key": "the_smiths_law",
+   "name": "The Smiths' Law",
+   "desc": "The houses write down their law for the first time. No man of Drak may be sold for a debt, for the debt is the realm's and not any man's.",
+   "icon": "scroll_sealed",
+   "x": 6,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_forge_houses"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "stability": 0.05
+    },
+    {
+     "add_spirit": "smiths_law"
+    },
+    {
+     "flag": "zin_regional_drak_law_written"
+    },
+    {
+     "tooltip": "The debt grows more slowly: no clerk may charge a house for a man."
+    }
+   ]
+  },
+  {
+   "key": "the_masterwork_trial",
+   "name": "The Masterwork Trial",
+   "desc": "A Forge-Master shall be chosen by the best work of his hand, not by his father's name. Every house brings its blade to the anvil.",
+   "icon": "potent_blade",
+   "x": 6,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_smiths_law"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_trial_law"
+    },
+    {
+     "event": {
+      "key": "masterwork_trial",
+      "days": 90
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_apprentices_of_the_east",
+   "name": "The Apprentices of the East",
+   "desc": "Courts send their sons to learn at Castronuro, and Castronuro learns their courts in turn.",
+   "icon": "university_hall",
+   "x": 6,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_masterwork_trial"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_arms"
+      ],
+      "bonus": 0.5,
+      "uses": 2
+     }
+    },
+    {
+     "opinion": {
+      "target": "Stabilo",
+      "modifier": "apprentice_house",
+      "both_ways": true
+     }
+    },
+    {
+     "opinion": {
+      "target": "Noris",
+      "modifier": "apprentice_house",
+      "both_ways": true
+     }
+    },
+    {
+     "opinion": {
+      "target": "Ostoroth",
+      "modifier": "apprentice_house",
+      "both_ways": true
+     }
+    },
+    {
+     "event_for": {
+      "country": "Stabilo",
+      "key": "apprentices_arrive"
+     }
+    },
+    {
+     "event_for": {
+      "country": "Noris",
+      "key": "apprentices_arrive"
+     }
+    },
+    {
+     "event_for": {
+      "country": "Ostoroth",
+      "key": "apprentices_arrive"
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_houses_seal",
+   "name": "The Houses' Seal",
+   "desc": "No blade leaves the gate unless a house has stamped it. Buyers pay more for the mark than for the iron.",
+   "icon": "seal_wax",
+   "x": 4,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_smiths_law"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_house_seal"
+    },
+    {
+     "add_spirit": "sealed_blades"
+    }
+   ]
+  },
+  {
+   "key": "the_debt_courts",
+   "name": "The Debt Courts",
+   "desc": "Quarrels of money between house and house go before a bench of old smiths, who settle them before supper. The great debt is not for them.",
+   "icon": "seal_chancellor",
+   "x": 8,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_smiths_law"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_debt_courts"
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "tooltip": "Quarrels among the houses no longer stir the Forge-Rising."
+    }
+   ]
+  },
+  {
+   "key": "the_forge_companies",
+   "name": "The Forge-Companies",
+   "desc": "The houses form their men into companies under their own banners. Each carries its own anvil in a wagon behind.",
+   "icon": "levy_muster",
+   "x": 15,
+   "y": 7,
+   "days": 21,
+   "available": [
+    {
+     "at_war": true
+    }
+   ],
+   "ai": {
+    "base": 150
+   },
+   "filters": [
+    "army",
+    "war_support"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_drak_raise_companies"
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "flag": "zin_regional_drak_companies_raised"
+    },
+    {
+     "tooltip": "We may Raise Another Company."
+    }
+   ]
+  },
+  {
+   "key": "the_siege_smiths",
+   "name": "The Siege-Smiths",
+   "desc": "The forge-masters who made gates now make the engines to break them. The league's captains ask for them by name.",
+   "icon": "siege_trebuchet",
+   "x": 12,
+   "y": 8,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_forge_companies"
+    ]
+   ],
+   "available": [
+    {
+     "at_war": true
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "add_spirit": "siege_smiths"
+    },
+    {
+     "flag": "zin_regional_drak_siege_open"
+    },
+    {
+     "tooltip": "We may Forge Siege Engines."
+    }
+   ]
+  },
+  {
+   "key": "castronuro_held",
+   "name": "Castronuro Held",
+   "desc": "The walls of the forge-city are thickened with slag and old iron, and the cisterns are deepened.",
+   "icon": "fort_wall",
+   "x": 14,
+   "y": 8,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_forge_companies"
+    ]
+   ],
+   "available": [
+    {
+     "at_war": true
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "army",
+    "war_support"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "add_spirit": "castronuro_walls"
+    },
+    {
+     "raw": "activate_mission = zin_regional_drak_castronuro_stands"
+    }
+   ]
+  },
+  {
+   "key": "arms_on_the_road",
+   "name": "Arms on the Road",
+   "desc": "Wagons of new arms go up the road to the front every week, and the broken ones come back on the same wagons to be remade.",
+   "icon": "mine_cart",
+   "x": 12,
+   "y": 9,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_siege_smiths"
+    ]
+   ],
+   "available": [
+    {
+     "at_war": true
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "add_spirit": "wagons_of_arms"
+    },
+    {
+     "flag": "zin_regional_drak_road_arms"
+    },
+    {
+     "tooltip": "While we fight at Stabilo's side, our wagons of arms are counted against the debt."
+    }
+   ]
+  },
+  {
+   "key": "the_forge_levy",
+   "name": "The Forge Levy",
+   "desc": "The apprentices lay down their tongs and are given spears. The forges fall quiet for a part of the year.",
+   "icon": "spear_levy",
+   "x": 16,
+   "y": 8,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_forge_companies"
+    ]
+   ],
+   "available": [
+    {
+     "at_war": true
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "manpower"
+   ],
+   "effects": [
+    {
+     "event": "forge_levy_call"
+    }
+   ]
+  },
+  {
+   "key": "the_bronze_ox_command",
+   "name": "The Bronze Ox's Command",
+   "desc": "A joint command with the league: one horn for the march, one for the stand, and the Forge-Master at the league captain's side.",
+   "icon": "war_council_map",
+   "x": 18,
+   "y": 8,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_forge_companies"
+    ]
+   ],
+   "available": [
+    {
+     "at_war": true
+    },
+    {
+     "exists": "Stabilo"
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "timed_spirit": {
+      "key": "bronze_ox_command",
+      "days": 365
+     }
+    },
+    {
+     "opinion": {
+      "target": "Stabilo",
+      "modifier": "beside_the_ox",
+      "both_ways": true
+     }
+    },
+    {
+     "flag": "zin_regional_drak_ox_command"
+    },
+    {
+     "event_for": {
+      "country": "Stabilo",
+      "key": "ox_command_offered"
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_kings_debt_carried",
+   "name": "The King's Debt Carried",
+   "desc": "The King is dead, and the tallies he left behind fall upon the court that served him. The forge-houses carry the King's debt beside the league's.",
+   "icon": "dead_crown",
+   "x": 23,
+   "y": 7,
+   "days": 35,
+   "available": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    },
+    {
+     "flag": "zin_east_pledged"
+    },
+    {
+     "global_flag": "zin_afrit_dead"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_stabilo_add_debt",
+     "args": {
+      "value": 10
+     }
+    },
+    {
+     "call": "zin_regional_drak_add_will",
+     "args": {
+      "value": 10
+     }
+    },
+    {
+     "flag": "zin_regional_drak_cheap_installments"
+    },
+    {
+     "tooltip": "For five years an installment costs half as many arms."
+    }
+   ]
+  },
+  {
+   "key": "arms_for_the_heirs",
+   "name": "Arms for the Heirs",
+   "desc": "Every court that claims a piece of the King's lamp wants spears for the claim. Castronuro takes orders from them all.",
+   "icon": "tribute_chest",
+   "x": 21,
+   "y": 7,
+   "days": 35,
+   "available": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    },
+    {
+     "after": "1760.1.1"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 80
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "political_power": 100
+    },
+    {
+     "building": {
+      "type": "arms_factory",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "flag": "zin_regional_drak_armed_heirs"
+    },
+    {
+     "tooltip": "We may sell Arms for Both Sides even while the courts are only quarrelling."
+    }
+   ]
+  },
+  {
+   "key": "the_kalioths_heir_refused",
+   "name": "The Kalioth's Heir Refused",
+   "desc": "A claimant to the diadem of the Kalioth comes out of the chaos with a band of old overseers. Castronuro and Erco agree that no such man will ever sit.",
+   "icon": "crown_witnesses",
+   "x": 20,
+   "y": 8,
+   "days": 35,
+   "prerequisite": [
+    [
+     "arms_for_the_heirs"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    },
+    {
+     "flag": "zin_regional_drak_diadem_oath"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event": "kalioths_heir"
+    }
+   ]
+  },
+  {
+   "key": "the_collar_question",
+   "name": "The Collar Question",
+   "desc": "Plaventa asks whether Drak will be free or bound. The houses meet to give an answer that cannot be taken back.",
+   "icon": "two_crowns",
+   "x": 22,
+   "y": 8,
+   "days": 14,
+   "prerequisite": [
+    [
+     "arms_for_the_heirs",
+     "the_kings_debt_carried"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    },
+    {
+     "after": "1762.1.1"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 50
+    },
+    {
+     "tooltip": "The choice is open: join the Compact Crowned, or stay free."
+    },
+    {
+     "event": "collar_debate"
+    }
+   ]
+  },
+  {
+   "key": "into_the_compact",
+   "name": "Into the Compact",
+   "desc": "Drak signs the Compact. The debt is forgiven on the same page where the forges are given to the Crown of the Compact.",
+   "icon": "seal_royal",
+   "x": 21,
+   "y": 9,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_collar_question"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_free_forges"
+   ],
+   "available": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    },
+    {
+     "exists": "Stabilo"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 10,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_drak_join_compact"
+    }
+   ]
+  },
+  {
+   "key": "the_free_forges",
+   "name": "The Free Forges",
+   "desc": "Drak will stay outside any crown of cities. The debt will be paid or it will be broken, but it will not be traded for a seat in a hall.",
+   "icon": "forge_anvil",
+   "x": 23,
+   "y": 9,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_collar_question"
+    ]
+   ],
+   "mutually_exclusive": [
+    "into_the_compact"
+   ],
+   "available": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 90
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_free_forges"
+    },
+    {
+     "add_spirit": "free_forges"
+    },
+    {
+     "raw": "if = {\n\tlimit = { is_in_faction_with = STA }\n\tleave_faction = yes\n}"
+    },
+    {
+     "event_for": {
+      "country": "Stabilo",
+      "key": "free_forges_declared"
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_last_collar_melted",
+   "name": "The Last Collar Melted",
+   "desc": "The last collar of the Kalioth, kept for three hundred years in a chest, is carried to the furnace and cast into a bell.",
+   "icon": "hymn_choir",
+   "x": 23,
+   "y": 10,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_free_forges"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 80
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "stability": 0.05
+    },
+    {
+     "flag": "zin_regional_drak_bell"
+    },
+    {
+     "event": "the_bell"
+    }
+   ]
+  },
+  {
+   "key": "the_powder_forges",
+   "name": "The Powder Forges",
+   "desc": "The salt that thunders has been found. Castronuro's smiths, who have kept yellow stone dry for years, are the first to know what to do with it.",
+   "icon": "foundry_fire",
+   "x": 21,
+   "y": 10,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_free_forges",
+     "into_the_compact"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "research"
+   ],
+   "needs": [
+    "hook:thunder_salt"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_arms"
+      ],
+      "bonus": 0.6,
+      "uses": 2
+     }
+    },
+    {
+     "flag": "zin_regional_drak_powder"
+    }
+   ]
+  },
+  {
+   "key": "the_easts_gunsmiths",
+   "name": "The East's Gunsmiths",
+   "desc": "Every court of the East wants tubes of iron that throw fire, and no one makes them as well. Castronuro grows rich and watchful.",
+   "icon": "great_warship",
+   "x": 21,
+   "y": 11,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_powder_forges"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "industry"
+   ],
+   "needs": [
+    "hook:thunder_salt"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_drak_guns_open"
+    },
+    {
+     "opinion": {
+      "target": "Stabilo",
+      "modifier": "bought_at_the_moot",
+      "both_ways": true
+     }
+    },
+    {
+     "tooltip": "We may Sell Thunder-Tubes to any court not at war with us."
+    }
+   ]
+  },
+  {
+   "key": "the_gunsmiths_guild",
+   "name": "The Gunsmiths' Guild",
+   "desc": "A guild is chartered abroad under Castronuro's seal. Its masters teach for a price, and send half of it home.",
+   "icon": "guild_hall",
+   "x": 21,
+   "y": 12,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_easts_gunsmiths"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_drak_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "research"
+   ],
+   "needs": [
+    "hook:thunder_salt"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_arms"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "add_spirit": "gunsmiths_guild"
+    }
+   ]
+  }
+ ]
+}

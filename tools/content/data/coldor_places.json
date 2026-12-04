@@ -1,0 +1,154 @@
+{
+  "note": "The realms and places Coldor's reworked tree needs that today's map and roster do not have (docs/plans/coldor_rework/plan.md, approved by the lead under owner answer 286). The roster v2 owner fills a realm's tag once it is on the roster; the world lane fills a place's site once tools/content/data/sites.json names it. A row of the tree or its decisions that needs an entry still empty is left out of the compiled game (lib/focus_model.mjs dropPending); focus_pending.test.mjs lists them and fails on any entry left empty once its realm or site exists. Nothing here invents a stand-in state. A hook is a peoples' system the tree calls that is not built yet; its owner sets ready once it is, and the row that needs it (hook:<key>) waits like a pending realm.",
+  "pending_until": [
+    "roster_v2"
+  ],
+  "realms": {
+    "naepu": {
+      "name": "Naepu",
+      "tag": "FEA",
+      "source": "roster v2 renames Fearno to Naepu (answer 278); the tag exists today",
+      "role": "the Hall of Many Lords and its seven lords"
+    },
+    "hendair": {
+      "name": "Hendair",
+      "tag": null,
+      "source": "roster v2",
+      "role": "the iron box; the Hall's Own Fire"
+    },
+    "grindok": {
+      "name": "Grindok",
+      "tag": null,
+      "source": "roster v2",
+      "role": "the beacon line on the sea-ice"
+    },
+    "faaennar": {
+      "name": "Faaennar",
+      "tag": null,
+      "source": "roster v2",
+      "role": "Melkgard's ally of the plain; the Free Plain"
+    },
+    "belor": {
+      "name": "Belor",
+      "tag": null,
+      "source": "roster v2",
+      "role": "the keepers who carried a coal out of the hall"
+    },
+    "holomar": {
+      "name": "Holomar",
+      "tag": null,
+      "source": "roster v2",
+      "role": "the Split Tally; the buy-outs"
+    },
+    "udrav": {
+      "name": "Udrav",
+      "tag": null,
+      "source": "roster v2 (hidden until found)",
+      "role": "the Unchained Steadings"
+    },
+    "veheland": {
+      "name": "Veheland",
+      "tag": null,
+      "source": "roster v2",
+      "role": "the western dam"
+    },
+    "greefe": {
+      "name": "Greefe",
+      "tag": null,
+      "source": "roster v2",
+      "role": "the reef pilots"
+    },
+    "olsuaon": {
+      "name": "Olsuaon",
+      "tag": null,
+      "source": "roster v2",
+      "role": "the troll-watch of the massif"
+    },
+    "essenus": {
+      "name": "Essenus",
+      "tag": null,
+      "source": "roster v2",
+      "role": "the herd road's giants; the contest of stones"
+    },
+    "titanos": {
+      "name": "Titanos",
+      "tag": "NIV",
+      "source": "roster v2 names the giants' realm Nivaros (NIV); the realm file writes Titanos, Nivaros staying the giants' own name for their heights (answers 116, 158)",
+      "role": "the Frost-King's hall; the Giants' Toll"
+    }
+  },
+  "places": {
+    "whitemere": {
+      "name": "Whitemere",
+      "kind": "state",
+      "site": null,
+      "source": "the world lane (the Faaennar plain)",
+      "role": "Carry the Fandan's war goal"
+    },
+    "tawrahuz": {
+      "name": "Tawrahuz",
+      "kind": "state",
+      "site": null,
+      "source": "the world lane (the Faaennar plain)",
+      "role": "Carry the Fandan's war goal"
+    },
+    "melkmargtolv": {
+      "name": "Melkmargtolv",
+      "kind": "state",
+      "site": null,
+      "source": "the world lane (the Faaennar plain)",
+      "role": "Carry the Fandan's war goal"
+    },
+    "alorio": {
+      "name": "Alorio",
+      "kind": "state",
+      "site": null,
+      "source": "the world lane (the shipwrights' coast)",
+      "role": "the Shipwrights of Alorio"
+    }
+  },
+  "hooks": {
+    "raid_state": {
+      "name": "zin_pp_raid_state",
+      "ready": false,
+      "source": "the peoples' systems lane (docs/specs/04_mechanics/peoples/00_framework.md)",
+      "role": "Raid the Keel-Halls"
+    },
+    "settle_wild": {
+      "name": "zin_pp_settle_wild and zin_pp_men_settle_open",
+      "ready": false,
+      "source": "the peoples' systems lane (men.md, 00_framework.md)",
+      "role": "Free Men of the North's Charter a Settlement"
+    },
+    "giants": {
+      "name": "zin_pp_giants_contest_open and zin_pp_giants_stone_set",
+      "ready": false,
+      "source": "the peoples' systems lane (giants.md)",
+      "role": "The Herd-Road Toll"
+    },
+    "trolls": {
+      "name": "zin_pp_trolls_toll_open",
+      "ready": false,
+      "source": "the peoples' systems lane (trolls.md)",
+      "role": "The Troll's Bargain"
+    },
+    "orcs": {
+      "name": "zin_pp_orcs_tribute_open",
+      "ready": false,
+      "source": "the peoples' systems lane (orcs.md)",
+      "role": "The Keel-Halls' tusk-tribute"
+    },
+    "yeti": {
+      "name": "zin_pp_yeti_range_state",
+      "ready": false,
+      "source": "the peoples' systems lane (yeti.md)",
+      "role": "Trackers in the Snow"
+    },
+    "fealty": {
+      "name": "zin_pp_men_add_fealty",
+      "ready": false,
+      "source": "the peoples' systems lane (men.md)",
+      "role": "the Three Voices, the Iron Hall crisis and the taken embers"
+    }
+  }
+}

@@ -1,0 +1,226 @@
+{
+ "id": "k82-15",
+ "grid": [
+  5,
+  5
+ ],
+ "model": "gpt-6-luna",
+ "provider": "chatgpt_login",
+ "candidate": "interface_pictograms.sheet_k82_15-v1",
+ "artifact": "interface_pictograms.sheet_k82_15-v1-p1",
+ "processed": "docs/assets/interface_pictograms/processed_png/sheet_k82_15-v1-p1.png",
+ "sha256": "ca2a2c20a9f0160e35926923f498f87df2680daadd0dd97db50c44593e946e64",
+ "providerRequest": "resp_0261006d3980fd81016aedb227f69c87d29cda3940922da89f",
+ "idempotencyKey": "k82-sheet-15",
+ "anchors": [
+  "art/source/ui/reskin/icons-w4-war.png",
+  "art/source/ui/reskin/icons-w4-host.png",
+  "art/source/ui/reskin/ui-chrome-chancery.png",
+  "art/source/ui/pictograms/sheets/k82-02.png",
+  "art/source/ui/pictograms/sheets/k82-04.png"
+ ],
+ "approval": "apr-bc49529af4493ab6",
+ "reviewer": "claude-k82-pictograms",
+ "reviewedAt": "2026-11-06T12:03:43.000Z",
+ "cells": [
+  {
+   "key": "role_knight_heavy",
+   "subject": "a knight in full plate on a barded warhorse"
+  },
+  {
+   "key": "role_flame_lance",
+   "subject": "a lance with a flaming tip"
+  },
+  {
+   "key": "miss_essence",
+   "subject": "an empty essence vial with a red warning glow"
+  },
+  {
+   "key": "miss_timber",
+   "subject": "a stack of timber planks with a red warning glow"
+  },
+  {
+   "key": "miss_horses",
+   "subject": "an iron horseshoe with a red warning glow"
+  },
+  {
+   "key": "miss_stone",
+   "subject": "a cut stone block with a red warning glow"
+  },
+  {
+   "key": "miss_iron",
+   "subject": "an iron ingot with a red warning glow"
+  },
+  {
+   "key": "miss_gold",
+   "subject": "a gold nugget with a red warning glow"
+  },
+  {
+   "key": "miss_grain",
+   "subject": "a grain sheaf with a red warning glow"
+  },
+  {
+   "key": "log_attack_ours",
+   "subject": "a sword with a green arrow"
+  },
+  {
+   "key": "log_attack_theirs",
+   "subject": "a red sword striking down"
+  },
+  {
+   "key": "log_defend_ours",
+   "subject": "a shield with a green arrow"
+  },
+  {
+   "key": "log_defend_theirs",
+   "subject": "a dark blue gauntlet pushing against a shield"
+  },
+  {
+   "key": "red_x",
+   "subject": "a bold red X of two crossed bars"
+  },
+  {
+   "key": "sort_amount",
+   "subject": "a pile of crates"
+  },
+  {
+   "key": "sort_cost",
+   "subject": "a balance scale weighing coins"
+  },
+  {
+   "key": "spirit_trade_war",
+   "subject": "a corsair seizing a merchant's cargo"
+  },
+  {
+   "key": "seized_arms",
+   "subject": "a pile of captured spears, shields and a helm"
+  },
+  {
+   "key": "faction_new",
+   "subject": "two clasped gauntlets with a green plus mark"
+  },
+  {
+   "key": "faction_end",
+   "subject": "two crossed banners struck through by a red bar"
+  },
+  {
+   "key": "faction_standard",
+   "subject": "a plain bronze faction standard on a pole"
+  },
+  {
+   "key": "rule_war_horn",
+   "subject": "a war horn being blown"
+  },
+  {
+   "key": "rule_offering",
+   "subject": "a sword laid across a sack of grain as an offering"
+  },
+  {
+   "key": "rule_dismiss",
+   "subject": "a pointing hand sending someone away"
+  },
+  {
+   "key": "rule_exile",
+   "subject": "a cloaked lord walking away with a staff"
+  }
+ ],
+ "reject": [
+  "seized_arms",
+  "faction_end"
+ ],
+ "textures": {
+  "gfx/interface/missing_resources_strip.dds": [
+   "miss_essence",
+   "miss_timber",
+   "miss_horses",
+   "miss_stone",
+   "miss_iron",
+   "miss_gold",
+   "miss_grain"
+  ],
+  "gfx/interface/combatlog_atk_def.dds": [
+   "log_attack_ours",
+   "log_attack_theirs",
+   "log_defend_ours",
+   "log_defend_theirs"
+  ],
+  "gfx/interface/equipmentdesigner/tanks/module_requirements.dds": [
+   "red_x",
+   "status_ready"
+  ],
+  "gfx/interface/international_market/sort_amount.dds": [
+   "sort_amount",
+   [
+    "plate_hover",
+    "sort_amount"
+   ],
+   [
+    "plate_press",
+    "sort_amount"
+   ]
+  ],
+  "gfx/interface/international_market/sort_cost.dds": [
+   "sort_cost",
+   [
+    "plate_hover",
+    "sort_cost"
+   ],
+   [
+    "plate_press",
+    "sort_cost"
+   ]
+  ],
+  "gfx/interface/officer_corp/spirits/spirit_idea_trade_interdiction.dds": [
+   "spirit_trade_war"
+  ],
+  "gfx/interface/create_faction_button.dds": [
+   "faction_new"
+  ],
+  "gfx/interface/factions/faction_logos/faction_logo_generic_miniature.dds": [
+   "faction_standard"
+  ],
+  "gfx/interface/factions/faction_logos/faction_logo_generic_democratic_miniature.dds": [
+   "faction_standard"
+  ],
+  "gfx/interface/factions/rule_icons/rule_groups/call_to_war_rules.dds": [
+   "rule_war_horn"
+  ],
+  "gfx/interface/factions/rule_icons/rule_groups/contribution_rules.dds": [
+   "rule_offering"
+  ],
+  "gfx/interface/factions/rule_icons/rule_groups/dismissal_rules.dds": [
+   "rule_dismiss"
+  ],
+  "gfx/interface/factions/rule_icons/rule_groups/government_in_exile_rules.dds": [
+   "rule_exile"
+  ],
+  "gfx/interface/factions/ui/call_to_war_rules_filter.dds": [
+   "rule_war_horn",
+   [
+    "plate_select",
+    "rule_war_horn"
+   ]
+  ],
+  "gfx/interface/factions/ui/change_leader_rules_filter.dds": [
+   "leaders_three",
+   [
+    "plate_select",
+    "leaders_three"
+   ]
+  ],
+  "gfx/interface/factions/ui/contribution_rule_filter.dds": [
+   "rule_offering",
+   [
+    "plate_select",
+    "rule_offering"
+   ]
+  ],
+  "gfx/interface/factions/ui/dismissal_rules_filter.dds": [
+   "rule_dismiss",
+   [
+    "plate_select",
+    "rule_dismiss"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,755 @@
+{
+  "asset_id": "flags_v3.SKU_council",
+  "family": "flag",
+  "generated_at": "2026-11-28T16:05:27Z",
+  "last_install": {
+    "approval_id": "apr-5bcf8e72147dbfb6",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/SKU_council.tga",
+        "pixels_sha256": "33739c1ed0ed6ed7dfb98a993d6a7d8f9ae78d2215340f06ebb73829724d94ee",
+        "sha256": "bd079a9926b590af0161533105583eda686a98602ecc0b6b20a6fa8699b60854"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/SKU_council.tga",
+        "pixels_sha256": "5fbe38da555e5f029beb98ac0c12c15e397a9f71227f4b307f7d00700f572ab3",
+        "sha256": "ff1e0c5a129c291ffd3a6404033c52da5ad4bcb82d6633d679c4bc12637e122f"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/SKU_council.tga",
+        "pixels_sha256": "dd10bbacff8501c9d68734e64ab0c11107b5311407a36ee0bc67deabe7b9b313",
+        "sha256": "49cff366bf6c9618efca5ccc3a50673c8776117258923f255bf77796c66aa573"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.SKU_democratic-v1-p2"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.SKU_council",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "9f6bbff20fefaebd83fe6c8dab344bed807532ecc1993f4b04e459fbc7dcfee5",
+        "plan_id": "plan-9f6bbff20fefaebd",
+        "provider": "chatgpt_login"
+      },
+      "hash": "3669f21635335d18d3bb0c84c6524b5e66fb83eebb472c1253830c05c5ceb09b",
+      "kind": "plan_created",
+      "prev": "bc25e9f1f9a47dd330139ccf43ba2e74b8affb6504ed52b1ac350fc542975fd1",
+      "seq": 35067,
+      "ts": "2026-11-27T19:02:25Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.SKU_council",
+      "data": {
+        "asset_id": "flags_v3.SKU_council",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-SKU_democratic-v1",
+        "job_id": "job-f5010ab4ca34",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Light flag of Skurmash, a realm of zhavesh, painted in the manner of Etruscan tomb painting of Tarquinia (6th-4th century BC), with its underworld demons, chosen for beings bound to a funeral fire; cinder black, ash, ember red. Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. Paint flat, even colours exactly as named, edge to edge: no glow, halo, light rays or vignette, no darkening toward the edges, and no black where the flag names another colour. The flag:A smoke-pale field. One large ember-red cross patee with a cinder-black disc at its centre, and a broad ash-charcoal border of Etruscan running scroll..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "0899c7391a06be7b0d66170c5d58a2c00a2fcebee24426ce90bcdddb9dde087d",
+        "template": {
+          "asset": "SKU_council",
+          "asset_id": "flags_v3.SKU_council",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-SKU_democratic-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "9f6bbff20fefaebd83fe6c8dab344bed807532ecc1993f4b04e459fbc7dcfee5",
+          "plan_id": "plan-9f6bbff20fefaebd",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "e802911e3c59525678f035e19be44477db7a9ec662d2fecd49c8a1827ce16180",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/zafarnama_1436_china_campaign.jpg",
+              "role": "style_anchor",
+              "sha256": "2d9fb5f1d60f975f884c2c47a97a7412ba9910c0ddf04b6edb0bdbad62e0f862"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/zafarnama_1533_amlu_khan.jpg",
+              "role": "style_anchor",
+              "sha256": "1d44235123bcce9d399f43552ff24948ae295b315c9d1f941419a9740df4e2bc"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/mongol_banner_redraw_c1310.png",
+              "role": "style_anchor",
+              "sha256": "d5408fd94d45ed253a80999ec61e6449eb713244cdedd791c54ee94bacd87a95"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f022.jpg",
+              "role": "style_anchor",
+              "sha256": "947fb8c49de5ccb776300644b24c4560b43386429293f315d7ffb92b0c315adf"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f053.jpg",
+              "role": "style_anchor",
+              "sha256": "60fcb3c1bbbb3f793f9817eaeca7af53df1b359c2bc86a3bedce8a4461b7a0e1"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_flag_c1490_1701_redraw.png",
+              "role": "style_anchor",
+              "sha256": "aa2dbcb3ab8c0426892ee38f16f139824fcd93a2ea811d3d5653ff37497c640d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/golden_horde_catalan_1375.png",
+              "role": "style_anchor",
+              "sha256": "9a60b92828ca782f74ca99117544cfced8f94909c611be33f3fb1aeb059b98c1"
+            }
+          ],
+          "request_hash": "0899c7391a06be7b0d66170c5d58a2c00a2fcebee24426ce90bcdddb9dde087d",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "7f84f28542d54c50cf3031d548200e6fd2cd3c59cb07fc418401784598550754",
+      "kind": "job_intent",
+      "prev": "841d471e76b17270a2fa30f03b9c1d35823422e56e0e5518b44693aa535de8b2",
+      "seq": 35072,
+      "ts": "2026-11-27T19:02:32Z"
+    },
+    {
+      "artifact_id": "flags_v3.SKU_democratic-v1",
+      "asset_id": "flags_v3.SKU_council",
+      "data": {
+        "asset": "SKU_council",
+        "asset_id": "flags_v3.SKU_council",
+        "candidate_id": "flags_v3.SKU_democratic-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-SKU_democratic-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: low; image background: opaque; image output_format: png; revised prompt: Create exactly one standalone Hearts of Iron IV-style national flag, wide 3:2 rectangle, seen flat and straight-on, filling the image edge to edge. No pole, folds, shadow, setting, border outside flag, letters, texture, or aging. Field is a perfectly even smoke-pale warm ivory/ash tone (not grey), edge to edge. Inside the flag is a broad ash-charcoal border made of an Etruscan running-scroll meander motif: decorative repeated curling volutes and angular key-like turns, evenly laid around all four edges, distinctly ash-charcoal against the pale field, keeping the scroll motif bold and legible. Centered, very large ember-red cross pattée, with arms broadening toward their ends and rounded/flared heraldic tips; cinder-black circular disc exactly at its central intersection. Cross and disc dominate the center, both highly readable when reduced. Hand-painted Etruscan tomb-painting manner of Tarquinia, 6th–4th century BC: lively fine hand-drawn outlines of varying weight, archaic stylized forms, clear heraldic composition, flat even colors, restrained painted modeling only. Palette strictly smoke-pale, ash-charcoal, ember-red, cinder-black; no other colors, no gradients, no glow, no halo, no rays, no vignette, no darkening edges. Ensure field has no gaps or holes and all visual elements sit within a complete rectangular flag.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/SKU_democratic-v1.png",
+        "pixels_sha256": "2d4d2a1713e89f90a766b9b2de786b0680f894cde77655ce07c0759bf291f856",
+        "plan_hash": "9f6bbff20fefaebd83fe6c8dab344bed807532ecc1993f4b04e459fbc7dcfee5",
+        "plan_id": "plan-9f6bbff20fefaebd",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "e802911e3c59525678f035e19be44477db7a9ec662d2fecd49c8a1827ce16180",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_0033ca24fab6db6b016b09d3c9c07087d28996cc672977763d",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/zafarnama_1436_china_campaign.jpg",
+            "role": "style_anchor",
+            "sha256": "2d9fb5f1d60f975f884c2c47a97a7412ba9910c0ddf04b6edb0bdbad62e0f862"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/zafarnama_1533_amlu_khan.jpg",
+            "role": "style_anchor",
+            "sha256": "1d44235123bcce9d399f43552ff24948ae295b315c9d1f941419a9740df4e2bc"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/mongol_banner_redraw_c1310.png",
+            "role": "style_anchor",
+            "sha256": "d5408fd94d45ed253a80999ec61e6449eb713244cdedd791c54ee94bacd87a95"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f022.jpg",
+            "role": "style_anchor",
+            "sha256": "947fb8c49de5ccb776300644b24c4560b43386429293f315d7ffb92b0c315adf"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f053.jpg",
+            "role": "style_anchor",
+            "sha256": "60fcb3c1bbbb3f793f9817eaeca7af53df1b359c2bc86a3bedce8a4461b7a0e1"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_flag_c1490_1701_redraw.png",
+            "role": "style_anchor",
+            "sha256": "aa2dbcb3ab8c0426892ee38f16f139824fcd93a2ea811d3d5653ff37497c640d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/golden_horde_catalan_1375.png",
+            "role": "style_anchor",
+            "sha256": "9a60b92828ca782f74ca99117544cfced8f94909c611be33f3fb1aeb059b98c1"
+          }
+        ],
+        "request_hash": "0899c7391a06be7b0d66170c5d58a2c00a2fcebee24426ce90bcdddb9dde087d",
+        "sha256": "47a1bb1ab3c26fba43e7250777a5e2bed79510fddf7368daeb823e63aa9f341c",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 12197,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 316,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 12513
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "1a3af23f1a00044ae6ff75c6430b445f7214f66616614c743171893b6a748252",
+      "kind": "generated",
+      "prev": "4e374f0af6ae2b7f8cff6d71c37e2e65221d31b71d9ab0f1339574b02c0f2442",
+      "seq": 35204,
+      "ts": "2026-11-27T19:05:42Z"
+    },
+    {
+      "artifact_id": "flags_v3.SKU_democratic-v1",
+      "asset_id": "flags_v3.SKU_council",
+      "data": {
+        "candidate_id": "flags_v3.SKU_democratic-v1",
+        "job_id": "job-f5010ab4ca34",
+        "outcome": "completed"
+      },
+      "hash": "44c6ee1719b84f76ccb7595725ebd966da72c4c866f89911a6c4a9872ae9b43a",
+      "kind": "job_ended",
+      "prev": "1a3af23f1a00044ae6ff75c6430b445f7214f66616614c743171893b6a748252",
+      "seq": 35205,
+      "ts": "2026-11-27T19:05:42Z"
+    },
+    {
+      "artifact_id": "flags_v3.SKU_democratic-v1-p1",
+      "asset_id": "flags_v3.SKU_council",
+      "data": {
+        "artifact_id": "flags_v3.SKU_democratic-v1-p1",
+        "asset_id": "flags_v3.SKU_council",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/SKU_democratic-v1-p1_medium.png",
+            "pixels_sha256": "5fbe38da555e5f029beb98ac0c12c15e397a9f71227f4b307f7d00700f572ab3",
+            "sha256": "d16915ab294de0b7a07958d119f5f8fdd103a4ad4e7355657ee2eb52e888b3df",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/SKU_democratic-v1-p1_small.png",
+            "pixels_sha256": "dd10bbacff8501c9d68734e64ab0c11107b5311407a36ee0bc67deabe7b9b313",
+            "sha256": "d9ec8e0b2d49abb3f33f386781ca3b0c164159c80f8a46a5d7c7eab3fb2c5a47",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/SKU_democratic-v1-p1.png",
+        "pixels_sha256": "33739c1ed0ed6ed7dfb98a993d6a7d8f9ae78d2215340f06ebb73829724d94ee",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "2d4d2a1713e89f90a766b9b2de786b0680f894cde77655ce07c0759bf291f856",
+              "name": "flag_ladder",
+              "output_sha256": "33739c1ed0ed6ed7dfb98a993d6a7d8f9ae78d2215340f06ebb73829724d94ee"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "2e96747f8426e481104e1ed6697c6714ad55c3e4910bbd6fc25d9b30f5ac641f",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.SKU_democratic-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "2d4d2a1713e89f90a766b9b2de786b0680f894cde77655ce07c0759bf291f856",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "2d4d2a1713e89f90a766b9b2de786b0680f894cde77655ce07c0759bf291f856",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "03ec18c2231b3e4f63593e49c7c07458acdf0fb6b7e9e814897511496213b4e4",
+      "kind": "processed",
+      "prev": "fdbfdbd79cbb0caa8f3103481533acc9f414b3cc7cdf46b1f6c16e2241162f0c",
+      "seq": 35210,
+      "ts": "2026-11-27T19:05:44Z"
+    },
+    {
+      "artifact_id": "flags_v3.SKU_democratic-v1-p1",
+      "asset_id": "flags_v3.SKU_council",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "hue_yellow",
+                  "z": 3.39
+                },
+                {
+                  "dimension": "edge_density",
+                  "z": 1.939
+                },
+                {
+                  "dimension": "saturation_mean",
+                  "z": -1.393
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.138
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.14, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "f614372c4333e79f9016eeb9a761e14394c68e6fe75b28354119796e664c61de",
+        "status": "pass",
+        "target": "flags_v3.SKU_democratic-v1-p1",
+        "warnings": 0
+      },
+      "hash": "fa291e55fe09e3a115c26e9f05296802c39a3640d5483a6e408ebe9bb6e65497",
+      "kind": "validated",
+      "prev": "7f02a0c67f028f695c714bc52562e40f9f3bbb4e082eff8b3a92981ab5626b2e",
+      "seq": 35230,
+      "ts": "2026-11-27T19:06:00Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.SKU_council",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "be5a8074e5d41b305ee361c2215dc2283feb424eb80e7a16ade084b6b121e384",
+        "plan_id": "plan-be5a8074e5d41b30",
+        "provider": "chatgpt_login"
+      },
+      "hash": "3cea45aae52e7d5e7254f19276751053c5a7141c019f6e8b21fd629e9ddbb440",
+      "kind": "plan_created",
+      "prev": "84ab56672bcadebaaa4887624b46439167061313d1adad92ed00668875d10474",
+      "seq": 36344,
+      "ts": "2026-11-27T19:34:24Z"
+    },
+    {
+      "artifact_id": "flags_v3.SKU_democratic-v1-p2",
+      "asset_id": "flags_v3.SKU_council",
+      "data": {
+        "artifact_id": "flags_v3.SKU_democratic-v1-p2",
+        "asset_id": "flags_v3.SKU_council",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/SKU_democratic-v1-p2_medium.png",
+            "pixels_sha256": "5fbe38da555e5f029beb98ac0c12c15e397a9f71227f4b307f7d00700f572ab3",
+            "sha256": "d16915ab294de0b7a07958d119f5f8fdd103a4ad4e7355657ee2eb52e888b3df",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/SKU_democratic-v1-p2_small.png",
+            "pixels_sha256": "dd10bbacff8501c9d68734e64ab0c11107b5311407a36ee0bc67deabe7b9b313",
+            "sha256": "d9ec8e0b2d49abb3f33f386781ca3b0c164159c80f8a46a5d7c7eab3fb2c5a47",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/SKU_democratic-v1-p2.png",
+        "pixels_sha256": "33739c1ed0ed6ed7dfb98a993d6a7d8f9ae78d2215340f06ebb73829724d94ee",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "2d4d2a1713e89f90a766b9b2de786b0680f894cde77655ce07c0759bf291f856",
+              "name": "flag_ladder",
+              "output_sha256": "33739c1ed0ed6ed7dfb98a993d6a7d8f9ae78d2215340f06ebb73829724d94ee"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 2,
+        "sha256": "2e96747f8426e481104e1ed6697c6714ad55c3e4910bbd6fc25d9b30f5ac641f",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.SKU_democratic-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "2d4d2a1713e89f90a766b9b2de786b0680f894cde77655ce07c0759bf291f856",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "2d4d2a1713e89f90a766b9b2de786b0680f894cde77655ce07c0759bf291f856",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "9986f6c9cc0b054896006c6718a305a4c073564964530a9f64e39f7902dd103d",
+      "kind": "processed",
+      "prev": "00789b68026b4e90555a3af7f48050f9194618807712f53c13d66f5605d9043b",
+      "seq": 36353,
+      "ts": "2026-11-27T19:34:29Z"
+    },
+    {
+      "artifact_id": "flags_v3.SKU_democratic-v1-p2",
+      "asset_id": "flags_v3.SKU_council",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "hue_yellow",
+                  "z": 3.39
+                },
+                {
+                  "dimension": "edge_density",
+                  "z": 1.939
+                },
+                {
+                  "dimension": "saturation_mean",
+                  "z": -1.393
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.138
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.14, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "f614372c4333e79f9016eeb9a761e14394c68e6fe75b28354119796e664c61de",
+        "status": "pass",
+        "target": "flags_v3.SKU_democratic-v1-p2",
+        "warnings": 0
+      },
+      "hash": "1701b7977aca47ae051245a10cb396b85336da7db1d83d276484fc61a985db82",
+      "kind": "validated",
+      "prev": "e37cf61a8a304377692f9790f0c9a56b6c5452241859417ac78690dcc823d67f",
+      "seq": 36371,
+      "ts": "2026-11-27T19:34:43Z"
+    },
+    {
+      "artifact_id": "flags_v3.SKU_democratic-v1-p2",
+      "asset_id": "flags_v3.SKU_council",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "f614372c4333e79f9016eeb9a761e14394c68e6fe75b28354119796e664c61de",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_SKU_democratic-v1-p2-preview-v1.png",
+        "sheet_sha256": "ff2d09728613aee12a69f58e169f0c595b874c6040d24655e2ccc0aadf333103",
+        "target": "flags_v3.SKU_democratic-v1-p2",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "ff7d7de9cf1cc9bd04afccbed4c974f34cd3a1a4573ce975ed1b7bd90fad279d",
+      "kind": "previewed",
+      "prev": "4635d72f91a9690cc4bd5c546a4f199d4d73e4115ec378e4a983e317864ee50e",
+      "seq": 53236,
+      "ts": "2026-11-28T16:01:00Z"
+    },
+    {
+      "artifact_id": "flags_v3.SKU_democratic-v1-p2",
+      "asset_id": "flags_v3.SKU_council",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-5bcf8e72147dbfb6",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "f614372c4333e79f9016eeb9a761e14394c68e6fe75b28354119796e664c61de",
+        "target": "flags_v3.SKU_democratic-v1-p2",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "a0b534f1c804acbff8d45610b2287c5623c576b5962e44d701be8c2c08b4e5a2",
+      "kind": "reviewed",
+      "prev": "ff7d7de9cf1cc9bd04afccbed4c974f34cd3a1a4573ce975ed1b7bd90fad279d",
+      "seq": 53237,
+      "ts": "2026-11-28T16:01:03Z"
+    },
+    {
+      "artifact_id": "flags_v3.SKU_democratic-v1-p2",
+      "asset_id": "flags_v3.SKU_council",
+      "data": {
+        "approval_id": "apr-5bcf8e72147dbfb6",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/SKU_council.tga",
+            "pixels_sha256": "33739c1ed0ed6ed7dfb98a993d6a7d8f9ae78d2215340f06ebb73829724d94ee",
+            "sha256": "bd079a9926b590af0161533105583eda686a98602ecc0b6b20a6fa8699b60854"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/SKU_council.tga",
+            "pixels_sha256": "5fbe38da555e5f029beb98ac0c12c15e397a9f71227f4b307f7d00700f572ab3",
+            "sha256": "ff1e0c5a129c291ffd3a6404033c52da5ad4bcb82d6633d679c4bc12637e122f"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/SKU_council.tga",
+            "pixels_sha256": "dd10bbacff8501c9d68734e64ab0c11107b5311407a36ee0bc67deabe7b9b313",
+            "sha256": "49cff366bf6c9618efca5ccc3a50673c8776117258923f255bf77796c66aa573"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.SKU_democratic-v1-p2"
+      },
+      "hash": "3012e1d175403ddf493352289e7e93243b5ff7c3db17ff0acaa36c9eef749f24",
+      "kind": "installed",
+      "prev": "f2bbf0940f58e2b5b7e1c4cf1680734b7f6699b29b6a8a89c84a3ad15a5148b7",
+      "seq": 53294,
+      "ts": "2026-11-28T16:05:26Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

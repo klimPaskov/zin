@@ -1,0 +1,100 @@
+{
+ "about": "The ten generated road tiles of the High Roads texture (owner decision K100), with the candidate each was copied unchanged from. tools/content/modules/high_roads.mjs checks every sha256 and every seam and transparency threshold of tools/content/data/high_roads.json before it stacks them.",
+ "stacking": {
+  "files": [
+   "gfx/models/supply/railroad.dds",
+   "gfx/models/supply/railroad_damaged.dds"
+  ],
+  "ops": [
+   "key magenta to alpha",
+   "cut to the road rows",
+   "lanczos3 resize to 64 px wide",
+   "centre in a 64 x 64 band",
+   "stack levels 1 to 5 top to bottom",
+   "dds a8r8g8b8 with a 9-level box mip chain"
+  ],
+  "blends": "nothing"
+ },
+ "tiles": [
+  {
+   "file": "art/source/high_roads/road_broken_1.png",
+   "id": "road_broken_1",
+   "candidate_id": "high_roads.road_broken_1-v1",
+   "plan_id": "plan-6f1b961587437fb4",
+   "prompt_sha256": "3330cc0a712c19799766c17f128d46b736453b88bbb15d62a2484d7c74b9a7fc",
+   "sha256": "4375a1e7265c686f0f1a4cb16fe72b4f216579651e94538817b06994969f7cb6"
+  },
+  {
+   "file": "art/source/high_roads/road_broken_2.png",
+   "id": "road_broken_2",
+   "candidate_id": "high_roads.road_broken_2-v1",
+   "plan_id": "plan-5d62eb0113f523c7",
+   "prompt_sha256": "d5fbeaf17dfa56b6a7922c897d5ee635558d4cf0ec676d90971e8d7caac4e403",
+   "sha256": "68f7698f2b4a83ceaa4e90827f00127a2c5a1b49d57e4a790c65c2fb21ab76b9"
+  },
+  {
+   "file": "art/source/high_roads/road_broken_3.png",
+   "id": "road_broken_3",
+   "candidate_id": "high_roads.road_broken_3-v1",
+   "plan_id": "plan-db38af22b64d51ef",
+   "prompt_sha256": "d6ec55d8ead0f29c8d4a33ab80c7a3e2bd3c22e4f376ff24156064aeb1bc7a56",
+   "sha256": "c656ccbdc118bb4fbca43ae2004d7b203282336219d059549e231b93d3bf327c"
+  },
+  {
+   "file": "art/source/high_roads/road_broken_4.png",
+   "id": "road_broken_4",
+   "candidate_id": "high_roads.road_broken_4-v1",
+   "plan_id": "plan-54416e6448650482",
+   "prompt_sha256": "f032e03add4658a7d35e61e2f9a1641373be9834508765e1a197cf3573d62ebb",
+   "sha256": "347fa7f1b4a4adca8f24f098a83e9a34a2b9a5bf5f5d5f75a880103391b9170d"
+  },
+  {
+   "file": "art/source/high_roads/road_broken_5.png",
+   "id": "road_broken_5",
+   "candidate_id": "high_roads.road_broken_5-v1",
+   "plan_id": "plan-75d7675c9fc563de",
+   "prompt_sha256": "20dcdd874ecf2e1db7425068b2c022f4bf2eb11214d2b34253207a4358c2fdd1",
+   "sha256": "fd054959118921d51d71b1d23890da98a85e13a1724ebf4395921152d6cd742e"
+  },
+  {
+   "file": "art/source/high_roads/road_intact_1.png",
+   "id": "road_intact_1",
+   "candidate_id": "high_roads.road_intact_1-v1",
+   "plan_id": "plan-b904eb03c4d5de38",
+   "prompt_sha256": "e439478c9a179ab37f0b7b489fd6e03fc5c34993977227f83528080fced72c19",
+   "sha256": "1d77f407ce537a16f7dc34ebddd25a38f5ab45f339682f188f887b7a7f161917"
+  },
+  {
+   "file": "art/source/high_roads/road_intact_2.png",
+   "id": "road_intact_2",
+   "candidate_id": "high_roads.road_intact_2-v1",
+   "plan_id": "plan-c5883a2314d16ce6",
+   "prompt_sha256": "4dcd72790ddaa0f0b28a0827942c62024e159d09aa1abfa598084079408b1675",
+   "sha256": "2649688273807f7a2ef7f5275aaf7def927e7053a7645f4b7ddb026c9796d5c8"
+  },
+  {
+   "file": "art/source/high_roads/road_intact_3.png",
+   "id": "road_intact_3",
+   "candidate_id": "high_roads.road_intact_3-v3",
+   "plan_id": "plan-321f962ee2748263",
+   "prompt_sha256": "687ec174eb248a3b7f95250be2aae21e59709dab867cece561ef8fa426e9bb71",
+   "sha256": "32adbdd883824c318740981a77636aaa2574baf3f2f726dcca9d291f9abe684c"
+  },
+  {
+   "file": "art/source/high_roads/road_intact_4.png",
+   "id": "road_intact_4",
+   "candidate_id": "high_roads.road_intact_4-v1",
+   "plan_id": "plan-843031bec11a757b",
+   "prompt_sha256": "03286d1c942929f8721573f22aeb385983e48ecd8776a7968dceede6ea50dfae",
+   "sha256": "eb0186388fd8e08d3bb4ca2e5a8e571f4e5ff74d55ba47d29363c9db5ffac324"
+  },
+  {
+   "file": "art/source/high_roads/road_intact_5.png",
+   "id": "road_intact_5",
+   "candidate_id": "high_roads.road_intact_5-v1",
+   "plan_id": "plan-4fb57d850ff2809f",
+   "prompt_sha256": "80f69facf2cbeed1c2012b086202a4135ded9569e748bc9afc1c38b8d1a0f27b",
+   "sha256": "ce91e698fb4bdd9ed91fc8bf472574ad07152a3ac6fa386eee540ce5646f1ce4"
+  }
+ ]
+}

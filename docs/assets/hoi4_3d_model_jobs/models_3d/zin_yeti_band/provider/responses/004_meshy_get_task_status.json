@@ -1,0 +1,18 @@
+{
+  "content": [
+    {
+      "text": "# Still Running\n\n[\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588] 99% \u2014 IN_PROGRESS (299s, 132 polls)\n\n**Task ID**: 01a1aefb-7e7d-7576-adda-4bb137ae2806\n**Waited**: 300s (this call's limit)\n\nThe task keeps running on Meshy: stopping the wait does not cancel it. Call `meshy_get_task_status` again with the same task_id to keep waiting. Meshy advises waiting at least 60 minutes from the task's creation before giving up; most tasks finish in a few minutes.",
+      "type": "text"
+    }
+  ],
+  "isError": true,
+  "structuredContent": {
+    "outcome": "TIMEOUT",
+    "poll_count": 132,
+    "progress": 99,
+    "status": "IN_PROGRESS",
+    "task_id": "01a1aefb-7e7d-7576-adda-4bb137ae2806",
+    "task_type": "image-to-3d",
+    "wait_time_seconds": 299
+  }
+}

@@ -1,0 +1,141 @@
+{
+ "id": "econ-overview-host",
+ "grid": [
+  5,
+  2
+ ],
+ "model": "gpt-6-luna",
+ "provider": "chatgpt_login",
+ "candidate": "economy_windows.overview_objects_host-v1",
+ "artifact": "economy_windows.overview_objects_host-v1",
+ "processed": "docs/assets/economy_windows/source_png/overview_objects_host-v1.png",
+ "sha256": "07081c83ebeafebe8597a1f0efb3f4466e7fc757e2f5e57128064f074f87adc5",
+ "providerRequest": "resp_0deb7f29bf4adf57016afa5c5137dc87d29de0fca31cd048f3",
+ "plan": "plan-e29ee1cd10a0c25f",
+ "idempotencyKey": "zin-econ-overview-objects-host-20261116-v1",
+ "anchors": [
+  "docs/assets/economy_windows/source_png/overview_modifiers_host_r3-v1.png"
+ ],
+ "approval": "lead ruling of 16 November 2026 (objects per meaning, every corner sign its own 10 x 10 layer; cut when the 1x picture passes the economy lane's eye)",
+ "reviewer": "lead",
+ "reviewedAt": "2026-11-16T09:00:00.000Z",
+ "prompt": "Create one Hearts of Iron IV GUI texture: An asset sheet of 10 separate interface icon objects, in an exact grid of 5 columns and 2 rows in reading order, each object centred in its own cell and filling most of it, with wide empty transparent gutters, nothing touching another object or a cell edge. Real transparent background everywhere (alpha), no drawn checkerboard. Redraw the objects of the attached icon sheet in exactly its style (the same flat pale gold and bone fills, heavy near-black outline, two or three flat tones, no texture, no gradient), but WITHOUT any sign: no plus, chevron, moon, hourglass or any small mark beside them; each cell holds the object alone, drawn bold for a tiny game icon. Items:\n1 a bronze spearhead pointing up\n2 a rolled war map scroll (bone)\n3 a digging spade, blade down\n4 a laurel wreath\n5 the griffin, side profile facing right, wings raised\n6 three spearheads side by side pointing up\n7 a marching boot of worn leather with a red split in its sole\n8 an empty slumped grain sack (bone)\n9 a full tied grain sack (gold)\n10 a war banner on a pole with plain stripes\nNo text, letters, numerals, logos, lions or real-world heraldry; no circle, ring, badge or plate; no scenery.\n\nRequirements:\n- Take the frame, outline and overall form from the style anchor images, not from a fixed family form; the size, transparency, margin and readability requirements here still apply.\n- The exact size is 1536x1024 pixels, and the texture fills it the way the element it is made for does.\n- Real transparent background (alpha), not a drawn checkerboard.\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: text; letters or numbers; watermark or signature; a drawn checkerboard pattern; a scene or a single object; perspective.\n\nProduce exactly one image.",
+ "derivation": "hoi4-imagegen economy_windows.overview_objects_host-v1, the raw candidate copied byte-identical (real alpha from the generator; no processing step)",
+ "note": "Economy lane, interface round 3 (K182): the army, navy and air overviews' stat icons, the modifier icons the engine draws by code in their stat cells.",
+ "cells": [
+  {
+   "key": "ovm_spearhead",
+   "subject": "a bronze spearhead pointing up"
+  },
+  {
+   "key": "ovm_scroll",
+   "subject": "a rolled war map scroll"
+  },
+  {
+   "key": "ovm_spade",
+   "subject": "a digging spade, blade down"
+  },
+  {
+   "key": "ovm_laurel",
+   "subject": "a laurel wreath"
+  },
+  {
+   "key": "ovm_griffin",
+   "subject": "the griffin, side profile facing right, wings raised"
+  },
+  {
+   "key": "ovm_spears",
+   "subject": "three spearheads side by side pointing up"
+  },
+  {
+   "key": "ovm_boot",
+   "subject": "a marching boot of worn leather with a red split in its sole"
+  },
+  {
+   "key": "ovm_sack_empty",
+   "subject": "an empty slumped grain sack"
+  },
+  {
+   "key": "ovm_sack_full",
+   "subject": "a full tied grain sack"
+  },
+  {
+   "key": "ovm_banner",
+   "subject": "a war banner on a pole with plain stripes"
+  }
+ ],
+ "textures": {
+  "gfx/interface/modifiers/MODIFIER_LAND_NIGHT_ATTACK.dds": [
+   {
+    "art": "ovm_spearhead",
+    "sign": "ovm_sign_moon"
+   }
+  ],
+  "gfx/interface/modifiers/MODIFIER_PLANNING_SPEED.dds": [
+   {
+    "art": "ovm_scroll",
+    "sign": "ovm_sign_up"
+   }
+  ],
+  "gfx/interface/modifiers/MODIFIER_MAX_PLANNING.dds": [
+   {
+    "art": "ovm_scroll",
+    "sign": "ovm_sign_plus"
+   }
+  ],
+  "gfx/interface/modifiers/MODIFIER_DIG_IN_SPEED.dds": [
+   {
+    "art": "ovm_spade",
+    "sign": "ovm_sign_up"
+   }
+  ],
+  "gfx/interface/modifiers/MODIFIER_MAX_DIG_IN.dds": [
+   {
+    "art": "ovm_spade",
+    "sign": "ovm_sign_plus"
+   }
+  ],
+  "gfx/interface/modifiers/MODIFIER_EXPERIENCE_LOSS_FACTOR.dds": [
+   {
+    "art": "ovm_laurel",
+    "sign": "ovm_sign_down"
+   }
+  ],
+  "gfx/interface/modifiers/MODIFIER_ARMY_BONUS_AIR_SUPERIORITY_FACTOR.dds": [
+   {
+    "art": "ovm_griffin",
+    "sign": "ovm_sign_plus"
+   }
+  ],
+  "gfx/interface/modifiers/MODIFIER_LAND_REINFORCE_RATE.dds": [
+   {
+    "art": "ovm_spears",
+    "sign": "ovm_sign_up"
+   }
+  ],
+  "gfx/interface/modifiers/MODIFIER_ATTRITION.dds": [
+   {
+    "art": "ovm_boot",
+    "sign": "ovm_sign_down"
+   }
+  ],
+  "gfx/interface/modifiers/MODIFIER_OUT_OF_SUPPLY.dds": [
+   {
+    "art": "ovm_sack_empty",
+    "sign": "ovm_sign_down"
+   }
+  ],
+  "gfx/interface/modifiers/MODIFIER_NO_SUPPLY_GRACE.dds": [
+   {
+    "art": "ovm_sack_full",
+    "sign": "ovm_sign_hourglass"
+   }
+  ],
+  "gfx/interface/modifiers/MODIFIER_ORG_LOSS_WHEN_MOVING.dds": [
+   {
+    "art": "ovm_banner",
+    "sign": "ovm_sign_down"
+   }
+  ]
+ }
+}

@@ -1,0 +1,2502 @@
+{
+ "about": "The start of 4A 1748 for Aenor's land and Lerendor's small realms (K179, K180), as data for the map lane. Design: docs/plans/aenor_fall/k180_gradual_fall.md sections 3 and 5 (accepted as the working design by the lead, 16 November 2026; all of it proposed until the owner reads it). Generated from tools/content/data/world/aenor_fall_realms.json (map write a5d5b5cea) and the K162 addendum's tags; state ids are those of that write and move with any renumbering.",
+ "howTo": [
+  "The map lane alone writes this, with its next write, in the state histories and the start write it already makes for the K162 layout.",
+  "For every row: owner and controller as given; add_core_of for every tag in `cores`; add_claim_by for every tag in `claims`; Aenor's core is NOT written where `cores` lacks AEN (the lapsed states).",
+  "Where `demilitarized` is true: `set_demilitarized_zone = yes` in the state history (vanilla 42-Rhineland.txt does the same).",
+  "Where `resistance` and `compliance` are given: `set_resistance` and `set_compliance` in the state history, and `start_resistance` with the `forcedResistance.occupied` tag; the fall's script forces it on (force_enable_resistance with occupier and occupied) at game start for these rows, because a state history alone may not start resistance on an owned state (game test G1).",
+  "Rows with `seizedAtFirstCrack` stay Aenor's at the start; T1 moves them at the first crack. The two `pledged` rows start owned and controlled by Konori and Kunhrim: Aenor starts with 123 states.",
+  "Lerendor's side is given as rules per realm in `lerendor`, because its state ids change with the map lane's write of Eilaar and Lerendor; apply them to every state of each realm after that write.",
+  "Checks the map lane already runs still hold: no exclave at any stage of the fall, no release that cuts Aenor, every realm releasable from its cores (the rootless realms become releasable only once named in play, by design)."
+ ],
+ "counts": {
+  "sworn": 82,
+  "lapsed": 9,
+  "pledged": 2,
+  "rootless": 32
+ },
+ "states": [
+  {
+   "state": 241,
+   "name": "Parim's Lake Shore",
+   "realm": "R55",
+   "realmName": "Lumeras",
+   "tag": "LMR",
+   "ring": 1,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "LMR"
+   ],
+   "claims": [],
+   "demilitarized": true,
+   "treaty": "the Lamp's Peace (4A 1735)"
+  },
+  {
+   "state": 449,
+   "name": "Parim's Lake Bluff",
+   "realm": "R59",
+   "realmName": "Izepael",
+   "tag": "IZP",
+   "ring": 1,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "IZP"
+   ],
+   "claims": [],
+   "demilitarized": true,
+   "treaty": "the Lamp's Peace (4A 1735)"
+  },
+  {
+   "state": 651,
+   "name": "Orolit",
+   "realm": "R10",
+   "realmName": "Otesel",
+   "tag": "OTS",
+   "ring": 8,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "OTS"
+   ],
+   "claims": [
+    "ARO"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 652,
+   "name": "Flintridge",
+   "realm": "R10",
+   "realmName": "Otesel",
+   "tag": "OTS",
+   "ring": 8,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "OTS"
+   ],
+   "claims": [
+    "ARO"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 655,
+   "name": "Masetetume",
+   "realm": "R11",
+   "realmName": "Isasul",
+   "tag": "ISL",
+   "ring": 8,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "ISL"
+   ],
+   "claims": [
+    "IFO"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 656,
+   "name": "Naozukaer",
+   "realm": "R18",
+   "realmName": "Infous",
+   "tag": "IFO",
+   "ring": 7,
+   "seat": true,
+   "hold": "lapsed",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "IFO"
+   ],
+   "claims": [],
+   "demilitarized": false,
+   "resistance": 11,
+   "compliance": 40,
+   "forcedResistance": {
+    "occupier": "AEN",
+    "occupied": "IFO"
+   }
+  },
+  {
+   "state": 706,
+   "name": "Naizim",
+   "realm": null,
+   "tag": null,
+   "ring": null,
+   "seat": false,
+   "hold": "pledged",
+   "owner": "KON",
+   "controller": "KON",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [],
+   "demilitarized": false,
+   "pledge": "the Truce of the Remount (4A 1664): pledged for the unpaid remount money",
+   "resistance": 3,
+   "compliance": 60,
+   "forcedResistance": {
+    "occupier": "KON",
+    "occupied": "AEN"
+   }
+  },
+  {
+   "state": 707,
+   "name": "Verdalith",
+   "realm": "R27",
+   "realmName": "Suvel",
+   "tag": "SVL",
+   "ring": 6,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "SVL"
+   ],
+   "claims": [
+    "LEI"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 708,
+   "name": "Karunmos",
+   "realm": "R38",
+   "realmName": "Dolosem",
+   "tag": "DLS",
+   "ring": 5,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "DLS"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 712,
+   "name": "Verdizan",
+   "realm": "R28",
+   "realmName": "Otetol",
+   "tag": "OTT",
+   "ring": 6,
+   "seat": false,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "OTT"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 741,
+   "name": "Kuthathol",
+   "realm": "R44",
+   "realmName": "Kesuras",
+   "tag": "KES",
+   "ring": 4,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "KES"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 744,
+   "name": "Izekarunar",
+   "realm": "R16",
+   "realmName": "Leimon",
+   "tag": "LEI",
+   "ring": 7,
+   "seat": false,
+   "hold": "lapsed",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "LEI"
+   ],
+   "claims": [],
+   "demilitarized": false,
+   "resistance": 11,
+   "compliance": 40,
+   "forcedResistance": {
+    "occupier": "AEN",
+    "occupied": "LEI"
+   }
+  },
+  {
+   "state": 745,
+   "name": "Dumizim",
+   "realm": "R16",
+   "realmName": "Leimon",
+   "tag": "LEI",
+   "ring": 7,
+   "seat": true,
+   "hold": "lapsed",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "LEI"
+   ],
+   "claims": [],
+   "demilitarized": false,
+   "resistance": 11,
+   "compliance": 40,
+   "forcedResistance": {
+    "occupier": "AEN",
+    "occupied": "LEI"
+   }
+  },
+  {
+   "state": 746,
+   "name": "Albesuledael",
+   "realm": "R15",
+   "realmName": "Baelen",
+   "tag": "BLE",
+   "ring": 7,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "BLE"
+   ],
+   "claims": [
+    "LEI"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 748,
+   "name": "Albulanetume",
+   "realm": "R17",
+   "realmName": "Draneras",
+   "tag": "DRR",
+   "ring": 7,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "DRR"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 749,
+   "name": "Dranetetume",
+   "realm": "R36",
+   "realmName": "Aurekaer",
+   "tag": "ARK",
+   "ring": 5,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "ARK"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 750,
+   "name": "Maselitetume",
+   "realm": "R36",
+   "realmName": "Aurekaer",
+   "tag": "ARK",
+   "ring": 5,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "ARK"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 751,
+   "name": "Dranizesul",
+   "realm": "R25",
+   "realmName": "Vurnel",
+   "tag": "VRL",
+   "ring": 6,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "VRL"
+   ],
+   "claims": [
+    "LEI"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 753,
+   "name": "Izebaelon",
+   "realm": "R26",
+   "realmName": "Sulen",
+   "tag": "SNE",
+   "ring": 6,
+   "seat": true,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "SNE"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 754,
+   "name": "Kauraretume",
+   "realm": "R37",
+   "realmName": "Geran",
+   "tag": "GAE",
+   "ring": 5,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "GAE"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 755,
+   "name": "Nimetalor",
+   "realm": "R25",
+   "realmName": "Vurnel",
+   "tag": "VRL",
+   "ring": 6,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "VRL"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 756,
+   "name": "Clovermoor",
+   "realm": "R44",
+   "realmName": "Kesuras",
+   "tag": "KES",
+   "ring": 4,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "KES"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 757,
+   "name": "Oror",
+   "realm": "R35",
+   "realmName": "Uleman",
+   "tag": "ULM",
+   "ring": 5,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "ULM"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 758,
+   "name": "Talizar",
+   "realm": "R37",
+   "realmName": "Geran",
+   "tag": "GAE",
+   "ring": 5,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "GAE"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 759,
+   "name": "Wendador",
+   "realm": "R43",
+   "realmName": "Tumard",
+   "tag": "TUD",
+   "ring": 4,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "TUD"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 760,
+   "name": "Nimizetume",
+   "realm": "R35",
+   "realmName": "Uleman",
+   "tag": "ULM",
+   "ring": 5,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "ULM"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 761,
+   "name": "Lorerudetume",
+   "realm": "R43",
+   "realmName": "Tumard",
+   "tag": "TUD",
+   "ring": 4,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "TUD"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 857,
+   "name": "Izedarar",
+   "realm": "R11",
+   "realmName": "Isasul",
+   "tag": "ISL",
+   "ring": 8,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "ISL"
+   ],
+   "claims": [
+    "IFO"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 859,
+   "name": "Thornfield",
+   "realm": "R19",
+   "realmName": "Nolkesir",
+   "tag": "NLS",
+   "ring": 7,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "NLS"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 860,
+   "name": "Nimehil",
+   "realm": "R19",
+   "realmName": "Nolkesir",
+   "tag": "NLS",
+   "ring": 7,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "NLS"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 870,
+   "name": "Nimevenetume",
+   "realm": "R40",
+   "realmName": "Paelor",
+   "tag": "PLR",
+   "ring": 5,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "PLR"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 872,
+   "name": "Dumulanetume",
+   "realm": "R30",
+   "realmName": "Tirard",
+   "tag": "TRD",
+   "ring": 6,
+   "seat": true,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "TRD"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 873,
+   "name": "Rusenesetume",
+   "realm": "R51",
+   "realmName": "Aurelum",
+   "tag": "ALM",
+   "ring": 3,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "ALM"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 875,
+   "name": "Masishetume",
+   "realm": "R29",
+   "realmName": "Nisor",
+   "tag": "NSR",
+   "ring": 6,
+   "seat": false,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "IFO",
+    "NSR"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 876,
+   "name": "Ox Marsh",
+   "realm": "R30",
+   "realmName": "Tirard",
+   "tag": "TRD",
+   "ring": 6,
+   "seat": false,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "TRD"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 877,
+   "name": "Bulldale",
+   "realm": "R31",
+   "realmName": "Saeldar",
+   "tag": "SLD",
+   "ring": 6,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "SLD"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 878,
+   "name": "Gaelauretume",
+   "realm": "R31",
+   "realmName": "Saeldar",
+   "tag": "SLD",
+   "ring": 6,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "SLD"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 880,
+   "name": "Izekarun",
+   "realm": "R28",
+   "realmName": "Otetol",
+   "tag": "OTT",
+   "ring": 6,
+   "seat": true,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "OTT"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 881,
+   "name": "Sirelitim",
+   "realm": "R39",
+   "realmName": "Ardan",
+   "tag": "ARN",
+   "ring": 5,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "ARN"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 882,
+   "name": "Masozumur",
+   "realm": "R38",
+   "realmName": "Dolosem",
+   "tag": "DLS",
+   "ring": 5,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "DLS"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 883,
+   "name": "Oakhurst",
+   "realm": "R40",
+   "realmName": "Paelor",
+   "tag": "PLR",
+   "ring": 5,
+   "seat": false,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "PLR"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 885,
+   "name": "Lorelan",
+   "realm": "R39",
+   "realmName": "Ardan",
+   "tag": "ARN",
+   "ring": 5,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "ARN"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 886,
+   "name": "Gooseley",
+   "realm": "R51",
+   "realmName": "Aurelum",
+   "tag": "ALM",
+   "ring": 3,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "ALM"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 887,
+   "name": "Otizen",
+   "realm": null,
+   "tag": "AEN",
+   "ring": null,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "KIL"
+   ],
+   "demilitarized": false,
+   "seizedAtFirstCrack": "KIL"
+  },
+  {
+   "state": 888,
+   "name": "Slatewold",
+   "realm": null,
+   "tag": "AEN",
+   "ring": null,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "KIL"
+   ],
+   "demilitarized": false,
+   "seizedAtFirstCrack": "KIL"
+  },
+  {
+   "state": 890,
+   "name": "Tirizetume",
+   "realm": null,
+   "tag": "AEN",
+   "ring": null,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "KON"
+   ],
+   "demilitarized": true,
+   "treaty": "the Truce of the Remount (4A 1664)",
+   "seizedAtFirstCrack": "KON"
+  },
+  {
+   "state": 891,
+   "name": "Wrenridge",
+   "realm": "R14",
+   "realmName": "Arcedor",
+   "tag": "ARO",
+   "ring": 7,
+   "seat": false,
+   "hold": "lapsed",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "ARO"
+   ],
+   "claims": [],
+   "demilitarized": false,
+   "resistance": 11,
+   "compliance": 40,
+   "forcedResistance": {
+    "occupier": "AEN",
+    "occupied": "ARO"
+   }
+  },
+  {
+   "state": 892,
+   "name": "Sheafhill",
+   "realm": "R14",
+   "realmName": "Arcedor",
+   "tag": "ARO",
+   "ring": 7,
+   "seat": true,
+   "hold": "lapsed",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "ARO"
+   ],
+   "claims": [],
+   "demilitarized": false,
+   "resistance": 11,
+   "compliance": 40,
+   "forcedResistance": {
+    "occupier": "AEN",
+    "occupied": "ARO"
+   }
+  },
+  {
+   "state": 893,
+   "name": "Rusizehaf",
+   "realm": "R13",
+   "realmName": "Tumekaer",
+   "tag": "TKR",
+   "ring": 7,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "TKR"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 894,
+   "name": "Gildanizim",
+   "realm": "R13",
+   "realmName": "Tumekaer",
+   "tag": "TKR",
+   "ring": 7,
+   "seat": false,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "TKR"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 895,
+   "name": "Aspen Downs",
+   "realm": "R23",
+   "realmName": "Daris",
+   "tag": "DRI",
+   "ring": 6,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "DRI"
+   ],
+   "claims": [
+    "ARO"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 896,
+   "name": "Izefasen",
+   "realm": "R08",
+   "realmName": "Daresul",
+   "tag": "DRS",
+   "ring": 8,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "DRS"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 897,
+   "name": "Loretehil",
+   "realm": "R23",
+   "realmName": "Daris",
+   "tag": "DRI",
+   "ring": 6,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "DRI"
+   ],
+   "claims": [
+    "ARO"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 898,
+   "name": "Sorrelcombe",
+   "realm": "R22",
+   "realmName": "Vadan",
+   "tag": "VAD",
+   "ring": 6,
+   "seat": false,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "VAD"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 899,
+   "name": "Otevesetume",
+   "realm": "R22",
+   "realmName": "Vadan",
+   "tag": "VAD",
+   "ring": 6,
+   "seat": true,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "VAD"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 900,
+   "name": "Masemuretume",
+   "realm": "R33",
+   "realmName": "Irezir",
+   "tag": "IRZ",
+   "ring": 5,
+   "seat": true,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "ERO",
+    "IRZ"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 902,
+   "name": "Saellithadun",
+   "realm": "R24",
+   "realmName": "Sular",
+   "tag": "SLR",
+   "ring": 6,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "SLR"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 903,
+   "name": "Albizepael",
+   "realm": "R34",
+   "realmName": "Telan",
+   "tag": "TLN",
+   "ring": 5,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "TLN"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 904,
+   "name": "Dranemurehaf",
+   "realm": "R34",
+   "realmName": "Telan",
+   "tag": "TLN",
+   "ring": 5,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "TLN"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 905,
+   "name": "Lororotume",
+   "realm": "R21",
+   "realmName": "Nimefas",
+   "tag": "NMF",
+   "ring": 6,
+   "seat": false,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "ERO",
+    "NMF"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 906,
+   "name": "Dumevenedor",
+   "realm": "R07",
+   "realmName": "Korepael",
+   "tag": "KRP",
+   "ring": 8,
+   "seat": true,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "ERO",
+    "KRP"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 907,
+   "name": "Saeletelemur",
+   "realm": "R12",
+   "realmName": "Dolefas",
+   "tag": "DLF",
+   "ring": 7,
+   "seat": false,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "DLF",
+    "ERO"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 908,
+   "name": "Tirozufas",
+   "realm": "R21",
+   "realmName": "Nimefas",
+   "tag": "NMF",
+   "ring": 6,
+   "seat": true,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "ERO",
+    "NMF"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 910,
+   "name": "Flintcombe",
+   "realm": "R20",
+   "realmName": "Ulanel",
+   "tag": "ULN",
+   "ring": 6,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "ULN"
+   ],
+   "claims": [
+    "ERO"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 911,
+   "name": "Izetalim",
+   "realm": "R08",
+   "realmName": "Daresul",
+   "tag": "DRS",
+   "ring": 8,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "DRS"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 912,
+   "name": "Tirehiletume",
+   "realm": "R24",
+   "realmName": "Sular",
+   "tag": "SLR",
+   "ring": 6,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "SLR"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 934,
+   "name": "Dumetumia",
+   "realm": "R12",
+   "realmName": "Dolefas",
+   "tag": "DLF",
+   "ring": 7,
+   "seat": true,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "DLF",
+    "ERO"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 935,
+   "name": "Brownridge",
+   "realm": "R06",
+   "realmName": "Kutekod",
+   "tag": "KTK",
+   "ring": 8,
+   "seat": true,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "ERO",
+    "KTK"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 936,
+   "name": "Lanard",
+   "realm": "R06",
+   "realmName": "Kutekod",
+   "tag": "KTK",
+   "ring": 8,
+   "seat": false,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "ERO",
+    "KTK"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 937,
+   "name": "Saelesiredun",
+   "realm": "R20",
+   "realmName": "Ulanel",
+   "tag": "ULN",
+   "ring": 6,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "ULN"
+   ],
+   "claims": [
+    "ERO"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 938,
+   "name": "Tirelitetume",
+   "realm": "R05",
+   "realmName": "Eronola",
+   "tag": "ERO",
+   "ring": 8,
+   "seat": false,
+   "hold": "lapsed",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "ERO"
+   ],
+   "claims": [],
+   "demilitarized": false,
+   "resistance": 13,
+   "compliance": 35,
+   "forcedResistance": {
+    "occupier": "AEN",
+    "occupied": "ERO"
+   }
+  },
+  {
+   "state": 939,
+   "name": "Estahil",
+   "realm": "R05",
+   "realmName": "Eronola",
+   "tag": "ERO",
+   "ring": 8,
+   "seat": true,
+   "hold": "lapsed",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "ERO"
+   ],
+   "claims": [],
+   "demilitarized": true,
+   "treaty": "the Folding Terms (4A 1736)",
+   "resistance": 13,
+   "compliance": 35,
+   "forcedResistance": {
+    "occupier": "AEN",
+    "occupied": "ERO"
+   }
+  },
+  {
+   "state": 940,
+   "name": "Kauratholen",
+   "realm": "R01",
+   "realmName": "Vulekod",
+   "tag": "VLK",
+   "ring": 9,
+   "seat": false,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "ERO",
+    "VLK"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 941,
+   "name": "Dumizedun",
+   "realm": "R01",
+   "realmName": "Vulekod",
+   "tag": "VLK",
+   "ring": 9,
+   "seat": true,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "ERO",
+    "VLK"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 942,
+   "name": "Naizefas",
+   "realm": "R04",
+   "realmName": "Keretol",
+   "tag": "KTL",
+   "ring": 9,
+   "seat": true,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "ERO",
+    "KTL"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 943,
+   "name": "Saelulandun",
+   "realm": "R03",
+   "realmName": "Kirekod",
+   "tag": "KRD",
+   "ring": 9,
+   "seat": true,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "KRD"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 944,
+   "name": "Saelozumur",
+   "realm": "R02",
+   "realmName": "Naitev",
+   "tag": "NTV",
+   "ring": 9,
+   "seat": false,
+   "hold": "lapsed",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "NTV"
+   ],
+   "claims": [],
+   "demilitarized": false,
+   "resistance": 15,
+   "compliance": 30,
+   "forcedResistance": {
+    "occupier": "AEN",
+    "occupied": "NTV"
+   }
+  },
+  {
+   "state": 945,
+   "name": "Bullhurst",
+   "realm": "R02",
+   "realmName": "Naitev",
+   "tag": "NTV",
+   "ring": 9,
+   "seat": true,
+   "hold": "lapsed",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "NTV"
+   ],
+   "claims": [],
+   "demilitarized": false,
+   "resistance": 15,
+   "compliance": 30,
+   "forcedResistance": {
+    "occupier": "AEN",
+    "occupied": "NTV"
+   }
+  },
+  {
+   "state": 948,
+   "name": "Naivesetume",
+   "realm": "R04",
+   "realmName": "Keretol",
+   "tag": "KTL",
+   "ring": 9,
+   "seat": false,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "ERO",
+    "KTL"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 1004,
+   "name": "Tirizesul",
+   "realm": "R50",
+   "realmName": "Saelize",
+   "tag": "SLZ",
+   "ring": 3,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "SLZ"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1005,
+   "name": "Ramwood",
+   "realm": "R49",
+   "realmName": "Nairas",
+   "tag": "NRA",
+   "ring": 3,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "NRA"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1006,
+   "name": "Nainolkepael",
+   "realm": "R50",
+   "realmName": "Saelize",
+   "tag": "SLZ",
+   "ring": 3,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "SLZ"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1007,
+   "name": "Nailitaul",
+   "realm": "R53",
+   "realmName": "Lorize",
+   "tag": "LRZ",
+   "ring": 2,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "LRZ"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1008,
+   "name": "Dumefasetume",
+   "realm": "R45",
+   "realmName": "Lorsulim",
+   "tag": "LRS",
+   "ring": 4,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "LRS"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1009,
+   "name": "Dumlithaul",
+   "realm": "R56",
+   "realmName": "Izesul",
+   "tag": "IZS",
+   "ring": 1,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "IZS"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1010,
+   "name": "Dolemosetume",
+   "realm": "R57",
+   "realmName": "Aemelum",
+   "tag": "AMM",
+   "ring": 1,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "AMM"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1011,
+   "name": "Parim",
+   "realm": null,
+   "tag": "AEN",
+   "ring": 0,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1012,
+   "name": "Bearley",
+   "realm": "R59",
+   "realmName": "Izepael",
+   "tag": "IZP",
+   "ring": 1,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "IZP"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1013,
+   "name": "Gaelizor",
+   "realm": "R58",
+   "realmName": "Irutev",
+   "tag": "IRT",
+   "ring": 1,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "IRT"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1014,
+   "name": "Maplehill",
+   "realm": "R54",
+   "realmName": "Parefas",
+   "tag": "PFS",
+   "ring": 2,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "PFS"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1016,
+   "name": "Rusetoletume",
+   "realm": "R56",
+   "realmName": "Izesul",
+   "tag": "IZS",
+   "ring": 1,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "IZS"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1019,
+   "name": "Izenolkon",
+   "realm": "R49",
+   "realmName": "Nairas",
+   "tag": "NRA",
+   "ring": 3,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "NRA"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1121,
+   "name": "Estathol",
+   "realm": "R53",
+   "realmName": "Lorize",
+   "tag": "LRZ",
+   "ring": 2,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "LRZ"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1122,
+   "name": "Nairard",
+   "realm": "R45",
+   "realmName": "Lorsulim",
+   "tag": "LRS",
+   "ring": 4,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "LRS"
+   ],
+   "claims": [],
+   "demilitarized": true,
+   "treaty": "the Cairn Accord (4A 240)"
+  },
+  {
+   "state": 1123,
+   "name": "Lorathol",
+   "realm": "R42",
+   "realmName": "Otedar",
+   "tag": "OTD",
+   "ring": 4,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "OTD"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1124,
+   "name": "Gaelebaelor",
+   "realm": "R42",
+   "realmName": "Otedar",
+   "tag": "OTD",
+   "ring": 4,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "OTD"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1125,
+   "name": "Dumishoro",
+   "realm": "R41",
+   "realmName": "Maelekaer",
+   "tag": "MLR",
+   "ring": 4,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "MLR"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1126,
+   "name": "Sirizim",
+   "realm": "R32",
+   "realmName": "Nerepael",
+   "tag": "NRP",
+   "ring": 5,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "NRP"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1127,
+   "name": "Dranizetur",
+   "realm": "R47",
+   "realmName": "Lumesul",
+   "tag": "LMS",
+   "ring": 3,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "LMS"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1128,
+   "name": "Falcon Leas",
+   "realm": "R32",
+   "realmName": "Nerepael",
+   "tag": "NRP",
+   "ring": 5,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "NRP"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1129,
+   "name": "Naizen",
+   "realm": "R41",
+   "realmName": "Maelekaer",
+   "tag": "MLR",
+   "ring": 4,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "MLR"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1130,
+   "name": "Edor",
+   "realm": "R46",
+   "realmName": "Dolsul",
+   "tag": "DLL",
+   "ring": 4,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "DLL"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1131,
+   "name": "Borekaer",
+   "realm": "R46",
+   "realmName": "Dolsul",
+   "tag": "DLL",
+   "ring": 4,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "DLL"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1133,
+   "name": "Flintfell",
+   "realm": "R55",
+   "realmName": "Lumeras",
+   "tag": "LMR",
+   "ring": 1,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "LMR"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1134,
+   "name": "Verdizeham",
+   "realm": "R47",
+   "realmName": "Lumesul",
+   "tag": "LMS",
+   "ring": 3,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "LMS"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1135,
+   "name": "Naimosetume",
+   "realm": null,
+   "tag": "AEN",
+   "ring": null,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "TLS"
+   ],
+   "demilitarized": false,
+   "seizedAtFirstCrack": "TLS"
+  },
+  {
+   "state": 1136,
+   "name": "Dumesirim",
+   "realm": "R48",
+   "realmName": "Irosem",
+   "tag": "IRS",
+   "ring": 3,
+   "seat": false,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "IRS"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 1137,
+   "name": "Saeleparan",
+   "realm": "R52",
+   "realmName": "Dolard",
+   "tag": "DLR",
+   "ring": 2,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "DLR"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 1138,
+   "name": "Gaelizefas",
+   "realm": "R48",
+   "realmName": "Irosem",
+   "tag": "IRS",
+   "ring": 3,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "IRS"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 2567,
+   "name": "Nailitim",
+   "realm": "R03",
+   "realmName": "Kirekod",
+   "tag": "KRD",
+   "ring": 9,
+   "seat": false,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "KRB",
+    "KRD"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 2568,
+   "name": "Verdeshetume",
+   "realm": "R09",
+   "realmName": "Kaurobet",
+   "tag": "KRB",
+   "ring": 8,
+   "seat": true,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "KRB"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 2570,
+   "name": "Cloverlea",
+   "realm": "R18",
+   "realmName": "Infous",
+   "tag": "IFO",
+   "ring": 7,
+   "seat": false,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "IFO"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 2573,
+   "name": "Avim",
+   "realm": "R27",
+   "realmName": "Suvel",
+   "tag": "SVL",
+   "ring": 6,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "SVL"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 2579,
+   "name": "Eshizim",
+   "realm": "R17",
+   "realmName": "Draneras",
+   "tag": "DRR",
+   "ring": 7,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "DRR"
+   ],
+   "claims": [
+    "LEI"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 2581,
+   "name": "Parelan",
+   "realm": "R15",
+   "realmName": "Baelen",
+   "tag": "BLE",
+   "ring": 7,
+   "seat": true,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "BLE"
+   ],
+   "claims": [
+    "ARO"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 2582,
+   "name": "Ulanakrag",
+   "realm": "R26",
+   "realmName": "Sulen",
+   "tag": "SNE",
+   "ring": 6,
+   "seat": false,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "SNE"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 2588,
+   "name": "Gaeletanon",
+   "realm": null,
+   "tag": null,
+   "ring": null,
+   "seat": false,
+   "hold": "pledged",
+   "owner": "KUN",
+   "controller": "KUN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [],
+   "demilitarized": false,
+   "pledge": "the Smelters' Pledge (4A 1702): pledged for the iron debt",
+   "resistance": 3,
+   "compliance": 60,
+   "forcedResistance": {
+    "occupier": "KUN",
+    "occupied": "AEN"
+   }
+  },
+  {
+   "state": 2591,
+   "name": "Drakefield",
+   "realm": "R29",
+   "realmName": "Nisor",
+   "tag": "NSR",
+   "ring": 6,
+   "seat": true,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "NSR"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 2593,
+   "name": "Nailitetume",
+   "realm": null,
+   "tag": "AEN",
+   "ring": null,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "KIL"
+   ],
+   "demilitarized": false,
+   "seizedAtFirstCrack": "KIL"
+  },
+  {
+   "state": 2594,
+   "name": "Verdizard",
+   "realm": "R07",
+   "realmName": "Korepael",
+   "tag": "KRP",
+   "ring": 8,
+   "seat": false,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "ERO",
+    "KRP"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 2603,
+   "name": "Fashaf",
+   "realm": "R57",
+   "realmName": "Aemelum",
+   "tag": "AMM",
+   "ring": 1,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "AMM"
+   ],
+   "claims": [],
+   "demilitarized": true,
+   "treaty": "the Boundary Oaks"
+  },
+  {
+   "state": 2606,
+   "name": "Naizepar",
+   "realm": "R33",
+   "realmName": "Irezir",
+   "tag": "IRZ",
+   "ring": 5,
+   "seat": false,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "ERO",
+    "IRZ"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 2607,
+   "name": "Kaurishetume",
+   "realm": "R54",
+   "realmName": "Parefas",
+   "tag": "PFS",
+   "ring": 2,
+   "seat": false,
+   "hold": "rootless",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN"
+   ],
+   "claims": [
+    "PFS"
+   ],
+   "demilitarized": false
+  },
+  {
+   "state": 2609,
+   "name": "Thistletor",
+   "realm": "R52",
+   "realmName": "Dolard",
+   "tag": "DLR",
+   "ring": 2,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "DLR"
+   ],
+   "claims": [],
+   "demilitarized": false
+  },
+  {
+   "state": 2615,
+   "name": "Kestrelhurst",
+   "realm": "R58",
+   "realmName": "Irutev",
+   "tag": "IRT",
+   "ring": 1,
+   "seat": false,
+   "hold": "sworn",
+   "owner": "AEN",
+   "controller": "AEN",
+   "cores": [
+    "AEN",
+    "IRT"
+   ],
+   "claims": [],
+   "demilitarized": false
+  }
+ ],
+ "lerendor": {
+  "ELR": {
+   "hold": "own",
+   "owner": "ELR",
+   "cores": [
+    "ELR"
+   ],
+   "claims": [
+    "LER"
+   ],
+   "why": "the Peace of the Loron Passes (4A 1700): Lerendor recognised the White King in fact, not in title"
+  },
+  "DOL": {
+   "hold": "lapsed",
+   "owner": "LER",
+   "cores": [
+    "DOL"
+   ],
+   "claims": [],
+   "resistance": 5,
+   "compliance": 55,
+   "forcedResistance": {
+    "occupier": "LER",
+    "occupied": "DOL"
+   },
+   "why": "the Lake Writ (4A 1719)"
+  },
+  "MUS": {
+   "hold": "lapsed",
+   "owner": "LER",
+   "cores": [
+    "MUS"
+   ],
+   "claims": [],
+   "resistance": 5,
+   "compliance": 55,
+   "forcedResistance": {
+    "occupier": "LER",
+    "occupied": "MUS"
+   },
+   "why": "the road-rights of the southern hills (4A 1722)"
+  },
+  "HRA": {
+   "hold": "lapsed",
+   "owner": "LER",
+   "cores": [
+    "HRA"
+   ],
+   "claims": [],
+   "highGateClaimedBy": "Heodwa (tag as in the roster)",
+   "resistance": 5,
+   "compliance": 55,
+   "forcedResistance": {
+    "occupier": "LER",
+    "occupied": "HRA"
+   },
+   "why": "the Gate Pledge (4A 1727)"
+  },
+  "ISD": {
+   "hold": "lapsed",
+   "owner": "LER",
+   "cores": [
+    "ISD"
+   ],
+   "claims": [],
+   "resistance": 5,
+   "compliance": 55,
+   "forcedResistance": {
+    "occupier": "LER",
+    "occupied": "ISD"
+   },
+   "why": "the Forest Writs (4A 1734)"
+  },
+  "DRN": {
+   "hold": "lapsed",
+   "owner": "LER",
+   "cores": [
+    "DRN"
+   ],
+   "claims": [],
+   "resistance": 5,
+   "compliance": 55,
+   "forcedResistance": {
+    "occupier": "LER",
+    "occupied": "DRN"
+   },
+   "why": "the Forest Writs (4A 1734)"
+  },
+  "loronPasses": {
+   "demilitarized": true,
+   "treaty": "the Peace of the Loron Passes (4A 1700)",
+   "states": "the pass states on the Eilaar and Lerendor border, as the map lane draws it"
+  }
+ }
+}

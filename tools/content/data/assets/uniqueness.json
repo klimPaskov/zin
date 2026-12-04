@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "note": "Uniqueness rules per family (05_asset_manifest.md section 5). Thresholds are Hamming distances of the 64-bit hashes (the larger of dHash and aHash); two assets of one group closer than the threshold are NEAR_DUPLICATE. Caps are design targets; the report prints the real histogram.",
+  "exact_everywhere": true,
+  "aliases": [
+    { "paths": ["gfx/interface/add_5.dds", "gfx/interface/add_10.dds"], "reason": "the kit's square plaques for the base game's round controls (K152; data/ui/kit.json engine, family chrome_controls): the plus plaque for both of the engine's step buttons, as the reskin's one plus cell gave both before; the step is the button's own" },
+    { "paths": ["gfx/interface/subtract_one.dds", "gfx/interface/subtract_5.dds", "gfx/interface/subtract_10.dds"], "reason": "the kit's square plaques for the base game's round controls (K152; data/ui/kit.json engine, family chrome_controls): the minus plaque for the engine's three step buttons, as the reskin's one minus cell gave them before" },
+    { "paths": ["gfx/interface/scrollbar_slider.dds", "gfx/interface/scrollbar_slider_2.dds"], "reason": "the kit's square plaques for the base game's round controls (K152; data/ui/kit.json engine, family chrome_controls): the slot plaque for the two slider thumbs, one control under two base names at the same 64 by 16" },
+    { "paths": ["gfx/interface/scroll_drager_blue.dds", "gfx/interface/unitcontrol/color_picker_scroll_drager.dds"], "reason": "the kit's square plaques for the base game's round controls (K152; data/ui/kit.json engine, family chrome_controls): the slot plaque for the two dragers, one control under two base names at the same size" },
+    { "paths": ["gfx/interface/expand_collapse_sideways.dds", "gfx/interface/strategicair/expand.dds"], "reason": "the kit's square plaques for the base game's round controls (K152; data/ui/kit.json engine, family chrome_controls): the plus plaque in its normal and hover frames for the two expand buttons, one control under two base names" },
+    { "paths": ["gfx/interface/bookmarks/zin_fourth_age.dds", "gfx/interface/select_date_1936.dds", "gfx/interface/select_date_1939.dds"], "reason": "the engine's select_date pictures show the bookmark picture (integration decision A5)" },
+    { "paths": ["gfx/interface/navalrepairview/btn_dockyard_repair_states.dds", "gfx/interface/naviesview/btn_repair_priority.dds"], "reason": "the same repair-priority control in the repair view and the fleet view: one ZIN pictogram set (K82 sheets k82-05) at the same 124 by 31 strip" },
+    { "paths": ["gfx/interface/naviesview/btn_select_half.dds", "gfx/interface/select_half.dds"], "reason": "the same select-half control in the fleet view and the army list: one ZIN pictogram (K82 sheet k82-11) at the same 31 by 31 size" },
+    { "paths": ["gfx/interface/focusview/titlebar/focus_ongoing_mask2.dds", "gfx/interface/focusview/titlebar/focus_ongoing_mask4.dds"], "reason": "the two masks the engine turns its light through over a focus in progress: both cut from the one ongoing_mask cell of the laurel plaques (data/ui/sheets/ui-focus-laurel.json, the owner's pick of 21 November), so the light falls on the same sprigs in either" },
+    { "paths": ["gfx/interface/button_kick.dds", "gfx/interface/playerlobby_kick.dds"], "reason": "the same kick control in the game lobby and the player lobby: one ZIN pictogram (K82 sheet k82-17) at the same 32 by 32 size" },
+    { "paths": ["gfx/interface/exercise_anim_strip.dds", "gfx/interface/exercise_anim_strip_big.dds"], "reason": "the same exercise marker in two windows, drawn with one static ZIN pictogram in every frame (K82 sheet k82-19)" },
+    { "paths": ["gfx/interface/factions/faction_logos/faction_logo_generic_democratic_miniature.dds", "gfx/interface/factions/faction_logos/faction_logo_generic_miniature.dds"], "reason": "both are the generic faction standard of a faction with no logo of its own (K82 sheet k82-15)" },
+    { "paths": ["gfx/interface/factions/rule_icons/rule_unknown.dds", "gfx/interface/ideas/idea_unknown.dds"], "reason": "both mark an entry the player cannot see yet: one sealed-scroll pictogram (K82 sheet k82-16) at the same 63 by 63 size" },
+    { "paths": ["gfx/interface/transfer_all_btn.dds", "gfx/interface/transfer_all_btn2.dds"], "reason": "two copies of the same transfer-all button in the trade and lend-lease windows (K82 sheet k82-30)" },
+    { "paths": ["gfx/interface/transfer_amount_btn.dds", "gfx/interface/transfer_amount_btn2.dds"], "reason": "two copies of the same transfer-amount button in the trade and lend-lease windows (K82 sheet k82-30)" }
+  ],
+  "stub_files": ["bridge", "interim", "pending"],
+  "groups": {
+    "flag.large": { "threshold": 10, "maxReuse": 1, "siblingSetMax": 3, "label": "one flag per tag" },
+    "flag.medium": { "threshold": 10, "maxReuse": 1, "siblingSetMax": 3, "exactSeverity": "warning", "label": "one flag per tag" },
+    "flag.small": { "threshold": 0, "maxReuse": 1, "exactSeverity": "warning", "label": "one flag per tag (10x7 flags can coincide by chance, so only a warning)" },
+    "focus_icon": { "threshold": 12, "perTreeMax": 2, "sharedTreeMax": 3, "gameMax": 40, "label": "catalog focus icons" },
+    "idea_icon": { "threshold": 12, "label": "idea icons" },
+    "people_emblem": { "threshold": 12, "label": "people emblems" },
+    "event_picture": { "threshold": 12, "gameMax": 8, "tierAMax": 3, "label": "event pictures" },
+    "news_picture": { "threshold": 12, "gameMax": 8, "label": "news pictures" },
+    "super_event_picture": { "threshold": 12, "maxReuse": 1, "label": "super-event pictures (one per super event)" },
+    "scene": { "threshold": 14, "label": "loading, menu and bookmark scenes" },
+    "scene.thumb": { "threshold": 0, "label": "thumbnails (exact only)" },
+    "portrait.named": { "threshold": 14, "maxReuse": 1, "label": "named characters" },
+    "portrait.generic": { "threshold": 12, "label": "generic pools: at most ceil(slots / pool size) + 1 characters per portrait; never twice in one country start roster" },
+    "ui": { "threshold": 0, "label": "interface chrome (exact only)" },
+    "font": { "threshold": 0, "exactAllowed": true, "label": "font atlases", "reason": "the engine pairs each glyph table with the texture of its own base name and does not follow the table's page line (vanilla gfx/fonts/Arial12.fnt names Arial.dds and the game draws Arial12.dds), so faces whose generated atlases are byte-identical (same size, role and effect) must each ship it under their own name; one shared file left every other face drawing the vanilla glyphs (Linux run of 15 November 2026)" }
+  },
+  "near_duplicate_severity": "warning"
+}

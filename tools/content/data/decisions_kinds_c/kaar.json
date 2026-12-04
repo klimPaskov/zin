@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "groups": [
+  {
+   "tree": "shared_kaar",
+   "category": {
+    "id": "zin_kind_kaar_order",
+    "icon": "GFX_idea_zin_scroll_sealed",
+    "priority": 5,
+    "name": "The Last Order",
+    "desc": "The Kaar keep their year by the order: the words read in the great hall, the hoard counted at dawn, the sleeping ranks woken and the question of who gave the order answered. Each deed is open once its focus is taken, and each one adds to the number awake.",
+    "visible": [
+     "has_country_flag = zin_shared_kaar_standing"
+    ]
+   },
+   "loc": {
+    "zin_kind_kaar_order_rested_tt": "The order has not been read in the last six months.",
+    "zin_kind_kaar_hoard_rested_tt": "The hoard has not been counted in the last six months.",
+    "zin_kind_kaar_wake_rested_tt": "No Kaar has been woken in the last six months.",
+    "zin_kind_kaar_answer_rested_tt": "The question has not been answered in the last six months.",
+    "zin_kind_kaar_awake_tt": "More than twenty of the Kaar are awake."
+   },
+   "decisions": [
+    {
+     "id": "zin_kind_kaar_read_the_last_order",
+     "icon": "GFX_idea_zin_scroll_sealed",
+     "name": "Read the Last Order",
+     "desc": "The oldest Kaar stands in the great hall and reads the order aloud, in the old tongue, in a voice like a door, and the ranks stand a little straighter for each line. It takes nine minutes and has not been shortened.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_kaar_order_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kaar_order_rested_tt\n\tNOT = { has_country_flag = zin_kind_kaar_order_read }\n}"
+     ],
+     "complete_effect": [
+      "add_stability = 0.05",
+      "army_experience = 5",
+      "add_to_variable = { zin_kaar_waking = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_kaar_letter_of_the_order }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_kaar_meaning_of_the_order }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_kaar_order_kept }\n\tadd_to_variable = { zin_kaar_waking = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_kaar_order_read\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8"
+     ]
+    },
+    {
+     "id": "zin_kind_kaar_count_the_hoard",
+     "icon": "GFX_idea_zin_coin_chest",
+     "name": "Count the Hoard",
+     "desc": "A Kaar with a steady hand goes through the vault with a ledger, coin by coin, and reports at dawn that the total is as it was, give or take a very small and carefully explained amount.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_kaar_hoard_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kaar_hoard_rested_tt\n\tNOT = { has_country_flag = zin_kind_kaar_hoard_counted }\n}"
+     ],
+     "complete_effect": [
+      "add_to_variable = { zin_kaar_waking = 5 }",
+      "add_stability = 0.05",
+      "if = {\n\tlimit = { has_idea = zin_shared_kaar_guarded_hoard }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_kaar_spent_hoard }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_kaar_hoard_at_work }\n\tadd_to_variable = { zin_kaar_waking = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_kaar_hoard_counted\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8"
+     ]
+    },
+    {
+     "id": "zin_kind_kaar_wake_a_kaar",
+     "icon": "GFX_idea_zin_grave_field",
+     "name": "Wake a Kaar",
+     "desc": "A wake-word is spoken over a sleeping rank, and one of them sits up, rubs the dust from its brow and looks at the word-smith with an expression of polite inquiry.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_kaar_waking_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kaar_wake_rested_tt\n\tNOT = { has_country_flag = zin_kind_kaar_woken }\n}"
+     ],
+     "complete_effect": [
+      "add_manpower = 200",
+      "army_experience = 10",
+      "add_to_variable = { zin_kaar_waking = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_kaar_few_awake }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_kaar_many_awake }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_kaar_host_awake }\n\tadd_to_variable = { zin_kaar_waking = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_kaar_woken\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 6",
+      "modifier = {\n\tadd = 12\n\thas_war = yes\n}"
+     ]
+    },
+    {
+     "id": "zin_kind_kaar_answer_the_question",
+     "icon": "GFX_idea_zin_glyph_fading",
+     "name": "Answer the Question",
+     "desc": "The hall is filled and the oldest Kaar asks again who gave the order. The word-smiths and the Kaar consider it together for a very long time and say, in the end, what they think the answer is.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_kaar_masterless_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kaar_answer_rested_tt\n\tNOT = { has_country_flag = zin_kind_kaar_question_answered }\n}",
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_kaar_awake_tt\n\tcheck_variable = { zin_kaar_waking > 20 }\n}"
+     ],
+     "complete_effect": [
+      "add_stability = 0.05",
+      "add_to_variable = { zin_kaar_waking = 5 }",
+      "set_country_flag = {\n\tflag = zin_kind_kaar_question_answered\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 4"
+     ]
+    }
+   ]
+  }
+ ]
+}

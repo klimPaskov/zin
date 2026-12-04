@@ -1,0 +1,226 @@
+{
+  "tree": "shared_warrens",
+  "category": {
+    "id": "zin_kind_warrens_the_lamp_of_the_warren",
+    "icon": "GFX_idea_zin_lantern_chain",
+    "priority": 5,
+    "name": "The Lamp of the Warren",
+    "desc": "The warren believes in its luck to the tune of [?zin_warrens_luck|0] of a hundred. Above sixty the lamp burns fat and the goblins grow bold, below forty it burns thin and every cousin is looked at sideways, and either way the glimsnik is the first to say what it means.",
+    "visible": [
+      "has_country_flag = zin_shared_warrens_omens_open"
+    ]
+  },
+  "loc": {
+    "zin_kind_warrens_tip_omens": "The lamp is read: an even chance that the warren's luck rises by 10 or falls by 10, six in ten that it rises once the lamp-reader is seated.",
+    "zin_kind_warrens_tip_wick_out": "The count of luck is out of true: low with someone to blame or a better reader to send for, or running high or low with the odds counted.",
+    "zin_kind_warrens_tip_wick_blame": "The unlucky one is blamed: luck rises by 15, calm falls by 5%, the Thin Lamp ends if it was burning and the lamp's own spirit returns, and 25 of the authority comes back.",
+    "zin_kind_warrens_tip_wick_reader": "The lamp is read again by a better lamp, and luck rises by 10.",
+    "zin_kind_warrens_tip_wick_odds": "The odds are counted out loud: luck moves 5 toward the middle, and 35 of the authority comes back.",
+    "zin_kind_warrens_tip_map_true": "A true map is sold: 75 authority, 100 once the tolls by the bend are set, and luck falls by 10.",
+    "zin_kind_warrens_tip_map_false": "A map that is wrong in the right places is sold. Four times in five it brings 50 authority and 5 luck; once in five the buyer comes back, and the warren loses 25 authority and 10 luck.",
+    "zin_kind_warrens_tip_host_war": "The realm is at war, and a host is looking for a way.",
+    "zin_kind_warrens_tip_host_circles": "The host is led in circles, and the warren gains 20 army experience.",
+    "zin_kind_warrens_tip_host_through": "The host is led through by the sold bends: 60 authority, and luck falls by 5.",
+    "zin_kind_warrens_tip_litter_lamp": "The lamp does not burn low: pups will not thrive in a thin year.",
+    "zin_kind_warrens_tip_litter": "Adds 50 mounts to the stockpile, 10 more with the white pup and 10 more once the riders have come home, and luck falls by 5.",
+    "zin_kind_warrens_tip_riders_season": "The raiding season is open, or the riders ride in the dark.",
+    "zin_kind_warrens_tip_riders": "Six times in ten the riders come home with the take: 35 authority in the raiding season, 25 in the dark, a little more for the path, the smoke-pot, the galleys and the riders home, with 5 army experience and 5 luck. Otherwise the warren loses 15 authority and 10 luck.",
+    "zin_kind_warrens_tip_cart_trade": "Jars are being sold, guests are bathing, or the springs are being kept holy.",
+    "zin_kind_warrens_tip_cart_pay": "The cart is paid in authority: 25 for the jars, 10 more with the sealed jars, 25 for the bathers sold, 10 more with the guesthouse, 10 for the spring fair and 5 for the fair road. Selling baths costs 5 luck.",
+    "zin_kind_warrens_tip_cart_holy": "The stones are scrubbed and the springs stay holy: luck rises by 10 while it is below 70, and calm rises by 5%.",
+    "zin_kind_warrens_tip_cart_coldor": "Coldor thinks well of the goblin tallow.",
+    "zin_kind_warrens_tip_cart_melmeq": "Melmeq thinks well of the goblin salt.",
+    "zin_kind_warrens_tip_hire_lamp": "The lamp burns well enough to spare a band: luck stands above 30.",
+    "zin_kind_warrens_tip_hire": "The band is hired out: 100 authority and 10 army experience, and luck falls by 5."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_warrens_read_the_omens",
+      "icon": "GFX_idea_zin_lantern_chain",
+      "name": "Read the Omens",
+      "cost": 25,
+      "desc": "The glimsnik holds the lamp up to the wall and the whole warren leans in to see which way the flame leans. Whatever it says is believed at once, and arguments about what it meant begin immediately after.",
+      "visible": [
+        "has_country_flag = zin_shared_warrens_omens_open"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tset_temp_variable = { zin_kd_up = 50 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_warrens_reader_seated }\n\t\tset_temp_variable = { zin_kd_up = 60 }\n\t}\n\tset_temp_variable = { zin_kd_down = 100 }\n\tsubtract_from_temp_variable = { zin_kd_down = zin_kd_up }\n\trandom_list = {\n\t\tzin_kd_up = {\n\t\t\tset_temp_variable = { zin_arg_value = 10 }\n\t\t\tzin_shared_warrens_add_luck = yes\n\t\t}\n\t\tzin_kd_down = {\n\t\t\tset_temp_variable = { zin_arg_value = -10 }\n\t\t\tzin_shared_warrens_add_luck = yes\n\t\t}\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_warrens_tip_omens"
+      ],
+      "days_remove": 60,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_warrens_luck < 55 }\n}",
+        "modifier = {\n\tadd = 15\n\tzin_shared_warrens_is_raider = yes\n\thas_country_flag = zin_shared_warrens_raids_open\n}",
+        "modifier = {\n\tfactor = 0\n\thas_country_flag = zin_shared_warrens_streak_rest\n}",
+        "modifier = {\n\tfactor = 0.3\n\thas_political_power < 50\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_warrens_mend_the_wick",
+      "icon": "GFX_idea_zin_censer",
+      "name": "Mend the Wick",
+      "cost": 50,
+      "desc": "When the lamp burns crooked, somebody has to be found: a better reader, a cousin to blame, or a careful cousin with a tally stick who can show that it was always going to burn crooked this year. The warren is not particular which, so long as it is done before supper.",
+      "visible": [
+        "OR = {\n\thas_country_flag = zin_shared_warrens_reader_seated\n\thas_country_flag = zin_shared_warrens_omens_blame\n\thas_country_flag = zin_shared_warrens_odds_counted\n}"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_warrens_tip_wick_out\n\tOR = {\n\t\tAND = {\n\t\t\tcheck_variable = { zin_warrens_luck < 40 }\n\t\t\thas_country_flag = zin_shared_warrens_omens_blame\n\t\t}\n\t\tAND = {\n\t\t\tcheck_variable = { zin_warrens_luck < 50 }\n\t\t\thas_country_flag = zin_shared_warrens_reader_seated\n\t\t}\n\t\tAND = {\n\t\t\thas_country_flag = zin_shared_warrens_odds_counted\n\t\t\tOR = {\n\t\t\t\tzin_shared_warrens_luck_high = yes\n\t\t\t\tzin_shared_warrens_luck_low = yes\n\t\t\t}\n\t\t}\n\t}\n}"
+      ],
+      "complete_effect": [
+        "if = {\n\tlimit = {\n\t\thas_country_flag = zin_shared_warrens_omens_blame\n\t\tzin_shared_warrens_luck_low = yes\n\t}\n\tset_temp_variable = { zin_arg_value = 15 }\n\tzin_shared_warrens_add_luck = yes\n\tadd_stability = -0.05\n\tadd_political_power = 25\n\tif = {\n\t\tlimit = { has_idea = zin_shared_warrens_streak_bad }\n\t\tremove_ideas = zin_shared_warrens_streak_bad\n\t\tzin_shared_warrens_lamp_stage = yes\n\t}\n\tcustom_effect_tooltip = zin_kind_warrens_tip_wick_blame\n}\nelse_if = {\n\tlimit = {\n\t\thas_country_flag = zin_shared_warrens_reader_seated\n\t\tcheck_variable = { zin_warrens_luck < 50 }\n\t}\n\tset_temp_variable = { zin_arg_value = 10 }\n\tzin_shared_warrens_add_luck = yes\n\tcustom_effect_tooltip = zin_kind_warrens_tip_wick_reader\n}\nelse_if = {\n\tlimit = { has_country_flag = zin_shared_warrens_odds_counted }\n\tset_temp_variable = { zin_arg_value = 5 }\n\tzin_shared_warrens_settle_luck = yes\n\tadd_political_power = 35\n\tcustom_effect_tooltip = zin_kind_warrens_tip_wick_odds\n}"
+      ],
+      "days_remove": 120,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\thas_idea = zin_shared_warrens_streak_bad\n}",
+        "modifier = {\n\tadd = 20\n\tzin_shared_warrens_luck_low = yes\n}",
+        "modifier = {\n\tadd = 10\n\tzin_shared_warrens_luck_high = yes\n\thas_country_flag = zin_shared_warrens_odds_counted\n}",
+        "modifier = {\n\tfactor = 0.5\n\thas_political_power < 100\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_warrens_sell_a_tunnel_map",
+      "icon": "GFX_idea_zin_coin_chest",
+      "name": "Sell a Tunnel Map",
+      "cost": 50,
+      "desc": "A hide rolled up with a great many bends on it is carried out to the buyer, who is shown where the dark goes. Warrens that sell the true bends are paid well and sleep badly, and warrens that sell the wrong ones are paid less and sleep very well, mostly.",
+      "visible": [
+        "has_country_flag = zin_shared_warrens_tunnel_maps_open"
+      ],
+      "complete_effect": [
+        "if = {\n\tlimit = { has_country_flag = zin_shared_warrens_maps_sold }\n\tadd_political_power = 75\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_warrens_map_prices }\n\t\tadd_political_power = 25\n\t}\n\tset_temp_variable = { zin_arg_value = -10 }\n\tzin_shared_warrens_add_luck = yes\n\tcustom_effect_tooltip = zin_kind_warrens_tip_map_true\n}\nelse = {\n\thidden_effect = {\n\t\trandom_list = {\n\t\t\t80 = {\n\t\t\t\tadd_political_power = 50\n\t\t\t\tset_temp_variable = { zin_arg_value = 5 }\n\t\t\t\tzin_shared_warrens_add_luck = yes\n\t\t\t}\n\t\t\t20 = {\n\t\t\t\tadd_political_power = -25\n\t\t\t\tset_temp_variable = { zin_arg_value = -10 }\n\t\t\t\tzin_shared_warrens_add_luck = yes\n\t\t\t}\n\t\t}\n\t}\n\tcustom_effect_tooltip = zin_kind_warrens_tip_map_false\n}"
+      ],
+      "days_remove": 90,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\thas_country_flag = zin_shared_warrens_maps_sold\n\thas_political_power < 100\n}",
+        "modifier = {\n\tadd = 25\n\thas_country_flag = zin_shared_warrens_maps_sold\n\tzin_shared_warrens_is_trader = yes\n}",
+        "modifier = {\n\tadd = 30\n\tNOT = { has_country_flag = zin_shared_warrens_maps_sold }\n\tzin_shared_warrens_is_raider = yes\n}",
+        "modifier = {\n\tadd = 15\n\tNOT = { has_country_flag = zin_shared_warrens_maps_sold }\n\thas_country_flag = zin_shared_warrens_maze_closed\n}",
+        "modifier = {\n\tfactor = 0.3\n\tzin_shared_warrens_luck_low = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_warrens_lead_a_host_through_the_dark",
+      "icon": "GFX_idea_zin_war_council_map",
+      "name": "Lead a Host Through the Dark",
+      "cost": 30,
+      "desc": "A host is shown into the tunnels by a goblin with a lamp and a fine, steady voice. Where the maps have been sold, it goes through for a price. Where the maze has no middle, it goes round for rather longer than anyone expected.",
+      "visible": [
+        "OR = {\n\thas_country_flag = zin_shared_warrens_map_prices\n\thas_country_flag = zin_shared_warrens_maze_deep\n}"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_warrens_tip_host_war\n\thas_war = yes\n}"
+      ],
+      "complete_effect": [
+        "if = {\n\tlimit = { has_country_flag = zin_shared_warrens_maze_deep }\n\tarmy_experience = 20\n\tcustom_effect_tooltip = zin_kind_warrens_tip_host_circles\n}\nelse = {\n\tadd_political_power = 60\n\tset_temp_variable = { zin_arg_value = -5 }\n\tzin_shared_warrens_add_luck = yes\n\tcustom_effect_tooltip = zin_kind_warrens_tip_host_through\n}"
+      ],
+      "days_remove": 120,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 50\n\thas_country_flag = zin_shared_warrens_maze_deep\n\thas_war = yes\n}",
+        "modifier = {\n\tadd = 30\n\thas_country_flag = zin_shared_warrens_map_prices\n\thas_war = yes\n}",
+        "modifier = {\n\tfactor = 0.5\n\thas_political_power < 50\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_warrens_break_a_litter_to_the_saddle",
+      "icon": "GFX_idea_zin_goblin_raiders",
+      "name": "Break a Litter to the Saddle",
+      "cost": 25,
+      "desc": "A litter of wurgh pups is taken from the pens and taught what a bit is, what a rider is and why the two should not be bitten. Perhaps half of them learn it, which is thought to be a good result.",
+      "visible": [
+        "has_country_flag = zin_shared_warrens_saddles_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_warrens_tip_litter_lamp\n\tNOT = { zin_shared_warrens_luck_low = yes }\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_kd_mounts = constant:zin_kind_equipment.warrens_litter_mounts }\nif = {\n\tlimit = { has_country_flag = zin_shared_warrens_white_pup }\n\tadd_to_temp_variable = { zin_kd_mounts = constant:zin_kind_equipment.warrens_litter_pup }\n}\nif = {\n\tlimit = { has_country_flag = zin_shared_warrens_riders_home }\n\tadd_to_temp_variable = { zin_kd_mounts = constant:zin_kind_equipment.warrens_litter_riders }\n}\nadd_equipment_to_stockpile = {\n\ttype = zin_mounts_equipment\n\tamount = zin_kd_mounts\n}",
+        "set_temp_variable = { zin_arg_value = -5 }\nzin_shared_warrens_add_luck = yes\ncustom_effect_tooltip = zin_kind_warrens_tip_litter"
+      ],
+      "days_remove": 60,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\talways = yes\n}",
+        "modifier = {\n\tfactor = 0.5\n\thas_political_power < 50\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_warrens_send_out_the_riders",
+      "icon": "GFX_idea_zin_war_drums",
+      "name": "Send Out the Riders",
+      "cost": 25,
+      "desc": "The riders go out on the wurghs with bells muffled and come home with whatever was not nailed down, or with nothing and a very good story. The warren does not mind which, as long as the story is told at the lamp.",
+      "visible": [
+        "has_country_flag = zin_shared_warrens_raids_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_warrens_tip_riders_season\n\tOR = {\n\t\thas_country_flag = zin_shared_warrens_night_raids\n\t\thas_idea = zin_shared_warrens_raid_season\n\t}\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tset_temp_variable = { zin_kd_hit = 60 }\n\tset_temp_variable = { zin_kd_miss = 40 }\n\trandom_list = {\n\t\tzin_kd_hit = {\n\t\t\tset_temp_variable = { zin_kd_loot = 35 }\n\t\t\tif = {\n\t\t\t\tlimit = { has_country_flag = zin_shared_warrens_night_raids }\n\t\t\t\tset_temp_variable = { zin_kd_loot = 25 }\n\t\t\t\tif = {\n\t\t\t\t\tlimit = { has_country_flag = zin_shared_warrens_dark_roads }\n\t\t\t\t\tadd_to_temp_variable = { zin_kd_loot = 5 }\n\t\t\t\t}\n\t\t\t}\n\t\t\tif = {\n\t\t\t\tlimit = { has_country_flag = zin_shared_warrens_path_toll }\n\t\t\t\tadd_to_temp_variable = { zin_kd_loot = 5 }\n\t\t\t}\n\t\t\tif = {\n\t\t\t\tlimit = { has_country_flag = zin_shared_warrens_galley_raids }\n\t\t\t\tadd_to_temp_variable = { zin_kd_loot = 5 }\n\t\t\t}\n\t\t\tif = {\n\t\t\t\tlimit = { has_country_flag = zin_shared_warrens_riders_home }\n\t\t\t\tadd_to_temp_variable = { zin_kd_loot = 5 }\n\t\t\t}\n\t\t\tif = {\n\t\t\t\tlimit = { has_country_flag = zin_shared_warrens_pass_watchers }\n\t\t\t\tadd_to_temp_variable = { zin_kd_loot = 5 }\n\t\t\t\tif = {\n\t\t\t\t\tlimit = { country_exists = MIR }\n\t\t\t\t\tMIR = {\n\t\t\t\t\t\tadd_opinion_modifier = {\n\t\t\t\t\t\t\ttarget = ROOT\n\t\t\t\t\t\t\tmodifier = zin_shared_warrens_caravans_robbed\n\t\t\t\t\t\t}\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n\t\t\tadd_political_power = zin_kd_loot\n\t\t\tarmy_experience = 5\n\t\t\tset_temp_variable = { zin_arg_value = 5 }\n\t\t\tzin_shared_warrens_add_luck = yes\n\t\t}\n\t\tzin_kd_miss = {\n\t\t\tadd_political_power = -15\n\t\t\tset_temp_variable = { zin_arg_value = -10 }\n\t\t\tzin_shared_warrens_add_luck = yes\n\t\t}\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_warrens_tip_riders"
+      ],
+      "days_remove": 45,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 50\n\thas_idea = zin_shared_warrens_raid_season\n}",
+        "modifier = {\n\tadd = 25\n\thas_country_flag = zin_shared_warrens_night_raids\n\tcheck_variable = { zin_warrens_luck > 40 }\n}",
+        "modifier = {\n\tfactor = 0.5\n\tzin_shared_warrens_luck_low = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_warrens_send_a_cart_down_from_the_springs",
+      "icon": "GFX_idea_zin_caravan",
+      "name": "Send a Cart Down from the Springs",
+      "cost": 50,
+      "desc": "The cart goes down the hill with jars of salt and tallow, a few bathers and a goblin who will explain the price. Those who keep the springs holy send nothing but a polite refusal and a cleaner pool.",
+      "visible": [
+        "has_country_flag = zin_shared_warrens_springs_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_warrens_tip_cart_trade\n\tOR = {\n\t\thas_country_flag = zin_shared_warrens_jars_selling\n\t\thas_country_flag = zin_shared_warrens_baths_sold\n\t\thas_country_flag = zin_shared_warrens_baths_kept\n\t}\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_kd_take = 0 }\nif = {\n\tlimit = { has_country_flag = zin_shared_warrens_jars_selling }\n\tadd_to_temp_variable = { zin_kd_take = 25 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_warrens_sealed_jars }\n\t\tadd_to_temp_variable = { zin_kd_take = 10 }\n\t}\n}\nif = {\n\tlimit = { has_country_flag = zin_shared_warrens_baths_sold }\n\tadd_to_temp_variable = { zin_kd_take = 25 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_warrens_guesthouse }\n\t\tadd_to_temp_variable = { zin_kd_take = 10 }\n\t}\n\tset_temp_variable = { zin_arg_value = -5 }\n\tzin_shared_warrens_add_luck = yes\n}\nif = {\n\tlimit = { has_country_flag = zin_shared_warrens_spring_fair }\n\tadd_to_temp_variable = { zin_kd_take = 10 }\n}\nif = {\n\tlimit = { has_country_flag = zin_shared_warrens_fair_road }\n\tadd_to_temp_variable = { zin_kd_take = 5 }\n}\nif = {\n\tlimit = { check_variable = { zin_kd_take > 0 } }\n\tadd_political_power = zin_kd_take\n}",
+        "custom_effect_tooltip = zin_kind_warrens_tip_cart_pay",
+        "if = {\n\tlimit = {\n\t\thas_country_flag = zin_shared_warrens_baths_kept\n\t\tcheck_variable = { zin_warrens_luck < 70 }\n\t}\n\tset_temp_variable = { zin_arg_value = 10 }\n\tzin_shared_warrens_add_luck = yes\n\tadd_stability = 0.05\n\tcustom_effect_tooltip = zin_kind_warrens_tip_cart_holy\n}",
+        "if = {\n\tlimit = {\n\t\thas_country_flag = zin_shared_warrens_coldor_oil\n\t\tcountry_exists = CLD\n\t}\n\tCLD = {\n\t\tadd_opinion_modifier = {\n\t\t\ttarget = ROOT\n\t\t\tmodifier = zin_shared_warrens_lamp_oil_bought\n\t\t}\n\t}\n\tcustom_effect_tooltip = zin_kind_warrens_tip_cart_coldor\n}",
+        "if = {\n\tlimit = {\n\t\thas_country_flag = zin_shared_warrens_lake_salt\n\t\tcountry_exists = MLM\n\t}\n\tMLM = {\n\t\tadd_opinion_modifier = {\n\t\t\ttarget = ROOT\n\t\t\tmodifier = zin_shared_warrens_lake_salt\n\t\t}\n\t}\n\tcustom_effect_tooltip = zin_kind_warrens_tip_cart_melmeq\n}"
+      ],
+      "days_remove": 60,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tzin_shared_warrens_is_trader = yes\n}",
+        "modifier = {\n\tfactor = 0.5\n\thas_political_power < 25\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_warrens_hire_out_a_band",
+      "icon": "GFX_idea_zin_levy_muster",
+      "name": "Hire Out a Band",
+      "cost": 50,
+      "desc": "A band of goblins with lamps and hooks is lent to a distant lord for the season, and returns with a purse and a long list of grievances against its officers. The lamp at home burns a little lower while it is away.",
+      "visible": [
+        "has_country_flag = zin_shared_warrens_bands_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_warrens_tip_hire_lamp\n\tcheck_variable = { zin_warrens_luck > 30 }\n}"
+      ],
+      "complete_effect": [
+        "add_political_power = 100\narmy_experience = 10\nset_temp_variable = { zin_arg_value = -5 }\nzin_shared_warrens_add_luck = yes",
+        "custom_effect_tooltip = zin_kind_warrens_tip_hire"
+      ],
+      "days_remove": 120,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 50\n\tzin_shared_warrens_is_trader = yes\n}",
+        "modifier = {\n\tadd = 30\n\tzin_shared_warrens_is_raider = yes\n\thas_war = no\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_warrens_is_raider = yes\n\thas_war = yes\n}"
+      ]
+    }
+  ]
+}

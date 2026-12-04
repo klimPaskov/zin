@@ -1,0 +1,104 @@
+{
+ "schema": 1,
+ "owner": "tools/migrations/roster_v2_labelled.py; regenerate, never by hand",
+ "note": "The realms of the owner's map labels that enter roster v2 (answer 268), and the realms an answer cuts from a roster realm (split_realms.json; answer 299), read by docs/world/roster/tools/build.py; only the rows the lead approved.",
+ "realms": [
+  {
+   "key": "mpe",
+   "name": "Mp'E",
+   "land": "cold_lands",
+   "onMap": true,
+   "people": "men of the Winter Crown, the wardens of Mp'E",
+   "seat": "Castle Yeldenne",
+   "tongue": "Coldic, crown speech",
+   "culture": "winter_crown",
+   "ruler": "the Warden of Mp'E",
+   "standing": "free; under no crown",
+   "target": 1,
+   "at": [
+    975,
+    205
+   ],
+   "answer": 268,
+   "source": "docs/world/realms/cold_lands.md (Mp'E); docs/plans/tier_b/mp_e.md"
+  },
+  {
+   "key": "mpeadomar",
+   "name": "Mp'Eadomar",
+   "land": "cold_lands",
+   "onMap": true,
+   "people": "men of the Winter Crown, the pass-wardens of the vale's one pass",
+   "seat": "the pass-hall",
+   "tongue": "Coldic, crown speech",
+   "culture": "winter_crown",
+   "ruler": "Pass-Reeve Ostim",
+   "standing": "free",
+   "target": 1,
+   "at": [
+    928,
+    259
+   ],
+   "answer": 268,
+   "source": "docs/world/realms/cold_lands.md (Mp'Eadomar); docs/plans/tier_b/mp_e.md"
+  },
+  {
+   "key": "perloja",
+   "name": "Perloja",
+   "land": "magical_lands",
+   "onMap": true,
+   "people": "goblins of the warren that refused both crown and moot",
+   "seat": "Perloja",
+   "tongue": "Goblin cant",
+   "culture": "goblin_warrens",
+   "ruler": "Boss Skrikkit",
+   "standing": "free",
+   "target": 1,
+   "at": [
+    3440,
+    1650
+   ],
+   "answer": 268,
+   "source": "docs/world/realms/magical_lands.md (Perloja); docs/plans/tier_b/rolls_of_the_camps.md"
+  },
+  {
+   "key": "geelon",
+   "name": "Geelon",
+   "land": "magical_lands",
+   "onMap": true,
+   "people": "orcs, a brood of the Ember Broods",
+   "seat": "Geelon",
+   "tongue": "Orcish, Camp Speech",
+   "culture": "iron_clans",
+   "ruler": "Gera Mugrak",
+   "standing": "free",
+   "target": 1,
+   "at": [
+    3622,
+    1989
+   ],
+   "answer": 268,
+   "source": "docs/world/realms/magical_lands.md (Geelon); docs/plans/tier_b/rolls_of_the_camps.md"
+  },
+  {
+   "key": "the_bloodsap_wood",
+   "name": "The Bloodsap Wood",
+   "land": "east_lands",
+   "onMap": true,
+   "people": "the Nuurlen, moth-folk of the Flaming Forests' red canopy",
+   "seat": "the silk lofts of the Bloodsap Wood",
+   "tongue": "Nuurlen",
+   "culture": "moth_folk",
+   "ruler": "the Silk-Mother, chosen each season",
+   "standing": "free",
+   "target": 2,
+   "at": [
+    4720,
+    1817
+   ],
+   "answer": 299,
+   "cutFrom": "nurolena",
+   "why": "answer 299: the moth-folk's one realm, two states at the forest's heart cut from Nurolena (Siruulen and Yavuuenuur, both wholly inside Nurolena; Nurolena keeps its capital state 1648)",
+   "source": "docs/world/realms/east_lands.md (The Bloodsap Wood, Nurolena)"
+  }
+ ]
+}

@@ -1,0 +1,676 @@
+{
+  "asset_id": "flags_v3.HAL",
+  "family": "flag",
+  "generated_at": "2026-11-27T15:18:45Z",
+  "last_install": {
+    "approval_id": "apr-77abc4ea63f8ca01",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/HAL.tga",
+        "pixels_sha256": "b4e1b9240c2cde66c031e1811e49e8b0c167e28e439708d58fedad32c9fa38cd",
+        "sha256": "35fb416d52bf2183b791783f928a8258b03197f31ea37ed0303c41fb744ccf22"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/HAL.tga",
+        "pixels_sha256": "6849f83a91f4b555ba669b09452b15628c853f0416df35e019454f21eec420ed",
+        "sha256": "1ff92be97d4a4f221bf6bfaa595d1fe551a2db770b682639bdfe2717bf3bd46b"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/HAL.tga",
+        "pixels_sha256": "177f025a256a888aef4fffc0c8ce200680e01bf2aeef4c1999157971b6dd46e2",
+        "sha256": "56f88ad2010cec22fa9282f8d8e0e811d7f26c7597d830c20efd02d111248c0e"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.HAL-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": "flags_v3.HAL-v1",
+      "asset_id": "flags_v3.HAL",
+      "data": {
+        "asset": "HAL",
+        "asset_id": "flags_v3.HAL",
+        "candidate_id": "flags_v3.HAL-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": 0.0,
+          "basis": "imported file, no provider call",
+          "estimated_usd": 0.0,
+          "funding": "local",
+          "reserved_usd": 0.0,
+          "usage_unknown": false
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": null,
+        "model": "import",
+        "note": "imported from docs/assets/flags_v2_prod/source_png/prod_725-v2.png",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/HAL-v1.png",
+        "pixels_sha256": "94bf00bb0778799a580e4ba302d5415a5948e3a31eb64a8c013f319779919008",
+        "plan_hash": null,
+        "plan_id": null,
+        "profile": {
+          "hash": "ba1a1e0fa616dc19f693f4b40c8fb831cbd1163778bfd7882005b1711e9e6eaf",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d"
+        },
+        "prompt_sha256": "",
+        "provider": "import",
+        "provider_request_id": null,
+        "references": [],
+        "request_hash": "ff70974bb682ed3af7798de4bc98c884902984aa500b81b664fe61279fcdc56a",
+        "sha256": "ff70974bb682ed3af7798de4bc98c884902984aa500b81b664fe61279fcdc56a",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": null,
+        "version": 1
+      },
+      "hash": "049833b2e3caa40f1d4e4ebc3d9c53a5623b528f942c18c2db7604e82a87533e",
+      "kind": "imported",
+      "prev": "ce23cd432c5610ddafa80736270a78ba63fd61a51438c0d1a50a48ec2b505a47",
+      "seq": 25916,
+      "ts": "2026-11-27T15:10:57Z"
+    },
+    {
+      "artifact_id": "flags_v3.HAL-v1-p1",
+      "asset_id": "flags_v3.HAL",
+      "data": {
+        "artifact_id": "flags_v3.HAL-v1-p1",
+        "asset_id": "flags_v3.HAL",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/HAL-v1-p1_medium.png",
+            "pixels_sha256": "6849f83a91f4b555ba669b09452b15628c853f0416df35e019454f21eec420ed",
+            "sha256": "e5971428ccd7d6f7af56602e83844d2dc2ed4c142c8413eae41a4b36695fad3b",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/HAL-v1-p1_small.png",
+            "pixels_sha256": "177f025a256a888aef4fffc0c8ce200680e01bf2aeef4c1999157971b6dd46e2",
+            "sha256": "d51d4f83209ee61434cb993fac818da96d7ff847d62104e691b1c65a7c666252",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/HAL-v1-p1.png",
+        "pixels_sha256": "b4e1b9240c2cde66c031e1811e49e8b0c167e28e439708d58fedad32c9fa38cd",
+        "profile": {
+          "hash": "ba1a1e0fa616dc19f693f4b40c8fb831cbd1163778bfd7882005b1711e9e6eaf",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "b41bc2f6044159670874942c2236307d7533a4e27fbb94a040930ffb5d4e1766",
+              "name": "flag_ladder",
+              "output_sha256": "b4e1b9240c2cde66c031e1811e49e8b0c167e28e439708d58fedad32c9fa38cd"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "f486928b091c182bbea44ebda39a8584a921e1a556754fce0f5b7e510956209b",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.HAL-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "94bf00bb0778799a580e4ba302d5415a5948e3a31eb64a8c013f319779919008",
+            "op": {
+              "height": 26,
+              "op": "crop_to_aspect",
+              "width": 41
+            },
+            "output_sha256": "b41bc2f6044159670874942c2236307d7533a4e27fbb94a040930ffb5d4e1766",
+            "output_size": [
+              1536,
+              974
+            ]
+          },
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "b41bc2f6044159670874942c2236307d7533a4e27fbb94a040930ffb5d4e1766",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "b41bc2f6044159670874942c2236307d7533a4e27fbb94a040930ffb5d4e1766",
+            "output_size": [
+              1536,
+              974
+            ]
+          }
+        ]
+      },
+      "hash": "9d9a19a98799779a16bbc31634e8b3e206d915746973c410f6aa1e23d38b6adc",
+      "kind": "processed",
+      "prev": "049833b2e3caa40f1d4e4ebc3d9c53a5623b528f942c18c2db7604e82a87533e",
+      "seq": 25917,
+      "ts": "2026-11-27T15:10:59Z"
+    },
+    {
+      "artifact_id": "flags_v3.HAL-v1-p1",
+      "asset_id": "flags_v3.HAL",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "hue_yellow",
+                  "z": 4.39
+                },
+                {
+                  "dimension": "lab_l_mean",
+                  "z": 2.004
+                },
+                {
+                  "dimension": "saturation_mean",
+                  "z": -1.652
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.379
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.38, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "ba1a1e0fa616dc19f693f4b40c8fb831cbd1163778bfd7882005b1711e9e6eaf",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d"
+        },
+        "sha256": "c3f0f68e55abd2fbbe156758aa9713f680ac24f9343ebaea15eca605e235d6dd",
+        "status": "pass",
+        "target": "flags_v3.HAL-v1-p1",
+        "warnings": 0
+      },
+      "hash": "b8f52622f0ba0bf58d0d362ec5e8d79010ead396242922f7c5db64bcf635ef75",
+      "kind": "validated",
+      "prev": "9d9a19a98799779a16bbc31634e8b3e206d915746973c410f6aa1e23d38b6adc",
+      "seq": 25918,
+      "ts": "2026-11-27T15:11:03Z"
+    },
+    {
+      "artifact_id": "flags_v3.HAL-v1-p1",
+      "asset_id": "flags_v3.HAL",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark"
+        ],
+        "sha256": "c3f0f68e55abd2fbbe156758aa9713f680ac24f9343ebaea15eca605e235d6dd",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_HAL-v1-p1-preview-v1.png",
+        "sheet_sha256": "002684ee74be799c14a5d6491762ad2e0a6d1a0cbd93e2186923779e180c46b6",
+        "target": "flags_v3.HAL-v1-p1",
+        "vanilla_check": {
+          "checked_ranges": [
+            {
+              "checked": true,
+              "feature": "saturation_mean",
+              "max": 1.5,
+              "median": 0.6735,
+              "min": -0.5
+            },
+            {
+              "checked": true,
+              "feature": "alpha_coverage",
+              "max": 1.03,
+              "median": 1.0,
+              "min": 0.97
+            },
+            {
+              "checked": true,
+              "feature": "border_opacity",
+              "max": 1.03,
+              "median": 1.0,
+              "min": 0.97
+            },
+            {
+              "checked": true,
+              "feature": "subject_span",
+              "max": 1.03,
+              "median": 1.0,
+              "min": 0.97
+            },
+            {
+              "checked": true,
+              "feature": "subject_center_x",
+              "max": 0.53,
+              "median": 0.5,
+              "min": 0.47
+            },
+            {
+              "checked": true,
+              "feature": "subject_center_y",
+              "max": 0.53,
+              "median": 0.5,
+              "min": 0.47
+            },
+            {
+              "checked": true,
+              "feature": "subject_aspect",
+              "max": 1.6569,
+              "median": 1.5769,
+              "min": 1.4969
+            },
+            {
+              "checked": true,
+              "feature": "box_fill",
+              "max": 1.04,
+              "median": 1.0,
+              "min": 0.96
+            },
+            {
+              "checked": true,
+              "feature": "hull_fill",
+              "max": 1.04,
+              "median": 1.0,
+              "min": 0.96
+            },
+            {
+              "checked": true,
+              "feature": "mirror_symmetry",
+              "max": 1.04,
+              "median": 1.0,
+              "min": 0.96
+            },
+            {
+              "checked": true,
+              "feature": "top_band_saturation",
+              "max": 1.5,
+              "median": 0.8546,
+              "min": -0.5
+            },
+            {
+              "checked": true,
+              "feature": "mid_tone_share",
+              "max": 1.3725,
+              "median": 0.2114,
+              "min": -0.4575
+            },
+            {
+              "checked": true,
+              "feature": "ellipse_fill",
+              "max": 1.04,
+              "median": 1.0,
+              "min": 0.96
+            }
+          ],
+          "compared_with": "the whole family",
+          "family": "flag",
+          "features": {
+            "alpha_coverage": 1.0,
+            "backdrop_glow": -0.0147,
+            "backdrop_lightness": 92.9712,
+            "backdrop_yellow": 21.3906,
+            "border_opacity": 1.0,
+            "box_fill": 1.0,
+            "bright_share": 0.826,
+            "dark_share": 0.0,
+            "edge_density": 0.2013,
+            "ellipse_fill": 1.0,
+            "hull_fill": 1.0,
+            "lightness_mean": 82.4197,
+            "lightness_spread": 18.6636,
+            "mid_tone_share": 0.1534,
+            "mirror_symmetry": 1.0,
+            "outline_share": 0.1477,
+            "palette_colours": 11.0,
+            "rim_warm_metal_share": 0.0385,
+            "saturation_mean": 0.2796,
+            "saturation_spread": 0.2069,
+            "soft_alpha_share": 0.0,
+            "subject_aspect": 1.5769,
+            "subject_center_x": 0.5,
+            "subject_center_y": 0.5,
+            "subject_span": 1.0,
+            "top_band_saturation": 0.3846,
+            "value_mean": 0.8958,
+            "value_spread": 0.1865,
+            "warm_metal_share": 0.0251
+          },
+          "game_version": "1.20.0.0",
+          "outside": [],
+          "reference_set": {
+            "kind": "vanilla",
+            "rule": "vanilla_match_v2"
+          },
+          "status": "pass",
+          "subfamily": null,
+          "vanilla_images": 400,
+          "version": "vanilla_match_v2"
+        },
+        "vanilla_sheet": {
+          "layout": "top row: the candidate (under the light bar) then the vanilla references at native size on dark; bottom row: the same, enlarged",
+          "note": "Written outside the mod: the sheet can hold vanilla pixels, and the tool never copies vanilla art into a mod.",
+          "path": "C:\\Users\\klimp\\AppData\\Local\\hoi4-imagegen\\cache\\vanilla-compare\\100a2bdda9cf\\flags_v3_HAL-v1-p1-preview-vanilla-4e0de278.png",
+          "reference_set": {
+            "kind": "vanilla",
+            "rule": "vanilla_match_v2"
+          },
+          "references": [
+            {
+              "frame": null,
+              "path": "C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV/gfx/flags/MAY_communism.tga",
+              "sha256": "d1c558e5e5d88c5a02e76590a55eda83ea005be2fe8dca843fb671d538dbb887"
+            },
+            {
+              "frame": null,
+              "path": "C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV/gfx/flags/NOR_communism.tga",
+              "sha256": "0632dee929d5ff171df0a7c96a7286836a335114141f0826edf16cc03bda553f"
+            },
+            {
+              "frame": null,
+              "path": "C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV/gfx/flags/ZIM_democratic.tga",
+              "sha256": "c050854cc6b325d1e4e56a45fa9cc8af518a688e249bc5daa23150616df7c333"
+            },
+            {
+              "frame": null,
+              "path": "C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV/gfx/flags/CHI_democratic.tga",
+              "sha256": "68f68d507752fc5e545f034e9c3fea456e16b8eb834bc5da3ed59546311f2b14"
+            },
+            {
+              "frame": null,
+              "path": "C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV/gfx/flags/DEN_communism.tga",
+              "sha256": "dd752d7cee4b30bf5fbb8940145d0147ff4131a465a908bcd9ae3500277325c9"
+            },
+            {
+              "frame": null,
+              "path": "C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV/gfx/flags/PER_fascism.tga",
+              "sha256": "daf7e82dbf62089ac88fc974b5d95f13ab94896cd27b7a9fc865c1e3cea2c9a1"
+            }
+          ],
+          "scale": 3,
+          "sha256": "4e0de278d82795ab68367dced5e8160142c99d934bcac6a18ec027d3fe5b1dad",
+          "size": [
+            1834,
+            244
+          ]
+        }
+      },
+      "hash": "ec16ce3cf7b41170542a2028bcc699747deca74bd4d557114d923e0487b9c919",
+      "kind": "previewed",
+      "prev": "d4ad86b610e12786f60fa2510b66fa417fedc672f046181a7fccd648d911bfba",
+      "seq": 26044,
+      "ts": "2026-11-27T15:17:51Z"
+    },
+    {
+      "artifact_id": "flags_v3.HAL-v1-p1",
+      "asset_id": "flags_v3.HAL",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-77abc4ea63f8ca01",
+        "family": "flag",
+        "notes": "c220 concept 26, accepted by the owner (answer 247); checked at full size, 41x26 and 10x7 on c220_1 to c220_3",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "c3f0f68e55abd2fbbe156758aa9713f680ac24f9343ebaea15eca605e235d6dd",
+        "target": "flags_v3.HAL-v1-p1",
+        "vanilla_check": {
+          "checked_ranges": [
+            {
+              "checked": true,
+              "feature": "saturation_mean",
+              "max": 1.5,
+              "median": 0.6735,
+              "min": -0.5
+            },
+            {
+              "checked": true,
+              "feature": "alpha_coverage",
+              "max": 1.03,
+              "median": 1.0,
+              "min": 0.97
+            },
+            {
+              "checked": true,
+              "feature": "border_opacity",
+              "max": 1.03,
+              "median": 1.0,
+              "min": 0.97
+            },
+            {
+              "checked": true,
+              "feature": "subject_span",
+              "max": 1.03,
+              "median": 1.0,
+              "min": 0.97
+            },
+            {
+              "checked": true,
+              "feature": "subject_center_x",
+              "max": 0.53,
+              "median": 0.5,
+              "min": 0.47
+            },
+            {
+              "checked": true,
+              "feature": "subject_center_y",
+              "max": 0.53,
+              "median": 0.5,
+              "min": 0.47
+            },
+            {
+              "checked": true,
+              "feature": "subject_aspect",
+              "max": 1.6569,
+              "median": 1.5769,
+              "min": 1.4969
+            },
+            {
+              "checked": true,
+              "feature": "box_fill",
+              "max": 1.04,
+              "median": 1.0,
+              "min": 0.96
+            },
+            {
+              "checked": true,
+              "feature": "hull_fill",
+              "max": 1.04,
+              "median": 1.0,
+              "min": 0.96
+            },
+            {
+              "checked": true,
+              "feature": "mirror_symmetry",
+              "max": 1.04,
+              "median": 1.0,
+              "min": 0.96
+            },
+            {
+              "checked": true,
+              "feature": "top_band_saturation",
+              "max": 1.5,
+              "median": 0.8546,
+              "min": -0.5
+            },
+            {
+              "checked": true,
+              "feature": "mid_tone_share",
+              "max": 1.3725,
+              "median": 0.2114,
+              "min": -0.4575
+            },
+            {
+              "checked": true,
+              "feature": "ellipse_fill",
+              "max": 1.04,
+              "median": 1.0,
+              "min": 0.96
+            }
+          ],
+          "compared_with": "the whole family",
+          "family": "flag",
+          "features": {
+            "alpha_coverage": 1.0,
+            "backdrop_glow": -0.0147,
+            "backdrop_lightness": 92.9712,
+            "backdrop_yellow": 21.3906,
+            "border_opacity": 1.0,
+            "box_fill": 1.0,
+            "bright_share": 0.826,
+            "dark_share": 0.0,
+            "edge_density": 0.2013,
+            "ellipse_fill": 1.0,
+            "hull_fill": 1.0,
+            "lightness_mean": 82.4197,
+            "lightness_spread": 18.6636,
+            "mid_tone_share": 0.1534,
+            "mirror_symmetry": 1.0,
+            "outline_share": 0.1477,
+            "palette_colours": 11.0,
+            "rim_warm_metal_share": 0.0385,
+            "saturation_mean": 0.2796,
+            "saturation_spread": 0.2069,
+            "soft_alpha_share": 0.0,
+            "subject_aspect": 1.5769,
+            "subject_center_x": 0.5,
+            "subject_center_y": 0.5,
+            "subject_span": 1.0,
+            "top_band_saturation": 0.3846,
+            "value_mean": 0.8958,
+            "value_spread": 0.1865,
+            "warm_metal_share": 0.0251
+          },
+          "game_version": "1.20.0.0",
+          "outside": [],
+          "reference_set": {
+            "kind": "vanilla",
+            "rule": "vanilla_match_v2"
+          },
+          "status": "pass",
+          "subfamily": null,
+          "vanilla_images": 400,
+          "version": "vanilla_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "pass"
+        },
+        "verdict": "approved"
+      },
+      "hash": "feac32c183fc6023f76aeb745d4fbe15fb694bf598c00c377d80879fdcf65e1a",
+      "kind": "reviewed",
+      "prev": "ec16ce3cf7b41170542a2028bcc699747deca74bd4d557114d923e0487b9c919",
+      "seq": 26045,
+      "ts": "2026-11-27T15:17:53Z"
+    },
+    {
+      "artifact_id": "flags_v3.HAL-v1-p1",
+      "asset_id": "flags_v3.HAL",
+      "data": {
+        "approval_id": "apr-77abc4ea63f8ca01",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/HAL.tga",
+            "pixels_sha256": "b4e1b9240c2cde66c031e1811e49e8b0c167e28e439708d58fedad32c9fa38cd",
+            "sha256": "35fb416d52bf2183b791783f928a8258b03197f31ea37ed0303c41fb744ccf22"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/HAL.tga",
+            "pixels_sha256": "6849f83a91f4b555ba669b09452b15628c853f0416df35e019454f21eec420ed",
+            "sha256": "1ff92be97d4a4f221bf6bfaa595d1fe551a2db770b682639bdfe2717bf3bd46b"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/HAL.tga",
+            "pixels_sha256": "177f025a256a888aef4fffc0c8ce200680e01bf2aeef4c1999157971b6dd46e2",
+            "sha256": "56f88ad2010cec22fa9282f8d8e0e811d7f26c7597d830c20efd02d111248c0e"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.HAL-v1-p1"
+      },
+      "hash": "1c4efc9f560857bf8913f27c1c724b9eb221052fc8ae48922cb1d75563919101",
+      "kind": "installed",
+      "prev": "a4726922641f1733dc4168fdc40a1b59f61fe3be87e55c12c89a73903dc33288",
+      "seq": 26058,
+      "ts": "2026-11-27T15:18:45Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

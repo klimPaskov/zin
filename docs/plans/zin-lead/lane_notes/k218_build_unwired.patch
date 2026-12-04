@@ -1,0 +1,834 @@
+diff --git a/tools/content/data/ui/topbar_k218.json b/tools/content/data/ui/topbar_k218.json
+index 8c84ed55c..edbbda211 100644
+--- a/tools/content/data/ui/topbar_k218.json
++++ b/tools/content/data/ui/topbar_k218.json
+@@ -1,47 +1,104 @@
+ {
+  "on": false,
+- "about": "The top bar K218 'stepped' (the owner's choice of 19 November 2026 among the from-scratch concepts of K216: docs/assets/interface_r3/source_png/topbar_k215_fresh_1_stepped-v1.png, read by K202: layout from it, style from the kit, its flag and signs placeholders). Layout data only (modules/ui_topbar_k218.mjs k218Places), behind its own switch, off; nothing reaches the build yet. Measured at 1600 x 900 (the concept is drawn 1672 wide: every measure times 1600/1672) and held to the engine: the bar's depth stays 92 px (beam 46, tier 46) so no window moves; x from the screen's left unless an element names its anchor ('right' counts from the right edge, 'centre' from the screen's centre). Spec: docs/plans/interface_r3/topbar_k218_layout.md.",
+- "screen": { "reference": [1600, 900], "narrow": [1280, 720], "windowTop": 92 },
+- "beam": { "y": 0, "height": 46, "from": 132, "toRight": 300, "about": "one slim beam across the top, from the flag housing to the corner; the concept's 54 px held to 46 so beam and tier together are the bar's 92" },
+- "housing": { "x": 0, "y": 0, "w": 140, "h": 92, "opening": { "x": 29, "y": 20, "w": 82, "h": 52 }, "about": "the flag in a carved housing taller than the beam (the whole 92), the engine's flat flag at its own 82 x 52" },
+- "values": {
+-  "about": "the seven watched values far apart on the beam, each a pale label with a dark figure (x10's ink faces) and its sign overlapping the label's left edge. Each value is anchored on its own: two from the left, three from the centre, two from the right, so at 1280 the values stand evenly 122 px apart (centre to centre) and at 1600 the two gaps between the clusters open to 282.",
+-  "sign": 28, "signY": 9, "overlap": 10, "label": { "y": 8, "height": 30 }, "textPad": 3, "padRight": 6, "face": "zin_ink_30",
+-  "items": [
+-   { "key": "pol_power", "anchor": "left", "centre": 200, "figure": 46 },
+-   { "key": "stability", "anchor": "left", "centre": 322, "figure": 48 },
+-   { "key": "war_support", "anchor": "centre", "centre": -196, "figure": 48 },
+-   { "key": "manpower", "anchor": "centre", "centre": -74, "figure": 78 },
+-   { "key": "industrial_capacity", "anchor": "centre", "centre": 48, "figure": 46 },
+-   { "key": "fuel_value", "anchor": "right", "centre": -470, "figure": 59 },
+-   { "key": "supply_value", "anchor": "right", "centre": -348, "figure": 48 }
+-  ]
++ "about": "The top bar K218 'stepped' (the owner's choice of 19 November 2026 among the from-scratch concepts of K216: docs/assets/interface_r3/source_png/topbar_k215_fresh_1_stepped-v1.png, read by K202: layout from it, style from the kit, its flag and signs placeholders). Behind its own switch, off (or ZIN_TOPBAR_K218=1 for a render stage); the lead turns it on for a game run and the owner accepts it only from the real game. Built new: every piece is cut from five generated sheets of 21 November 2026 (art/source/ui/topbar/k218_*.png), nothing of x10 or K156 but the engine facts and the bar's own value signs, window emblems and Gathering Dark lanterns (K210). Measured at 1600 x 900, held to the engine: the bar's body stays within 92 px (beam 0 to 46, tier 40 to 92) so no window moves, and only the corner hangs deeper. x from the screen's left unless an element names its anchor ('right' counts from the right edge, 'centre' from the screen's centre). Spec: docs/plans/interface_r3/topbar_k218_build.md (the layout of the first tranche: topbar_k218_layout.md).",
++ "screen": { "reference": [1600, 900], "narrow": [1280, 720], "wide": [1920, 1080], "windowTop": 92 },
++ "sheets": {
++  "housingBeam": "ui/topbar/k218_housing_beam.png",
++  "tier": "ui/topbar/k218_tier.png",
++  "corner": "ui/topbar/k218_corner.png",
++  "labels": "ui/topbar/k218_labels.png",
++  "candles": "ui/topbar/k218_candles.png",
++  "emblems": "ui/topbar/k156_window_button_icons.png",
++  "market": "ui/topbar/k174_market_emblem.png",
++  "gdLanterns": "ui/topbar/k188_gd_lanterns.png"
+  },
++ "sheetSha256": {
++  "housingBeam": "c46cb4b4b62b993584da283a2735c5fb815ae4dd6912a31a29c8248efd40336f",
++  "tier": "2bb9292d48021c5d413cad7019c06ca8fc0808cc9ea1d1fa8ba53572ea1be726",
++  "corner": "0ad93496cef9af70c0d1ceff375f93611eccdf1c2225dace466b1d7e75ca7d0b",
++  "labels": "3a0a52f9ae6b5befabed563b52f0b4d82f945e6b1fadbfa1abdd3dcee2b7cf5a",
++  "candles": "bc98e84303a0bba1c76fb90ee1400f709055e351ed34a493f3ed43d744d0dabb"
++ },
++ "pieces": {
++  "about": "Boxes [left, top, width, height] on the sheets, measured from their alpha (each piece cut to its drawing) and their colours (the wells).",
++  "housing": [31, 73, 715, 530],
++  "housingOpening": [177, 93, 446, 263],
++  "beam": [16, 763, 1504, 131],
++  "beamTile": [385, 741],
++  "seat": [406, 43, 293, 367],
++  "seatNiche": [43, 17, 210, 236],
++  "litNiche": [197, 663, 152, 147],
++  "post": [694, 504, 103, 479],
++  "scroll": [1040, 517, 281, 422],
++  "corner": [33, 68, 1473, 915],
++  "label": [68, 35, 1401, 222],
++  "labelBorder": 44,
++  "plate": [30, 395, 1476, 169],
++  "plateEnds": [120, 120],
++  "smallSigns": { "menu": [68, 647, 169, 331], "help": [338, 673, 260, 282], "dismissed": [661, 650, 198, 328], "music": [951, 646, 176, 339], "deeds": [1186, 674, 315, 285] },
++  "candlesUnlit": [[271, 198, 80, 131], [503, 158, 80, 171], [730, 120, 80, 209], [959, 80, 80, 249], [1188, 34, 81, 295]],
++  "candlesLit": [[271, 534, 80, 161], [503, 487, 80, 208], [730, 452, 79, 243], [959, 410, 80, 285], [1189, 369, 80, 326]],
++  "minus": [443, 766, 221, 221],
++  "plus": [873, 766, 221, 221],
++  "emblems": {
++   "decisions": [13, 56, 289, 281], "faction": [310, 56, 331, 296], "intelligence": [648, 7, 238, 325], "technology": [901, 52, 346, 278], "diplomacy": [1259, 34, 233, 304],
++   "trade": [1, 358, 319, 298], "construction": [320, 375, 276, 279], "production": [591, 357, 329, 301], "deployment": [905, 349, 319, 307], "logistics": [1216, 356, 310, 309],
++   "officer_corp": [15, 692, 360, 317], "army": [407, 672, 277, 347], "navy": [713, 683, 357, 319], "air": [1076, 701, 434, 317]
++  },
++  "marketEmblem": [71, 74, 1108, 1114]
++ },
++ "housing": { "height": 92, "about": "the flag in its carved housing, the whole 92 px, the acanthus scroll at the outer left; the engine's flag is masked to the measured opening (77 x 46 at this scale: the flag drawn about 7 % flatter than its own 41:26, as the opening is drawn 1.70:1)" },
++ "beam": { "height": 46, "about": "the slim beam from the housing to the corner, one measured repeat of its four-fold ogee moulding laid across the base game bar's width" },
+  "tier": {
+-  "about": "under the beam's left part only, a shorter tier of seats for the fourteen window buttons in the mod's four groups (realm, study and envoys, craft, host), ending in a carved scroll with open map to its right. Seats at a 35 px pitch (33 x 38), so at 1280 the tier ends 6 px before the hanging plate; the concept's 46 px seats would run into it there.",
+-  "x": 140, "y": 46, "height": 46, "seat": [33, 38], "seatY": 50, "pitch": 35, "groupGap": 10, "padLeft": 10, "scroll": 30,
++  "about": "under the beam's left part only, x from the housing: a post, then the fourteen seats in the mod's four groups (realm; study and envoys; craft; host), a post between groups, the carved scroll at the end with open map to its right. Each seat is the generated seat cut at its repeat (36 x 45), its woad niche holding the window's emblem; the posts stand 48 px from y 40 and so step the tier's lower edge down between the groups.",
++  "x": 104, "y": 40, "seatW": 36, "postH": 48, "emblem": 24,
+   "groups": [["faction", "decisions", "intelligence"], ["technology", "diplomacy", "trade"], ["construction", "production", "deployment", "logistics"], ["officer_corp", "army", "navy", "air"]]
+  },
++ "values": {
++  "about": "the seven watched values on the beam, each a pale label holding only its figure in dark ink, its sign (28 px, the bar's own) standing outside at the label's left end and overlapping it by 10. Each value is anchored on its own: two from the left, three from the centre, two from the right, so at 1280 they stand evenly 122 apart and at 1600 and 1920 the three groups part (politics; people and industry; supply) with bare beam between them.",
++  "sign": 28, "signY": 9, "overlap": 10, "label": { "y": 7, "height": 30 }, "textY": 4, "textPad": 3, "padRight": 7, "barY": 32, "face": "zin_k218_ink_30",
++  "items": [
++   { "key": "pol_power", "icon": "pol_power_icon", "anchor": "left", "centre": 200, "figure": 46 },
++   { "key": "stability", "icon": "stability_icon", "anchor": "left", "centre": 322, "figure": 48 },
++   { "key": "war_support", "icon": "war_support_icon", "anchor": "centre", "centre": -196, "figure": 48 },
++   { "key": "manpower", "icon": "manpower_icon", "anchor": "centre", "centre": -74, "figure": 78 },
++   { "key": "industrial_capacity", "icon": "industrial_capacity_icon", "anchor": "centre", "centre": 48, "figure": 46, "bar": "industrial_ratio_bar" },
++   { "key": "fuel_value", "icon": "fuel_icon", "anchor": "right", "centre": -470, "figure": 59, "bar": "fuel_ratio_bar" },
++   { "key": "supply_value", "icon": "supply_icon", "anchor": "right", "centre": -348, "figure": 48, "bar": "supply_ratio_bar" }
++  ]
++ },
+  "plate": {
+-  "about": "the five lesser values on a slim plate hanging under the beam beside the corner (right-anchored), each sign beside its figure on a pale label in dark ink (14 px digits)",
+-  "right": 308, "y": 50, "height": 28, "pad": 6, "sign": 18, "textPad": 2, "padRight": 2, "gap": 4, "label": { "height": 20 }, "face": "zin_ink_18",
+-  "items": [{ "key": "convoys_count", "figure": 32 }, { "key": "command_power_value", "figure": 24 }, { "key": "experience_value", "figure": 24 }, { "key": "navy_experience_value", "figure": 24 }, { "key": "air_experience_value", "figure": 24 }]
++  "about": "the five lesser values on the slim plate that hangs from the beam on two short posts beside the corner (right-anchored, its right end 8 px before the corner): each sign (18 px) over its pale label's left end, the figure in dark ink (hoi_18mbs digits)",
++  "right": 308, "y": 50, "height": 32, "pad": 22, "sign": 18, "overlap": 6, "textPad": 1, "padRight": 3, "gap": 3, "label": { "height": 20 }, "face": "zin_k218_ink_18", "hanger": [6, 10],
++  "items": [
++   { "key": "convoys_count", "icon": "convoys_icon", "figure": 28, "bar": "convoys_ratio_bar" },
++   { "key": "command_power_value", "icon": "command_power_icon", "window": "cp", "figure": 21 },
++   { "key": "experience_value", "icon": "experience_icon", "window": "land", "figure": 21 },
++   { "key": "navy_experience_value", "icon": "navy_experience_icon", "window": "navy", "figure": 21 },
++   { "key": "air_experience_value", "icon": "air_experience_icon", "window": "air", "figure": 21 }
++  ]
+  },
+  "corner": {
+-  "about": "the richer corner at the right, reaching lower than the beam (172 at its right edge): the lantern in its niche, the date on a woad plate, the speed control (down, five candles, up), the age and the mood, and below them what the concept leaves out but the mod needs: the two other meters, the realm sign, the panel key and the five small buttons. x from the corner's own left edge, which stands 300 px from the screen's right.",
+-  "width": 300, "height": 172,
+-  "parts": [
+-   { "what": "lantern niche (the Gathering Dark; the engine's tension button)", "at": [30, 12, 52, 88] },
+-   { "what": "lantern figure plate", "at": [34, 104, 44, 20] },
+-   { "what": "date plate (woad well, the pause band behind)", "at": [94, 12, 190, 28] },
+-   { "what": "speed: down, five candles, up", "at": [94, 48, 190, 40] },
+-   { "what": "age plate (the Chronicle's button), the realm sign over its left end", "at": [94, 100, 82, 24] },
+-   { "what": "mood plate (the third meter)", "at": [184, 100, 100, 24] },
+-   { "what": "first meter", "at": [94, 132, 92, 20] },
+-   { "what": "second meter", "at": [192, 132, 92, 20] },
+-   { "what": "panel key", "at": [262, 104, 22, 22], "note": "over the mood plate's right end when a realm has a panel; to be placed with the art" },
+-   { "what": "five small buttons (menu, help, dismissed alerts, music, deeds)", "at": [150, 152, 134, 18] }
+-  ]
++  "about": "the richer corner at the right (300 px wide, 186 deep at its volute): its wells measured on the generated corner at its scale (300 / 1473), x from the corner's left edge, which stands 300 px from the screen's right",
++  "width": 300,
++  "niche": [26, 16, 47, 81],
++  "lanternLabel": [28, 101, 43, 13],
++  "dateWell": [89, 15, 192, 23],
++  "shelf": [89, 47, 192, 29],
++  "labels": { "age": [91, 86, 87, 16], "m1": [187, 86, 94, 16], "m2": [91, 109, 87, 16], "m3": [187, 109, 94, 16] },
++  "foot": { "x": [98, 124, 151, 177, 203, 230, 256], "y": 136, "size": 20 },
++  "footButtons": ["zin_aoaz_realm", "zin_aoaz_panel", "achievements_button", "playlist_button", "dismissed_alerts_button", "help_button", "menu_button"],
++  "lantern": [40, 60],
++  "candle": [16, 26],
++  "tablet": 22,
++  "speedGap": 5
+  },
+- "alerts": { "x": 172, "y": 95, "endFromRight": 316, "about": "the alert row under the bar from the beam's first value to 8 px before the corner's left edge; an open window covers it, as in the base game" }
++ "alerts": { "x": 152, "y": 95, "pitch": [48, 44], "cell": [43, 38], "endFromRight": 580, "about": "the alert row hangs under the tier, its first alert under the first seat; it ends 580 px from the screen's right (at 1280 before the tier's scroll; at 1600 before the hanging plate), so it never floats past the bar's lower edge at the narrow screen and wraps to a second row under itself" },
++ "fonts": [
++  { "name": "zin_k218_ink_30", "fontfiles": ["gfx/fonts/hoi_30header"], "color": "0xff0c0602", "note": "K218: the watched values in walnut ink on their pale labels (hoi_30header, 15 px digits); every colour code dark, because the engine colours some top bar figures itself and a code overrides the face's colour (the engine fact x10 proved in b33)" },
++  { "name": "zin_k218_ink_18", "fontfiles": ["gfx/fonts/hoi_18mbs"], "color": "0xff0c0602", "note": "K218: the lesser values and the corner's labels in walnut ink (hoi_18mbs)" },
++  { "name": "zin_k218_ink_16", "fontfiles": ["gfx/fonts/hoi_16mbs"], "color": "0xff0c0602", "note": "K218: the Gathering Dark's figure on the small label under the lantern (hoi_16mbs)" }
++ ],
++ "signLift": { "about": "the bar's own value signs (K210) lifted in tone so they read on the walnut beam and the woad plate, as the lead ruled for the same signs on x10 (20 November 2026); a tone change only. Remove this key to ship them untouched.", "gamma": 0.75, "gain": 1.25 },
++ "inkCodes": { "dark": [12, 6, 2], "G": [34, 96, 30], "R": [150, 26, 18], "O": [150, 78, 0] }
+ }
+diff --git a/tools/content/modules/ui.mjs b/tools/content/modules/ui.mjs
+index eaec27f61..66db7c2a5 100644
+--- a/tools/content/modules/ui.mjs
++++ b/tools/content/modules/ui.mjs
+@@ -11,6 +11,7 @@ import { rawFile, provenanceFile } from '../lib/paths.mjs';
+ import { runFit, makeImg, alphaBox, crop } from '../lib/fit.mjs';
+ import { DATA as TOPBAR, litGround } from './ui_topbar.mjs';
+ import { X10, X10_ON, x10Geometry, labelSprite } from './ui_topbar_x10.mjs';
++import { K218_ON, k218Fonts, k218Strip } from './ui_topbar_k218.mjs';
+ import { acceptance } from './presentation.mjs';
+ import { readSheetCells } from './ui_reskin.mjs';
+ import { Panel, LAYOUT, missingBarOpenings } from '../lib/mech_court_gui.mjs';
+@@ -131,7 +132,9 @@ export function textColoursGfx(tc = TEXTCOLORS, design = DESIGN) {
+     '\t# The typewriter faces draw the installed Garamond glyphs of the nearest size.',
+     ...tc.aliases.fonts.map(font),
+     // the top bar x10's own faces (data/ui/topbar_x10.json fonts), only while x10 is on
+-    ...(X10_ON ? (X10.fonts ?? []).map(font) : []), '}', ''].join('\n');
++    ...(X10_ON ? (X10.fonts ?? []).map(font) : []),
++    // the K218 bar's ink faces (data/ui/topbar_k218.json fonts), only while K218 is on
++    ...(K218_ON ? k218Fonts().map(font) : []), '}', ''].join('\n');
+ }
+ 
+ // ---------------------------------------------------------------------------------------------------- the Aoaz bar (lane W1)
+@@ -370,6 +373,10 @@ export async function buildAoazBar(staged, { provenance, rawPath = rawFile, log
+   // the top bar x10 (modules/ui_topbar_x10.mjs, off until the owner has seen it): the strip lies inside the corner, over its walnut field
+   // (x10 layout.strip), its window counted from the corner's right edge like the corner itself
+   if (X10_ON) { const f = X10.layout.strip.field; data.window = { ...data.window, x: -(TOPBAR.layout.end.width - f[0]), y: f[1] }; }
++  // the top bar K218 (modules/ui_topbar_k218.mjs, off until the lead switches it on): the strip's window is the corner itself; its items
++  // lie on the corner's painted labels and in its foot recesses (k218Strip)
++  const KS = K218_ON ? k218Strip() : null;
++  if (KS) data.window = { ...data.window, x: KS.window.x, y: KS.window.y, orientation: KS.window.orientation };
+   // Art: the three Banner Hall sheets, the map-mode cells and the Banner Hall section cell. Every sheet must have an accepted review line.
+   const lines = provenance ?? (existsSync(provenanceFile()) ? readFileSync(provenanceFile(), 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)) : []);
+   const sheetOf = async (sheet, rel) => {
+@@ -487,7 +494,7 @@ export async function buildAoazBar(staged, { provenance, rawPath = rawFile, log
+   staged.loc('zin_aoaz_bar', loc);
+ 
+   // The window. Each meter slot holds one icon and one value per meter that can show there; triggers keep exactly one visible.
+-  const Lw = X10_ON ? { ...AOAZ_LAYOUT, w: X10.layout.strip.field[2], h: X10.layout.strip.field[3] } : AOAZ_LAYOUT, els = [], vis = new Map();
++  const Lw = KS ? { ...AOAZ_LAYOUT, w: KS.window.w, h: KS.window.h } : X10_ON ? { ...AOAZ_LAYOUT, w: X10.layout.strip.field[2], h: X10.layout.strip.field[3] } : AOAZ_LAYOUT, els = [], vis = new Map();
+   // x10: each item at its place in the field (ui_topbar_x10.mjs x10Geometry strip): a pale label in dark ink with its sign beside it
+   const XS = X10_ON ? x10Geometry(TOPBAR, TOPBAR).strip : null, XF = X10.layout.strip, xsc = XF.sign / AOAZ_ICON;
+   const xlabel = (name, g) => `\t\ticonType = {\n\t\t\tname = "${name}"\n\t\t\tspriteType = "${labelSprite(g.label[2], g.label[3])}"\n\t\t\tposition = { x = ${g.label[0]} y = ${g.label[1]} }\n\t\t\talwaystransparent = yes\n\t\t}`;
+@@ -495,7 +502,18 @@ export async function buildAoazBar(staged, { provenance, rawPath = rawFile, log
+   const text = (name, x, w, key, tip, font = AOAZ_FONT.face, format = 'left') => `\t\tinstantTextBoxType = {\n\t\t\tname = "${name}"\n\t\t\tposition = { x = ${x} y = ${AOAZ_TEXT_Y} }\n\t\t\tfont = "${font}"\n\t\t\ttext = "${key}"\n\t\t\tmaxWidth = ${w}\n\t\t\tmaxHeight = ${AOAZ_FONT.h}\n\t\t\tformat = ${format}\n\t\t\tfixedsize = yes\n\t\t\tpdx_tooltip = "${tip}"\n\t\t}`;
+   const icon = (name, x, y, spr, frame, tip, extra = '') => `\t\ticonType = {\n\t\t\tname = "${name}"\n\t\t\tspriteType = "${spr}"\n\t\t\tposition = { x = ${x} y = ${y} }${frame ? `\n\t\t\tframe = ${frame}` : ''}${tip ? `\n\t\t\tpdx_tooltip = "${tip}"` : ''}${extra}\n\t\t}`;
+   const button = (name, x, tip) => `\t\tbuttonType = {\n\t\t\tname = "${name}"\n\t\t\tspriteType = "GFX_zin_aoaz_button"\n\t\t\tposition = { x = ${x} y = ${AOAZ_ROW_Y} }\n\t\t\tpdx_tooltip = "${tip}"\n\t\t}`;
+-  if (XS) {
++  if (KS) {
++    // K218: the age on the corner's painted label (its click the Chronicle's, through a clear hit area of the label's size), the new-entry
++    // jewel at the label's right end; the realm's button in the corner's first foot recess, its sigil scaled to the recess
++    const [ax, ay, aw, ah] = KS.age.label, ks = KS.button / AOAZ_BTN;
++    if (chronicle) els.push(`\t\tbuttonType = {\n\t\t\tname = "zin_aoaz_age_button"\n\t\t\tspriteType = "${KS.age.hit}"\n\t\t\tposition = { x = ${ax} y = ${ay} }\n\t\t\tpdx_tooltip = "ZIN_CHR_AGE_TT"\n\t\t}`,
++      `\t\tinstantTextBoxType = {\n\t\t\tname = "zin_aoaz_age"\n\t\t\tposition = { x = ${KS.age.text[0]} y = ${KS.age.text[1]} }\n\t\t\tfont = "${KS.face}"\n\t\t\ttext = "ZIN_AOAZ_AGE"\n\t\t\tmaxWidth = ${KS.age.text[2]}\n\t\t\tmaxHeight = ${KS.textHeight}\n\t\t\tformat = centre\n\t\t\tfixedsize = yes\n\t\t\talwaystransparent = yes\n\t\t}`,
++      icon('zin_aoaz_age_new', ax + aw - KS.new - 2, ay + (ah - KS.new) / 2, 'GFX_zin_chr_new', 0, '', `\n\t\t\tscale = ${KS.new / AOAZ_NEW}\n\t\t\talwaystransparent = yes`));
++    else els.push(`\t\tinstantTextBoxType = {\n\t\t\tname = "zin_aoaz_age"\n\t\t\tposition = { x = ${KS.age.text[0]} y = ${KS.age.text[1]} }\n\t\t\tfont = "${KS.face}"\n\t\t\ttext = "ZIN_AOAZ_AGE"\n\t\t\tmaxWidth = ${KS.age.text[2]}\n\t\t\tmaxHeight = ${KS.textHeight}\n\t\t\tformat = centre\n\t\t\tfixedsize = yes\n\t\t\tpdx_tooltip = "ZIN_AOAZ_AGE_TT"\n\t\t}`);
++    const [rx, ry] = KS.realm;
++    els.push(`\t\tbuttonType = {\n\t\t\tname = "zin_aoaz_realm"\n\t\t\tspriteType = "GFX_zin_aoaz_button"\n\t\t\tposition = { x = ${rx} y = ${ry} }\n\t\t\tscale = ${ks}\n\t\t\tpdx_tooltip = "ZIN_AOAZ_REALM_TT"\n\t\t}`,
++      icon('zin_aoaz_realm_sigil', rx, ry, 'GFX_zin_aoaz_sigil_realm', 0, '', `\n\t\t\tscale = ${ks}\n\t\t\talwaystransparent = yes`));
++  } else if (XS) {
+     const [rx, ry] = XS.age.sign;
+     els.push(xlabel('zin_aoaz_x10_age_label', XS.age), xlabel('zin_aoaz_x10_m1_label', XS.m1), xlabel('zin_aoaz_x10_m2_label', XS.m2), xlabel('zin_aoaz_x10_m3_label', XS.m3));
+     // the age: the label is the Chronicle's button (its click opens the Chronicle), the new-entry jewel at the label's right end
+@@ -506,14 +524,16 @@ export async function buildAoazBar(staged, { provenance, rawPath = rawFile, log
+     els.push(`\t\tbuttonType = {\n\t\t\tname = "zin_aoaz_realm"\n\t\t\tspriteType = "GFX_zin_aoaz_button"\n\t\t\tposition = { x = ${rx} y = ${ry} }\n\t\t\tscale = ${xsc}\n\t\t\tpdx_tooltip = "ZIN_AOAZ_REALM_TT"\n\t\t}`,
+       icon('zin_aoaz_realm_sigil', rx, ry, 'GFX_zin_aoaz_sigil_realm', 0, '', `\n\t\t\tscale = ${xsc}\n\t\t\talwaystransparent = yes`));
+   } else els.push(button('zin_aoaz_realm', Lw.realm, 'ZIN_AOAZ_REALM_TT'), icon('zin_aoaz_realm_sigil', Lw.realm + (AOAZ_BTN - AOAZ_SIGIL) / 2, AOAZ_ROW_Y + (AOAZ_BTN - AOAZ_SIGIL) / 2, 'GFX_zin_aoaz_sigil_realm', 0, '', '\n\t\t\talwaystransparent = yes'));
+-  if (XS) { /* the age is placed above */ } else if (chronicle) els.push(`\t\tbuttonType = {\n\t\t\tname = "zin_aoaz_age_button"\n\t\t\tspriteType = "GFX_zin_chr_age_button"\n\t\t\tposition = { x = ${Lw.age[0]} y = ${AOAZ_ROW_Y} }\n\t\t\tpdx_tooltip = "ZIN_CHR_AGE_TT"\n\t\t}`, `\t\tinstantTextBoxType = {\n\t\t\tname = "zin_aoaz_age"\n\t\t\tposition = { x = ${Lw.age[0] + AOAZ_AGE_TEXT.x} y = ${AOAZ_TEXT_Y} }\n\t\t\tfont = "${AOAZ_FONT.face}"\n\t\t\ttext = "ZIN_AOAZ_AGE"\n\t\t\tmaxWidth = ${AOAZ_AGE_TEXT.w}\n\t\t\tmaxHeight = ${AOAZ_FONT.h}\n\t\t\tformat = centre\n\t\t\tfixedsize = yes\n\t\t}`, icon('zin_aoaz_age_new', Lw.age[0] + Lw.age[1] - AOAZ_NEW, AOAZ_ROW_Y, 'GFX_zin_chr_new', 0, '', '\n\t\t\talwaystransparent = yes'));
++  if (KS || XS) { /* the age is placed above */ } else if (chronicle) els.push(`\t\tbuttonType = {\n\t\t\tname = "zin_aoaz_age_button"\n\t\t\tspriteType = "GFX_zin_chr_age_button"\n\t\t\tposition = { x = ${Lw.age[0]} y = ${AOAZ_ROW_Y} }\n\t\t\tpdx_tooltip = "ZIN_CHR_AGE_TT"\n\t\t}`, `\t\tinstantTextBoxType = {\n\t\t\tname = "zin_aoaz_age"\n\t\t\tposition = { x = ${Lw.age[0] + AOAZ_AGE_TEXT.x} y = ${AOAZ_TEXT_Y} }\n\t\t\tfont = "${AOAZ_FONT.face}"\n\t\t\ttext = "ZIN_AOAZ_AGE"\n\t\t\tmaxWidth = ${AOAZ_AGE_TEXT.w}\n\t\t\tmaxHeight = ${AOAZ_FONT.h}\n\t\t\tformat = centre\n\t\t\tfixedsize = yes\n\t\t}`, icon('zin_aoaz_age_new', Lw.age[0] + Lw.age[1] - AOAZ_NEW, AOAZ_ROW_Y, 'GFX_zin_chr_new', 0, '', '\n\t\t\talwaystransparent = yes'));
+   else els.push(text('zin_aoaz_age', Lw.age[0], Lw.age[1], 'ZIN_AOAZ_AGE', 'ZIN_AOAZ_AGE_TT', AOAZ_FONT.face, 'centre'));
+   // The Gathering Dark (K186, the lead's ruling (a)): ZIN's meter on the top bar's plaque. The engine's tension button wears the plaque at the
+   // carved end and keeps its click (modules/ui_topbar_layout.mjs); this container lies over it: the lantern of the meter's tier in the
+   // plaque's niche (ten tiers, one per tenth) and the figure in dark carved ink, both click-through (alwaystransparent) so the whole plaque is
+   // the engine's button and never dead under them; the meter's tooltip (tier, last change, what moves it) is set on that button
+   // (modules/ui_topbar_layout.mjs). Placed from the strip's own corner to the plaque's (both right-anchored on the screen).
+-  const G = TOPBAR.gd, gx = -(TOPBAR.layout.end.width + G.gap + G.size[0]) - data.window.x, gy = G.y - 1 - data.window.y;
++  const G0 = TOPBAR.gd, G = KS ? { ...G0, size: KS.gd.size, lanterns: { ...G0.lanterns, at: [KS.gd.lantern[0] - KS.gd.at[0], KS.gd.lantern[1] - KS.gd.at[1]] }, figure: { ...KS.gd.figure, at: [KS.gd.figure.at[0] - KS.gd.at[0], KS.gd.figure.at[1] - KS.gd.at[1]] } } : G0;
++  // K218: the plaque's container is the corner's niche (the strip's window is the corner, so its place is the niche's own)
++  const gx = KS ? KS.gd.at[0] : -(TOPBAR.layout.end.width + G.gap + G.size[0]) - data.window.x, gy = KS ? KS.gd.at[1] : G.y - 1 - data.window.y;
+   const gdEls = [];
+   for (let f = 1; f <= 10; f++) {
+     gdEls.push(`\t\t\ticonType = {\n\t\t\t\tname = "zin_aoaz_gd_${f}"\n\t\t\t\tspriteType = "GFX_zin_tb_gd_lantern"\n\t\t\t\tposition = { x = ${G.lanterns.at[0]} y = ${G.lanterns.at[1]} }\n\t\t\t\tframe = ${f}\n\t\t\t\talwaystransparent = yes\n\t\t\t}`);
+@@ -528,7 +548,12 @@ export async function buildAoazBar(staged, { provenance, rawPath = rawFile, log
+   slotMeters.forEach((map, s) => {
+     for (const [id, rs] of map) {
+       const m = meters[id], up = id.toUpperCase(), x = Lw.meters[s], ic = iconOf.get(m.icon), tip = hubKey(m, `ZIN_AOAZ_${up}_TT`);
+-      if (XS) {
++      if (KS) {
++        // K218: the meter's sign over its painted label's left end, the figure in dark ink on the label
++        const g = KS[`m${s + 1}`], ksc = KS.sign / AOAZ_ICON;
++        els.push(icon(`zin_aoaz_m${s + 1}_${id}_icon`, g.sign[0], g.sign[1], ic.sprite, ic.frame, tip, `\n\t\t\tscale = ${ksc}`),
++          `\t\tinstantTextBoxType = {\n\t\t\tname = "zin_aoaz_m${s + 1}_${id}"\n\t\t\tposition = { x = ${g.text[0]} y = ${g.text[1]} }\n\t\t\tfont = "${KS.face}"\n\t\t\ttext = "${hubKey(m, `ZIN_AOAZ_${up}`)}"\n\t\t\tmaxWidth = ${g.text[2]}\n\t\t\tmaxHeight = ${KS.textHeight}\n\t\t\tformat = left\n\t\t\tfixedsize = yes\n\t\t\tpdx_tooltip = "${tip}"\n\t\t}`);
++      } else if (XS) {
+         const g = XS[`m${s + 1}`];
+         els.push(icon(`zin_aoaz_m${s + 1}_${id}_icon`, g.sign[0], g.sign[1], ic.sprite, ic.frame, tip, `\n\t\t\tscale = ${xsc}`), xtext(`zin_aoaz_m${s + 1}_${id}`, g, hubKey(m, `ZIN_AOAZ_${up}`), tip));
+       } else els.push(icon(`zin_aoaz_m${s + 1}_${id}_icon`, x + 4, AOAZ_ROW_Y, ic.sprite, ic.frame, tip), text(`zin_aoaz_m${s + 1}_${id}`, x + 32, Lw.meterW - 36, hubKey(m, `ZIN_AOAZ_${up}`), tip));
+@@ -544,14 +569,16 @@ export async function buildAoazBar(staged, { provenance, rawPath = rawFile, log
+   effects.set('zin_aoaz_realm_click', `if = {\n\tlimit = { has_country_flag = zin_realm_open }\n\tclr_country_flag = zin_realm_open\n}\nelse = {\n${closeAll('zin_realm_open')}\n\tset_country_flag = zin_realm_open\n}`);
+   for (const k of [...new Set(rows.map(r => r.panel).filter(Boolean))]) {
+     const p = AOAZ_PANELS[k], name = `zin_aoaz_panel_${k}`;
+-    const [px, py] = XS ? XF.panel : [Lw.panel, AOAZ_ROW_Y];
+-    els.push(`\t\tbuttonType = {\n\t\t\tname = "${name}"\n\t\t\tspriteType = "GFX_zin_aoaz_button"\n\t\t\tposition = { x = ${px} y = ${py} }\n\t\t\tpdx_tooltip = "${p.hub ? `ZIN_AOAZ_PANEL_${k.toUpperCase()}_TT_hub` : `ZIN_AOAZ_PANEL_${k.toUpperCase()}_TT`}"\n\t\t}`, icon(`${name}_sigil`, px + (AOAZ_BTN - AOAZ_SIGIL) / 2, py + (AOAZ_BTN - AOAZ_SIGIL) / 2, `GFX_zin_aoaz_sigil_${k}`, 0, '', '\n\t\t\talwaystransparent = yes'));
++    const [px, py] = KS ? KS.panel : XS ? XF.panel : [Lw.panel, AOAZ_ROW_Y];
++    // K218: the key in the corner's second foot recess, the button and its sigil scaled to the recess
++    const pscale = KS ? `\n\t\t\tscale = ${KS.button / AOAZ_BTN}` : '';
++    els.push(`\t\tbuttonType = {\n\t\t\tname = "${name}"\n\t\t\tspriteType = "GFX_zin_aoaz_button"\n\t\t\tposition = { x = ${px} y = ${py} }${pscale}\n\t\t\tpdx_tooltip = "${p.hub ? `ZIN_AOAZ_PANEL_${k.toUpperCase()}_TT_hub` : `ZIN_AOAZ_PANEL_${k.toUpperCase()}_TT`}"\n\t\t}`, icon(`${name}_sigil`, px + (AOAZ_BTN - AOAZ_SIGIL) / 2, py + (AOAZ_BTN - AOAZ_SIGIL) / 2, `GFX_zin_aoaz_sigil_${k}`, 0, '', `${pscale}\n\t\t\talwaystransparent = yes`));
+     const when = `OR = {\n${rows.filter(r => r.panel === k).map(r => `\t${rowTrig(r)} = yes`).join('\n')}\n}`;
+     vis.set(`${name}_visible`, when); vis.set(`${name}_sigil_visible`, when);
+     vis.set(`${name}_click_enabled`, 'always = yes');
+     effects.set(`${name}_click`, `if = {\n\tlimit = { has_country_flag = ${p.flag} }\n\tclr_country_flag = ${p.flag}\n}\nelse = {\n${closeAll(p.flag)}\n\tset_country_flag = ${p.flag}\n\tset_variable = { zin_ui_tab = 1 }\n\tset_variable = { zin_ui_page = 0 }\n\tzin_aoaz_bar_refresh = yes\n}`);
+   }
+-  staged.text('interface/zin_aoaz_bar.gui', `# Generated by the ZIN content builder (tools/content/modules/ui.mjs, the Aoaz bar). Do not edit by hand.\nguiTypes = {\n\tcontainerWindowType = {\n\t\tname = "zin_aoaz_bar_window"\n\t\tposition = { x = ${data.window.x} y = ${data.window.y} }\n\t\tsize = { width = ${Lw.w} height = ${Lw.h} }\n\t\torientation = ${data.window.orientation ?? 'upper_left'}\n\t\tclipping = no${XS ? '' : '\n\t\tbackground = {\n\t\t\tname = "zin_aoaz_bar_bg"\n\t\t\tspriteType = "GFX_zin_bar_frame"\n\t\t}'}\n${els.join('\n')}\n\t}\n}\n`);
++  staged.text('interface/zin_aoaz_bar.gui', `# Generated by the ZIN content builder (tools/content/modules/ui.mjs, the Aoaz bar). Do not edit by hand.\nguiTypes = {\n\tcontainerWindowType = {\n\t\tname = "zin_aoaz_bar_window"\n\t\tposition = { x = ${data.window.x} y = ${data.window.y} }\n\t\tsize = { width = ${Lw.w} height = ${Lw.h} }\n\t\torientation = ${data.window.orientation ?? 'upper_left'}\n\t\tclipping = no${(XS || KS) ? '' : '\n\t\tbackground = {\n\t\t\tname = "zin_aoaz_bar_bg"\n\t\t\tspriteType = "GFX_zin_bar_frame"\n\t\t}'}\n${els.join('\n')}\n\t}\n}\n`);
+   const ind = (s, k) => s.split('\n').map(l => `${'\t'.repeat(k)}${l}`).join('\n');
+   staged.text('common/scripted_guis/zin_aoaz_bar.txt', `# Generated by the ZIN content builder (tools/content/modules/ui.mjs, the Aoaz bar). Do not edit by hand.\n# The Aoaz bar (docs/specs/07_interface/01_interface.md section 2). Its buttons only open and close windows; the AI never uses it.\nscripted_gui = {\n\tzin_aoaz_bar = {\n\t\tcontext_type = player_context\n\t\twindow_name = "zin_aoaz_bar_window"\n\t\tparent_window_token = top_bar\n\t\tdirty = zin_ui_tick\n\t\tai_enabled = { always = no }\n\t\tvisible = { always = yes }\n\t\teffects = {\n${[...effects].map(([k, b]) => `\t\t\t${k} = {\n${ind(b, 4)}\n\t\t\t}`).join('\n')}\n\t\t}\n\t\ttriggers = {\n${[...vis].map(([k, b]) => `\t\t\t${k} = {\n${ind(b, 4)}\n\t\t\t}`).join('\n')}\n\t\t}\n\t}\n}\n`);
+   return { built: true, rows: rows.map(r => r.id), dropped, elements: els.length, sprites: gfx.length };
+diff --git a/tools/content/modules/ui_topbar.mjs b/tools/content/modules/ui_topbar.mjs
+index 9448ddc82..a6f302b38 100644
+--- a/tools/content/modules/ui_topbar.mjs
++++ b/tools/content/modules/ui_topbar.mjs
+@@ -35,6 +35,9 @@ import { ddsA8R8G8B8Mips } from '../lib/map_raster.mjs';
+ import { readSheetCells } from './ui_reskin.mjs';
+ import { runFit } from '../lib/fit.mjs';
+ import { X10_ON, x10Data, drawX10 } from './ui_topbar_x10.mjs';
++import { K218_ON, drawK218 } from './ui_topbar_k218.mjs';
++// the two refused and the chosen bar each have a switch; at most one is on
++if (X10_ON && K218_ON) throw new Error('top bar: x10 and K218 are both switched on');
+ 
+ // The bar's height is the kit's one screen constant (data/ui/kit.json screen.topBarHeight, K174), read here directly because
+ // modules/ui_kit.mjs imports this module.
+@@ -441,6 +444,9 @@ export async function buildTopbar(staged, { data = X10_ON ? { ...BASE, gd: DATA.
+   }
+ 
+   if (X10_ON) await drawX10({ staged, file, lines, gfx, sprites, data: DATA, dir: DIR });
++  // K218 (modules/ui_topbar_k218.mjs, off until the lead switches it on for a game run): the K156 cut above stays the base; K218 replaces
++  // every texture its layout draws
++  if (K218_ON) await drawK218({ staged, file, lines, gfx, sprites, dir: DIR, base: data });
+   // a sheet another module staged first (the Aoaz bar stages the lights sheet for its buttons) is staged once
+   for (const s of Object.values(src)) if (!staged.files?.has(`art/source/${s.rel}`)) staged.add(`art/source/${s.rel}`, s.bytes);
+   staged.add(GFX_FILE, Buffer.from(`# The K156 top bar (modules/ui_topbar.mjs; data/ui/topbar_k156.json), drawn by interface/topbar.gui.\nspriteTypes = {\n${gfx.join('\n')}\n}\n`));
+diff --git a/tools/content/modules/ui_topbar_k218.mjs b/tools/content/modules/ui_topbar_k218.mjs
+index 004e8e062..ed03f79bc 100644
+--- a/tools/content/modules/ui_topbar_k218.mjs
++++ b/tools/content/modules/ui_topbar_k218.mjs
+@@ -1,97 +1,445 @@
+-// The top bar K218 "stepped" (data/ui/topbar_k218.json; spec docs/plans/interface_r3/topbar_k218_layout.md): the owner's choice of
+-// 19 November 2026 (K218), built new for its layout behind its own switch, which is off. This tranche is the layout only: every part's
+-// box at a screen width, from the data's anchors, and a stand-in window of kit pieces to judge the room before art is made. Nothing here
+-// is wired into the build.
+-//   k218Places(W)        -> [{ name, part, x, y, w, h, ... }] every part at screen width W (x from the screen's left)
+-//   k218Overlaps(W)      -> [[a, b]] the parts of one layer that overlap at width W (none is the aim at 1280 and 1600)
+-//   k218StandinGui(W)    -> the text of a render-only window zin_k218_standin: the parts as sized kit pieces, the value signs, figures
++// The top bar K218 "stepped" (data/ui/topbar_k218.json; docs/plans/interface_r3/topbar_k218_build.md): the owner's choice of 19 November
++// 2026 (K218), built new for its layout behind its own switch, which is off (`on`, or ZIN_TOPBAR_K218=1 for a render stage). When it is on:
++//   modules/ui_topbar.mjs buildTopbar      cuts the K156 art as before, then drawK218 replaces the textures the bar draws with pieces cut
++//                                          from five generated sheets (art/source/ui/topbar/k218_*.png) and the bar's own value signs,
++//                                          window emblems and Gathering Dark lanterns (K210);
++//   modules/ui_topbar_layout.mjs           takes its whole override of interface/topbar.gui and interface/alerts.gui from k218Overrides;
++//   modules/ui.mjs                         lays the Aoaz items into the corner's labels and recesses (k218Strip) and writes the K218 ink faces.
++// It only cuts, resizes, slices and lays generated pieces over each other. Nothing of x10 is used but the engine facts it proved (the masked
++// flag in a housing, dark ink faces whose every colour code is dark, a bare orientation on windows).
++//
++//   k218Geometry(W)       -> every part at screen width W: { housing, beam, tier, values, plate, corner, alerts } with screen x (sx) and,
++//                            where the engine anchors an element at the centre or the right, the anchored x (ax)
++//   k218Overlaps(W)       -> [[a, b]] parts of one layer that overlap at width W (none is the rule at 1280, 1600 and 1920)
++//   k218Overrides(base)   -> { 'interface/topbar.gui', 'interface/alerts.gui' } in the form of data/ui/military_ui.json `overrides`
++//   k218Strip()           -> the Aoaz items' places in the corner (the strip's window is the corner)
++//   drawK218(ctx)         -> replaces the textures in ctx (ui_topbar.mjs buildTopbar's lines, gfx and sprites)
+ import { readFileSync } from 'node:fs';
++import { createHash } from 'node:crypto';
++import sharp from 'sharp';
++import { ddsA8R8G8B8Mips } from '../lib/map_raster.mjs';
+ 
+ export const K218_FILE = new URL('../data/ui/topbar_k218.json', import.meta.url);
+ export const K218 = JSON.parse(readFileSync(K218_FILE, 'utf8'));
+ export const K218_ON = process.env.ZIN_TOPBAR_K218 === '1' || K218.on === true;
++const shaOf = b => createHash('sha256').update(b).digest('hex');
++const pos = (x, y) => `{ x = ${x} y = ${y} }`;
++const OFF = pos(-9000, -9000);
++const R = Math.round;
++const ORIENT = { left: 'UPPER_LEFT', centre: 'CENTER_UP', right: 'UPPER_RIGHT' };
++const screenX = (anchor, x, W) => (anchor === 'right' ? W + x : anchor === 'centre' ? R(W / 2) + x : x);
+ 
+-const ax = (anchor, x, W) => (anchor === 'right' ? W + x : anchor === 'centre' ? Math.round(W / 2) + x : x);
++// The ink faces of the bar (the bitmapfonts block of modules/ui.mjs): every colour code dark but the good, bad and warning ones
++export function k218Fonts(data = K218) {
++  const C = data.inkCodes, codes = ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'C', 'L', 'W', 'B', 'G', 'R', 'b', 'g', 'Y', 'H', 'T', 'O', 't'];
++  return data.fonts.map(f => ({ ...f, textcolors: Object.fromEntries(codes.map(c => [c, { vanilla: C[c] ?? C.dark }])) }));
++}
+ 
+-export function k218Places(W, data = K218) {
+-  const out = [], D = data, push = o => out.push(o);
+-  // the housing and the beam
+-  const H = D.housing, B = D.beam;
+-  push({ name: 'housing', part: 'housing', layer: 'top', x: H.x, y: H.y, w: H.w, h: H.h });
+-  push({ name: 'flag', part: 'flag', layer: 'inner', x: H.x + H.opening.x, y: H.y + H.opening.y, w: H.opening.w, h: H.opening.h });
+-  push({ name: 'beam', part: 'beam', layer: 'back', x: B.from, y: B.y, w: W - B.toRight - B.from, h: B.height });
+-  // the watched values: each a box (sign, label) whose centre is anchored on its own
+-  const V = D.values;
+-  for (const v of V.items) {
+-    const wv = V.sign + V.textPad + v.figure + V.padRight, x0 = ax(v.anchor, v.centre, W) - Math.round(wv / 2);
+-    push({ name: `value_${v.key}`, part: 'value', layer: 'top', key: v.key, x: x0, y: V.label.y, w: wv, h: V.label.height,
+-      sign: { x: x0, y: V.signY, s: V.sign }, label: { x: x0 + V.sign - V.overlap, y: V.label.y, w: wv - V.sign + V.overlap, h: V.label.height },
+-      text: { x: x0 + V.sign + V.textPad, y: V.label.y, w: v.figure } });
+-  }
+-  // the tier of seats under the beam's left part, ending in its scroll
+-  const T = D.tier;
+-  let x = T.x + T.padLeft;
++/** Every part of the bar at screen width W (1600 the reference). */
++export function k218Geometry(W = 1600, data = K218) {
++  const P = data.pieces;
++  // the housing: the whole 92 px, its width and its opening at that scale
++  const hs = data.housing.height / P.housing[3], housing = { x: 0, y: 0, w: R(P.housing[2] * hs), h: data.housing.height, s: hs };
++  housing.opening = { x: R((P.housingOpening[0] - P.housing[0]) * hs), y: R((P.housingOpening[1] - P.housing[1]) * hs), w: R(P.housingOpening[2] * hs), h: R(P.housingOpening[3] * hs) };
++  const bs = data.beam.height / P.beam[3], beam = { x: housing.w - 16, y: 0, h: data.beam.height, s: bs, tile: R((P.beamTile[1] - P.beamTile[0]) * bs) };
++  // the tier: a post, the groups of seats with a post between them, the scroll
++  const T = data.tier, ss = T.seatW / P.seat[2], seatH = R(P.seat[3] * ss), ps = T.postH / P.post[3], postW = R(P.post[2] * ps);
++  const sc = seatH / P.scroll[3], scroll = { w: R(P.scroll[2] * sc), h: seatH };
++  const niche = { x: R(P.seatNiche[0] * ss), y: R(P.seatNiche[1] * ss), w: R(P.seatNiche[2] * ss), h: R(P.seatNiche[3] * ss) };
++  const seats = [], posts = [];
++  let x = T.x;
+   T.groups.forEach((g, gi) => {
+-    for (const key of g) { push({ name: `seat_${key}`, part: 'seat', layer: 'inner', key, x, y: T.seatY, w: T.seat[0], h: T.seat[1] }); x += T.pitch; }
+-    if (gi < T.groups.length - 1) x += T.groupGap;
++    posts.push({ x, y: T.y, w: postW, h: T.postH });
++    x += postW;
++    for (const key of g) { seats.push({ key, group: gi, x, y: T.y, w: T.seatW, h: seatH }); x += T.seatW; }
+   });
+-  x += T.seat[0] - T.pitch;
+-  push({ name: 'tier_scroll', part: 'scroll', layer: 'inner', x, y: T.y, w: T.scroll, h: T.height });
+-  push({ name: 'tier', part: 'tier', layer: 'mid', x: T.x, y: T.y, w: x + T.scroll - T.x, h: T.height });
+-  // the hanging plate of the lesser values, right-anchored
+-  const P = D.plate, widths = P.items.map(i => P.sign + P.textPad + i.figure + P.padRight);
+-  const pw = widths.reduce((s, w) => s + w, 0) + P.gap * (P.items.length - 1) + 2 * P.pad, px = W - P.right - pw;
+-  push({ name: 'plate', part: 'plate', layer: 'mid', x: px, y: P.y, w: pw, h: P.height });
+-  let lx = px + P.pad;
+-  P.items.forEach((it, i) => {
+-    const ly = P.y + Math.round((P.height - P.label.height) / 2);
+-    push({ name: `lesser_${it.key}`, part: 'lesser', layer: 'inner', key: it.key, x: lx, y: ly, w: widths[i], h: P.label.height,
+-      sign: { x: lx, y: P.y + Math.round((P.height - P.sign) / 2), s: P.sign }, text: { x: lx + P.sign + P.textPad, y: ly, w: it.figure } });
+-    lx += widths[i] + P.gap;
++  const tier = { x: T.x, y: T.y, seatW: T.seatW, seatH, seatScale: ss, niche, emblem: T.emblem, posts, postW, seats, scroll: { x, y: T.y, ...scroll }, end: x + scroll.w };
++  // the watched values: each a box (sign, label) whose centre is anchored on its own
++  const V = data.values;
++  const values = V.items.map(v => {
++    const lw = V.overlap + V.textPad + v.figure + V.padRight, w = V.sign - V.overlap + lw, a0 = v.centre - R(w / 2);
++    const g = { key: v.key, item: v, anchor: v.anchor, orient: ORIENT[v.anchor], w,
++      sign: { ax: a0, y: V.signY, s: V.sign }, label: { ax: a0 + V.sign - V.overlap, y: V.label.y, w: lw, h: V.label.height },
++      text: { ax: a0 + V.sign + V.textPad, y: V.textY, w: v.figure, h: V.label.height } };
++    for (const k of ['sign', 'label', 'text']) g[k].sx = screenX(v.anchor, g[k].ax, W);
++    g.sx = g.sign.sx; g.ax = a0;
++    return g;
+   });
+-  // the corner and its parts
+-  const C = D.corner, cx = W - C.width;
+-  push({ name: 'corner', part: 'corner', layer: 'top', x: cx, y: 0, w: C.width, h: C.height });
+-  C.parts.forEach((p, i) => push({ name: `corner_${i + 1}`, part: 'corner_part', layer: 'inner', what: p.what, x: cx + p.at[0], y: p.at[1], w: p.at[2], h: p.at[3] }));
+-  return out;
++  // the hanging plate, right-anchored: x counted from the screen's right edge (negative)
++  const PL = data.plate, widths = PL.items.map(i => PL.sign - PL.overlap + PL.textPad + i.figure + PL.padRight + PL.overlap);
++  const pw = widths.reduce((s, w) => s + w, 0) + PL.gap * (PL.items.length - 1) + 2 * PL.pad, px = -PL.right - pw;
++  let lx = px + PL.pad;
++  const lesser = PL.items.map((it, i) => {
++    const ly = PL.y + R((PL.height - PL.label.height) / 2), lab = { ax: lx + PL.sign - PL.overlap, y: ly, w: widths[i] - (PL.sign - PL.overlap), h: PL.label.height };
++    const g = { key: it.key, item: it, sign: { ax: lx, y: PL.y + R((PL.height - PL.sign) / 2), s: PL.sign }, label: lab,
++      text: { ax: lx + PL.sign + PL.textPad, y: ly, w: it.figure, h: PL.label.height } };
++    lx += widths[i] + PL.gap;
++    return g;
++  });
++  const plate = { ax: px, sx: W + px, y: PL.y, w: pw, h: PL.height, lesser, hangers: [R(pw * 0.2), R(pw * 0.8)].map(hx => ({ ax: px + hx - R(PL.hanger[0] / 2), y: PL.y - PL.hanger[1], w: PL.hanger[0], h: PL.hanger[1] })) };
++  // the corner, right-anchored at its full width; its height from the generated piece's proportion
++  const C = data.corner, cs = C.width / P.corner[2], corner = { ax: -C.width, sx: W - C.width, y: 0, w: C.width, h: R(P.corner[3] * cs), s: cs };
++  const A = data.alerts, alerts = [];
++  for (let i = 0, a = A.x; a + A.cell[0] <= W - A.endFromRight; i++, a += A.pitch[0]) alerts.push({ name: `alert_${i + 1}`, x: a, y: A.y, w: A.cell[0], h: A.cell[1] });
++  return { W, housing, beam, tier, values, plate, corner, alerts };
+ }
+ 
+-// overlaps between parts that stand side by side (the beam is the ground under the values and the corner, and the tier's seats are
+-// inside the tier: those are not overlaps)
++// overlaps between parts that stand side by side on the bar (the beam is the ground under the values; the seats are inside the tier)
+ export function k218Overlaps(W, data = K218) {
+-  const P = k218Places(W, data), hit = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
+-  const outer = P.filter(p => ['value', 'tier', 'plate', 'corner', 'housing'].includes(p.part)), bad = [];
+-  for (let i = 0; i < outer.length; i++) for (let j = i + 1; j < outer.length; j++) if (hit(outer[i], outer[j])) bad.push([outer[i].name, outer[j].name]);
++  const G = k218Geometry(W, data), boxes = [];
++  // the housing's full depth ends where the beam starts under it; right of that only its thin beam stub runs on (y under 10)
++  boxes.push({ name: 'housing', x: 0, y: 0, w: G.beam.x, h: G.housing.h });
++  // the tier's first post runs under the housing's carved edge by design: the tier is counted from its first seat
++  boxes.push({ name: 'tier', x: G.tier.seats[0].x, y: G.tier.y, w: G.tier.end - G.tier.seats[0].x, h: G.tier.seatH });
++  for (const v of G.values) boxes.push({ name: `value_${v.key}`, x: v.sx, y: v.label.y, w: v.w, h: v.label.h });
++  boxes.push({ name: 'plate', x: G.plate.sx, y: G.plate.y, w: G.plate.w, h: G.plate.h });
++  boxes.push({ name: 'corner', x: G.corner.sx, y: 0, w: G.corner.w, h: G.corner.h });
++  for (const a of G.alerts) boxes.push({ name: a.name, ...a });
++  const hit = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h, bad = [];
++  for (let i = 0; i < boxes.length; i++) for (let j = i + 1; j < boxes.length; j++) if (hit(boxes[i], boxes[j])) bad.push([boxes[i].name, boxes[j].name]);
+   return bad;
+ }
+ 
+-// The render-only stand-in: sized kit pieces (GFX_econ_<piece>_<w>x<h>, written by buildEconomyGfx from the names) and the bar's
+-// existing value signs; woad wells stand in for the pale labels (no pale kit piece takes a 30 px height). Never in the mod.
+-const PIECE = { beam: 'band', housing: 'plate', tier: 'plate', corner: 'plate', plate: 'title', seat: 'tablet_small', scroll: 'tab', label: 'well', lesser: 'tablet_small' };
+-const SIGN = { pol_power: 'GFX_zin_tb_val_pol_power', stability: 'GFX_zin_tb_val_stability', war_support: 'GFX_zin_tb_val_war_support', manpower: 'GFX_zin_tb_val_manpower',
+-  industrial_capacity: 'GFX_zin_tb_val_factories', fuel_value: 'GFX_zin_tb_val_fuel', supply_value: 'GFX_zin_tb_val_supply', convoys_count: 'GFX_zin_tb_val_convoys',
+-  command_power_value: 'GFX_zin_tb_val_command_power', experience_value: 'GFX_zin_tb_xp_army', navy_experience_value: 'GFX_zin_tb_xp_navy', air_experience_value: 'GFX_zin_tb_xp_air' };
+-const SAMPLE = { pol_power: '198', stability: '74%', war_support: '48%', manpower: '107.59K', industrial_capacity: '122', fuel_value: '>5.0 y', supply_value: '100%',
+-  convoys_count: '70', command_power_value: '36', experience_value: '150', navy_experience_value: '100', air_experience_value: '0' };
+-const CORNER_TEXT = ['', '10', '12:00, 12 Mael, 1748', '', '4A 1748', 'Defiant', '62', '41', '', ''];
+-export function k218StandinGui(W, data = K218) {
+-  const P = k218Places(W, data), el = [];
+-  const icon = (name, sprite, x, y, extra = '') => el.push(`\t\ticonType = {\n\t\t\tname = "${name}"\n\t\t\tquadTextureSprite = "${sprite}"\n\t\t\tposition = { x = ${x} y = ${y} }${extra}\n\t\t\talwaystransparent = yes\n\t\t}`);
+-  const sign = (name, sprite, x, y, s) => el.push(`\t\ticonType = {\n\t\t\tname = "${name}"\n\t\t\tspriteType = "${sprite}"\n\t\t\tposition = { x = ${x} y = ${y} }\n\t\t\tscale = ${Math.round(s / 28 * 1000) / 1000}\n\t\t\talwaystransparent = yes\n\t\t}`);
+-  const text = (name, t, x, y, w, h, font) => el.push(`\t\tinstantTextBoxType = {\n\t\t\tname = "${name}"\n\t\t\tposition = { x = ${x} y = ${y} }\n\t\t\tfont = "${font}"\n\t\t\ttext = "${t}"\n\t\t\tmaxWidth = ${w}\n\t\t\tmaxHeight = ${h}\n\t\t\tformat = centre\n\t\t\tfixedsize = yes\n\t\t}`);
+-  const sized = (piece, w, h) => `GFX_econ_${piece}_${w}x${h}`;
+-  const order = ['back', 'mid', 'top', 'inner'];
+-  for (const layer of order) for (const p of P.filter(q => q.layer === layer)) {
+-    if (p.part === 'flag') continue;
+-    if (p.part === 'value') { icon(`k218_${p.name}_label`, sized(PIECE.label, p.label.w, p.label.h), p.label.x, p.label.y); text(`k218_${p.name}_text`, SAMPLE[p.key], p.text.x, p.text.y, p.text.w, p.h, 'hoi_30header'); sign(`k218_${p.name}_sign`, SIGN[p.key], p.sign.x, p.sign.y, p.sign.s); continue; }
+-    if (p.part === 'lesser') { icon(`k218_${p.name}_label`, sized(PIECE.lesser, p.w, p.h), p.x, p.y); text(`k218_${p.name}_text`, SAMPLE[p.key], p.text.x, p.text.y, p.text.w, p.h, 'hoi_18mbs'); sign(`k218_${p.name}_sign`, SIGN[p.key], p.sign.x, p.sign.y, p.sign.s); continue; }
+-    if (p.part === 'corner_part') {
+-      const i = Number(p.name.split('_')[1]) - 1, piece = p.h < 24 || p.w < 28 ? 'tablet_small' : 'well';
+-      if (p.w >= 28 && p.h >= 16) icon(`k218_${p.name}`, sized(piece, p.w, p.h), p.x, p.y);
+-      if (CORNER_TEXT[i]) text(`k218_${p.name}_text`, CORNER_TEXT[i], p.x, p.y + Math.max(0, Math.round((p.h - 16) / 2)), p.w, 18, 'hoi_16mbs');
+-      continue;
++const labelName = (w, h) => `GFX_zin_tb_k218_label_${w}x${h}`;
++const clearName = (w, h) => `GFX_zin_tb_k218_clear_${w}x${h}`;
++// the label and hit sizes the layout uses (drawK218 makes one texture each)
++export function k218Sizes(data = K218) {
++  const G = k218Geometry(1600, data), C = data.corner, labels = new Set(), clears = new Set();
++  for (const v of G.values) labels.add(`${v.label.w}x${v.label.h}`);
++  for (const l of G.plate.lesser) labels.add(`${l.label.w}x${l.label.h}`);
++  clears.add(`${C.labels.age[2]}x${C.labels.age[3]}`);
++  clears.add(`${C.dateWell[2]}x${C.dateWell[3]}`);
++  return { labels: [...labels].map(s => s.split('x').map(Number)), clears: [...clears].map(s => s.split('x').map(Number)) };
++}
++
++/** The Aoaz items in the corner: the strip's window is the corner (x from its left edge, 300 px from the screen's right). */
++export function k218Strip(data = K218) {
++  const C = data.corner, G = k218Geometry(1600, data), F = C.foot, foot = i => [F.x[i], F.y];
++  const lab = k => { const [x, y, w, h] = C.labels[k]; return { label: [x, y, w, h], sign: [x - 6, y - 2], text: [x + 15, y - 4, w - 18] }; };
++  return {
++    window: { x: -C.width, y: 0, w: C.width, h: G.corner.h, orientation: 'upper_right' },
++    face: data.plate.face, textHeight: 18, sign: 20, button: F.size, new: 12,
++    realm: foot(C.footButtons.indexOf('zin_aoaz_realm')), panel: foot(C.footButtons.indexOf('zin_aoaz_panel')),
++    age: { label: C.labels.age, hit: clearName(C.labels.age[2], C.labels.age[3]), text: [C.labels.age[0] + 2, C.labels.age[1] - 4, C.labels.age[2] - 16] },
++    m1: lab('m1'), m2: lab('m2'), m3: lab('m3'),
++    gd: { at: [C.niche[0], C.niche[1]], size: [C.niche[2], C.niche[3]], lantern: [R(C.niche[0] + (C.niche[2] - C.lantern[0]) / 2), R(C.niche[1] + (C.niche[3] - C.lantern[1]) / 2)],
++      figure: { at: [C.lanternLabel[0], C.lanternLabel[1] - 2], w: C.lanternLabel[2], h: 16, face: 'zin_k218_ink_16' } },
++  };
++}
++
++/** The whole override of the top bar and the alerts for K218 (base: the K156 data, for the engine's element lists). */
++export function k218Overrides(base, data = K218) {
++  const G = k218Geometry(1600, data), L = base.layout, C = data.corner, TW = C.width, all = L.values.groups.flat(), find = k => all.find(v => v.key === k);
++  const replace = {
++    background: { spriteType: 'GFX_zin_tb_bar' },
++    player_flag: { quadTextureSprite: 'GFX_zin_tb_flag' },
++    land_xp_bg: { quadTextureSprite: 'GFX_tiled_window_transparent' }, navy_xp_bg: { quadTextureSprite: 'GFX_tiled_window_transparent' },
++    air_xp_bg: { quadTextureSprite: 'GFX_tiled_window_transparent' }, cp_bg: { quadTextureSprite: 'GFX_tiled_window_transparent' },
++    threat_button: { Orientation: 'UPPER_LEFT' }, threat_icon_glow: { Orientation: 'UPPER_LEFT' }, threat_value: { Orientation: 'UPPER_LEFT' },
++    threat_value_button: { Orientation: 'UPPER_RIGHT', spriteType: 'GFX_zin_tb_gd_plaque', quadTextureSprite: 'GFX_zin_tb_gd_plaque' },
++    DateText: { font: L.end.dateFont },
++    button_speeddown: { quadTextureSprite: 'GFX_zin_tb_speed_down' }, button_speedup: { quadTextureSprite: 'GFX_zin_tb_speed_up' },
++  };
++  for (let n = 1; n <= 5; n++) replace[`button_speedstep${n}`] = { quadTextureSprite: `GFX_zin_tb_speed_${n}` };
++  for (const [key, el] of Object.entries(L.buttons.elements)) replace[el.name] = { quadTextureSprite: `GFX_zin_tb_${key}`, ...(el.origin === 0 ? { Orientation: 'UPPER_LEFT' } : {}) };
++  for (const el of Object.values(L.buttons.elements)) if (el.glow?.sprite) replace[el.glow.name] = { spriteType: el.glow.sprite };
++  for (const b of base.finial?.buttons ?? []) replace[b.name] = { quadTextureSprite: `GFX_zin_tb_${b.key}` };
++  const raw = {}, setRaw = {}, lines = [], names = [];
++  const orientText = (name, o) => { setRaw[name] = { ...(setRaw[name] ?? {}), Orientation: `"${o}"` }; };
++  const icon = (name, sprite, x, y, orient = 'UPPER_LEFT', key = 'spriteType') => { names.push(name); lines.push('\t\ticonType = {', `\t\t\tname = "${name}"`, `\t\t\t${key} = "${sprite}"`, `\t\t\tposition = ${pos(x, y)}`, `\t\t\tOrientation = "${orient}"`, '\t\t\talwaystransparent = yes', '\t\t}'); };
++
++  // the corner first (under everything it carries), then the plate and its hangers, then the value labels
++  icon('zin_tb_bar_end', 'GFX_zin_tb_bar_end', -TW, 0, 'UPPER_RIGHT');
++  icon('zin_tb_k218_plate', 'GFX_zin_tb_k218_plate', G.plate.ax, G.plate.y - data.plate.hanger[1], 'UPPER_RIGHT');
++
++  // the flag in its housing: the masked flag exactly the opening; the observer's eye centred on it
++  const o = G.housing.opening;
++  raw.player_flag = { position: pos(o.x, o.y) };
++  raw.observer_flag_overlay = { position: pos(R(o.x + (o.w - L.observerEye[0]) / 2), R(o.y + (o.h - L.observerEye[1]) / 2)) };
++
++  // the watched values on the beam
++  const V = data.values;
++  for (const g of G.values) {
++    const v = find(g.key), it = g.item;
++    icon(`zin_tb_k218_label_${g.key}`, labelName(g.label.w, g.label.h), g.label.ax, g.label.y, g.orient);
++    replace[it.icon] = { ...(replace[it.icon] ?? {}), spriteType: v.sprite, Orientation: g.orient };
++    raw[it.icon] = { position: pos(g.sign.ax, g.sign.y) };
++    setRaw[it.icon] = { scale: String(R(V.sign / L.values.box * 1000) / 1000) };
++    replace[g.key] = { ...(replace[g.key] ?? {}), font: V.face };
++    raw[g.key] = { position: pos(g.text.ax, g.text.y), format: 'centre', maxWidth: String(g.text.w), maxHeight: String(g.text.h) };
++    orientText(g.key, g.orient);
++    if (it.bar) { raw[it.bar] = { position: pos(g.label.ax + R((g.label.w - 45) / 2), V.barY) }; replace[it.bar] = { spriteType: 'GFX_zin_tb_value_bar' }; orientText(it.bar, g.orient); }
++    if (v.glow) raw[v.glow] = { position: OFF };
++    if (v.button) raw[v.button] = { position: pos(g.text.ax, g.text.y) };
++  }
++  // the lesser values on the plate (right-anchored); the experience and command power values sit in small windows of their own, which
++  // take the orientation bare (quoted, the game refuses it: the engine fact of b33)
++  const PL = data.plate;
++  for (const l of G.plate.lesser) {
++    const v = find(l.key), it = l.item, s = String(R(PL.sign / L.values.box * 1000) / 1000), figure = { format: 'centre', maxWidth: String(l.text.w), maxHeight: String(l.text.h) };
++    icon(`zin_tb_k218_label_${l.key}`, labelName(l.label.w, l.label.h), l.label.ax, l.label.y, 'UPPER_RIGHT');
++    replace[it.icon] = { ...(replace[it.icon] ?? {}), spriteType: v.sprite };
++    replace[l.key] = { ...(replace[l.key] ?? {}), font: PL.face };
++    setRaw[it.icon] = { scale: s };
++    const textY = l.text.y - 2;
++    if (it.window) {
++      const wx = l.sign.ax, wy = Math.min(l.sign.y, l.label.y);
++      raw[it.window] = { position: pos(wx, wy), size: `{ width=${l.label.ax + l.label.w - wx} height=${Math.max(l.label.h, PL.sign)} }`, Orientation: 'UPPER_RIGHT' };
++      raw[it.icon] = { position: pos(0, l.sign.y - wy) };
++      raw[l.key] = { position: pos(l.text.ax - wx, textY - wy), ...figure };
++    } else {
++      replace[it.icon] = { ...replace[it.icon], Orientation: 'UPPER_RIGHT' };
++      orientText(l.key, 'UPPER_RIGHT');
++      raw[it.icon] = { position: pos(l.sign.ax, l.sign.y) };
++      raw[l.key] = { position: pos(l.text.ax, textY), ...figure };
++      if (it.bar) raw[it.bar] = { position: OFF };
++    }
++  }
++  for (const n of [...L.parked, ...L.parkedCounters]) raw[n] = { position: OFF };
++
++  // the window buttons in their seats: the menu window starts at the first seat; each button counts from its container's origin
++  const T = G.tier, first = T.seats[0], CW = T.seatW, CH = T.seatH, slot = key => T.seats.find(s => s.key === key).x - first.x;
++  raw.country_menu_window = { position: pos(first.x, T.y), size: `{ width=100%% height=${CH} }` };
++  raw.faction_button_container = { position: pos(0, 0), size: `{ width=${CW} height=${CH} }` };
++  for (const [key, el] of Object.entries(L.buttons.elements)) {
++    raw[el.name] = { position: el.name === 'faction_button' ? pos(0, 0) : pos(slot(key) - el.origin, 0) };
++    if (el.glow) raw[el.glow.name] = { position: pos(R(slot(key) - el.origin + (CW - el.glow.size[0]) / 2), R((CH - el.glow.size[1]) / 2)) };
++    for (const badge of el.badges ?? []) {
++      if (badge.bg) raw[badge.bg] = { position: pos(slot(key) - el.origin + CW - L.buttons.badge.dx, 0) };
++      if (badge.figure) raw[badge.figure] = { position: pos(slot(key) - el.origin + CW - L.buttons.badge.figureDx, 0) };
++    }
++  }
++  raw.initiative_text = { position: pos(CW - 30 - CW / 2, -R(CH / 2)) };
++
++  // the corner: the time control window is the corner itself; the date on its well (light face on woad), the pause band behind it, the
++  // speed row on the shelf, the small buttons in the foot recesses, the music commands sliding out under the corner
++  const cornerH = G.corner.h;
++  raw.time_control_window = { position: pos(-TW, 0), size: `{ width=${TW} height=${cornerH} }` };
++  const [dx, dy, dw, dh] = C.dateWell, band = 28, sBand = R(dh / band * 100) / 100;
++  raw.pause_button_date = { position: pos(dx - TW, dy) };
++  replace.pause_button_date = { quadTextureSprite: 'GFX_zin_tb_k218_date_hit' };
++  raw.pause_button_date_paused = { position: pos(dx - TW + R((dw - 206 * sBand) / 2), dy) };
++  setRaw.pause_button_date_paused = { scale: String(sBand) };
++  raw.DateText = { position: pos(dx - TW, dy), format: 'centre', maxWidth: String(dw), maxHeight: String(dh) };
++  const [shx, shy, shw, shh] = C.shelf, [cw, ch] = C.candle, tb = C.tablet, pitch = cw + 4, rowW = 2 * tb + 2 * C.speedGap + 5 * pitch - 4;
++  let sx = shx + R((shw - rowW) / 2);
++  const tabY = shy + R((shh - tb) / 2), foot = shy + shh - 2;
++  raw.button_speeddown = { position: pos(sx, tabY) };
++  sx += tb + C.speedGap;
++  for (let n = 1; n <= 5; n++) { raw[`button_speedstep${n}`] = { position: pos(sx, foot - ch) }; sx += pitch; }
++  raw.button_speedup = { position: pos(sx - 4 + C.speedGap, tabY) };
++  C.footButtons.forEach((name, i) => { if (!name.startsWith('zin_aoaz')) raw[name] = { position: pos(C.foot.x[i] - TW, C.foot.y) }; });
++  const music = C.foot.x[C.footButtons.indexOf('playlist_button')];
++  raw.toggle_music_commands_win = { position: pos(music - TW - 100, cornerH - 8), show_position: pos(music - TW - 100, cornerH - 8) };
++  // the Gathering Dark (K186): the engine's tension button is the corner's niche (clear, its click kept); ZIN's lantern and figure are laid
++  // over it by the Aoaz strip's window (modules/ui.mjs, k218Strip)
++  raw.threat_value_button = { position: pos(C.niche[0] - TW, C.niche[1]), size: `{ x=${C.niche[2]} y=${C.niche[3]} }` };
++  setRaw.threat_value_button = { pdx_tooltip: '"ZIN_AOAZ_GD_TT"' };
++
++  const A = data.alerts, firstAlert = pos(A.x + 1, A.y - 1);
++  return {
++    'interface/topbar.gui': {
++      min: 0,
++      windows: [],
++      note: 'The K218 top bar "stepped" (the owner\'s choice, K218; docs/plans/interface_r3/topbar_k218_build.md), generated by modules/ui_topbar_k218.mjs from data/ui/topbar_k218.json, laid for 1600 x 900 and held at 1280 and 1920: the flag in its carved housing at the left, one slim beam carrying the seven watched values on pale labels (each sign outside at its label\'s left end), the tier of fourteen seats in four groups under the beam\'s left part ending in a carved scroll, the five lesser values on the plate hanging beside the corner, and the corner at the right with the lantern, the date, the speed candles, the age and the meters and the small buttons in its recesses. The alerts hang under the tier (interface/alerts.gui). Every element name the engine needs is kept.',
++      replace, setRaw, raw,
++      insertAfter: [{ after: 'background', names, lines }],
++    },
++    'interface/alerts.gui': {
++      min: 0,
++      windows: [],
++      note: 'The alerts under the K218 tier (modules/ui_topbar_k218.mjs, data/ui/topbar_k218.json alerts): the first under the first seat, the row ending 580 px from the screen\'s right, so at 1280 it ends before the tier\'s scroll and wraps under itself.',
++      raw: { alerticon_startposition: { position: firstAlert }, alerticon_startposition_extended: { position: firstAlert },
++        alerticon_offset: { position: pos(A.pitch[0], A.pitch[1]) }, alerticon_endposition: { position: pos(A.endFromRight, 0) } },
++      placeholderTexts: ['n'],
++    },
++  };
++}
++
++// ---- the textures ----
++const blank = (w, h) => ({ w, h, data: Buffer.alloc(w * h * 4) });
++const rgbaOf = async s => { const { data, info } = await s.ensureAlpha().raw().toBuffer({ resolveWithObject: true }); return { data, w: info.width, h: info.height }; };
++const rawSharp = img => sharp(img.data, { raw: { width: img.w, height: img.h, channels: 4 } });
++// a box of a sheet resized to w x h (lanczos3); faint alpha under `floor` cleared (the generator's soft halo)
++async function cutBox(bytes, [x, y, w0, h0], w, h, { fit = 'fill', floor = 24 } = {}) {
++  const img = await rgbaOf(sharp(bytes).extract({ left: x, top: y, width: w0, height: h0 }).resize(w, h, { fit, kernel: 'lanczos3', background: { r: 0, g: 0, b: 0, alpha: 0 } }));
++  for (let i = 3; i < img.data.length; i += 4) if (img.data[i] < floor) img.data[i] = 0;
++  return img;
++}
++// straight-alpha "over" of src onto dst at (ox, oy)
++function over(dst, src, ox, oy) {
++  for (let y = 0; y < src.h; y++) {
++    const ty = oy + y;
++    if (ty < 0 || ty >= dst.h) continue;
++    for (let x = 0; x < src.w; x++) {
++      const tx = ox + x;
++      if (tx < 0 || tx >= dst.w) continue;
++      const s = (y * src.w + x) * 4, d = (ty * dst.w + tx) * 4, a = src.data[s + 3] / 255;
++      if (!a) continue;
++      const b = dst.data[d + 3] / 255, oa = a + b * (1 - a);
++      for (let c = 0; c < 3; c++) dst.data[d + c] = R((src.data[s + c] * a + dst.data[d + c] * b * (1 - a)) / oa);
++      dst.data[d + 3] = R(oa * 255);
++    }
++  }
++  return dst;
++}
++const frames = (list, w, h) => { const out = blank(w * list.length, h); list.forEach((f, k) => { for (let y = 0; y < h; y++) f.data.copy(out.data, (y * w * list.length + k * w) * 4, y * w * 4, (y + 1) * w * 4); }); return out; };
++// a nine-slice of a piece: its border kept at `d` px (the corners resized whole), edges and field stretched to w x h
++async function nine(img, b, w, h, d) {
++  const cols = [[0, b], [b, img.w - 2 * b], [img.w - b, b]], rows = [[0, b], [b, img.h - 2 * b], [img.h - b, b]];
++  const dc = [[0, d], [d, w - 2 * d], [w - d, d]], dr = [[0, d], [d, h - 2 * d], [h - d, d]], out = blank(w, h);
++  for (let j = 0; j < 3; j++) for (let i = 0; i < 3; i++) {
++    const part = await rgbaOf(rawSharp(img).extract({ left: cols[i][0], top: rows[j][0], width: cols[i][1], height: rows[j][1] }).resize(dc[i][1], dr[j][1], { fit: 'fill', kernel: 'lanczos3' }));
++    over(out, part, dc[i][0], dr[j][0]);
++  }
++  return out;
++}
++// a piece cut in three across: its ends kept at the height's scale, its middle stretched to w
++async function three(img, [l, r], w, h) {
++  const k = h / img.h, dl = R(l * k), dr = R(r * k), out = blank(w, h);
++  const part = async (x, pw, tw) => rgbaOf(rawSharp(img).extract({ left: x, top: 0, width: pw, height: img.h }).resize(tw, h, { fit: 'fill', kernel: 'lanczos3' }));
++  over(out, await part(0, l, dl), 0, 0);
++  over(out, await part(l, img.w - l - r, w - dl - dr), dl, 0);
++  over(out, await part(img.w - r, r, dr), w - dr, 0);
++  return out;
++}
++const trimmed = async (bytes, [x, y, w, h]) => sharp(await sharp(bytes).extract({ left: x, top: y, width: w, height: h }).png().toBuffer()).trim({ threshold: 1 }).png().toBuffer();
++async function fitSign(bytes, box, w, h) {
++  const img = await rgbaOf(sharp(await trimmed(bytes, box)).resize(w, h, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 }, kernel: 'lanczos3' }));
++  for (let i = 3; i < img.data.length; i += 4) if (img.data[i] < 24) img.data[i] = 0;
++  return img;
++}
++
++/** Replaces the K156 textures the bar draws with the K218 pieces (called by buildTopbar when K218 is on). */
++export async function drawK218({ staged, file, lines, gfx, sprites, dir, base }, data = K218) {
++  const S = Object.fromEntries(Object.entries(data.sheets).map(([k, rel]) => [k, { rel, bytes: readFileSync(file(rel)) }]));
++  for (const [k, s] of Object.entries(S)) {
++    if (data.sheetSha256[k] && shaOf(s.bytes) !== data.sheetSha256[k]) throw new Error(`top bar K218: ${s.rel} is not the accepted sheet`);
++    if (!staged.files?.has(`art/source/${s.rel}`)) staged.add(`art/source/${s.rel}`, s.bytes);
++  }
++  const replace = (name, img, n, sources, ops, extra = '', engineTexture = null) => {
++    const out = engineTexture ?? `${dir}/${name}.dds`, sprite = `GFX_zin_tb_${name}`, bytes = ddsA8R8G8B8Mips(img.data, img.w, img.h);
++    for (let i = lines.length - 1; i >= 0; i--) if (lines[i].out === out) lines.splice(i, 1);
++    staged.add(out, bytes);
++    const srcs = sources.map(k => `art/source/${S[k].rel}`);
++    lines.push({ out, sources: srcs, source: srcs[0], sourceSha256: shaOf(S[sources[0]].bytes), ops: [...ops, `dds A8R8G8B8${n > 1 ? `, ${n} frames` : ''}, no mipmaps`], sha256: shaOf(bytes) });
++    if (engineTexture) return;
++    for (let i = gfx.length - 1; i >= 0; i--) if (gfx[i].includes(`"${sprite}"`)) gfx.splice(i, 1);
++    if (!sprites.includes(sprite)) sprites.push(sprite);
++    gfx.push(`\tspriteType = {\n\t\tname = "${sprite}"\n\t\ttexturefile = "${out}"${n > 1 ? `\n\t\tnoOfFrames = ${n}` : ''}${extra}\n\t}`);
++  };
++  const P = data.pieces, G = k218Geometry(1600, data), H = 92, W = base.bar.width;
++
++  // the bar: the tier (its seats' top rim repeated 4 px upward, so no map shows through the beam's moulding), the beam repeated across
++  // the base game bar's width, then the housing over both
++  const T = G.tier, seat = await cutBox(S.tier.bytes, P.seat, T.seatW, T.seatH), post = await cutBox(S.tier.bytes, P.post, T.postW, data.tier.postH);
++  const scroll = await cutBox(S.tier.bytes, P.scroll, T.scroll.w, T.scroll.h), lift = 4;
++  const seatTall = blank(T.seatW, T.seatH + lift);
++  for (let y = 0; y < lift; y++) seat.data.copy(seatTall.data, y * T.seatW * 4, 0, T.seatW * 4);
++  seat.data.copy(seatTall.data, lift * T.seatW * 4);
++  const bar = blank(W, H);
++  for (const s of T.seats) over(bar, seatTall, s.x, T.y - lift);
++  for (const p of T.posts) over(bar, post, p.x, p.y);
++  over(bar, scroll, T.scroll.x, T.scroll.y);
++  const B = G.beam, beamFull = await cutBox(S.housingBeam.bytes, P.beam, R(P.beam[2] * B.s), B.h), t0 = R(P.beamTile[0] * B.s);
++  const tile = { w: B.tile, h: B.h, data: Buffer.alloc(B.tile * B.h * 4) };
++  for (let y = 0; y < B.h; y++) beamFull.data.copy(tile.data, y * B.tile * 4, (y * beamFull.w + t0) * 4, (y * beamFull.w + t0 + B.tile) * 4);
++  let tiles = 0;
++  for (let x = B.x; x < W; x += B.tile) { over(bar, tile, x, 0); tiles++; }
++  const housing = await cutBox(S.housingBeam.bytes, P.housing, G.housing.w, G.housing.h);
++  over(bar, housing, 0, 0);
++  // the flag's opening stays clear under the masked flag
++  replace('bar', bar, 1, ['housingBeam', 'tier'], [
++    `the tier: the seat (crop ${P.seat.join(',')}) resized ${T.seatW} x ${T.seatH} with its top row repeated ${lift} px upward, laid at ${T.seats.map(s => s.x).join(', ')}; the post (crop ${P.post.join(',')}) ${T.postW} x ${data.tier.postH} at ${T.posts.map(p => p.x).join(', ')}; the scroll (crop ${P.scroll.join(',')}) ${T.scroll.w} x ${T.scroll.h} at ${T.scroll.x}; all at y ${T.y}`,
++    `the beam: crop ${P.beam.join(',')} resized to ${B.h} high, its repeat (columns ${P.beamTile.join(' to ')}, ${B.tile} px) laid ${tiles} times from x ${B.x}`,
++    `the housing: crop ${P.housing.join(',')} resized ${G.housing.w} x ${G.housing.h} (lanczos3), over the rest`, `canvas ${W} x ${H}, faint alpha under 24 cleared on every piece`]);
++  const o = G.housing.opening;
++  for (const [name, fill] of [['flag_mask', 255], ['flag_overlay', 0]]) replace(name, { w: o.w, h: o.h, data: Buffer.alloc(o.w * o.h * 4, fill) }, 1, ['housingBeam'], [`the housing's opening (crop ${P.housingOpening.join(',')}) at the housing's scale, ${o.w} x ${o.h}: ${fill ? 'white' : 'clear'}`]);
++  // the maskedShieldType keeps its own entry (ui_topbar.mjs): put it back if replace() took it
++  if (!gfx.some(g => g.includes('"GFX_zin_tb_flag"'))) gfx.push(`\tmaskedShieldType = {\n\t\tname = "GFX_zin_tb_flag"\n\t\ttextureFile1 = "${dir}/flag_overlay.dds"\n\t\ttextureFile2 = "${dir}/flag_mask.dds"\n\t\teffectFile = "gfx/FX/maskedflag.lua"\n\t}`);
++  for (const n of ['GFX_zin_tb_flag_mask', 'GFX_zin_tb_flag_overlay']) { const i = gfx.findIndex(g => g.includes(`"${n}"`)); if (i >= 0) gfx.splice(i, 1); const j = sprites.indexOf(n); if (j >= 0) sprites.splice(j, 1); }
++
++  // the corner
++  const C = G.corner, corner = await cutBox(S.corner.bytes, P.corner, C.w, C.h);
++  replace('bar_end', corner, 1, ['corner'], [`crop ${P.corner.join(',')}, resize ${C.w} x ${C.h} (lanczos3), faint alpha under 24 cleared`]);
++
++  // the hanging plate: the plate cut in three (its leaf ends kept at its height's scale, the woad band stretched), with two short posts
++  // (the tier's post, its shaft) as hangers from the beam
++  const PL = G.plate, hang = data.plate.hanger, plateImg = await rgbaOf(sharp(S.labels.bytes).extract({ left: P.plate[0], top: P.plate[1], width: P.plate[2], height: P.plate[3] }));
++  const plateBody = await three(plateImg, P.plateEnds, PL.w, PL.h), plate = blank(PL.w, PL.h + hang[1]);
++  const shaft = await cutBox(S.tier.bytes, [P.post[0], P.post[1] + R(P.post[3] * 0.3), P.post[2], R(P.post[3] * 0.3)], hang[0], hang[1] + 4);
++  for (const hx of [R(PL.w * 0.2), R(PL.w * 0.8)]) over(plate, shaft, hx - R(hang[0] / 2), 0);
++  over(plate, plateBody, 0, hang[1]);
++  replace('k218_plate', plate, 1, ['labels', 'tier'], [`the plate: crop ${P.plate.join(',')}, cut in three (ends ${P.plateEnds.join(' and ')} px kept at the height's scale), ${PL.w} x ${PL.h} (lanczos3)`, `two hangers: the post's shaft (its middle third) ${hang[0]} x ${hang[1] + 4} at a fifth and four fifths of the plate`, `canvas ${PL.w} x ${PL.h + hang[1]}`]);
++
++  // the pale labels, one texture per size; clear hit areas for the age button and the date
++  const labelImg = await rgbaOf(sharp(S.labels.bytes).extract({ left: P.label[0], top: P.label[1], width: P.label[2], height: P.label[3] }));
++  const sizes = k218Sizes(data);
++  for (const [w, h] of sizes.labels) {
++    const d = Math.max(3, R(P.labelBorder * h / P.label[3])), img = await nine(labelImg, P.labelBorder, w, h, d);
++    replace(`k218_label_${w}x${h}`, img, 1, ['labels'], [`the label: crop ${P.label.join(',')}, cut in nine at ${P.labelBorder} px, corners resized to ${d} px, edges and field stretched to ${w} x ${h} (lanczos3)`]);
++  }
++  for (const [w, h] of sizes.clears) replace(`k218_clear_${w}x${h}`, blank(w, h), 1, ['corner'], [`clear ${w} x ${h}: the hit area of a label painted on the corner`]);
++  replace('k218_date_hit', blank(data.corner.dateWell[2], data.corner.dateWell[3]), 1, ['corner'], [`clear ${data.corner.dateWell.slice(2).join(' x ')}: the pause button's hit area on the date well (Space pauses)`]);
++
++  // the window buttons: frame 1 the emblem alone in its seat's niche (the seat is the bar's), frame 2 the niche lit amber under it
++  const N = T.niche, E = T.emblem, ex = N.x + R((N.w - E) / 2), ey = N.y + R((N.h - E) / 2), lit = await cutBox(S.tier.bytes, P.litNiche, N.w, N.h);
++  const button = async (key, bytes, box, sheet, engineTexture = null) => {
++    const sign = await fitSign(bytes, box, E, E), rest = blank(T.seatW, T.seatH), on = blank(T.seatW, T.seatH);
++    over(rest, sign, ex, ey); over(on, lit, N.x, N.y); over(on, sign, ex, ey);
++    replace(key, frames([rest, on], T.seatW, T.seatH), 2, [sheet, 'tier'], [`the emblem: crop ${box.join(',')} of ${S[sheet].rel}, trim, fit ${E} x ${E} (contain, lanczos3) at ${ex},${ey} in the ${T.seatW} x ${T.seatH} seat`, `frame 2: the lit niche (crop ${P.litNiche.join(',')} of ${S.tier.rel}) resized ${N.w} x ${N.h} at ${N.x},${N.y} under the emblem`], '', engineTexture);
++  };
++  for (const [key, box] of Object.entries(P.emblems)) await button(key, S.emblems.bytes, box, 'emblems');
++  const market = base.emblems.find(e => e.key === 'market');
++  if (market?.engineTexture) await button('market', S.market.bytes, P.marketEmblem, 'market', market.engineTexture);
++
++  // the small buttons in the corner's foot recesses: the sign alone, then the recess lit amber under it
++  const FS = data.corner.foot.size, FE = FS - 4, litSmall = await cutBox(S.tier.bytes, P.litNiche, FS, FS);
++  const keyOf = { menu_button: 'menu', help_button: 'help', dismissed_alerts_button: 'dismissed', playlist_button: 'music', achievements_button: 'deeds' };
++  for (const b of base.finial.buttons) {
++    const box = P.smallSigns[keyOf[b.name]], sign = await fitSign(S.labels.bytes, box, FE, FE), rest = blank(FS, FS), on = blank(FS, FS);
++    over(rest, sign, 2, 2); over(on, litSmall, 0, 0); over(on, sign, 2, 2);
++    replace(b.key, frames([rest, on], FS, FS), 2, ['labels', 'tier'], [`the sign: crop ${box.join(',')}, trim, fit ${FE} x ${FE} (contain, lanczos3), centred in ${FS} x ${FS}`, `frame 2: the lit niche (crop ${P.litNiche.join(',')}) resized ${FS} x ${FS} under the sign`]);
++  }
++
++  // the speed control: five candles at one scale (the tallest lit candle fills the candle box), each standing on the box's foot, three
++  // frames (unlit; lit; lit while paused); the minus and plus tablets
++  const [cw, ch] = data.corner.candle, k = ch / Math.max(...P.candlesLit.map(b => b[3]));
++  for (let i = 0; i < 5; i++) {
++    const cell = async b => { const w = Math.max(1, R(b[2] * k)), h = Math.max(1, R(b[3] * k)), img = await cutBox(S.candles.bytes, b, w, h), f = blank(cw, ch); over(f, img, R((cw - w) / 2), ch - h); return f; };
++    const un = await cell(P.candlesUnlit[i]), li = await cell(P.candlesLit[i]);
++    replace(`speed_${i + 1}`, frames([un, li, li], cw, ch), 3, ['candles'], [`frame 1: crop ${P.candlesUnlit[i].join(',')}; frames 2 and 3: crop ${P.candlesLit[i].join(',')}; each resized at one scale (${R(k * 1000) / 1000}), standing on the foot of a ${cw} x ${ch} box, centred across it`]);
++  }
++  const tb = data.corner.tablet;
++  replace('speed_down', await cutBox(S.candles.bytes, P.minus, tb, tb), 1, ['candles'], [`crop ${P.minus.join(',')}, resize ${tb} x ${tb} (lanczos3)`]);
++  replace('speed_up', await cutBox(S.candles.bytes, P.plus, tb, tb), 1, ['candles'], [`crop ${P.plus.join(',')}, resize ${tb} x ${tb} (lanczos3)`]);
++
++  // the Gathering Dark: the lanterns (the accepted K188 art) fitted to the corner's niche, ten tiers; the engine's tension button clear
++  const LT = base.gd.lanterns, [LW, LH] = data.corner.lantern, lp = await rgbaOf(sharp(S.gdLanterns.bytes)), gw = Math.floor(lp.w / LT.grid[0]), gh = Math.floor(lp.h / LT.grid[1]), n = LT.grid[0] * LT.grid[1], ls = [];
++  for (let i = 0; i < n; i++) {
++    const part = await rawSharp(lp).extract({ left: (i % LT.grid[0]) * gw, top: Math.floor(i / LT.grid[0]) * gh, width: gw, height: gh }).png().toBuffer();
++    ls.push(await rgbaOf(sharp(await sharp(part).trim({ threshold: 1 }).png().toBuffer()).resize(LW, LH, { fit: 'contain', background: { r: 0, g: 0, b: 0, alpha: 0 }, kernel: 'lanczos3' })));
++  }
++  replace('gd_lantern', frames(ls, LW, LH), n, ['gdLanterns'], [`the ${n} lanterns in reading order (a ${LT.grid.join(' x ')} grid), each cut to its drawing and fitted inside ${LW} x ${LH} (contain, lanczos3)`]);
++  const [NW, NH] = data.corner.niche.slice(2);
++  replace('gd_plaque', blank(NW * 3, NH), 3, ['corner'], [`clear ${NW} x ${NH}, 3 frames: the engine's tension button is the corner's niche`], '\n\t\teffectFile = "gfx/FX/buttonstate.lua"');
++  replace('divider', blank(4, 4), 1, ['corner'], ['clear 4 x 4: the K218 bar has no dividers']);
++
++  // the value signs lifted in tone (data.signLift, the lead's ruling of 20 November 2026 for the same signs on x10): the bar's own signs
++  // were drawn for the woad cloth and read murky on walnut; every colour channel of each built sign texture is raised by the gamma and
++  // the gain, alpha kept, frames kept. A tone change of generated art, nothing drawn.
++  const SL = data.signLift;
++  if (SL) {
++    const lf = c => Math.min(255, R(255 * Math.pow(c / 255, SL.gamma) * SL.gain));
++    const keys = [...data.values.items, ...data.plate.items].map(i => base.layout.values.groups.flat().find(v => v.key === i.key).sprite);
++    for (const spr of new Set(keys)) {
++      const name = spr.replace(/^GFX_zin_tb_/, ''), out = `${dir}/${name}.dds`, bytes = staged.files?.get(out);
++      if (!bytes || bytes.readUInt32LE(92) !== 0x00ff0000) throw new Error(`top bar K218: no A8R8G8B8 sign texture ${out} to lift`);
++      const w = bytes.readUInt32LE(16), h = bytes.readUInt32LE(12), px = Buffer.alloc(w * h * 4);
++      for (let i = 0; i < w * h; i++) { const s = 128 + i * 4; px[i * 4] = lf(bytes[s + 2]); px[i * 4 + 1] = lf(bytes[s + 1]); px[i * 4 + 2] = lf(bytes[s]); px[i * 4 + 3] = bytes[s + 3]; }
++      const lifted = ddsA8R8G8B8Mips(px, w, h), line = lines.find(l => l.out === out);
++      staged.add(out, lifted);
++      if (line) { line.ops = [...line.ops, `K218: every colour channel lifted (gamma ${SL.gamma}, gain ${SL.gain}), alpha kept`]; line.sha256 = shaOf(lifted); }
+     }
+-    icon(`k218_${p.name}`, sized(PIECE[p.part], p.w, p.h), p.x, p.y);
+   }
+-  return `guiTypes = {\n\tcontainerWindowType = {\n\t\tname = "zin_k218_standin"\n\t\tposition = { x = 0 y = 0 }\n\t\tsize = { width = ${W} height = 200 }\n\t\tclipping = no\n${el.join('\n')}\n\t}\n}\n`;
+ }
+diff --git a/tools/content/modules/ui_topbar_layout.mjs b/tools/content/modules/ui_topbar_layout.mjs
+index 993a7dca4..aa26f0d64 100644
+--- a/tools/content/modules/ui_topbar_layout.mjs
++++ b/tools/content/modules/ui_topbar_layout.mjs
+@@ -17,6 +17,7 @@
+ //   alerts         under the bar, right of the age strip, on the base game's alert cells (interface/alerts.gui)
+ import { DATA, BASE } from './ui_topbar.mjs';
+ import { X10, X10_ON, x10Geometry, labelSprite } from './ui_topbar_x10.mjs';
++import { K218_ON, k218Overrides } from './ui_topbar_k218.mjs';
+ 
+ const pos = (x, y) => `{ x = ${x} y = ${y} }`;
+ const OFF = pos(-9000, -9000);
+@@ -78,6 +79,8 @@ export function topbarCells(data = DATA) {
+ 
+ /** The top bar and alerts overrides (the form of data/ui/military_ui.json `overrides`). */
+ export function topbarOverrides(data = DATA) {
++  // K218 (data/ui/topbar_k218.json, off until the lead switches it on): its own whole layout, the K156 data only for the engine's element lists
++  if (K218_ON) return k218Overrides(BASE);
+   const L = data.layout, cells = topbarCells(data), [CW, CH] = L.buttons.cell, TW = L.end.width, H = data.bar.height;
+   const by = (row, name) => cells.find(c => c.row === row && c.name === name);
+   const replace = {

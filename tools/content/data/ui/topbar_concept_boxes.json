@@ -1,0 +1,1035 @@
+{
+ "about": "Concept b of top bar 13 (docs/plans/interface_r3/topbar_b13_concept.jpg, 1600 x 900, the owner's pick of answer 111), measured element by element for owner answer 208 (\"it has to be closer to the preview that was made for it ... bad alignements, inconsistent sizes, wrong placements, elements that do not account for the background, elements too small\"). Every box is [x, y, w, h] in the concept's screen pixels at 1600 x 900. `outer` is an element's whole plate to the edge of its rim (where the walnut begins), `inner` its field (the cream of a value pill, the navy of a button or plate), `sign` the bounding box of its gold sign; `seat` names the carving it sits on. Measured by colour (cream, navy, gold, walnut) with tools of the lane's scratchpad (measure_concept.py, rims.py, signs.py), then checked by eye on a 2x view; the few boxes set by eye say so. The generated bar is held to these within 2 px at 1600 x 900 (modules/ui_topbar_b13.test.mjs).",
+ "screen": [
+  1600,
+  900
+ ],
+ "flag": {
+  "housing": {
+   "outer": [
+    0,
+    0,
+    195,
+    140
+   ],
+   "seat": "its own carved housing at the left edge, columns and scrolled base; the base hangs to y 140, over the map",
+   "byEye": true
+  },
+  "field": {
+   "outer": [
+    46,
+    29,
+    110,
+    77
+   ],
+   "inner": [
+    47,
+    31,
+    108,
+    74
+   ],
+   "seat": "the housing opening",
+   "role": "the realm flag, 108 x 74 (about 41:28; the base game flag is 41:26)"
+  }
+ },
+ "upper": {
+  "band": {
+   "y": [
+    0,
+    50
+   ],
+   "seat": "the upper tier's beam; the values' cartouche from the housing to its scroll end at x 927 to 940, then the lesser values' band to the date housing's scroll at about x 1280"
+  },
+  "values": [
+   {
+    "outer": [
+     246,
+     13,
+     54,
+     29
+    ],
+    "inner": [
+     249,
+     15,
+     50,
+     26
+    ],
+    "sign": [
+     215,
+     13,
+     28,
+     25
+    ],
+    "seat": "a cream pill on the cartouche, its sign on the bare beam to its left",
+    "role": "value",
+    "key": "pol_power",
+    "conceptFigure": "198"
+   },
+   {
+    "outer": [
+     340,
+     13,
+     57,
+     29
+    ],
+    "inner": [
+     343,
+     15,
+     53,
+     26
+    ],
+    "sign": [
+     311,
+     15,
+     27,
+     26
+    ],
+    "seat": "a cream pill on the cartouche, its sign on the bare beam to its left",
+    "role": "value",
+    "key": "stability",
+    "conceptFigure": "74%"
+   },
+   {
+    "outer": [
+     439,
+     13,
+     57,
+     29
+    ],
+    "inner": [
+     441,
+     15,
+     53,
+     26
+    ],
+    "sign": [
+     408,
+     13,
+     24,
+     27
+    ],
+    "seat": "a cream pill on the cartouche, its sign on the bare beam to its left",
+    "role": "value",
+    "key": "war_support",
+    "conceptFigure": "48%"
+   },
+   {
+    "outer": [
+     539,
+     13,
+     80,
+     30
+    ],
+    "inner": [
+     542,
+     15,
+     75,
+     26
+    ],
+    "sign": [
+     509,
+     16,
+     27,
+     22
+    ],
+    "seat": "a cream pill on the cartouche, its sign on the bare beam to its left",
+    "role": "value",
+    "key": "manpower",
+    "conceptFigure": "107.59K"
+   },
+   {
+    "outer": [
+     663,
+     13,
+     52,
+     29
+    ],
+    "inner": [
+     665,
+     15,
+     49,
+     26
+    ],
+    "sign": [
+     631,
+     12,
+     28,
+     27
+    ],
+    "seat": "a cream pill on the cartouche, its sign on the bare beam to its left",
+    "role": "value",
+    "key": "factories",
+    "conceptFigure": "122"
+   },
+   {
+    "outer": [
+     753,
+     13,
+     68,
+     29
+    ],
+    "inner": [
+     756,
+     15,
+     64,
+     26
+    ],
+    "sign": [
+     729,
+     12,
+     19,
+     28
+    ],
+    "seat": "a cream pill on the cartouche, its sign on the bare beam to its left",
+    "role": "value",
+    "key": "fuel",
+    "conceptFigure": "23.6 d"
+   },
+   {
+    "outer": [
+     862,
+     13,
+     59,
+     29
+    ],
+    "inner": [
+     864,
+     15,
+     56,
+     26
+    ],
+    "sign": [
+     833,
+     13,
+     26,
+     25
+    ],
+    "seat": "a cream pill on the cartouche, its sign on the bare beam to its left",
+    "role": "value",
+    "key": "command_power",
+    "conceptFigure": "100%"
+   }
+  ],
+  "valueRule": {
+   "pillOuterHeight": 29,
+   "pillInnerHeight": 26,
+   "pillTop": 13,
+   "signHeight": [
+    22,
+    28
+   ],
+   "signToPill": "about 4 px from the sign to the pill",
+   "pillToNextSign": "about 9 to 13 px",
+   "figureCentred": true
+  },
+  "cartoucheEnd": {
+   "outer": [
+    927,
+    2,
+    14,
+    44
+   ],
+   "seat": "the cartouche's own scroll end",
+   "byEye": true
+  },
+  "lesser": [
+   {
+    "outer": [
+     964,
+     15,
+     34,
+     23
+    ],
+    "inner": [
+     967,
+     16,
+     30,
+     20
+    ],
+    "sign": [
+     948,
+     13,
+     11,
+     23
+    ],
+    "seat": "a small cream pill on the band after the cartouche",
+    "role": "lesser value"
+   },
+   {
+    "outer": [
+     1033,
+     14,
+     33,
+     24
+    ],
+    "inner": [
+     1035,
+     16,
+     30,
+     20
+    ],
+    "sign": [
+     1008,
+     17,
+     22,
+     15
+    ],
+    "seat": "a small cream pill on the band after the cartouche",
+    "role": "lesser value"
+   },
+   {
+    "outer": [
+     1098,
+     15,
+     34,
+     23
+    ],
+    "inner": [
+     1100,
+     16,
+     30,
+     20
+    ],
+    "sign": [
+     1075,
+     16,
+     20,
+     20
+    ],
+    "seat": "a small cream pill on the band after the cartouche",
+    "role": "lesser value"
+   },
+   {
+    "outer": [
+     1166,
+     14,
+     33,
+     24
+    ],
+    "inner": [
+     1167,
+     16,
+     30,
+     20
+    ],
+    "sign": [
+     1141,
+     14,
+     20,
+     20
+    ],
+    "seat": "a small cream pill on the band after the cartouche",
+    "role": "lesser value"
+   },
+   {
+    "outer": [
+     1231,
+     15,
+     34,
+     23
+    ],
+    "inner": [
+     1233,
+     16,
+     30,
+     20
+    ],
+    "sign": [
+     1210,
+     15,
+     15,
+     21
+    ],
+    "seat": "a small cream pill on the band after the cartouche",
+    "role": "lesser value"
+   }
+  ],
+  "lesserRule": {
+   "pillOuter": [
+    34,
+    23
+   ],
+   "pillInner": [
+    30,
+    20
+   ],
+   "pitch": 66.5,
+   "top": 15
+  },
+  "date": {
+   "well": {
+    "outer": [
+     1299,
+     10,
+     163,
+     35
+    ],
+    "inner": [
+     1299,
+     12,
+     162,
+     32
+    ],
+    "seat": "the date housing's woad well, scrolls at both ends",
+    "role": "the date, centred"
+   },
+   "minus": {
+    "outer": [
+     1464,
+     13,
+     26,
+     30
+    ],
+    "seat": "its own small plate right of the well",
+    "byEye": true
+   },
+   "candles": {
+    "sign": [
+     1501,
+     20,
+     44,
+     21
+    ],
+    "seat": "the bare housing between the minus and plus plates"
+   },
+   "plus": {
+    "outer": [
+     1556,
+     13,
+     29,
+     30
+    ],
+    "sign": [
+     1559,
+     13,
+     21,
+     22
+    ],
+    "seat": "its own small plate"
+   },
+   "housing": {
+    "outer": [
+     1280,
+     0,
+     320,
+     50
+    ],
+    "seat": "a carved housing with scroll ends round the well, the speed plates and the candles",
+    "byEye": true
+   }
+  }
+ },
+ "lower": {
+  "band": {
+   "y": [
+    50,
+    110
+   ],
+   "seat": "the lower tier's beam from the housing to the button rail's end at about x 915, where the corner's acanthus begins"
+  },
+  "buttons": [
+   {
+    "outer": [
+     217,
+     63,
+     43,
+     42
+    ],
+    "inner": [
+     218,
+     66,
+     41,
+     36
+    ],
+    "sign": [
+     226,
+     72,
+     25,
+     24
+    ],
+    "seat": "a woad seat in a gilt rim on the rail",
+    "role": "window button"
+   },
+   {
+    "outer": [
+     271,
+     63,
+     43,
+     42
+    ],
+    "inner": [
+     271,
+     66,
+     41,
+     36
+    ],
+    "sign": [
+     281,
+     72,
+     25,
+     24
+    ],
+    "seat": "a woad seat in a gilt rim on the rail",
+    "role": "window button"
+   },
+   {
+    "outer": [
+     325,
+     63,
+     42,
+     42
+    ],
+    "inner": [
+     325,
+     66,
+     41,
+     36
+    ],
+    "sign": [
+     331,
+     76,
+     31,
+     19
+    ],
+    "seat": "a woad seat in a gilt rim on the rail",
+    "role": "window button"
+   },
+   {
+    "outer": [
+     376,
+     66,
+     44,
+     39
+    ],
+    "inner": [
+     378,
+     66,
+     41,
+     36
+    ],
+    "sign": [
+     388,
+     70,
+     25,
+     26
+    ],
+    "seat": "a woad seat in a gilt rim on the rail",
+    "role": "window button"
+   },
+   {
+    "outer": [
+     431,
+     63,
+     43,
+     42
+    ],
+    "inner": [
+     432,
+     66,
+     41,
+     36
+    ],
+    "sign": [
+     438,
+     72,
+     28,
+     22
+    ],
+    "seat": "a woad seat in a gilt rim on the rail",
+    "role": "window button"
+   },
+   {
+    "outer": [
+     485,
+     63,
+     42,
+     42
+    ],
+    "inner": [
+     485,
+     66,
+     41,
+     36
+    ],
+    "sign": [
+     493,
+     72,
+     27,
+     24
+    ],
+    "seat": "a woad seat in a gilt rim on the rail",
+    "role": "window button"
+   },
+   {
+    "outer": [
+     538,
+     63,
+     42,
+     42
+    ],
+    "inner": [
+     539,
+     66,
+     41,
+     36
+    ],
+    "sign": [
+     545,
+     72,
+     29,
+     24
+    ],
+    "seat": "a woad seat in a gilt rim on the rail",
+    "role": "window button"
+   },
+   {
+    "outer": [
+     592,
+     66,
+     42,
+     39
+    ],
+    "inner": [
+     592,
+     66,
+     41,
+     36
+    ],
+    "sign": [
+     599,
+     78,
+     29,
+     16
+    ],
+    "seat": "a woad seat in a gilt rim on the rail",
+    "role": "window button"
+   },
+   {
+    "outer": [
+     644,
+     66,
+     44,
+     39
+    ],
+    "inner": [
+     645,
+     66,
+     41,
+     36
+    ],
+    "sign": [
+     659,
+     73,
+     18,
+     24
+    ],
+    "seat": "a woad seat in a gilt rim on the rail",
+    "role": "window button"
+   },
+   {
+    "outer": [
+     697,
+     66,
+     44,
+     39
+    ],
+    "inner": [
+     699,
+     66,
+     41,
+     36
+    ],
+    "sign": [
+     710,
+     71,
+     21,
+     26
+    ],
+    "seat": "a woad seat in a gilt rim on the rail",
+    "role": "window button"
+   },
+   {
+    "outer": [
+     752,
+     63,
+     42,
+     42
+    ],
+    "inner": [
+     752,
+     66,
+     41,
+     36
+    ],
+    "sign": [
+     759,
+     75,
+     29,
+     16
+    ],
+    "seat": "a woad seat in a gilt rim on the rail",
+    "role": "window button"
+   },
+   {
+    "outer": [
+     805,
+     66,
+     44,
+     39
+    ],
+    "inner": [
+     806,
+     66,
+     41,
+     36
+    ],
+    "sign": [
+     814,
+     74,
+     26,
+     23
+    ],
+    "seat": "a woad seat in a gilt rim on the rail",
+    "role": "window button"
+   },
+   {
+    "outer": [
+     858,
+     66,
+     42,
+     39
+    ],
+    "inner": [
+     859,
+     66,
+     41,
+     36
+    ],
+    "sign": [
+     865,
+     72,
+     29,
+     26
+    ],
+    "seat": "a woad seat in a gilt rim on the rail",
+    "role": "window button"
+   }
+  ],
+  "buttonRule": {
+   "fieldSize": [
+    41,
+    36
+   ],
+   "plateOuter": [
+    43,
+    42
+   ],
+   "pitch": 53.42,
+   "firstField": 218,
+   "fieldTop": 66,
+   "signSize": [
+    26,
+    24
+   ],
+   "evenPitch": true
+  },
+  "alerts": [
+   {
+    "outer": [
+     462,
+     112,
+     40,
+     48
+    ],
+    "seat": "hung under the button rail as pennants",
+    "byEye": true
+   },
+   {
+    "outer": [
+     514,
+     112,
+     40,
+     48
+    ],
+    "seat": "hung under the button rail as pennants",
+    "byEye": true
+   },
+   {
+    "outer": [
+     565,
+     112,
+     40,
+     48
+    ],
+    "seat": "hung under the button rail as pennants",
+    "byEye": true
+   }
+  ]
+ },
+ "corner": {
+  "outer": {
+   "outer": [
+    925,
+    52,
+    675,
+    118
+   ],
+   "seat": "the right corner wing: acanthus scrolls at its left end (x 925 to 1000), a walnut arm, the lantern ring at the right",
+   "byEye": true
+  },
+  "yearPlate": {
+   "outer": [
+    998,
+    66,
+    102,
+    30
+   ],
+   "inner": [
+    998,
+    68,
+    99,
+    26
+   ],
+   "seat": "a woad plate on the arm",
+   "role": "the age, centred"
+  },
+  "regency": {
+   "outer": [
+    1143,
+    68,
+    114,
+    28
+   ],
+   "inner": [
+    1146,
+    70,
+    109,
+    24
+   ],
+   "seat": "a cream pill, the laurel sign to its left",
+   "role": "the first meter (a word)",
+   "sign": [
+    1114,
+    70,
+    26,
+    25
+   ]
+  },
+  "values": [
+   {
+    "outer": [
+     1306,
+     68,
+     48,
+     27
+    ],
+    "inner": [
+     1309,
+     70,
+     43,
+     24
+    ],
+    "sign": [
+     1274,
+     68,
+     27,
+     24
+    ],
+    "seat": "a cream pill, its sign to the left",
+    "role": "the second meter (a figure)"
+   },
+   {
+    "outer": [
+     1402,
+     68,
+     46,
+     27
+    ],
+    "inner": [
+     1404,
+     70,
+     42,
+     23
+    ],
+    "sign": [
+     1371,
+     68,
+     28,
+     26
+    ],
+    "seat": "a cream pill, its sign to the left",
+    "role": "the third meter (a figure)"
+   }
+  ],
+  "buttons": [
+   {
+    "outer": [
+     1082,
+     111,
+     47,
+     37
+    ],
+    "inner": [
+     1083,
+     112,
+     46,
+     36
+    ],
+    "sign": [
+     1095,
+     116,
+     24,
+     26
+    ],
+    "seat": "a woad seat in a gilt rim on the arm, under the meters",
+    "role": "panel button"
+   },
+   {
+    "outer": [
+     1145,
+     111,
+     49,
+     37
+    ],
+    "inner": [
+     1146,
+     112,
+     46,
+     36
+    ],
+    "sign": [
+     1155,
+     119,
+     29,
+     22
+    ],
+    "seat": "a woad seat in a gilt rim on the arm, under the meters",
+    "role": "panel button"
+   },
+   {
+    "outer": [
+     1210,
+     111,
+     48,
+     37
+    ],
+    "inner": [
+     1211,
+     112,
+     46,
+     36
+    ],
+    "sign": [
+     1219,
+     117,
+     30,
+     24
+    ],
+    "seat": "a woad seat in a gilt rim on the arm, under the meters",
+    "role": "panel button"
+   },
+   {
+    "outer": [
+     1274,
+     111,
+     48,
+     37
+    ],
+    "inner": [
+     1275,
+     112,
+     46,
+     36
+    ],
+    "sign": [
+     1281,
+     120,
+     33,
+     18
+    ],
+    "seat": "a woad seat in a gilt rim on the arm, under the meters",
+    "role": "panel button"
+   },
+   {
+    "outer": [
+     1338,
+     111,
+     48,
+     37
+    ],
+    "inner": [
+     1339,
+     112,
+     46,
+     36
+    ],
+    "sign": [
+     1346,
+     117,
+     30,
+     26
+    ],
+    "seat": "a woad seat in a gilt rim on the arm, under the meters",
+    "role": "panel button"
+   }
+  ],
+  "buttonRule": {
+   "fieldSize": [
+    46,
+    36
+   ],
+   "plateOuter": [
+    48,
+    37
+   ],
+   "pitch": 64,
+   "firstField": 1083,
+   "fieldTop": 112,
+   "evenPitch": true
+  },
+  "lantern": {
+   "ring": {
+    "outer": [
+     1455,
+     47,
+     140,
+     118
+    ],
+    "seat": "a round gilt ring with a woad field, hung from the date housing",
+    "byEye": true
+   },
+   "field": {
+    "outer": [
+     1469,
+     68,
+     100,
+     93
+    ],
+    "inner": [
+     1469,
+     70,
+     100,
+     77
+    ],
+    "seat": "inside the ring",
+    "role": "the Gathering Dark lantern"
+   },
+   "number": {
+    "outer": [
+     1487,
+     138,
+     63,
+     23
+    ],
+    "inner": [
+     1490,
+     140,
+     57,
+     19
+    ],
+    "seat": "a cream pill at the ring foot",
+    "role": "its figure"
+   }
+  }
+ }
+}

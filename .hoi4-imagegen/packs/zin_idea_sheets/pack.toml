@@ -1,0 +1,20 @@
+schema = 1
+name = "zin_idea_sheets"
+description = "ZIN national spirit sheets (owner answer 169, idea_art.mjs): up to twelve square painted plates on flat black in a 4 by 3 grid, cut into the 65 x 67 idea slot by tools/content/modules/idea_art.mjs. The brief carries the style, layout and subjects."
+
+[families.gui_texture]
+look = "hand-painted miniature national spirit icons, gouache with clear dark outlines and simple painted shading, warm muted colours"
+form = [
+    "An asset sheet of square painted plates in an exact grid of 4 columns and 3 rows on a perfectly flat pure black (#000000) background that fills the whole {w}x{h} canvas, with wide black gutters and a black margin at every edge.",
+    "Every plate is the same size, about 80 percent of its grid cell, with square corners, one bold object or emblem painted in its centre.",
+    "The black is a flat ground only: no glow, gradient, texture or lettering on it.",
+]
+negative = [
+    "text, letters, numbers, runes or writing of any kind",
+    "watermark or signature",
+    "a drawn checkerboard pattern",
+    "a human face filling a plate",
+]
+
+[families.gui_texture.processing]
+fill_canvas = true

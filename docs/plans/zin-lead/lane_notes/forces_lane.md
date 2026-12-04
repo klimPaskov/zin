@@ -1,0 +1,14 @@
+# Forces and manpower lane (resume note, 28 November 2026)
+
+Lead: local_2a7f7ac2-e94d-4f17-817e-903439928bd9 (report only there). State: step 1 committed as 41c9b66dc, and the lane is paused until the lead calls step 2.
+
+- Plan (approved): docs/plans/forces_manpower/plan.md. Spec: docs/specs/04_mechanics/manpower_and_forces.md (step 1 is in §7.1). Research: docs/plans/forces_manpower/research_manpower.md.
+- Data: tools/content/data/forces_situations.json, keyed by tag. Lib: tools/content/lib/manpower.mjs, which has soldiers, withSoldiers, soldierRate, situationOf(c), startingLaw(c), poolOf, keepFactor(c) and isLevyOnly(pop, c).
+- Rule for manpower numbers: soldiers scale (grants, costs, gates, reserves). People moving, state population and realm-size thresholds stay plain.
+- Agreed seams:
+  - Peoples lane (local_d72af625): the graded levy shows only for realms with no standing army and must work without ZIN_PEOPLES. Reuse these call names: Call the Banners, the Rising of the Hedges, the Order to Wake, Raise the Field. The dead's Raise the Field already creates units, so the dead's levy must not double up with it.
+  - Focus lane (local_5a6121a3): Aenor's manpower sites and the golden_guard text are its to change. The Aenor host upkeep line goes in economy.mjs at step 3, subtracting zin_forces_host_upkeep from zin_econ_income.
+  - World lane: populations are its to change. Group B realms drop under the floor at its population commit. The Bloody Forest is own-mechanic in my data.
+- Owner answers 338 to 347 (for step 2): Korasuna (KOA), Zaahduum (ZAA) and the Arcanists of Zhen (ZHN) are men, and the Ulvkarn keep Ulw-Moruk (ULW). No levy basis in the data depends on the people; the basis comes from the chapter. But the graded levy's call words come from the people's row, so KOA (3,000 people after group B) and ZHN (1,700) take the men's call, and ULW (10,000, clan_militia) takes the Ulvkarn hunters' call. Zaahduum (97,000) stays above the floor on the Lord's Levy, and its golem-host lore line (sand golems that rise when their gold is raided) is stale under answer 338+.
+- The step-1 test follow-ups (the testland fixture's reward, the Elves wardens' cost) were stale expectations, fixed in f6e24877c. mech_powers 31 and focus 66 pass.
+- Step 2 next: the graded levy for the realms with no standing division. It covers the decisions First Call, The Whole Force and Ring the Bell; the event The Beacons Are Lit, fired from the war-declaration on_action, defender only; Send the Levy Home; the per-people call words; and AI. Then step 3 (the crisis and the companies, plus Buldor's existing contract decisions in docs/design/focus/regional_buldor.json, not duplicated), step 4 (spirits, orders, oath, contingents), step 5 (AI and the probability cycle; the HOI4 MCP server failed to list its tools in this session).

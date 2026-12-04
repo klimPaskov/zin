@@ -1,0 +1,9 @@
+{
+ "version": 1,
+ "spec": "docs/zin_defines.md",
+ "note": "Building costs changed from the installed common/buildings/00_buildings.txt (defines lane, tranche 3, after owner answer 229). vanilla is the installed value; the build refuses the file if the game's value moved. Only the fields named here change.",
+ "buildings": [
+  { "building": "bunker", "field": "base_cost", "value": 1000, "vanilla": 500, "why": "a land fort is stone walls and towers, not a 1936 field work: each level costs twice the base game" },
+  { "building": "bunker", "field": "per_level_extra_cost", "value": 1000, "vanilla": 500, "why": "same: deep walls cost twice as much to raise" }
+ ]
+}

@@ -1,0 +1,643 @@
+{
+  "source": "docs/specs/02_lore/01_start_situation.md section 'The four wars of the first day' (owner answer 26 of 21 November 2026, which overrides the ruling of 18 October 2026 that no country is at war at the start). Sides and reasons: docs/world/regions/dark_lands.md section 9, west_lands.md sections 3.10, 3.11 and 5 (owner-accepted, answer 39), east_lands.md section 5, cold_lands.md section 9. Realms are today's roster names; where a chapter's side is a realm that does not exist yet or changes people, today's realm stands in (the spec lists them). Every number is the lane's proposal. Goldoroth (owner ruling relayed on 21 November): the dark king starts evil and conquest-hungry, which is why the war burns on the first day; later Einar comes to his hall and frees him from Zol's shadow with Glo, and Goldoroth turns to Einar's side (zin_goldoroth_free_the_king).",
+  "constants": {
+    "refusal_days": 180
+  },
+  "wars": [
+    {
+      "key": "hearth_iron",
+      "n": 1,
+      "name": "The War of the Hearth-Iron",
+      "attacker": "Goldoroth",
+      "defender": "Dondor",
+      "sideA": [
+        "Goldoroth",
+        "Dark Gate",
+        "Brakurg"
+      ],
+      "sideB": [
+        "Dondor",
+        "Belonton",
+        "Blackton"
+      ],
+      "goal": "annex_everything",
+      "minMonths": 24,
+      "maxMonths": 60,
+      "weariness": 0.25,
+      "opinions": [
+        [
+          "Goldoroth",
+          "Dondor",
+          "zin_opinion_border_raids"
+        ],
+        [
+          "Goldoroth",
+          "Belonton",
+          "zin_opinion_border_raids"
+        ],
+        [
+          "Goldoroth",
+          "Blackton",
+          "zin_opinion_border_raids"
+        ]
+      ],
+      "peaceAi": {
+        "base": 15,
+        "losing": 50,
+        "long": 30
+      },
+      "text": {
+        "opening": {
+          "title": "The War of the Hearth-Iron",
+          "descA": "Last Ember-Night the King's heralds rode to Ardun and asked for the Hearth-Iron bars, the iron he paid. The moot of Dondor refused them. The King means to have the bars, the plain and every hearth on it, and the coast beyond. His hosts are on the Iron Road.",
+          "descB": "The heralds of the King Under the Sea came for the Hearth-Iron and went home with nothing. Every hearth in Dondor keeps its bar, and every hill-fort has lit its beacon. The relief has not come, so the plain holds as it always has.",
+          "option": "To the beacon hills."
+        },
+        "news": {
+          "title": "War on the Dondor Plain",
+          "desc": "Goldoroth's hosts have crossed the Bold Border. Dondor, Belonton and Blackton stand together under the oath of the iron bar and the sunken skull. Nobody in the Dark Lands remembers the King's armies marching before.",
+          "option": "The Dark Lands burn again."
+        },
+        "peace": {
+          "title": "The King's Terms",
+          "desc": "The King's envoys come to Ardun under a black branch. They no longer ask for the bars. They ask for the war to stop.",
+          "accept": "Let the beacons go out.",
+          "refuse": "The plain holds until the relief."
+        },
+        "ended": {
+          "title": "Peace on the Dondor Plain",
+          "desc": "The war of the Hearth-Iron is over. The bars stay at the hearths, and the King's hosts go back over the Bold Border.",
+          "option": "For now."
+        }
+      },
+      "ai": [
+        {
+          "who": "Goldoroth",
+          "type": "front_control",
+          "enemy": "Dondor",
+          "execution": "rush",
+          "ratio": 0.6,
+          "priority": 60
+        },
+        {
+          "who": "Dark Gate",
+          "type": "front_control",
+          "enemy": "Dondor",
+          "execution": "balanced",
+          "ratio": 0.5,
+          "priority": 40
+        },
+        {
+          "who": "Brakurg",
+          "type": "front_control",
+          "enemy": "Dondor",
+          "execution": "balanced",
+          "ratio": 0.5,
+          "priority": 40
+        },
+        {
+          "who": "Dondor",
+          "type": "front_control",
+          "enemy": "Goldoroth",
+          "execution": "careful",
+          "ratio": 0.6,
+          "priority": 60
+        },
+        {
+          "who": "Belonton",
+          "type": "front_control",
+          "enemy": "Goldoroth",
+          "execution": "careful",
+          "ratio": 0.5,
+          "priority": 40
+        },
+        {
+          "who": "Blackton",
+          "type": "front_control",
+          "enemy": "Goldoroth",
+          "execution": "careful",
+          "ratio": 0.5,
+          "priority": 40
+        },
+        {
+          "who": "Dondor",
+          "type": "antagonize",
+          "enemy": "Goldoroth",
+          "value": 60
+        },
+        {
+          "who": "Belonton",
+          "type": "antagonize",
+          "enemy": "Goldoroth",
+          "value": 40
+        },
+        {
+          "who": "Blackton",
+          "type": "antagonize",
+          "enemy": "Goldoroth",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "key": "grey_ford",
+      "n": 2,
+      "name": "The War of the Grey Ford",
+      "attacker": "Gunwyn",
+      "defender": "Girdon",
+      "sideA": [
+        "Gunwyn",
+        "Thenon",
+        "Pellkith"
+      ],
+      "sideB": [
+        "Girdon",
+        "Saopon",
+        "Werlendor"
+      ],
+      "goal": "claims",
+      "minMonths": 18,
+      "maxMonths": 48,
+      "weariness": 0.25,
+      "opinions": [
+        [
+          "Gunwyn",
+          "Girdon",
+          "zin_west_ford_blood"
+        ]
+      ],
+      "ideas": [
+        {
+          "who": [
+            "Gunwyn",
+            "Girdon"
+          ],
+          "idea": "zin_first_wars_free_companies",
+          "days": 730
+        },
+        {
+          "who": [
+            "Girdon"
+          ],
+          "idea": "zin_first_wars_aenoran_silver",
+          "days": 730
+        },
+        {
+          "who": [
+            "Buldor"
+          ],
+          "idea": "zin_first_wars_contract_book",
+          "days": 730
+        }
+      ],
+      "crossingFlags": [
+        "zin_west_truce_broken",
+        "zin_west_grey_ford_war"
+      ],
+      "peaceAi": {
+        "base": 15,
+        "losing": 50,
+        "long": 30
+      },
+      "text": {
+        "opening": {
+          "title": "The Stone Not Laid Back",
+          "descA": "Tarec, the king's sister's son and our hostage in Arligon, was found drowned below the Grey Ford on the morning of the moot. Girdon says the river took him. The clans say a river does not tie a man's hands. The stone of the ford stays where it lies.",
+          "descB": "The Gunwyn hostage drowned below the ford on the morning the truce was to be sworn again. Nobody saw it happen. King Herlic's clans broke up the moot and rode home to arm, and the ford has no law again.",
+          "option": "Then it is war again at the ford."
+        },
+        "news": {
+          "title": "The Grey Ford Truce Is Broken",
+          "desc": "The moot at the Grey Ford has broken up without the truce sworn again. Gunwyn, Thenon and the fen clans of Pellkith march against Girdon, Saopon and Werlendor. Buldor's companies are hiring out to both sides.",
+          "option": "Fifty years of war, and now more."
+        },
+        "peace": {
+          "title": "A Moot at the Ford",
+          "desc": "Gunwyn's riders come to the ford-stone with a green bough. They will swear a new truce if the hostage's blood is paid for.",
+          "accept": "Lay the stone back.",
+          "refuse": "No truce while the river is red."
+        },
+        "ended": {
+          "title": "The Stone Laid Back",
+          "desc": "The war at the Grey Ford is over. The stone of the ford is laid back in its line, and the clans and the settlers go home to their own banks.",
+          "option": "Until the next moot."
+        }
+      },
+      "ai": [
+        {
+          "who": "Gunwyn",
+          "type": "front_control",
+          "enemy": "Girdon",
+          "execution": "rush",
+          "ratio": 0.5,
+          "priority": 50
+        },
+        {
+          "who": "Thenon",
+          "type": "front_control",
+          "enemy": "Girdon",
+          "execution": "balanced",
+          "ratio": 0.4,
+          "priority": 30
+        },
+        {
+          "who": "Pellkith",
+          "type": "front_control",
+          "enemy": "Saopon",
+          "execution": "balanced",
+          "ratio": 0.4,
+          "priority": 30
+        },
+        {
+          "who": "Girdon",
+          "type": "front_control",
+          "enemy": "Gunwyn",
+          "execution": "careful",
+          "ratio": 0.5,
+          "priority": 50
+        },
+        {
+          "who": "Saopon",
+          "type": "front_control",
+          "enemy": "Pellkith",
+          "execution": "balanced",
+          "ratio": 0.4,
+          "priority": 30
+        },
+        {
+          "who": "Werlendor",
+          "type": "front_control",
+          "enemy": "Gunwyn",
+          "execution": "balanced",
+          "ratio": 0.4,
+          "priority": 30
+        },
+        {
+          "who": "Gunwyn",
+          "type": "conquer",
+          "enemy": "Girdon",
+          "value": 60
+        },
+        {
+          "who": "Gunwyn",
+          "type": "antagonize",
+          "enemy": "Girdon",
+          "value": 60
+        },
+        {
+          "who": "Girdon",
+          "type": "antagonize",
+          "enemy": "Gunwyn",
+          "value": 60
+        },
+        {
+          "who": "Pellkith",
+          "type": "antagonize",
+          "enemy": "Saopon",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "key": "seven_wells",
+      "n": 3,
+      "name": "The War of the Seven Wells",
+      "attacker": "Stabilo",
+      "defender": "Noris",
+      "sideA": [
+        "Stabilo",
+        "Drak"
+      ],
+      "sideB": [
+        "Noris",
+        "Mostok",
+        "Rhumarae"
+      ],
+      "leaveFaction": [
+        [
+          "Noris",
+          "Naamis"
+        ]
+      ],
+      "goal": "claims",
+      "minMonths": 12,
+      "maxMonths": 36,
+      "weariness": 0.3,
+      "opinions": [
+        [
+          "Noris",
+          "Stabilo",
+          "zin_opinion_caravan_rivalry"
+        ]
+      ],
+      "peaceAi": {
+        "base": 20,
+        "losing": 50,
+        "long": 30
+      },
+      "text": {
+        "opening": {
+          "title": "The Bronze Lids",
+          "descA": "The league bought the Saab-Biir in the dry years with honest contracts, and set its lids on them. The well-lords' riders broke the lids with their axes. A contract broken by force is broken for everyone, and the Measure-houses have voted for war.",
+          "descB": "No man may own water. The Kalioth broke the iron lids after Dardan and swore it, and our riders have broken the league's bronze lids for the same oath. Now Stabilo comes for the wells with its forges behind it.",
+          "option": "To the wells."
+        },
+        "news": {
+          "title": "War on the Well Road",
+          "desc": "Stabilo and Drak have gone to war with Noris and Mostok over the seven wells of the Alodale. No caravan will cross the desert while the wells change hands. Naamis has left the Eighth Well rather than send its men to fight over water.",
+          "option": "Water is dearer than gold."
+        },
+        "peace": {
+          "title": "A Treaty on the Wells",
+          "desc": "Envoys of the Measure-houses come to the well-lords with a new contract: the wells open to all caravans and the lids taken off.",
+          "accept": "Let the water run free.",
+          "refuse": "The lids come off by the axe, not by contract."
+        },
+        "ended": {
+          "title": "The Wells Open",
+          "desc": "The war of the seven wells is over. The caravans gather again at the edge of the Alodale, and the lids lie broken beside the wells.",
+          "option": "The road is open."
+        }
+      },
+      "ai": [
+        {
+          "who": "Stabilo",
+          "type": "front_control",
+          "enemy": "Noris",
+          "execution": "balanced",
+          "ratio": 0.5,
+          "priority": 50
+        },
+        {
+          "who": "Drak",
+          "type": "front_control",
+          "enemy": "Noris",
+          "execution": "balanced",
+          "ratio": 0.4,
+          "priority": 30
+        },
+        {
+          "who": "Noris",
+          "type": "front_control",
+          "enemy": "Stabilo",
+          "execution": "careful",
+          "ratio": 0.5,
+          "priority": 50
+        },
+        {
+          "who": "Mostok",
+          "type": "front_control",
+          "enemy": "Stabilo",
+          "execution": "careful",
+          "ratio": 0.4,
+          "priority": 30
+        },
+        {
+          "who": "Stabilo",
+          "type": "conquer",
+          "enemy": "Noris",
+          "value": 40
+        },
+        {
+          "who": "Stabilo",
+          "type": "antagonize",
+          "enemy": "Noris",
+          "value": 50
+        },
+        {
+          "who": "Noris",
+          "type": "antagonize",
+          "enemy": "Stabilo",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "key": "runaways",
+      "n": 4,
+      "name": "The War of the Runaways",
+      "attacker": "Coldor",
+      "defender": "Melkgard",
+      "sideA": [
+        "Coldor",
+        "Horidor",
+        "Dountumm"
+      ],
+      "sideB": [
+        "Melkgard",
+        "Portogalor"
+      ],
+      "goal": "puppet_wargoal_focus",
+      "minMonths": 18,
+      "maxMonths": 48,
+      "weariness": 0.25,
+      "opinions": [],
+      "ideas": [
+        {
+          "who": [
+            "Melkgard"
+          ],
+          "idea": "zin_first_wars_gauntlet_oath",
+          "permanent": true
+        }
+      ],
+      "peaceAi": {
+        "base": 15,
+        "losing": 50,
+        "long": 30
+      },
+      "passage": {
+        "from": "Pertolor",
+        "to": [
+          "Coldor",
+          "Horidor"
+        ]
+      },
+      "text": {
+        "opening": {
+          "title": "The Runaways of the Long Dark",
+          "descA": "In the Long Dark the Given of three holds broke their stockades and ran east to Melkgard, and the warlords swore them into the gauntlet. The Tally-Master asked for them back and was refused. The Winter Crown does not ask twice.",
+          "descB": "The Given who ran from Coldor's holds have sworn into the gauntlet, and a man sworn into the gauntlet belongs to no one but the oath. Coldor's hosts are on the Ormolak. The black forts are manned.",
+          "option": "The Long Ice will decide it."
+        },
+        "news": {
+          "title": "War in the Cold Lands",
+          "desc": "Coldor and Horidor march on Melkgard to take back the runaways of the holds. The sea orcs of the north coast raid for Melkgard's pay. Pertolor stays out of the war but opens its vale to the hosts of Coldor and Horidor. Every other crown of the Cold Lands keeps its gates shut.",
+          "option": "The Long Ice will hold the forts."
+        },
+        "peace": {
+          "title": "The Oath and the Tally",
+          "desc": "The warlords of Melkgard send a herald to Fandanar. The sworn stay sworn, they say, but no fort will take another runaway from Coldor's holds.",
+          "accept": "Let the oath stand.",
+          "refuse": "Every runaway comes back."
+        },
+        "ended": {
+          "title": "Quiet on the Ormolak",
+          "desc": "The war of the runaways is over. The black forts still stand, and the Tally-Master's books have fewer names in them than before.",
+          "option": "The winter will be long."
+        }
+      },
+      "ai": [
+        {
+          "who": "Coldor",
+          "type": "front_control",
+          "enemy": "Melkgard",
+          "execution": "rush",
+          "ratio": 0.6,
+          "priority": 60
+        },
+        {
+          "who": "Horidor",
+          "type": "front_control",
+          "enemy": "Melkgard",
+          "execution": "balanced",
+          "ratio": 0.4,
+          "priority": 30
+        },
+        {
+          "who": "Melkgard",
+          "type": "front_control",
+          "enemy": "Coldor",
+          "execution": "careful",
+          "ratio": 0.7,
+          "priority": 70
+        },
+        {
+          "who": "Portogalor",
+          "type": "front_control",
+          "enemy": "Coldor",
+          "execution": "balanced",
+          "ratio": 0.3,
+          "priority": 20
+        },
+        {
+          "who": "Coldor",
+          "type": "conquer",
+          "enemy": "Melkgard",
+          "value": 80
+        },
+        {
+          "who": "Coldor",
+          "type": "antagonize",
+          "enemy": "Melkgard",
+          "value": 60
+        },
+        {
+          "who": "Melkgard",
+          "type": "antagonize",
+          "enemy": "Coldor",
+          "value": 60
+        }
+      ]
+    }
+  ],
+  "ideas": {
+    "zin_first_wars_free_companies": {
+      "name": "Buldor's Companies",
+      "desc": "The companies of Buldor fight for whoever pays this season, and both crowns of the Grey Ford are paying. They are good soldiers and expensive ones.",
+      "picture": "banner_league",
+      "mods": {
+        "army_attack_factor": 0.05,
+        "consumer_goods_factor": 0.02
+      }
+    },
+    "zin_first_wars_aenoran_silver": {
+      "name": "Silver from Corogon",
+      "desc": "Corogon's bankers lend to Girdon at no interest and ask nobody to say so. The silver was minted in Aenor.",
+      "picture": "coin_chest",
+      "mods": {
+        "political_power_gain": 0.2,
+        "production_speed_buildings_factor": 0.05
+      }
+    },
+    "zin_first_wars_contract_book": {
+      "name": "The Contract-Book",
+      "desc": "Both sides of the war at the Grey Ford have signed Buldor's contract-book this year. The companies come home rich and seasoned.",
+      "picture": "ledger_coins",
+      "mods": {
+        "political_power_gain": 0.3,
+        "experience_gain_army": 0.05
+      }
+    },
+    "zin_first_wars_gauntlet_oath": {
+      "name": "Sworn into the Gauntlet",
+      "desc": "Every runaway who swears into the gauntlet is one more spear on the walls of the black forts. They fight like men with nowhere to go back to.",
+      "picture": "fort_wall",
+      "mods": {
+        "army_core_defence_factor": 0.2,
+        "army_morale_factor": 0.1
+      }
+    }
+  },
+  "opinion": {
+    "zin_opinion_border_raids": {
+      "name": "Border Raids",
+      "value": -40
+    }
+  },
+  "goldoroth": {
+    "conquest": [
+      [
+        "conquer",
+        "Dondor",
+        150
+      ],
+      [
+        "conquer",
+        "Belonton",
+        80
+      ],
+      [
+        "conquer",
+        "Blackton",
+        80
+      ],
+      [
+        "antagonize",
+        "Dondor",
+        100
+      ]
+    ],
+    "freed": [
+      [
+        "befriend",
+        "Dondor",
+        100
+      ],
+      [
+        "protect",
+        "Dondor",
+        60
+      ],
+      [
+        "befriend",
+        "Belonton",
+        50
+      ],
+      [
+        "befriend",
+        "Blackton",
+        50
+      ]
+    ],
+    "freedOpinion": {
+      "id": "zin_opinion_king_freed",
+      "name": "The King Freed",
+      "value": 30,
+      "with": [
+        "Dondor",
+        "Belonton",
+        "Blackton"
+      ]
+    },
+    "freedPolitics": {
+      "ruling": "council",
+      "popularities": {
+        "council": 60,
+        "wild": 25,
+        "crown": 15
+      }
+    },
+    "freedStability": 0.1
+  }
+}

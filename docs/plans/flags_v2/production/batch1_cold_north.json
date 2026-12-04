@@ -1,0 +1,643 @@
+{
+  "schema": "flags_v2 production batch 1 (v7, after owner answers 148 and 149): the first ten unheld realms of the Cold Lands and North families (Haiku B), Naepu, Omar, Poloto, Xison, Vindael, Eekedor, Silgour, Tolhon, Mina, Molot",
+  "status": "answers 148, 149 and 152 applied; answer-152 redraws of the first ten realms (23 governments, Omar's tally removed) on sheets 421 to 424; not accepted, not installed",
+  "finish": "clean flat flag cloth, flat colours, flat painted charges with light shading (answers 141 to 143); the shared run_sheets.mjs with the flags_v2_clean pack and the grey ground as the only anchor",
+  "rules": "start government's cell = the accepted arms (Eekedor's start flag is the Court's sword hung from its weighing beam, kept by the lead's call); a variant never re-poses or re-colours the arms' own charge; every variant has a genuine charge from the realm's story under its rule (answer 147); answer 148: no tools or working objects in any government, symbolic objects only for an identity; answer 149: no red line, outline, border, hem or edge stripe on any flag, and no ember-red stitch at an edge (a narrow stripe inside the field as an ordinary is allowed); Shadows use darkness, the realm's sign turned, eclipsed or inverted, black fields, chains, the grave mound and the dark god's signs, bones or skulls only in a minority; no birds as main charges; no land-symbol or household-object charges; no crosses, crosslets, crescents or stars",
+  "start_under_dominion": "checked against the chapters' status column (cold_lands.md 4, north_lands.md 4): all ten are free realms, none is a subject, crown land or appointee march, so none starts under Dominion",
+  "held_by_pass13": "Cold Lands held, not drawn here (docs/plans/roster_v2_build/pass13_size_changes.md and pass13_realms.md): Wonderland (AUT, renamed), North Yeti Lands (GHH), Pertolor (PRT, +4), Kvittumm (KVI, +3), Coldor (CLD, -1), Holdon (HLD, -1), Melkgard (MLK, -1), Horidor (HOR, -6), Worlond (WRL, -3). North held, not drawn here: Heodwa (HEO, +5), R'en (REN, +2), Eilaar (ELR, -5), Lerendor (LER, -5), Tolvael (TLV, -1). No Dark Lands realm appears in the pass 13 lists.",
+  "sheets_v2": [
+    {
+      "sheet": "b1_01",
+      "realms": [
+        "FEA",
+        "OMR"
+      ]
+    },
+    {
+      "sheet": "b1_02",
+      "realms": [
+        "PLT",
+        "XIS"
+      ]
+    },
+    {
+      "sheet": "b1_03",
+      "realms": [
+        "VND",
+        "EEK"
+      ]
+    },
+    {
+      "sheet": "b1_04",
+      "realms": [
+        "KER",
+        "TOL"
+      ]
+    },
+    {
+      "sheet": "b1_05",
+      "realms": [
+        "MIA",
+        "MOO"
+      ]
+    }
+  ],
+  "redraw_v3": [
+    {
+      "sheet": 405,
+      "cells": [
+        "KER-democratic",
+        "KER-fascism",
+        "KER-communism",
+        "MOO-neutrality",
+        "MOO-democratic",
+        "MOO-communism",
+        "EEK-neutrality",
+        "MIA-fascism"
+      ]
+    },
+    {
+      "sheet": 406,
+      "cells": [
+        "FEA-fascism",
+        "FEA-communism",
+        "OMR-communism",
+        "PLT-democratic",
+        "PLT-fascism",
+        "XIS-fascism",
+        "XIS-communism",
+        "VND-neutrality"
+      ]
+    },
+    {
+      "sheet": 407,
+      "cells": [
+        "VND-communism",
+        "TOL-democratic",
+        "TOL-communism",
+        "MIA-communism"
+      ]
+    }
+  ],
+  "redraw_v4": [
+    {
+      "sheet": 408,
+      "grid": "3 by 3",
+      "cells": [
+        "MIA-fascism",
+        "FEA-communism",
+        "MOO-communism",
+        "KER-fascism",
+        "TOL-communism",
+        "MOO-democratic",
+        "KER-communism",
+        "MIA-communism",
+        "PLT-democratic"
+      ]
+    }
+  ],
+  "redraw_v5": [
+    {
+      "sheet": 409,
+      "grid": "1 by 5",
+      "cells": [
+        "MIA-fascism",
+        "FEA-communism",
+        "MOO-communism",
+        "TOL-communism",
+        "PLT-democratic"
+      ]
+    }
+  ],
+  "redraw_v6": [
+    {
+      "sheet": 410,
+      "grid": "2 by 4",
+      "superseded": "by 413 and 414 under answer 149",
+      "cells": [
+        "FEA-democratic",
+        "FEA-communism",
+        "OMR-democratic",
+        "PLT-neutrality",
+        "PLT-democratic",
+        "PLT-fascism",
+        "PLT-communism",
+        "XIS-democratic"
+      ]
+    },
+    {
+      "sheet": 411,
+      "grid": "2 by 4",
+      "superseded": "by 414 and 415 under answer 149",
+      "cells": [
+        "XIS-fascism",
+        "VND-neutrality",
+        "VND-communism",
+        "EEK-neutrality",
+        "EEK-democratic",
+        "EEK-fascism",
+        "KER-democratic",
+        "KER-fascism"
+      ]
+    },
+    {
+      "sheet": 412,
+      "grid": "1 by 4",
+      "superseded": "by 415 under answer 149",
+      "cells": [
+        "TOL-democratic",
+        "MIA-democratic",
+        "MOO-neutrality",
+        "MOO-democratic"
+      ]
+    }
+  ],
+  "redraw_v7": [
+    {
+      "sheet": 413,
+      "grid": "3 by 3",
+      "cells": [
+        "FEA-neutrality",
+        "FEA-democratic",
+        "FEA-fascism",
+        "FEA-communism",
+        "OMR-neutrality",
+        "OMR-democratic",
+        "OMR-communism",
+        "EEK-democratic",
+        "EEK-fascism"
+      ]
+    },
+    {
+      "sheet": 414,
+      "grid": "2 by 4",
+      "cells": [
+        "PLT-neutrality",
+        "PLT-democratic",
+        "PLT-fascism",
+        "PLT-communism",
+        "XIS-democratic",
+        "XIS-fascism",
+        "XIS-communism",
+        "VND-neutrality"
+      ]
+    },
+    {
+      "sheet": 415,
+      "grid": "2 by 4",
+      "cells": [
+        "VND-communism",
+        "EEK-neutrality",
+        "KER-democratic",
+        "KER-fascism",
+        "TOL-democratic",
+        "MIA-democratic",
+        "MOO-neutrality",
+        "MOO-democratic"
+      ]
+    }
+  ],
+  "realms": {
+    "FEA": {
+      "name": "Naepu",
+      "family": "cold_lands",
+      "start": "neutrality",
+      "symbolic_object": "the Bound Spears, the realm's own identity (owner answer 148 ruling)",
+      "kin": "a narrow ember-red line somewhere in the field, the hearth-law's kept fire",
+      "variants": {
+        "neutrality": {
+          "approach": "accepted arms",
+          "arms": "moss green field with a broad white fess; on the fess, wholly inside it, five black spears lying level side by side, bound together at their middle by one red cord",
+          "meaning": "The Bound Spears: the free steadings of the eastern moors, a hall of many lords who never took a crown (cold_lands.md 4).",
+          "why": "The accepted arms, redrawn in the clean finish with the red edge line removed; the spears are the realm's own identity, the Bound Spears, and stay bound by the lords' own cord."
+        },
+        "democratic": {
+          "approach": "reimagined (the council's moot-stone, a standing stone on the moor)",
+          "arms": "moss green field with a broad white chief; in the chief, wholly inside it, a black standing stone upright, the moot-stone of the council's equal lords",
+          "meaning": "The moot-stone of the equal lords on the moor, where the council sits (cold_lands.md 4).",
+          "why": "The equal lords meet at one standing stone on the moor, and the stone stands on the white chief: the moor's council without a crown."
+        },
+        "fascism": {
+          "approach": "reimagined (the Sunfields' hall's sun over the moss green)",
+          "arms": "moss green field with a broad black chief across the top; in the chief, wholly inside it, a gold sun rising over the moor",
+          "meaning": "The Sunfields' hall's sun, claimed over the moors that refused it (cold_lands.md 4; the last king of the Sunfields' hall).",
+          "why": "The last king of the Sunfields' hall marched on the Naepu moors under his sun, and the sun now rises on the black chief in place of the bronze crown, which fails the figure test (answer 152)."
+        },
+        "communism": {
+          "approach": "reimagined (the Bound Spears unbound, the arms' sign cut through)",
+          "arms": "black field with a broad ash-grey fess; on the fess, wholly inside it, five black spears falling apart, each snapped away from the next, drawn as flat dark shapes with no highlight or shading, the dead host's red cord cut through and hanging loose",
+          "meaning": "The Bound Spears unbound and falling apart on the frozen host's grey fess (cold_lands.md 4; the Shadow).",
+          "why": "The binding is cut and the spears fall apart: the hall of many lords is broken, and its cord hangs loose over the grey fess of the dead host."
+        }
+      }
+    },
+    "OMR": {
+      "name": "Omar",
+      "family": "cold_lands",
+      "start": "neutrality",
+      "kin": "a narrow ember-red line somewhere in the field, the hearth-law's kept fire",
+      "variants": {
+        "neutrality": {
+          "approach": "accepted arms, redrawn (the antler notched along its upper edge)",
+          "arms": "black field with a broad white fess; on the fess, wholly inside it, a black antler lying level, notched along its upper edge",
+          "meaning": "The clan that owes nothing: its antler notched and never paid off, on the border moor between both crowns (cold_lands.md 4).",
+          "why": "The accepted arms, redrawn in the clean finish with the red hoist line removed; the antler is a beast figure and its notches are marks on it, not objects."
+        },
+        "democratic": {
+          "approach": "reimagined (the clan's own beast)",
+          "arms": "black field with a broad white fess; on the fess, wholly inside it, a red elk's head in profile",
+          "meaning": "The elk of the clan's moor, the eldest's beast on the white fess (cold_lands.md 4; Elder Kinship).",
+          "why": "The eldest's sign is the clan's own beast: a red elk's head in profile on the white fess."
+        },
+        "fascism": {
+          "approach": "reimagined (the press-lord's open hand over the clan's white chief)",
+          "arms": "black field with a broad white chief across the top; in the chief, wholly inside it, a black hand, the press's hand",
+          "meaning": "The press-lord's hand over the clan that owes nothing (cold_lands.md 4.2; the High Crown of Melkgard).",
+          "why": "Under Melkgard's press the clan is counted as owing: the press's open hand takes the white chief, and the crown the press once set there fails the figure test (answer 152)."
+        },
+        "communism": {
+          "approach": "reimagined (the antler turned upside down, black on grey)",
+          "arms": "black field with an ash-grey chief across the top; in the chief, wholly inside it, a black antler turned upside down, drawn as one clear flat silhouette in one colour with its tines spread, the dead lord's antler",
+          "meaning": "The clan's antler turned upside down in the grey chief, the dead lord's sign (cold_lands.md 4; the Shadow).",
+          "why": "The clan that owed nothing is claimed by the dead: its antler hangs upside down in the grey chief, black on grey."
+        }
+      }
+    },
+    "PLT": {
+      "name": "Poloto",
+      "family": "cold_lands",
+      "start": "neutrality",
+      "kin": "a narrow ember-red line somewhere in the field, the hearth-law's kept fire",
+      "variants": {
+        "neutrality": {
+          "approach": "reimagined (the harbour's ship on the white fess; the start arms redrawn for the figure test)",
+          "arms": "deep blue field with a broad white fess; on the fess, wholly inside it, a black ship's hull riding at its moorings",
+          "meaning": "The Fandan mouth's open water, and the exile ships that land there (cold_lands.md 4; the harbour, neutrality).",
+          "why": "The start arms are redrawn: the black roundel fails the figure test (answer 152), so the harbour's own ship stands on the white fess; the open water and neutrality stay the realm's meaning."
+        },
+        "democratic": {
+          "approach": "reimagined (the harbour guild's whale on the red chief)",
+          "arms": "deep blue field with a broad red chief; in the chief, wholly inside it, a white whale in profile",
+          "meaning": "The harbour guild's whale-catch on the red chief, the Fandan mouth's trade (cold_lands.md 4).",
+          "why": "The guild takes the whale of the open water: a white whale in profile stands on the red chief, where two white lozenges failed the figure test (answer 152)."
+        },
+        "fascism": {
+          "approach": "reimagined (the guild hall on the gold bend)",
+          "arms": "deep blue field with a broad gold bend running from the hoist's top to the fly's foot; on the bend, wholly inside it, a black guild hall with its roof ridge",
+          "meaning": "The harbour guild's hall at the Fandan mouth, under the gold bend (cold_lands.md 4; the harbour guild).",
+          "why": "The guild's hall keeps the harbour: its black roof stands on the gold bend, in place of two black roundels that fail the figure test (answer 152)."
+        },
+        "communism": {
+          "approach": "reimagined (a chain across the grave-fess, no pile)",
+          "arms": "black field with a broad ash-grey fess; on the fess, wholly inside it, a black chain of three links hung across it, the burned dead's grave",
+          "meaning": "The burned exile crews' chain hung across the grey fess of their grave (cold_lands.md 4; the dead are burned, 3A 702).",
+          "why": "The burned exile crews are not at rest: a chain of the harbour hangs across the grey fess of their grave."
+        }
+      }
+    },
+    "XIS": {
+      "name": "Xison",
+      "family": "cold_lands",
+      "start": "neutrality",
+      "kin": "a narrow ember-red line somewhere in the field, the hearth-law's kept fire",
+      "variants": {
+        "neutrality": {
+          "approach": "reimagined (the riders' horse's head on the black fess; the start arms redrawn for the figure test)",
+          "arms": "red field with a broad black fess; on the fess, wholly inside it, a white horse's head in profile, the riders of the road league",
+          "meaning": "The road league's riders, named by their horses on the high road (cold_lands.md 4).",
+          "why": "The start arms are redrawn: the five plain white rings fail the figure test (answer 152), so the league's riders are named by a horse's head on the black fess; the red cloth and the road stay."
+        },
+        "democratic": {
+          "approach": "reimagined (the open road's runner, a hare on the red fess)",
+          "arms": "white field with a broad red fess; on the fess, wholly inside it, a black hare running in profile, the open road's runner",
+          "meaning": "The open road, its runner a hare on the red fess (cold_lands.md 4; the Free Council of the road).",
+          "why": "The road league opens the road: a black hare runs across the red fess for every traveller, in place of a black pale that fails the figure test (answer 152)."
+        },
+        "fascism": {
+          "approach": "reimagined (the warlord's wolf on the gold fess)",
+          "arms": "red field with a broad gold fess; on the fess, wholly inside it, a black wolf's head in profile, the warlord's beast",
+          "meaning": "The road league taken by one lord, the wolf of the warlordship on the gold fess (cold_lands.md 4; the Warlordship).",
+          "why": "One lord takes the road: his wolf's head lies on the league's gold fess in place of the black band crown, which stops counting once the league's own arms are a horse (answer 152)."
+        },
+        "communism": {
+          "approach": "reimagined (the riders' dead under a bare oak by the road)",
+          "arms": "black field with an ash-grey fess across the middle; on the fess, wholly inside it, a black oak with its boughs bare, the riders' dead under it",
+          "meaning": "The riders who died on the road league's stirrups, under a bare oak by the road (cold_lands.md 4; the Shadow).",
+          "why": "The riders are buried under a bare oak by the road, its boughs put out on the grey fess, in place of five black roundels that fail the figure test (answer 152)."
+        }
+      }
+    },
+    "VND": {
+      "name": "Vindael",
+      "family": "cold_lands",
+      "start": "democratic",
+      "symbolic_object": "the Wind-Feather, the realm's own identity (owner answer 148 ruling)",
+      "kin": "a narrow ember-red line somewhere in the field, the hearth-law's kept fire",
+      "variants": {
+        "democratic": {
+          "approach": "accepted arms",
+          "arms": "storm grey field with a broad red fess between two narrow red bands; on the fess, wholly inside it, a single white feather lying level, its vane cut by three notches",
+          "meaning": "The Wind-Feather, the token of the gales the crews survived (cold_lands.md 4).",
+          "why": "The accepted arms, redrawn in the clean finish; the feather is the realm's own identity, and this is Vindael's start flag."
+        },
+        "neutrality": {
+          "approach": "reimagined (the arm's sea-ice bear on the red fess)",
+          "arms": "storm grey field with a broad red fess; on the fess, wholly inside it, a white bear walking, the sea-ice bear of the arm",
+          "meaning": "The sea-ice bear that walks the arm in winter, on the red fess of the gale road (cold_lands.md 4; the freeholds).",
+          "why": "The pilots' mast-line fails the figure test (answer 152): the arm's bear walks the sea-ice across the red fess, and the gale road's colour is kept."
+        },
+        "fascism": {
+          "approach": "reimagined (the closed sea's watching eye on the black bend)",
+          "arms": "storm grey field with a broad black bend from the hoist's top to the fly's foot; on the bend, wholly inside it, a grey eye, the watch of the closed sea",
+          "meaning": "The Margic league's watch over the closed sea, its eye on the black bend (cold_lands.md 4).",
+          "why": "The league keeps the closed sea under watch: its grey eye stands on the black bend, in place of a bronze crown that fails the figure test (answer 152)."
+        },
+        "communism": {
+          "approach": "reimagined (the Wind-Feather cut through, its tip turned upside down)",
+          "arms": "storm grey field with a broad black fess; on the fess, wholly inside it, a white feather cut through in two, its tip turned upside down, the drowned dead's sign",
+          "meaning": "The Wind-Feather cut through on the black fess for the gales' drowned crews (cold_lands.md 4; the Shadow).",
+          "why": "The gales' drowned dead have cut the Wind-Feather through: it lies in two halves on the black fess, its tip turned upside down."
+        }
+      }
+    },
+    "EEK": {
+      "name": "Eekedor",
+      "family": "north",
+      "start": "democratic",
+      "symbolic_object": "the raider's sword hung from the Court's weighing beam, the Arbitration Court's identity (owner answer 148 ruling; start flag)",
+      "kin": "a thin white seam along one division, the Arbitration Court's thread that judges the northern crowns",
+      "variants": {
+        "democratic": {
+          "approach": "accepted arms (start, kept by the lead's call under answer 148)",
+          "arms": "black field with a broad gold pale edged by thin white seams; on the pale, wholly inside it, a black sword hanging point down by a short cord from a level black weighing beam across the top of the pale",
+          "meaning": "the raider's own sword hung on the weighing hook of 2A 1205 (north_lands.md 4).",
+          "why": "The Arbitration Court's sword hung from its weighing beam: the accepted arms, kept as the realm's identity."
+        },
+        "neutrality": {
+          "approach": "reimagined (the vale's grain as a sheaf on the gold chief)",
+          "arms": "black field with a broad gold chief edged by thin white seams; in the chief, wholly inside it, a black sheaf of barley",
+          "meaning": "The Eekedor Vale's grain, the island's grain plain (north_lands.md 2).",
+          "why": "The white roundel fails the figure test (answer 152): the vale's grain stands on the gold chief as a sheaf of barley."
+        },
+        "fascism": {
+          "approach": "reimagined (the vale's ship on the black pale)",
+          "arms": "gold field with a broad black pale edged by thin white seams; on the pale, wholly inside it, a gold ship under sail",
+          "meaning": "The vale's fleet, ships above all, on the black pale (north_lands.md 2).",
+          "why": "The Leren ice-crown fails the figure test (answer 152): the Dominion carries the vale's ship on the black pale."
+        },
+        "communism": {
+          "approach": "reimagined (the Court's sword turned and chained, the beam left out)",
+          "arms": "ash-grey field with a broad black chief across the top; in the grey below, wholly inside it, a black sword point-up passing through a black chain, the Court's dead below",
+          "meaning": "The Arbitration Court's sword turned point-up and chained, its judgement held by the dead (north_lands.md 4; the Shadow).",
+          "why": "The Court's judgement is chained: its sword stands point-up through a black chain in the grey field under the black chief, and the vale's dead lie below it."
+        }
+      }
+    },
+    "KER": {
+      "name": "Silgour",
+      "family": "north",
+      "start": "neutrality",
+      "kin": "a thin white seam along one division, the Arbitration Court's thread that judges the northern crowns",
+      "variants": {
+        "neutrality": {
+          "approach": "accepted arms",
+          "arms": "divided upright, silver-grey and gold, with a white seam between; one crown across the line, gold on the silver half and silver on the gold half",
+          "meaning": "two coast crowns joined by marriage, crowned twice, neither above the other (north_lands.md 4).",
+          "why": "The accepted arms, redrawn in the clean finish."
+        },
+        "democratic": {
+          "approach": "reimagined (a division carries the council's seal)",
+          "arms": "divided upright, silver-grey and gold, with a broad black pale between the halves; on the pale, wholly inside it, a silver roundel, the Court's seal",
+          "meaning": "The Arbitration Court sitting as a council of the two coasts, its seal on the black pale between them (north_lands.md 4).",
+          "why": "The Court sits as a council of the two coasts: the crown is set aside, and its silver seal sits on the black pale that divides the halves."
+        },
+        "fascism": {
+          "approach": "reimagined (the moon of the two coasts on the gold bend)",
+          "arms": "silver-grey field with a broad gold bend from the hoist's top to the fly's foot, edged by a thin white seam; on the bend, wholly inside it, a silver moon",
+          "meaning": "The moon of the two coasts' silver, the two halves melted into one under the gold bend (north_lands.md 4; the Dominion).",
+          "why": "The silver roundel fails the figure test (answer 152): the two coasts' silver stands as a moon on the gold bend."
+        },
+        "communism": {
+          "approach": "reimagined (the double crown's sun eclipsed over the two dead coasts)",
+          "arms": "black field divided upright, ash-grey at the hoist and black at the fly, with a narrow white seam between; on the grey hoist, wholly inside it, a black sun with its rays, eclipsed",
+          "meaning": "The double crown's sun eclipsed over the two dead coasts (north_lands.md 4; the Shadow).",
+          "why": "The grave-stone fails the figure test (answer 152): the sun of the two coasts is eclipsed over the grey hoist."
+        }
+      }
+    },
+    "TOL": {
+      "name": "Tolhon",
+      "family": "north",
+      "start": "neutrality",
+      "symbolic_object": "the bridge of Sirtum, the realm's own structure of identity (owner answer 148 ruling)",
+      "kin": "a thin white seam along one division, the Arbitration Court's thread that judges the northern crowns",
+      "variants": {
+        "neutrality": {
+          "approach": "accepted arms",
+          "arms": "dark blue field with a broad silver fess edged above by a thin white seam; on the fess, wholly inside it, a dark-blue bridge of one round arch spanning the fess",
+          "meaning": "The bridge of Sirtum, where the Herring Peace of the Onp coast was sworn (north_lands.md 4).",
+          "why": "The accepted arms, redrawn in the clean finish; the bridge is the realm's structure, not a working object."
+        },
+        "democratic": {
+          "approach": "reimagined (the Herring Peace's seal on the silver fess)",
+          "arms": "dark blue field with a broad silver fess edged above by a thin white seam; on the fess, wholly inside it, a dark-blue seal lying level, the Herring Peace's seal",
+          "meaning": "The seal of the Herring Peace on the silver fess (north_lands.md 4).",
+          "why": "The two roundels fail the figure test (answer 152): the Peace's seal, a seal of the Onp coast, lies on the silver fess."
+        },
+        "fascism": {
+          "approach": "reimagined (the Pine Crowns' black pine on the gold fess)",
+          "arms": "dark blue field with a broad gold fess; on the fess, wholly inside it, a black pine tree",
+          "meaning": "The Pine Crowns' pine on the Onp coast, under the gold fess (north_lands.md 4; the Pine Crowns).",
+          "why": "The pale-wood crown fails the figure test (answer 152): the Pine Crowns' folk stand under a black pine on the gold fess."
+        },
+        "communism": {
+          "approach": "reimagined (the bridge of Sirtum cut through, flat)",
+          "arms": "dark blue field with a broad black fess; on the fess, wholly inside it, the bridge cut through in the middle, its two halves apart, a dark-blue silhouette in one flat colour, the drowned dead's bridge",
+          "meaning": "The bridge of Sirtum cut through in the middle, the Herring Peace broken with it (north_lands.md 4; the Shadow).",
+          "why": "The Herring Peace is broken: the bridge of Sirtum has been cut through in the middle and its halves have dropped into the black."
+        }
+      }
+    },
+    "MIA": {
+      "name": "Mina",
+      "family": "north",
+      "start": "neutrality",
+      "kin": "a thin white seam along one division, the Arbitration Court's thread that judges the northern crowns",
+      "variants": {
+        "neutrality": {
+          "approach": "accepted arms",
+          "arms": "grey field with a broad black pale edged by thin white seams, the grey on both sides; on the pale, wholly inside it, a square doorway filled completely with white stones laid in even courses, no opening left",
+          "meaning": "Mine Din, where the miners walled up the smooth square workings no man cut and leave them shut (north_lands.md 4).",
+          "why": "The accepted arms, redrawn in the clean finish; the doorway stays walled."
+        },
+        "democratic": {
+          "approach": "reimagined (the ore hills as a white mountain peak on the pale)",
+          "arms": "grey field with a broad black pale edged by thin white seams; on the pale, wholly inside it, a white mountain peak, the ore hills of Etonia",
+          "meaning": "The Etonia ore hills, a white peak on the black pale (north_lands.md 4).",
+          "why": "The white lozenge fails the figure test (answer 152): the ore hills stand on the pale as a white mountain peak."
+        },
+        "fascism": {
+          "approach": "reimagined (the mine-lord's tower over the walled workings)",
+          "arms": "grey field with a broad black pale edged by thin white seams; on the pale, wholly inside it, a plain white tower over the walled workings",
+          "meaning": "The mine-lord's tower over the walled workings (north_lands.md 4; the Golden Court).",
+          "why": "The mine-lord's crown fails the figure test (answer 152): his tower stands over the walled workings on the black pale."
+        },
+        "communism": {
+          "approach": "reimagined (the miners' skull on the black pale)",
+          "arms": "ash-grey field with a broad black pale edged by thin white seams; on the pale, wholly inside it, a grey skull, the miners' dead broken out of the workings",
+          "meaning": "The miners buried in the shut workings, broken out (north_lands.md 4; the Shadow).",
+          "why": "The square white block fails the figure test (answer 152): the miners' dead stand on the black pale as a grey skull."
+        }
+      }
+    },
+    "MOO": {
+      "name": "Molot",
+      "family": "north",
+      "start": "fascism",
+      "symbolic_object": "the path-stake, the march's identity marker (owner answer 148 ruling)",
+      "kin": "a thin white seam along one division, the Arbitration Court's thread that judges the northern crowns",
+      "variants": {
+        "fascism": {
+          "approach": "accepted arms, squared (start flag redrawn so it reads as wood)",
+          "arms": "black field with a broad white pale edged by thin white seams on the black; on the pale, wholly inside it, a squared black stake standing upright, with a flat head and a pointed foot",
+          "meaning": "The path-stakes of the northern march, which keeps its own crooked road between Lorvik and Parim from the harbour of Knorvik (north_lands.md 4).",
+          "why": "The path-stake of the march, squared and flat-headed, its foot pointed into the road: the accepted sign, redrawn so it reads as wood."
+        },
+        "neutrality": {
+          "approach": "reimagined (the march's stag on its white road)",
+          "arms": "black field with a broad white bend from the hoist's top to the fly's foot; on the bend, wholly inside it, a black stag's head in profile, the march's deer",
+          "meaning": "The march's stag on its crooked road between Lorvik and Parim (north_lands.md 4; the freeholds).",
+          "why": "The notched bend fails the figure test (answer 152): the march's stag stands on the white road."
+        },
+        "democratic": {
+          "approach": "reimagined (the council's small hall in the chevron's point)",
+          "arms": "white field with a broad black chevron, point upward, edged by a thin white seam; in the chevron's point, wholly inside it, a small white hall",
+          "meaning": "The margrave's council under one roof, in the chevron's point (north_lands.md 4; the Free Council).",
+          "why": "The chevron alone fails the figure test (answer 152): the council's small white hall sits in its point."
+        },
+        "communism": {
+          "approach": "reimagined (the stake and bones, drawn flat)",
+          "arms": "black field with a broad ash-grey bend sinister; on the bend, wholly inside it, a squared black path-stake standing upright with a flat head and a pointed foot, three bone-white bones hung off one side of it on short black cords, each bone drawn as one flat shape with no shading, no knob and no crossbar",
+          "meaning": "The march's plain path-stake with the dead's bones hung from it (north_lands.md 4; the Shadow).",
+          "why": "The march's stake marks the road of the dead, and the dead's bones hang from one side of it on cords, drawn flat."
+        }
+      }
+    }
+  },
+  "redraw_v8": [
+    {
+      "sheet": 416,
+      "grid": "3 by 3",
+      "cells": [
+        "FEA-communism",
+        "VND-communism",
+        "EEK-communism",
+        "TOL-communism",
+        "MIA-fascism",
+        "MIA-communism",
+        "MOO-communism",
+        "OMR-communism",
+        "PLT-communism"
+      ]
+    },
+    {
+      "sheet": 417,
+      "grid": "2 by 4",
+      "cells": [
+        "OMR-democratic",
+        "MOO-fascism",
+        "MOO-neutrality",
+        "MOO-democratic",
+        "XIS-democratic",
+        "XIS-fascism",
+        "KER-democratic",
+        "VND-neutrality"
+      ]
+    }
+  ],
+  "redraw_v9": [
+    {
+      "sheet": 418,
+      "grid": "2 by 2",
+      "cells": [
+        "FEA-communism",
+        "TOL-communism",
+        "MOO-communism",
+        "OMR-communism"
+      ]
+    }
+  ],
+  "redraw_v10": [
+    {
+      "sheet": 419,
+      "grid": "2 by 2",
+      "cells": [
+        "XIS-communism",
+        "OMR-fascism",
+        "MIA-fascism",
+        "KER-democratic"
+      ]
+    }
+  ],
+  "redraw_v11": [
+    {
+      "sheet": 420,
+      "grid": "2 by 2",
+      "cells": [
+        "XIS-communism",
+        "XIS-communism",
+        "XIS-communism",
+        "XIS-communism"
+      ]
+    }
+  ],
+  "redraw_v12": [
+    {
+      "sheet": 421,
+      "grid": "3 by 3",
+      "cells": [
+        "FEA-democratic",
+        "FEA-fascism",
+        "OMR-fascism",
+        "PLT-neutrality",
+        "PLT-democratic",
+        "PLT-fascism",
+        "XIS-neutrality",
+        "XIS-democratic",
+        "XIS-fascism"
+      ]
+    },
+    {
+      "sheet": 422,
+      "grid": "2 by 4",
+      "cells": [
+        "XIS-communism",
+        "VND-neutrality",
+        "VND-fascism",
+        "EEK-neutrality",
+        "EEK-fascism",
+        "KER-fascism",
+        "KER-communism",
+        "TOL-democratic"
+      ]
+    },
+    {
+      "sheet": 423,
+      "grid": "1 by 3",
+      "cells": [
+        "TOL-fascism",
+        "MIA-democratic",
+        "MIA-fascism"
+      ]
+    },
+    {
+      "sheet": 424,
+      "grid": "1 by 3",
+      "cells": [
+        "MIA-communism",
+        "MOO-neutrality",
+        "MOO-democratic"
+      ]
+    }
+  ]
+}

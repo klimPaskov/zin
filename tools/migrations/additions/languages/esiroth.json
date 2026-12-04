@@ -1,0 +1,906 @@
+{
+ "id": "esiroth",
+ "name": "Gallop Speech",
+ "endonym": "Esiroth",
+ "family": "isolate",
+ "parent": null,
+ "status": "living",
+ "summary": "The galloping speech of the horse-bodied riders of the plains: three beats to a word, soft h, th and sh, and endings that fall like a hoof on turf. A name is said at the pace of a canter, and a hurried name is a lie.",
+ "speakers": [
+  "Noloreh",
+  "Rhumarae",
+  "Yailanga"
+ ],
+ "script": {
+  "name": "Hoof-rings",
+  "feel": "rings pressed into soft ground with a hoof and fired in the camp fires; a ring of rings is a name, read by walking round it",
+  "status": "P"
+ },
+ "sound": {
+  "consonants": "s r h th l n",
+  "vowels": "e i o a",
+  "diphthongs": "ia",
+  "syllable": "CV(C) in threes",
+  "codas": "th r s h n",
+  "stress": "first of every three beats",
+  "orthography": "h is breathed, never hard; th is one sound; every word beats in threes.",
+  "rules": [
+   "no b, no d, no g, no k, no p, no m, no v",
+   "names end in -roth -esi -iha -ire",
+   "a word has three beats, or six"
+  ],
+  "signature": [
+   "th",
+   "ends in -roth -esi -iha -ire",
+   "initial s r"
+  ]
+ },
+ "morphology": {
+  "order": "mod-head",
+  "join": "closed",
+  "junction": {
+   "vv": "elide-left",
+   "cc": "link-if:e",
+   "maxC": 2
+  },
+  "junction_person": {
+   "vv": "elide-left",
+   "cc": "link-if:e",
+   "maxC": 2
+  },
+  "bound_stem_strip": null,
+  "notes": "Compounds are closed and keep the three-beat fall by dropping a vowel where two meet."
+ },
+ "sound_laws": null,
+ "elements": {
+  "river": {
+   "form": "serano",
+   "bound": "ser",
+   "tags": [
+    "f",
+    "w"
+   ],
+   "origin": "native"
+  },
+  "mountain": {
+   "form": "thiraha",
+   "bound": "thira",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "lake": {
+   "form": "nilosa",
+   "bound": "nil",
+   "tags": [
+    "f",
+    "w",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "valley": {
+   "form": "rahena",
+   "bound": "rahe",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "forest": {
+   "form": "hesara",
+   "bound": "hes",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "ford": {
+   "form": "lathero",
+   "bound": "lathe",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "hill": {
+   "form": "soreth",
+   "bound": "sor",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "coast": {
+   "form": "alisor",
+   "bound": "alis",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "island": {
+   "form": "ethilen",
+   "bound": "ele",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "bridge": {
+   "form": "hithera",
+   "bound": "hithe",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "wall": {
+   "form": "thiresi",
+   "bound": "thire",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "fort": {
+   "form": "sireth",
+   "bound": "sir",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "hall": {
+   "form": "lisiha",
+   "bound": "lis",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "high": {
+   "form": "ethiro",
+   "bound": "eli",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "low": {
+   "form": "holeno",
+   "bound": "hol",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "old": {
+   "form": "ohares",
+   "bound": "oha",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "new": {
+   "form": "lesira",
+   "bound": "les",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "red": {
+   "form": "rahoth",
+   "bound": "rahe",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "white": {
+   "form": "silari",
+   "bound": "sil",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "dark": {
+   "form": "erathe",
+   "bound": "era",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "bright": {
+   "form": "hesoli",
+   "bound": "hes",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "holy": {
+   "form": "athesi",
+   "bound": "athe",
+   "tags": [
+    "q",
+    "s"
+   ],
+   "origin": "native"
+  },
+  "king": {
+   "form": "sarothe",
+   "bound": "sar",
+   "tags": [
+    "r"
+   ],
+   "origin": "native"
+  },
+  "queen": {
+   "form": "alesi",
+   "bound": "ale",
+   "tags": [
+    "r"
+   ],
+   "origin": "native"
+  },
+  "stone": {
+   "form": "tholen",
+   "bound": "thol",
+   "tags": [
+    "m",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "iron": {
+   "form": "rathen",
+   "bound": "rathe",
+   "tags": [
+    "m"
+   ],
+   "origin": "native"
+  },
+  "gold": {
+   "form": "solathe",
+   "bound": "sol",
+   "tags": [
+    "m"
+   ],
+   "origin": "native"
+  },
+  "field": {
+   "form": "lasera",
+   "bound": "lase",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "grass": {
+   "form": "senora",
+   "bound": "sen",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "wind": {
+   "form": "hathe",
+   "bound": "hathe",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "hoof": {
+   "form": "ronath",
+   "bound": "rona",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "mane": {
+   "form": "hesiro",
+   "bound": "hes",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "gallop": {
+   "form": "thalora",
+   "bound": "thal",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "herd": {
+   "form": "ishore",
+   "bound": "isha",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "dust": {
+   "form": "sethina",
+   "bound": "sethi",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "sky": {
+   "form": "eriha",
+   "bound": "er",
+   "tags": [
+    "f",
+    "s"
+   ],
+   "origin": "native"
+  },
+  "sun": {
+   "form": "solaha",
+   "bound": "sol",
+   "tags": [
+    "s",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "moon": {
+   "form": "hileth",
+   "bound": "hile",
+   "tags": [
+    "s",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "thunder": {
+   "form": "rothane",
+   "bound": "rotha",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "rain": {
+   "form": "lethino",
+   "bound": "lethi",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "road": {
+   "form": "sathero",
+   "bound": "sathe",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "horse": {
+   "form": "sinareh",
+   "bound": "sin",
+   "tags": [
+    "a"
+   ],
+   "origin": "native"
+  },
+  "hawk": {
+   "form": "ithare",
+   "bound": "itha",
+   "tags": [
+    "a"
+   ],
+   "origin": "native"
+  },
+  "wolf": {
+   "form": "ahosor",
+   "bound": "ahos",
+   "tags": [
+    "a"
+   ],
+   "origin": "native"
+  },
+  "north": {
+   "form": "norathe",
+   "bound": "nor",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "south": {
+   "form": "sethilo",
+   "bound": "set",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "plain": {
+   "form": "ilasora",
+   "bound": "ila",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  }
+ },
+ "suffixes": {
+  "settlement": [
+   {
+    "form": "roth",
+    "weight": 4,
+    "gloss": "halting-place"
+   },
+   {
+    "form": "esi",
+    "weight": 3,
+    "gloss": "camp"
+   },
+   {
+    "form": "iha",
+    "weight": 3,
+    "gloss": "meadow"
+   },
+   {
+    "form": "ire",
+    "weight": 2,
+    "gloss": "stead"
+   }
+  ],
+  "region": [
+   {
+    "form": "eroth",
+    "weight": 3,
+    "gloss": "land of the herds"
+   },
+   {
+    "form": "ihare",
+    "weight": 2,
+    "gloss": "the plains of"
+   }
+  ],
+  "river": [
+   {
+    "form": "ina",
+    "weight": 3,
+    "gloss": "water"
+   }
+  ],
+  "sea": [
+   {
+    "form": "nesa",
+    "weight": 2,
+    "gloss": "great water"
+   }
+  ],
+  "mountain": [
+   {
+    "form": "thira",
+    "weight": 3,
+    "gloss": "height"
+   }
+  ]
+ },
+ "suffix_kind_for": {
+  "settlement": "settlement",
+  "region": "region",
+  "river": "river",
+  "lake": "river",
+  "sea": "sea",
+  "mountain": "mountain",
+  "site": "settlement"
+ },
+ "person": {
+  "male": {
+   "stems": [
+    "thir",
+    "hasel",
+    "ner",
+    "sor",
+    "asir",
+    "lor",
+    "hith",
+    "ren",
+    "est",
+    "oth",
+    "sarih",
+    "thel"
+   ],
+   "endings": [
+    "roth",
+    "ire",
+    "ath",
+    "eth",
+    "an",
+    "ir",
+    "ar"
+   ]
+  },
+  "female": {
+   "stems": [
+    "sira",
+    "thale",
+    "hesi",
+    "lora",
+    "nesi",
+    "tharia",
+    "sela",
+    "ilo",
+    "rasha",
+    "nila",
+    "tesa"
+   ],
+   "endings": [
+    "a",
+    "iha",
+    "esi",
+    "ire",
+    "ne"
+   ]
+  },
+  "house": {
+   "style": "clan",
+   "stems": [
+    "thiros",
+    "hasir",
+    "lorne",
+    "sathir",
+    "esith",
+    "rathel"
+   ],
+   "suffixes": [
+    "roth",
+    "iha",
+    "esi"
+   ],
+   "notes": "A herd-line is a long word with a fall; the herd runs under it across generations."
+  },
+  "patronymic": {
+   "forms": [],
+   "rule": "None; the herd is the mother and the wind the father."
+  },
+  "epithets": [
+   [
+    "ethiro",
+    "the high"
+   ],
+   [
+    "erathe",
+    "the dark"
+   ],
+   [
+    "silari",
+    "the white"
+   ],
+   [
+    "ohares",
+    "the old"
+   ],
+   [
+    "hesoli",
+    "the bright"
+   ],
+   [
+    "lesira",
+    "the new"
+   ],
+   [
+    "rahoth",
+    "the red"
+   ],
+   [
+    "holeno",
+    "the low"
+   ]
+  ],
+  "titles": {
+   "ruler_m": "Herd-Lord",
+   "ruler_f": "Herd-Lady",
+   "elder": "Hoof-Elder",
+   "reader": "Ring-Reader"
+  },
+  "notes": "A rider is given a name at his first gallop and may take a second for his first long ride."
+ },
+ "established_names": [
+  {
+   "name": "Noloreh",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  },
+  {
+   "name": "Rhumarae",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  },
+  {
+   "name": "Yailanga",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  }
+ ],
+ "samples": {
+  "places": [
+   {
+    "name": "Erathiresi",
+    "recipe": "dark wall",
+    "gloss": "dark wall"
+   },
+   {
+    "name": "Lethire",
+    "recipe": "rain +ire",
+    "gloss": "rain -stead"
+   },
+   {
+    "name": "Athesireth",
+    "recipe": "holy fort",
+    "gloss": "holy fort"
+   },
+   {
+    "name": "Setheroth",
+    "recipe": "dust +eroth",
+    "gloss": "dust -land of the herds"
+   },
+   {
+    "name": "Athenilosa",
+    "recipe": "holy lake",
+    "gloss": "holy lake"
+   },
+   {
+    "name": "Raheserano",
+    "recipe": "red river",
+    "gloss": "red river"
+   },
+   {
+    "name": "Sorserano",
+    "recipe": "hill river",
+    "gloss": "hill river"
+   },
+   {
+    "name": "Hithenilosa",
+    "recipe": "bridge lake",
+    "gloss": "bridge lake"
+   },
+   {
+    "name": "Rahesoreth",
+    "recipe": "red hill",
+    "gloss": "red hill"
+   },
+   {
+    "name": "Heseroth",
+    "recipe": "forest +eroth",
+    "gloss": "forest -land of the herds"
+   },
+   {
+    "name": "Silsireth",
+    "recipe": "white fort",
+    "gloss": "white fort"
+   },
+   {
+    "name": "Elehesroth",
+    "recipe": "island forest +roth",
+    "gloss": "island forest -halting-place"
+   },
+   {
+    "name": "Rahethiresi",
+    "recipe": "red wall",
+    "gloss": "red wall"
+   },
+   {
+    "name": "Lasire",
+    "recipe": "field +ire",
+    "gloss": "field -stead"
+   },
+   {
+    "name": "Holethiraha",
+    "recipe": "low mountain",
+    "gloss": "low mountain"
+   },
+   {
+    "name": "Thiranilosa",
+    "recipe": "mountain lake",
+    "gloss": "mountain lake"
+   },
+   {
+    "name": "Setserano",
+    "recipe": "south river",
+    "gloss": "south river"
+   },
+   {
+    "name": "Eraserano",
+    "recipe": "dark river",
+    "gloss": "dark river"
+   },
+   {
+    "name": "Setnilosa",
+    "recipe": "south lake",
+    "gloss": "south lake"
+   },
+   {
+    "name": "Rahethilen",
+    "recipe": "valley island",
+    "gloss": "valley island"
+   },
+   {
+    "name": "Soreroth",
+    "recipe": "hill +eroth",
+    "gloss": "hill -land of the herds"
+   },
+   {
+    "name": "Ohahithera",
+    "recipe": "old bridge",
+    "gloss": "old bridge"
+   },
+   {
+    "name": "Silraheroth",
+    "recipe": "white valley +roth",
+    "gloss": "white valley -halting-place"
+   },
+   {
+    "name": "Ronathiresi",
+    "recipe": "hoof wall",
+    "gloss": "hoof wall"
+   },
+   {
+    "name": "Elihithire",
+    "recipe": "high bridge +ire",
+    "gloss": "high bridge -stead"
+   },
+   {
+    "name": "Thalethiraha",
+    "recipe": "gallop mountain",
+    "gloss": "gallop mountain"
+   },
+   {
+    "name": "Ronanilosa",
+    "recipe": "hoof lake",
+    "gloss": "hoof lake"
+   },
+   {
+    "name": "Thiraserano",
+    "recipe": "mountain river",
+    "gloss": "mountain river"
+   },
+   {
+    "name": "Silserano",
+    "recipe": "white river",
+    "gloss": "white river"
+   },
+   {
+    "name": "Athalisor",
+    "recipe": "holy coast",
+    "gloss": "holy coast"
+   }
+  ],
+  "persons": [
+   {
+    "name": "Thirroth",
+    "recipe": "G thir+roth",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Haselroth",
+    "recipe": "G hasel+roth",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Nerroth",
+    "recipe": "G ner+roth",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Sorroth",
+    "recipe": "G sor+roth",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Asirroth",
+    "recipe": "G asir+roth",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Lorroth",
+    "recipe": "G lor+roth",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Hitheroth",
+    "recipe": "G hith+roth",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Renroth",
+    "recipe": "G ren+roth",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Esteroth",
+    "recipe": "G est+roth",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Otheroth",
+    "recipe": "G oth+roth",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Sira",
+    "recipe": "F sira+a",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Thalesi",
+    "recipe": "F thale+esi",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Hesine",
+    "recipe": "F hesi+ne",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Loriha",
+    "recipe": "F lora+iha",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Nesire",
+    "recipe": "F nesi+ire",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Tharia",
+    "recipe": "F tharia+a",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Selesi",
+    "recipe": "F sela+esi",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Ilone",
+    "recipe": "F ilo+ne",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Rashiha",
+    "recipe": "F rasha+iha",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Nilire",
+    "recipe": "F nila+ire",
+    "gloss": "given name, female"
+   }
+  ]
+ },
+ "measured_capacity": {
+  "places": 2500,
+  "persons": 500
+ }
+}

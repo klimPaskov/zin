@@ -1,0 +1,158 @@
+
+## Answers (owner, 24 October 2026, in the interactive question round)
+
+Every question below was answered on 24 October 2026. The answers are owner decisions; they are recorded as K9 to K26 in `docs/specs/INTEGRATION_DECISIONS.md`.
+
+| Id | Answer |
+| --- | --- |
+| Q-01 | The twelve New Gods exist to answer the **twelve needs of mortals**. |
+| Q-02 | The months honour the twelve; **Afrit's cult adds a feast, not a month**. |
+| Q-03 | Zol's most loyal servant, the Great Spirit who appears in the War of the Last Crowns, is **Edvoid** (who is renamed under Q-10); "former minion" is read as an old title. |
+| Q-04 | ZIN's own map source is **the full drawing** with the recorded per-sheet transforms. In addition the owner directed: "Try many different maps from the web. Like at least 100 different maps and each time you fix any defects and improve the tool more and more until its like extremely reliable" (passed to the MCP worker as request ZR-3). |
+| Q-05 | **Hirolon**, a **sovereign** giant kingdom that treats with Aenor; Hiloron is kept as the former label. |
+| Q-06 | The small folk get **original names** for the people and their homeland; "hobbit" and "the Shire" remain only as former labels. |
+| Q-07 | Devils are **bound to their bodies** and can be killed; a slain devil returns only through the lava rite with its skull. The demon king gets an **original name**, not Satan. |
+| Q-08 | Music and sound use **sourced, licensed recordings** with documented licences. |
+| Q-09 | Bastian is a **living human wizard of the Fourth Age**, famous in the Middle Lands, a contemporary of Varner. |
+| Q-10 | The implementation **proposes** Edvoid's new name for the owner's approval; "Ocean of Edvoid" is renamed with it. |
+| Q-11, Q-14 | Names from other fiction or real myth are **replaced with original names without a review round**; old labels stay as former labels. |
+| Q-12 | Answered by Q-03: Edvoid is a being of his own, Zol's servant, not Zol. |
+| Q-13 | Card ages are redone. Old Gods are extremely old, millions of years old, so Zol is very old; Great Spirits can also be very old. **Exact ages are never mentioned anywhere.** |
+| Q-15 | Gunpowder weapons are **common in some realms**. |
+| Q-16 | Gorbatik **is Golbran**; "immortal" means he does not age, so he can still die in the war. |
+| Q-17 | The demon king's seat is **the Nether**; his pacts bind the living, and the souls of the dead remain Zol's. |
+| Q-18 | The forest keeps the name **Aenor Forest**, the largest forest of the Middle Lands. Coniferons are **separate beings from ents**, and ents and Coniferons never share a forest. |
+| Q-19 | Dwarves hold the great ranges of the West and North Lands and the Great Wall range; **dwarf goblins are a people of their own** in the hills of the North Lands near Lerendor. |
+| Q-20 | Gektor is a **spirit-trapper**, a sorcerer-chief who traps and bleeds lesser spirits; killing "Great Spirits" is his boast. |
+| Q-21 | Goblins avoid the deep cold but hold **sheltered valleys** of the southern Cold Lands; Smash and the hobgoblin king rule **their own realms**, not every troll or goblin. |
+| Q-22 | Nazerun is the **old name of Nezer**; Tol Hithi describes the halls beneath Castle Yeldenne, under an original name. |
+| Q-23 | Place the card places that can be placed. The lands south of the South Lands (the home of devils, demons and other evil beings that live in fire and endless suffering) are **reference names only**, off the map. |
+| Q-24 | Demon art may use the card's **original sigils, but not the cross**; rituals may follow the real world a little. |
+| Q-25 | There are also **lesser New Gods**, still stronger than most Great Spirits; the months honour the **main** New Gods. |
+
+Sent 24 October 2026 by the implementation session. Each question blocks only the work named; everything else continues. A proposal is only a suggestion; nothing here is decided until you answer. Reply with the id and your answer (for example "Q-04: proposal" or "Q-01: ...").
+
+| Id | Question | Blocks | Proposal (not decided) |
+| --- | --- | --- | --- |
+| Q-01 | What is the deliberate purpose of there being exactly twelve New Gods? | the pantheon (R-30), the god-month calendar (R-31) | none: your answer is needed |
+| Q-02 | Is Afrit (publicly recognised as a New God at the end of the Third Age) one of the twelve the months honour, or is his cult outside the twelve? How do the months relate to his later recognition? | month names, Afrit's faith content | keep the twelve true New Gods; Afrit's cult adds a feast, not a month |
+| Q-03 | Who is Zol's most loyal servant, the Great Spirit who appears in the War of the Last Crowns? Is it Edvoid, although his card calls him a "former minion made by Zol"? | the war's events, endings, the Zol mechanic, art | none |
+| Q-04 | Which map is the source for the MCP import: the full drawn map (17,520 x 12,720) with the recorded per-sheet transforms that give the approved 18 October layout, or the cleaned layout `Erdae-clean-v3.png`? | the map import (R-10) | the full drawn map plus the recorded transforms, so every regeneration starts from your own drawing |
+| Q-05 | Hirolon or Hiloron? Is the giants' kingdom sovereign, or a dominion under the Charters of Parim as the 4A 1748 campaign page proposes? | Hirolon (R-22), the roster | spell it Hirolon, keep Hiloron as the former label; a sovereign giant kingdom that treats with Aenor |
+| Q-06 | The hobbit card places hobbits in "The Shire" (a Tolkien name). May the people keep the word "hobbit", and what is their homeland called? | peoples (R-21), names | an original people name and homeland; "hobbit" only if you want it |
+| Q-07 | Are devils truly immortal and revivable (as the card says), given that they are corrupted Lesser Spirits? Is "Satan" the demon king's name (a real-world religious name; the vault calls him the King of Demons)? | devils (R-23), the bestiary, the Nether | devils are bound to their bodies and revivable only by the lava rite; avoid the name Satan |
+| Q-08 | Music and sound: original synthesised scores and effects (master plan P12), or sourced, licensed recordings as the kit rule requires for unit audio? | music and sound (R-96) | original synthesised music and effects, with the kit rule amended for ZIN by you |
+| Q-09 | Bastian: a man, a Lesser Spirit or another being? Which era (a Fourth Age contemporary of Varner)? | wizards (R-34) | a living human wizard of the Fourth Age, famous in the Middle Lands |
+| Q-10 | Edvoid needs a new name. Accept the name the implementation proposes (from the language of the people who fear him most), or give one? | the bestiary, Q-03, the "Ocean of Edvoid" sea name | the implementation proposes a name in the first lore tranche, labelled proposed until you accept it |
+| Q-104 | About one in a hundred, not one in ten (owner, 25 October 2026). Of roughly 1,030 characters about 10 women stay in total: the canon woman of the vault and the owner decisions (Luisa of Selen) and women whose reign the histories make a defining fact. Every other woman becomes a man. |
+| Q-105 | The mycids (Mushroom Forest, giant fungi) have no described look in the vault. The portraits use a provisional fungal humanoid (gill-lined grey-brown skin, cap-like growths) so that the culture has its own pool. Accept, or describe their look? | provisional until you describe them |
+| Q-106 | The God Forest Keepers have no described kin in the vault. The portraits use the elf anatomy with forest-keeper dress. Accept, or state what they are? | elves with keeper dress, provisional |
+| Q-107 | Giants and the dead have no owner drawing. Giants use the rhino-headed cards (IMG_20261023_113458, 113736, 113438); the dead use the Elzon and Edvoid cards. Accept? | accept, checked by the owner later |
+| Q-69 | Every people and culture has its own portraits; no simplifications or generic fallbacks (owner, 25 October 2026: "pretty much everything and beyond should have their own portraits"). |
+| Q-70 | Kusven is named from the start, as a known legend; the sealed wording is retired (owner, 25 October 2026). |
+| Q-71 | Build the Beasts of the black north as a custom unit if the Meshy credits suffice (owner, 25 October 2026; balance 110 credits on 25 October). |
+| Q-81 | Ogres stay a creature that serves others, not a people key (owner, 25 October 2026). |
+| Q-85 | Reigns last decades: rulers age by the year, tuned after the Linux runs (owner, 25 October 2026). |
+| Q-93 | The letter, as proposed (owner, 25 October 2026). |
+| Q-103 | The southernmost lands of the mainland (the South Lands and the far south), not the south-east edge (owner, 25 October 2026). |
+| Q-50 | Yeldenne is just a small town, not a country or a state (owner, 25 October 2026): the realm is retired, the town and the Castle of Yeldenne lie in Pertolor's land, and Horos is story only, never a character. |
+| Q-55 | Keep Olen on the eastern lowland (owner, 25 October 2026). |
+| Q-58 | Wild lands start unowned; the northern-tip strip is Zol's (owner, 25 October 2026). |
+| Q-62 | Agree (owner, 25 October 2026). |
+| Q-63 | Yes (owner, 25 October 2026). |
+| Q-64 | Yes (owner, 25 October 2026). |
+| Q-65 | He keeps a court in exile that can return (owner, 25 October 2026). |
+| Q-66 | Yes: a hunter may find and kill Afrit outside the palace (owner, 25 October 2026). |
+| Q-67 | The Keepers of the Mirror (owner, 25 October 2026). |
+| Q-68 | Always Gaelor, the month of mourning (owner, 25 October 2026). |
+| Q-72 | As proposed (owner, 25 October 2026). |
+| Q-73 | As proposed (owner, 25 October 2026). |
+| Q-74 | A bigger moment: the annexation of Velkhar's realm with his body intact is a super event (owner, 25 October 2026). |
+| Q-75 | As proposed, 40/30/30 (owner, 25 October 2026). |
+| Q-76 | As written (owner, 25 October 2026). |
+| Q-77 | One deferral, to 1764 (owner, 25 October 2026). |
+| Q-78 | As written (owner, 25 October 2026). |
+| Q-79 | Those four (owner, 25 October 2026). |
+| Q-80 | Piecemeal: under HISTORICAL a player's own front can open the war early (owner, 25 October 2026). |
+| Q-82 | Yes (owner, 25 October 2026). |
+| Q-83 | Keep the journey's own successor orders (owner, 25 October 2026). |
+| Q-84 | Ship as written (owner, 25 October 2026). |
+| Q-86 | Yes: a surviving Golden King may die of old age before the judgement (owner, 25 October 2026). Follow-up answer (owner, 25 October 2026): his death of old age does not close the Golden Court Endures for good; if the Regency of Gold holds Parim afterwards, that ending can still hold. |
+| Q-87 | Pre-built heirs for every realm, but sometimes no heir can be determined and civil wars or other crises follow; everything dynamic (owner, 25 October 2026). |
+| Q-88 | Yes (owner, 25 October 2026). |
+| Q-89 | More raiders: add the corsairs and the steppe riders to the nineteen (owner, 25 October 2026). Follow-up answer (owner, 25 October 2026): Noris and Delbiz raid too, like the steppe riders (land raids on neighbours, army experience). |
+| Q-90 | Yes (owner, 25 October 2026). |
+| Q-91 | More tempers: a larger set, with rarer tempers (owner, 25 October 2026). |
+| Q-92 | Include players: start variety reaches player realms too (owner, 25 October 2026). |
+| Q-94 | Acceptable (owner, 25 October 2026). |
+| Q-95 | Lean to history like the others (owner, 25 October 2026). |
+| Q-96 | Dragon Mountain for the mountain, Thoriveniel for the city (owner, 25 October 2026). |
+| Q-97 | No (owner, 25 October 2026). |
+| Q-98 | Only the holds' trade (owner, 25 October 2026). |
+| Q-99 | Bombards only (owner, 25 October 2026). |
+| Q-100 | Bombard (owner, 25 October 2026). |
+| Q-101 | As proposed (owner, 25 October 2026). |
+
+## Follow-up questions found during implementation (24 October 2026)
+
+| Id | Question | Blocks | Proposal (not decided) |
+| --- | --- | --- | --- |
+| Q-11 | Several drawing labels are names from other fiction or real myth: Isengard, Gondolin (Tolkien), Asgard (Norse myth), Avalon (Arthurian legend), Heaven, Godland, and The Shire (Q-06). The rules forbid real-world and other-fiction references on screen. May they be replaced by original names from the local languages (the old label kept as a former label)? | country and place names in those regions | yes: original names from each region's language, listed for your approval with the old label beside each |
+| Q-12 | The vault's retcon register records that "Edvoid" was once the placeholder name of Zol himself, while the card makes Edvoid a separate evil spirit, "a former minion made by Zol". Is the card's Edvoid a being of his own (to be renamed under Q-10)? | Q-03, Q-10 | a being of his own, separate from Zol |
+
+### From the bestiary cards (transcribed 24 October 2026: `docs/lore/sources/bestiary_cards.md`)
+
+| Id | Question | Blocks | Proposal (not decided) |
+| --- | --- | --- | --- |
+| Q-13 | Card ages far exceed the about 6,800 recorded years of the Ages: Satan 11,357,440, Roka 9,405,007, Edvoid 7,945,640, Gorbatik 197,000, Gektor 460,000, Horos 185,700, Smash 48,500. Keep them as in-world legend, rescale them, or drop them? | the bestiary, character ages | keep each as what the creature's people claim (legend), and give the true age only where the vault fixes it |
+| Q-14 | Names on the cards that come from other works: Belegaer, Tol Hithi, warg, Olog (Tolkien), Leprechaun, Gelbin Mekkatorque (Warcraft), Chiromaw (The Edge Chronicles), the Blue Mountains, Grey Mountains, Iron Hills, Trollshaws, Ettenmoors and Angmar, and trolls turning to stone in sunlight. Replace each with an original name or trait? (Extends Q-11.) | creature and place names | original names and traits from the local languages, listed for your approval |
+| Q-15 | The Orc card gives orcs cannons. Does gunpowder exist in Aoaz, who has it and since when? | warfare rules, units, technologies | rare and recent: dwarf and orc black powder in small amounts, no firearms for armies at 4A 1748 |
+| Q-16 | Is Gorbatik ("Varner's helper", 1.4 m, immortal) the same being as Golbran, Varner's small purple servant who dies in the War of the Last Crowns? | Golbran's fate, the bestiary | the same being; "immortal" means long-lived, so he can still die |
+| Q-17 | Satan's card places his home at Teitonis or Tritonis and lets him take the souls of the dead in pacts, while the vault seats the King of Demons in the Nether and Zol is the God of Death. Which holds? (Adds to Q-07.) | the Nether, demons | his seat is the Nether; pacts bind the living, never the dead, which stay Zol's |
+| Q-18 | Are Coniferons the vault's ents of Kilinti under another name, or a separate tree people? Where is Aenor Forest (named on two cards)? | peoples, the Middle Lands | a separate, smaller tree people of Aenor Forest, kin to the ents |
+| Q-19 | Where are the dwarves' homelands (the vault leaves them unplaced)? Are dwarf goblins dwarves, goblins or a people of their own, and is Lerendor (a kingdom of men) right as their main home? | the roster, peoples | dwarves in the great ranges of the West and North Lands and the Great Wall range; dwarf goblins a people of their own living in the hills of the North Lands near Lerendor |
+| Q-20 | Gektor "often summons Great Spirits and kills them with armies of men", which clashes with how rare and important the death of a Great Spirit is in the vault. What kind of being is he, and where is Sempos? | the bestiary | a sorcerer-chief who traps and bleeds lesser spirits; the card's "Great Spirits" as his boast |
+| Q-21 | The Goblin card says goblins never live in the cold; the original compendium puts goblin clans in the Cold Lands. Which holds? Smash is "king of the trolls" and a hobgoblin is "king of the goblins", while the vault says these peoples serve no single master. Is a king over a whole people meant? | goblin and troll realms | goblins avoid deep cold but hold sheltered valleys of the southern Cold Lands; Smash and the hobgoblin king rule their own realms, not the whole people |
+| Q-22 | Is Elzon's home "Nazerun" the vault's Nezer, Velkhar's seat Nafeher, or a new place? Is "Tol Hithi", the underground castle of Horos on his card, the same place as Castle Yeldenne in the Cold Lands? | the Dead Lands, Yeldenne | Nazerun is Nezer's older name; the card describes Yeldenne's halls under the castle, under an original name |
+| Q-23 | Places named on the cards but not on the map (Pornyior, Ergos, the Death Islands, Olodor, Steadtler, Orewell, High Mountain, Gigantic Mountain, Dorap Swamp, the Trenin Sea, Holos, the caves of Ellenmoor, Salomonanos, Sempos): may the implementation place them where the regional dossiers suggest, labelled proposed? | the map, regional dossiers | yes, each placed with a reason and labelled proposed |
+| Q-24 | The Demon card shows an inverted cross and a pentagram. May game art use them? The art rules forbid real-world religious symbols. | demon art | no; demons get original sigils |
+
+### Still open (asked 24 October 2026, not yet answered; the implementation proceeds on the proposals, labelled proposed)
+
+| Id | Question | Proposal in use |
+| --- | --- | --- |
+| Q-26 | The King of Demons' original name | Kherazel (Infernal tongue), labelled proposed |
+| Q-27 | The cards' huge sizes (Smash 112 m, Roka 42 m, devils and tree people up to 30 m) in lore, pictures and models | kept as canon in text and pictures; map models scaled to read, as the game does for all units |
+| Q-28 | Do griffins exist in Aoaz? | no griffins; the air belongs to dragons and Aoaz's own winged creatures |
+| Q-29 | Do Kusven's Beasts of the black north fight in the War of the Last Crowns? | yes, as rare story-granted units with Zol's hosts |
+| Q-30 | Regenerate the earlier gpt-6-astra images (590 generations, including the chosen design references) with gpt-6-luna (K50)? | answered by the owner (24 October 2026): keep them; astra and luna are the same image model, and luna is used from now on because it spends the plan's allowance more slowly |
+| Q-31 | Yeldenne's capital: the roster's working name "Simoto" (the drawing reads "Hul..." under a seam) | kept as a working name, labelled proposed |
+| Q-32 | Approval of the named portraits of Horos, Einar, Aurevan, Varner and Golbran before they ship (art pipeline spec); Einar and Aurevan stay out of start-reachable files | answered (owner, 24 October 2026, by the designs chosen in the preview rounds K43 and K44): Aurevan (A), Varner (A) and Golbran (v6 B) are approved and their named portraits ship; Einar stays out of the roster and out of start-reachable files until his character exists; Horos is story only (K56) and keeps his pool portrait, with his head-and-shoulders crop kept as an art source |
+| Q-33 | Should a dwarf hold's council change its ideology (Forge-Lord to Dominion, Charter of the Gate to Light), or does every hold stay Wild? | the councils change it, as written in shared_delving_holds |
+| Q-34 | Is Kunhrim's Iron Charter a sixth charter of the Aenor mechanic, or a name for its Old Charter? | a tree spirit beside the Aenor mechanic's charter idea, not a sixth charter; labelled proposed |
+| Q-35 | Is the Lamp Truce a non-aggression pact between Kunhrim and Burrikkrit in game terms? | yes, a non-aggression pact, labelled proposed |
+| Q-36 | When Dunelaeth returns east, does it become Herrodon's subject or leave the map? | Herrodon's subject, still playable |
+| Q-37 | May the Baelim leave the Aenor Forest to fight, or only defend it? | only defend it (the tree only defends) |
+| Q-38 | When Olodor is found, does all of Parim know? | yes (a global flag) |
+| Q-39 | Are the small folk called Bykkwyn (West) and Tirim (Hirolon) in text, or "the small folk" everywhere? | "the small folk" everywhere |
+| Q-40 | May the small folk keep a Watch of their own instead of the men of the Ronbo Watch? | both: the tree offers a Watch of their own as the alternative route to the Ronbo Watch |
+| Q-41 | Does Burrikkrit keep the under-roads dark in history? | yes: the AI keeps them dark; every sale is a divergence |
+| Q-42 | Burrikkrit's three-way hobgoblin succession | accepted, with the old custom as the historical pick |
+| Q-43 | A war of Burrikkrit on Kunhrim as a divergence | allowed, never historical |
+| Q-44 | Burrikkrit's stance | Wild |
+| Q-45 | Does the King of Demons renew the bargain with Nafeher and hold the Steward to it? | yes (historical) |
+| Q-46 | May the King of Demons call the freed demon realms home when Velkhar's body breaks? | yes, one of three choices |
+| Q-47 | Who performs the lava rite? | the Nether keeps the pits |
+| Q-48 | Does the house of Agon stay a house of the Halls? | yes |
+| Q-49 | The Nether's stance | Shadow |
+| Q-51 | Lerendor's North joins Sonargur by a corridor through Tolvael, the Heodwa Lands, Hrakbrund or Mustnom; or should it be a separate realm under the same crown? | the corridor (one realm) |
+| Q-52 | Where are the Low-ness Islands and Ferlinon's pine hills of Lerendor? | not placed |
+| Q-53 | Pornivior: beside Mount Argul (the drawing) or below Mount Ergo (the roster)? | beside Mount Argul, as drawn |
+| Q-54 | Ihuy and Soyano share Hol's island in the model: the island goes to Ihuy and Soyano's seat to the northernmost Sun isle. Agree? | as proposed |
+| Q-56 | Hirolon claims the crests of its ring (the Hiloff Rim south stretch and Grano), with Tirlan inside from Tirbur. Accept the ring as Hirolon's fixed land? | yes |
+| Q-57 | Kingson claims the whole Kingson Vale (about 200 by 300 px with the gorge), larger than three states. Keep, or the valley floor only? | the whole vale |
+| Q-59 | Realm sizes follow stated extents or old-map counts; where stated extents are smaller than the land (the Magical Lands most), realms grow larger than stated. Accept, or state the missing extents? | accept |
+| Q-60 | Wild lands not placed: the Lost Lands, Dragon Mountain's summit, the dune sea, the Plutondo Dunes, the Cursed Square, the Dark Lands' Death Islands. Agree? | agree |
+| Q-61 | Eldafaen: the roster puts it on the southern rift shore; the old seat and the drawn Endelond label lie in the north-east. Which is right? | the roster's southern rift shore |
+
+Also pending: the Meshy server did not connect in this session (`CONNECT_TIMEOUT`), so 3D model generation waits until it connects.

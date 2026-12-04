@@ -1,0 +1,88 @@
+{
+ "batch": "b137",
+ "sheets": {
+  "state-modifier-06": {
+   "raw": "docs/assets/assets_bulk/source_png/state_modifier_06-v1.png",
+   "dir": "docs/assets/assets_bulk/batches/b137/state-modifier-06",
+   "gate": "pass",
+   "fails": [],
+   "reviewed": {
+    "by": "assets-lead",
+    "form": "icon (answer 179 first ten)",
+    "result": "pass with holds",
+    "note": "read at full size beside the approved first-ten page"
+   },
+   "hold": [
+    {
+     "key": "zin_dominion_hosts",
+     "reason": "a bundle of spears tied with red reads as the fasces"
+    }
+   ]
+  },
+  "state-modifier-04": {
+   "raw": "docs/assets/assets_bulk/source_png/state_modifier_04-v1.png",
+   "dir": "docs/assets/assets_bulk/batches/b137/state-modifier-04",
+   "gate": "fail",
+   "fails": [
+    "zin_hab_home_ulazek: style: brightness 53 is under the first ten's 56",
+    "zin_hab_home_venkir: style: brightness 151 is over the first ten's 143",
+    "zin_hab_home_zhavesh: style: brightness 49 is under the first ten's 56"
+   ],
+   "reviewed": {
+    "by": "assets-lead",
+    "form": "icon (answer 179 first ten)",
+    "result": "pass with holds",
+    "note": "read at full size beside the approved first-ten page"
+   },
+   "hold": [
+    {
+     "key": "zin_hab_home_ulazek",
+     "reason": "gate: style: brightness 53 is under the first ten's 56"
+    },
+    {
+     "key": "zin_hab_home_venkir",
+     "reason": "gate: style: brightness 151 is over the first ten's 143"
+    },
+    {
+     "key": "zin_hab_home_zhavesh",
+     "reason": "gate: style: brightness 49 is under the first ten's 56"
+    },
+    {
+     "key": "zin_cb_broken_truce",
+     "reason": "a broken post with a cloth crossbar reads as a broken cross"
+    }
+   ]
+  },
+  "state-modifier-05": {
+   "raw": "docs/assets/assets_bulk/source_png/state_modifier_05-v1.png",
+   "dir": "docs/assets/assets_bulk/batches/b137/state-modifier-05",
+   "gate": "fail",
+   "fails": [
+    "zin_deep_grey_breath: 2.8% key-tinted pixels",
+    "zin_cold_far_ice: style: near-white sheen 0.12 is over the first ten's 0.11",
+    "zin_cold_winter_mod: style: brightness 153 is over the first ten's 143",
+    "zin_cold_winter_mod: style: near-white sheen 0.18 is over the first ten's 0.11"
+   ],
+   "reviewed": {
+    "by": "assets-lead",
+    "form": "icon (answer 179 first ten)",
+    "result": "pass with holds",
+    "note": "read at full size beside the approved first-ten page"
+   },
+   "hold": [
+    {
+     "key": "zin_cold_far_ice",
+     "reason": "gate: style: near-white sheen 0.12 is over the first ten's 0.11"
+    },
+    {
+     "key": "zin_cold_winter_mod",
+     "reason": "gate: style: brightness 153 is over the first ten's 143; gate: style: near-white sheen 0.18 is over the first ten's 0.11"
+    },
+    {
+     "key": "zin_deep_grey_breath",
+     "reason": "the smoke takes the key colour (key-tinted pixels); gate: 2.8% key-tinted pixels"
+    }
+   ]
+  }
+ }
+}

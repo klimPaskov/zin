@@ -1,0 +1,205 @@
+{
+ "id": "k82-06",
+ "grid": [
+  5,
+  5
+ ],
+ "model": "gpt-6-luna",
+ "provider": "chatgpt_login",
+ "candidate": "interface_pictograms.sheet_k82_06-v1",
+ "artifact": "interface_pictograms.sheet_k82_06-v1-p1",
+ "processed": "docs/assets/interface_pictograms/processed_png/sheet_k82_06-v1-p1.png",
+ "sha256": "7dea5511848928b3ca45fbd1d6608b411bc8db32ee920df6b0bb2f92c42c4b74",
+ "providerRequest": "resp_01e395d14df63ada016aeda5e9ff0087d2a054fd51010613f0",
+ "idempotencyKey": "k82-sheet-06",
+ "anchors": [
+  "art/source/ui/reskin/icons-w4-war.png",
+  "art/source/ui/reskin/icons-w4-host.png",
+  "art/source/ui/reskin/ui-chrome-chancery.png",
+  "art/source/ui/pictograms/sheets/k82-02.png",
+  "art/source/ui/pictograms/sheets/k82-04.png"
+ ],
+ "approval": "apr-7b4f8faa70986cf5",
+ "reviewer": "claude-k82-pictograms",
+ "reviewedAt": "2026-11-06T10:10:20.000Z",
+ "cells": [
+  {
+   "key": "spirit_air_interdiction",
+   "subject": "a winged beast striking an overturned supply cart"
+  },
+  {
+   "key": "spirit_air_independent",
+   "subject": "a winged beast's own banner standing apart from an army banner"
+  },
+  {
+   "key": "aggr_fist",
+   "subject": "a clenched iron gauntlet"
+  },
+  {
+   "key": "aggr_care",
+   "subject": "a farrier's hammer and a hoof pick crossed"
+  },
+  {
+   "key": "aggr_aim",
+   "subject": "an arrow stuck in a straw archery target"
+  },
+  {
+   "key": "target_butt",
+   "subject": "a straw archery target with three arrows in it"
+  },
+  {
+   "key": "ledger_tally",
+   "subject": "an open ledger with rows of bronze tally bars"
+  },
+  {
+   "key": "mission_group",
+   "subject": "a winged beast, an anchor and a crate in a row"
+  },
+  {
+   "key": "status_ready",
+   "subject": "a bold bronze tick mark"
+  },
+  {
+   "key": "status_rough",
+   "subject": "a bold bronze tick mark above a jagged rock"
+  },
+  {
+   "key": "status_transfer",
+   "subject": "two bronze arrows passing each other in opposite directions"
+  },
+  {
+   "key": "day_rooster",
+   "subject": "a crowing rooster"
+  },
+  {
+   "key": "night_owl",
+   "subject": "an owl on a branch below a crescent moon"
+  },
+  {
+   "key": "day_night_both",
+   "subject": "a rooster and an owl back to back"
+  },
+  {
+   "key": "pennant_grey",
+   "subject": "a grey pennant on a short pole"
+  },
+  {
+   "key": "pennant_blue",
+   "subject": "a blue pennant on a short pole"
+  },
+  {
+   "key": "dmg_harbour",
+   "subject": "a harbour storehouse struck by a falling stone"
+  },
+  {
+   "key": "dmg_galley",
+   "subject": "a galley struck by a falling stone"
+  },
+  {
+   "key": "dmg_knight",
+   "subject": "an armoured knight struck by a falling stone"
+  },
+  {
+   "key": "dmg_flier",
+   "subject": "a winged beast pierced by an arrow"
+  },
+  {
+   "key": "dmg_skull",
+   "subject": "a bleached skull"
+  },
+  {
+   "key": "dmg_skyballista",
+   "subject": "a ballista aimed up at the sky"
+  },
+  {
+   "key": "dmg_crate",
+   "subject": "a smashed supply crate"
+  },
+  {
+   "key": "dmg_siege",
+   "subject": "a broken trebuchet"
+  },
+  {
+   "key": "dmg_wagon",
+   "subject": "a broken supply wagon on a stone road"
+  }
+ ],
+ "reject": [
+  "aggr_aim",
+  "target_butt"
+ ],
+ "textures": {
+  "gfx/interface/officer_corp/spirits/spirit_idea_battlefield_air_interdiction.dds": [
+   "spirit_air_interdiction"
+  ],
+  "gfx/interface/officer_corp/spirits/spirit_idea_independent_air_force.dds": [
+   "spirit_air_independent"
+  ],
+  "gfx/interface/strategicair/details_btn.dds": [
+   "ledger_tally"
+  ],
+  "gfx/interface/strategicair/grouped_mission_types.dds": [
+   "corps_air_rider",
+   "filter_admiral",
+   "mapicon_supply_airdrop"
+  ],
+  "gfx/interface/strategicair/wing_status_strip.dds": [
+   "status_ready",
+   "status_rough",
+   "status_transfer"
+  ],
+  "gfx/interface/strategicair/day_night.dds": [
+   "day_rooster",
+   "night_owl",
+   "day_night_both",
+   [
+    "plate_select",
+    "day_rooster"
+   ],
+   [
+    "plate_select",
+    "night_owl"
+   ],
+   [
+    "plate_select",
+    "day_night_both"
+   ]
+  ],
+  "gfx/interface/strategicair/day_night_icons.dds": [
+   "day_rooster",
+   "night_owl",
+   "day_night_both",
+   null,
+   null,
+   null
+  ],
+  "gfx/interface/naviesview/btn_toggle_day_night.dds": [
+   "day_rooster",
+   "night_owl",
+   "day_night_both"
+  ],
+  "gfx/interface/airbase_friendship_status.dds": [
+   "pennant_grey",
+   "pennant_blue"
+  ],
+  "gfx/interface/strategicair/damage_types_strip.dds": [
+   "dmg_harbour",
+   "dmg_galley",
+   "dmg_knight",
+   "dmg_flier",
+   "dmg_skull",
+   "dmg_skyballista",
+   "dmg_crate",
+   "dmg_siege",
+   null,
+   null,
+   "dmg_wagon"
+  ],
+  "gfx/interface/onmap_air_action_icon.dds": [
+   "status_transfer",
+   null,
+   "arrow_up",
+   "heading_push2"
+  ]
+ }
+}

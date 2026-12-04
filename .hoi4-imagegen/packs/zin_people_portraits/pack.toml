@@ -1,0 +1,33 @@
+schema = 1
+name = "zin_people_portraits"
+description = "ZIN peoples lane, portrait form (owner answers 245, 254, 255): one cinematic head-and-shoulders portrait per request in the painted medieval-fantasy manner, the people's own anatomy first, the people's own place and dramatic light behind. Concept pictures only (raw candidates, never installed); the picked look becomes the people's anchor and the face standard of its portrait pool."
+
+[families.gui_texture]
+look = "A painted medieval-fantasy portrait: an oil painting with the gravity and craft of the Northern Renaissance old masters (Dürer, Grünewald, Bruegel) and of classic hand-painted fantasy illustration on old novel covers: rich deep colour, strong chiaroscuro, visible brushwork and glazes, weighty, believable forms; never a modern digital painting, never a smooth CG or game-art finish, never cartoon, caricature or film make-up."
+form = [
+    "One full-bleed painting filling the whole tall {w}x{h} canvas edge to edge: a cinematic head-and-shoulders portrait of one figure, the whole head with every ear, horn, crest or helm inside the frame and a band of background above it, the head about two fifths of the picture height, the eyes at about 38% of the height, the shoulders and upper chest running off the bottom and sides; the face large and readable when the picture is shrunk to 156x210.",
+    "The anatomy of the people named in the brief comes first and is drawn as a real being of its own kind: skull, brow, jaw, teeth, nose, ears, eyes, skin or hide as the brief states them. Never a human face with features added or with recoloured skin.",
+    "Behind the figure is the people's own place named in the brief, painted soft enough not to compete with the face, with real depth, weather and light.",
+    "Dramatic motivated light from the source named in the brief, warm against cool, a rim of light separating the head from the background, strong light and shadow on the face.",
+    "Clothing, armour and ornament belong to a medieval world: wool, linen, fur, hide, leather, mail, forged iron, bronze, gold, bone; worn and used.",
+    "An invented individual: no real person, no actor and no named character from books, films or games is recreated; reference pictures show anatomy, finish and gear only, never a face to copy.",
+]
+negative = [
+    "a human face with recoloured skin, or a human with ears, tusks, horns or a beard added",
+    "a tongue stuck out of the mouth",
+    "modern clothing or objects: trench coats, lapels, buttoned high collars of modern cut, monocles, spectacles, goggles, zips, modern guns or tools",
+    "a smooth digital painting, a CG render, a game-art or trading-card finish",
+    "a cartoon, caricature, toy or mascot look, exaggerated proportions",
+    "film make-up or a film still",
+    "World of Warcraft style, bright green skin",
+    "a dull, muddy or washed-out picture",
+    "a full-body figure or a small head far from the viewer",
+    "text, letters, numbers, runes or writing",
+    "watermark or signature",
+    "a frame, border, panel or split picture",
+    "a second figure in front",
+    "a cropped head, ears or helm",
+]
+
+[families.gui_texture.processing]
+fill_canvas = true

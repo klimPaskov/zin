@@ -1,0 +1,234 @@
+{
+  "tree": "shared_nyelith",
+  "category": {
+    "id": "zin_kind_nyelith_the_count_of_the_shore",
+    "icon": "GFX_idea_zin_lighthouse",
+    "priority": 5,
+    "name": "The Count of the Shore",
+    "desc": "The Archive keeps [?zin_shared_nyelith_names_kept|0] names of a hundred, and [?zin_shared_nyelith_fading|0] more are fading. The stillness reaches [?zin_shared_nyelith_stillness|0] of a hundred along the strand, the Quiet stands at [?zin_shared_nyelith_quiet|0], and [?zin_shared_nyelith_released|0] names have been let go.",
+    "visible": [
+      "has_country_flag = zin_shared_nyelith_tide_running"
+    ]
+  },
+  "loc": {
+    "zin_kind_nyelith_tip_names_room": "The Archive can take in more names: fewer than a hundred are kept.",
+    "zin_kind_nyelith_tip_fading_some": "Some names are fading.",
+    "zin_kind_nyelith_tip_stillness_room": "The stillness has room to reach further: it stands below 100.",
+    "zin_kind_nyelith_tip_stillness_some": "The stillness still reaches the shore: it stands above 0.",
+    "zin_kind_nyelith_tip_circle_price": "The court can pay the quarter that the Circle of the Held adds to the price.",
+    "zin_kind_nyelith_tip_ferry_runs": "The ferry is open and the stillness stands below 70.",
+    "zin_kind_nyelith_tip_let_go": "The Letting Go is chosen, names are still kept and the last lamp has not gone out.",
+    "zin_kind_nyelith_tip_quiet_some": "There is a quiet to sit through: it stands above 0.",
+    "zin_kind_nyelith_tip_pay_sit": "The court can give the 25 authority that the sitting costs.",
+    "zin_kind_nyelith_tip_voice": "The Eldest speaking alone takes a quarter off this price, and the Circle of the Held adds a quarter to it.",
+    "zin_kind_nyelith_tip_read": "The names kept rise by 5, or by 10 if names are read aloud, and by 5 more for the Circle of the Held and for the Reader's Rule. Names read aloud also begin to fade, by 5.",
+    "zin_kind_nyelith_tip_copy": "The names kept rise by 5 and the fading names fall by 10. Scribes at the door add 5 names kept, and names written small save 5 more of the fading.",
+    "zin_kind_nyelith_tip_light": "The stillness rises by 5, or by 10 once the lamps burn cold, and the names kept fall by 5.",
+    "zin_kind_nyelith_tip_gutter": "The stillness falls by 5.",
+    "zin_kind_nyelith_tip_ferry": "The ferry brings in 25 authority, and 25 more with the charter, and 5 more names kept if the kin were received. Unless the quay keeps hours, a road is lit or a door stands open, 5 more names begin to fade.",
+    "zin_kind_nyelith_tip_close": "The stillness rises by 5.",
+    "zin_kind_nyelith_tip_go": "The names let go rise by 5 and the names kept fall by 5.",
+    "zin_kind_nyelith_tip_sit": "The Quiet falls by 10, or by 15 once the quiet has deepened, and 25 authority is spent."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_nyelith_read_a_name",
+      "icon": "GFX_idea_zin_book_lore",
+      "name": "Read a Name",
+      "cost": 20,
+      "desc": "The Readers go down to the Archive with a lamp, and one of them says a name aloud in the hall. The held who hear it stand a little straighter, and the Readers take that for payment.",
+      "visible": [
+        "has_country_flag = zin_shared_nyelith_ledger_open",
+        "NOT = { has_country_flag = zin_shared_nyelith_chose_release }"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nyelith_tip_names_room\n\tcheck_variable = { zin_shared_nyelith_names_kept < 100 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nyelith_tip_circle_price\n\tOR = {\n\t\tNOT = { has_country_flag = zin_shared_nyelith_circle }\n\t\thas_political_power > 24\n\t}\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_nyelith_read_name = yes",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_nyelith_one_voice }\n\tadd_political_power = 5\n}\nif = {\n\tlimit = { has_country_flag = zin_shared_nyelith_circle }\n\tadd_political_power = -5\n}",
+        "custom_effect_tooltip = zin_kind_nyelith_tip_voice",
+        "custom_effect_tooltip = zin_kind_nyelith_tip_read"
+      ],
+      "days_remove": 60,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tcheck_variable = { zin_shared_nyelith_names_kept < 80 }\n\thas_political_power > 50\n}",
+        "modifier = {\n\tadd = 10\n\tcheck_variable = { zin_shared_nyelith_names_kept < 80 }\n}",
+        "modifier = {\n\tfactor = 0.5\n\tcheck_variable = { zin_shared_nyelith_fading > 80 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_nyelith_copy_a_name",
+      "icon": "GFX_idea_zin_scroll_sealed",
+      "name": "Copy a Name",
+      "cost": 40,
+      "desc": "A scribe sets one name out fair on a slate and hangs it where the damp will not reach. The Readers hold that a name written twice is twice as hard to lose, and the damp in the Archive holds no view.",
+      "visible": [
+        "has_country_flag = zin_shared_nyelith_ledger_open",
+        "NOT = { has_country_flag = zin_shared_nyelith_chose_release }"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nyelith_tip_fading_some\n\tcheck_variable = { zin_shared_nyelith_fading > 0 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nyelith_tip_circle_price\n\tOR = {\n\t\tNOT = { has_country_flag = zin_shared_nyelith_circle }\n\t\thas_political_power > 49\n\t}\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_nyelith_copy_name = yes",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_nyelith_one_voice }\n\tadd_political_power = 10\n}\nif = {\n\tlimit = { has_country_flag = zin_shared_nyelith_circle }\n\tadd_political_power = -10\n}",
+        "custom_effect_tooltip = zin_kind_nyelith_tip_voice",
+        "custom_effect_tooltip = zin_kind_nyelith_tip_copy"
+      ],
+      "days_remove": 90,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tcheck_variable = { zin_shared_nyelith_fading > 40 }\n}",
+        "modifier = {\n\tadd = 20\n\tcheck_variable = { zin_shared_nyelith_fading > 60 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_nyelith_light_a_lamp",
+      "icon": "GFX_idea_zin_lantern_chain",
+      "name": "Light a Lamp",
+      "cost": 20,
+      "desc": "A lamp is trimmed with a name and carried out along the stair, and the stillness reaches a little further down the shore for every one that burns. The held keep the lamps, and complain of the work only to each other.",
+      "visible": [
+        "has_country_flag = zin_shared_nyelith_lamps_open",
+        "NOT = { zin_shared_nyelith_resolved = yes }"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nyelith_tip_stillness_room\n\tcheck_variable = { zin_shared_nyelith_stillness < 100 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nyelith_tip_circle_price\n\tOR = {\n\t\tNOT = { has_country_flag = zin_shared_nyelith_circle }\n\t\thas_political_power > 24\n\t}\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_nyelith_light_lamp = yes",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_nyelith_one_voice }\n\tadd_political_power = 5\n}\nif = {\n\tlimit = { has_country_flag = zin_shared_nyelith_circle }\n\tadd_political_power = -5\n}",
+        "custom_effect_tooltip = zin_kind_nyelith_tip_voice",
+        "custom_effect_tooltip = zin_kind_nyelith_tip_light"
+      ],
+      "days_remove": 45,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tcheck_variable = { zin_shared_nyelith_stillness < 55 }\n\tNOT = { has_country_flag = zin_shared_nyelith_ward_sworn }\n}",
+        "modifier = {\n\tfactor = 0.3\n\tcheck_variable = { zin_shared_nyelith_names_kept < 25 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_nyelith_let_a_lamp_gutter",
+      "icon": "GFX_idea_zin_glyph_fading",
+      "name": "Let a Lamp Gutter",
+      "cost": 0,
+      "desc": "A lamp on the far stair is left to gutter, and the stillness draws back a little from the strand. The Readers say the shore will manage, and so far it has.",
+      "visible": [
+        "has_country_flag = zin_shared_nyelith_lamps_open",
+        "NOT = { zin_shared_nyelith_resolved = yes }"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nyelith_tip_stillness_some\n\tcheck_variable = { zin_shared_nyelith_stillness > 0 }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_nyelith_let_lamp_gutter = yes",
+        "custom_effect_tooltip = zin_kind_nyelith_tip_gutter"
+      ],
+      "days_remove": 30,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tOR = {\n\t\thas_country_flag = zin_shared_nyelith_pilgrims\n\t\thas_country_flag = zin_shared_nyelith_scribes_welcome\n\t}\n\tNOT = { has_country_flag = zin_shared_nyelith_ferry_open }\n\tcheck_variable = { zin_shared_nyelith_stillness > 65 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_nyelith_run_the_ferry",
+      "icon": "GFX_idea_zin_ship_voyage",
+      "name": "Run the Ferry",
+      "cost": 25,
+      "desc": "The ferry goes across with its toll-box and its single lantern and comes back with strangers who ask a great many questions about the weather. The ferryman has learnt to answer all of those and none of the ones about the shore.",
+      "visible": [
+        "has_country_flag = zin_shared_nyelith_ferry_open",
+        "NOT = { has_country_flag = zin_shared_nyelith_chose_release }"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nyelith_tip_ferry_runs\n\tzin_shared_nyelith_ferry_can_run = yes\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_nyelith_run_ferry = yes",
+        "custom_effect_tooltip = zin_kind_nyelith_tip_ferry"
+      ],
+      "days_remove": 60,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_shared_nyelith_fading < 50 }\n}",
+        "modifier = {\n\tadd = 30\n\thas_country_flag = zin_shared_nyelith_ferry_hours\n}",
+        "modifier = {\n\tfactor = 0.2\n\tcheck_variable = { zin_shared_nyelith_fading > 75 }\n\tNOT = { has_country_flag = zin_shared_nyelith_ferry_hours }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_nyelith_close_the_landing",
+      "icon": "GFX_idea_zin_harbour_lake",
+      "name": "Close the Landing",
+      "cost": 0,
+      "desc": "The landing is chained at dusk and the ferryman sent home to his supper, and the stillness gathers a little closer in. Visitors are told the tide is wrong, which is true of most tides.",
+      "visible": [
+        "has_country_flag = zin_shared_nyelith_ferry_open",
+        "NOT = { has_country_flag = zin_shared_nyelith_chose_release }"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nyelith_tip_stillness_room\n\tcheck_variable = { zin_shared_nyelith_stillness < 100 }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_nyelith_close_landing = yes",
+        "custom_effect_tooltip = zin_kind_nyelith_tip_close"
+      ],
+      "days_remove": 30,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tcheck_variable = { zin_shared_nyelith_fading > 60 }\n\tNOT = { has_country_flag = zin_shared_nyelith_ferry_hours }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_nyelith_let_a_name_go",
+      "icon": "GFX_idea_zin_chain_broken",
+      "name": "Let a Name Go",
+      "cost": 0,
+      "desc": "A name is spoken for the last time at the Lamp, and the shore is a little emptier afterwards. Nobody can say where it went, and the Readers have the manners not to guess.",
+      "visible": [
+        "has_country_flag = zin_shared_nyelith_release_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nyelith_tip_let_go\n\tzin_shared_nyelith_can_let_go = yes\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_nyelith_let_name_go = yes",
+        "custom_effect_tooltip = zin_kind_nyelith_tip_go"
+      ],
+      "days_remove": 30,
+      "ai_will_do": [
+        "base = 0"
+      ]
+    },
+    {
+      "id": "zin_kind_nyelith_sit_with_the_kept",
+      "icon": "GFX_idea_zin_ring_doors",
+      "name": "Sit with the Kept",
+      "cost": 0,
+      "desc": "A Reader sits through the evening with the kept at their windows and talks to them of their own names, and about half of them answer to it. It is dull work, and the Readers take turns.",
+      "visible": [
+        "has_country_flag = zin_shared_nyelith_keeping_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nyelith_tip_quiet_some\n\tcheck_variable = { zin_shared_nyelith_quiet > 0 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nyelith_tip_pay_sit\n\thas_political_power > 24\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_nyelith_sit_with_kept = yes",
+        "custom_effect_tooltip = zin_kind_nyelith_tip_sit"
+      ],
+      "days_remove": 60,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 50\n\tcheck_variable = { zin_shared_nyelith_quiet > 40 }\n}",
+        "modifier = {\n\tadd = 20\n\tcheck_variable = { zin_shared_nyelith_quiet > 70 }\n}",
+        "modifier = {\n\tfactor = 0.5\n\thas_political_power < 50\n}"
+      ]
+    }
+  ]
+}

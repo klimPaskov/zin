@@ -1,0 +1,943 @@
+{
+ "id": "meqqar",
+ "name": "Shell Speech",
+ "endonym": "Meqqar",
+ "family": "isolate",
+ "parent": null,
+ "status": "living",
+ "summary": "The hissing, knocking speech of the shell-folk, made by vapour against the inside of a shell: hard q and k, doubled where the vapour strikes twice, and only the vowels a, e and o. Names end shut with a click, in -ar, -eq or -qqa. A sulvaith takes a new name when it leaves one shell for another.",
+ "speakers": [
+  "Ilathel",
+  "Melmeq",
+  "Ilamola",
+  "Korasuna"
+ ],
+ "script": {
+  "name": "Shell-knocks",
+  "feel": "patterns of taps made on a hollow shell and counted in pebbles; men write the speech in the Common hand",
+  "status": "P"
+ },
+ "sound": {
+  "consonants": "q qq k kk t tt r l m n",
+  "vowels": "a e o",
+  "diphthongs": "",
+  "syllable": "CV(C)",
+  "codas": "q k t r l m",
+  "stress": "the doubled consonant",
+  "orthography": "q is a click at the back of the mouth. A doubled consonant is a hard, held stop.",
+  "rules": [
+   "no s, no h, no i or u",
+   "every name has a q, a kk or a tt",
+   "names end in -ar -eq -qqa or a hard stop",
+   "a doubled consonant never starts a word"
+  ],
+  "signature": [
+   "q",
+   "qq",
+   "kk",
+   "ends in -ar -eq -qqa"
+  ]
+ },
+ "morphology": {
+  "order": "mod-head",
+  "join": "closed",
+  "junction": {
+   "vv": "elide-left",
+   "cc": "link-if:e",
+   "maxC": 2
+  },
+  "junction_person": {
+   "vv": "elide-left",
+   "cc": "link-if:e",
+   "maxC": 2
+  },
+  "bound_stem_strip": null,
+  "notes": "A modifier takes a final vowel before the head. The plural is the head said twice, once in speech and never in writing."
+ },
+ "sound_laws": null,
+ "elements": {
+  "river": {
+   "form": "marq",
+   "bound": "marqa",
+   "tags": [
+    "f",
+    "w"
+   ],
+   "origin": "native"
+  },
+  "mountain": {
+   "form": "kortar",
+   "bound": "korta",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "lake": {
+   "form": "qelm",
+   "bound": "qelmo",
+   "tags": [
+    "f",
+    "w",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "valley": {
+   "form": "tekar",
+   "bound": "teka",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "forest": {
+   "form": "orqet",
+   "bound": "orqe",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "ford": {
+   "form": "rakket",
+   "bound": "rakke",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "hill": {
+   "form": "tokk",
+   "bound": "tokka",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "coast": {
+   "form": "melqat",
+   "bound": "melqa",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "island": {
+   "form": "kettaq",
+   "bound": "ketta",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "bridge": {
+   "form": "tarreq",
+   "bound": "tarre",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "wall": {
+   "form": "kortek",
+   "bound": "korte",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "fort": {
+   "form": "qattar",
+   "bound": "qatta",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "hall": {
+   "form": "ormekk",
+   "bound": "orme",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "high": {
+   "form": "oqar",
+   "bound": "oqa",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "low": {
+   "form": "rotel",
+   "bound": "rote",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "old": {
+   "form": "kemmar",
+   "bound": "kemma",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "new": {
+   "form": "toqer",
+   "bound": "toqe",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "red": {
+   "form": "rekkaq",
+   "bound": "rekka",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "white": {
+   "form": "alqet",
+   "bound": "alqe",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "dark": {
+   "form": "morkat",
+   "bound": "morka",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "bright": {
+   "form": "teqol",
+   "bound": "teqo",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "holy": {
+   "form": "oraqer",
+   "bound": "oraqe",
+   "tags": [
+    "q",
+    "s"
+   ],
+   "origin": "native"
+  },
+  "king": {
+   "form": "qorrat",
+   "bound": "qorra",
+   "tags": [
+    "r"
+   ],
+   "origin": "native"
+  },
+  "queen": {
+   "form": "mereq",
+   "bound": "mere",
+   "tags": [
+    "r"
+   ],
+   "origin": "native"
+  },
+  "stone": {
+   "form": "toqqor",
+   "bound": "toqqo",
+   "tags": [
+    "m",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "iron": {
+   "form": "qatok",
+   "bound": "qato",
+   "tags": [
+    "m"
+   ],
+   "origin": "native"
+  },
+  "gold": {
+   "form": "melkeq",
+   "bound": "melke",
+   "tags": [
+    "m"
+   ],
+   "origin": "native"
+  },
+  "shell": {
+   "form": "qorak",
+   "bound": "qora",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "crab": {
+   "form": "karqet",
+   "bound": "karqe",
+   "tags": [
+    "a"
+   ],
+   "origin": "native"
+  },
+  "claw": {
+   "form": "takkel",
+   "bound": "takke",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "sand": {
+   "form": "tarem",
+   "bound": "tare",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "water": {
+   "form": "oqel",
+   "bound": "oqe",
+   "tags": [
+    "w"
+   ],
+   "origin": "native"
+  },
+  "reed": {
+   "form": "rettar",
+   "bound": "retta",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "coral": {
+   "form": "qemmat",
+   "bound": "qemma",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "burrow": {
+   "form": "rokal",
+   "bound": "roka",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "moon": {
+   "form": "qamel",
+   "bound": "qame",
+   "tags": [
+    "s",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "night": {
+   "form": "kerot",
+   "bound": "kero",
+   "tags": [
+    "q",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "north": {
+   "form": "qetal",
+   "bound": "qeta",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "south": {
+   "form": "mokar",
+   "bound": "moka",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "east": {
+   "form": "tarok",
+   "bound": "taro",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "west": {
+   "form": "relat",
+   "bound": "rela",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "great": {
+   "form": "ammeq",
+   "bound": "amme",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "small": {
+   "form": "tekel",
+   "bound": "teke",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "deep": {
+   "form": "olqen",
+   "bound": "olqe",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "gate": {
+   "form": "taqar",
+   "bound": "taqa",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "house": {
+   "form": "kottar",
+   "bound": "kotta",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "pool": {
+   "form": "tamel",
+   "bound": "tame",
+   "tags": [
+    "f",
+    "w"
+   ],
+   "origin": "native"
+  },
+  "tide": {
+   "form": "mekkar",
+   "bound": "mekka",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "clawmark": {
+   "form": "qokkal",
+   "bound": "qokka",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "hermit": {
+   "form": "meqtor",
+   "bound": "meqto",
+   "tags": [
+    "a"
+   ],
+   "origin": "native"
+  },
+  "spiral": {
+   "form": "oltar",
+   "bound": "olta",
+   "tags": [
+    "s"
+   ],
+   "origin": "native"
+  },
+  "knock": {
+   "form": "tokqel",
+   "bound": "tokqe",
+   "tags": [
+    "s"
+   ],
+   "origin": "native"
+  }
+ },
+ "suffixes": {
+  "settlement": [
+   {
+    "form": "ar",
+    "weight": 3,
+    "gloss": "place"
+   },
+   {
+    "form": "eq",
+    "weight": 3,
+    "gloss": "shell"
+   },
+   {
+    "form": "qqa",
+    "weight": 2,
+    "gloss": "hollow"
+   },
+   {
+    "form": "ok",
+    "weight": 2,
+    "gloss": "den"
+   }
+  ],
+  "region": [
+   {
+    "form": "ara",
+    "weight": 3,
+    "gloss": "shore"
+   },
+   {
+    "form": "qqa",
+    "weight": 2,
+    "gloss": "country"
+   }
+  ],
+  "river": [
+   {
+    "form": "eq",
+    "weight": 3,
+    "gloss": "flow"
+   }
+  ],
+  "sea": [
+   {
+    "form": "qqar",
+    "weight": 2,
+    "gloss": "water"
+   }
+  ],
+  "mountain": [
+   {
+    "form": "kar",
+    "weight": 3,
+    "gloss": "height"
+   }
+  ]
+ },
+ "suffix_kind_for": {
+  "settlement": "settlement",
+  "region": "region",
+  "river": "river",
+  "lake": "river",
+  "sea": "sea",
+  "mountain": "mountain",
+  "site": "settlement"
+ },
+ "person": {
+  "male": {
+   "stems": [
+    "qor",
+    "tak",
+    "mer",
+    "kot",
+    "rol",
+    "kem",
+    "tol",
+    "nem",
+    "lar",
+    "ekk",
+    "mekk",
+    "rakk",
+    "teq",
+    "att",
+    "ner",
+    "qar"
+   ],
+   "endings": [
+    "ar",
+    "eq",
+    "ok",
+    "el",
+    "or",
+    "am",
+    "en"
+   ]
+  },
+  "female": {
+   "stems": [
+    "qer",
+    "mel",
+    "tok",
+    "kem",
+    "nol",
+    "lar",
+    "akk",
+    "tem",
+    "kor",
+    "ner"
+   ],
+   "endings": [
+    "a",
+    "ela",
+    "ata",
+    "ora",
+    "qqa"
+   ]
+  },
+  "house": {
+   "style": "none",
+   "stems": [],
+   "suffixes": []
+  },
+  "patronymic": {
+   "forms": [],
+   "rule": "None; a sulvaith is known by the shell it holds, and a shell is the name of its finder."
+  },
+  "epithets": [
+   [
+    "ammeq",
+    "the great"
+   ],
+   [
+    "tekel",
+    "the small"
+   ],
+   [
+    "olqen",
+    "the deep"
+   ],
+   [
+    "kemmar",
+    "the old"
+   ],
+   [
+    "toqer",
+    "the new"
+   ],
+   [
+    "rekkaq",
+    "the red"
+   ],
+   [
+    "alqet",
+    "the white"
+   ],
+   [
+    "morkat",
+    "the dark"
+   ]
+  ],
+  "titles": {
+   "ruler_m": "Shell-Warden",
+   "ruler_f": "Shell-Mother",
+   "keeper": "Pool-Keeper"
+  },
+  "notes": "A sulvaith names itself anew with each shell and may keep the name of an old shell as a boast."
+ },
+ "established_names": [
+  {
+   "name": "Ilathel",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  },
+  {
+   "name": "Melmeq",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  },
+  {
+   "name": "Ilamola",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  },
+  {
+   "name": "Korasuna",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  }
+ ],
+ "samples": {
+  "places": [
+   {
+    "name": "Kemmarakket",
+    "recipe": "old ford",
+    "gloss": "old ford"
+   },
+   {
+    "name": "Mereqattar",
+    "recipe": "queen fort",
+    "gloss": "queen fort"
+   },
+   {
+    "name": "Rekkakortaqqa",
+    "recipe": "red mountain +qqa",
+    "gloss": "red mountain -country"
+   },
+   {
+    "name": "Tokkorqet",
+    "recipe": "hill forest",
+    "gloss": "hill forest"
+   },
+   {
+    "name": "Qetaqelm",
+    "recipe": "north lake",
+    "gloss": "north lake"
+   },
+   {
+    "name": "Teqoqel",
+    "recipe": "bright water",
+    "gloss": "bright water"
+   },
+   {
+    "name": "Rekkoqel",
+    "recipe": "red water",
+    "gloss": "red water"
+   },
+   {
+    "name": "Meretokk",
+    "recipe": "queen hill",
+    "gloss": "queen hill"
+   },
+   {
+    "name": "Qetorqet",
+    "recipe": "north forest",
+    "gloss": "north forest"
+   },
+   {
+    "name": "Ormekk",
+    "recipe": "+eq hall",
+    "gloss": "-shell hall"
+   },
+   {
+    "name": "Korteq",
+    "recipe": "mountain +eq",
+    "gloss": "mountain -shell"
+   },
+   {
+    "name": "Tametekar",
+    "recipe": "pool valley +ar",
+    "gloss": "pool valley -place"
+   },
+   {
+    "name": "Kemmatakkok",
+    "recipe": "old claw +ok",
+    "gloss": "old claw -den"
+   },
+   {
+    "name": "Teqorqara",
+    "recipe": "bright forest +ara",
+    "gloss": "bright forest -shore"
+   },
+   {
+    "name": "Toqeqelm",
+    "recipe": "new lake",
+    "gloss": "new lake"
+   },
+   {
+    "name": "Tekamarq",
+    "recipe": "valley river",
+    "gloss": "valley river"
+   },
+   {
+    "name": "Oqaqelm",
+    "recipe": "high lake",
+    "gloss": "high lake"
+   },
+   {
+    "name": "Meretekar",
+    "recipe": "queen valley",
+    "gloss": "queen valley"
+   },
+   {
+    "name": "Oqorqet",
+    "recipe": "high forest",
+    "gloss": "high forest"
+   },
+   {
+    "name": "Melqaqattar",
+    "recipe": "coast fort",
+    "gloss": "coast fort"
+   },
+   {
+    "name": "Kemmormekk",
+    "recipe": "old hall",
+    "gloss": "old hall"
+   },
+   {
+    "name": "Tekok",
+    "recipe": "valley +ok",
+    "gloss": "valley -den"
+   },
+   {
+    "name": "Qelmara",
+    "recipe": "lake +ara",
+    "gloss": "lake -shore"
+   },
+   {
+    "name": "Olqemelqara",
+    "recipe": "deep coast +ara",
+    "gloss": "deep coast -shore"
+   },
+   {
+    "name": "Kettoqel",
+    "recipe": "island water",
+    "gloss": "island water"
+   },
+   {
+    "name": "Rotoqel",
+    "recipe": "low water",
+    "gloss": "low water"
+   },
+   {
+    "name": "Qamemarq",
+    "recipe": "moon river",
+    "gloss": "moon river"
+   },
+   {
+    "name": "Rakkemarq",
+    "recipe": "ford river",
+    "gloss": "ford river"
+   },
+   {
+    "name": "Teqotekar",
+    "recipe": "bright valley",
+    "gloss": "bright valley"
+   },
+   {
+    "name": "Oraqemelqaqqa",
+    "recipe": "holy coast +qqa",
+    "gloss": "holy coast -country"
+   }
+  ],
+  "persons": [
+   {
+    "name": "Qorar",
+    "recipe": "G qor+ar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Takar",
+    "recipe": "G tak+ar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Merar",
+    "recipe": "G mer+ar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Kotar",
+    "recipe": "G kot+ar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Rolar",
+    "recipe": "G rol+ar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Kemar",
+    "recipe": "G kem+ar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Tolar",
+    "recipe": "G tol+ar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Nemar",
+    "recipe": "G nem+ar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Larar",
+    "recipe": "G lar+ar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Ekkar",
+    "recipe": "G ekk+ar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Qera",
+    "recipe": "F qer+a",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Melata",
+    "recipe": "F mel+ata",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Tokeqqa",
+    "recipe": "F tok+qqa",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Kemela",
+    "recipe": "F kem+ela",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Nolora",
+    "recipe": "F nol+ora",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Lara",
+    "recipe": "F lar+a",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Akkata",
+    "recipe": "F akk+ata",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Temeqqa",
+    "recipe": "F tem+qqa",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Korela",
+    "recipe": "F kor+ela",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Nerora",
+    "recipe": "F ner+ora",
+    "gloss": "given name, female"
+   }
+  ]
+ },
+ "measured_capacity": {
+  "places": 2500,
+  "persons": 500
+ }
+}

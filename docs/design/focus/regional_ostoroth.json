@@ -1,0 +1,5099 @@
+{
+ "id": "regional_ostoroth",
+ "tier": "regional",
+ "countries": [
+  "Ostoroth"
+ ],
+ "pending": "tier_b_east_places.json",
+ "summary": "The lake and canal crown: a Saraun held to be the lake's own son, a court of House, scribes and readers, the canal rolls of the Ithar plain and the patience to buy what others fight for.",
+ "spirits": {
+  "lake_born": {
+   "name": "Son of the Lake",
+   "desc": "The people hold that the lake itself bore the Saraun, and they do not easily doubt him.",
+   "modifier": {
+    "stability_factor": 0.05,
+    "drift_defence_factor": 0.2
+   }
+  },
+  "rolls_offices": {
+   "name": "Offices by the Rolls",
+   "desc": "Every office goes to a man who can read its rolls.",
+   "modifier": {
+    "political_power_gain": 0.1
+   }
+  },
+  "scribes_lead": {
+   "name": "The Rolls Come First",
+   "desc": "The college of Luin-eth sets the realm's measure.",
+   "modifier": {
+    "production_speed_buildings_factor": 0.1,
+    "supply_consumption_factor": 0.05
+   }
+  },
+  "generals_saraun": {
+   "name": "The Saraun Among the Tents",
+   "desc": "The lake's son rides with the host.",
+   "modifier": {
+    "army_attack_factor": 0.05,
+    "war_support_factor": 0.05
+   }
+  },
+  "scribal_state": {
+   "name": "The Examined State",
+   "desc": "Nothing is done twice because nothing is done unrecorded.",
+   "modifier": {
+    "stability_factor": 0.05,
+    "consumer_goods_factor": -0.05
+   }
+  },
+  "unstained_scales": {
+   "name": "Clean Hands",
+   "desc": "Both sides of the wells war come to us to trade.",
+   "modifier": {
+    "trade_opinion_factor": 0.1,
+    "drift_defence_factor": 0.1
+   }
+  },
+  "lake_charter": {
+   "name": "Our Seal on the Lake Road",
+   "desc": "The barges of the Lake Road carry the lake crown's own seal and pay its tolls.",
+   "modifier": {
+    "political_power_gain": 0.1,
+    "consumer_goods_factor": -0.03
+   }
+  },
+  "wine_tithe": {
+   "name": "The Rift Wine Tithe",
+   "desc": "The wine that goes down to the elves pays at Nethisar first.",
+   "modifier": {
+    "consumer_goods_factor": -0.03
+   }
+  },
+  "heir_kept": {
+   "name": "A Scribe in Ithmar",
+   "desc": "Ithmar's heir was taught our letters and keeps our ways.",
+   "modifier": {
+    "political_power_gain": 0.05,
+    "enemy_operative_detection_chance_factor": 0.1
+   }
+  },
+  "salt_tax": {
+   "name": "The Salt Under Seal",
+   "desc": "A scribe stands at every salt scale.",
+   "modifier": {
+    "consumer_goods_factor": -0.03,
+    "stability_factor": -0.02
+   }
+  },
+  "canal_saraunate": {
+   "name": "The Canal Saraunate",
+   "desc": "The old rolls are whole again.",
+   "modifier": {
+    "stability_factor": 0.05,
+    "production_speed_buildings_factor": 0.05
+   }
+  },
+  "tarkia": {
+   "name": "The Bridge Kingdom's Heirs",
+   "desc": "The title of the Eastern Stair is held by the lake crown.",
+   "modifier": {
+    "political_power_gain": 0.1,
+    "war_support_factor": 0.05
+   }
+  },
+  "canal_frontier": {
+   "name": "The Canal Guard",
+   "desc": "Small forts watch the grass from the last ditch.",
+   "modifier": {
+    "army_core_defence_factor": 0.05
+   }
+  },
+  "temples_licensed": {
+   "name": "Temples Under Seal",
+   "desc": "No temple lends without the scribes' leave.",
+   "modifier": {
+    "drift_defence_factor": 0.2,
+    "stability_factor": 0.03
+   }
+  },
+  "ithar_fleet": {
+   "name": "The Ithar Fleet",
+   "desc": "River and canal carry the host.",
+   "modifier": {
+    "army_speed_factor": 0.05,
+    "supply_consumption_factor": -0.05
+   }
+  },
+  "cut_defended": {
+   "name": "The Gates That Flood",
+   "desc": "The lock-gates of the Great Cut are as good as an army.",
+   "modifier": {
+    "army_core_defence_factor": 0.1
+   }
+  },
+  "granary_plain": {
+   "name": "The Granary Plain",
+   "desc": "Fields along the Second Cut feed the Lake Road.",
+   "modifier": {
+    "monthly_population": 0.05,
+    "consumer_goods_factor": -0.03
+   }
+  },
+  "quiet_centuries": {
+   "name": "The Quiet Centuries",
+   "desc": "Nothing happens on the lake, and the lake prospers.",
+   "modifier": {
+    "consumer_goods_factor": -0.1,
+    "research_speed_factor": 0.05
+   }
+  },
+  "cedar_stair": {
+   "name": "Tolls of the Cedar Stair",
+   "desc": "Cedar and strange goods pay at the passes.",
+   "modifier": {
+    "political_power_gain": 0.05,
+    "trade_opinion_factor": 0.1
+   }
+  },
+  "far_quays": {
+   "name": "Quays on the Far Coast",
+   "desc": "A scribe's factor sits where the strange ships land.",
+   "modifier": {
+    "consumer_goods_factor": -0.02,
+    "research_speed_factor": 0.03
+   }
+  },
+  "fair_omen": {
+   "name": "A Fair Omen",
+   "desc": "The white over the water was thin and bright.",
+   "modifier": {
+    "stability_factor": 0.05
+   },
+   "icon": "miracle_light"
+  },
+  "ill_omen": {
+   "name": "An Ill Omen",
+   "desc": "The white over the water was thick and brown.",
+   "modifier": {
+    "stability_factor": -0.03
+   },
+   "icon": "grave_field"
+  },
+  "lake_awe": {
+   "name": "Awe of the Lake",
+   "desc": "He stood in the boiling water and came out.",
+   "modifier": {
+    "war_support_factor": 0.1,
+    "stability_factor": 0.1
+   },
+   "icon": "ward_circle"
+  },
+  "lantern_relit": {
+   "name": "The Lantern Relit",
+   "desc": "A new house holds the lantern, and remembers who gave it.",
+   "modifier": {
+    "political_power_gain": 0.1,
+    "stability_factor": -0.03
+   },
+   "icon": "lantern_chain"
+  }
+ },
+ "events": {
+  "showing": {
+   "n": 1,
+   "title": "The Showing at Nethisar",
+   "desc": "The Saraun walks down the terraces into the lake, and the shore holds its breath. The readers wait to say what the water says.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Stand in the water.",
+     "effects": [
+      {
+       "call": "zin_regional_ostoroth_read_omen"
+      }
+     ],
+     "ai_chance": {
+      "base": 90
+     }
+    },
+    {
+     "name": "Let the day be short.",
+     "effects": [
+      {
+       "call": "zin_regional_ostoroth_add_divinity",
+       "args": {
+        "value": -5
+       }
+      },
+      {
+       "political_power": 25
+      }
+     ],
+     "ai_chance": {
+      "base": 10
+     }
+    }
+   ]
+  },
+  "showing_boiling": {
+   "n": 2,
+   "title": "The Water Boils at the Showing",
+   "desc": "The day of the showing comes in a year of white fog, and the water at the foot of the terraces is too hot for a hand.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Stand in the boiling lake.",
+     "effects": [
+      {
+       "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_boiling_rite }\n\trandom = {\n\t\tchance = 10\n\t\tkill_country_leader = yes\n\t}\n\tzin_regional_ostoroth_add_divinity_boiled_rite = yes\n}\nelse = {\n\trandom = {\n\t\tchance = 20\n\t\tkill_country_leader = yes\n\t}\n\tzin_regional_ostoroth_add_divinity_boiled = yes\n}"
+      }
+     ],
+     "ai_chance": {
+      "base": 70
+     }
+    },
+    {
+     "name": "Stay ashore.",
+     "effects": [
+      {
+       "call": "zin_regional_ostoroth_add_divinity",
+       "args": {
+        "value": -25
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    }
+   ]
+  },
+  "lantern_afloat": {
+   "n": 3,
+   "title": "The Lantern on the Lake",
+   "desc": "The readers have set the lantern on the water. The whole shore watches where it drifts, and some of the shore intends to help it.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Let the lake choose.",
+     "effects": [
+      {
+       "call": "zin_regional_ostoroth_lake_chooses"
+      }
+     ],
+     "ai_chance": {
+      "base": 70
+     }
+    },
+    {
+     "name": "Steer it to a scribe's house.",
+     "effects": [
+      {
+       "political_power": -100
+      },
+      {
+       "call": "zin_regional_ostoroth_steered_found_out"
+      },
+      {
+       "call": "zin_regional_ostoroth_new_house_scribes"
+      }
+     ],
+     "ai_chance": {
+      "base": 15,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "variable": {
+           "name": "political_power",
+           "below": 100
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Steer it to a captain of the House.",
+     "effects": [
+      {
+       "political_power": -100
+      },
+      {
+       "call": "zin_regional_ostoroth_steered_found_out"
+      },
+      {
+       "call": "zin_regional_ostoroth_new_house_general"
+      }
+     ],
+     "ai_chance": {
+      "base": 15,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "variable": {
+           "name": "political_power",
+           "below": 100
+          }
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "name_lent": {
+   "n": 4,
+   "title": "Whose Side Takes the Lantern",
+   "desc": "Envoys of both great crowns wait at the quay, each certain that the lantern's name is theirs already.",
+   "picture": "generic_war",
+   "options": [
+    {
+     "name": "The riders of the Eighth Well.",
+     "effects": [
+      {
+       "event_for": {
+        "country": "Noris",
+        "key": "name_received"
+       }
+      },
+      {
+       "flag": "zin_regional_ostoroth_name_noris"
+      },
+      {
+       "opinion": {
+        "target": "Stabilo",
+        "modifier": "name_refused"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 50
+     }
+    },
+    {
+     "name": "The measures of Stabilo.",
+     "effects": [
+      {
+       "event_for": {
+        "country": "Stabilo",
+        "key": "name_received"
+       }
+      },
+      {
+       "flag": "zin_regional_ostoroth_name_stabilo"
+      },
+      {
+       "opinion": {
+        "target": "Noris",
+        "modifier": "name_refused"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 50
+     }
+    }
+   ]
+  },
+  "name_received": {
+   "n": 5,
+   "title": "The Lantern's Name",
+   "desc": "Ostoroth offers to lend us the name of its lantern, so that our war may be called holy on the Lake Road.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Take it.",
+     "effects": [
+      {
+       "war_support": 0.05
+      },
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "name_taken",
+        "both_ways": true
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 80
+     }
+    },
+    {
+     "name": "We fight in our own name.",
+     "effects": [],
+     "ai_chance": {
+      "base": 20
+     }
+    }
+   ]
+  },
+  "weighers_ruling": {
+   "n": 6,
+   "title": "The Weighers Give Judgment",
+   "desc": "The weighers have hung the deed in the balance and the other side's claim against it. Their ruling is read aloud in the court.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "The deed stands.",
+     "effects": [
+      {
+       "flag": "zin_regional_ostoroth_saelia_judged"
+      },
+      {
+       "claims_on": "Delbiz"
+      },
+      {
+       "political_power": 50
+      }
+     ],
+     "ai_chance": {
+      "base": 50
+     }
+    },
+    {
+     "name": "The shore is ours as a subject.",
+     "effects": [
+      {
+       "flag": "zin_regional_ostoroth_saelia_judged"
+      },
+      {
+       "puppet": "realm:saelia",
+       "needs": [
+        "realm:saelia"
+       ]
+      },
+      {
+       "stability": 0.03
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    },
+    {
+     "name": "Declare the deed void and be thanked.",
+     "effects": [
+      {
+       "stability": 0.02
+      },
+      {
+       "opinion": {
+        "target": "realm:saelia",
+        "modifier": "deed_void",
+        "both_ways": true
+       },
+       "needs": [
+        "realm:saelia"
+       ]
+      }
+     ],
+     "ai_chance": {
+      "base": 20
+     }
+    }
+   ]
+  },
+  "oracle_warning": {
+   "n": 7,
+   "title": "The Readers See a Season Ahead",
+   "desc": "The readers say that something is coming over the water before the next thaw, and that a gift to the lake might turn it away.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Make the gift.",
+     "effects": [
+      {
+       "political_power": -50
+      },
+      {
+       "flag": "zin_regional_ostoroth_warded_off"
+      },
+      {
+       "stability": 0.02
+      }
+     ],
+     "ai_chance": {
+      "base": 60
+     }
+    },
+    {
+     "name": "Wait and see.",
+     "effects": [],
+     "ai_chance": {
+      "base": 40
+     }
+    }
+   ]
+  },
+  "elder_letter": {
+   "n": 8,
+   "title": "The Elder Line's Letter",
+   "desc": "The letter names the lake as the Elder Line's own and the Saraun's house as the lantern's mistake.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Answer it with honour.",
+     "effects": [
+      {
+       "call": "zin_regional_ostoroth_add_claim",
+       "args": {
+        "value": -10
+       }
+      },
+      {
+       "political_power": -25
+      }
+     ],
+     "ai_chance": {
+      "base": 50,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "rule": {
+           "name": "zin_rule_historical_path",
+           "option": "HISTORICAL"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Burn it in the square.",
+     "effects": [
+      {
+       "call": "zin_regional_ostoroth_add_claim",
+       "args": {
+        "value": 10
+       }
+      },
+      {
+       "war_support": 0.03
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    },
+    {
+     "name": "Leave it unanswered.",
+     "effects": [
+      {
+       "call": "zin_regional_ostoroth_add_claim",
+       "args": {
+        "value": 5
+       }
+      },
+      {
+       "political_power": 25
+      }
+     ],
+     "ai_chance": {
+      "base": 20
+     }
+    }
+   ]
+  },
+  "proof_found": {
+   "n": 9,
+   "title": "The Proof of the First Lantern",
+   "desc": "In a cellar of Luin-eth a clerk finds the proof that a hand under the water pushed the first lantern toward the house of Thessar.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Burn it.",
+     "effects": [
+      {
+       "call": "zin_regional_ostoroth_add_claim",
+       "args": {
+        "value": -40
+       }
+      },
+      {
+       "flag": "zin_regional_ostoroth_proof_burned"
+      }
+     ],
+     "ai_chance": {
+      "base": 70
+     }
+    },
+    {
+     "name": "Keep it.",
+     "effects": [
+      {
+       "flag": "zin_regional_ostoroth_proof_kept"
+      },
+      {
+       "political_power": 50
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    }
+   ]
+  },
+  "heir_succeeds": {
+   "n": 10,
+   "title": "A King in Ithmar",
+   "desc": "The old king of Ithmar is dead. The man who succeeds him learned his letters at our college and writes to us in a fine hand.",
+   "picture": "generic_peace",
+   "options": [
+    {
+     "name": "Send our blessing.",
+     "effects": [
+      {
+       "political_power": 50
+      },
+      {
+       "stability": 0.02
+      }
+     ],
+     "ai_chance": {
+      "base": 90
+     }
+    },
+    {
+     "name": "Send him a bill for his schooling.",
+     "effects": [
+      {
+       "political_power": 100
+      },
+      {
+       "stability": -0.02
+      }
+     ],
+     "ai_chance": {
+      "base": 10
+     }
+    }
+   ]
+  },
+  "salt_strike": {
+   "n": 11,
+   "title": "The Salt Guilds Strike",
+   "desc": "Aiseth's boatmen have tied up their boats rather than let a scribe stand at the scales.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Lower the tax.",
+     "effects": [
+      {
+       "political_power": -25
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Break the strike.",
+     "effects": [
+      {
+       "manpower": -500
+      },
+      {
+       "army_experience": 10
+      },
+      {
+       "stability": -0.02
+      }
+     ],
+     "ai_chance": {
+      "base": 60
+     }
+    }
+   ]
+  },
+  "scribes_arrive": {
+   "n": 12,
+   "title": "Scribes at the Archive",
+   "desc": "A company of scribes from Ostoroth has come to copy our oldest rolls. They are very polite and very slow.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Let them copy.",
+     "effects": [
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "archives_open",
+        "both_ways": true
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 60,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "rule": {
+           "name": "zin_rule_historical_path",
+           "option": "HISTORICAL"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Send them home.",
+     "effects": [
+      {
+       "raw": "FROM = { clr_country_flag = zin_regional_ostoroth_scribes_abroad }"
+      },
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "scribes_expelled"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    }
+   ]
+  },
+  "marriage_offered": {
+   "n": 13,
+   "title": "A Match from the Lake",
+   "desc": "Ostoroth offers a marriage into our house, with grain and cedar for a dowry.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Accept the match.",
+     "effects": [
+      {
+       "raw": "FROM = {\n\tset_country_flag = zin_regional_ostoroth_heir_claim\n\tadd_to_variable = { zin_ostoroth_line = 20 }\n}"
+      },
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "match_made",
+        "both_ways": true
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Our house marries closer to home.",
+     "effects": [
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "match_refused"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 60
+     }
+    }
+   ]
+  },
+  "harvests_offered": {
+   "n": 14,
+   "title": "Three Harvests Returned",
+   "desc": "Ostoroth offers back the three harvests we paid for our freedom, and asks for our freedom in return.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Take back the harvests and kneel.",
+     "effects": [
+      {
+       "raw": "FROM = {\n\tset_country_flag = zin_regional_ostoroth_mora_bound\n\tpuppet = PREV\n}"
+      }
+     ],
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "rule": {
+           "name": "zin_rule_historical_path",
+           "option": "HISTORICAL"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "We keep what we bought.",
+     "effects": [
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "freedom_honoured",
+        "both_ways": true
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 90
+     }
+    }
+   ]
+  },
+  "ferry_match": {
+   "n": 15,
+   "title": "The Lake's Daughter",
+   "desc": "The Saraun offers a daughter to our house and leaves us our ferries, if we will take the lake's oath.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Swear the oath.",
+     "effects": [
+      {
+       "raw": "FROM = { puppet = PREV }"
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "rule": {
+           "name": "zin_rule_historical_path",
+           "option": "HISTORICAL"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "The ferries swear to no one.",
+     "effects": [
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "match_refused"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 70
+     }
+    }
+   ]
+  },
+  "peace_offered": {
+   "n": 16,
+   "title": "Grain at the Gates",
+   "desc": "Ostoroth offers us barges of grain if we will end the war as things stand.",
+   "picture": "generic_peace",
+   "options": [
+    {
+     "name": "Take the grain.",
+     "effects": [
+      {
+       "raw": "white_peace = FROM"
+      }
+     ],
+     "ai_chance": {
+      "base": 50,
+      "modifiers": [
+       {
+        "factor": 3,
+        "if": [
+         {
+          "variable": {
+           "name": "surrender_progress",
+           "above": 0.2
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "We fight on.",
+     "effects": [],
+     "ai_chance": {
+      "base": 50
+     }
+    }
+   ]
+  },
+  "piece_offered": {
+   "n": 17,
+   "title": "An Offer for a Province",
+   "desc": "Factors from Ostoroth have come with silver and grain, and ask what one of our provinces would cost.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Sell it.",
+     "effects": [
+      {
+       "raw": "FROM = { transfer_state = var:zin_ostoroth_piece_state }"
+      },
+      {
+       "political_power": 150
+      },
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "piece_sold",
+        "both_ways": true
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    },
+    {
+     "name": "Our land is not for sale.",
+     "effects": [
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "offer_insult"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 70
+     }
+    }
+   ]
+  },
+  "tribute_of_plain": {
+   "n": 18,
+   "title": "The War of the Plough",
+   "desc": "The clans of the grass and the canal-guard have fought themselves to weariness, and now they argue over who pays.",
+   "picture": "generic_war",
+   "options": [
+    {
+     "name": "They pay us in grain.",
+     "effects": [
+      {
+       "political_power": 100
+      },
+      {
+       "flag": "zin_regional_ostoroth_tribute_taken"
+      },
+      {
+       "war_support": 0.03
+      }
+     ],
+     "ai_chance": {
+      "base": 50,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "variable": {
+           "name": "num_divisions",
+           "above": 20
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "We pay them to keep off.",
+     "effects": [
+      {
+       "political_power": -50
+      },
+      {
+       "stability": 0.03
+      }
+     ],
+     "ai_chance": {
+      "base": 50
+     }
+    }
+   ]
+  },
+  "dry_decade": {
+   "n": 19,
+   "title": "The Lake Falls",
+   "desc": "Every quay of Nethisar now ends in mud. The court must choose whether to dig toward the water of the grass or to keep what it has.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Count what is left.",
+     "effects": [
+      {
+       "flag": "zin_regional_ostoroth_dry_known"
+      },
+      {
+       "stability": -0.03
+      }
+     ],
+     "ai_chance": {
+      "base": 100
+     }
+    }
+   ]
+  },
+  "tribunal_opens": {
+   "n": 20,
+   "title": "The Tribunal of the Heirs",
+   "desc": "Nine judges from nine courts will hear who is heir of the Bridge Kingdom. Their first ruling is that they will need a long time.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Send our best scribes.",
+     "effects": [
+      {
+       "political_power": -50
+      },
+      {
+       "raw": "country_event = { id = zin_regional_ostoroth.21 days = 3650 }"
+      }
+     ],
+     "ai_chance": {
+      "base": 100
+     }
+    }
+   ]
+  },
+  "tribunal_rules": {
+   "n": 21,
+   "title": "The Tribunal Rules",
+   "desc": "After ten years the judges are ready to say whose the empty place is.",
+   "picture": "generic_peace",
+   "options": [
+    {
+     "name": "Hear the ruling.",
+     "effects": [
+      {
+       "raw": "if = {\n\tlimit = { check_variable = { zin_ostoroth_line > 29 } }\n\tALR = {\n\t\tevery_owned_state = {\n\t\t\tadd_claim_by = PREV.PREV\n\t\t}\n\t}\n\tadd_political_power = 100\n}\nelse = {\n\tadd_stability = -0.03\n}"
+      }
+     ],
+     "ai_chance": {
+      "base": 100
+     }
+    }
+   ]
+  },
+  "silting": {
+   "n": 22,
+   "title": "The Ditches Choke",
+   "desc": "The canal that was left to silt has taken the fields round it with it. Where there was water there is now a long grey bank.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Dig it out in time.",
+     "effects": [
+      {
+       "call": "zin_regional_ostoroth_silt_damage"
+      }
+     ],
+     "ai_chance": {
+      "base": 100
+     }
+    }
+   ]
+  },
+  "breath_warning": {
+   "n": 23,
+   "title": "The Water Turns",
+   "desc": "The clerks on the quay say the water is warmer than it has been in living memory, and that the singers across the lake have begun to sing in turns.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Clear the quays.",
+     "effects": [
+      {
+       "political_power": -25
+      },
+      {
+       "flag": "zin_regional_ostoroth_quays_cleared"
+      }
+     ],
+     "ai_chance": {
+      "base": 80
+     }
+    },
+    {
+     "name": "Say nothing yet.",
+     "effects": [
+      {
+       "political_power": 25
+      }
+     ],
+     "ai_chance": {
+      "base": 20
+     }
+    }
+   ]
+  },
+  "showing_missed": {
+   "n": 24,
+   "title": "The Water Waits",
+   "desc": "The day of the showing passes, and the Saraun is not in the lake. The pilgrims wait on the shore until dark.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Next year.",
+     "effects": [
+      {
+       "call": "zin_regional_ostoroth_add_divinity",
+       "args": {
+        "value": -15
+       }
+      },
+      {
+       "stability": -0.02
+      }
+     ],
+     "ai_chance": {
+      "base": 100
+     }
+    }
+   ]
+  },
+  "new_house": {
+   "n": 25,
+   "title": "The Lantern Comes to Rest",
+   "desc": "The lantern has come to rest against a landing, and the people on it fall on their faces.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Hail the new house.",
+     "effects": [
+      {
+       "call": "zin_regional_ostoroth_relight"
+      }
+     ],
+     "ai_chance": {
+      "base": 100
+     }
+    }
+   ]
+  },
+  "steer_found": {
+   "n": 26,
+   "title": "A Hand in the Water",
+   "desc": "Someone saw a swimmer under the lantern. By nightfall every tavern of Nethisar has heard of it.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Deny everything.",
+     "effects": [
+      {
+       "call": "zin_regional_ostoroth_add_claim",
+       "args": {
+        "value": 20
+       }
+      },
+      {
+       "stability": -0.05
+      }
+     ],
+     "ai_chance": {
+      "base": 100
+     }
+    }
+   ]
+  },
+  "pilgrims_gone": {
+   "n": 27,
+   "title": "The Empty Shore",
+   "desc": "Since the Saraun knelt, the pilgrim barges come half empty.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Remember who came.",
+     "effects": [
+      {
+       "stability": -0.03
+      },
+      {
+       "political_power": 25
+      }
+     ],
+     "ai_chance": {
+      "base": 100
+     }
+    }
+   ]
+  },
+  "heir_asked": {
+   "n": 28,
+   "title": "A Letter from Ithmar",
+   "desc": "Ithmar's king writes asking what his son's ransom would be, and when he might have him home.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "We will answer in time.",
+     "effects": [],
+     "ai_chance": {
+      "base": 100
+     }
+    }
+   ]
+  },
+  "at_orsevel": {
+   "n": 29,
+   "title": "A Cedar Lantern at Orsevel",
+   "desc": "The envoys of the West make room on a bench for the guest from the lake, and ask what the East has to say.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Speak of the roads.",
+     "effects": [
+      {
+       "political_power": 100
+      },
+      {
+       "stability": 0.02
+      }
+     ],
+     "ai_chance": {
+      "base": 60
+     }
+    },
+    {
+     "name": "Speak of the wells and the water.",
+     "effects": [
+      {
+       "war_support": 0.03
+      },
+      {
+       "research": {
+        "categories": [
+         "zin_cat_scholarship"
+        ],
+        "bonus": 0.5,
+        "uses": 1
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    }
+   ]
+  }
+ },
+ "scripted_effects": {
+  "zin_regional_ostoroth_open": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { NOT = { has_variable = zin_ostoroth_divinity } }\n\tset_variable = { zin_ostoroth_divinity = 70 }\n\tset_variable = { zin_ostoroth_elder_claim = 30 }\n\tset_variable = { zin_ostoroth_canals = 0 }\n\tset_variable = { zin_ostoroth_deed = 0 }\n\tset_variable = { zin_ostoroth_line = 0 }\n\tset_variable = { zin_ostoroth_showing_months = 6 }\n}\nset_country_flag = zin_regional_ostoroth_showing_open"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_open_court": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { NOT = { has_power_balance = { id = zin_regional_ostoroth_court } } }\n\tset_power_balance = { id = zin_regional_ostoroth_court left_side = zin_regional_ostoroth_court_house right_side = zin_regional_ostoroth_court_scribes set_value = 0 }\n}\nset_country_flag = zin_regional_ostoroth_court_open"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_add_divinity": {
+   "effects": [
+    {
+     "raw": "add_to_variable = { zin_ostoroth_divinity = zin_arg_value }\nclamp_variable = { var = zin_ostoroth_divinity min = 0 max = 100 }\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_own_son check_variable = { zin_ostoroth_divinity < 50 } }\n\tset_variable = { zin_ostoroth_divinity = 50 }\n}"
+    }
+   ],
+   "args": {
+    "value": "number"
+   }
+  },
+  "zin_regional_ostoroth_add_claim": {
+   "effects": [
+    {
+     "raw": "add_to_variable = { zin_ostoroth_elder_claim = zin_arg_value }\nclamp_variable = { var = zin_ostoroth_elder_claim min = 0 max = 100 }"
+    }
+   ],
+   "args": {
+    "value": "number"
+   }
+  },
+  "zin_regional_ostoroth_add_divinity_boiled": {
+   "effects": [
+    {
+     "raw": "add_to_variable = { zin_ostoroth_divinity = 20 }\nclamp_variable = { var = zin_ostoroth_divinity min = 0 max = 100 }\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_own_son check_variable = { zin_ostoroth_divinity < 50 } }\n\tset_variable = { zin_ostoroth_divinity = 50 }\n}\nadd_timed_idea = { idea = zin_regional_ostoroth_lake_awe days = 365 }\nset_country_flag = zin_regional_ostoroth_stood_boiling"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_add_divinity_boiled_rite": {
+   "effects": [
+    {
+     "raw": "add_to_variable = { zin_ostoroth_divinity = 30 }\nclamp_variable = { var = zin_ostoroth_divinity min = 0 max = 100 }\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_own_son check_variable = { zin_ostoroth_divinity < 50 } }\n\tset_variable = { zin_ostoroth_divinity = 50 }\n}\nadd_timed_idea = { idea = zin_regional_ostoroth_lake_awe days = 365 }\nset_country_flag = zin_regional_ostoroth_stood_boiling"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_read_omen": {
+   "effects": [
+    {
+     "raw": "set_temp_variable = { zin_ill = 35 }\nif = {\n\tlimit = { has_power_balance = { id = zin_regional_ostoroth_court } OR = { power_balance_value = { id = zin_regional_ostoroth_court value < -0.6 } power_balance_value = { id = zin_regional_ostoroth_court value > 0.6 } } }\n\tset_temp_variable = { zin_ill = 65 }\n}\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_readers_lead }\n\tdivide_temp_variable = { zin_ill = 2 }\n}\nrandom_list = {\n\t100 = {\n\t\tadd_timed_idea = { idea = zin_regional_ostoroth_fair_omen days = 365 }\n\t\tif = {\n\t\t\tlimit = { has_country_flag = zin_regional_ostoroth_son_of_the_lake }\n\t\t\tadd_to_variable = { zin_ostoroth_divinity = 5 }\n\t\t\tclamp_variable = { var = zin_ostoroth_divinity min = 0 max = 100 }\n\t\t\tif = {\n\t\t\t\tlimit = { has_country_flag = zin_regional_ostoroth_own_son check_variable = { zin_ostoroth_divinity < 50 } }\n\t\t\t\tset_variable = { zin_ostoroth_divinity = 50 }\n\t\t\t}\n\t\t}\n\t}\n\tzin_ill = {\n\t\tadd_timed_idea = { idea = zin_regional_ostoroth_ill_omen days = 365 }\n\t\tadd_to_variable = { zin_ostoroth_divinity = -3 }\n\t\tclamp_variable = { var = zin_ostoroth_divinity min = 0 max = 100 }\n\t\tif = {\n\t\t\tlimit = { has_country_flag = zin_regional_ostoroth_own_son check_variable = { zin_ostoroth_divinity < 50 } }\n\t\t\tset_variable = { zin_ostoroth_divinity = 50 }\n\t\t}\n\t}\n}\nif = {\n\tlimit = { has_power_balance = { id = zin_regional_ostoroth_court } power_balance_value = { id = zin_regional_ostoroth_court value < -0.05 } }\n\tadd_power_balance_value = { id = zin_regional_ostoroth_court value = 0.05 }\n\tif = { limit = { has_country_flag = zin_regional_ostoroth_readers_voice } add_power_balance_value = { id = zin_regional_ostoroth_court value = 0.05 } }\n}\nelse_if = {\n\tlimit = { has_power_balance = { id = zin_regional_ostoroth_court } power_balance_value = { id = zin_regional_ostoroth_court value > 0.05 } }\n\tadd_power_balance_value = { id = zin_regional_ostoroth_court value = -0.05 }\n\tif = { limit = { has_country_flag = zin_regional_ostoroth_readers_voice } add_power_balance_value = { id = zin_regional_ostoroth_court value = -0.05 } }\n}\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_pilgrims check_variable = { zin_ostoroth_divinity > 59 } }\n\tadd_political_power = 50\n}\nelse_if = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_pilgrims }\n\tadd_political_power = 20\n}\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_scribes_abroad }\n\tadd_to_variable = { zin_ostoroth_line = 10 }\n}"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_raise_house_guard": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { NOT = { has_template = \"House Guard\" } }\n\tdivision_template = {\n\t\tname = \"House Guard\"\n\t\tregiments = {\n\t\t\tzin_men_knights = { x = 0 y = 0 }\n\t\t\tzin_men_heavy_infantry = { x = 0 y = 1 }\n\t\t\tzin_men_heavy_infantry = { x = 1 y = 0 }\n\t\t\tzin_men_infantry = { x = 1 y = 1 }\n\t\t}\n\t}\n}\ncapital_scope = {\n\tfor_loop_effect = {\n\t\tvalue = zin_i\n\t\tend = zin_arg_count\n\t\tcreate_unit = {\n\t\t\tdivision = \"name = \\\"House Guard\\\" division_template = \\\"House Guard\\\" start_experience_factor = 0.2 start_equipment_factor = 1\"\n\t\t\towner = ROOT\n\t\t}\n\t}\n}"
+    }
+   ],
+   "args": {
+    "count": "number"
+   }
+  },
+  "zin_regional_ostoroth_raise_zek": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { NOT = { has_template = \"Zek's Riders\" } }\n\tdivision_template = {\n\t\tname = \"Zek's Riders\"\n\t\tregiments = {\n\t\t\tzin_men_horse_archers = { x = 0 y = 0 }\n\t\t\tzin_men_horse_archers = { x = 0 y = 1 }\n\t\t\tzin_men_cavalry = { x = 1 y = 0 }\n\t\t}\n\t}\n}\ncapital_scope = {\n\tcreate_unit = {\n\t\tdivision = \"name = \\\"Zek's Riders\\\" division_template = \\\"Zek's Riders\\\" start_experience_factor = 0.3 start_equipment_factor = 1\"\n\t\towner = ROOT\n\t\tcount = 2\n\t}\n}"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_lake_chooses": {
+   "effects": [
+    {
+     "raw": "random_list = {\n\t40 = { zin_regional_ostoroth_new_house_scribes = yes }\n\t20 = { zin_regional_ostoroth_new_house_elder = yes }\n\t25 = { zin_regional_ostoroth_new_house_general = yes }\n\t15 = { zin_regional_ostoroth_new_house_zek = yes }\n}"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_new_house_scribes": {
+   "effects": [
+    {
+     "raw": "set_country_flag = zin_regional_ostoroth_house_of_scribes\nadd_to_variable = { zin_ostoroth_divinity = 20 }\nclamp_variable = { var = zin_ostoroth_divinity min = 0 max = 100 }\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_own_son check_variable = { zin_ostoroth_divinity < 50 } }\n\tset_variable = { zin_ostoroth_divinity = 50 }\n}\nif = { limit = { has_power_balance = { id = zin_regional_ostoroth_court } } add_power_balance_value = { id = zin_regional_ostoroth_court value = 0.2 } }\ncountry_event = zin_regional_ostoroth.25"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_new_house_elder": {
+   "effects": [
+    {
+     "raw": "set_country_flag = zin_regional_ostoroth_house_of_elders\nset_variable = { zin_ostoroth_elder_claim = 0 }\nset_variable = { zin_ostoroth_divinity = 80 }\nadd_stability = -0.05\ncountry_event = zin_regional_ostoroth.25"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_new_house_general": {
+   "effects": [
+    {
+     "raw": "set_country_flag = zin_regional_ostoroth_house_of_generals\nadd_to_variable = { zin_ostoroth_divinity = 10 }\nclamp_variable = { var = zin_ostoroth_divinity min = 0 max = 100 }\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_own_son check_variable = { zin_ostoroth_divinity < 50 } }\n\tset_variable = { zin_ostoroth_divinity = 50 }\n}\nif = { limit = { has_power_balance = { id = zin_regional_ostoroth_court } } add_power_balance_value = { id = zin_regional_ostoroth_court value = -0.2 } }\nadd_war_support = 0.05\ncountry_event = zin_regional_ostoroth.25"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_new_house_zek": {
+   "effects": [
+    {
+     "raw": "set_country_flag = zin_regional_ostoroth_house_of_zek\nadd_to_variable = { zin_ostoroth_divinity = 10 }\nclamp_variable = { var = zin_ostoroth_divinity min = 0 max = 100 }\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_own_son check_variable = { zin_ostoroth_divinity < 50 } }\n\tset_variable = { zin_ostoroth_divinity = 50 }\n}\nset_country_flag = zin_regional_ostoroth_zek_open\narmy_experience = 25\ncountry_event = zin_regional_ostoroth.25"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_relight": {
+   "effects": [
+    {
+     "raw": "clr_country_flag = zin_regional_ostoroth_lantern_afloat\nset_cosmetic_tag = zin_regional_ostoroth_lantern_realm_tag\nadd_ideas = zin_regional_ostoroth_lantern_relit\nif = {\n\tlimit = { check_variable = { zin_ostoroth_divinity < 50 } }\n\tset_variable = { zin_ostoroth_divinity = 50 }\n}"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_steered_found_out": {
+   "effects": [
+    {
+     "raw": "random = {\n\tchance = 30\n\tcountry_event = { id = zin_regional_ostoroth.26 days = 30 }\n}"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_set_lantern_afloat": {
+   "effects": [
+    {
+     "raw": "set_country_flag = zin_regional_ostoroth_lantern_afloat\nset_country_flag = { flag = zin_regional_ostoroth_lantern_recent days = 3650 }\ncountry_event = zin_regional_ostoroth.3"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_canal_dug": {
+   "effects": [
+    {
+     "raw": "add_to_variable = { zin_ostoroth_canals = 1 }\nif = {\n\tlimit = { has_power_balance = { id = zin_regional_ostoroth_court } }\n\tadd_power_balance_value = { id = zin_regional_ostoroth_court value = 0.05 }\n}\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_scribal_state }\n\tadd_to_variable = { zin_ostoroth_canal_third = 1 }\n\tif = {\n\t\tlimit = { check_variable = { zin_ostoroth_canal_third > 2 } }\n\t\tset_variable = { zin_ostoroth_canal_third = 0 }\n\t\trandom_owned_controlled_state = {\n\t\t\tadd_extra_state_shared_building_slots = 1\n\t\t\tadd_building_construction = { type = industrial_complex level = 1 instant_build = yes }\n\t\t}\n\t}\n}"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_silt_damage": {
+   "effects": [
+    {
+     "raw": "every_owned_state = {\n\tlimit = { has_state_flag = zin_regional_ostoroth_silting }\n\tclr_state_flag = zin_regional_ostoroth_silting\n\tif = {\n\t\tlimit = { NOT = { ROOT = { has_country_flag = zin_regional_ostoroth_great_cut } } NOT = { ROOT = { has_country_flag = zin_regional_ostoroth_rolls_kept } } }\n\t\tdamage_building = { type = infrastructure damage = 2 }\n\t\tclr_state_flag = zin_regional_ostoroth_canal\n\t}\n}"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_dig_second_cut": {
+   "effects": [
+    {
+     "raw": "set_country_flag = zin_regional_ostoroth_second_cut\nif = {\n\tlimit = { country_exists = MOA }\n\tMOA = { add_to_variable = { zin_mora_breath = 10 } }\n}"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_monthly": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_showing_open }\n\tadd_to_variable = { zin_ostoroth_showing_months = 1 }\n\tif = {\n\t\tlimit = { check_variable = { zin_ostoroth_showing_months > 11 } }\n\t\tset_variable = { zin_ostoroth_showing_months = 0 }\n\t\tif = {\n\t\t\tlimit = {\n\t\t\t\tOR = {\n\t\t\t\t\tNOT = { capital_scope = { is_controlled_by = ROOT } }\n\t\t\t\t\tAND = { has_war = yes NOT = { has_country_flag = zin_regional_ostoroth_proxy check_variable = { zin_ostoroth_divinity > 70 } } }\n\t\t\t\t}\n\t\t\t}\n\t\t\tcountry_event = zin_regional_ostoroth.24\n\t\t}\n\t\telse_if = {\n\t\t\tlimit = { country_exists = MOA MOA = { check_variable = { zin_mora_breath > 79 } } }\n\t\t\tcountry_event = zin_regional_ostoroth.2\n\t\t}\n\t\telse = { country_event = zin_regional_ostoroth.1 }\n\t\tif = {\n\t\t\tlimit = { has_country_flag = zin_regional_ostoroth_oracle NOT = { has_country_flag = zin_regional_ostoroth_oracle_recent } }\n\t\t\tset_country_flag = { flag = zin_regional_ostoroth_oracle_recent days = 1095 }\n\t\t\tcountry_event = { id = zin_regional_ostoroth.7 days = 90 }\n\t\t}\n\t}\n}\nif = {\n\tlimit = {\n\t\thas_country_flag = zin_regional_ostoroth_choice_known\n\t\tNOT = { has_country_flag = zin_regional_ostoroth_lantern_recent }\n\t\tNOT = { has_country_flag = zin_regional_ostoroth_own_son }\n\t\tOR = {\n\t\t\tcheck_variable = { zin_ostoroth_divinity < 30 }\n\t\t\tNOT = { capital_scope = { is_controlled_by = ROOT } }\n\t\t}\n\t}\n\tzin_regional_ostoroth_set_lantern_afloat = yes\n}\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_proxy check_variable = { zin_ostoroth_divinity > 70 } check_variable = { has_war_support < 0.4 } }\n\tadd_war_support = 0.01\n}\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_barges OR = { NRS = { has_war = yes } STA = { has_war = yes } ALR = { has_war = yes } DLB = { has_war = yes } } }\n\tadd_political_power = 3\n}\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_song_paid country_exists = MOA }\n\tMOA = { add_to_variable = { zin_mora_breath = -0.8 } clamp_variable = { var = zin_mora_breath min = 0 max = 100 } }\n\tadd_political_power = -1\n}\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_second_cut country_exists = MOA }\n\tMOA = { add_to_variable = { zin_mora_breath = 0.2 } clamp_variable = { var = zin_mora_breath min = 0 max = 100 } }\n}\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_second_cut NOT = { has_country_flag = zin_regional_ostoroth_tribute_taken } NOT = { has_country_flag = zin_regional_ostoroth_raid_recent } }\n\tset_country_flag = { flag = zin_regional_ostoroth_raid_recent days = 365 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_regional_ostoroth_plough_defended }\n\t\tadd_manpower = -500\n\t}\n\telse = {\n\t\tadd_manpower = -1000\n\t\tadd_stability = -0.01\n\t}\n}\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_general_saraun has_war = yes }\n\tset_country_flag = zin_regional_ostoroth_at_war_marked\n}\nelse_if = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_at_war_marked has_war = no }\n\tclr_country_flag = zin_regional_ostoroth_at_war_marked\n\tif = {\n\t\tlimit = { surrender_progress < 0.01 }\n\t\tadd_to_variable = { zin_ostoroth_divinity = 10 }\n\t\tclamp_variable = { var = zin_ostoroth_divinity min = 0 max = 100 }\n\t\tif = {\n\t\t\tlimit = { has_country_flag = zin_regional_ostoroth_own_son check_variable = { zin_ostoroth_divinity < 50 } }\n\t\t\tset_variable = { zin_ostoroth_divinity = 50 }\n\t\t}\n\t}\n}\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_cut_defended surrender_progress > 0 }\n\tevery_enemy_country = { add_war_support = -0.005 }\n}\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_quays_cleared country_exists = MOA MOA = { check_variable = { zin_mora_breath > 79 } } }\n\tclr_country_flag = zin_regional_ostoroth_quays_cleared\n\tadd_stability = 0.03\n}\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_lantern_north }\n\tadd_to_variable = { zin_ostoroth_elder_claim = -0.1 }\n\tclamp_variable = { var = zin_ostoroth_elder_claim min = 0 max = 100 }\n}\nif = {\n\tlimit = { check_variable = { zin_ostoroth_elder_claim > 59 } NOT = { has_country_flag = zin_regional_ostoroth_elder_unrest } }\n\tset_country_flag = { flag = zin_regional_ostoroth_elder_unrest days = 730 }\n\tadd_stability = -0.03\n}\nif = {\n\tlimit = { has_country_flag = zin_regional_ostoroth_lake_warned country_exists = MOA MOA = { check_variable = { zin_mora_breath > 65 } } NOT = { has_country_flag = zin_regional_ostoroth_boil_warned } }\n\tset_country_flag = { flag = zin_regional_ostoroth_boil_warned days = 1825 }\n\tcountry_event = zin_regional_ostoroth.23\n}\nif = { limit = { has_country_flag = zin_regional_ostoroth_rise_fort has_war_with = NRS } add_war_support = 0.005 }\nif = { limit = { has_country_flag = zin_regional_ostoroth_wine_taxed country_exists = DLB } add_political_power = 1 }\nif = { limit = { has_country_flag = zin_regional_ostoroth_clan_bound has_war = yes } add_manpower = 200 }\nif = { limit = { has_country_flag = zin_regional_ostoroth_frontier has_country_flag = zin_regional_ostoroth_second_cut has_country_flag = zin_regional_ostoroth_raid_recent } add_manpower = 50 }\nif = { limit = { has_country_flag = zin_regional_ostoroth_weights_proved has_war = no } add_political_power = 1 }\nif = { limit = { has_country_flag = zin_regional_ostoroth_out_of_coalition has_global_flag = zin_eastern_invasion } add_political_power = 2 }\nif = { limit = { has_country_flag = zin_regional_ostoroth_ithar_fleet has_war = yes } navy_experience = 1 }\nif = { limit = { has_country_flag = zin_regional_ostoroth_granary_plain } add_manpower = 100 }\nif = { limit = { has_country_flag = zin_regional_ostoroth_quiet has_war = no } add_political_power = 1 }\nif = { limit = { has_country_flag = zin_regional_ostoroth_cedar_stair has_war = no } add_political_power = 1 }\nif = { limit = { has_country_flag = zin_regional_ostoroth_far_quays has_war = no } add_political_power = 1 }\nif = {\n\tlimit = { zin_regional_ostoroth_fifth_open = yes NOT = { has_country_flag = zin_regional_ostoroth_band_seen } }\n\tset_country_flag = zin_regional_ostoroth_band_seen\n\tmark_focus_tree_layout_dirty = yes\n}"
+    }
+   ]
+  }
+ },
+ "scripted_triggers": {
+  "zin_regional_ostoroth_three_bound": {
+   "conditions": [
+    {
+     "raw": "count_triggers = {\n\tamount = 3\n\thas_country_flag = zin_regional_ostoroth_locks_bound\n\thas_country_flag = zin_regional_ostoroth_saelia_judged\n\thas_country_flag = zin_regional_ostoroth_salt_tax\n\thas_country_flag = zin_regional_ostoroth_heir_kept\n\thas_country_flag = zin_regional_ostoroth_mora_bound\n}"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_stair_ours": {
+   "conditions": [
+    {
+     "raw": "OR = {\n\tNOT = { country_exists = ALR }\n\tALR = { is_subject_of = ROOT }\n}"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_mouth_ours": {
+   "conditions": [
+    {
+     "raw": "OR = {\n\tNOT = { country_exists = DLB }\n\tDLB = { is_subject_of = ROOT }\n}"
+    }
+   ]
+  },
+  "zin_regional_ostoroth_fifth_open": {
+   "conditions": [
+    {
+     "or": [
+      {
+       "global_flag": "zin_pp_fifth_age"
+      },
+      {
+       "global_flag": "zin_ending_lost_cause"
+      },
+      {
+       "global_flag": "zin_ending_children_of_volgan"
+      },
+      {
+       "global_flag": "zin_ending_ashen_throne"
+      },
+      {
+       "after": "1760.3.1"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "opinion_modifiers": {
+  "lantern_boat": {
+   "value": 15,
+   "decay": 0.5,
+   "name": "The Lantern Sent North"
+  },
+  "pilgrims_welcomed": {
+   "value": 5,
+   "decay": 0.5,
+   "name": "Pilgrims Welcomed"
+  },
+  "barge_traffic": {
+   "value": 10,
+   "decay": 0.5,
+   "name": "Grain Barges Shared"
+  },
+  "weights_shown": {
+   "value": 15,
+   "decay": 0.5,
+   "name": "The Weights Shown"
+  },
+  "charter_taken": {
+   "value": -15,
+   "decay": 0.5,
+   "name": "The Charter Taken"
+  },
+  "bread_not_oath": {
+   "value": 10,
+   "decay": 0.5,
+   "name": "Bread Without an Oath"
+  },
+  "debts_bought": {
+   "value": -10,
+   "decay": 0.5,
+   "name": "Our Debts in Their Hands"
+  },
+  "wine_taxed": {
+   "value": -10,
+   "decay": 0.5,
+   "name": "Our Wine Taxed"
+  },
+  "heir_returned": {
+   "value": 25,
+   "decay": 0.5,
+   "name": "The Heir Sent Home"
+  },
+  "provost_confirmed": {
+   "value": 20,
+   "decay": 0.5,
+   "name": "The Provost Confirmed"
+  },
+  "third_claimant": {
+   "value": -10,
+   "decay": 0.5,
+   "name": "A Third Claimant Fed"
+  },
+  "ships_hired": {
+   "value": 10,
+   "decay": 0.5,
+   "name": "Ships Hired Out"
+  },
+  "they_did_not_kneel": {
+   "value": 20,
+   "decay": 0.5,
+   "name": "They Did Not Kneel"
+  },
+  "lids_remembered": {
+   "value": -25,
+   "decay": 0.5,
+   "name": "The Lids Remembered"
+  },
+  "debris_bought": {
+   "value": 10,
+   "decay": 0.5,
+   "name": "A Fair Price for Debris"
+  },
+  "song_paid": {
+   "value": 20,
+   "decay": 0.5,
+   "name": "The Song Paid For"
+  },
+  "stair_tolls": {
+   "value": 10,
+   "decay": 0.5,
+   "name": "Tolls of the Stair"
+  },
+  "guest_at_orsevel": {
+   "value": 10,
+   "decay": 0.5,
+   "name": "A Guest at Orsevel"
+  },
+  "name_refused": {
+   "value": -20,
+   "decay": 0.5,
+   "name": "The Lantern Lent Against Us"
+  },
+  "name_taken": {
+   "value": 20,
+   "decay": 0.5,
+   "name": "The Lantern's Name"
+  },
+  "deed_void": {
+   "value": 30,
+   "decay": 0.5,
+   "name": "The Deed Voided"
+  },
+  "archives_open": {
+   "value": 10,
+   "decay": 0.5,
+   "name": "The Archives Opened"
+  },
+  "scribes_expelled": {
+   "value": -15,
+   "decay": 0.5,
+   "name": "Our Scribes Expelled"
+  },
+  "match_made": {
+   "value": 20,
+   "decay": 0.5,
+   "name": "A Match Made"
+  },
+  "match_refused": {
+   "value": -5,
+   "decay": 0.5,
+   "name": "A Match Refused"
+  },
+  "freedom_honoured": {
+   "value": 10,
+   "decay": 0.5,
+   "name": "Freedom Honoured"
+  },
+  "guest_murdered": {
+   "value": -50,
+   "decay": 0.5,
+   "name": "Our Guest Murdered"
+  },
+  "piece_sold": {
+   "value": 10,
+   "decay": 0.5,
+   "name": "A Province Sold"
+  },
+  "offer_insult": {
+   "value": -10,
+   "decay": 0.5,
+   "name": "An Insulting Offer"
+  }
+ },
+ "ai_strategies": [
+  {
+   "country": "Ostoroth",
+   "type": "befriend",
+   "target": "Mora",
+   "value": 10
+  },
+  {
+   "country": "Ostoroth",
+   "type": "befriend",
+   "target": "Noris",
+   "value": 5
+  },
+  {
+   "country": "Ostoroth",
+   "type": "befriend",
+   "target": "Stabilo",
+   "value": 5
+  },
+  {
+   "country": "Ostoroth",
+   "type": "antagonize",
+   "target": "Alerhia",
+   "value": 10
+  }
+ ],
+ "focuses": [
+  {
+   "key": "the_yearly_showing",
+   "name": "The Yearly Showing",
+   "desc": "At every Thaw the Saraun stands in the Hot Lake to the waist before a hundred thousand people, and the lake-readers read the white that rises round him. This year the count begins with the showing.",
+   "icon": "miracle_light",
+   "x": 26,
+   "y": 0,
+   "days": 35,
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_ostoroth_open"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "Each year the Saraun stands in the lake. The people's belief in him is counted from this day."
+    }
+   ]
+  },
+  {
+   "key": "the_court_of_three",
+   "name": "The Court of Three",
+   "desc": "The Lantern House holds the spears, the scribes of Luin-eth hold the rolls and the lake-readers hold the omens. No one of the three may rule without the other two, and each is always trying.",
+   "icon": "council_table",
+   "x": 24,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_yearly_showing"
+    ]
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_ostoroth_open_court"
+    },
+    {
+     "tooltip": "The balance of the court between the Lantern House and the scribes is opened."
+    }
+   ]
+  },
+  {
+   "key": "the_scribes_of_luin_eth",
+   "name": "The Scribes of Luin-eth",
+   "desc": "The college that keeps the canal rolls also keeps the realm's offices, and its masters say a king who cannot read them rules only what he can see.",
+   "icon": "university_hall",
+   "x": 6,
+   "y": 0,
+   "days": 35,
+   "ai": {
+    "base": 90
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_rolls_open"
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "raw": "add_power_balance_value = { id = zin_regional_ostoroth_court value = 0.1 tooltip_side = zin_regional_ostoroth_court_scribes }"
+    },
+    {
+     "tooltip": "The canal rolls are opened to the court."
+    }
+   ],
+   "available": [
+    {
+     "focus_done": "the_court_of_three"
+    }
+   ]
+  },
+  {
+   "key": "the_lake_readers_lantern",
+   "name": "The Lake-Readers' Lantern",
+   "desc": "The readers keep an old lantern that did not come from the lake. Each year a boat of Woqood carries a copy of its flame north, and nobody in the temple will say for whom.",
+   "icon": "lantern_chain",
+   "x": 43,
+   "y": 0,
+   "days": 35,
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_lantern_north"
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_wards"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "opinion": {
+      "target": "Woqood",
+      "modifier": "lantern_boat",
+      "both_ways": true
+     }
+    }
+   ],
+   "available": [
+    {
+     "focus_done": "the_court_of_three"
+    }
+   ]
+  },
+  {
+   "key": "the_lanterns_choice",
+   "name": "The Lantern's Choice",
+   "desc": "Long ago the readers set a lantern on the water and made king whomever it drifted to. They remember how it was done, and the court would rather they forgot.",
+   "icon": "mask_veiled",
+   "x": 45,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_lake_readers_lantern"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_choice_known"
+    },
+    {
+     "tooltip": "Should the dynasty lose Nethisar or the people's belief, the lantern may be set on the lake again."
+    }
+   ]
+  },
+  {
+   "key": "estaron_remembered",
+   "name": "Estaron Remembered",
+   "desc": "The march of Estaron was taken without a blow by paying its garrison what their own king owed them. The clerks have never forgotten what that cost, which was very little.",
+   "icon": "coin_chest",
+   "x": 1,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_scribes_of_luin_eth"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_buy_garrisons"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "We may Buy the Garrison of a neighbour's unpaid fort."
+    }
+   ]
+  },
+  {
+   "key": "a_hundred_thousand_watch",
+   "name": "A Hundred Thousand Watch",
+   "desc": "The pilgrims of the showing come by barge and on foot. They are fed at the quays, and they pay for the feeding, and they go home saying they saw him.",
+   "icon": "feast_table",
+   "x": 18,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_yearly_showing"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_pilgrims"
+    },
+    {
+     "opinion": {
+      "target": "Noris",
+      "modifier": "pilgrims_welcomed"
+     }
+    },
+    {
+     "opinion": {
+      "target": "Stabilo",
+      "modifier": "pilgrims_welcomed"
+     }
+    },
+    {
+     "tooltip": "Each showing brings standing, the more the people believe."
+    }
+   ]
+  },
+  {
+   "key": "the_steam_hides_his_face",
+   "name": "The Steam Hides His Face",
+   "desc": "When the white rises, no one on the shore can say which man stands in the water. The readers have found this very useful.",
+   "icon": "ice_field",
+   "x": 17,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "a_hundred_thousand_watch"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_proxy"
+    },
+    {
+     "tooltip": "While belief stands above seventy, war does not stop the showing and the people's will for war does not fall low."
+    }
+   ]
+  },
+  {
+   "key": "the_god_kings_rite",
+   "name": "The God-Kings' Rite",
+   "desc": "The oldest rite of the god-kings is still performed in a hill-fort of exiles. The court sends for the words, and then for the singers who know them.",
+   "icon": "reliquary",
+   "x": 19,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "a_hundred_thousand_watch"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_ostoroth_add_claim",
+     "args": {
+      "value": -20
+     }
+    },
+    {
+     "call": "zin_regional_ostoroth_add_divinity",
+     "args": {
+      "value": 10
+     }
+    },
+    {
+     "tooltip": "The Elder Line loses the rite it kept as proof of its right."
+    }
+   ]
+  },
+  {
+   "key": "son_of_the_lake",
+   "name": "Son of the Lake",
+   "desc": "He is not the lake's priest but its child. The court stops arguing the point and begins to write it on the measures and the coins.",
+   "icon": "miracle_light",
+   "x": 18,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_steam_hides_his_face"
+    ],
+    [
+     "the_god_kings_rite"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "add_spirit": "lake_born"
+    },
+    {
+     "flag": "zin_regional_ostoroth_son_of_the_lake"
+    },
+    {
+     "call": "zin_east_add_lean",
+     "args": {
+      "value": -15
+     }
+    },
+    {
+     "tooltip": "A fair omen raises belief further."
+    }
+   ]
+  },
+  {
+   "key": "the_boiling_rite",
+   "name": "The Boiling Rite",
+   "desc": "A king who stands in the water in a year when it boils must either be burned or be believed. The readers write down how it may be survived.",
+   "icon": "ward_circle",
+   "x": 18,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "son_of_the_lake"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_boiling_rite"
+    },
+    {
+     "tooltip": "A showing in a boiling year may be stood with less danger, and survived it raises belief far higher."
+    }
+   ]
+  },
+  {
+   "key": "the_lakes_own_son",
+   "name": "The Lake's Own Son",
+   "desc": "The barges carry the word to every quay of the realm: the lake has no other son, and it will not let this one sink.",
+   "icon": "two_crowns",
+   "x": 18,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_boiling_rite"
+    ]
+   ],
+   "available": [
+    {
+     "variable": {
+      "name": "zin_ostoroth_divinity",
+      "above": 89
+     }
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": {
+      "name": "zin_regional_ostoroth_own_son",
+      "days": 3650
+     }
+    },
+    {
+     "call": "zin_regional_ostoroth_add_divinity",
+     "args": {
+      "value": 10
+     }
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "tooltip": "For ten years belief cannot fall below fifty, and the lantern cannot be set against him for want of it."
+    }
+   ]
+  },
+  {
+   "key": "the_lantern_house",
+   "name": "The Lantern House",
+   "desc": "The Saraun's own spears are raised to a standing house, with their own barracks on the reed islands and their own lantern at the gate.",
+   "icon": "banner_league",
+   "x": 21,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_court_of_three"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_ostoroth_raise_house_guard",
+     "args": {
+      "count": 2
+     }
+    },
+    {
+     "raw": "add_power_balance_value = { id = zin_regional_ostoroth_court value = -0.1 tooltip_side = zin_regional_ostoroth_court_house }"
+    }
+   ]
+  },
+  {
+   "key": "the_scribes_ascendant",
+   "name": "The Scribes Ascendant",
+   "desc": "No office is given to a man who cannot read the rolls of the office. The old families complain, and then send their sons to Luin-eth.",
+   "icon": "seal_chancellor",
+   "x": 23,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_court_of_three"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "add_spirit": "rolls_offices"
+    },
+    {
+     "raw": "add_power_balance_value = { id = zin_regional_ostoroth_court value = 0.1 tooltip_side = zin_regional_ostoroth_court_scribes }"
+    }
+   ]
+  },
+  {
+   "key": "the_readers_voice",
+   "name": "The Readers' Voice",
+   "desc": "The readers are given a stool in the council. When they speak of omens, the others have learned to wait until they finish.",
+   "icon": "censer",
+   "x": 25,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_court_of_three"
+    ]
+   ],
+   "ai": {
+    "base": 20
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_readers_voice"
+    },
+    {
+     "raw": "set_power_balance = { id = zin_regional_ostoroth_court set_value = 0 }"
+    },
+    {
+     "tooltip": "Each omen of the showing draws the court twice as far back to its middle."
+    }
+   ]
+  },
+  {
+   "key": "the_house_leads",
+   "name": "The House Leads",
+   "desc": "For a generation the spears will be first in the court, and the rolls will wait on them.",
+   "icon": "sword_shield",
+   "x": 21,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_lantern_house"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_scribes_lead",
+    "the_readers_lead"
+   ],
+   "ai": {
+    "base": 5,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "raw": "set_power_balance = { id = zin_regional_ostoroth_court set_value = -0.5 }"
+    },
+    {
+     "flag": "zin_regional_ostoroth_house_leads"
+    },
+    {
+     "claims_on": "Delbiz"
+    },
+    {
+     "tooltip": "The House's claim on the river-mouth is written. Digging costs more while the House leads."
+    }
+   ]
+  },
+  {
+   "key": "the_scribes_lead",
+   "name": "The Scribes Lead",
+   "desc": "For a generation the rolls will be first in the court. What cannot be measured will not be paid for.",
+   "icon": "book_lore",
+   "x": 23,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_scribes_ascendant"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_house_leads",
+    "the_readers_lead"
+   ],
+   "ai": {
+    "base": 80,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "raw": "set_power_balance = { id = zin_regional_ostoroth_court set_value = 0.5 }"
+    },
+    {
+     "flag": "zin_regional_ostoroth_scribes_lead"
+    },
+    {
+     "add_spirit": "scribes_lead"
+    },
+    {
+     "tooltip": "Canals cost half as much to dig while the scribes lead."
+    }
+   ]
+  },
+  {
+   "key": "the_readers_lead",
+   "name": "The Readers Lead",
+   "desc": "For a generation the omens will be first in the court. The scribes say the lake cannot be audited; the readers agree.",
+   "icon": "hymn_choir",
+   "x": 25,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_readers_voice"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_house_leads",
+    "the_scribes_lead"
+   ],
+   "ai": {
+    "base": 5,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "raw": "set_power_balance = { id = zin_regional_ostoroth_court set_value = 0 }"
+    },
+    {
+     "flag": "zin_regional_ostoroth_readers_lead"
+    },
+    {
+     "tooltip": "Every showing is read twice and the better omen taken. The readers may once set the lantern on the water."
+    }
+   ]
+  },
+  {
+   "key": "the_generals_saraun",
+   "name": "The Saraun Among the Spears",
+   "desc": "The Saraun goes out with the host and sleeps among the tents. The people say the lake's son has taken up a spear.",
+   "icon": "war_council_map",
+   "x": 21,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_house_leads"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_general_saraun"
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "add_spirit": "generals_saraun"
+    },
+    {
+     "tooltip": "Every war ended with our land whole raises belief."
+    }
+   ]
+  },
+  {
+   "key": "the_scribal_state",
+   "name": "The Scribal State",
+   "desc": "Every office of the realm is now an examination at Luin-eth. The college grows a new wing for the candidates and another for the failed.",
+   "icon": "university_hall",
+   "x": 23,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_scribes_lead"
+    ]
+   ],
+   "ai": {
+    "base": 80
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "add_spirit": "scribal_state"
+    },
+    {
+     "flag": "zin_regional_ostoroth_scribal_state"
+    },
+    {
+     "tooltip": "Every third canal dug brings a workshop with it."
+    }
+   ]
+  },
+  {
+   "key": "the_steam_oracle",
+   "name": "The Steam Oracle",
+   "desc": "The readers say they can see a season ahead in the white over the water. The council has begun to listen on days when it matters.",
+   "icon": "eye_watchful",
+   "x": 25,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_readers_lead"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_oracle"
+    },
+    {
+     "tooltip": "The readers warn a season before the realm's great dangers, and what they warn of may be paid away."
+    }
+   ]
+  },
+  {
+   "key": "grain_for_both_sides",
+   "name": "Grain for Both Sides",
+   "desc": "The wells burn in the west, and both sides of the quarrel are hungry. The granary clerks weigh out the same measure to each, at the same price, and keep two books.",
+   "icon": "granary",
+   "x": 4,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_scribes_of_luin_eth"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_lanterns_name"
+   ],
+   "ai": {
+    "base": 80,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_grain_open"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "While any realm of the East is at war, we may sell grain to both sides."
+    }
+   ]
+  },
+  {
+   "key": "the_granary_barges",
+   "name": "The Granary Barges",
+   "desc": "A new fleet of flat barges carries grain down the Lake Road by contract, and Mora's eel-sellers hitch rides on the empty ones coming home.",
+   "icon": "fishing_boats",
+   "x": 4,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "grain_for_both_sides"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_barges"
+    },
+    {
+     "opinion": {
+      "target": "Mora",
+      "modifier": "barge_traffic"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "tooltip": "While any realm of the East is at war, the barges bring us standing each month."
+    }
+   ]
+  },
+  {
+   "key": "clean_hands",
+   "name": "Clean Hands",
+   "desc": "Neither side of the quarrel can say that Ostoroth cheated it. The scribes have the weights of every sack to prove it.",
+   "icon": "handshake_oath",
+   "x": 4,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_granary_barges"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "opinion": {
+      "target": "Noris",
+      "modifier": "weights_shown",
+      "both_ways": true
+     }
+    },
+    {
+     "opinion": {
+      "target": "Stabilo",
+      "modifier": "weights_shown",
+      "both_ways": true
+     }
+    },
+    {
+     "add_spirit": "unstained_scales"
+    },
+    {
+     "flag": "zin_regional_ostoroth_weights_proved"
+    }
+   ]
+  },
+  {
+   "key": "the_lanterns_name",
+   "name": "The Lantern's Name",
+   "desc": "A crown that lends its lantern's name to one side makes that side's war holy. It also makes an enemy of the other.",
+   "icon": "banner_plain",
+   "x": 6,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_scribes_of_luin_eth"
+    ]
+   ],
+   "mutually_exclusive": [
+    "grain_for_both_sides"
+   ],
+   "ai": {
+    "base": 10,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event": "name_lent"
+    }
+   ]
+  },
+  {
+   "key": "the_lake_road_charter",
+   "name": "The Lake Road's Charter",
+   "desc": "The charter of the Lake Road has passed between two great crowns for a generation. This time neither will hold it: the barges will carry our own seal.",
+   "icon": "scroll_treaty",
+   "x": 6,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_lanterns_name"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "raw": "set_variable = { global.zin_east_road_lake = 0 }"
+    },
+    {
+     "add_spirit": "lake_charter"
+    },
+    {
+     "flag": "zin_regional_ostoroth_charter"
+    },
+    {
+     "opinion": {
+      "target": "Noris",
+      "modifier": "charter_taken"
+     }
+    },
+    {
+     "opinion": {
+      "target": "Stabilo",
+      "modifier": "charter_taken"
+     }
+    },
+    {
+     "tooltip": "The Lake Road's charter is taken from whoever holds it, and its tolls are ours."
+    }
+   ]
+  },
+  {
+   "key": "a_fort_facing_the_rise",
+   "name": "A Fort Facing the Rise",
+   "desc": "The old fort on the northern rise was lost for want of water, not of spears. The new one is built round a cistern.",
+   "icon": "fort_wall",
+   "x": 6,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_lake_road_charter"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "supply_node",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "flag": "zin_regional_ostoroth_rise_fort"
+    },
+    {
+     "tooltip": "In a war with Noris the cistern fort keeps the host's heart up."
+    }
+   ]
+  },
+  {
+   "key": "grain_for_the_king",
+   "name": "Grain for the King",
+   "desc": "The court will not kneel to the new King of the East. It will still sell him bread, at a fair price, and let him decide whether to be offended.",
+   "icon": "caravan",
+   "x": 5,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "clean_hands",
+     "a_fort_facing_the_rise"
+    ]
+   ],
+   "available": [
+    {
+     "global_flag": "zin_afrit_king_of_east"
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_grain_king"
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "tooltip": "Our grain sales earn more while the King pays."
+    },
+    {
+     "raw": "every_other_country = {\n\tlimit = { has_country_flag = zin_east_pledged }\n\tadd_opinion_modifier = { target = ROOT modifier = zin_regional_ostoroth_bread_not_oath }\n}"
+    }
+   ]
+  },
+  {
+   "key": "the_canal_rolls",
+   "name": "The Canal Rolls",
+   "desc": "The rolls of the Ithar plain list every ditch that was ever dug and every one that silted. The clerks read them aloud for the first time in a lifetime.",
+   "icon": "canal_lock",
+   "x": 11,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_scribes_of_luin_eth"
+    ]
+   ],
+   "ai": {
+    "base": 90,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_canals_open"
+    },
+    {
+     "tooltip": "We may dig canals, repair the rolls, or let a canal silt."
+    }
+   ]
+  },
+  {
+   "key": "the_great_cut_kept",
+   "name": "The Great Cut Kept",
+   "desc": "Theodar the Digger joined the Ithar to the lake. His locks are rotten but still standing, and the college sends masons to every gate.",
+   "icon": "quarry_stone",
+   "x": 8,
+   "y": 2,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_canal_rolls"
+    ]
+   ],
+   "ai": {
+    "base": 70
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_regional_ostoroth_great_cut"
+    },
+    {
+     "tooltip": "The silting that once destroyed the plain cannot come again."
+    }
+   ]
+  },
+  {
+   "key": "the_lock_keepers_ledger",
+   "name": "The Lock-Keepers' Ledger",
+   "desc": "The lock-keepers west of the lake owe money to half the realm. The scribes buy up the notes one at a time, and send no demands.",
+   "icon": "ledger_coins",
+   "x": 0,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "estaron_remembered"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_keepers_debts"
+    },
+    {
+     "political_power": -25
+    },
+    {
+     "opinion": {
+      "target": "realm:chaelis",
+      "modifier": "debts_bought"
+     },
+     "needs": [
+      "realm:chaelis"
+     ]
+    },
+    {
+     "tooltip": "We may Buy Back the Locks."
+    }
+   ]
+  },
+  {
+   "key": "the_locks_of_chaelis",
+   "name": "The Locks of Chaelis",
+   "desc": "The locks of Chaelis come back into the rolls. The lock-keepers keep their keys and their houses, and send their takings to Nethisar.",
+   "icon": "ring_doors",
+   "x": 0,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_lock_keepers_ledger"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_regional_ostoroth_locks_bound"
+    },
+    {
+     "puppet": "realm:chaelis",
+     "needs": [
+      "realm:chaelis"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the_deed_of_1206",
+   "name": "The Deed of the Silting Year",
+   "desc": "A deed of the year the plain silted names Saelia as ours. The clerks unroll it with gloves, and begin to look for an eastern court that will hear it.",
+   "icon": "scroll_sealed",
+   "x": 10,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_canal_rolls"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_deed_open"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "We may Argue the Deed before an eastern court."
+    }
+   ]
+  },
+  {
+   "key": "the_weighers_ruling",
+   "name": "The Weighers' Ruling",
+   "desc": "The weighers of the East will say whose the shore is. Both sides promise to abide, and both have reasons to be doubted.",
+   "icon": "seal_royal",
+   "x": 10,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_deed_of_1206"
+    ]
+   ],
+   "available": [
+    {
+     "variable": {
+      "name": "zin_ostoroth_deed",
+      "above": 1
+     }
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event": "weighers_ruling"
+    }
+   ]
+  },
+  {
+   "key": "rift_wine_tithe",
+   "name": "The Rift Wine Tithe",
+   "desc": "Wine goes down to the elves past the Narrows' toll. The clerks see no reason why it should not first pass a toll of ours.",
+   "icon": "toll_house",
+   "x": 10,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_weighers_ruling"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "add_spirit": "wine_tithe"
+    },
+    {
+     "opinion": {
+      "target": "Delbiz",
+      "modifier": "wine_taxed"
+     }
+    },
+    {
+     "flag": "zin_regional_ostoroth_wine_taxed"
+    }
+   ]
+  },
+  {
+   "key": "the_hostage_school",
+   "name": "The Hostage School",
+   "desc": "Ithmar's heir is taught his letters at Luin-eth, as his grandfather was. His father sends cedar rafts down the river each spring and does not say they are a price.",
+   "icon": "university_hall",
+   "x": 28,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_court_of_three"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_heir_here"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "event": {
+      "key": "heir_asked",
+      "days": 120
+     }
+    },
+    {
+     "tooltip": "The heir's fate must be decided."
+    }
+   ]
+  },
+  {
+   "key": "the_heir_kept",
+   "name": "The Heir Kept",
+   "desc": "The heir is raised a scribe among scribes, and when he goes home he will rule as he was taught.",
+   "icon": "heir_rolls",
+   "x": 27,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_hostage_school"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_heir_sent_home"
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_heir_kept"
+    },
+    {
+     "add_spirit": "heir_kept"
+    },
+    {
+     "puppet": "realm:ithmeroth",
+     "needs": [
+      "realm:ithmeroth"
+     ]
+    },
+    {
+     "event": "heir_succeeds"
+    }
+   ]
+  },
+  {
+   "key": "the_heir_sent_home",
+   "name": "The Heir Sent Home",
+   "desc": "The heir is ransomed home with presents and his tutors' blessing. The rafts that come after him are bigger.",
+   "icon": "bridge_oaths",
+   "x": 29,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_hostage_school"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_heir_kept"
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_heir_home"
+    },
+    {
+     "building": {
+      "type": "dockyard",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "opinion": {
+      "target": "realm:ithmeroth",
+      "modifier": "heir_returned",
+      "both_ways": true
+     },
+     "needs": [
+      "realm:ithmeroth"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the_salt_tax",
+   "name": "The Salt Tax",
+   "desc": "Aiseth's guilds sell salt without a scribe at the scales. The college intends to put one there.",
+   "icon": "ledger_coins",
+   "x": 12,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_canal_rolls"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_provosts_freedom"
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "add_spirit": "salt_tax"
+    },
+    {
+     "flag": "zin_regional_ostoroth_salt_tax"
+    },
+    {
+     "event": "salt_strike"
+    }
+   ]
+  },
+  {
+   "key": "the_provosts_freedom",
+   "name": "The Provost's Freedom",
+   "desc": "Aiseth's Provost is confirmed in the way his guilds chose him. In return the salt-boatmen will tell us when the lake tastes wrong.",
+   "icon": "charter_free",
+   "x": 14,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_canal_rolls"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_salt_tax"
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_provost_free"
+    },
+    {
+     "flag": "zin_regional_ostoroth_lake_warned"
+    },
+    {
+     "stability": 0.03
+    },
+    {
+     "opinion": {
+      "target": "realm:aiseth",
+      "modifier": "provost_confirmed",
+      "both_ways": true
+     },
+     "needs": [
+      "realm:aiseth"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "three_harvests_repaid",
+   "name": "Three Harvests Repaid",
+   "desc": "Mora paid three harvests of grain for its freedom. The court offers to send them back, and asks for the freedom in return.",
+   "icon": "tribute_chest",
+   "x": 2,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "estaron_remembered"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event_for": {
+      "country": "Mora",
+      "key": "harvests_offered"
+     }
+    },
+    {
+     "tooltip": "Mora may accept our offer and come under the lake crown, or refuse and keep its freedom."
+    }
+   ]
+  },
+  {
+   "key": "the_canal_saraunate",
+   "name": "The Canal Saraunate",
+   "desc": "The locks, the shore, the salt, the cedar rafts and the singers' lake: most of what the Second Age held is on the rolls again.",
+   "icon": "crown_radiant",
+   "x": 0,
+   "y": 4,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_locks_of_chaelis"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_ostoroth_three_bound"
+    }
+   ],
+   "ai": {
+    "base": 70
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_saraunate_ready"
+    },
+    {
+     "add_spirit": "canal_saraunate"
+    },
+    {
+     "tooltip": "We may restore the Canal Saraunate."
+    }
+   ]
+  },
+  {
+   "key": "the_empty_line",
+   "name": "The Empty Line",
+   "desc": "The old Bridge Kingdom's line of heirs ends in an empty place, and two realms claim it. The scribes of Luin-eth say the empty place has a lake in it.",
+   "icon": "heir_rolls",
+   "x": 40,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_lake_readers_lantern"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_line_open"
+    },
+    {
+     "tooltip": "We may Press the Line with scribes and courts."
+    }
+   ]
+  },
+  {
+   "key": "scribes_to_porrenva",
+   "name": "Scribes to Porrenva",
+   "desc": "A mission of scribes is sent to the archives of Alerhia to copy whatever mentions the Eastern Stair. They are very slow copyists.",
+   "icon": "envoy",
+   "x": 38,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_empty_line"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_scribes_abroad"
+    },
+    {
+     "variable": {
+      "name": "zin_ostoroth_line",
+      "add": 20
+     }
+    },
+    {
+     "event_for": {
+      "country": "Alerhia",
+      "key": "scribes_arrive"
+     }
+    },
+    {
+     "tooltip": "While our scribes stay in Alerhia, the line grows stronger each year."
+    }
+   ]
+  },
+  {
+   "key": "a_marriage_into_porria",
+   "name": "A Marriage into Porria",
+   "desc": "A match is offered to the house of Porria. A child of such a match would sit very close to Alerhia's chair.",
+   "icon": "bridge_oaths",
+   "x": 37,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "scribes_to_porrenva"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event_for": {
+      "country": "Alerhia",
+      "key": "marriage_offered"
+     }
+    }
+   ]
+  },
+  {
+   "key": "liotus_courted",
+   "name": "Liotus Courted",
+   "desc": "There is a third claimant, small and poor, whom nobody has bothered to please. Ostoroth sends it grain and a genealogy.",
+   "icon": "alms_bread",
+   "x": 39,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "scribes_to_porrenva"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_liotus"
+    },
+    {
+     "variable": {
+      "name": "zin_ostoroth_line",
+      "add": 10
+     }
+    },
+    {
+     "opinion": {
+      "target": "Alerhia",
+      "modifier": "third_claimant"
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_ithar_mouth",
+   "name": "The Ithar's Mouth",
+   "desc": "The river reaches the sea through the Narrows, and its mouth belongs to the ferry-lords. The court must decide how to come by it.",
+   "icon": "harbour_lake",
+   "x": 42,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_empty_line"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_mouth_open"
+    },
+    {
+     "tooltip": "We may raise the ferry fees at the mouth."
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_galleys"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    }
+   ]
+  },
+  {
+   "key": "fosoco_by_marriage",
+   "name": "Fosoco by Marriage",
+   "desc": "The ferry-lords of Delbiz are offered a daughter of the lake and the right to keep their ferries as long as the Ithar flows.",
+   "icon": "alliance_rings",
+   "x": 41,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_ithar_mouth"
+    ]
+   ],
+   "mutually_exclusive": [
+    "fosoco_by_force"
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event_for": {
+      "country": "Delbiz",
+      "key": "ferry_match"
+     }
+    },
+    {
+     "flag": "zin_regional_ostoroth_mouth_match"
+    }
+   ]
+  },
+  {
+   "key": "fosoco_by_force",
+   "name": "Fosoco by Force",
+   "desc": "Ferries can be taken by boats full of spearmen as well as by marriage. The House has begun to count its boats.",
+   "icon": "orc_axe",
+   "x": 43,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_ithar_mouth"
+    ]
+   ],
+   "mutually_exclusive": [
+    "fosoco_by_marriage"
+   ],
+   "ai": {
+    "base": 5,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "wargoal": {
+      "type": "annex_everything",
+      "target": "Delbiz"
+     }
+    },
+    {
+     "war_support": 0.05
+    }
+   ]
+  },
+  {
+   "key": "the_bridge_kingdoms_title",
+   "name": "The Bridge Kingdom's Title",
+   "desc": "The heralds proclaim the title of the Eastern Stair at every quay. In Porrenva it is received very coldly.",
+   "icon": "banner_league",
+   "x": 38,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "a_marriage_into_porria",
+     "liotus_courted"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "claims_on": "Alerhia"
+    },
+    {
+     "flag": "zin_regional_ostoroth_title_claimed"
+    },
+    {
+     "political_power": 50
+    }
+   ]
+  },
+  {
+   "key": "tarkia_restored",
+   "name": "Tarkia Restored",
+   "desc": "From Nethisar to the Narrows the old title is written out whole, with no empty place left in it.",
+   "icon": "two_crowns",
+   "x": 38,
+   "y": 5,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_bridge_kingdoms_title"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_ostoroth_stair_ours"
+    },
+    {
+     "check": "zin_regional_ostoroth_mouth_ours"
+    }
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_tarkia_ready"
+    },
+    {
+     "add_spirit": "tarkia"
+    },
+    {
+     "tooltip": "We may restore Tarkia, the Bridge Kingdom."
+    }
+   ]
+  },
+  {
+   "key": "the_letter_at_the_crowning",
+   "name": "The Letter at the Crowning",
+   "desc": "At every crowning a sealed letter arrives from the exiled Elder Line, claiming the lake. Nobody has opened one in a generation. This one is read aloud.",
+   "icon": "seal_wax",
+   "x": 45,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_lanterns_choice"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event": "elder_letter"
+    }
+   ]
+  },
+  {
+   "key": "the_steered_lantern",
+   "name": "The Steered Lantern",
+   "desc": "The Elder Line says that the first lantern was pushed by a hand under the water. The proof is said to be somewhere in the college's own cellars.",
+   "icon": "scout_lantern",
+   "x": 45,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_letter_at_the_crowning"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_search_515"
+    },
+    {
+     "tooltip": "A search of the Luin-eth archives begins."
+    }
+   ]
+  },
+  {
+   "key": "poison_for_ammethar",
+   "name": "Poison for Ammethar",
+   "desc": "A cup is sent to the hill-fort where the exiled Eldest keeps his court. The ferry-lords, whose guest he is, will not forgive it.",
+   "icon": "potent_blade",
+   "x": 44,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_steered_lantern"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_elder_line_reconciled"
+   ],
+   "ai": {
+    "base": 3,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "raw": "set_variable = { zin_ostoroth_elder_claim = 0 }"
+    },
+    {
+     "flag": "zin_regional_ostoroth_poisoned"
+    },
+    {
+     "opinion": {
+      "target": "Delbiz",
+      "modifier": "guest_murdered"
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_elder_line_reconciled",
+   "name": "The Elder Line Reconciled",
+   "desc": "The exiles are brought home with honours, given houses on the reed islands, and asked to teach their rite.",
+   "icon": "handshake_oath",
+   "x": 46,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_steered_lantern"
+    ]
+   ],
+   "mutually_exclusive": [
+    "poison_for_ammethar"
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_ostoroth_add_claim",
+     "args": {
+      "value": -60
+     }
+    },
+    {
+     "call": "zin_regional_ostoroth_add_divinity",
+     "args": {
+      "value": 10
+     }
+    },
+    {
+     "flag": "zin_regional_ostoroth_reconciled"
+    },
+    {
+     "stability": 0.03
+    },
+    {
+     "puppet": "realm:imrethoth",
+     "needs": [
+      "realm:imrethoth"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hesilek_bound",
+   "name": "Hesilek Bound",
+   "desc": "The Hesmar clan that takes our pay is asked to swear for it. They swear on their horses, which they say is better than swearing on a book.",
+   "icon": "camel_rider",
+   "x": 2,
+   "y": 3,
+   "days": 35,
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_clan_bound"
+    },
+    {
+     "manpower": 2000
+    },
+    {
+     "puppet": "realm:hesilek",
+     "needs": [
+      "realm:hesilek"
+     ]
+    }
+   ],
+   "available": [
+    {
+     "focus_done": "the_court_of_three"
+    }
+   ],
+   "prerequisite": [
+    [
+     "three_harvests_repaid"
+    ]
+   ]
+  },
+  {
+   "key": "the_canal_frontier",
+   "name": "The Canal Frontier",
+   "desc": "Where the ditches end and the grass begins, a line of small forts is built. The surveyors who measure the new fields have guards to sleep among.",
+   "icon": "pass_fort",
+   "x": 2,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "hesilek_bound"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_regional_ostoroth_frontier"
+    },
+    {
+     "add_spirit": "canal_frontier"
+    }
+   ]
+  },
+  {
+   "key": "hire_a_zek",
+   "name": "Hire a Zek",
+   "desc": "A zek of the grass will ride for whoever pays him, for one war. The court keeps a list of the best of them and their prices.",
+   "icon": "coin_chest",
+   "x": 2,
+   "y": 5,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_canal_frontier"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_zek_open"
+    },
+    {
+     "tooltip": "In war we may Hire a Zek's riders."
+    }
+   ]
+  },
+  {
+   "key": "out_of_the_coalition",
+   "name": "Out of the Coalition",
+   "desc": "The courts of the East gather ships to cross the Rift. Ostoroth hires them some of its own, at a price, and stays home.",
+   "icon": "toll_house",
+   "x": 47,
+   "y": 1,
+   "days": 14,
+   "available": [
+    {
+     "focus_done": "the_court_of_three"
+    },
+    {
+     "global_flag": "zin_eastern_invasion"
+    }
+   ],
+   "ai": {
+    "base": 100,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_out_of_coalition"
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "opinion": {
+      "target": "Alerhia",
+      "modifier": "ships_hired"
+     }
+    },
+    {
+     "tooltip": "While the coalition is at sea, our hired hulls pay us each month."
+    }
+   ],
+   "prerequisite": [
+    [
+     "the_lake_readers_lantern"
+    ]
+   ]
+  },
+  {
+   "key": "our_court_kneels_to_no_god",
+   "name": "Our Court Kneels to No God",
+   "desc": "A king in the East asks the lake's son to kneel to another god. The answer is given standing, and the envoys are sent home dry.",
+   "icon": "banner_plain",
+   "x": 34,
+   "y": 1,
+   "days": 14,
+   "mutually_exclusive": [
+    "faith_in_the_deliverers_friends"
+   ],
+   "available": [
+    {
+     "focus_done": "the_yearly_showing"
+    },
+    {
+     "global_flag": "zin_afrit_king_of_east"
+    }
+   ],
+   "ai": {
+    "base": 100,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     },
+     {
+      "factor": 3,
+      "if": [
+       {
+        "or": [
+         {
+          "check": "zin_rules_ai_branch_east_refuse_afrit"
+         },
+         {
+          "check": "zin_rules_ai_branch_east_unite_without_afrit"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_east_route_resist"
+    },
+    {
+     "call": "zin_afrit_add_footholds",
+     "args": {
+      "value": -1
+     }
+    },
+    {
+     "call": "zin_regional_ostoroth_add_divinity",
+     "args": {
+      "value": 10
+     }
+    },
+    {
+     "stability": 0.03
+    }
+   ],
+   "prerequisite": [
+    [
+     "the_yearly_showing"
+    ]
+   ]
+  },
+  {
+   "key": "faith_in_the_deliverers_friends",
+   "name": "Faith in the Deliverer's Friends",
+   "desc": "The Saraun kneels. The pilgrims who see it do not shout; they go home by night.",
+   "icon": "censer",
+   "x": 32,
+   "y": 1,
+   "days": 14,
+   "mutually_exclusive": [
+    "our_court_kneels_to_no_god"
+   ],
+   "available": [
+    {
+     "focus_done": "the_yearly_showing"
+    },
+    {
+     "global_flag": "zin_afrit_king_of_east"
+    }
+   ],
+   "ai": {
+    "base": 5,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_east_pledged"
+    },
+    {
+     "call": "zin_afrit_add_footholds",
+     "args": {
+      "value": 1
+     }
+    },
+    {
+     "call": "zin_regional_ostoroth_add_divinity",
+     "args": {
+      "value": -40
+     }
+    },
+    {
+     "raw": "country_event = { id = zin_regional_ostoroth.27 days = 30 }"
+    }
+   ],
+   "prerequisite": [
+    [
+     "the_yearly_showing"
+    ]
+   ]
+  },
+  {
+   "key": "count_the_temple_gold",
+   "name": "Count the Temple Gold",
+   "desc": "The Deliverer's houses lend at half the price of anyone else. The scribes send clerks to count where the gold comes from.",
+   "icon": "temple_parim",
+   "x": 30,
+   "y": 1,
+   "days": 35,
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_east_court_audit"
+    },
+    {
+     "call": "zin_afrit_add_footholds",
+     "args": {
+      "value": -1
+     }
+    },
+    {
+     "call": "zin_east_add_lean",
+     "args": {
+      "value": -10
+     }
+    },
+    {
+     "political_power": 50
+    }
+   ],
+   "available": [
+    {
+     "focus_done": "the_court_of_three"
+    }
+   ],
+   "prerequisite": [
+    [
+     "the_yearly_showing"
+    ]
+   ]
+  },
+  {
+   "key": "the_temples_licensed",
+   "name": "The Temples Under Seal",
+   "desc": "No temple may lend without a scribe's seal, and no seal is given to a loan that binds the crown.",
+   "icon": "seal_chancellor",
+   "x": 30,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "count_the_temple_gold"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_afrit_add_footholds",
+     "args": {
+      "value": -1
+     }
+    },
+    {
+     "call": "zin_east_add_lean",
+     "args": {
+      "value": -10
+     }
+    },
+    {
+     "add_spirit": "temples_licensed"
+    },
+    {
+     "flag": {
+      "name": "zin_regional_ostoroth_licensed",
+      "days": 3650
+     }
+    }
+   ]
+  },
+  {
+   "key": "vindicated",
+   "name": "Vindicated",
+   "desc": "The King of the East is dead, and the courts that knelt to him look about for friends who did not.",
+   "icon": "house_first_light",
+   "x": 34,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "our_court_kneels_to_no_god"
+    ]
+   ],
+   "available": [
+    {
+     "global_flag": "zin_afrit_dead"
+    }
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_vindicated"
+    },
+    {
+     "tooltip": "Pieces cost us less."
+    },
+    {
+     "raw": "every_other_country = {\n\tlimit = { has_country_flag = zin_east_pledged }\n\tadd_opinion_modifier = { target = ROOT modifier = zin_regional_ostoroth_they_did_not_kneel }\n}"
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "tooltip": "The broken courts sell their pieces more cheaply."
+    }
+   ]
+  },
+  {
+   "key": "the_house_marches",
+   "name": "The House Marches",
+   "desc": "War has come to the lake. The House guard leaves its barracks on the islands with every lantern lit.",
+   "icon": "spear_levy",
+   "x": 15,
+   "y": 7,
+   "days": 21,
+   "available": [
+    {
+     "or": [
+      {
+       "at_war": true
+      },
+      {
+       "flag": "zin_regional_ostoroth_house_leads"
+      }
+     ]
+    }
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "war_support": 0.1
+    },
+    {
+     "raw": "add_power_balance_value = { id = zin_regional_ostoroth_court value = -0.1 tooltip_side = zin_regional_ostoroth_court_house }"
+    },
+    {
+     "call": "zin_regional_ostoroth_raise_house_guard",
+     "args": {
+      "count": 1
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_ithar_fleet",
+   "name": "The Ithar Fleet",
+   "desc": "Every barge on the river is a transport and every ferry a gunwale. The canals carry the host where the roads cannot.",
+   "icon": "shipwright_yard",
+   "x": 15,
+   "y": 8,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_house_marches"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "dockyard",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "add_spirit": "ithar_fleet"
+    },
+    {
+     "flag": "zin_regional_ostoroth_ithar_fleet"
+    },
+    {
+     "tooltip": "In war the river crews gain skill."
+    }
+   ]
+  },
+  {
+   "key": "the_lids_avenged",
+   "name": "The Lids Avenged",
+   "desc": "The old War of the Lids is remembered in the House's songs, and the northern rise is named in the muster.",
+   "icon": "orc_axe",
+   "x": 17,
+   "y": 8,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_house_marches"
+    ]
+   ],
+   "available": [
+    {
+     "at_war_with": "Noris"
+    }
+   ],
+   "ai": {
+    "base": 5,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "claims_on": "Noris"
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "opinion": {
+      "target": "Noris",
+      "modifier": "lids_remembered"
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_great_cut_defended",
+   "name": "The Great Cut Defended",
+   "desc": "The lock-gates can be opened as well as shut. An enemy that takes a lock takes a flood with it.",
+   "icon": "canal_lock",
+   "x": 15,
+   "y": 9,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_ithar_fleet"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_cut_defended"
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "add_spirit": "cut_defended"
+    },
+    {
+     "tooltip": "While war reaches our land, the flooded gates wear down the enemy's will."
+    }
+   ]
+  },
+  {
+   "key": "peace_by_grain",
+   "name": "Peace by Grain",
+   "desc": "There is no war a hungry enemy will not end for bread. The granaries are counted with this in mind.",
+   "icon": "farm_sowing",
+   "x": 13,
+   "y": 8,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_house_marches"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_buy_peace_open"
+    },
+    {
+     "tooltip": "We may Buy the Peace with grain."
+    }
+   ]
+  },
+  {
+   "key": "the_pieces_bought",
+   "name": "The Pieces Bought",
+   "desc": "A broken crown sells what it cannot hold. The court has silver, grain and patience, and intends to buy where it might once have fought.",
+   "icon": "market_stalls",
+   "x": 23,
+   "y": 7,
+   "days": 35,
+   "available": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    },
+    {
+     "after": "1760.1.1"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_pieces_open"
+    },
+    {
+     "tooltip": "We may Buy a Piece of a broken or indebted realm."
+    }
+   ]
+  },
+  {
+   "key": "the_dominions_debris",
+   "name": "The Dominion's Debris",
+   "desc": "The courts that knelt to the dead King are the poorest of all, and the most eager to sell.",
+   "icon": "crown_broken",
+   "x": 20,
+   "y": 8,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_pieces_bought"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 80
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_debris"
+    },
+    {
+     "raw": "every_other_country = {\n\tlimit = { has_country_flag = zin_east_pledged }\n\tadd_opinion_modifier = { target = ROOT modifier = zin_regional_ostoroth_debris_bought }\n}"
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "tooltip": "Pieces of the courts that knelt cost half as much."
+    }
+   ]
+  },
+  {
+   "key": "the_empty_line_contested",
+   "name": "The Empty Line Contested",
+   "desc": "A tribunal is named to hear both heirs of the Bridge Kingdom. It will sit for a generation, and both sides will pay it to sit longer.",
+   "icon": "council_table",
+   "x": 24,
+   "y": 8,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_pieces_bought"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    },
+    {
+     "after": "1762.1.1"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 80
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event": "tribunal_opens"
+    }
+   ]
+  },
+  {
+   "key": "the_dry_decade",
+   "name": "The Dry Decade",
+   "desc": "The lake falls by a man's height and the plain cracks. The old boundary stones stand out of the mud like teeth.",
+   "icon": "grave_field",
+   "x": 22,
+   "y": 8,
+   "days": 14,
+   "available": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    },
+    {
+     "after": "1770.1.1"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event": "dry_decade"
+    }
+   ],
+   "prerequisite": [
+    [
+     "the_pieces_bought"
+    ]
+   ]
+  },
+  {
+   "key": "the_second_cut",
+   "name": "The Second Cut",
+   "desc": "The scribes propose a new canal into the grass, longer than the Great Cut. The Hesmar say that the grass has riders in it.",
+   "icon": "mine_cart",
+   "x": 19,
+   "y": 9,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_dry_decade"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_lake_crown"
+   ],
+   "available": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 70,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_ostoroth_dig_second_cut"
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "supply_node",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "global_flag": "zin_regional_ostoroth_second_cut"
+    }
+   ]
+  },
+  {
+   "key": "the_plough_defended",
+   "name": "The Plough Defended",
+   "desc": "The canal-guard takes up its posts along the new cut, and the surveyors sleep with spears by their beds.",
+   "icon": "fort_wall",
+   "x": 19,
+   "y": 10,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_second_cut"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 70
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_regional_ostoroth_plough_defended"
+    },
+    {
+     "tooltip": "Raids on the cut cost us half as much."
+    }
+   ]
+  },
+  {
+   "key": "tribute_of_the_plain",
+   "name": "Tribute of the Plain",
+   "desc": "The war of the plough ends the way wars of the grass end, with somebody paying somebody to go away.",
+   "icon": "tribute_chest",
+   "x": 19,
+   "y": 11,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_plough_defended"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 70
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event": "tribute_of_plain"
+    }
+   ]
+  },
+  {
+   "key": "the_granary_plain",
+   "name": "The Granary Plain",
+   "desc": "The new fields along the cut yield twice what the clerks dared to write down.",
+   "icon": "granary",
+   "x": 19,
+   "y": 12,
+   "days": 70,
+   "prerequisite": [
+    [
+     "tribute_of_the_plain"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "add_spirit": "granary_plain"
+    },
+    {
+     "flag": "zin_regional_ostoroth_granary_plain"
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_lake_crown",
+   "name": "The Lake Crown",
+   "desc": "Let the rim fall away. A crown that keeps only the lake keeps all that it can hold, and holds it well.",
+   "icon": "charter_shield",
+   "x": 21,
+   "y": 9,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_dry_decade"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_second_cut"
+   ],
+   "available": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 5,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "raw": "set_power_balance = { id = zin_regional_ostoroth_court set_value = 0 }"
+    },
+    {
+     "stability": 0.1
+    },
+    {
+     "flag": "zin_regional_ostoroth_lake_crown"
+    }
+   ]
+  },
+  {
+   "key": "the_quiet_centuries",
+   "name": "The Quiet Centuries",
+   "desc": "No war on the lake's rim is any business of ours. The scribes find more time for their own work than they have had in an age.",
+   "icon": "olive_branch",
+   "x": 21,
+   "y": 10,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_lake_crown"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "add_spirit": "quiet_centuries"
+    },
+    {
+     "flag": "zin_regional_ostoroth_quiet"
+    }
+   ]
+  },
+  {
+   "key": "the_breath_below",
+   "name": "The Breath Below",
+   "desc": "Something stirs under the water that the singers of Mora have been hushing for an age. The scribes set clerks to watch the water day and night.",
+   "icon": "foundry_fire",
+   "x": 27,
+   "y": 8,
+   "days": 35,
+   "available": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    },
+    {
+     "after": "1765.1.1"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 80
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_breath_watch"
+    },
+    {
+     "event": "breath_warning"
+    },
+    {
+     "tooltip": "We may send the singers of Mora a purse for their song."
+    }
+   ],
+   "prerequisite": [
+    [
+     "the_pieces_bought"
+    ]
+   ]
+  },
+  {
+   "key": "the_song_paid_for",
+   "name": "The Song Paid For",
+   "desc": "If Mora's singers hold the water quiet, then the water is worth paying them for. The first purse goes across the lake by night.",
+   "icon": "hymn_choir",
+   "x": 27,
+   "y": 9,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_breath_below"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 70
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_ostoroth_song_paid"
+    },
+    {
+     "opinion": {
+      "target": "Mora",
+      "modifier": "song_paid"
+     }
+    },
+    {
+     "tooltip": "While we pay, the lake's breath falls."
+    }
+   ]
+  },
+  {
+   "key": "the_cedar_stair",
+   "name": "The Cedar Stair",
+   "desc": "Past the cedar valleys of Grova a stair goes down to the far sea, where strange ships come in with the spring.",
+   "icon": "mountain_pass",
+   "x": 23,
+   "y": 9,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_dry_decade"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    },
+    {
+     "or": [
+      {
+       "focus_done": "the_second_cut"
+      },
+      {
+       "focus_done": "the_lake_crown"
+      }
+     ]
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "add_spirit": "cedar_stair"
+    },
+    {
+     "flag": "zin_regional_ostoroth_cedar_stair"
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "opinion": {
+      "target": "realm:grova",
+      "modifier": "stair_tolls"
+     },
+     "needs": [
+      "realm:grova"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the_far_coast_quays",
+   "name": "The Far Coast's Quays",
+   "desc": "A quay is built at the foot of the stair, and a scribe is sent to sit at it with his scales.",
+   "icon": "lighthouse",
+   "x": 23,
+   "y": 10,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_cedar_stair"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "dockyard",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "add_spirit": "far_quays"
+    },
+    {
+     "flag": "zin_regional_ostoroth_far_quays"
+    },
+    {
+     "tooltip": "The factor sends tolls home each month."
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_yards"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    }
+   ]
+  },
+  {
+   "key": "a_guest_at_orsevel",
+   "name": "A Guest at Orsevel",
+   "desc": "The West binds itself again at Orsevel. Ostoroth sends a guest with a cedar lantern, to listen and be heard.",
+   "icon": "envoy",
+   "x": 25,
+   "y": 9,
+   "days": 14,
+   "available": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    },
+    {
+     "after": "1799.12.1"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_ostoroth_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 80
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "raw": "every_other_country = {\n\tlimit = { OR = { tag = SEL tag = AEN tag = LER tag = ELR } }\n\tadd_opinion_modifier = { target = ROOT modifier = zin_regional_ostoroth_guest_at_orsevel }\n}"
+    },
+    {
+     "event": "at_orsevel"
+    }
+   ],
+   "prerequisite": [
+    [
+     "the_dry_decade"
+    ]
+   ]
+  }
+ ]
+}

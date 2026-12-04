@@ -1,0 +1,939 @@
+{
+ "id": "tzurkan",
+ "name": "Maze Speech",
+ "endonym": "Tzurkan",
+ "family": "isolate",
+ "parent": null,
+ "status": "living",
+ "summary": "The heavy, bellowing speech of the bull-headed folk: closed syllables, deep u and o, and the hard tz that falls like a hoof. Names end in -kan, -urk, -tzur or -gom, and are said low and slow. A Tzurkan is named for a turning of the maze, and a lost one is named for the turning where he was last seen.",
+ "speakers": [
+  "Korrazek",
+  "Murth-Doun",
+  "Yaalkhoor"
+ ],
+ "script": {
+  "name": "Wall-grooves",
+  "feel": "deep grooves cut with a horn along the walls of the maze, one groove for each turn walked; a groove that ends in a hole means an exit has been found",
+  "status": "P"
+ },
+ "sound": {
+  "consonants": "tz k g m r n d t",
+  "vowels": "u a o",
+  "diphthongs": "none",
+  "syllable": "CVC(C), one to three syllables",
+  "codas": "rk rm rn nd mk m n g k r",
+  "stress": "first syllable",
+  "orthography": "tz is one hard sound. Vowels are always short. There is no e and no i.",
+  "rules": [
+   "no e, no i",
+   "every syllable is closed and heavy",
+   "names end in -kan -urk -tzur -gom or a heavy consonant"
+  ],
+  "signature": [
+   "tz",
+   "rk",
+   "ends in -kan -urk -tzur -gom"
+  ]
+ },
+ "morphology": {
+  "order": "mod-head",
+  "join": "closed",
+  "junction": {
+   "vv": "elide-left",
+   "cc": "keep",
+   "maxC": 3
+  },
+  "junction_person": {
+   "vv": "elide-left",
+   "cc": "keep",
+   "maxC": 3
+  },
+  "bound_stem_strip": null,
+  "notes": "No article. A thing that has been counted is named with -um: the turnings, the walls. Compounds are closed and stress the first part."
+ },
+ "sound_laws": null,
+ "elements": {
+  "river": {
+   "form": "murn",
+   "bound": "murn",
+   "tags": [
+    "f",
+    "w"
+   ],
+   "origin": "native"
+  },
+  "mountain": {
+   "form": "tzomak",
+   "bound": "tzomak",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "lake": {
+   "form": "domm",
+   "bound": "domm",
+   "tags": [
+    "f",
+    "w",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "valley": {
+   "form": "nurda",
+   "bound": "nurda",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "forest": {
+   "form": "gannor",
+   "bound": "gannor",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "ford": {
+   "form": "tagun",
+   "bound": "tagun",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "hill": {
+   "form": "kum",
+   "bound": "kum",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "coast": {
+   "form": "magrun",
+   "bound": "magrun",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "island": {
+   "form": "morn",
+   "bound": "morn",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "bridge": {
+   "form": "datz",
+   "bound": "datz",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "wall": {
+   "form": "korm",
+   "bound": "korm",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "fort": {
+   "form": "gamdur",
+   "bound": "gamdur",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "hall": {
+   "form": "mundar",
+   "bound": "mundar",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "high": {
+   "form": "tzandur",
+   "bound": "tzandur",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "low": {
+   "form": "dum",
+   "bound": "dum",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "old": {
+   "form": "garm",
+   "bound": "garm",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "new": {
+   "form": "nokar",
+   "bound": "nokar",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "red": {
+   "form": "rum",
+   "bound": "rum",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "white": {
+   "form": "mand",
+   "bound": "mand",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "dark": {
+   "form": "murg",
+   "bound": "murg",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "bright": {
+   "form": "tzaro",
+   "bound": "tzaro",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "holy": {
+   "form": "ormak",
+   "bound": "ormak",
+   "tags": [
+    "q",
+    "s"
+   ],
+   "origin": "native"
+  },
+  "king": {
+   "form": "dormak",
+   "bound": "dormak",
+   "tags": [
+    "r"
+   ],
+   "origin": "native"
+  },
+  "queen": {
+   "form": "dormaka",
+   "bound": "dormaka",
+   "tags": [
+    "r"
+   ],
+   "origin": "native"
+  },
+  "stone": {
+   "form": "gron",
+   "bound": "gron",
+   "tags": [
+    "m",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "iron": {
+   "form": "tarm",
+   "bound": "tarm",
+   "tags": [
+    "m"
+   ],
+   "origin": "native"
+  },
+  "gold": {
+   "form": "tzum",
+   "bound": "tzum",
+   "tags": [
+    "m"
+   ],
+   "origin": "native"
+  },
+  "maze": {
+   "form": "nomgar",
+   "bound": "nomgar",
+   "tags": [
+    "h",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "corridor": {
+   "form": "drumo",
+   "bound": "drumo",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "turn": {
+   "form": "kurn",
+   "bound": "kurn",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "horn": {
+   "form": "gamk",
+   "bound": "gamk",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "bull": {
+   "form": "murum",
+   "bound": "murum",
+   "tags": [
+    "a"
+   ],
+   "origin": "native"
+  },
+  "bellow": {
+   "form": "grom",
+   "bound": "grom",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "hoof": {
+   "form": "darm",
+   "bound": "darm",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "bronze": {
+   "form": "rakmun",
+   "bound": "rakmun",
+   "tags": [
+    "m"
+   ],
+   "origin": "native"
+  },
+  "blood": {
+   "form": "ngar",
+   "bound": "ngar",
+   "tags": [
+    "m"
+   ],
+   "origin": "native"
+  },
+  "bone": {
+   "form": "kam",
+   "bound": "kam",
+   "tags": [
+    "m"
+   ],
+   "origin": "native"
+  },
+  "lamp": {
+   "form": "tund",
+   "bound": "tund",
+   "tags": [
+    "s"
+   ],
+   "origin": "native"
+  },
+  "shadow": {
+   "form": "mogru",
+   "bound": "mogru",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "stair": {
+   "form": "natzo",
+   "bound": "natzo",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "gate": {
+   "form": "kormun",
+   "bound": "kormun",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "pit": {
+   "form": "drog",
+   "bound": "drog",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "thread": {
+   "form": "tanku",
+   "bound": "tanku",
+   "tags": [
+    "s"
+   ],
+   "origin": "native"
+  },
+  "north": {
+   "form": "nugam",
+   "bound": "nugam",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "south": {
+   "form": "tondar",
+   "bound": "tondar",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "east": {
+   "form": "kordun",
+   "bound": "kordun",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "west": {
+   "form": "dratan",
+   "bound": "dratan",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "warden": {
+   "form": "gurmak",
+   "bound": "gurmak",
+   "tags": [
+    "r"
+   ],
+   "origin": "native"
+  },
+  "lord": {
+   "form": "kandur",
+   "bound": "kandur",
+   "tags": [
+    "r"
+   ],
+   "origin": "native"
+  },
+  "spring": {
+   "form": "dunmar",
+   "bound": "dunmar",
+   "tags": [
+    "f",
+    "w",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "sea": {
+   "form": "tormun",
+   "bound": "tormun",
+   "tags": [
+    "f",
+    "w"
+   ],
+   "origin": "native"
+  },
+  "wolf": {
+   "form": "tunkar",
+   "bound": "tunkar",
+   "tags": [
+    "a"
+   ],
+   "origin": "native"
+  }
+ },
+ "suffixes": {
+  "settlement": [
+   {
+    "form": "kan",
+    "weight": 4,
+    "gloss": "den"
+   },
+   {
+    "form": "urk",
+    "weight": 3,
+    "gloss": "hold"
+   },
+   {
+    "form": "tzur",
+    "weight": 2,
+    "gloss": "great place"
+   },
+   {
+    "form": "gom",
+    "weight": 2,
+    "gloss": "heart"
+   }
+  ],
+  "region": [
+   {
+    "form": "kan",
+    "weight": 3,
+    "gloss": "the maze of"
+   },
+   {
+    "form": "gom",
+    "weight": 2,
+    "gloss": "the deep of"
+   }
+  ],
+  "river": [
+   {
+    "form": "urk",
+    "weight": 3,
+    "gloss": "water"
+   }
+  ],
+  "sea": [
+   {
+    "form": "gom",
+    "weight": 2,
+    "gloss": "water"
+   }
+  ],
+  "mountain": [
+   {
+    "form": "urk",
+    "weight": 3,
+    "gloss": "horn"
+   }
+  ]
+ },
+ "suffix_kind_for": {
+  "settlement": "settlement",
+  "region": "region",
+  "river": "river",
+  "lake": "river",
+  "sea": "sea",
+  "mountain": "mountain",
+  "site": "settlement"
+ },
+ "person": {
+  "male": {
+   "stems": [
+    "korm",
+    "dramu",
+    "gun",
+    "marn",
+    "tzum",
+    "nogar",
+    "dur",
+    "urgan",
+    "bral",
+    "tzak",
+    "moru",
+    "garm"
+   ],
+   "endings": [
+    "kan",
+    "urk",
+    "tzur",
+    "gom",
+    "dan",
+    "mok"
+   ]
+  },
+  "female": {
+   "stems": [
+    "numa",
+    "tzala",
+    "kora",
+    "morga",
+    "tonda",
+    "tomna"
+   ],
+   "endings": [
+    "a",
+    "ra",
+    "mu",
+    "ka",
+    "da"
+   ]
+  },
+  "house": {
+   "style": "clan",
+   "stems": [
+    "dornak",
+    "kandrum",
+    "murtak",
+    "dromun",
+    "nogtar"
+   ],
+   "suffixes": [
+    "kar",
+    "ut"
+   ],
+   "notes": "A line is named for a corridor of the maze: -kar for a line that walls it, -ut for a line that walks it."
+  },
+  "patronymic": {
+   "forms": [
+    "dum"
+   ],
+   "rule": "Given name + dum + the name of the turning where the mother was born."
+  },
+  "epithets": [
+   [
+    "garm",
+    "the old"
+   ],
+   [
+    "nokar",
+    "the new"
+   ],
+   [
+    "murg",
+    "the dark"
+   ],
+   [
+    "mand",
+    "the pale"
+   ],
+   [
+    "rum",
+    "the red"
+   ],
+   [
+    "tzaro",
+    "the bright"
+   ],
+   [
+    "tzandur",
+    "the high"
+   ],
+   [
+    "dum",
+    "the low"
+   ]
+  ],
+  "titles": {
+   "ruler_m": "Horn-Father",
+   "ruler_f": "Horn-Mother",
+   "warden": "Maze-Keeper"
+  },
+  "notes": "The one who walks the maze and is never lost leads the rest. A leader who gets lost is not followed."
+ },
+ "established_names": [
+  {
+   "name": "Korrazek",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  },
+  {
+   "name": "Murth-Doun",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  },
+  {
+   "name": "Yaalkhoor",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  }
+ ],
+ "samples": {
+  "places": [
+   {
+    "name": "Garmdatz",
+    "recipe": "old bridge",
+    "gloss": "old bridge"
+   },
+   {
+    "name": "Nokartzomakkan",
+    "recipe": "new mountain +kan",
+    "gloss": "new mountain -den"
+   },
+   {
+    "name": "Tzarokormun",
+    "recipe": "bright gate",
+    "gloss": "bright gate"
+   },
+   {
+    "name": "Tzomakgom",
+    "recipe": "mountain +gom",
+    "gloss": "mountain -the deep of"
+   },
+   {
+    "name": "Tzandurtormun",
+    "recipe": "high sea",
+    "gloss": "high sea"
+   },
+   {
+    "name": "Tzarodunmar",
+    "recipe": "bright spring",
+    "gloss": "bright spring"
+   },
+   {
+    "name": "Tzomakmurn",
+    "recipe": "mountain river",
+    "gloss": "mountain river"
+   },
+   {
+    "name": "Tzandurdomm",
+    "recipe": "high lake",
+    "gloss": "high lake"
+   },
+   {
+    "name": "Tzarodomm",
+    "recipe": "bright lake",
+    "gloss": "bright lake"
+   },
+   {
+    "name": "Natzogom",
+    "recipe": "stair +gom",
+    "gloss": "stair -the deep of"
+   },
+   {
+    "name": "Tzarogamdur",
+    "recipe": "bright fort",
+    "gloss": "bright fort"
+   },
+   {
+    "name": "Nurdakorm",
+    "recipe": "valley wall",
+    "gloss": "valley wall"
+   },
+   {
+    "name": "Grongamdur",
+    "recipe": "stone fort",
+    "gloss": "stone fort"
+   },
+   {
+    "name": "Mogrugom",
+    "recipe": "shadow +gom",
+    "gloss": "shadow -the deep of"
+   },
+   {
+    "name": "Nugammagrun",
+    "recipe": "north coast",
+    "gloss": "north coast"
+   },
+   {
+    "name": "Dratandomm",
+    "recipe": "west lake",
+    "gloss": "west lake"
+   },
+   {
+    "name": "Manddunmar",
+    "recipe": "white spring",
+    "gloss": "white spring"
+   },
+   {
+    "name": "Drogmurn",
+    "recipe": "pit river",
+    "gloss": "pit river"
+   },
+   {
+    "name": "Nokardomm",
+    "recipe": "new lake",
+    "gloss": "new lake"
+   },
+   {
+    "name": "Tzandurkum",
+    "recipe": "high hill",
+    "gloss": "high hill"
+   },
+   {
+    "name": "Magrungom",
+    "recipe": "coast +gom",
+    "gloss": "coast -the deep of"
+   },
+   {
+    "name": "Gannordatz",
+    "recipe": "forest bridge",
+    "gloss": "forest bridge"
+   },
+   {
+    "name": "Datzkormun",
+    "recipe": "bridge gate",
+    "gloss": "bridge gate"
+   },
+   {
+    "name": "Tzandurmundar",
+    "recipe": "high hall",
+    "gloss": "high hall"
+   },
+   {
+    "name": "Dommgom",
+    "recipe": "lake +gom",
+    "gloss": "lake -the deep of"
+   },
+   {
+    "name": "Datzkan",
+    "recipe": "bridge +kan",
+    "gloss": "bridge -the maze of"
+   },
+   {
+    "name": "Datzdomm",
+    "recipe": "bridge lake",
+    "gloss": "bridge lake"
+   },
+   {
+    "name": "Tzandurmurn",
+    "recipe": "high river",
+    "gloss": "high river"
+   },
+   {
+    "name": "Tzomakdomm",
+    "recipe": "mountain lake",
+    "gloss": "mountain lake"
+   },
+   {
+    "name": "Tzandurdunmar",
+    "recipe": "high spring",
+    "gloss": "high spring"
+   }
+  ],
+  "persons": [
+   {
+    "name": "Kormkan",
+    "recipe": "G korm+kan",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Dramurk",
+    "recipe": "G dramu+urk",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Guntzur",
+    "recipe": "G gun+tzur",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Marngom",
+    "recipe": "G marn+gom",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Tzumdan",
+    "recipe": "G tzum+dan",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Nogarmok",
+    "recipe": "G nogar+mok",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Durkan",
+    "recipe": "G dur+kan",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Urganurk",
+    "recipe": "G urgan+urk",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Braltzur",
+    "recipe": "G bral+tzur",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Tzakgom",
+    "recipe": "G tzak+gom",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Numa",
+    "recipe": "F numa+a",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Tzalamu",
+    "recipe": "F tzala+mu",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Korada",
+    "recipe": "F kora+da",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Morgara",
+    "recipe": "F morga+ra",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Tondaka",
+    "recipe": "F tonda+ka",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Tomna",
+    "recipe": "F tomna+a",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Numaka",
+    "recipe": "F numa+ka",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Tzala",
+    "recipe": "F tzala+a",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Koramu",
+    "recipe": "F kora+mu",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Morgada",
+    "recipe": "F morga+da",
+    "gloss": "given name, female"
+   }
+  ]
+ },
+ "measured_capacity": {
+  "places": 2500,
+  "persons": 500
+ }
+}

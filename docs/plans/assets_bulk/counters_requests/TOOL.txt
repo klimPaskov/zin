@@ -1,0 +1,8 @@
+TOOL
+
+CLI: C:/Users/klimp/OneDrive/Documents/Paradox Interactive/Hearts of Iron IV/mod/zin/.tools/image_generation/hoi4-imagegen/0.4.8/hoi4-imagegen.exe
+Tool: hoi4.image_unit (MCP name mcp__hoi4_imagegen__hoi4_image_unit; the family counter_large is in this group)
+Form: hoi4-imagegen.exe --project-root . --json call hoi4.image_unit @docs/plans/assets_bulk/counters_requests/<asset>-v<n>.json
+
+Each body sets approve true, provider chatgpt_login, model gpt-6-luna, feature_slug zin_hq_counters, and idempotency_key assets-bulk-<asset short name>-<version>. The earlier ledger keys used the form zin_hq_counters-<asset>-<version>; the new keys follow the lead's instruction and do not repeat earlier paid calls.
+Reference images are not listed: the tool chooses its style anchors automatically from the mod shelf and then vanilla (the earlier counters had four kit_shelf anchors each).

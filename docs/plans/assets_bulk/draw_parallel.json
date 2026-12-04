@@ -1,0 +1,9 @@
+{
+ "about": "How many draws one lane runs at once (owner answer 210). Read by tools/content/assets_bulk/batch.mjs drawmany when it starts. 5 since 27 November 2026 (the owner: \"do much more intense assets work\"; the route learned 15 at once); held at 3 that night until the playtest build applied (the lead), and always 3 while free memory is under lowMemory.belowGB (an image call failed to allocate with 2 GB free; a failed call can cost a paid request). A CLI older than 0.4.7 runs one at a time. Still one asset per request (answer 232). Back to 5 on 28 November (answer 306: full pace); memory under 6 GB still holds a lane at 3. 2 per lane from the 429s of 28 November 2026: six at once in total across lanes 3 to 5 (answer 193 via the lead, answer 329). 1 per lane from 28 November 2026 evening: three in total across lanes 3 to 5 (the lead; four 429s that day at six to nine in flight). 8 per lane from 29 November 2026 (owner answer 374: the cap of two or three lifted, the route's learned limit governs, 14 then; 8 leaves room for the UI lanes). 14 per lane from 29 November 2026 (answer 375: more than 8; the tool's own lock caps all lanes together at the learned 14). 13 from 29 November 2026 evening: the fifth-day 429 at 16:45Z with 14 to 16 in flight; the -1 rule (answers 205, 206, 374): each 429 lowers the total by one (config.toml concurrency).",
+ "perLane": 13,
+ "max": 13,
+ "lowMemory": {
+  "belowGB": 6,
+  "perLane": 3
+ }
+}

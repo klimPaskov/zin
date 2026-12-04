@@ -1,0 +1,1005 @@
+{
+ "id": "selaar",
+ "name": "Thicket Speech",
+ "endonym": "Selaar",
+ "family": "isolate",
+ "parent": null,
+ "status": "living",
+ "summary": "The deep forest speech of the Ossaruun: long aa and oo, rolled rr, and slow heavy words that seem to come from deep in the mossy core. Every name is spoken low, and a name of great weight ends in a long breath.",
+ "speakers": [
+  "Dransel",
+  "Saenntarv",
+  "Mishaleth",
+  "Tathai"
+ ],
+ "script": {
+  "name": "Crown-marks",
+  "feel": "rows of cuts along a branch of a shed bone crown, one row for each year of a herd; the elders carry them and tell the years aloud",
+  "status": "P"
+ },
+ "sound": {
+  "consonants": "s l r rr d v n m t",
+  "vowels": "a e o aa oo",
+  "diphthongs": "ae",
+  "syllable": "(C)V(C)(C), long and slow",
+  "codas": "r l n d rr ld rd",
+  "stress": "first syllable, drawn out",
+  "orthography": "Doubled vowels are held long; rr is a roll in the throat.",
+  "rules": [
+   "no i, no u, no h, no g, no k",
+   "names end in -aar -seld -oorn -dra",
+   "a name is spoken slowly and low"
+  ],
+  "signature": [
+   "aa",
+   "oo",
+   "rr",
+   "ends in -aar -seld -oorn -dra"
+  ]
+ },
+ "morphology": {
+  "order": "mod-head",
+  "join": "closed",
+  "junction": {
+   "vv": "elide-left",
+   "cc": "link-if:o",
+   "maxC": 2
+  },
+  "junction_person": {
+   "vv": "elide-left",
+   "cc": "link-if:o",
+   "maxC": 2
+  },
+  "bound_stem_strip": null,
+  "notes": "Compounds are closed and the second part is held. Plural by a long vowel: a herd is Selaar, a great herd Selaaroo."
+ },
+ "sound_laws": null,
+ "elements": {
+  "river": {
+   "form": "vaalra",
+   "bound": "vaala",
+   "tags": [
+    "f",
+    "w"
+   ],
+   "origin": "native"
+  },
+  "mountain": {
+   "form": "dorrsan",
+   "bound": "dorra",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "lake": {
+   "form": "soolra",
+   "bound": "soola",
+   "tags": [
+    "f",
+    "w",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "valley": {
+   "form": "meldaa",
+   "bound": "mela",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "forest": {
+   "form": "voorsa",
+   "bound": "voora",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "ford": {
+   "form": "tarrel",
+   "bound": "tarra",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "hill": {
+   "form": "morda",
+   "bound": "mora",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "coast": {
+   "form": "daalse",
+   "bound": "daala",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "island": {
+   "form": "oolme",
+   "bound": "oola",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "bridge": {
+   "form": "tarvaa",
+   "bound": "tarva",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "wall": {
+   "form": "dorrel",
+   "bound": "dorra",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "fort": {
+   "form": "vaardal",
+   "bound": "vaara",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "hall": {
+   "form": "soolden",
+   "bound": "soola",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "high": {
+   "form": "daavor",
+   "bound": "daava",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "low": {
+   "form": "mesoo",
+   "bound": "meso",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "old": {
+   "form": "oorsel",
+   "bound": "oorse",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "new": {
+   "form": "saavel",
+   "bound": "saave",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "red": {
+   "form": "rolda",
+   "bound": "rolo",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "white": {
+   "form": "sanoor",
+   "bound": "sano",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "dark": {
+   "form": "morvoo",
+   "bound": "morvo",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "bright": {
+   "form": "daalmen",
+   "bound": "daale",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "holy": {
+   "form": "vaanoor",
+   "bound": "vaano",
+   "tags": [
+    "q",
+    "s"
+   ],
+   "origin": "native"
+  },
+  "king": {
+   "form": "dravaar",
+   "bound": "drava",
+   "tags": [
+    "r"
+   ],
+   "origin": "native"
+  },
+  "queen": {
+   "form": "salmoor",
+   "bound": "sala",
+   "tags": [
+    "r"
+   ],
+   "origin": "native"
+  },
+  "stone": {
+   "form": "taarn",
+   "bound": "taara",
+   "tags": [
+    "m",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "iron": {
+   "form": "vorrad",
+   "bound": "vorra",
+   "tags": [
+    "m"
+   ],
+   "origin": "native"
+  },
+  "gold": {
+   "form": "solvaa",
+   "bound": "solo",
+   "tags": [
+    "m"
+   ],
+   "origin": "native"
+  },
+  "antler": {
+   "form": "raasel",
+   "bound": "raaso",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "herd": {
+   "form": "moorvel",
+   "bound": "moora",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "stag": {
+   "form": "veldaar",
+   "bound": "velda",
+   "tags": [
+    "a"
+   ],
+   "origin": "native"
+  },
+  "doe": {
+   "form": "mosaa",
+   "bound": "moso",
+   "tags": [
+    "a"
+   ],
+   "origin": "native"
+  },
+  "tine": {
+   "form": "torrel",
+   "bound": "torra",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "moss": {
+   "form": "noola",
+   "bound": "noola",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "bark": {
+   "form": "darrov",
+   "bound": "darro",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "root": {
+   "form": "soorn",
+   "bound": "soora",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "tree": {
+   "form": "velmoo",
+   "bound": "velmo",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "mist": {
+   "form": "lamoor",
+   "bound": "lamo",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "rain": {
+   "form": "vaalem",
+   "bound": "vaale",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "thorn": {
+   "form": "torsa",
+   "bound": "tora",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "hunt": {
+   "form": "raadol",
+   "bound": "raado",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "song": {
+   "form": "moolsa",
+   "bound": "moola",
+   "tags": [
+    "s"
+   ],
+   "origin": "native"
+  },
+  "moon": {
+   "form": "seloo",
+   "bound": "selo",
+   "tags": [
+    "s",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "star": {
+   "form": "dalvoo",
+   "bound": "dalo",
+   "tags": [
+    "s",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "sun": {
+   "form": "saalor",
+   "bound": "saalo",
+   "tags": [
+    "s",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "wolf": {
+   "form": "ranvel",
+   "bound": "rano",
+   "tags": [
+    "a"
+   ],
+   "origin": "native"
+  },
+  "bear": {
+   "form": "doorvan",
+   "bound": "doora",
+   "tags": [
+    "a"
+   ],
+   "origin": "native"
+  },
+  "north": {
+   "form": "tamaar",
+   "bound": "tama",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "south": {
+   "form": "oldrem",
+   "bound": "olde",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "east": {
+   "form": "norsa",
+   "bound": "nora",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "west": {
+   "form": "vesdoor",
+   "bound": "veso",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "grove": {
+   "form": "selmoon",
+   "bound": "selmo",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "clearing": {
+   "form": "saalda",
+   "bound": "saala",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "den": {
+   "form": "mooren",
+   "bound": "moore",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "camp": {
+   "form": "daasel",
+   "bound": "daase",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "lodge": {
+   "form": "velsaa",
+   "bound": "velsa",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "steading": {
+   "form": "torvan",
+   "bound": "torva",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "stand": {
+   "form": "raavo",
+   "bound": "raavo",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "hearth": {
+   "form": "saalmen",
+   "bound": "saalme",
+   "tags": [
+    "h",
+    "s"
+   ],
+   "origin": "native"
+  }
+ },
+ "suffixes": {
+  "settlement": [
+   {
+    "form": "aar",
+    "weight": 4,
+    "gloss": "hold"
+   },
+   {
+    "form": "seld",
+    "weight": 3,
+    "gloss": "steading"
+   },
+   {
+    "form": "oorn",
+    "weight": 3,
+    "gloss": "stand"
+   },
+   {
+    "form": "dra",
+    "weight": 2,
+    "gloss": "glade"
+   }
+  ],
+  "region": [
+   {
+    "form": "aardra",
+    "weight": 3,
+    "gloss": "great country"
+   },
+   {
+    "form": "oosan",
+    "weight": 2,
+    "gloss": "the herds of"
+   }
+  ],
+  "river": [
+   {
+    "form": "oova",
+    "weight": 3,
+    "gloss": "water"
+   }
+  ],
+  "sea": [
+   {
+    "form": "oomar",
+    "weight": 2,
+    "gloss": "great water"
+   }
+  ],
+  "mountain": [
+   {
+    "form": "aarn",
+    "weight": 3,
+    "gloss": "height"
+   }
+  ]
+ },
+ "suffix_kind_for": {
+  "settlement": "settlement",
+  "region": "region",
+  "river": "river",
+  "lake": "river",
+  "sea": "sea",
+  "mountain": "mountain",
+  "site": "settlement"
+ },
+ "person": {
+  "male": {
+   "stems": [
+    "sor",
+    "val",
+    "neld",
+    "mor",
+    "tal",
+    "ved",
+    "ras",
+    "lor",
+    "nad",
+    "san",
+    "dom",
+    "rov",
+    "mal",
+    "vaan"
+   ],
+   "endings": [
+    "aar",
+    "ond",
+    "seld",
+    "el",
+    "mar",
+    "dra",
+    "oon"
+   ]
+  },
+  "female": {
+   "stems": [
+    "saal",
+    "vora",
+    "mela",
+    "daan",
+    "soola",
+    "rael",
+    "tamo",
+    "loora",
+    "navel",
+    "dasa"
+   ],
+   "endings": [
+    "a",
+    "dra",
+    "ne",
+    "lo",
+    "rae"
+   ]
+  },
+  "house": {
+   "style": "clan",
+   "stems": [
+    "vaalsel",
+    "dorrmer",
+    "selvod",
+    "moorsal",
+    "taldem",
+    "raavel"
+   ],
+   "suffixes": [
+    "aar",
+    "oon",
+    "aan"
+   ],
+   "notes": "A herd-name is a forest word with a long ending; the whole herd bears it."
+  },
+  "patronymic": {
+   "forms": [],
+   "rule": "None; the herd is the father and the doe the mother."
+  },
+  "epithets": [
+   [
+    "daavor",
+    "the high"
+   ],
+   [
+    "morvoo",
+    "the dark"
+   ],
+   [
+    "sanoor",
+    "the white"
+   ],
+   [
+    "oorsel",
+    "the old"
+   ],
+   [
+    "daalmen",
+    "the bright"
+   ],
+   [
+    "saavel",
+    "the new"
+   ],
+   [
+    "rolda",
+    "the red"
+   ],
+   [
+    "mesoo",
+    "the low"
+   ]
+  ],
+  "titles": {
+   "ruler_m": "Crown-Lord",
+   "ruler_f": "Crown-Lady",
+   "elder": "Herd-Elder",
+   "reader": "Bone-Reader"
+  },
+  "notes": "The eldest keeper of a herd speaks its name aloud at the autumn gathering, once, very low."
+ },
+ "established_names": [
+  {
+   "name": "Dransel",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  },
+  {
+   "name": "Saenntarv",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  },
+  {
+   "name": "Mishaleth",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  },
+  {
+   "name": "Tathai",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  }
+ ],
+ "samples": {
+  "places": [
+   {
+    "name": "Tamadaasel",
+    "recipe": "north camp",
+    "gloss": "north camp"
+   },
+   {
+    "name": "Melavaardal",
+    "recipe": "valley fort",
+    "gloss": "valley fort"
+   },
+   {
+    "name": "Velmodaalse",
+    "recipe": "tree coast",
+    "gloss": "tree coast"
+   },
+   {
+    "name": "Daalemeldaa",
+    "recipe": "bright valley",
+    "gloss": "bright valley"
+   },
+   {
+    "name": "Oorsevaalra",
+    "recipe": "old river",
+    "gloss": "old river"
+   },
+   {
+    "name": "Daavavaalra",
+    "recipe": "high river",
+    "gloss": "high river"
+   },
+   {
+    "name": "Oolasoolra",
+    "recipe": "island lake",
+    "gloss": "island lake"
+   },
+   {
+    "name": "Vaanomorda",
+    "recipe": "holy hill",
+    "gloss": "holy hill"
+   },
+   {
+    "name": "Saalavoorsa",
+    "recipe": "clearing forest",
+    "gloss": "clearing forest"
+   },
+   {
+    "name": "Daasel",
+    "recipe": "+aar camp",
+    "gloss": "-hold camp"
+   },
+   {
+    "name": "Morvovelsaa",
+    "recipe": "dark lodge",
+    "gloss": "dark lodge"
+   },
+   {
+    "name": "Daalesaalmen",
+    "recipe": "bright hearth",
+    "gloss": "bright hearth"
+   },
+   {
+    "name": "Selmoraasodra",
+    "recipe": "grove antler +dra",
+    "gloss": "grove antler -glade"
+   },
+   {
+    "name": "Selaardra",
+    "recipe": "moon +aardra",
+    "gloss": "moon -great country"
+   },
+   {
+    "name": "Vaanosoolra",
+    "recipe": "holy lake",
+    "gloss": "holy lake"
+   },
+   {
+    "name": "Vaanovaalra",
+    "recipe": "holy river",
+    "gloss": "holy river"
+   },
+   {
+    "name": "Toravaalra",
+    "recipe": "thorn river",
+    "gloss": "thorn river"
+   },
+   {
+    "name": "Vesosoolra",
+    "recipe": "west lake",
+    "gloss": "west lake"
+   },
+   {
+    "name": "Sanodaalse",
+    "recipe": "white coast",
+    "gloss": "white coast"
+   },
+   {
+    "name": "Daalaardra",
+    "recipe": "coast +aardra",
+    "gloss": "coast -great country"
+   },
+   {
+    "name": "Soolden",
+    "recipe": "+dra hall",
+    "gloss": "-glade hall"
+   },
+   {
+    "name": "Saavesoolden",
+    "recipe": "new hall",
+    "gloss": "new hall"
+   },
+   {
+    "name": "Sanovelsaa",
+    "recipe": "white lodge",
+    "gloss": "white lodge"
+   },
+   {
+    "name": "Sanotarrel",
+    "recipe": "white ford",
+    "gloss": "white ford"
+   },
+   {
+    "name": "Dorroosan",
+    "recipe": "wall +oosan",
+    "gloss": "wall -the herds of"
+   },
+   {
+    "name": "Saalosoolra",
+    "recipe": "sun lake",
+    "gloss": "sun lake"
+   },
+   {
+    "name": "Melavaalra",
+    "recipe": "valley river",
+    "gloss": "valley river"
+   },
+   {
+    "name": "Daalesoolra",
+    "recipe": "bright lake",
+    "gloss": "bright lake"
+   },
+   {
+    "name": "Soolavaalra",
+    "recipe": "lake river",
+    "gloss": "lake river"
+   },
+   {
+    "name": "Morvosoolra",
+    "recipe": "dark lake",
+    "gloss": "dark lake"
+   }
+  ],
+  "persons": [
+   {
+    "name": "Soraar",
+    "recipe": "G sor+aar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Valaar",
+    "recipe": "G val+aar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Neldaar",
+    "recipe": "G neld+aar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Moraar",
+    "recipe": "G mor+aar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Talaar",
+    "recipe": "G tal+aar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Vedaar",
+    "recipe": "G ved+aar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Rasaar",
+    "recipe": "G ras+aar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Loraar",
+    "recipe": "G lor+aar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Nadaar",
+    "recipe": "G nad+aar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Sanaar",
+    "recipe": "G san+aar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Saala",
+    "recipe": "F saal+a",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Vorane",
+    "recipe": "F vora+ne",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Melarae",
+    "recipe": "F mela+rae",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Daanodra",
+    "recipe": "F daan+dra",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Soolalo",
+    "recipe": "F soola+lo",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Raela",
+    "recipe": "F rael+a",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Tamone",
+    "recipe": "F tamo+ne",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Loorarae",
+    "recipe": "F loora+rae",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Navelodra",
+    "recipe": "F navel+dra",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Dasalo",
+    "recipe": "F dasa+lo",
+    "gloss": "given name, female"
+   }
+  ]
+ },
+ "measured_capacity": {
+  "places": 2500,
+  "persons": 500
+ }
+}

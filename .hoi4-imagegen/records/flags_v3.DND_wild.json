@@ -1,0 +1,721 @@
+{
+  "asset_id": "flags_v3.DND_wild",
+  "family": "flag",
+  "generated_at": "2026-11-28T12:40:42Z",
+  "last_install": {
+    "approval_id": "apr-ed121c8f1b06aff8",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/DND_wild.tga",
+        "pixels_sha256": "5b5624e29d9309ea67bf9f7af6c4d975d40a1f15b1b862f14d8b6eeb76d9b3d8",
+        "sha256": "273a9601b7bca90c71e36490349005d037cc63f3eb99e7a84895b4623a8926b6"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/DND_wild.tga",
+        "pixels_sha256": "fc36408a7d19ae08f6585858d3e3c53f9e2890f132a4d3061808dd0ec9f266b7",
+        "sha256": "aa99c71d50530afb5b239c5e54b88930e4c7ab45b04caa2d58d07e8497d793b9"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/DND_wild.tga",
+        "pixels_sha256": "47d6b0f0627f9f23440c7c465276cf68005ea096102498079181b2b865d2637a",
+        "sha256": "c8cb3502b13086fbd835b63a51b84445918be31b5a5939b3b373e36663435ab5"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.DND_neutrality-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.DND_wild",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "c1cea25ca4d0b1ac874ec25b4ea2aa2965dfdce0ea485007d0e4ff5a8f02cce8",
+        "plan_id": "plan-c1cea25ca4d0b1ac",
+        "provider": "chatgpt_login"
+      },
+      "hash": "34f7815d3165e1a3c402d81d7f5270f05e0e40ad71e548a4ae3413171f2a58ad",
+      "kind": "plan_created",
+      "prev": "77302bf5459062235cccb24ca445fb16d694e04d4b54610aac2881b5446fa5af",
+      "seq": 27086,
+      "ts": "2026-11-27T15:47:26Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.DND_wild",
+      "data": {
+        "asset_id": "flags_v3.DND_wild",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-DND_neutrality-v1",
+        "job_id": "job-e5ed53039d6a",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Wild flag of Dondor, a realm of Dondor brutes and their freeholds, painted in the manner of Anglo-Saxon and Brythonic war-gear: Sutton Hoo and boar-crest helmets (6th-8th century). Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. The flag: A blood-red field with a broad gold border of garnet-and-gold cloisonne panels. One large gold aurochs in the Sutton Hoo plaque manner, head lowered, standing over a broad black hearth-iron bar laid level..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "ef4dac92b5307e304ad991a8079a5067450d30305adcb48519fce401e2a4b300",
+        "template": {
+          "asset": "DND_wild",
+          "asset_id": "flags_v3.DND_wild",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-DND_neutrality-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "c1cea25ca4d0b1ac874ec25b4ea2aa2965dfdce0ea485007d0e4ff5a8f02cce8",
+          "plan_id": "plan-c1cea25ca4d0b1ac",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "51b7c5bc86e574c400fce66f1658d1b12bcc320a1ea1bf6efc94fcb8749cdb4a",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dondor/bayeux_harold_death_scene57.jpg",
+              "role": "style_anchor",
+              "sha256": "2c9efa1aca3244bad1a74eab763ac7abd465abd28a269434edb7cc775abaf9e6"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dondor/kells_cat_and_mouse_48r.jpg",
+              "role": "style_anchor",
+              "sha256": "df634811da12ce88e2eb0103d53feb301f5179b8b11d26a32ef4e07c6e435d06"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dondor/lindisfarne_st_mark_f93v.jpg",
+              "role": "style_anchor",
+              "sha256": "11cc73aa628a9ea09a2b5792d423fc83c331b54fbf155983a6f857648a304796"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dondor/sutton_hoo_helmet_reconstruction.png",
+              "role": "style_anchor",
+              "sha256": "81f33de64bc44a52185876b6bd22f7159e3607682b550606bcb89e278da873bf"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dondor/sutton_hoo_shield_display.jpg",
+              "role": "style_anchor",
+              "sha256": "3d3666f4a24ff3dce4f2ef01c5a52fd65578cf00b10840485f3f5c4401f43903"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dondor/pictish_rider_with_horn.jpg",
+              "role": "style_anchor",
+              "sha256": "20fe2589e2239808f92e274f0d30afb66ea2199cf9009f0b623791f015486b3a"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dondor/bayeux_harold_ship_beast_prow.png",
+              "role": "style_anchor",
+              "sha256": "ead4369ef83e375a2f9495c60f0abe4673143861813d6c938062802dd8b411d3"
+            }
+          ],
+          "request_hash": "ef4dac92b5307e304ad991a8079a5067450d30305adcb48519fce401e2a4b300",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "98cec295536c51425ad22583cedf8b47bb2d7a0e2fba823f4c55a34689e65201",
+      "kind": "job_intent",
+      "prev": "46aedf2c114f0b3fede0195e33db8dd9dd1844715b29f95397ee0806f33a4a30",
+      "seq": 27098,
+      "ts": "2026-11-27T15:47:30Z"
+    },
+    {
+      "artifact_id": "flags_v3.DND_neutrality-v1",
+      "asset_id": "flags_v3.DND_wild",
+      "data": {
+        "asset": "DND_wild",
+        "asset_id": "flags_v3.DND_wild",
+        "candidate_id": "flags_v3.DND_neutrality-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-DND_neutrality-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: low; image background: opaque; image output_format: png; revised prompt: Create exactly one HOI4-style national flag, clean full bleed wide horizontal rectangle (3:2), flat and straight-on, filling every pixel edge to edge. No exterior background, margin, pole, frame, shadow, perspective, folds, texture, damage, letters, numbers, symbols beyond requested. Flag field is saturated deep blood-red. A broad ornamental gold border runs continuously along all four edges, built from clear repeating garnet-red and gold cloisonné panels: small bold alternating jewel-like rectangles/lozenges with fine hand-painted dark outlines, legible at small scale. Inside, centered and large, a stylized gold aurochs in early Anglo-Saxon/Brythonic war-gear art manner inspired by Sutton Hoo metalwork: full-bodied, side-on facing left, head lowered, powerful but heraldically stylized, curled horns, compact legs, gold body with fine dark engraved interlace/chevron detailing and a few garnet accents; no helmet. Beneath the animal, a single broad black hearth-iron bar, perfectly level horizontal, substantial and clearly separated from feet, extending across much of the interior width; ends simple subtly flared iron terminals. Both animal and bar large and unmistakable in silhouette at tiny flag size. Composition restrained and balanced with ample red field between charge and border. Style of an illuminated medieval roll of arms / period manuscript: lively hand-drawn outlines varying in weight, heraldic flat color, rich red and gold and black, subtle painted modeling only, archaic ornamental workmanship, not modern vector, not photorealistic. Full rectangle, all areas filled in named colors, no grey.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/DND_neutrality-v1.png",
+        "pixels_sha256": "d9aaa368d07e878ca642cfd67bd32c8db91c5b502db4e78ee64cd2dbfc0985fa",
+        "plan_hash": "c1cea25ca4d0b1ac874ec25b4ea2aa2965dfdce0ea485007d0e4ff5a8f02cce8",
+        "plan_id": "plan-c1cea25ca4d0b1ac",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "51b7c5bc86e574c400fce66f1658d1b12bcc320a1ea1bf6efc94fcb8749cdb4a",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_0d4e5d89255d3044016b09a614227487d28e3215bb7f40d995",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dondor/bayeux_harold_death_scene57.jpg",
+            "role": "style_anchor",
+            "sha256": "2c9efa1aca3244bad1a74eab763ac7abd465abd28a269434edb7cc775abaf9e6"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dondor/kells_cat_and_mouse_48r.jpg",
+            "role": "style_anchor",
+            "sha256": "df634811da12ce88e2eb0103d53feb301f5179b8b11d26a32ef4e07c6e435d06"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dondor/lindisfarne_st_mark_f93v.jpg",
+            "role": "style_anchor",
+            "sha256": "11cc73aa628a9ea09a2b5792d423fc83c331b54fbf155983a6f857648a304796"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dondor/sutton_hoo_helmet_reconstruction.png",
+            "role": "style_anchor",
+            "sha256": "81f33de64bc44a52185876b6bd22f7159e3607682b550606bcb89e278da873bf"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dondor/sutton_hoo_shield_display.jpg",
+            "role": "style_anchor",
+            "sha256": "3d3666f4a24ff3dce4f2ef01c5a52fd65578cf00b10840485f3f5c4401f43903"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dondor/pictish_rider_with_horn.jpg",
+            "role": "style_anchor",
+            "sha256": "20fe2589e2239808f92e274f0d30afb66ea2199cf9009f0b623791f015486b3a"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dondor/bayeux_harold_ship_beast_prow.png",
+            "role": "style_anchor",
+            "sha256": "ead4369ef83e375a2f9495c60f0abe4673143861813d6c938062802dd8b411d3"
+          }
+        ],
+        "request_hash": "ef4dac92b5307e304ad991a8079a5067450d30305adcb48519fce401e2a4b300",
+        "sha256": "2138047e96d002780541a43edc80dd8d120cc70be87a0cdb89b27232a94be2dd",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 11800,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 353,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 12153
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "16f596260f42b72e070372567674d61bb5cf29d7830d66c3b88d931b7c21d60e",
+      "kind": "generated",
+      "prev": "fe5084105890af7b79a0e9d6deceb1ff35f1122e4d5ab90a62cabf52cc8d24d9",
+      "seq": 27186,
+      "ts": "2026-11-27T15:49:39Z"
+    },
+    {
+      "artifact_id": "flags_v3.DND_neutrality-v1",
+      "asset_id": "flags_v3.DND_wild",
+      "data": {
+        "candidate_id": "flags_v3.DND_neutrality-v1",
+        "job_id": "job-e5ed53039d6a",
+        "outcome": "completed"
+      },
+      "hash": "a0efa43430ea50e08dc706ed4ef0e56abce6d2f2da1b18de480fe88995380029",
+      "kind": "job_ended",
+      "prev": "16f596260f42b72e070372567674d61bb5cf29d7830d66c3b88d931b7c21d60e",
+      "seq": 27187,
+      "ts": "2026-11-27T15:49:39Z"
+    },
+    {
+      "artifact_id": "flags_v3.DND_neutrality-v1-p1",
+      "asset_id": "flags_v3.DND_wild",
+      "data": {
+        "artifact_id": "flags_v3.DND_neutrality-v1-p1",
+        "asset_id": "flags_v3.DND_wild",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/DND_neutrality-v1-p1_medium.png",
+            "pixels_sha256": "fc36408a7d19ae08f6585858d3e3c53f9e2890f132a4d3061808dd0ec9f266b7",
+            "sha256": "91a8d588c0faeedf2b7a1e87c9a57080d0182beb62f5da39960e57d6062c2e69",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/DND_neutrality-v1-p1_small.png",
+            "pixels_sha256": "47d6b0f0627f9f23440c7c465276cf68005ea096102498079181b2b865d2637a",
+            "sha256": "7804accb7ec5729c0c8f7a5641ed083d2014e54c34ef37e49088c8265a3185eb",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/DND_neutrality-v1-p1.png",
+        "pixels_sha256": "5b5624e29d9309ea67bf9f7af6c4d975d40a1f15b1b862f14d8b6eeb76d9b3d8",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "d9aaa368d07e878ca642cfd67bd32c8db91c5b502db4e78ee64cd2dbfc0985fa",
+              "name": "flag_ladder",
+              "output_sha256": "5b5624e29d9309ea67bf9f7af6c4d975d40a1f15b1b862f14d8b6eeb76d9b3d8"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "b51664bc9c5c2d751b6cdcee91281f6822f41d66fbff0e0a906071449c96a717",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.DND_neutrality-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "d9aaa368d07e878ca642cfd67bd32c8db91c5b502db4e78ee64cd2dbfc0985fa",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "d9aaa368d07e878ca642cfd67bd32c8db91c5b502db4e78ee64cd2dbfc0985fa",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "0e5b10bffca1d845f57b2f48e2fb7acddb0855f0fd8bbfd608c4a32af6ab8e94",
+      "kind": "processed",
+      "prev": "d97110a3286df6b264d2cf1e833eea1f399d8f831b6e451c1c5abb606c4c678e",
+      "seq": 30137,
+      "ts": "2026-11-27T17:03:15Z"
+    },
+    {
+      "artifact_id": "flags_v3.DND_neutrality-v1-p1",
+      "asset_id": "flags_v3.DND_wild",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "edge_density",
+                  "z": 2.211
+                },
+                {
+                  "dimension": "hue_yellow",
+                  "z": 1.951
+                },
+                {
+                  "dimension": "lab_l_std",
+                  "z": -1.263
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.064
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.06, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "c31082b620c1c6475a71b12c8b5044c764b56a7d879b9943c6d960088d3a1874",
+        "status": "pass",
+        "target": "flags_v3.DND_neutrality-v1-p1",
+        "warnings": 0
+      },
+      "hash": "65121020a4121e43d3c9769c5c0383ecea59367a58a858205acdabc7bc2d8c6b",
+      "kind": "validated",
+      "prev": "b0d83965353741b5f28698ee0d7ca0147bf1ac87ba327e61b2b518d2de50e468",
+      "seq": 30146,
+      "ts": "2026-11-27T17:03:22Z"
+    },
+    {
+      "artifact_id": "flags_v3.DND_neutrality-v1-p1",
+      "asset_id": "flags_v3.DND_wild",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "c31082b620c1c6475a71b12c8b5044c764b56a7d879b9943c6d960088d3a1874",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_DND_neutrality-v1-p1-preview-v1.png",
+        "sheet_sha256": "e860d8573621fc8efe421742113bd8cef80c8b363bbfe8da8c28e56b33fc5f90",
+        "target": "flags_v3.DND_neutrality-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "468ee55e6ae95e2c20c4111ae2f5e532ce9021efe04b8805e58e1af20024aaac",
+      "kind": "previewed",
+      "prev": "3e6b0b03579572aa8bc6121b33b69d08117e4836f6f5a3b04bca90a709f8fa7d",
+      "seq": 38295,
+      "ts": "2026-11-27T20:21:15Z"
+    },
+    {
+      "artifact_id": "flags_v3.DND_neutrality-v1-p1",
+      "asset_id": "flags_v3.DND_wild",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-9092360eb4f411e7",
+        "family": "flag",
+        "notes": "flags v3, page check passed",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "c31082b620c1c6475a71b12c8b5044c764b56a7d879b9943c6d960088d3a1874",
+        "target": "flags_v3.DND_neutrality-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "a2c48cc530377e784437568418b13527cf545556cab88e91c1adbdb6b52b7b86",
+      "kind": "reviewed",
+      "prev": "468ee55e6ae95e2c20c4111ae2f5e532ce9021efe04b8805e58e1af20024aaac",
+      "seq": 38296,
+      "ts": "2026-11-27T20:21:18Z"
+    },
+    {
+      "artifact_id": "flags_v3.DND_neutrality-v1-p1",
+      "asset_id": "flags_v3.DND_wild",
+      "data": {
+        "approval_id": "apr-9092360eb4f411e7",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/DND_wild.tga",
+            "pixels_sha256": "5b5624e29d9309ea67bf9f7af6c4d975d40a1f15b1b862f14d8b6eeb76d9b3d8",
+            "sha256": "273a9601b7bca90c71e36490349005d037cc63f3eb99e7a84895b4623a8926b6"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/DND_wild.tga",
+            "pixels_sha256": "fc36408a7d19ae08f6585858d3e3c53f9e2890f132a4d3061808dd0ec9f266b7",
+            "sha256": "aa99c71d50530afb5b239c5e54b88930e4c7ab45b04caa2d58d07e8497d793b9"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/DND_wild.tga",
+            "pixels_sha256": "47d6b0f0627f9f23440c7c465276cf68005ea096102498079181b2b865d2637a",
+            "sha256": "c8cb3502b13086fbd835b63a51b84445918be31b5a5939b3b373e36663435ab5"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.DND_neutrality-v1-p1"
+      },
+      "hash": "f360c2080a8fde539b9eded241bfcc32fdbae288ba8a9d93c2152f0f1d0f5915",
+      "kind": "installed",
+      "prev": "3a91667cc323a50797eb99196dfa62df26a7ee447960412489878912291b5215",
+      "seq": 38386,
+      "ts": "2026-11-27T20:23:17Z"
+    },
+    {
+      "artifact_id": "flags_v3.DND_neutrality-v1-p1",
+      "asset_id": "flags_v3.DND_wild",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "c31082b620c1c6475a71b12c8b5044c764b56a7d879b9943c6d960088d3a1874",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_DND_neutrality-v1-p1-preview-v2.png",
+        "sheet_sha256": "e860d8573621fc8efe421742113bd8cef80c8b363bbfe8da8c28e56b33fc5f90",
+        "target": "flags_v3.DND_neutrality-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "98a38c3309b3b56d19588122991f94ad37ad3628f2c4849d7104f9ce1109eaac",
+      "kind": "previewed",
+      "prev": "dc66511a3e041c2862b2e49b46e0f33404684f2ce307a074452a268857fa2107",
+      "seq": 52301,
+      "ts": "2026-11-28T12:37:17Z"
+    },
+    {
+      "artifact_id": "flags_v3.DND_neutrality-v1-p1",
+      "asset_id": "flags_v3.DND_wild",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-ed121c8f1b06aff8",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "c31082b620c1c6475a71b12c8b5044c764b56a7d879b9943c6d960088d3a1874",
+        "target": "flags_v3.DND_neutrality-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "f229311e80762bf2dd99cd2ca526d3ff578edf744cc4f9417093104cd3cfb498",
+      "kind": "reviewed",
+      "prev": "98a38c3309b3b56d19588122991f94ad37ad3628f2c4849d7104f9ce1109eaac",
+      "seq": 52302,
+      "ts": "2026-11-28T12:37:20Z"
+    },
+    {
+      "artifact_id": "flags_v3.DND_neutrality-v1-p1",
+      "asset_id": "flags_v3.DND_wild",
+      "data": {
+        "approval_id": "apr-ed121c8f1b06aff8",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/DND_wild.tga",
+            "pixels_sha256": "5b5624e29d9309ea67bf9f7af6c4d975d40a1f15b1b862f14d8b6eeb76d9b3d8",
+            "sha256": "273a9601b7bca90c71e36490349005d037cc63f3eb99e7a84895b4623a8926b6"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/DND_wild.tga",
+            "pixels_sha256": "fc36408a7d19ae08f6585858d3e3c53f9e2890f132a4d3061808dd0ec9f266b7",
+            "sha256": "aa99c71d50530afb5b239c5e54b88930e4c7ab45b04caa2d58d07e8497d793b9"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/DND_wild.tga",
+            "pixels_sha256": "47d6b0f0627f9f23440c7c465276cf68005ea096102498079181b2b865d2637a",
+            "sha256": "c8cb3502b13086fbd835b63a51b84445918be31b5a5939b3b373e36663435ab5"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.DND_neutrality-v1-p1"
+      },
+      "hash": "6f5800ff06770e73718d269ae3b02caf97a4fe90f9c80be6c4988823a95644b9",
+      "kind": "installed",
+      "prev": "9a6b8228c9881309549101385893b909cf1717eb8249c989460fdd19ed998237",
+      "seq": 52318,
+      "ts": "2026-11-28T12:40:41Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

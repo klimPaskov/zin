@@ -1,0 +1,23 @@
+schema = 1
+name = "flags_v2_clean"
+description = "Flags v2 production sheets (owner answers 141 to 143): clean flat flag cloth, no style anchor, no window or interface material. Concept sheets only; never a shipped asset."
+
+[families.gui_texture.kinds.background]
+look = "clean flat flag cloth with even flat colours, crisp edges, flat charges with light shading, never glossy, never wool or woven texture"
+form = ["A flat concept sheet of national flags seen straight on: a plain flat mid-grey ground, no window, no panel, no bevelled border, no header band, no interface material and no scene."]
+negative = [
+    "text",
+    "letters or numbers",
+    "watermark or signature",
+    "a drawn checkerboard pattern",
+    "perspective",
+    "a window or panel",
+    "a bevelled border",
+    "a header band",
+    "wool or woven cloth texture",
+    "stitching or embroidery",
+    "3D modelling",
+    "glossy sheen",
+    "clip-art or vector icons",
+    "a landscape or scene",
+]

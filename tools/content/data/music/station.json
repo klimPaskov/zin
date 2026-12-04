@@ -1,0 +1,1072 @@
+{
+ "station": {
+  "id": "base_music",
+  "title": "Songs of Aoaz",
+  "album_sprite": "GFX_zin_album_art",
+  "album_texture": "gfx/interface/topbar/musicplayer/zin_album_art.dds",
+  "album_frames": 2,
+  "album_size": [
+   162,
+   130
+  ]
+ },
+ "main_theme": {
+  "song": "maintheme",
+  "file": "zin_maintheme.ogg",
+  "track": "shoulders_of_giants",
+  "volume": 0.65,
+  "factor": 0.5
+ },
+ "tuning": {
+  "losing_surrender": 0.15,
+  "dark_tension_at": 40,
+  "lose_factor": 12,
+  "win_factor": 4,
+  "region_factor": 6,
+  "tension_in_war": 0.3,
+  "peace_in_tension": 0.4,
+  "tension_boost": 4,
+  "fallen_factor": 20
+ },
+ "groups": {
+  "peace": {
+   "base": 1,
+   "label": "Peace"
+  },
+  "hopeful": {
+   "base": 0.6,
+   "label": "Hopeful and winning"
+  },
+  "tension": {
+   "base": 0.3,
+   "label": "Tension"
+  },
+  "war": {
+   "base": 1,
+   "label": "War"
+  },
+  "losing": {
+   "base": 0.15,
+   "label": "Losing and mournful"
+  },
+  "region": {
+   "base": 0.15,
+   "label": "Region and story flavour"
+  }
+ },
+ "owner_moods": [
+  "peace",
+  "hopeful",
+  "tension",
+  "war",
+  "losing",
+  "region"
+ ],
+ "tracks": [
+  {
+   "id": "shoulders_of_giants",
+   "title": "Shoulders of Giants",
+   "artist": "Scott Buckley",
+   "group": "main",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/shoulders-of-giants/"
+   },
+   "regions": [],
+   "volume": 0.8
+  },
+  {
+   "id": "echoes_of_home",
+   "title": "Echoes of Home",
+   "artist": "Scott Buckley",
+   "group": "peace",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/echoes-of-home/"
+   },
+   "regions": [
+    "middle_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "clear_skies",
+   "title": "Clear Skies",
+   "artist": "Scott Buckley",
+   "group": "peace",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/clear-skies/"
+   },
+   "regions": [
+    "lands_of_the_sun"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "memories_of_stone",
+   "title": "Memories of Stone",
+   "artist": "Scott Buckley",
+   "group": "peace",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/memories-of-stone/"
+   },
+   "regions": [
+    "north_lands",
+    "cold_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "winter_waltz",
+   "title": "Winter Waltz",
+   "artist": "Scott Buckley",
+   "group": "peace",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/winter-waltz/"
+   },
+   "regions": [
+    "cold_lands",
+    "west_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "morning_mood",
+   "title": "Morning Mood",
+   "artist": "Edvard Grieg (Musopen Symphony)",
+   "group": "peace",
+   "source": {
+    "kind": "commons",
+    "file": "Grieg - Peer Gynt Suite No. 1, Op. 46 - I. Morning Mood (Musopen Symphony).flac"
+   },
+   "regions": [
+    "middle_lands",
+    "magical_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "hebrides_overture",
+   "title": "The Hebrides (Fingal's Cave)",
+   "artist": "Felix Mendelssohn (Musopen Symphony)",
+   "group": "peace",
+   "source": {
+    "kind": "commons",
+    "file": "Mendelssohn - Hebrides Overture, Op. 26 (Musopen Symphony).flac"
+   },
+   "regions": [
+    "north_lands",
+    "tritons_islands",
+    "islands_of_the_south"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "vltava",
+   "title": "Vltava",
+   "artist": "Bedrich Smetana (Musopen Symphony)",
+   "group": "peace",
+   "source": {
+    "kind": "commons",
+    "file": "Smetana - Má Vlast - Vltava (Musopen Symphony).flac"
+   },
+   "regions": [
+    "middle_lands",
+    "west_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "veni_sancte_spiritus",
+   "title": "Veni Sancte Spiritus",
+   "artist": "Gregorian chant",
+   "group": "peace",
+   "source": {
+    "kind": "commons",
+    "file": "Veni.sancte.spiritus.ogg"
+   },
+   "regions": [
+    "middle_lands",
+    "magical_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "rise_above",
+   "title": "Rise Above",
+   "artist": "Scott Buckley",
+   "group": "hopeful",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/rise-above/"
+   },
+   "regions": [],
+   "volume": 0.8
+  },
+  {
+   "id": "born_of_the_sky",
+   "title": "Born of the Sky",
+   "artist": "Scott Buckley",
+   "group": "hopeful",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/born-of-the-sky/"
+   },
+   "regions": [],
+   "volume": 0.8
+  },
+  {
+   "id": "hyperion",
+   "title": "Hyperion",
+   "artist": "Scott Buckley",
+   "group": "hopeful",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/hyperion/"
+   },
+   "regions": [],
+   "volume": 0.8
+  },
+  {
+   "id": "victor_lux",
+   "title": "Victor Lux",
+   "artist": "Scott Buckley",
+   "group": "hopeful",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/victor-lux/"
+   },
+   "regions": [
+    "middle_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "into_the_wilds",
+   "title": "Into the Wilds",
+   "artist": "Scott Buckley",
+   "group": "hopeful",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/into-the-wilds/"
+   },
+   "regions": [
+    "west_lands",
+    "magical_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "call_to_adventure",
+   "title": "Call to Adventure",
+   "artist": "Scott Buckley",
+   "group": "hopeful",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/call-to-adventure/"
+   },
+   "regions": [],
+   "volume": 0.8
+  },
+  {
+   "id": "sentinel",
+   "title": "Sentinel",
+   "artist": "Scott Buckley",
+   "group": "hopeful",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/sentinel/"
+   },
+   "regions": [
+    "north_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "rites_of_passage",
+   "title": "Rites of Passage",
+   "artist": "Scott Buckley",
+   "group": "hopeful",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/rites-of-passage/"
+   },
+   "regions": [
+    "lands_of_the_sun",
+    "islands_of_the_south"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "anabasis_i",
+   "title": "Anabasis I",
+   "artist": "Scott Buckley",
+   "group": "tension",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/anabasis-i/"
+   },
+   "regions": [
+    "cold_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "katabasis_i",
+   "title": "Katabasis I",
+   "artist": "Scott Buckley",
+   "group": "tension",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/katabasis-i/"
+   },
+   "regions": [
+    "dark_lands",
+    "ember_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "incantation",
+   "title": "Incantation",
+   "artist": "Scott Buckley",
+   "group": "tension",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/incantation/"
+   },
+   "regions": [
+    "magical_lands",
+    "dark_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "balefire",
+   "title": "Balefire",
+   "artist": "Scott Buckley",
+   "group": "tension",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/balefire/"
+   },
+   "regions": [
+    "ember_lands",
+    "cold_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "eyes_in_the_void",
+   "title": "Eyes in the Void",
+   "artist": "Scott Buckley",
+   "group": "tension",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/eyes-in-the-void/"
+   },
+   "regions": [
+    "dark_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "song_of_the_forge",
+   "title": "Song of the Forge",
+   "artist": "Scott Buckley",
+   "group": "war",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/song-of-the-forge/"
+   },
+   "regions": [
+    "north_lands",
+    "cold_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "vanguard",
+   "title": "Vanguard",
+   "artist": "Scott Buckley",
+   "group": "war",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/vanguard/"
+   },
+   "regions": [],
+   "volume": 0.8
+  },
+  {
+   "id": "uprising",
+   "title": "Uprising",
+   "artist": "Scott Buckley",
+   "group": "war",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/uprising/"
+   },
+   "regions": [],
+   "volume": 0.8
+  },
+  {
+   "id": "hall_of_the_mountain_king",
+   "title": "In the Hall of the Mountain King",
+   "artist": "Edvard Grieg (Musopen Symphony)",
+   "group": "war",
+   "source": {
+    "kind": "commons",
+    "file": "Grieg - Peer Gynt Suite No. 1, Op. 46 - IV. In the Hall of the Mountain King (Musopen Symphony).flac"
+   },
+   "regions": [
+    "dark_lands",
+    "ember_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "night_on_bald_mountain",
+   "title": "Night on Bald Mountain",
+   "artist": "Modest Mussorgsky (Musopen)",
+   "group": "war",
+   "source": {
+    "kind": "commons",
+    "file": "Modest Mussorgsky - night on bald mountain.ogg"
+   },
+   "regions": [
+    "dark_lands",
+    "ember_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "mars",
+   "title": "Mars, the Bringer of War",
+   "artist": "Gustav Holst (US Air Force Heritage of America Band)",
+   "group": "war",
+   "source": {
+    "kind": "commons",
+    "file": "Holst- mars.ogg"
+   },
+   "regions": [],
+   "volume": 0.8
+  },
+  {
+   "id": "egmont_overture",
+   "title": "Egmont Overture",
+   "artist": "Ludwig van Beethoven (Musopen Symphony)",
+   "group": "war",
+   "source": {
+    "kind": "commons",
+    "file": "Beethoven - Egmont Overture, Op. 84 (Musopen Symphony).flac"
+   },
+   "regions": [
+    "west_lands",
+    "middle_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "nimrod",
+   "title": "Nimrod",
+   "artist": "Edward Elgar (Barbirolli, Halle Orchestra, 1947)",
+   "group": "losing",
+   "source": {
+    "kind": "commons",
+    "file": "Elgar; Enigma variations, Theme IX. Nimrod.ogg"
+   },
+   "regions": [
+    "middle_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "largo_new_world",
+   "title": "Largo (From the New World)",
+   "artist": "Antonin Dvorak (Musopen)",
+   "group": "losing",
+   "source": {
+    "kind": "commons",
+    "file": "Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - ii. largo.ogg"
+   },
+   "regions": [],
+   "volume": 0.8
+  },
+  {
+   "id": "a_dragons_lullaby",
+   "title": "A Dragon's Lullaby",
+   "artist": "Scott Buckley",
+   "group": "losing",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/a-dragons-lullaby-2023/"
+   },
+   "regions": [
+    "dark_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "steppes_of_central_asia",
+   "title": "In the Steppes of Central Asia",
+   "artist": "Alexander Borodin (Musopen Symphony)",
+   "group": "region",
+   "source": {
+    "kind": "commons",
+    "file": "Borodin - In the Steppes of Central Asia (Musopen Symphony).flac"
+   },
+   "regions": [
+    "east_lands",
+    "south_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "estampie_gioia",
+   "title": "Chominciamento di Gioia (estampie)",
+   "artist": "Ririkuku",
+   "group": "region",
+   "source": {
+    "kind": "commons",
+    "file": "Chominciamento de Gioia1.ogg"
+   },
+   "regions": [
+    "west_lands",
+    "middle_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "honour_among_thieves",
+   "title": "Honour Among Thieves",
+   "artist": "Scott Buckley",
+   "group": "region",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/honour-among-thieves/"
+   },
+   "regions": [
+    "west_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "three_sheets_to_the_wind",
+   "title": "Three Sheets to the Wind",
+   "artist": "Scott Buckley",
+   "group": "region",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/three-sheets-to-the-wind/"
+   },
+   "regions": [
+    "tritons_islands",
+    "islands_of_the_south",
+    "north_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "ride_the_wind",
+   "title": "Ride the Wind",
+   "artist": "Scott Buckley",
+   "group": "region",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/ride-the-wind/"
+   },
+   "regions": [
+    "east_lands",
+    "lands_of_the_sun"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "hymn_to_the_dawn",
+   "title": "Hymn to the Dawn",
+   "artist": "Scott Buckley",
+   "group": "peace",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/hymn-to-the-dawn/"
+   },
+   "regions": [
+    "middle_lands",
+    "magical_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "path_through_the_mountains",
+   "title": "Path Through the Mountains",
+   "artist": "Scott Buckley",
+   "group": "peace",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/path-through-the-mountains/"
+   },
+   "regions": [
+    "north_lands",
+    "cold_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "legacy",
+   "title": "Legacy",
+   "artist": "Scott Buckley",
+   "group": "hopeful",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/legacy/"
+   },
+   "regions": [
+    "middle_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "age_of_wonder",
+   "title": "Age of Wonder",
+   "artist": "Scott Buckley",
+   "group": "hopeful",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/age-of-wonder/"
+   },
+   "regions": [
+    "magical_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "terminus",
+   "title": "Terminus",
+   "artist": "Scott Buckley",
+   "group": "hopeful",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/terminus/"
+   },
+   "regions": [],
+   "volume": 0.8
+  },
+  {
+   "id": "the_exodus",
+   "title": "The Exodus",
+   "artist": "Scott Buckley",
+   "group": "hopeful",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/the-exodus/"
+   },
+   "regions": [
+    "west_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "the_vision",
+   "title": "The Vision",
+   "artist": "Scott Buckley",
+   "group": "tension",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/the-vision/"
+   },
+   "regions": [
+    "magical_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "juggernaut",
+   "title": "Juggernaut",
+   "artist": "Scott Buckley",
+   "group": "war",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/juggernaut/"
+   },
+   "regions": [],
+   "volume": 0.8
+  },
+  {
+   "id": "legionnaire",
+   "title": "Legionnaire",
+   "artist": "Scott Buckley",
+   "group": "war",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/legionnaire-2022/"
+   },
+   "regions": [
+    "middle_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "pathfinder",
+   "title": "Pathfinder",
+   "artist": "Scott Buckley",
+   "group": "war",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/pathfinder/"
+   },
+   "regions": [
+    "west_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "the_fury",
+   "title": "The Fury",
+   "artist": "Scott Buckley",
+   "group": "war",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/the-fury/"
+   },
+   "regions": [],
+   "volume": 0.8
+  },
+  {
+   "id": "the_endurance",
+   "title": "The Endurance",
+   "artist": "Scott Buckley",
+   "group": "war",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/the-endurance/"
+   },
+   "regions": [
+    "cold_lands",
+    "north_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "hiraeth",
+   "title": "Hiraeth",
+   "artist": "Scott Buckley",
+   "group": "losing",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/hiraeth/"
+   },
+   "regions": [
+    "cold_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "omega",
+   "title": "Omega",
+   "artist": "Scott Buckley",
+   "group": "losing",
+   "source": {
+    "kind": "buckley",
+    "page": "https://www.scottbuckley.com.au/library/omega/"
+   },
+   "regions": [],
+   "volume": 0.8
+  },
+  {
+   "id": "ascending_the_vale",
+   "title": "Ascending the Vale",
+   "artist": "Kevin MacLeod",
+   "group": "peace",
+   "source": {
+    "kind": "incompetech",
+    "title": "Ascending the Vale"
+   },
+   "regions": [
+    "magical_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "lord_of_the_land",
+   "title": "Lord of the Land",
+   "artist": "Kevin MacLeod",
+   "group": "peace",
+   "source": {
+    "kind": "incompetech",
+    "title": "Lord of the Land"
+   },
+   "regions": [
+    "middle_lands",
+    "west_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "americana",
+   "title": "Americana",
+   "artist": "Kevin MacLeod",
+   "group": "hopeful",
+   "source": {
+    "kind": "incompetech",
+    "title": "Americana"
+   },
+   "regions": [],
+   "volume": 0.8
+  },
+  {
+   "id": "tempting_secrets",
+   "title": "Tempting Secrets",
+   "artist": "Kevin MacLeod",
+   "group": "hopeful",
+   "source": {
+    "kind": "incompetech",
+    "title": "Tempting Secrets"
+   },
+   "regions": [
+    "dark_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "angevin",
+   "title": "Angevin",
+   "artist": "Kevin MacLeod",
+   "group": "tension",
+   "source": {
+    "kind": "incompetech",
+    "title": "Angevin"
+   },
+   "regions": [
+    "west_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "lost_frontier",
+   "title": "Lost Frontier",
+   "artist": "Kevin MacLeod",
+   "group": "tension",
+   "source": {
+    "kind": "incompetech",
+    "title": "Lost Frontier"
+   },
+   "regions": [
+    "cold_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "unseen_horrors",
+   "title": "Unseen Horrors",
+   "artist": "Kevin MacLeod",
+   "group": "tension",
+   "source": {
+    "kind": "incompetech",
+    "title": "Unseen Horrors"
+   },
+   "regions": [
+    "dark_lands",
+    "ember_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "rynos_theme",
+   "title": "Rynos Theme",
+   "artist": "Kevin MacLeod",
+   "group": "war",
+   "source": {
+    "kind": "incompetech",
+    "title": "Rynos Theme"
+   },
+   "regions": [],
+   "volume": 0.8
+  },
+  {
+   "id": "eternal_terminal",
+   "title": "Eternal Terminal",
+   "artist": "Kevin MacLeod",
+   "group": "war",
+   "source": {
+    "kind": "incompetech",
+    "title": "Eternal Terminal"
+   },
+   "regions": [
+    "dark_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "corruption",
+   "title": "Corruption",
+   "artist": "Kevin MacLeod",
+   "group": "war",
+   "source": {
+    "kind": "incompetech",
+    "title": "Corruption"
+   },
+   "regions": [
+    "dark_lands",
+    "ember_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "clash_defiant",
+   "title": "Clash Defiant",
+   "artist": "Kevin MacLeod",
+   "group": "war",
+   "source": {
+    "kind": "incompetech",
+    "title": "Clash Defiant"
+   },
+   "regions": [
+    "ember_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "decline",
+   "title": "Decline",
+   "artist": "Kevin MacLeod",
+   "group": "losing",
+   "source": {
+    "kind": "incompetech",
+    "title": "Decline"
+   },
+   "regions": [],
+   "volume": 0.8
+  },
+  {
+   "id": "heavy_heart",
+   "title": "Heavy Heart",
+   "artist": "Kevin MacLeod",
+   "group": "losing",
+   "source": {
+    "kind": "incompetech",
+    "title": "Heavy Heart"
+   },
+   "regions": [
+    "west_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "heart_of_nowhere",
+   "title": "Heart of Nowhere",
+   "artist": "Kevin MacLeod",
+   "group": "losing",
+   "source": {
+    "kind": "incompetech",
+    "title": "Heart of Nowhere"
+   },
+   "regions": [
+    "cold_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "moorland",
+   "title": "Moorland",
+   "artist": "Kevin MacLeod",
+   "group": "region",
+   "source": {
+    "kind": "incompetech",
+    "title": "Moorland"
+   },
+   "regions": [
+    "north_lands",
+    "cold_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "return_of_the_mummy",
+   "title": "Return of the Mummy",
+   "artist": "Kevin MacLeod",
+   "group": "region",
+   "source": {
+    "kind": "incompetech",
+    "title": "Return of the Mummy"
+   },
+   "regions": [
+    "east_lands",
+    "south_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "mystery_bazaar",
+   "title": "Mystery Bazaar",
+   "artist": "Kevin MacLeod",
+   "group": "region",
+   "source": {
+    "kind": "incompetech",
+    "title": "Mystery Bazaar"
+   },
+   "regions": [
+    "east_lands",
+    "south_lands",
+    "lands_of_the_sun"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "coriolan_overture",
+   "title": "Coriolan Overture",
+   "artist": "Ludwig van Beethoven (Musopen Symphony)",
+   "group": "war",
+   "source": {
+    "kind": "commons",
+    "file": "Beethoven - Coriolan Overture, Op. 62 (Musopen Symphony).flac"
+   },
+   "regions": [
+    "west_lands",
+    "middle_lands"
+   ],
+   "volume": 0.8
+  },
+  {
+   "id": "largo_finale_new_world",
+   "title": "From the New World: Allegro con fuoco",
+   "artist": "Antonin Dvorak (Musopen)",
+   "group": "war",
+   "source": {
+    "kind": "commons",
+    "file": "Antonin Dvorak - symphony no. 9 in e minor 'from the new world', op. 95 - iv. allegro con fuoco.ogg"
+   },
+   "regions": [],
+   "volume": 0.8
+  },
+  {
+   "id": "pathetique_finale",
+   "title": "Pathetique: Finale, Adagio lamentoso",
+   "artist": "Pyotr Tchaikovsky (Musopen Symphony)",
+   "group": "losing",
+   "source": {
+    "kind": "commons",
+    "file": "Tchaikovsky - Symphony No. 6 in B minor, Op. 74 'Pathétique' - IV. Finale – Adagio lamentoso (Musopen Symphony).flac"
+   },
+   "regions": [],
+   "volume": 0.8
+  },
+  {
+   "id": "death_of_aase",
+   "title": "The Death of Aase",
+   "artist": "Edvard Grieg (Musopen Symphony)",
+   "group": "losing",
+   "source": {
+    "kind": "commons",
+    "file": "Grieg - Peer Gynt Suite No. 1, Op. 46 - II. The Death of Aase (Musopen Symphony).flac"
+   },
+   "regions": [
+    "north_lands"
+   ],
+   "volume": 0.8
+  }
+ ],
+ "owner_volume": 0.8
+}

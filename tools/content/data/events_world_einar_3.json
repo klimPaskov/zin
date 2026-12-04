@@ -1,0 +1,3827 @@
+{
+ "kind": "events",
+ "namespace": "zin_einar",
+ "note": "docs/specs/06_events/02_einar_journey.md stage 8 (the warnings, 80 to 88, 164 to 169) and the Host's own beats of stages 9 to 12 (90 to 140) of 03_war_of_the_last_crowns.md. One-time world effects of a multi-recipient event sit in the pulse (zin_einar_pulse) or in a global-flag guard in the event's immediate block, never in an option every recipient can choose.",
+ "events": [
+  {
+   "id": 80,
+   "title": "A Stranger in Selen's Weald",
+   "picture": "beat_selen_shore",
+   "named": true,
+   "to": "the stage 8 host (Selen)",
+   "hist": "1754, month 4 (dated by the novel's itinerary, Book Two; before: Deepwinter 1754)",
+   "fired_by": "zin_einar_advance_stage (stage 8)",
+   "desc": "A man with a green light at his breast came down out of the Weald at night, by the drovers' road from the Wall, and walked up to the watch-fire below the old signal tower as if he had been expected. He asked for the rangers, not the governor. The watch-captain has locked him in the tower, and does not know whether the lock is to keep him in or to keep something out.",
+   "options": [
+    {
+     "name": "Send for Luisa.",
+     "ai": 100,
+     "effects": [
+      "@fire zin_einar.81 days=7",
+      "@fire zin_aenor.160 to=aenor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "title": "Luisa's Watch",
+   "picture": "beat_selen_shore_b",
+   "named": true,
+   "to": "Selen, or the substitute host",
+   "hist": "Ironfrost 1754",
+   "fired_by": "zin_einar.80",
+   "desc": "Luisa of Selen has heard him out for three nights by the signal fire. She believes enough to hide him, and not enough to stop asking questions. The governor is away at Parim, and the tower is quiet; the watch has been told that the prisoner is a smuggler.",
+   "options": [
+    {
+     "name": "Shelter him in secret.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "The rangers of Selen will keep him, and the court will hear of it.",
+     "effects": [
+      "zin_einar_set_host = yes",
+      "@call zin_einar_add_regard 25",
+      "@fire zin_einar.164 days=30",
+      "@fire zin_einar.82 days=30 to=aenor",
+      "@fire zin_einar.83 days=60 to=group:warned",
+      "@fire zin_einar.167 days=180 to=aenor",
+      "zin_company_join_luisa = yes"
+     ]
+    },
+    {
+     "name": "Hand him to the court.",
+     "ai": {
+      "free": 10,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "He will be chained in Parim, and will not stay there.",
+     "effects": [
+      "@call zin_einar_add_delay 60",
+      "@call zin_einar_add_regard -50",
+      "@fire zin_einar.85 to=aenor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 164,
+   "title": "Luisa's Questions",
+   "picture": "beat_selen_shore",
+   "named": true,
+   "to": "Selen",
+   "hist": "Thaw 1754",
+   "fired_by": "zin_einar.81",
+   "desc": "Luisa asks him for a proof that only a son of Ein could give. He has none but the crystal at his breast, the sword at his hip and what the guardian of the castle told him. She says that is more than most kings have, and less than a court will want.",
+   "options": [
+    {
+     "name": "The crystal is proof enough.",
+     "ai": 60,
+     "effects": [
+      "@call zin_einar_add_renown 5"
+     ]
+    },
+    {
+     "name": "Send to Parim's archives for the old rolls.",
+     "ai": 40,
+     "effects": [
+      "@fire zin_einar.165 to=group:ilsabet_employer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 165,
+   "title": "Master Aldovan's Rolls",
+   "picture": "beat_selen_shore_b",
+   "named": true,
+   "to": "the country that employs Master Aldovan (Aenor at the start)",
+   "hist": "Rainwake 1754",
+   "fired_by": "zin_einar.164 (B), or 60 days after .81 while Aenor has left the scholars free",
+   "trigger": [
+    "has_character = zin_aldovan"
+   ],
+   "desc": "Master Aldovan Vothrim of the University of Parim has found, in the oldest rolls of the First Men, a line that ends with no burial: a son of Ein, entered in the year of his birth and in no year after. The rolls prove nothing about any other son, and Master Aldovan has been careful to say so, twice, in writing.",
+   "options": [
+    {
+     "name": "Send the rolls to Selen.",
+     "ai": {
+      "free": 10,
+      "mods": [
+       {
+        "add": 50,
+        "if": [
+         {
+          "or": [
+           "zin_rules_by_consent = yes",
+           "has_government = wild"
+          ]
+         },
+         "NOT = { zin_afrit_rules_here = yes }"
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         "zin_afrit_rules_here = yes"
+        ]
+       }
+      ]
+     },
+     "tip": "Master Aldovan goes with the rolls.",
+     "effects": [
+      {
+       "scope": "var:global.zin_einar_host",
+       "do": [
+        "recruit_character = zin_aldovan"
+       ]
+      },
+      "@call zin_einar_add_renown 10",
+      "@call zin_afrit_add_veil -5"
+     ]
+    },
+    {
+     "name": "Lock the rolls away.",
+     "hist": true,
+     "ai": 60,
+     "effects": []
+    },
+    {
+     "name": "Burn them.",
+     "if": [
+      "zin_afrit_rules_here = yes"
+     ],
+     "ai": 30,
+     "tip": "The ink goes up in a single clean flame.",
+     "effects": [
+      "@call zin_afrit_add_veil 3",
+      "@call zin_einar_add_renown -5",
+      "@call zin_world_add_gathering_dark 1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "title": "The Impostor",
+   "picture": "beat_impostor",
+   "named": true,
+   "checkpoint": 10,
+   "to": "the Aenor realm's government",
+   "hist": "Thaw 1754",
+   "fired_by": "zin_einar.81",
+   "desc": [
+    {
+     "key": "king",
+     "if": [
+      "zin_aenor_king_alive = yes"
+     ],
+     "text": "A foreign stranger in the dominions claims the blood of Aen and speaks against the King's counsellors. The Golden Court finds it amusing for an afternoon. The chancery asks what the crown wishes to do."
+    },
+    {
+     "key": "deliverer",
+     "if": [
+      "has_global_flag = zin_kingdom_of_light"
+     ],
+     "text": "A foreign stranger in the dominions claims the blood of Aen, and says that the king in Parim is not what the temples say. The chancery has the report in three hands. It asks what the crown wishes to do."
+    },
+    {
+     "text": "A foreign stranger in the dominions claims the blood of Aen and speaks against those who hold the seals. The chancery has the report in three hands, and nobody who could answer it wants to be the one who does."
+    }
+   ],
+   "options": [
+    {
+     "name": "Leave it to the chancery.",
+     "ai": 0,
+     "effects": []
+    },
+    {
+     "name": "Denounce and hunt the impostor.",
+     "hist": [
+      {
+       "or": [
+        "has_global_flag = zin_kingdom_of_light",
+        "zin_aenor_ruled_by_court = yes",
+        "zin_aenor_ruled_by_faithful = yes"
+       ]
+      }
+     ],
+     "ai": 40,
+     "tip": "Parim's men will ask questions in every town where he might be.",
+     "effects": [
+      "add_political_power = -50",
+      "@call zin_aenor_add_camp_support camp=host value=-20",
+      "add_stability = 0.03",
+      "@flag zin_aenor_einar_denounced",
+      "@gflag zin_aenor_einar_denounced",
+      "@gflag zin_afrit_impostor_denounced",
+      "zin_einar_start_hunt = yes",
+      "@fire zin_reign.83"
+     ]
+    },
+    {
+     "name": "Let him speak.",
+     "if": [
+      {
+       "or": [
+        "NOT = { has_global_flag = zin_kingdom_of_light }",
+        "is_ai = no"
+       ]
+      }
+     ],
+     "hist": [
+      {
+       "or": [
+        "zin_aenor_ruled_by_dominions = yes"
+       ]
+      }
+     ],
+     "ai": 15,
+     "tip": "The dominions will hear the warning at once.",
+     "effects": [
+      "@call zin_einar_add_renown 15",
+      "@call zin_aenor_add_camp_support camp=host value=10",
+      "@call zin_aenor_add_lost_cause 5",
+      "@fire zin_einar.83 to=group:concord"
+     ]
+    },
+    {
+     "name": "Seize him.",
+     "ai": 20,
+     "tip": "If the host is warned in time, the attempt will cost us.",
+     "effects": [
+      {
+       "random": [
+        [
+         60,
+         [
+          "@fire zin_einar.85"
+         ]
+        ],
+        [
+         40,
+         [
+          {
+           "scope": "var:global.zin_einar_host",
+           "do": [
+            "add_opinion_modifier = { target = ROOT modifier = zin_einar_seize_failed }",
+            "reverse_add_opinion_modifier = { target = ROOT modifier = zin_einar_seize_failed }"
+           ]
+          }
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Shelter him.",
+     "if": [
+      {
+       "or": [
+        "zin_rules_by_consent = yes",
+        "has_government = wild"
+       ]
+      },
+      "NOT = { zin_afrit_rules_here = yes }"
+     ],
+     "hist": [
+      {
+       "or": [
+        "zin_aenor_ruled_by_captains = yes",
+        "zin_aenor_ruled_by_host = yes"
+       ]
+      }
+     ],
+     "ai": 10,
+     "tip": "No hunt will be run while this crown shelters him.",
+     "effects": [
+      "@call zin_aenor_add_camp_support camp=host value=25",
+      "@call zin_einar_add_regard 25",
+      "@flag zin_einar_crown_shelters"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "title": "Warnings of the Heir",
+   "picture": "beat_impostor_b",
+   "named": true,
+   "to": "every great power, every Middle Lands country and every country with regard 25 or more; never Volgan, his subjects, Zol, the Worshipdom or Lerendor",
+   "hist": "Rainwake 1754",
+   "fired_by": "zin_einar.81 (60 days) and zin_einar.82 (Let him speak)",
+   "desc": [
+    {
+     "key": "concord",
+     "if": [
+      "zin_aenor_is_concord_dominion = yes"
+     ],
+     "text": "A man who calls himself Einar, son of Ein, warns every court: armies will come from the west and from the east, the North will abandon its oaths, Volgan is rebuilding his hosts, and the dead are stirring in the north. He says the king in Parim is not what the temples say. He asks the dominions to keep their companies ready, not to rise against the crown."
+    },
+    {
+     "key": "mirolon",
+     "if": [
+      "tag:Mirolon"
+     ],
+     "text": "A man who calls himself Einar, son of Ein, warns every court: armies will come from the west and from the east, the North will abandon its oaths, Volgan is rebuilding his hosts, and the dead are stirring in the north. He says the king in Parim is not what the temples say. He says what Mirolon has said for twenty years, and he says it with a sword at his hip."
+    },
+    {
+     "key": "cold",
+     "if": [
+      {
+       "names": [
+        "Coldor",
+        "Melkgard"
+       ]
+      }
+     ],
+     "text": "A man who calls himself Einar, son of Ein, warns every court: armies will come from the west and from the east, the North will abandon its oaths, Volgan is rebuilding his hosts, and the dead are stirring in the north. He says the king in Parim is not what the temples say. The man from the ice is a man of Aen's line, he says, and we should hear it from our own hunters before we hear it from a stranger."
+    },
+    {
+     "key": "elves",
+     "if": [
+      "has_country_flag = zin_region_magical_lands",
+      "has_country_flag = zin_people_elves"
+     ],
+     "text": "A man who calls himself Einar, son of Ein, warns every court: armies will come from the west and from the east, the North will abandon its oaths, Volgan is rebuilding his hosts, and the dead are stirring in the north. He says the king in Parim is not what the temples say. He asks nothing of the elves but that they guard their own woods."
+    },
+    {
+     "key": "east",
+     "if": [
+      "has_country_flag = zin_region_east_lands"
+     ],
+     "text": "A man who calls himself Einar, son of Ein, warns every court: armies will come from the west and from the east, the North will abandon its oaths, Volgan is rebuilding his hosts, and the dead are stirring in the north. He says the king in Parim is not what the temples say. He says eastern banners will cross the rift sea, and he says it as one who has seen them."
+    },
+    {
+     "key": "west",
+     "if": [
+      "has_country_flag = zin_region_west_lands",
+      "check_variable = { zin_einar_regard > 24.999 }"
+     ],
+     "text": "A man who calls himself Einar, son of Ein, warns every court: armies will come from the west and from the east, the North will abandon its oaths, Volgan is rebuilding his hosts, and the dead are stirring in the north. He says the king in Parim is not what the temples say. The war-king of the Grey Ford has a name now, and the name is a warning."
+    },
+    {
+     "key": "north",
+     "if": [
+      "has_country_flag = zin_region_north_lands"
+     ],
+     "text": "A man who calls himself Einar, son of Ein, warns every court: armies will come from the west and from the east, the North will abandon its oaths, Volgan is rebuilding his hosts, and the dead are stirring in the north. He says the king in Parim is not what the temples say. He says the dead will come through the islands and the straits."
+    },
+    {
+     "text": "A man who calls himself Einar, son of Ein, warns every court: armies will come from the west and from the east, the North will abandon its oaths, Volgan is rebuilding his hosts, and the dead are stirring in the north. He says the king in Parim is not what the temples say."
+    }
+   ],
+   "immediate": [
+    {
+     "if": [
+      "NOT = { has_global_flag = zin_einar_83_done }"
+     ],
+     "then": [
+      "@gflag zin_einar_83_done",
+      "@fire zin_leren.45 to=tag:Lerendor",
+      {
+       "each": "group:all_countries",
+       "limit": [
+        "has_country_flag = zin_einar_port_betrayed"
+       ],
+       "do": [
+        "@call zin_einar_add_regard -30"
+       ]
+      }
+     ]
+    }
+   ],
+   "options": [
+    {
+     "name": "Heed the warning.",
+     "hist": [
+      {
+       "names": [
+        "Selen",
+        "Mirolon",
+        "Kingson",
+        "Hirolon",
+        "Magical Forest",
+        "Gala"
+       ]
+      }
+     ],
+     "ai": {
+      "free": 10,
+      "mods": [
+       {
+        "add": 20,
+        "if": [
+         "check_variable = { global.zin_einar_renown > 39.999 }"
+        ]
+       },
+       {
+        "add": 20,
+        "if": [
+         "check_variable = { global.zin_einar_renown > 69.999 }"
+        ]
+       }
+      ]
+     },
+     "tip": "The warning will be remembered, and the crown in Parim will not forgive it.",
+     "effects": [
+      "add_timed_idea = { idea = zin_einar_warning_heeded days = 730 }",
+      "@flag zin_einar_heeded",
+      "@call zin_einar_add_regard 15",
+      "zin_aenor_event_for_parim = yes",
+      "event_target:zin_aenor_parim_realm = { add_opinion_modifier = { target = ROOT modifier = zin_einar_heeded_the_impostor } }",
+      {
+       "if": [
+        "has_country_flag = zin_region_middle_lands"
+       ],
+       "then": [
+        {
+         "if": [
+          "has_global_flag = zin_afrit_impostor_denounced"
+         ],
+         "then": [
+          "@call zin_afrit_add_veil -4"
+         ],
+         "else": [
+          "@call zin_afrit_add_veil -8"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Dismiss it.",
+     "hist": [
+      {
+       "not": [
+        {
+         "names": [
+          "Selen",
+          "Mirolon",
+          "Kingson",
+          "Hirolon",
+          "Magical Forest",
+          "Gala"
+         ]
+        },
+        "zin_aenor_is_realm = yes"
+       ]
+      }
+     ],
+     "ai": 70,
+     "effects": []
+    },
+    {
+     "name": "Denounce him.",
+     "hist": [
+      "zin_aenor_is_realm = yes"
+     ],
+     "ai": 20,
+     "tip": "The crown in Parim will not forget who stood with it.",
+     "effects": [
+      "zin_aenor_event_for_parim = yes",
+      "event_target:zin_aenor_parim_realm = { add_opinion_modifier = { target = ROOT modifier = zin_einar_denounced_the_impostor } }",
+      "@call zin_einar_add_regard -20",
+      "@flag zin_einar_denounced_him"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "title": "The Hunt for the Impostor",
+   "picture": "beat_impostor_hunt",
+   "named": true,
+   "to": "the host",
+   "hist": "every 90 days in 1754 and 1755 while the hunt runs",
+   "fired_by": "zin_einar_stage8_runner (the hunt clock, every 90 days)",
+   "trigger": [
+    "has_global_flag = zin_einar_hunt_active",
+    "zin_einar_is_host = yes",
+    "NOT = { any_country = { has_country_flag = zin_einar_crown_shelters } }"
+   ],
+   "desc": [
+    {
+     "key": "found",
+     "if": [
+      "has_country_flag = zin_einar_shelter_found"
+     ],
+     "text": "Someone talked. Parim's men are at the end of the lane that leads to the house where the stranger sleeps, and they have brought a priest of the Houses to read the warrant. The ranger on watch can have him over the back wall in the time it takes to read it."
+    },
+    {
+     "text": "Parim's men are asking questions in our towns, with a priest of the Houses at their shoulder and silver in their purses. Someone will talk. The rangers have moved the stranger twice this month, and each time a day before the questions arrived."
+    }
+   ],
+   "immediate": [
+    "@clr zin_einar_shelter_found",
+    {
+     "if": [
+      "zin_watch_council_sees_him = yes"
+     ],
+     "then": [
+      {
+       "random": [
+        [
+         40,
+         [
+          "@flag zin_einar_shelter_found"
+         ]
+        ],
+        [
+         60,
+         []
+        ]
+       ]
+      }
+     ],
+     "else": [
+      {
+       "if": [
+        "check_variable = { zin_footholds > 2.999 }"
+       ],
+       "then": [
+        {
+         "random": [
+          [
+           25,
+           [
+            "@flag zin_einar_shelter_found"
+           ]
+          ],
+          [
+           75,
+           []
+          ]
+         ]
+        }
+       ],
+       "else": [
+        {
+         "random": [
+          [
+           15,
+           [
+            "@flag zin_einar_shelter_found"
+           ]
+          ],
+          [
+           85,
+           []
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "options": [
+    {
+     "name": "Hide him in the hills.",
+     "hist": true,
+     "ai": 80,
+     "if": [
+      "has_country_flag = zin_einar_shelter_found"
+     ],
+     "tip": "It will cost us dear to buy the silence of three villages.",
+     "effects": [
+      "add_political_power = -50",
+      "@clr zin_einar_shelter_found"
+     ]
+    },
+    {
+     "name": "Send him to the elves.",
+     "ai": 20,
+     "if": [
+      "has_country_flag = zin_einar_shelter_found"
+     ],
+     "tip": "He will go to the woods of the Magical Lands.",
+     "effects": [
+      "@clr zin_einar_shelter_found",
+      "zin_einar_clear_host = yes",
+      "zin_einar_to_the_forest = yes"
+     ]
+    },
+    {
+     "name": "Keep him hidden.",
+     "hist": true,
+     "ai": 100,
+     "if": [
+      "NOT = { has_country_flag = zin_einar_shelter_found }"
+     ],
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "title": "The Impostor in Chains",
+   "picture": "beat_impostor_chains",
+   "named": true,
+   "to": "the Aenor realm's government",
+   "hist": "divergence",
+   "fired_by": "zin_einar.81 (handed over), zin_einar.82 (seized)",
+   "desc": "The impostor is in the cells under the palace, in a room with one window and no light. He has not asked for food, or a priest, or an advocate. He has asked the jailer whether he can read, and when the jailer said he could not, the prisoner offered to teach him.",
+   "options": [
+    {
+     "name": "Guard him well.",
+     "ai": 100,
+     "effects": [
+      "@fire zin_einar.166 days=60"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 166,
+   "title": "An Empty Cell",
+   "picture": "beat_impostor_chains_b",
+   "named": true,
+   "to": "the Aenor realm's government",
+   "hist": "divergence",
+   "fired_by": "zin_einar.85",
+   "desc": "The cell is empty. The door is locked from the outside, the guards swear that they never slept, and the bars of the one window are bent outward as if by a slow hand. The prisoner has gone into the hills toward the elves, and no dog will follow the trail.",
+   "immediate": [
+    "zin_einar_to_the_forest = yes"
+   ],
+   "options": [
+    {
+     "name": "Hang the guards.",
+     "ai": 40,
+     "effects": [
+      "add_stability = 0.01",
+      "@call zin_einar_add_regard -10"
+     ]
+    },
+    {
+     "name": "Say nothing.",
+     "ai": 60,
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": 167,
+   "title": "Frontier Companies Listen",
+   "picture": "beat_impostor_chains",
+   "named": true,
+   "to": "the Aenor realm's government",
+   "hist": "Highsun 1754",
+   "fired_by": "zin_einar.81",
+   "trigger": [
+    "check_variable = { zin_aenor_lost_cause > 29.999 }"
+   ],
+   "desc": "Captains of the Golden Cause's frontier companies have been seen at the stranger's fires, with their cloaks turned inside out so that nobody can say to which company they belong. Parim has noticed that the cloaks are a sign, and has not yet decided what it is a sign of.",
+   "options": [
+    {
+     "name": "Recall them to Parim.",
+     "hist": true,
+     "ai": 70,
+     "effects": [
+      "@call zin_aenor_add_lost_cause -5"
+     ]
+    },
+    {
+     "name": "Let them listen.",
+     "ai": 30,
+     "effects": [
+      "@call zin_aenor_add_lost_cause 5",
+      "@call zin_einar_add_regard 5",
+      "zin_following_add_turned_cloaks = yes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "title": "The Bearer in the Forest",
+   "picture": "beat_forest_bearer",
+   "named": true,
+   "to": "the Magical Forest",
+   "hist": "1753, month 10 (dated by the novel's itinerary, Book Two; before: Rainwake 1755)",
+   "fired_by": "zin_einar.2 (when the war begins), zin_einar.84, zin_einar.166",
+   "desc": [
+    {
+     "key": "north",
+     "if": [
+      "has_variable = global.zin_einar_road_leg"
+     ],
+     "text": "A man with a green light at his breast has come out of the north by the lake court's road, past the weirs of the Still Court, alone but for whoever the fens lent him. He asks for the wizard of the Unbinding. The houses must now decide whether the woods shelter him, and whether the Refusal has a clause for a guest who carries a piece of a New God."
+    },
+    {
+     "text": "The rangers of Selen bring a man with a green light into our woods. They ask nothing, and they leave before the houses can ask them anything. The houses must now decide whether the woods shelter him, and whether the Refusal has a clause for a guest who carries a piece of a New God."
+    }
+   ],
+   "options": [
+    {
+     "name": "Shelter the bearer.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "The wizard of the Unbinding will hear of it.",
+     "effects": [
+      "zin_einar_set_host = yes",
+      "@call zin_einar_add_regard 20",
+      {
+       "if": [
+        "has_country_flag = zin_magical_forest_wizard_found"
+       ],
+       "then": [
+        "@fire zin_einar.87 days=30"
+       ],
+       "else": [
+        "@fire zin_einar.87 days=90"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Send him on.",
+     "ai": {
+      "free": 10,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "Nolorim, at the high passes, will be asked instead.",
+     "effects": [
+      "@call zin_einar_add_delay 60",
+      "zin_einar_clear_host = yes",
+      "@fire zin_einar.86 days=3 to=tag:Nolorim"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "title": "Varner and Golbran",
+   "picture": "beat_forest_bearer_b",
+   "named": true,
+   "to": "the Magical Forest",
+   "hist": "1753, month 11 (dated by the novel's itinerary, Book Two; before: Goldfield 1755)",
+   "fired_by": "zin_einar.86",
+   "desc": [
+    {
+     "key": "bled",
+     "if": [
+      "has_global_flag = zin_einar_bled_spirit"
+     ],
+     "text": "The wizard of the Unbinding walks out of the trees with a small slate-grey companion at his heel. He takes the bearer's hands, turns them over, and says that they have held a bleeding stone. Varner knows better than any man what men like Gektor do, and to whom. He will come anyway. The companion looks at the bearer for a long time and says nothing, which Varner says is not a compliment."
+    },
+    {
+     "key": "freed",
+     "if": [
+      "has_global_flag = zin_einar_freed_spirit"
+     ],
+     "text": "The wizard of the Unbinding walks out of the trees with a small slate-grey companion at his heel. The trees told him of a stone that broke by Braghratz, and of who was standing by it. The companion looks at the bearer for a long time and says nothing, which Varner says is a compliment."
+    },
+    {
+     "key": "lore",
+     "if": [
+      "has_global_flag = zin_einar_spirit_lore"
+     ],
+     "text": "The wizard of the Unbinding walks out of the trees with a small slate-grey companion at his heel. He asks the bearer what lives in a spring and how it is held, and listens to the answer to the end. Gektor teaches well, he says, but only half of what there is to know. The companion looks at the bearer for a long time and says nothing, which Varner says is a compliment."
+    },
+    {
+     "text": "The wizard of the Unbinding walks out of the trees with a small slate-grey companion at his heel. He has heard of a green light in the woods, and has not come to be introduced. The companion looks at the bearer for a long time and says nothing, which Varner says is a compliment."
+    }
+   ],
+   "immediate": [
+    "@gflag zin_einar_golbran_joined"
+   ],
+   "options": [
+    {
+     "name": "The wizard is welcome.",
+     "ai": 100,
+     "tip": "Varner and Golbran will ride with the bearer.",
+     "effects": [
+      "recruit_character = zin_varner",
+      "recruit_character = zin_golbran",
+      "@call zin_einar_add_renown 5",
+      "@fire zin_einar.168 days=30",
+      "zin_company_join_varner = yes",
+      "zin_company_join_golbran = yes",
+      "@fire zin_einar.203 days=45",
+      "@fire zin_einar.204 days=60 to=tag:Zilmora",
+      {
+       "if": [
+        "has_global_flag = zin_einar_bled_spirit"
+       ],
+       "then": [
+        "@call zin_einar_add_regard -10"
+       ]
+      },
+      {
+       "if": [
+        "has_global_flag = zin_einar_freed_spirit"
+       ],
+       "then": [
+        "@call zin_einar_add_regard 10"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 168,
+   "title": "The Wizard and the Bearer",
+   "picture": "beat_forest_bearer",
+   "named": true,
+   "to": "the Magical Forest",
+   "hist": "1753, month 12 (dated by the novel's itinerary, Book Two; before: Harvest 1755)",
+   "fired_by": "zin_einar.87",
+   "desc": [
+    {
+     "key": "lore",
+     "if": [
+      "has_global_flag = zin_einar_spirit_lore"
+     ],
+     "text": "Varner looks at Glo for a long time and says only that it is lighter than it should be, and heavier. Then he looks at the bearer, who already knows how the life of a spring is held, and begins to teach him how one is let go. Golbran says a single word in a tongue nobody in the forest knows, and the elves who heard it agree afterwards that it was kindly meant."
+    },
+    {
+     "text": "Varner looks at Glo for a long time and says only that it is lighter than it should be, and heavier. Golbran says a single word in a tongue nobody in the forest knows, and the elves who heard it agree afterwards that it was kindly meant."
+    }
+   ],
+   "options": [
+    {
+     "name": "Let them talk.",
+     "ai": 100,
+     "tip": "The wizard's counsel speeds up our next ward research.",
+     "effects": [
+      {
+       "if": [
+        "has_global_flag = zin_einar_spirit_lore"
+       ],
+       "then": [
+        "add_tech_bonus = { name = zin_einar.168.a bonus = 0.5 uses = 1 category = zin_cat_wards }"
+       ],
+       "else": [
+        "add_tech_bonus = { name = zin_einar.168.a bonus = 0.3 uses = 1 category = zin_cat_wards }"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 203,
+   "title": "The Grove Unbound",
+   "picture": "beat_forest_bearer",
+   "named": true,
+   "to": "the Magical Forest",
+   "hist": "1755 (K133 addendum C, stop 8a; proposed)",
+   "fired_by": "zin_einar.87 (45 days)",
+   "trigger": [
+    "check_variable = { global.zin_einar_stage = 8 }"
+   ],
+   "desc": "In the old war a necromancer killed a grove at the edge of our woods, and it has stood grey since. Varner says the curse on Elzon's dead can be undone, and the bearer has asked to stand with him while he does it.",
+   "options": [
+    {
+     "name": "Open the grove to them.",
+     "hist": true,
+     "ai": {
+      "free": 80,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "The grove may leaf again, and the houses will remember who woke it.",
+     "effects": [
+      "add_timed_idea = { idea = zin_einar_grove_unbound days = 365 }",
+      "@call zin_einar_add_regard 10"
+     ]
+    },
+    {
+     "name": "The Refusal holds.",
+     "ai": {
+      "free": 20,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "The dead grove stays as the Refusal left it.",
+     "effects": [
+      "@call zin_einar_add_regard -5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 204,
+   "title": "A Ferry in the Reeds",
+   "picture": "beat_traders_road",
+   "named": true,
+   "to": "Zilmora",
+   "hist": "1755 (K133 addendum A and C; proposed)",
+   "fired_by": "zin_einar.87 (60 days), when Zilmora borders his host",
+   "trigger": [
+    "check_variable = { global.zin_einar_stage = 8 }",
+    "any_neighbor_country = { zin_einar_is_host = yes }"
+   ],
+   "desc": "A healer of the reed paths has come to the edge of the forest where the bearer waits. She ferries the sick through the reeds for a kept skin and no other price, and she says she will ferry him as far as he needs to go.",
+   "options": [
+    {
+     "name": "Let her ferry him.",
+     "hist": true,
+     "ai": {
+      "free": 60,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "Meskyss will heal him on the road and hide his trail in the reeds.",
+     "effects": [
+      "zin_company_join_meskyss = yes",
+      "@call zin_einar_add_regard 10"
+     ]
+    },
+    {
+     "name": "The reeds keep to themselves.",
+     "ai": {
+      "free": 40
+     },
+     "tip": "She goes back to her ferry.",
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": 210,
+   "title": "The Speakers' Hall",
+   "picture": "beat_speakers_hall",
+   "named": true,
+   "to": "Lerendor, when the road reaches Sonargur",
+   "hist": "1753, month 5 (dated by the novel's itinerary, Book Two; before: 1753, month 9 (K134 itinerary row 9; proposed))",
+   "fired_by": "the stage 8 road (zin_einar_road_step)",
+   "desc": "A stranger off a whaler has asked to be heard in the Speakers' Hall, and he has answered the Hall in the old tongue, the daughter of Ainic that no one south of the strait still speaks. He says the dead walk in the north and that the god-king in Parim is not what the temples say. The Hall asks what it always asks of a man who brings such news: proof.",
+   "options": [
+    {
+     "name": "Set him the test.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "A grave-watch ship will carry him to the dead shore. If he comes back with proof, the Hall will hear him.",
+     "effects": [
+      "zin_company_join_eskvar = yes",
+      "@call zin_einar_add_renown 5"
+     ]
+    },
+    {
+     "name": "Show him the door.",
+     "ai": {
+      "free": 20
+     },
+     "tip": "He goes on south without the Hall's word.",
+     "effects": [
+      "@gflag zin_einar_road_skip_cowl",
+      "@call zin_einar_add_regard -10"
+     ]
+    },
+    {
+     "name": "Hand him to Parim's envoy.",
+     "ai": {
+      "free": 10,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "Parim's envoy will know where he is, and so will Parim's masters.",
+     "effects": [
+      "@gflag zin_einar_road_skip_cowl",
+      {
+       "scope": "tag:Worshipdom",
+       "do": [
+        "zin_watch_gain_trail = yes"
+       ]
+      },
+      "@call zin_einar_add_regard -30"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 211,
+   "title": "Ash on Cowl Strand",
+   "picture": "beat_cowl_strand",
+   "named": true,
+   "to": "Lerendor, when the road reaches Cowl Strand",
+   "hist": "1753, month 5 (dated by the novel's itinerary, Book Two; before: 1753, months 10 to 11 (K134 itinerary row 10; proposed))",
+   "fired_by": "the stage 8 road",
+   "desc": "The grave-watch put him ashore on Cowl Strand with a dozen of our sailors. The dead were waiting. Iron did not end them; the blue sword and the green light did. Half our sailors came back. The stranger came back with a wound and a count of the muster, and the grave-watch swears that something far off in the dark turned to look at him.",
+   "immediate": [
+    "set_temp_variable = { zin_arg_days = 0 }",
+    "zin_einar_wound = yes",
+    "@gflag zin_kusven_marked_einar",
+    "@fire zin_einar.212 days=10 to=tag:Umbravel"
+   ],
+   "options": [
+    {
+     "name": "Bring the witnesses home.",
+     "hist": true,
+     "ai": {
+      "free": 80,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "Our sailors saw it with their own eyes. The Hall will have its proof.",
+     "effects": [
+      "@gflag zin_einar_cowl_proof",
+      "@call zin_einar_add_renown 5",
+      "add_manpower = -100"
+     ]
+    },
+    {
+     "name": "Burn the strand and sail.",
+     "ai": {
+      "free": 20
+     },
+     "tip": "We leave nothing on that shore, and bring nothing back but our word.",
+     "effects": [
+      "@call zin_einar_add_renown 5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 212,
+   "title": "Light on the Grave-Shore",
+   "picture": "beat_king_returns",
+   "named": true,
+   "to": "Umbravel (private)",
+   "hist": "1753 (K134 itinerary E3; proposed)",
+   "fired_by": "zin_einar.211 (10 days)",
+   "desc": "On Cowl Strand the dead that do not die died. Something that walks in light came out of the sea and went back into it. The Kusger have its scent now, and they will not lose it.",
+   "options": [
+    {
+     "name": "Let the dead remember.",
+     "ai": 100,
+     "tip": "We know where the light went, and we will watch for it.",
+     "effects": [
+      "zin_watch_gain_trail = yes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 213,
+   "title": "The Grave-Watch's Proof",
+   "picture": "beat_crowns_north_ships",
+   "named": true,
+   "to": "Lerendor, when the road brings him back to Sonargur",
+   "hist": "1753, month 5 (dated by the novel's itinerary, Book Two; before: 1753, month 11 (K134 itinerary row 10; proposed))",
+   "fired_by": "the stage 8 road",
+   "desc": "The grave-watch is back from Cowl Strand. The Speakers' Hall has heard its sailors and the stranger. What the Hall does with the proof decides whether the old treaty with Aenor is a promise or a habit.",
+   "options": [
+    {
+     "name": "Carry the proof to Parim under the treaty.",
+     "hist": true,
+     "ai": {
+      "free": 70
+     },
+     "tip": "Parim will be told. Parim will not thank us for it.",
+     "effects": [
+      "set_temp_variable = { zin_arg_value = -10 }",
+      "zin_leren_add_strait_standing = yes",
+      "zin_following_add_grave_watch = yes",
+      "@call zin_einar_add_renown 5"
+     ]
+    },
+    {
+     "name": "Keep it in Sonargur.",
+     "ai": {
+      "free": 30
+     },
+     "tip": "The Hall keeps its own counsel, and its honour.",
+     "effects": [
+      "set_temp_variable = { zin_arg_value = 5 }",
+      "zin_leren_add_strait_standing = yes",
+      "zin_following_add_grave_watch = yes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 214,
+   "title": "Relief at Notbuton",
+   "picture": "beat_notbuton_garrison",
+   "named": true,
+   "to": "Dondor, when the road reaches Notbuton",
+   "hist": "1753, month 7 (dated by the novel's itinerary, Book Two; before: 1753, month 12 (K134 itinerary row 11; proposed))",
+   "fired_by": "the stage 8 road",
+   "desc": "For fourteen hundred years Dondor has held the plain as if relief were coming. Now a man of Aen's line has crossed the strait to tell its captains the truth about Parim. The garrison offers him the Garrison Helm, the old sign that relief has come.",
+   "options": [
+    {
+     "name": "Offer him the Garrison Helm.",
+     "hist": true,
+     "ai": {
+      "free": 80,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "He gives it back and asks us to hold the strait shore. We are sworn to him.",
+     "effects": [
+      "zin_following_swear = yes",
+      "add_to_variable = { global.zin_dark_accord_resolve = 5 }",
+      "@call zin_einar_add_renown 5",
+      "@call zin_einar_add_regard 15"
+     ]
+    },
+    {
+     "name": "Shut the gates.",
+     "ai": {
+      "free": 20
+     },
+     "tip": "Relief that comes as one man is no relief.",
+     "effects": [
+      "@call zin_einar_add_regard -10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 215,
+   "title": "The King Whose Name Is Not Spoken",
+   "picture": "beat_dark_king_hall",
+   "named": true,
+   "to": "Goldoroth, when the road reaches Cocanoor",
+   "hist": "1753, month 6 (dated by the novel's itinerary, Book Two; before: 1754, months 1 to 3 (K134 itinerary row 12; the dark King is owner canon K79 and K134; the rest proposed))",
+   "fired_by": "the stage 8 road",
+   "desc": "Our King summoned the stranger across the Dark Channel, and he came to spare Dondor a war. He has spent the winter in the King's hall, where the King towers over every man at the fire, huge and silent in black iron from crown to heel, and no one has seen behind his visor. The stranger looked up at him and did not kneel. Volgan's envoys at the same fire have seen the stranger too.",
+   "options": [
+    {
+     "name": "Let the stranger go in spring.",
+     "hist": true,
+     "ai": {
+      "free": 60
+     },
+     "tip": "He leaves when the ice breaks, and his name travels with him. The King has learned what he wished to learn.",
+     "effects": [
+      "@call zin_einar_add_renown 5"
+     ]
+    },
+    {
+     "name": "Sell his road south.",
+     "ai": {
+      "free": 30,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "Volgan's envoys learn which road he takes south, and pay for it. He will think less of us.",
+     "effects": [
+      {
+       "scope": "tag:Puvulan",
+       "do": [
+        "zin_watch_gain_trail = yes"
+       ]
+      },
+      "add_political_power = 50",
+      "@call zin_einar_add_regard -20"
+     ]
+    },
+    {
+     "name": "Keep him.",
+     "ai": {
+      "free": 10,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "He is kept in the King's hall, and his road is delayed by months. He will not forgive it.",
+     "effects": [
+      "@call zin_einar_add_delay 120",
+      "@call zin_einar_add_regard -50"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 216,
+   "title": "A Fare Paid Twice",
+   "picture": "beat_west_sea",
+   "named": true,
+   "to": "Dun, when the road leaves the Dark Lands by sea",
+   "hist": "1754, month 4 (K134 itinerary row 13; proposed)",
+   "fired_by": "the stage 8 road",
+   "desc": "The King's guest has come down the Path of Dark to our toll-boats and asks for the night crossing over the Gaelmael. Our toll-king has sold each side of Volgan's war the other's crossing. He can sell this one too.",
+   "immediate": [
+    "@gflag zin_einar_from_cocanoor"
+   ],
+   "options": [
+    {
+     "name": "Carry him and sell the crossing.",
+     "hist": true,
+     "ai": {
+      "free": 70
+     },
+     "tip": "The stranger lands on Selen's shore, and the buyers of our tidings know where.",
+     "effects": [
+      {
+       "scope": "tag:Worshipdom",
+       "do": [
+        "zin_watch_gain_trail = yes"
+       ]
+      },
+      "add_political_power = 25"
+     ]
+    },
+    {
+     "name": "Carry him and keep silent.",
+     "ai": {
+      "free": 30,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "One fare, paid once.",
+     "effects": [
+      "@call zin_einar_add_regard 10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 217,
+   "title": "Under the Organ Cape",
+   "picture": "beat_organ_cape",
+   "named": true,
+   "to": "Fotan, when the road rounds the Organ cape",
+   "hist": "1753, month 7 (dated by the novel's itinerary, Book Two; before: 1754, months 10 to 11 (K134 itinerary row 15; the way is the owner's example, K134; the rest proposed))",
+   "fired_by": "the stage 8 road",
+   "desc": "Our ferry-folk have taken the hunted stranger on board at Deoreh for the last open week of the Narrow Strait. Under Farnardur the strait narrows to a bowshot, and R'en's forts watch it from the cliffs. Our boat can run the narrows by night, or pay R'en's toll in daylight like an honest trader.",
+   "options": [
+    {
+     "name": "Run the strait by night.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "No toll is paid and no name is written in R'en's books.",
+     "effects": [
+      "@call zin_einar_add_renown 5",
+      "@call zin_einar_add_regard 10"
+     ]
+    },
+    {
+     "name": "Pay R'en's toll openly.",
+     "ai": {
+      "free": 30
+     },
+     "tip": "The toll-keepers of R'en write down every passenger, and some of them sell what they write.",
+     "effects": [
+      {
+       "scope": "tag:R'en",
+       "do": [
+        {
+         "if": [
+          "check_variable = { zin_footholds > 2.999 }"
+         ],
+         "then": [
+          {
+           "random": [
+            [
+             40,
+             [
+              {
+               "scope": "tag:Worshipdom",
+               "do": [
+                "zin_watch_gain_trail = yes"
+               ]
+              }
+             ]
+            ],
+            [
+             60,
+             []
+            ]
+           ]
+          }
+         ],
+         "else": [
+          {
+           "random": [
+            [
+             15,
+             [
+              {
+               "scope": "tag:Worshipdom",
+               "do": [
+                "zin_watch_gain_trail = yes"
+               ]
+              }
+             ]
+            ],
+            [
+             85,
+             []
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 218,
+   "title": "One Night on the Water",
+   "picture": "beat_water_court",
+   "named": true,
+   "to": "Andos Enda, when the road reaches Filion across the water from Enliras",
+   "hist": "1753, month 8 (dated by the novel's itinerary, Book Two; before: 1754, month 11 (K134 itinerary row 16; proposed))",
+   "fired_by": "the stage 8 road",
+   "desc": "A boat from Fotan has put a stranger ashore at Filion, across the water from Enliras. He asks our Water-Court for one night's shelter and the road south under the Wall. The court has sheltered travellers for one night since before the Wall was built, and has always sent them on at dawn.",
+   "options": [
+    {
+     "name": "Shelter him and send him on at dawn.",
+     "hist": true,
+     "ai": {
+      "free": 80,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "He takes the fen road south in the morning.",
+     "effects": [
+      "@call zin_einar_add_regard 10",
+      "@call zin_einar_add_renown 5"
+     ]
+    },
+    {
+     "name": "Send the boats round the fens.",
+     "ai": {
+      "free": 20
+     },
+     "tip": "Our boats take him the long way round, clear of the Still Court. It costs him twenty days.",
+     "effects": [
+      "@gflag zin_einar_road_skip_fens",
+      "set_variable = { global.zin_einar_road_extra_days = 20 }"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 219,
+   "title": "The Still Court",
+   "picture": "beat_seals_b",
+   "named": true,
+   "to": "Nurlaeth, when the road reaches Umbethaleth",
+   "hist": "1753, month 9 (dated by the novel's itinerary, Book Two; before: 1754, month 12 (K134 itinerary row 17; the land is owner canon K134; the rest proposed))",
+   "fired_by": "the stage 8 road",
+   "desc": "The fen road under the Wall runs past the weirs of the Still Court, and our weir-watchers have stopped a stranger with a green light at his breast. We do not love Lerion's friends. We fear what is coming out of the dead north more. The stranger says he knows where the dead mean to come ashore.",
+   "options": [
+    {
+     "name": "Let him pass with a weir-watcher.",
+     "hist": true,
+     "ai": {
+      "free": 60
+     },
+     "tip": "Shaedun walks with him to the forest's edge, and tells him where the weirs are thin.",
+     "effects": [
+      "zin_company_join_shaedun = yes",
+      "@gflag zin_einar_weir_knowledge",
+      "@call zin_einar_add_renown 5"
+     ]
+    },
+    {
+     "name": "Hold him for the Kusger.",
+     "ai": {
+      "free": 40,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "The Kusger will know where he is, and we will know they owe us.",
+     "effects": [
+      {
+       "scope": "tag:Umbravel",
+       "do": [
+        "zin_watch_gain_trail = yes"
+       ]
+      },
+      "@call zin_einar_add_regard -40",
+      "@call zin_einar_add_delay 30"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 220,
+   "title": "The Night at Fornia",
+   "picture": "beat_fornia_pass",
+   "named": true,
+   "to": "Mirolon, when Volgan's war reaches it while the stranger is its guest",
+   "hist": "1755, the eve of the war (K134 itinerary row 20; Volgan's reconquest is canon, IX l.141; the night is proposed)",
+   "fired_by": "zin_einar_road_runner, once, when his host is Mirolon and Mirolon is at war with Volgan",
+   "desc": [
+    {
+     "key": "bottled",
+     "if": [
+      "has_global_flag = zin_gektor_sold_volgan"
+     ],
+     "text": "Volgan's host is on the passes. The lake-folk are taking to the boats, and the pass above Fornia is the last door between the host and the shore. The stranger has asked for a spear and the pass for one night. Volgan's captains have something new with them: sealed flasks that they open before the charge."
+    },
+    {
+     "text": "Volgan's host is on the passes. The lake-folk are taking to the boats, and the pass above Fornia is the last door between the host and the shore. The stranger has asked for a spear and the pass for one night."
+    }
+   ],
+   "options": [
+    {
+     "name": "Hold the pass one night.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "He holds it till dawn. The boats get away, and he does not come down unhurt. If Volgan's host carries what Gektor bottled, one of those who walk with him falls on the pass.",
+     "effects": [
+      "set_temp_variable = { zin_arg_value = 15 }",
+      "zin_mirolon_add_proof = yes",
+      "set_temp_variable = { zin_arg_value = 10 }",
+      "zin_mirolon_add_passes = yes",
+      "set_temp_variable = { zin_arg_days = 0 }",
+      "zin_einar_wound = yes",
+      "@call zin_einar_add_renown 5",
+      {
+       "if": [
+        "has_global_flag = zin_gektor_sold_volgan"
+       ],
+       "then": [
+        "zin_watch_lose_companion = yes"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fall back to the lake.",
+     "ai": {
+      "free": 30
+     },
+     "tip": "We save the stranger and lose the passes.",
+     "effects": [
+      "@call zin_einar_add_regard -10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 221,
+   "title": "Testimony in Two Hands",
+   "picture": "beat_two_hands",
+   "named": true,
+   "to": "Alerhia, when the road reaches Porrenva",
+   "hist": "1755, month 8 (dated by the novel's itinerary, Book Two; before: 1755, months 6 to 7 (K134 itinerary row 21; the land is owner canon K134; the rest proposed))",
+   "fired_by": "the stage 8 road",
+   "desc": "The lake-folk's boats have brought the stranger to the Exiles' Quay. He asks the scribe-council to write down what he has seen: the dead on Cowl Strand, the dark King's hall, Volgan's host on the passes. The scribes of the stair write everything in two hands, one for the council and one for whoever asks.",
+   "options": [
+    {
+     "name": "Write it and keep the river companies home.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "The council will not kneel to an eastern king who serves what the stranger saw. Our river companies will stand with him when he returns.",
+     "effects": [
+      "set_country_flag = { flag = zin_east_heard_testimony days = 730 }",
+      "zin_following_add_stair_companies = yes",
+      "zin_company_join_kersal = yes",
+      "@call zin_einar_add_renown 5",
+      {
+       "if": [
+        "has_global_flag = zin_co_hadric_with"
+       ],
+       "then": [
+        "set_temp_variable = { zin_arg_value = 5 }",
+        "zin_mirolon_add_proof = yes"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Send it to the Deliverer's friends.",
+     "ai": {
+      "free": 30,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "The second copy goes east to the Deliverer's friends, and they will know where he is.",
+     "effects": [
+      {
+       "scope": "tag:Worshipdom",
+       "do": [
+        "zin_watch_gain_trail = yes",
+        "set_temp_variable = { zin_arg_kind = 2 }",
+        "zin_watch_resolve_strike = yes"
+       ]
+      },
+      "@call zin_einar_add_regard -30"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 222,
+   "title": "The Rite at Braghratz",
+   "picture": "beat_gektor_rite",
+   "named": true,
+   "to": "the Magical Forest, when the road reaches Gektor's camp by Braghratz",
+   "hist": "1753, month 9 (dated by the novel's itinerary, Book Two; before: 1755, month 1 (K137; the meeting and the tasks are owner canon, the place and the tasks' content proposed: docs/plans/einar_watch/k137_gektor_stop.md))",
+   "fired_by": "the stage 8 road",
+   "desc": "Gektor, the sorcerer-chief, is camped with his household in the hills by Braghratz, in the heart of the Magical Lands, where more lives in the springs and roots than anywhere else in Aoaz. Tonight he was halfway through a binding, coaxing the life of a grove into a stone, when a stranger with a green light at his breast walked through the wards as if they were not there and asked what he was doing to it. Our wardens stand at the edge of the ring.",
+   "options": [
+    {
+     "name": "Strike a bargain: tasks for lore.",
+     "hist": true,
+     "ai": {
+      "free": 60
+     },
+     "tip": "Gektor hires him, as he hires every useful stranger, and promises to teach him what lives in springs and groves, and how it is held. His first task takes him into our woods.",
+     "effects": [
+      "@gflag zin_einar_gektor_bargain",
+      "@call zin_einar_add_renown 5",
+      "@fire zin_einar.223 days=20 to=tag:Magical_Forest"
+     ]
+    },
+    {
+     "name": "Put him to work on the rite.",
+     "ai": {
+      "free": 25
+     },
+     "tip": "He holds the stone steady while the binding ends. The grove goes quiet, the stone is full, and he learns the craft from the inside. Gektor pays our court its toll for the leave, and the wardens think less of us for it.",
+     "effects": [
+      "@gflag zin_einar_bled_spirit",
+      "@gflag zin_einar_spirit_lore",
+      "add_political_power = 50",
+      "@call zin_einar_add_regard -15",
+      "@fire zin_einar.224 days=20"
+     ]
+    },
+    {
+     "name": "Drive him from the circle.",
+     "ai": {
+      "free": 15,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "He goes, and the stone cracks as he passes it. Whatever was in it has gone into the trees, and so has a season's work and Gektor's toll. The wardens are glad of what the stone gave back to the grove, but he leaves resenting how he was driven out.",
+     "effects": [
+      "@gflag zin_einar_freed_spirit",
+      "add_political_power = -25",
+      "@call zin_einar_add_regard -10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 223,
+   "title": "A Stone in the Elves' Woods",
+   "picture": "beat_stone_in_woods",
+   "named": true,
+   "to": "the Magical Forest",
+   "hist": "1755, month 1 (K137; the meeting and the tasks are owner canon, the place and the tasks' content proposed: docs/plans/einar_watch/k137_gektor_stop.md)",
+   "fired_by": "zin_einar.222 (Strike a bargain), 20 days",
+   "desc": "Our wardens have stopped a stranger with a green light at his breast on the root-paths below Braghratz. He carries a sorcerer's stone from the hollow spring at Nerinyeliana, taken for the guest camped in those hills. It is warm, and what lived in the spring is still inside it. He says Gektor sent him for it and has promised to teach him what it is.",
+   "options": [
+    {
+     "name": "Let him keep his word.",
+     "hist": true,
+     "ai": {
+      "free": 55
+     },
+     "tip": "He carries the stone back to Gektor, and the spring at Nerinyeliana stays silent. The elves think less of him for it.",
+     "effects": [
+      "@gflag zin_einar_stone_delivered",
+      "@call zin_einar_add_regard -10",
+      "@fire zin_einar.224 days=20 to=tag:Magical_Forest"
+     ]
+    },
+    {
+     "name": "Break the stone.",
+     "ai": {
+      "free": 30,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "What was in the stone goes home to the spring, and the elves think the better of him. Gektor will hear that we broke his stone, and so will the wizard the stranger is looking for.",
+     "effects": [
+      "@gflag zin_einar_freed_spirit",
+      "@call zin_einar_add_regard 10",
+      "add_political_power = -25",
+      "@fire zin_einar.224 days=20 to=tag:Magical_Forest"
+     ]
+    },
+    {
+     "name": "Buy the stone from him.",
+     "ai": {
+      "free": 15
+     },
+     "tip": "We buy the stone from him in silver, and it rests in the Singing Grove until what is inside is strong enough to leave it.",
+     "effects": [
+      "@gflag zin_einar_stone_ransomed",
+      "add_political_power = -50",
+      "@fire zin_einar.224 days=20 to=tag:Magical_Forest"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 224,
+   "title": "What Gektor Taught",
+   "picture": "beat_gektor_teaches",
+   "named": true,
+   "to": "the Magical Forest",
+   "hist": "1755, month 1 (K137; the meeting and the tasks are owner canon, the place and the tasks' content proposed: docs/plans/einar_watch/k137_gektor_stop.md)",
+   "fired_by": "zin_einar.222 (Put him to work) or zin_einar.223, 20 days",
+   "desc": [
+    {
+     "key": "rite",
+     "if": [
+      "has_global_flag = zin_einar_bled_spirit"
+     ],
+     "text": "The stone from the grove is full, and the stranger held it steady to the end. Gektor has forgotten half of what he said that night, but not that he owes the man, and he means to pay under our roof."
+    },
+    {
+     "key": "broken",
+     "if": [
+      "has_global_flag = zin_einar_freed_spirit"
+     ],
+     "text": "The stranger has come back without the stone. The elves broke it, he says. Gektor has already forgotten which spring it came from, and likes the man too well to be angry. He means to pay anyway."
+    },
+    {
+     "key": "ransomed",
+     "if": [
+      "has_global_flag = zin_einar_stone_ransomed"
+     ],
+     "text": "Our court bought the stone from the hollow spring from the stranger, and keeps it. Gektor laughed when he heard, and says the stranger is still owed for the errand. He means to pay."
+    },
+    {
+     "text": "The stranger has come back from our woods with the stone from the hollow spring, still warm. Gektor has forgotten half of what he promised, but not the stone, and he means to pay."
+    }
+   ],
+   "options": [
+    {
+     "name": "Teach him the binding and the bleeding.",
+     "hist": true,
+     "ai": {
+      "free": 60
+     },
+     "tip": "He learns how the life of a spring or a grove is lured, held and drained, and what the land pays for it, in Gektor's tent by Braghratz. The wizard of the Unbinding will see it in him.",
+     "effects": [
+      "@gflag zin_einar_spirit_lore",
+      "@call zin_einar_add_renown 5",
+      {
+       "if": [
+        "has_global_flag = zin_einar_stone_delivered"
+       ],
+       "then": [
+        "add_political_power = 50"
+       ]
+      },
+      {
+       "if": [
+        {
+         "or": [
+          "has_global_flag = zin_einar_bled_spirit",
+          "has_global_flag = zin_einar_stone_delivered"
+         ]
+        }
+       ],
+       "then": [
+        "@fire zin_einar.225 days=30"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Pay him in gems and send him on.",
+     "ai": {
+      "free": 40
+     },
+     "tip": "Gektor keeps his secrets. We pay the stranger in gems and send him on; he leaves richer and no wiser, and he thinks the better of us.",
+     "effects": [
+      "add_political_power = -25",
+      "@call zin_einar_add_regard 10",
+      {
+       "if": [
+        {
+         "or": [
+          "has_global_flag = zin_einar_bled_spirit",
+          "has_global_flag = zin_einar_stone_delivered"
+         ]
+        }
+       ],
+       "then": [
+        "@fire zin_einar.225 days=30"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 225,
+   "title": "The Highest Bidder",
+   "picture": "beat_highest_bidder",
+   "named": true,
+   "to": "the Magical Forest",
+   "hist": "1755, month 2 (owner K142: Gektor sells what he bottles to the highest bidder, and what the stranger did decides the buyer; the buyers' consequences are proposed, docs/plans/einar_watch/k137_gektor_stop.md)",
+   "fired_by": "zin_einar.224, 30 days, when he bled the grove with Gektor or carried the stone back",
+   "desc": [
+    {
+     "key": "kept",
+     "if": [
+      "has_global_flag = zin_einar_stone_delivered"
+     ],
+     "text": "What Gektor drew from the stones this season is bottled now, and buyers have come to his camp by Braghratz: a soft-spoken agent of one of the great Houses, and envoys of Volgan who do not take off their gloves. Gektor sells to whoever pays most, and asks our leave. The stranger who carried his stone back through our woods asked one thing in return: that it go to neither."
+    },
+    {
+     "text": "What Gektor drew from the stones this season is bottled now, and buyers have come to his camp by Braghratz: a soft-spoken agent of one of the great Houses, and envoys of Volgan who do not take off their gloves. Gektor sells to whoever pays most, and asks our leave. The stranger who held the stone steady asked for nothing, and Gektor owes him nothing."
+    }
+   ],
+   "options": [
+    {
+     "name": "Keep it from both, as the stranger asked.",
+     "hist": true,
+     "if": [
+      "has_global_flag = zin_einar_stone_delivered"
+     ],
+     "ai": {
+      "free": 50,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "Gektor keeps his word because the stranger kept his. Neither the Houses nor Volgan will carry out of our woods what he bottled. Regard +15.",
+     "effects": [
+      "@gflag zin_gektor_kept_bottles",
+      "@call zin_einar_add_regard 15"
+     ]
+    },
+    {
+     "name": "Let him sell to the House's agent.",
+     "ai": {
+      "free": 30,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "The House pays best, and we take our tithe. Its knives, and the things it calls out of the Nether, will come at the stranger better armed.",
+     "effects": [
+      "add_political_power = 100",
+      "@gflag zin_gektor_sold_houses"
+     ]
+    },
+    {
+     "name": "Let him sell to Volgan's envoys.",
+     "ai": {
+      "free": 20
+     },
+     "tip": "Volgan pays in gold that is still warm, and we take our tithe. His host will carry what was bottled to war, and the stranger may meet it on the passes.",
+     "effects": [
+      "add_political_power = 100",
+      "@gflag zin_gektor_sold_volgan"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 230,
+   "title": "A Knife at the Board",
+   "picture": "beat_knife_board",
+   "named": true,
+   "to": "his host",
+   "hist": "after the naming, before the Return (owner K138 and K139: the hunters are canon; the encounters are proposed, docs/plans/einar_watch/k138_hunters.md)",
+   "fired_by": "zin_einar_hunt_on_leg (mech_einar_hunt.mjs), at a move after the naming",
+   "desc": "One of the servants who carry the stranger's bread has hands that have never carried bread before. Our steward saw the blade under his apron and has told only us. The Houses hire well and pay better. The knife is in the house tonight, and so is the stranger.",
+   "options": [
+    {
+     "name": "Guard him with our own.",
+     "hist": true,
+     "ai": {
+      "free": 60,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "Our guards sleep across his door. It costs us, and it is the surest way.",
+     "effects": [
+      "zin_einar_hunt_guard = yes"
+     ]
+    },
+    {
+     "name": "Leave it to his Company.",
+     "ai": {
+      "free": 25,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "Those who walk with him have blades of their own. How many blades depends on who is still with him.",
+     "effects": [
+      "zin_einar_hunt_company = yes"
+     ]
+    },
+    {
+     "name": "Let him be the bait.",
+     "ai": {
+      "free": 15
+     },
+     "tip": "We let the knife come close. It is more dangerous, but if the knife is foiled, we take it alive and his name grows.",
+     "effects": [
+      "zin_einar_hunt_bait = yes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 231,
+   "title": "The Knife's Night",
+   "picture": "beat_knife_night",
+   "named": true,
+   "to": "his host",
+   "hist": "after the naming, before the Return (owner K138 and K139: the hunters are canon; the encounters are proposed, docs/plans/einar_watch/k138_hunters.md)",
+   "fired_by": "zin_einar_hunt_answer (mech_einar_hunt.mjs), 5 days after the host's answer",
+   "desc": [
+    {
+     "key": "foiled",
+     "if": [
+      "check_variable = { global.zin_hunt_result = 1 }"
+     ],
+     "text": "The knife came in the dark hour and met a blade that was waiting for it. The stranger slept through most of it. In the morning the servant who was not a servant sat bound in the yard, and the Houses had one hireling fewer."
+    },
+    {
+     "key": "wounded",
+     "if": [
+      "check_variable = { global.zin_hunt_result = 2 }"
+     ],
+     "text": "The knife came in the dark hour and found him. The wound is not deep, but it will keep him on his back for a while, and the road waits. The servant who was not a servant was caught on the stairs."
+    },
+    {
+     "text": "The knife came in the dark hour and found the wrong throat. One of those who walk with him stood in the doorway and did not step aside. The servant who was not a servant was caught on the stairs."
+    }
+   ],
+   "options": [
+    {
+     "name": "Hang the knife at the gate.",
+     "ai": {
+      "free": 60
+     },
+     "tip": "Every road that leads here will know what happens to the Houses' knives.",
+     "effects": [
+      "@call zin_einar_add_renown 5",
+      {
+       "if": [
+        "has_global_flag = zin_hunt_bait",
+        "check_variable = { global.zin_hunt_result = 1 }"
+       ],
+       "then": [
+        "@call zin_einar_add_renown 10"
+       ]
+      },
+      "@gclr zin_hunt_bait"
+     ]
+    },
+    {
+     "name": "Keep it quiet.",
+     "ai": {
+      "free": 40
+     },
+     "tip": "No one will say that the stranger's host lets knives into its halls, and he thinks the better of us.",
+     "effects": [
+      "@call zin_einar_add_regard 5",
+      "@gclr zin_hunt_bait"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 232,
+   "title": "A Lord's Welcome",
+   "picture": "beat_lords_welcome",
+   "named": true,
+   "to": "his host",
+   "hist": "after the naming, before the Return (owner K138 and K139: the hunters are canon; the encounters are proposed, docs/plans/einar_watch/k138_hunters.md)",
+   "fired_by": "zin_einar_hunt_on_leg (mech_einar_hunt.mjs), at a move after the naming",
+   "desc": "A lord of the road has asked to feast the stranger and to give him an escort of his own riders to the next ford. The lord is a friend of ours and of every honest traveller. His steward's purse has been very full this season, and nobody can say who filled it.",
+   "options": [
+    {
+     "name": "Leave it to his Company.",
+     "hist": true,
+     "ai": {
+      "free": 50
+     },
+     "tip": "His guides know the side roads. How many guides depends on who is still with him.",
+     "effects": [
+      "zin_einar_hunt_company = yes"
+     ]
+    },
+    {
+     "name": "Guard him with our own.",
+     "ai": {
+      "free": 35,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "Our riders go with the lord's riders, and watch them.",
+     "effects": [
+      "zin_einar_hunt_guard = yes"
+     ]
+    },
+    {
+     "name": "Pay the lord to look away.",
+     "ai": {
+      "free": 15,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "We outbid whoever bought the lord. His riders are much less likely to turn on the stranger.",
+     "effects": [
+      "zin_einar_hunt_pay_lord = yes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 233,
+   "title": "The Escort's Road",
+   "picture": "beat_escort_ford",
+   "named": true,
+   "to": "his host",
+   "hist": "after the naming, before the Return (owner K138 and K139: the hunters are canon; the encounters are proposed, docs/plans/einar_watch/k138_hunters.md)",
+   "fired_by": "zin_einar_hunt_answer (mech_einar_hunt.mjs), 5 days after the host's answer",
+   "desc": [
+    {
+     "key": "foiled",
+     "if": [
+      "check_variable = { global.zin_hunt_result = 1 }"
+     ],
+     "text": "The lord's riders turned off the road at the ford, where the reeds are high, and found the stranger already gone by another way. The lord swears he knows nothing of it, and perhaps he does not."
+    },
+    {
+     "key": "wounded",
+     "if": [
+      "check_variable = { global.zin_hunt_result = 2 }"
+     ],
+     "text": "The lord's riders turned on him at the ford. He fought his way through the reeds and is wounded, and the lord swears he knows nothing of it."
+    },
+    {
+     "text": "The lord's riders turned on him at the ford. He came through, and one of those who walk with him did not."
+    }
+   ],
+   "options": [
+    {
+     "name": "Strip the lord of his escort right.",
+     "ai": {
+      "free": 50
+     },
+     "tip": "The lord may no longer escort travellers on our roads. The stranger thinks the better of us for it.",
+     "effects": [
+      "add_political_power = -10",
+      "@call zin_einar_add_regard 5"
+     ]
+    },
+    {
+     "name": "Let it pass.",
+     "ai": {
+      "free": 50
+     },
+     "tip": "The lord is useful, whoever pays him. The stranger thinks less of us for it.",
+     "effects": [
+      "@call zin_einar_add_regard -5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 234,
+   "title": "Something Under the Road",
+   "picture": "beat_cold_ring",
+   "named": true,
+   "to": "his host",
+   "hist": "after the naming, before the Return (owner K138 and K139: the hunters are canon; the encounters are proposed, docs/plans/einar_watch/k138_hunters.md)",
+   "fired_by": "zin_einar_hunt_on_leg (mech_einar_hunt.mjs), at a move after the naming",
+   "desc": "Herders on the stranger's road have found their dogs dead in a ring, and the ground in the ring cold at midsummer. Old women say this is how it was when the Nether still sent its creatures openly. Something has been called up to wait for a man with a green light.",
+   "options": [
+    {
+     "name": "Leave it to his Company.",
+     "hist": true,
+     "ai": {
+      "free": 50
+     },
+     "tip": "A wizard who walks with him would know what this is. Without one, it is a creature against a man.",
+     "effects": [
+      "zin_einar_hunt_company = yes"
+     ]
+    },
+    {
+     "name": "Guard him with our own.",
+     "ai": {
+      "free": 30,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "Spears and torches will not unmake it, but they may keep it off him.",
+     "effects": [
+      "zin_einar_hunt_guard = yes"
+     ]
+    },
+    {
+     "name": "Send for the hedge-wise.",
+     "ai": {
+      "free": 20,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "The women who keep the spring-shrines know what a ring means and how to unbind what waits in it.",
+     "effects": [
+      "zin_einar_hunt_hedge_wise = yes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 235,
+   "title": "What Came Out of the Ring",
+   "picture": "beat_out_of_ring",
+   "named": true,
+   "to": "his host",
+   "hist": "after the naming, before the Return (owner K138 and K139: the hunters are canon; the encounters are proposed, docs/plans/einar_watch/k138_hunters.md)",
+   "fired_by": "zin_einar_hunt_answer (mech_einar_hunt.mjs), 5 days after the host's answer",
+   "desc": [
+    {
+     "key": "foiled",
+     "if": [
+      "check_variable = { global.zin_hunt_result = 1 }"
+     ],
+     "text": "The thing came out of the ring at moonrise and went back into nothing before it reached him. What was bound to fetch him could be unbound, by someone who knew how. The ring is only frost now."
+    },
+    {
+     "key": "wounded",
+     "if": [
+      "check_variable = { global.zin_hunt_result = 2 }"
+     ],
+     "text": "The thing came out of the ring at moonrise and reached him before it was unmade. He is cold to the bone and wounded, and will not ride for a while."
+    },
+    {
+     "text": "The thing came out of the ring at moonrise. It was unmade in the end, and one of those who walk with him was not there to see it."
+    }
+   ],
+   "options": [
+    {
+     "name": "Burn the ring.",
+     "ai": {
+      "free": 60
+     },
+     "tip": "The herders will tell of the night the ring was burned, and the stranger's name goes with the telling.",
+     "effects": [
+      "@call zin_einar_add_renown 5"
+     ]
+    },
+    {
+     "name": "Salt it and leave.",
+     "ai": {
+      "free": 40
+     },
+     "tip": "Some ground is better left alone. Leaving at once shortens his road a little.",
+     "effects": [
+      "@call zin_einar_add_delay -5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 236,
+   "title": "The Deliverer's Faithful",
+   "picture": "beat_faithful_lamps",
+   "named": true,
+   "to": "his host",
+   "hist": "after the naming, before the Return (owner K138 and K139: the hunters are canon; the encounters are proposed, docs/plans/einar_watch/k138_hunters.md)",
+   "fired_by": "zin_einar_hunt_on_leg (mech_einar_hunt.mjs), at a move after the naming",
+   "desc": "A crowd with lamps has come into the town square to see the man they call a false heir, who denies the Deliverer. Most of them only want to shout. A few of them have come a long way, and are not shouting, and keep their hands under their cloaks.",
+   "options": [
+    {
+     "name": "Guard him with our own.",
+     "hist": true,
+     "ai": {
+      "free": 55,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "Our soldiers stand between him and the lamps, and say nothing.",
+     "effects": [
+      "zin_einar_hunt_guard = yes"
+     ]
+    },
+    {
+     "name": "Leave it to his Company.",
+     "ai": {
+      "free": 30,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "If bands that swore to him are at home here, the crowd will find them in the way.",
+     "effects": [
+      "zin_einar_hunt_company = yes"
+     ]
+    },
+    {
+     "name": "Scatter the crowd with soldiers.",
+     "ai": {
+      "free": 15
+     },
+     "tip": "The square will be empty by dark, and few can reach him through it. The town will remember who emptied it, and so will he.",
+     "effects": [
+      "zin_einar_hunt_scatter = yes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 237,
+   "title": "The Lamps in the Square",
+   "picture": "beat_lamps_square",
+   "named": true,
+   "to": "his host",
+   "hist": "after the naming, before the Return (owner K138 and K139: the hunters are canon; the encounters are proposed, docs/plans/einar_watch/k138_hunters.md)",
+   "fired_by": "zin_einar_hunt_answer (mech_einar_hunt.mjs), 5 days after the host's answer",
+   "desc": [
+    {
+     "key": "foiled",
+     "if": [
+      "check_variable = { global.zin_hunt_result = 1 }"
+     ],
+     "text": "The faithful who had come a long way reached the front of the crowd and found it full of people who would not let them through. They went home with their hands still under their cloaks."
+    },
+    {
+     "key": "wounded",
+     "if": [
+      "check_variable = { global.zin_hunt_result = 2 }"
+     ],
+     "text": "One of the faithful reached the front of the crowd. The stranger is wounded, and the crowd went home quietly, as if it had seen nothing."
+    },
+    {
+     "text": "One of the faithful reached the front of the crowd. One of those who walk with the stranger stepped into the blow."
+    }
+   ],
+   "options": [
+    {
+     "name": "Feed the crowd that stayed.",
+     "ai": {
+      "free": 50
+     },
+     "tip": "Those who stayed in the square after the lamps went out will eat at our expense, and tell of it. The stranger thinks the better of us.",
+     "effects": [
+      "add_political_power = -25",
+      "@call zin_einar_add_regard 10"
+     ]
+    },
+    {
+     "name": "Close the gates.",
+     "ai": {
+      "free": 50
+     },
+     "tip": "The town has had enough of crowds. The stranger thinks the less of a host who shuts its gates on its own people.",
+     "effects": [
+      "@call zin_einar_add_regard -5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 238,
+   "title": "The Gates of the Wall",
+   "picture": "beat_forest_bearer_b",
+   "named": true,
+   "to": "the Magical Forest, when the road reaches the Kingson Gate",
+   "hist": "1754, month 3 (dated by the novel's itinerary, Book Two; before: 1756 to 1757 (owner K149; the details proposed))",
+   "fired_by": "the stage 8 road",
+   "desc": "Varner has walked the stranger and his fellowship west through our woods to the Kingson Gate, where the Wall's road climbs out of the trees and into the mountains. The wizard will go no farther, and he does not say why. Golbran stays at his heel. The stranger goes on with the rest of his fellowship, and the old forts of the gate watch them climb.",
+   "options": [
+    {
+     "name": "Our wardens see them to the last fort.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "The forest's wardens walk with the fellowship as far as the forts. Regard +10.",
+     "effects": [
+      "@call zin_einar_add_regard 10"
+     ]
+    },
+    {
+     "name": "Varner sees them off alone.",
+     "ai": {
+      "free": 30
+     },
+     "tip": "The forest keeps its wardens at home. Regard -5.",
+     "effects": [
+      "@call zin_einar_add_regard -5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 239,
+   "title": "What Waits in the Pass",
+   "picture": "beat_crowns_passes",
+   "named": true,
+   "to": "Kingson, when the stranger comes down out of the Kingson Pass",
+   "hist": "1754, month 3 (dated by the novel's itinerary, Book Two; before: 1756 to 1757 (owner K146, K150; the details proposed))",
+   "fired_by": "the stage 8 road",
+   "immediate": [
+    "set_temp_variable = { zin_arg_days = 0 }",
+    "zin_einar_wound = yes",
+    "@gflag zin_einar_through_the_wall"
+   ],
+   "desc": "A stranger and a few companions came down out of the Kingson Pass at dawn, grey with frost and saying little. In the night our gate-wardens saw a light in the pass, white as noon, and heard something in the mountains that none of them will describe. The companions say they were not alone under the mountains, and that the light at his breast is the only reason they are not still there. He is hurt.",
+   "options": [
+    {
+     "name": "Take them in.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "They rest under our roofs before the road goes on. Regard +10; his road waits 20 days while he heals.",
+     "effects": [
+      "@call zin_einar_add_regard 10",
+      "@call zin_einar_add_delay 20",
+      "@fire zin_einar.240 days=10"
+     ]
+    },
+    {
+     "name": "Send them on at once.",
+     "ai": {
+      "free": 30,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "Whatever followed them out of the mountains, it will not follow them into our towns. Regard -15.",
+     "effects": [
+      "@call zin_einar_add_regard -15",
+      "@fire zin_einar.240 days=3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 240,
+   "title": "The Ambush Beyond the Wall",
+   "picture": "beat_veil_ambush",
+   "named": true,
+   "to": "Kingson",
+   "hist": "1754, month 3 (dated by the novel's itinerary, Book Two; before: 1756 to 1757 (owner K148, K149, K150; the details proposed))",
+   "fired_by": "zin_einar.239",
+   "desc": "Men were waiting for the stranger at the foot of the pass, as if they had known for months which gate he would come through. They had not counted on the wizard. Bastian of the Middle Lands, whom every village between the Wall and the Great Lake knows by name, walked out of the trees, and the ambush broke on him. He says he has been expecting the stranger, and will not say how he knew.",
+   "options": [
+    {
+     "name": "Thank the wizard openly.",
+     "hist": true,
+     "ai": {
+      "free": 60,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "Bastian walks on with the stranger, and every village will hear who stood with him. Renown +10.",
+     "effects": [
+      "zin_company_join_bastian = yes",
+      "@call zin_einar_add_renown 10",
+      "set_variable = { global.zin_hunt_next = global.zin_einar_clock }",
+      "add_to_variable = { global.zin_hunt_next = constant:zin_hunt.cooldown }"
+     ]
+    },
+    {
+     "name": "Keep the wizard's name out of the tale.",
+     "ai": {
+      "free": 40
+     },
+     "tip": "Bastian walks on with the stranger, quietly. Regard +5.",
+     "effects": [
+      "zin_company_join_bastian = yes",
+      "@call zin_einar_add_regard 5",
+      "set_variable = { global.zin_hunt_next = global.zin_einar_clock }",
+      "add_to_variable = { global.zin_hunt_next = constant:zin_hunt.cooldown }"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 241,
+   "title": "The Giants' Test",
+   "picture": "beat_crowns_houses",
+   "named": true,
+   "to": "Hirolon, when the road reaches its hills",
+   "hist": "1756, month 3 (dated by the novel's itinerary, Book Two; before: 1756 to 1757 (owner K146; the details proposed))",
+   "fired_by": "the stage 8 road",
+   "desc": "The giants of Hirolon knew Aen. The eldest of them still remember his voice, and they say that a man of his blood would answer the old greeting of the giants without being taught it. The stranger has come to the foot of our hills, and the eldest have come down to test him.",
+   "options": [
+    {
+     "name": "Test him as we tested Aen.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "If he answers as Aen answered, Hirolon will be the first great people to stand with him (Regard +40, Renown +10). If he does not, the eldest send him on (his road waits 30 days, Regard -10).",
+     "effects": [
+      {
+       "random": [
+        [
+         70,
+         [
+          "@flag zin_hirolon_stood_with_einar",
+          "@call zin_einar_add_regard 40",
+          "@call zin_einar_add_renown 10"
+         ]
+        ],
+        [
+         30,
+         [
+          "@call zin_einar_add_delay 30",
+          "@call zin_einar_add_regard -10"
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Our hills are not his road.",
+     "ai": {
+      "free": 30,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "The giants keep to their hills. Regard -20.",
+     "effects": [
+      "@call zin_einar_add_regard -20"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 242,
+   "title": "The Moot at Hifeco",
+   "picture": "generic_peace",
+   "named": true,
+   "to": "Selen, keeper of the Oath-Oak (or the Host)",
+   "hist": "1757, from 60 days after the Return (historical 1757.5.1; owner K138, K143, K147: the moot at the Oath-Oak in Selen and the Oak-Sworn are canon; the oath's terms and choices are proposed, docs/plans/aenor_fall/t5_design.md)",
+   "fired_by": "zin_oak_schedule, 60 days after the Return",
+   "desc": "The heir has asked the crowns of men to come to the Oath-Oak, the great oak at Hifeco that was old when Aen was young. Riders have gone out to every hall from the Wall to the western sea, to the Cursed Lands and the Bloody Forest, which have not been asked to anything since Aen. The oak's keepers are clearing the ground under it for a moot of a size no one living has seen.",
+   "options": [
+    {
+     "name": "Open the moot under the oak.",
+     "hist": true,
+     "ai": {
+      "free": 100
+     },
+     "tip": "Every crown of men not at war with the heir is asked to swear. The peoples who are not men are asked to stand beside them, and the elves, Hirolon and Lerendor to bear witness.",
+     "effects": [
+      "zin_oak_open = yes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 243,
+   "title": "Under the Oath-Oak",
+   "picture": "concord_council",
+   "named": true,
+   "to": "every realm of men of the Oath invited to the moot",
+   "hist": "1757, from 60 days after the Return (historical 1757.5.1; owner K138, K143, K147: the moot at the Oath-Oak in Selen and the Oak-Sworn are canon; the oath's terms and choices are proposed, docs/plans/aenor_fall/t5_design.md)",
+   "fired_by": "zin_oak_open (zin_einar.242)",
+   "desc": [
+    {
+     "key": "lamp",
+     "if": [
+      "has_country_flag = zin_temples_turned"
+     ],
+     "text": "Our envoys stand under the Oath-Oak with the crowns of men. The oath is short: each crown keeps its crown, its law and its temples; all ride as one host against the dead and Volgan; one king will be crowned at Parim when Parim is free; and no realm is made anyone's subject against its will. Our own temples were turned to the Lamp; under this oath they would open again to the faith they had."
+    },
+    {
+     "text": "Our envoys stand under the Oath-Oak with the crowns of men. The oath is short: each crown keeps its crown, its law and its temples; all ride as one host against the dead and Volgan; one king will be crowned at Parim when Parim is free; and no realm is made anyone's subject against its will. The knights who swear will be called the Oak-Sworn, and their names will be cut into the oak."
+    }
+   ],
+   "options": [
+    {
+     "name": "Swear under the oak.",
+     "hist": [
+      "check_variable = { zin_einar_regard > 24.999 }"
+     ],
+     "ai": {
+      "free": 50,
+      "mods": [
+       "friend",
+       {
+        "add": 40,
+        "if": [
+         {
+          "or": [
+           "has_country_flag = zin_following_sworn",
+           "has_country_flag = zin_einar_coalition_member",
+           "has_country_flag = zin_watch_envoy_aboard"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     "tip": "Our crown swears with the others: we ride in the heir's league, our knights become the Oak-Sworn, our temples are ours again, and we will be seated with a free charter when he is crowned.",
+     "effects": [
+      "zin_oak_swear = yes"
+     ]
+    },
+    {
+     "name": "Send witnesses.",
+     "ai": {
+      "free": 25
+     },
+     "tip": "Our banner rides with the league, but our crown swears nothing.",
+     "effects": [
+      "zin_oak_witnesses = yes"
+     ]
+    },
+    {
+     "name": "Refuse the oath.",
+     "hist": [
+      "NOT = { check_variable = { zin_einar_regard > 24.999 } }"
+     ],
+     "ai": {
+      "free": 25,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "We stay free of every oath, and the heir will remember it (Regard -15). Only a war on a sworn crown, or a knee bent to the Lamp, would bring his sword.",
+     "effects": [
+      "zin_oak_refuse = yes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 244,
+   "title": "Beside the Crowns",
+   "picture": "grey_ford_truce",
+   "named": true,
+   "to": "the peoples who are not men and Perlona (allies), and the elves, Hirolon and Lerendor (witnesses)",
+   "hist": "1757, from 60 days after the Return (historical 1757.5.1; owner K138, K143, K147: the moot at the Oath-Oak in Selen and the Oak-Sworn are canon; the oath's terms and choices are proposed, docs/plans/aenor_fall/t5_design.md)",
+   "fired_by": "zin_oak_open (zin_einar.242)",
+   "desc": [
+    {
+     "key": "witness",
+     "if": [
+      "has_country_flag = zin_oak_witness"
+     ],
+     "text": "The crowns of men are swearing under the Oath-Oak, and they have asked us to stand at the edge of the clearing and see it done. We are not of their oath. A people that bears witness to an oath is held, in the old way, to remember it."
+    },
+    {
+     "text": "The crowns of men are swearing under the Oath-Oak. We already ride in Aenor's league as free peoples, and the heir does not ask us for an oath. He asks us to stand beside the crowns as allies, as our grandfathers stood beside Aen."
+    }
+   ],
+   "options": [
+    {
+     "name": "Stand beside the crowns.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "We ride in the heir's league as allies. We swear nothing, and nothing of ours changes hands.",
+     "effects": [
+      "zin_oak_witnesses = yes"
+     ]
+    },
+    {
+     "name": "Bear witness and go home.",
+     "ai": {
+      "free": 30
+     },
+     "tip": "We see the oath sworn and keep our own counsel. Regard +5.",
+     "effects": [
+      "@call zin_einar_add_regard 5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 245,
+   "title": "The Oath Is Cut",
+   "picture": "houses",
+   "named": true,
+   "to": "the Host (or the keeper of the Oath-Oak)",
+   "hist": "1757, from 60 days after the Return (historical 1757.5.1; owner K138, K143, K147: the moot at the Oath-Oak in Selen and the Oak-Sworn are canon; the oath's terms and choices are proposed, docs/plans/aenor_fall/t5_design.md)",
+   "fired_by": "zin_oak_open, 30 days after the moot opened",
+   "immediate": [
+    "zin_oak_tally = yes"
+   ],
+   "desc": "The names of the Oak-Sworn have been cut into the Oath-Oak, crown under crown, and the oak's keepers say the bark has not held so many names since Aen. [?global.zin_oak_sworn] crowns have sworn. They will ride as one host against the dead and Volgan, and each crown that swore makes every other stronger.",
+   "options": [
+    {
+     "name": "One oak, many crowns.",
+     "hist": true,
+     "ai": {
+      "free": 100
+     },
+     "tip": "The Crowns Together: every sworn crown and the Host gain army defence and attack for each crown sworn, up to twelve.",
+     "effects": [
+      "@call zin_einar_add_renown 10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 246,
+   "title": "The Lamp War",
+   "picture": "generic_war",
+   "named": true,
+   "to": "the Host",
+   "hist": "1757, from 60 days after the Return (historical 1757.5.1; owner K138, K143, K147: the moot at the Oath-Oak in Selen and the Oak-Sworn are canon; the oath's terms and choices are proposed, docs/plans/aenor_fall/t5_design.md)",
+   "fired_by": "zin_oak_tally (zin_einar.245), when the Lamp holds three or more realms of men and the moot three or more crowns",
+   "desc": "Three crowns and more have knelt to the Lamp and closed their temples, and as many have sworn under the oak. Two unions now stand in the Middle Lands, and only one of them can meet the dead with the light that ends them. The sworn crowns ask the heir whether they ride against the Lamp now, or hold the line against the dead first.",
+   "options": [
+    {
+     "name": "Ride against the Lamp.",
+     "hist": true,
+     "ai": {
+      "free": 60
+     },
+     "tip": "War on the Kingdom of Light, to make its realm a chartered member when it is beaten.",
+     "effects": [
+      "zin_oak_lamp_war = yes"
+     ]
+    },
+    {
+     "name": "Hold the line against the dead.",
+     "ai": {
+      "free": 40
+     },
+     "tip": "The sworn crowns wait. The Lamp keeps what it holds, and the offer does not come again.",
+     "effects": [
+      "@call zin_einar_add_regard -5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 171,
+   "title": "The Warning at Miherta",
+   "picture": "beat_impostor_b",
+   "named": true,
+   "to": "Mirolon, or the realm that shelters its exile court once Volgan has retaken it (global.zin_einar_mirolon_court, chosen by zin_einar_stage8_runner)",
+   "hist": "1754, month 12 (dated by the novel's itinerary, Book Two; before: late 1755 (K133: he goes to Mirolon to warn of Volgan; the deed, the witness on the passes, is proposed))",
+   "fired_by": "zin_einar_stage8_runner, when the stage 8 road reaches Mirolon (K134)",
+   "trigger": [
+    "check_variable = { global.zin_einar_stage = 8 }",
+    "NOT = { has_global_flag = zin_einar_returned }"
+   ],
+   "desc": [
+    {
+     "key": "exile",
+     "if": [
+      "has_global_flag = zin_mirolon_fallen"
+     ],
+     "text": "Varner's riders bring the bearer to the hall where Mirolon's court waits out its exile. The captains of the lost passes have told the world for years that Volgan would come, and now he has. The bearer does not pity them. He asks them to tell him everything they saw, because the rest of the world will need to hear it from someone it believes."
+    },
+    {
+     "text": "Varner's riders bring the bearer up the high road to Miherta. He asks for no soldiers and no gold. He asks to speak to the captains of the passes, and he tells them that Volgan is watching the peaks and will not wait for the war in the west to end before he comes."
+    }
+   ],
+   "options": [
+    {
+     "name": "Send Hadric north with him.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "Our Scout-Master walks the passes with him, and the world may yet believe what Mirolon has warned of for years.",
+     "effects": [
+      "zin_einar_set_host = yes",
+      "@call zin_einar_add_regard 15",
+      "add_timed_idea = { idea = zin_einar_warning_heeded days = 730 }",
+      "@flag zin_einar_heeded",
+      "set_temp_variable = { zin_arg_value = 15 }",
+      "zin_mirolon_add_proof = yes",
+      "set_temp_variable = { zin_arg_value = 10 }",
+      "zin_mirolon_add_passes = yes",
+      "zin_company_join_hadric = yes",
+      "zin_following_add_pass_watchers = yes"
+     ]
+    },
+    {
+     "name": "Keep the Scout-Master at the passes.",
+     "ai": {
+      "free": 20
+     },
+     "tip": "The bearer stays with us a season; Hadric keeps the passes.",
+     "effects": [
+      "zin_einar_set_host = yes",
+      "@call zin_einar_add_regard 15",
+      "add_timed_idea = { idea = zin_einar_warning_heeded days = 730 }",
+      "@flag zin_einar_heeded",
+      "set_temp_variable = { zin_arg_value = 5 }",
+      "zin_mirolon_add_passes = yes"
+     ]
+    },
+    {
+     "name": "We keep our own watch.",
+     "ai": {
+      "free": 20,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "He goes back to the forest with his warning unheard.",
+     "effects": [
+      "@call zin_einar_add_regard -10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "title": "A Dragon's Pact",
+   "picture": "beat_dragon_saddled",
+   "named": true,
+   "checkpoint": 19,
+   "to": "the Keeper of Dragon Mountain",
+   "hist": "1755, month 6 (dated by the novel's itinerary, Book Two; before: 1756, month 5 (K134 itinerary rows 19 and 23: the keepers' word on the first visit, the pact on the second))",
+   "fired_by": "the stage 8 road, on his second visit to Dragon Mountain (K134; the first visit is the keepers' word)",
+   "desc": "The bearer asks the Keeper of the Roosts for a dragon that will fly with him by its own choice, as an ally, not a servant. Dragons are not lent, the elders say, and look at each other, and at the green light. From the high ledge, Sulvar has watched the bearer since he climbed the mountain. The keepers are of Aen's blood, a lost branch of his line, and only such blood can ask a dragon.",
+   "immediate": [
+    "@gflag zin_einar_pact_asked"
+   ],
+   "options": [
+    {
+     "name": "The dragons are not ours to lend.",
+     "ai": {
+      "free": 10,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "effects": [],
+     "tip": "The keepers give him their word and no dragon, and he will not ask again."
+    },
+    {
+     "name": "Let Sulvar take his saddle.",
+     "ai": {
+      "free": 70,
+      "mods": [
+       {
+        "add": 100,
+        "if": [
+         "has_country_flag = zin_magical_forest_bearer_dragon_ready"
+        ]
+       }
+      ]
+     },
+     "tip": "Sulvar of the high roosts takes the bearer's saddle and will fly with him as a free ally.",
+     "effects": [
+      "zin_einar_make_dragon_pact = yes"
+     ],
+     "hist": true
+    }
+   ]
+  },
+  {
+   "id": 169,
+   "title": "The Dragon Chooses",
+   "picture": "beat_dragon_pact",
+   "named": true,
+   "to": "the Keeper of Dragon Mountain",
+   "hist": "Mistfall 1755 onward",
+   "fired_by": "zin_einar_make_dragon_pact (7 days)",
+   "desc": "Sulvar comes down from the high roosts into the clearing and bows its head to the man with the green light. Then it waits, the way one waits for a friend who is still saying goodbye. Nobody ordered it to come. The roost wardens agree that if they had, it would not have. Dragons all think. Few of them bother to speak, and this one has not needed to.",
+   "options": [
+    {
+     "name": "Let it choose.",
+     "ai": 100,
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "title": "On Dragon's Wings",
+   "news": true,
+   "picture": "beat_dragon_wings",
+   "named": true,
+   "requires": [
+    "zin_einar_returned"
+   ],
+   "to": "news: every country",
+   "hist": "1 Thaw 1757",
+   "fired_by": "zin_einar_advance_stage (stage 9; it sets zin_einar_returned first)",
+   "desc": [
+    {
+     "key": "quiet",
+     "if": [
+      "has_global_flag = zin_einar_quiet_return"
+     ],
+     "text": "The heir came home on Sulvar, the dragon of the high roosts, and no army met him. The crown sits in the wrong hands, and the kingdom has not yet decided to notice. Farmers on the northern roads stood in their fields and watched him pass, and went on ploughing."
+    },
+    {
+     "text": "The dragon Sulvar came down over the northern front with three riders: a man with a green light at his breast, an old wizard, and a small slate-grey companion. The man leapt down and struck the earth with a blue sword. The dead around him fell and did not rise."
+    }
+   ],
+   "options": [
+    {
+     "name": "The heir has come back.",
+     "ai": 100,
+     "if": [
+      "NOT = { zin_is_volgan = yes }",
+      "NOT = { zin_is_zol = yes }"
+     ],
+     "effects": []
+    },
+    {
+     "name": "Who is this?",
+     "ai": 100,
+     "if": [
+      {
+       "or": [
+        "zin_is_volgan = yes",
+        "zin_is_zol = yes"
+       ]
+      }
+     ],
+     "effects": []
+    }
+   ],
+   "immediate": [
+    {
+     "if": [
+      "NOT = { has_global_flag = zin_einar_90_done }"
+     ],
+     "then": [
+      "@gflag zin_einar_90_done",
+      "@fire zin_einar.91 days=1 to=host",
+      "@fire zin_einar.91 days=1 to=tag:Umbravel",
+      "zin_einar_pick_host_candidate = yes",
+      "@fire zin_einar.92 days=1 to=var:zin_einar_host_candidate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "title": "The Wave of Glo",
+   "picture": "beat_dragon_wings",
+   "named": true,
+   "requires": [
+    "zin_einar_returned"
+   ],
+   "to": "the Host and Zol",
+   "hist": "1 Thaw 1757, one day after the return",
+   "fired_by": "zin_einar.90 (one day after the return)",
+   "desc": [
+    {
+     "key": "zol",
+     "if": [
+      "zin_is_zol = yes"
+     ],
+     "text": "A wave of green light ran across the ground from the point of a blue sword. A whole front of the dead was unmade in a breath, and the ground where it had stood is clean. The Will of Zol marks the place."
+    },
+    {
+     "text": "A wave of green light ran across the ground from the point of the blue sword. A whole front of the dead was unmade, and the ground where they had stood is clean. Wherever the green light touched, the grass stands up again."
+    }
+   ],
+   "options": [
+    {
+     "name": "Let the wave run.",
+     "ai": 100,
+     "if": [
+      "NOT = { zin_is_zol = yes }"
+     ],
+     "tip": "Glo's first wave will be loosed on the battlefield.",
+     "effects": [
+      "zin_glo_wave_battlefield = yes",
+      "@call zin_einar_add_renown 10"
+     ]
+    },
+    {
+     "name": "The dead are unmade.",
+     "ai": 100,
+     "if": [
+      "zin_is_zol = yes"
+     ],
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "title": "Raise the Host of Einar",
+   "picture": "beat_raise_host",
+   "named": true,
+   "requires": [
+    "zin_einar_returned"
+   ],
+   "to": "Selen (the sworn country); if Selen no longer exists, the sworn country",
+   "hist": "Thaw 1757",
+   "fired_by": "zin_einar.90 (one day after the return)",
+   "desc": "We swore to raise the heir's host. He is here, and he has brought a wizard, the dragon Sulvar and a sword that cuts the dead. Luisa stands beside him in the square and says that an oath cannot be taken back, and that the square heard it sworn.",
+   "options": [
+    {
+     "name": "Raise the Host.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "We take the name of the Host of Einar and claim Aenor's lost lands. Einar leads our armies.",
+     "effects": [
+      "set_temp_variable = { zin_arg_choice = 1 }",
+      "zin_einar_raise_host = yes",
+      "zin_einar_after_host_raised = yes"
+     ]
+    },
+    {
+     "name": "Stand beside him and remain ourselves.",
+     "ai": 30,
+     "tip": "We keep our own name and claim no new land. Einar leads our armies.",
+     "effects": [
+      "set_temp_variable = { zin_arg_choice = 2 }",
+      "zin_einar_raise_host = yes",
+      "zin_einar_after_host_raised = yes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "title": "Ride with the Heir",
+   "picture": "beat_raise_host",
+   "named": true,
+   "requires": [
+    "zin_einar_returned"
+   ],
+   "to": "human players whose regard is 50 or more and whose country is not the Host",
+   "hist": "Thaw 1757",
+   "fired_by": "zin_einar_after_host_raised",
+   "trigger": [
+    "is_ai = no",
+    "NOT = { zin_einar_is_host = yes }",
+    "check_variable = { zin_einar_regard > 49.999 }"
+   ],
+   "desc": "Will you ride with the heir? The Host of Einar has no capital but his camp, and no treasury but the loyalty of those who have fed him in his wanderings. He has not asked for your crown. He has said that those who remember what you did for him are welcome at his fire.",
+   "options": [
+    {
+     "name": "Keep our realm.",
+     "ai": 100,
+     "effects": []
+    },
+    {
+     "name": "Switch to the Host.",
+     "ai": 0,
+     "tip": "You will take up the cause of the Host of Einar.",
+     "effects": [
+      "var:global.zin_einar_host = { change_tag_from = ROOT }"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "title": "The Coalition of the Living",
+   "picture": "beat_raise_host",
+   "named": true,
+   "requires": [
+    "zin_einar_returned"
+   ],
+   "to": "every country with regard 25 or more and every country with stranded armies",
+   "hist": "Thaw 1757",
+   "fired_by": "zin_einar_after_host_raised",
+   "desc": "The heir asks every crown that fights the dead and the south to stand together. He asks no crown to kneel and no kingdom to give up its own rule. Crowns with armies stranded among Aenorans have been promised that their men will be fed at his fire and sent home when the dark is beaten.",
+   "options": [
+    {
+     "name": "Our envoy rides with him.",
+     "if": [
+      "has_country_flag = zin_watch_envoy_aboard"
+     ],
+     "ai": {
+      "free": 95,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "One of our own has walked his road beside him, and we ride where our envoy rode. We join his league, and he thinks the better of us.",
+     "effects": [
+      "zin_einar_join_coalition = yes",
+      "@call zin_einar_add_regard 10"
+     ]
+    },
+    {
+     "name": "Keep our promise.",
+     "if": [
+      "has_country_flag = zin_following_sworn"
+     ],
+     "ai": {
+      "free": 90,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "We swore him spears when he had none. Our levies and our arms ride to him now.",
+     "effects": [
+      "zin_following_keep_promise = yes"
+     ]
+    },
+    {
+     "name": "Stand together.",
+     "hist": [
+      "check_variable = { zin_einar_regard > 24.999 }"
+     ],
+     "ai": {
+      "free": 30,
+      "mods": [
+       {
+        "add": 40,
+        "if": [
+         {
+          "or": [
+           "has_country_flag = zin_west_stranded",
+           "has_country_flag = zin_east_companies_with_einar"
+          ]
+         }
+        ]
+       },
+       {
+        "add": 15,
+        "if": [
+         "has_global_flag = zin_west_remembers_war_king"
+        ]
+       },
+       {
+        "add": 20,
+        "if": [
+         "check_variable = { zin_einar_regard > 49.999 }"
+        ]
+       },
+       {
+        "factor": 0.5,
+        "if": [
+         "has_country_flag = zin_following_sworn"
+        ]
+       },
+       {
+        "add": 60,
+        "if": [
+         "has_country_flag = zin_hirolon_stood_with_einar"
+        ]
+       }
+      ]
+     },
+     "tip": "We join his league and fight beside his host, but we do not kneel to his crown.",
+     "effects": [
+      "zin_einar_join_coalition = yes"
+     ]
+    },
+    {
+     "name": "We fight our own war.",
+     "hist": [
+      "NOT = { check_variable = { zin_einar_regard > 24.999 } }"
+     ],
+     "ai": {
+      "free": 40,
+      "mods": [
+       {
+        "factor": 0.2,
+        "if": [
+         "has_country_flag = zin_following_sworn"
+        ]
+       }
+      ]
+     },
+     "effects": [
+      {
+       "if": [
+        "has_country_flag = zin_following_sworn"
+       ],
+       "then": [
+        "zin_following_break_promise = yes"
+       ]
+      }
+     ],
+     "tip": "We stay out of his league. Any promise of spears we swore him is broken."
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "title": "Give the Golden Cause to the Heir",
+   "picture": "beat_raise_host",
+   "named": true,
+   "requires": [
+    "zin_einar_returned"
+   ],
+   "to": "the leader of the Golden Cause, if it has become a faction",
+   "hist": "Thaw 1757",
+   "fired_by": "zin_einar_after_host_raised",
+   "trigger": [
+    "zin_lost_cause_exists = yes",
+    "is_faction_leader = yes",
+    "NOT = { zin_einar_is_host = yes }"
+   ],
+   "desc": "The league the Golden King took for his own glory asks to serve the heir. Its frontier captains were already at his fires, and its treasury was spent long ago on a triumph. What is left is a banner, a charter and a habit of marching.",
+   "options": [
+    {
+     "name": "Give it to him.",
+     "hist": [
+      "has_global_flag = zin_golden_king_dead"
+     ],
+     "ai": 70,
+     "tip": "The league will follow the heir.",
+     "effects": [
+      "@gflag zin_lost_cause_with_einar",
+      "var:global.zin_einar_host = { set_faction_leader = yes }"
+     ]
+    },
+    {
+     "name": "The league is the crown's.",
+     "hist": [
+      "NOT = { has_global_flag = zin_golden_king_dead }"
+     ],
+     "ai": 30,
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "title": "Volgan at the Southern Front",
+   "picture": "beat_battles",
+   "named": true,
+   "requires": [
+    "zin_einar_returned"
+   ],
+   "to": "the Host, Volgan and the friends of the Host",
+   "hist": "1 Highsun 1757",
+   "fired_by": "zin_einar_battles (the host)",
+   "desc": [
+    {
+     "key": "host",
+     "if": [
+      "zin_einar_is_host = yes"
+     ],
+     "text": "Volgan himself stood on the southern front. “You swear that men are united,” he said, “and in a hundred years their sons come to me asking help against their brothers.” “Because these men have chosen to stand together,” said Einar. “Then I will bury them together.” His blast threw the heir to the ground."
+    },
+    {
+     "key": "volgan",
+     "if": [
+      "zin_is_volgan = yes"
+     ],
+     "text": "The Great Spirit stood on the southern front, and the host of men before him did not break. “You swear that men are united,” he said to their champion, “and in a hundred years their sons come to me asking help against their brothers.” The champion said that these men had chosen to stand together. Then the Great Spirit answered him, and the champion lay on the ground."
+    },
+    {
+     "text": "Word has come from the southern front: Volgan himself stood against the heir's host, and spoke, and the heir answered, and Volgan struck. The heir lies on the field. His friends are carrying him back through the line."
+    }
+   ],
+   "options": [
+    {
+     "name": "Carry him from the field.",
+     "ai": 100,
+     "if": [
+      "zin_einar_is_host = yes"
+     ],
+     "tip": "The heir is down, and the Host will remember how long the field was held.",
+     "effects": [
+      {
+       "if": [
+        "NOT = { check_variable = { global.zin_glo_state = 1 } }"
+       ],
+       "then": [
+        "zin_einar_lose_heir = yes"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Press the attack.",
+     "ai": 100,
+     "if": [
+      "zin_is_volgan = yes"
+     ],
+     "effects": []
+    },
+    {
+     "name": "Hold the line.",
+     "ai": 100,
+     "if": [
+      "NOT = { zin_einar_is_host = yes }",
+      "NOT = { zin_is_volgan = yes }"
+     ],
+     "effects": []
+    }
+   ],
+   "immediate": [
+    {
+     "if": [
+      "NOT = { has_global_flag = zin_einar_96_done }",
+      "zin_einar_is_host = yes"
+     ],
+     "then": [
+      "@gflag zin_einar_96_done",
+      "@trait zin_einar_struck_down days=60",
+      "add_timed_idea = { idea = zin_einar_heir_has_fallen days = 60 }",
+      "@fire zin_dominion.16 to=tag:Puvulan",
+      "@fire zin_einar.96 to=tag:Puvulan",
+      "@fire zin_einar.96 to=group:friends",
+      {
+       "if": [
+        "zin_einar_zol_in_field = yes",
+        "NOT = { has_global_flag = zin_varner_dead }"
+       ],
+       "then": [
+        "@gflag zin_varner_dead",
+        "zin_world_raise_varners_wards = yes",
+        "@flag zin_golbran_spent",
+        "retire_character = zin_varner",
+        "retire_character = zin_golbran",
+        "@fire zin_einar.97",
+        "@fire zin_einar.97 to=tag:Magical_Forest",
+        "@fire zin_einar.97 to=group:friends"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "title": "Varner's Last Wards",
+   "picture": "beat_battles_b",
+   "named": true,
+   "requires": [
+    "zin_einar_returned"
+   ],
+   "to": "the Host, the Magical Forest and the friends of the Host",
+   "hist": "1 Highsun 1757",
+   "fired_by": "zin_einar.2 (the pulse, battle 1b)",
+   "desc": "The dead rolled down from the north while the heir lay on the field, and Varner stood in their way. He lifted curses, opened roads for the living, and held until there was nothing left of him to hold with. His small companion poured his own magic into the wards and fell beside him. Those who saw it thought that both were dead.",
+   "options": [
+    {
+     "name": "The wizard is gone.",
+     "ai": 100,
+     "effects": [
+      "zin_company_fall_varner = yes",
+      "zin_company_missing_golbran = yes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "title": "The Gathering of the New Gods",
+   "picture": "beat_battles",
+   "named": true,
+   "requires": [
+    "zin_einar_returned"
+   ],
+   "to": "the Host",
+   "hist": "1 Goldfield 1757",
+   "fired_by": "zin_einar_battles (battle 2)",
+   "desc": "The heir did not wake, and his friends say his spirit went elsewhere. Through the green light at his breast the New Gods gathered about him. Last came one whose voice he knew from the crystal: Glernaen, the New God of Power and Wisdom. “What will you do if you rise?” “I will return to them.” “Then carry what we can give. You may yet fall, and we cannot promise to raise you again.”",
+   "options": [
+    {
+     "name": "He rises.",
+     "ai": 100,
+     "tip": "The New Gods give what they can, once.",
+     "effects": [
+      "@gflag zin_einar_restored",
+      "zin_world_grant_new_gods_gift = yes",
+      "zin_einar = { remove_unit_leader_trait = zin_einar_struck_down }",
+      "@trait zin_einar_blessed_of_the_new_gods",
+      "@call zin_glo_add_power 100",
+      "@fire zin_world.45"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "title": "The Heir Does Not Rise",
+   "news": true,
+   "picture": "beat_battles",
+   "named": true,
+   "to": "news: every country",
+   "hist": "divergence",
+   "fired_by": "zin_einar.96 (the Host, when Glo is not with Einar)",
+   "desc": "The heir did not wake. In this telling of the age the war goes on without him. His friends keep the blue sword by his bed and the green light burns on his breast, but it does not answer, and there are few left who believe that it will.",
+   "options": [
+    {
+     "name": "The age turns without him.",
+     "ai": 100,
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "title": "The Blue Sword Through Volgan",
+   "picture": "beat_battles",
+   "named": true,
+   "requires": [
+    "zin_einar_restored"
+   ],
+   "to": "the Host and Volgan",
+   "hist": "1 Harvest 1757",
+   "fired_by": "zin_einar.2 (the pulse, battle 3)",
+   "desc": [
+    {
+     "key": "volgan",
+     "if": [
+      "zin_is_volgan = yes"
+     ],
+     "text": "The restored champion broke the southern host's engines and its captains, and then met the Great Spirit again. This time the blue sword went through him. The body that Volgan had made for himself broke apart, and a storm of magic tore through the southern host from end to end."
+    },
+    {
+     "text": "The restored heir broke the southern host's engines and its captains, and then met the Great Spirit again. This time the blue sword went through him. Volgan's body broke apart, and a storm of magic tore through the southern host from end to end."
+    }
+   ],
+   "options": [
+    {
+     "name": "His body is broken.",
+     "ai": 100,
+     "if": [
+      "zin_einar_is_host = yes"
+     ],
+     "tip": "Volgan's manifested body is destroyed.",
+     "effects": [
+      {
+       "scope": "tag:Puvulan",
+       "do": [
+        "zin_volgan_destroy_body = yes"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "What remains, no one can say.",
+     "ai": 100,
+     "if": [
+      "NOT = { zin_einar_is_host = yes }"
+     ],
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "title": "The Heir Struck Down",
+   "picture": "beat_heir_struck",
+   "named": true,
+   "requires": [],
+   "to": "the Host",
+   "hist": "Harvest 1757",
+   "fired_by": "zin_mistake.21 (the blue sword broken in the field), or the Zol mechanic when the heir carries no Glo",
+   "desc": "The heir is down, badly wounded. The dead are overrunning the field, and the sword that cut them is in pieces on the ground. Those who carried him out say that his eyes were open and that he was counting something. Nobody asked what.",
+   "options": [
+    {
+     "name": "Hold the field for him.",
+     "ai": 100,
+     "tip": "The heir will lie wounded for a long season.",
+     "effects": [
+      "@call zin_einar_wound days=120",
+      "add_war_support = -0.05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "title": "Hailed as King",
+   "picture": "beat_heir_struck",
+   "named": true,
+   "requires": [
+    "zin_einar_returned"
+   ],
+   "to": "the Host and the coalition",
+   "hist": "Fallowing 1757",
+   "fired_by": "zin_einar.2 (the pulse, battle 5)",
+   "desc": "When the soldiers helped the heir upright, nobody on that field doubted that he had earned the crown of Aenor. They did not say it. They stood, in the mud, in the ranks of a dozen peoples who had been enemies a year before, and one of them began to clap his spear against his shield.",
+   "options": [
+    {
+     "name": "Hail the king.",
+     "ai": 100,
+     "effects": [
+      "@call zin_einar_add_regard 10",
+      {
+       "if": [
+        "zin_einar_is_host = yes"
+       ],
+       "then": [
+        "@call zin_einar_add_renown 10"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "title": "The Cliff",
+   "picture": "beat_cliff",
+   "named": true,
+   "requires": [
+    "zin_einar_cast_down"
+   ],
+   "to": "the Host; a private variant to the Worshipdom",
+   "hist": "Thaw 1758",
+   "fired_by": "zin_afrit.61",
+   "desc": [
+    {
+     "key": "hub",
+     "if": [
+      "zin_afrit_is_hub = yes"
+     ],
+     "text": "You took one of your brother's arms with a single stroke, on the cliff road above the gorge. You drove your blade through him and threw him over the edge. You did not look for a body. You told yourself that there would be no need, and you were careful not to ask yourself why you needed to say it."
+    },
+    {
+     "key": "revealed",
+     "if": [
+      "NOT = { zin_afrit_secret_kept = yes }"
+     ],
+     "text": "The brothers met on a cliff road above a gorge. [zin_loc_deliverer] took one of the heir's arms with a single stroke, drove a blade through him and threw him over the edge. He watched him fall and did not look for a body."
+    },
+    {
+     "text": "The brothers met on a cliff road above a gorge. The king in Parim took one of the heir's arms with a single stroke, drove a blade through him and threw him over the edge. He watched him fall and did not look for a body."
+    }
+   ],
+   "options": [
+    {
+     "name": "Hold the line without him.",
+     "ai": 100,
+     "if": [
+      "zin_einar_is_host = yes"
+     ],
+     "tip": "The heir is gone from the field, and his Host fights on without him.",
+     "effects": [
+      "@gflag zin_einar_cast_down",
+      "zin_einar_cliff_effects = yes",
+      {
+       "if": [
+        "zin_aenor_einar_rules = yes"
+       ],
+       "then": [
+        "zin_aenor_regency_while_king_lost = yes"
+       ]
+      },
+      "@fire zin_einar.111 days=3 to=group:luisa_employer",
+      "@news zin_einar.112 days=7"
+     ]
+    },
+    {
+     "name": "It is done.",
+     "ai": 100,
+     "if": [
+      "NOT = { zin_einar_is_host = yes }"
+     ],
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "title": "Below the Cliff",
+   "picture": "beat_cliff_b",
+   "named": true,
+   "requires": [
+    "zin_einar_cast_down"
+   ],
+   "to": "the country that employs Luisa (Selen on the historical path)",
+   "hist": "Thaw 1758",
+   "fired_by": "zin_einar.110",
+   "desc": "Luisa will not believe what the soldiers say. She takes her scouts down the gorge by night, with lanterns shaded and no one told where they are going. The river below the cliff has a bend where it slows, and she says that things that fall are sometimes given back at the bend.",
+   "options": [
+    {
+     "name": "Search the ravine.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "He will be found, and he will take a long time to mend.",
+     "effects": [
+      "@fire zin_einar.113 days=180 to=host"
+     ]
+    },
+    {
+     "name": "Mourn him.",
+     "ai": 30,
+     "effects": [
+      "@fire zin_einar.113 days=365 to=host",
+      "zin_following_lose_newest = yes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "title": "Word of the King's Death",
+   "news": true,
+   "picture": "beat_king_returns",
+   "named": true,
+   "to": "news: every country",
+   "hist": "Thaw 1758",
+   "fired_by": "zin_einar.110",
+   "desc": "They say the heir of Aen fell from a cliff in the Middle Lands. They say that no man could live through such a fall, and that the brother who threw him has not troubled to deny it. In the taverns of three realms the same sentence is being said, quietly, over the same cups.",
+   "options": [
+    {
+     "name": "The age is darker for it.",
+     "ai": 100,
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "title": "The King Returns from the Dead",
+   "picture": "beat_king_returns",
+   "named": true,
+   "requires": [
+    "zin_einar_returned"
+   ],
+   "to": "the Host and the coalition",
+   "hist": "Fallowing 1758",
+   "fired_by": "zin_einar.111",
+   "desc": "The heir is alive. He has one arm, and a simpler sword, and wounds that would have killed any other man. The green light at his breast is dim but burning. Luisa's scouts carried him out of the gorge on a door, and he has asked, in his first lucid hour, for the date.",
+   "options": [
+    {
+     "name": "The king lives.",
+     "ai": 100,
+     "if": [
+      "zin_einar_is_host = yes"
+     ],
+     "tip": "The heir takes the field again.",
+     "effects": [
+      "zin_einar_recover = yes",
+      {
+       "if": [
+        "zin_aenor_einar_rules = yes"
+       ],
+       "then": [
+        "zin_aenor_restore_hailed_king = yes"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "The king lives.",
+     "ai": 100,
+     "if": [
+      "NOT = { zin_einar_is_host = yes }"
+     ],
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "title": "An Arrow in the Eye",
+   "picture": "beat_seals",
+   "picture_wanted": "palace_battle",
+   "named": true,
+   "to": "the Host",
+   "hist": "Thaw 1759",
+   "fired_by": "zin_afrit.71",
+   "desc": "[zin_loc_deliverer] showed himself to direct the palace's defences. Luisa's arrow took him in the eye. While his protections healed it, Einar seized his hand, cut off a finger and tore away a ring. The ring was warm, and it did not wish to leave him.",
+   "options": [
+    {
+     "name": "Take the ring.",
+     "ai": 100,
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "title": "The Seals Broken",
+   "picture": "beat_seals",
+   "picture_wanted": "palace_battle",
+   "named": true,
+   "to": "the Host",
+   "hist": "Thaw 1759",
+   "fired_by": "zin_afrit.73",
+   "desc": "Luisa and the palace rebels broke the seals that fed the crown he wore. Einar turned one of [zin_loc_deliverer]'s own spells against the band on his wrist. Each loss made the false god bleed more easily, and he had not bled in an age.",
+   "options": [
+    {
+     "name": "Press on.",
+     "ai": 100,
+     "effects": [
+      "@fire zin_einar.122 days=1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "title": "Into His Own Realm",
+   "picture": "beat_seals_b",
+   "picture_wanted": "palace_battle",
+   "named": true,
+   "to": "the Host",
+   "hist": "Thaw 1759",
+   "fired_by": "zin_einar.121",
+   "desc": "[zin_loc_deliverer] opened a passage out of the world with the necklace. Einar caught its chain and was carried through with him, into a place that was the false god's alone: a hall without a ceiling, lit by a light that came from nowhere, where nothing had ever been allowed to change.",
+   "options": [
+    {
+     "name": "Hold on.",
+     "ai": 100,
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "title": "Golbran's Last Working",
+   "picture": "beat_golbran",
+   "picture_wanted": "palace_battle",
+   "named": true,
+   "to": "the Host",
+   "hist": "Thaw 1759",
+   "fired_by": "zin_afrit.74 (needs Golbran with the Host)",
+   "desc": "[zin_loc_deliverer] had the heir on the floor and his blade at his throat. Then a small slate-grey figure, who had followed them through the same passage, climbed onto his back and tore the necklace from his neck. He did it with both hands, and with everything he had left.",
+   "options": [
+    {
+     "name": "Now.",
+     "ai": 100,
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "title": "The Death of a False God",
+   "picture": "beat_golbran",
+   "picture_wanted": "palace_battle",
+   "named": true,
+   "to": "the Host",
+   "hist": "Thaw 1759",
+   "fired_by": "zin_afrit.75",
+   "desc": "Without his artifacts [zin_loc_deliverer] was a mortal man of Aen's line. Einar cut his throat. He died without a miracle, in the hall that he had made so that nothing could happen to him in it.",
+   "options": [
+    {
+     "name": "It is finished.",
+     "ai": 100,
+     "effects": [
+      "@fire zin_einar.125 days=1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 125,
+   "title": "Golbran's Gift",
+   "picture": "beat_golbran_b",
+   "picture_wanted": "palace_battle",
+   "named": true,
+   "to": "the Host",
+   "hist": "Thaw 1759",
+   "fired_by": "zin_einar.124",
+   "desc": "Einar was dying too. Golbran gave the last of his life and his magic to close his worst wounds, and died beside the two brothers. Where he came from, nobody ever learned, and where he went, nobody in the hall could say.",
+   "options": [
+    {
+     "name": "Remember him.",
+     "ai": 100,
+     "effects": [
+      "@gflag zin_golbran_dead",
+      "retire_character = zin_golbran",
+      "@fire zin_einar.126 days=1",
+      "zin_company_fall_golbran = yes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 126,
+   "title": "The Necklace",
+   "picture": "beat_golbran",
+   "picture_wanted": "palace_battle",
+   "named": true,
+   "to": "the Host",
+   "hist": "Thaw 1759",
+   "fired_by": "zin_einar.125",
+   "desc": "To find the way back from that place, Einar put the necklace around his own neck. He came back into the palace carrying the proof of the false king's fall, and an artifact whose price nobody knows.",
+   "options": [
+    {
+     "name": "Carry it out.",
+     "ai": 100,
+     "effects": [
+      "@gflag zin_einar_wears_necklace"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 127,
+   "title": "The Palace Holds",
+   "picture": "beat_golbran",
+   "picture_wanted": "palace_battle",
+   "named": true,
+   "to": "the Host",
+   "hist": "divergence",
+   "fired_by": "zin_afrit.76",
+   "desc": "The attempt failed. Einar escaped wounded through the passages, with the rebels carrying what they could, and the doors of the service stairs closed behind them one after another. In the morning the palace wards were quiet, and the rebels who stayed behind had stopped speaking.",
+   "options": [
+    {
+     "name": "Bind the wounds.",
+     "ai": 100,
+     "tip": "The Host will not stand again for half a year.",
+     "effects": [
+      "add_timed_idea = { idea = zin_einar_palace_failed days = 180 }",
+      "@call zin_einar_wound days=120",
+      "zin_einar_palace_reset = yes",
+      "add_to_variable = { global.zin_einar_palace_failures = 1 }",
+      {
+       "if": [
+        "check_variable = { global.zin_einar_palace_failures > 1.999 }"
+       ],
+       "then": [
+        "zin_einar_lose_heir = yes"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 130,
+   "title": "The Crown Is Offered",
+   "picture": "beat_parim_crown",
+   "named": true,
+   "to": "the Host and the crowning realm",
+   "hist": "Thaw 1760",
+   "fired_by": "zin_einar_go_to_parim",
+   "desc": "The captains, the lords of the dominions and the stranded soldiers of half of Aoaz ask the heir to take the crown of Aenor. They stood in the ruined hall of Parim to ask it, under the broken windows of the Golden Court, and they asked it of a man with one arm and a dull sword who had not been sure he would be asked.[zin_company_survivors_line]",
+   "options": [
+    {
+     "name": "For them, not for myself.",
+     "ai": 100,
+     "if": [
+      "zin_einar_is_crowning_realm = yes"
+     ],
+     "tip": "The crown will be set on his head in a week.",
+     "effects": [
+      "zin_aenor_people_choose = yes",
+      "@fire zin_lastwar.113 days=3 to=group:coronation_guests"
+     ]
+    },
+    {
+     "name": "Let the crown be offered.",
+     "ai": 100,
+     "if": [
+      "NOT = { zin_einar_is_crowning_realm = yes }"
+     ],
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "title": "The Host Comes Home",
+   "picture": "beat_parim_crown",
+   "named": true,
+   "requires": [
+    "zin_einar_crowned"
+   ],
+   "to": "the dynamic Host of Einar, if it exists",
+   "hist": "Thaw 1760",
+   "fired_by": "zin_aenor.400",
+   "desc": "The Host of Einar has a kingdom now. Its banners go into Aenor's, and the captains of the Host, who were Aenorans all along, take the oath in the great hall of Parim. The company-captains hang the heir's rough banner above the door, beside the old gold one, and nobody objects.",
+   "options": [
+    {
+     "name": "Take the oath.",
+     "ai": 100,
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": 132,
+   "title": "The Crown Withheld",
+   "picture": "beat_parim_crown",
+   "named": true,
+   "to": "the Host",
+   "hist": "divergence",
+   "fired_by": "zin_einar_go_to_parim (every 30 days while Parim is held by an enemy)",
+   "desc": "The crown waits in Parim, and Parim is not ours. The captains are ready to swear, and the lords of the dominions are ready to kneel, and between them and the throne lie the walls of a city held by someone who will not open the gate.",
+   "options": [
+    {
+     "name": "Take it back.",
+     "ai": 100,
+     "tip": "The Host claims Parim from the one who holds it.",
+     "effects": [
+      "every_state = { limit = { zin_is_site_parim = yes } controller = { ROOT = { meta_effect = { text = { create_wargoal = { type = take_state_focus target = PREV generator = { [STATE] } } } STATE = \"[?global.zin_site_parim|.0]\" } } } }"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "title": "The Heir Is Lost",
+   "news": true,
+   "picture": "beat_heir_lost",
+   "named": true,
+   "to": "news: every country",
+   "hist": "divergence",
+   "fired_by": "zin_einar_lose_heir (which also calls zin_ending_heir_lost: the league event reaches the Host, else the Aenor realm holding Parim)",
+   "desc": "The heir is gone. The league he gathered is still in the field, and the dark has not gone home. In the camps there are men who say that he will come again, and men who say that the age has no more kings in it, and the quarrel is the only thing that is moving.",
+   "options": [
+    {
+     "name": "The age goes on.",
+     "ai": 100,
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": 170,
+   "title": "The Mirror Without Its King",
+   "news": true,
+   "picture": "beat_heir_lost",
+   "named": true,
+   "to": "news: every country",
+   "hist": "divergence",
+   "fired_by": "zin_einar_stage_runner (the naming fallback, when the Gala court has not named the stranger)",
+   "desc": [
+    {
+     "key": "lorien",
+     "if": [
+      "has_global_flag = zin_lerion_dead"
+     ],
+     "text": "Lerion of the Gala is dead, so there was no king to look into the Mirror of First Rain for the man from the ice. The Keepers did the work themselves: they sat with him through a season and read him the oldest records of the First Men, and when they had finished they said aloud that he was Einar, son of Ein, of the line of Aen. Not every court believes the Keepers, but every court has heard what they said."
+    },
+    {
+     "text": "The court of Gala never gave its guest a name, and in the end the Keepers of the Mirror would not wait for it any longer. They read the oldest records of the First Men with the man from the ice in a borrowed house, and when the reading was done they named him Einar, son of Ein, of the line of Aen. The Gala lords say the Keepers spoke out of turn, though none of them has said the Keepers were wrong."
+    }
+   ],
+   "options": [
+    {
+     "name": "So the stranger has a name.",
+     "ai": 100,
+     "effects": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "id": "k82-01",
+ "grid": [
+  5,
+  5
+ ],
+ "model": "gpt-6-luna",
+ "provider": "chatgpt_login",
+ "candidate": "interface_pictograms.sheet_pilot_land_a-v1",
+ "artifact": "interface_pictograms.sheet_pilot_land_a-v1-p1",
+ "processed": "docs/assets/interface_pictograms/processed_png/sheet_pilot_land_a-v1-p1.png",
+ "sha256": "26d7a0496881071481156b8fd0076b036cd43deb090f51c7d2ea1db0178618f3",
+ "providerRequest": "resp_0253f30f76ebe720016aed9d9fce3887d297b5f1c2f2bcfda3",
+ "idempotencyKey": "k82-sheet-pilot-land-a",
+ "anchors": [
+  "art/source/ui/reskin/icons-w4-war.png",
+  "art/source/ui/reskin/icons-w4-host.png",
+  "art/source/ui/reskin/ui-chrome-chancery.png",
+  "art/source/ui/pictograms/category_all_infantry.png",
+  "art/source/ui/pictograms/mapicon_land_combat.png"
+ ],
+ "approval": "apr-f7005a26cf92a79c",
+ "reviewer": "claude-k82-pictograms",
+ "reviewedAt": "2026-11-06T10:05:00.000Z",
+ "cells": [
+  {
+   "key": "role_any",
+   "subject": "a bundle of a spear, an oar and a boathook tied crosswise with cord"
+  },
+  {
+   "key": "role_any_selected",
+   "subject": "the same tied bundle of spear, oar and boathook, gilded and bright"
+  },
+  {
+   "key": "army_group_tree",
+   "subject": "a small banner on a staff above three smaller banners, joined by cords like a family tree"
+  },
+  {
+   "key": "railgun_assign",
+   "subject": "a siege ballista on a wooden rail sledge, side view, with a small green plus mark"
+  },
+  {
+   "key": "railgun",
+   "subject": "the siege ballista on its rail sledge, side view, plain"
+  },
+  {
+   "key": "discard",
+   "subject": "an empty wicker discard basket"
+  },
+  {
+   "key": "helm_spear",
+   "subject": "an iron kettle helm with a spear standing behind it"
+  },
+  {
+   "key": "box_crossed_spears",
+   "subject": "a pale rectangle outline with two crossed spears inside"
+  },
+  {
+   "key": "war_tortoise_tower",
+   "subject": "a huge armoured war-tortoise carrying a small wooden tower on its shell"
+  },
+  {
+   "key": "box_tortoise_shell",
+   "subject": "a pale rectangle outline with a domed tortoise shell inside"
+  },
+  {
+   "key": "priority_low",
+   "subject": "two red arrowheads pointing down, stacked"
+  },
+  {
+   "key": "priority_normal",
+   "subject": "a short level bronze bar"
+  },
+  {
+   "key": "priority_high",
+   "subject": "three amber arrowheads pointing up, stacked"
+  },
+  {
+   "key": "spear_file",
+   "subject": "three spear-bearers standing shoulder to shoulder in green-bronze armour"
+  },
+  {
+   "key": "view_flat",
+   "subject": "a flat painted cloth banner hanging straight, seen flat"
+  },
+  {
+   "key": "view_model",
+   "subject": "a small carved wooden soldier figurine standing on a base"
+  },
+  {
+   "key": "exile_bundle",
+   "subject": "a traveller's bundle tied to a short staff"
+  },
+  {
+   "key": "heading_push2",
+   "subject": "two bronze arrowheads pointing right, one behind the other"
+  },
+  {
+   "key": "heading_push",
+   "subject": "one bronze arrowhead pointing right"
+  },
+  {
+   "key": "heading_meet",
+   "subject": "two bronze arrowheads meeting point to point"
+  },
+  {
+   "key": "heading_give",
+   "subject": "one bronze arrowhead pointing left"
+  },
+  {
+   "key": "heading_give2",
+   "subject": "two bronze arrowheads pointing left, one behind the other"
+  },
+  {
+   "key": "battle_clash",
+   "subject": "two crossed spears with small dust puffs where the blades meet"
+  },
+  {
+   "key": "no_tactic_table",
+   "subject": "an empty war table with one toppled wooden marker"
+  },
+  {
+   "key": "corps_army_soldier",
+   "subject": "a foot soldier with a spear, standing, side view"
+  }
+ ],
+ "reject": [
+  "box_crossed_spears",
+  "box_tortoise_shell"
+ ],
+ "textures": {
+  "gfx/army_icons/any_role_icon.dds": [
+   "role_any"
+  ],
+  "gfx/army_icons/any_role_icon_selected.dds": [
+   "role_any_selected"
+  ],
+  "gfx/interface/army_group_toggle_armies_divisions_btn.dds": [
+   "army_group_tree",
+   "army_group_tree"
+  ],
+  "gfx/interface/assign_railway_gun_to_army.dds": [
+   "railgun_assign",
+   "railgun",
+   "discard"
+  ],
+  "gfx/interface/unitcontrol/army_railway_gun_toggles_button.dds": [
+   "railgun"
+  ],
+  "gfx/interface/counters/divisions_large/unit_infantry_icon.dds": [
+   "helm_spear",
+   "helm_spear"
+  ],
+  "gfx/interface/counters/divisions_large/unit_super_heavy_armor_icon.dds": [
+   "war_tortoise_tower",
+   "war_tortoise_tower"
+  ],
+  "gfx/interface/div_deploy_priority_icon_strip.dds": [
+   "priority_low",
+   null,
+   "priority_high"
+  ],
+  "gfx/interface/division_priority_icon_strip.dds": [
+   "priority_low",
+   null,
+   "priority_high"
+  ],
+  "gfx/interface/unitlist_priority_icon_strip.dds": [
+   "priority_low",
+   null,
+   "priority_high"
+  ],
+  "gfx/interface/division_icon.dds": [
+   "spear_file",
+   "spear_file"
+  ],
+  "gfx/interface/divisiondesigner/2d_3d.dds": [
+   "view_flat",
+   "view_model"
+  ],
+  "gfx/interface/exiled_unit_icon.dds": [
+   "exile_bundle"
+  ],
+  "gfx/interface/land_battle_heading_indicator_strip.dds": [
+   "heading_push2",
+   "heading_push",
+   "heading_meet",
+   "heading_give",
+   "heading_give2"
+  ],
+  "gfx/interface/landbattle_strip.dds": [
+   "battle_clash",
+   "battle_clash",
+   "battle_clash",
+   "battle_clash",
+   "battle_clash",
+   "battle_clash",
+   "battle_clash",
+   "battle_clash",
+   "battle_clash",
+   "battle_clash",
+   "battle_clash",
+   "battle_clash",
+   "battle_clash",
+   "battle_clash",
+   "battle_clash",
+   "battle_clash",
+   "battle_clash",
+   "battle_clash",
+   "battle_clash",
+   "battle_clash"
+  ],
+  "gfx/interface/landcombat/tactics/no_tactic.dds": [
+   "no_tactic_table"
+  ],
+  "gfx/interface/officer_corp/officer_corp_army_banner_icon.dds": [
+   "corps_army_soldier"
+  ]
+ }
+}

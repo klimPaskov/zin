@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "owner": "tools/content/modules/mech_red_wake.mjs",
+  "spec": "docs/specs/perils_of_aoaz/perils_of_aoaz_spec_part_5_red_necromancers.md (sections 4.2, 4.4, 5.1, 5.2, 9); owner decisions K107 and K109",
+  "note": "The Red Wake: the commander traits of the red necromancers, the robes they hold at the start, the Wake (Oxur's yearly event) and Hold a Robing (Oxur's decision). Realms are named by roster name. Every number the generated script uses is here; the ones an effect field reads through constant: are also written to common/script_constants/zin_red_wake.txt. The traits are strong on purpose: red necromancers are minibosses, not line officers (K109).",
+  "realm": "Oxur",
+  "dominion": "Puvulan",
+  "traits": [
+    {
+      "id": "zin_trait_robed_in_red",
+      "name": "Robed in Red",
+      "desc": "The dead under this captain rise from the field again and again, and stay standing on roads far from the Ember Lands.",
+      "kind": "personality_trait",
+      "modifier": { "army_morale_factor": 0.2, "army_org_factor": 0.1, "casualty_trickleback": 0.15, "attrition": -0.15 },
+      "approximates": "Organisation recovers faster (morale and organisation), the fallen partly return (casualty trickleback stands in for faster strength recovery) and the hosts wear away less on the march (attrition stands in for the halved fading far from the Ember Lands, which part 2 has not built yet)."
+    },
+    {
+      "id": "zin_trait_green_fire",
+      "name": "Green Fire",
+      "desc": "A greater sorcerer who works the green art. The hosts he leads hardly tire, and the slain of every field he takes stand up in his own ranks.",
+      "kind": "personality_trait",
+      "attackSkill": 1,
+      "modifier": { "army_morale_factor": 0.3, "army_org_factor": 0.2, "casualty_trickleback": 0.3, "army_attack_factor": 0.2, "army_defence_factor": 0.15 },
+      "approximates": "The slain rising into his own divisions is approximated by a large casualty trickleback; there is no unit leader modifier that adds the enemy's dead to his strength."
+    },
+    {
+      "id": "zin_trait_purple_smoke",
+      "name": "Purple Smoke",
+      "desc": "A greater sorcerer who works the purple art. The hosts he leads hardly tire, and the slain of every field he holds stand up in his own ranks.",
+      "kind": "personality_trait",
+      "defenseSkill": 1,
+      "modifier": { "army_morale_factor": 0.3, "army_org_factor": 0.2, "casualty_trickleback": 0.3, "army_attack_factor": 0.15, "army_defence_factor": 0.2 },
+      "approximates": "As Green Fire, with attack and defence mirrored, so that neither art is ranked above the other (part 5, section 3.5)."
+    },
+    {
+      "id": "zin_trait_robe_stands_empty",
+      "name": "The Robe Stands Empty",
+      "desc": "A spirit in the red robe, which no blade can kill, only send away for a time. While it stands, the host it leads does not break.",
+      "kind": "personality_trait",
+      "defenseSkill": 1,
+      "modifier": { "army_morale_factor": 0.35, "army_org_factor": 0.25, "army_defence_factor": 0.1, "wounded_chance_factor": -1 },
+      "approximates": "Cannot be killed, only banished: the commander is never wounded (wounded chance -100%); banishment belongs to the perils build. The army does not break: very high organisation and morale; there is no modifier that forbids a retreat."
+    },
+    {
+      "id": "zin_trait_wake_keeper",
+      "name": "Wake-Keeper",
+      "desc": "One of Oxur's own, who kneels at the empty chair every year. The hosts this captain leads keep their order and their nerve.",
+      "kind": "personality_trait",
+      "modifier": { "army_org_factor": 0.15, "army_morale_factor": 0.15 },
+      "approximates": "The direction gives organisation and morale in the season of Elzon's death; a trait modifier cannot follow the calendar, so the bonus holds all year, and the Wake's own spirit adds the seasonal strength."
+    }
+  ],
+  "robes": {
+    "equipment": "zin_red_robe_equipment",
+    "variant": "zin_red_robe_equipment_0",
+    "note": "One robe per red necromancer serving the realm at the start: the advisors with zin_adv_red_necromancer, the commanders with zin_trait_robed_in_red and a ruler with zin_trait_master_of_the_wake, without heirs and without characters a Robing or a focus brings in (recruit). The module counts the courts again and stops the build if a count differs.",
+    "start": { "Puvulan": 2, "Khorvrath": 1, "Dolon": 1, "Nezer": 1, "Oxur": 6 },
+    "advisorTrait": "zin_adv_red_necromancer",
+    "commanderTrait": "zin_trait_robed_in_red",
+    "rulerTrait": "zin_trait_master_of_the_wake",
+    "perRobing": 1
+  },
+  "wake": {
+    "namespace": "zin_red_wake",
+    "picture": "grave_muster",
+    "reportPicture": "council_chamber",
+    "thinPicture": "ember_lands_storm",
+    "season": "Naisa (month 12, Longnight): Elzon's death closed the Third Age and 4A 1 followed it, so the Wake is kept at the turn of the year. Proposed; the day of his death is not established.",
+    "firstDays": 275,
+    "yearDays": 365,
+    "ideaDays": 365,
+    "full": {
+      "id": "zin_red_wake_kept_in_full",
+      "picture": "grave_host",
+      "name": "The Wake at Nazerun",
+      "desc": "The whole order has knelt at the empty chair and spoken the formula, and the robed went home to their hosts surer of what they serve. The grave hosts keep their ranks better for it.",
+      "modifier": { "army_org_factor": 0.1, "army_morale_factor": 0.15, "attrition": -0.1 }
+    },
+    "lesser": {
+      "id": "zin_red_wake_lesser_rite",
+      "picture": "grave_field",
+      "name": "A Lesser Rite",
+      "desc": "The Wake was kept by the few who could reach the tower, while the rest stood with their hosts. The formula was spoken, but by fewer mouths than it should have been.",
+      "modifier": { "army_org_factor": 0.05, "army_morale_factor": 0.05 }
+    },
+    "ai": { "full": 100, "lesser": 100 }
+  },
+  "robing": {
+    "decision": "zin_red_wake_hold_a_robing",
+    "category": "zin_red_wake",
+    "categoryArt": "empty_throne",
+    "categoryPicture": "grave_field",
+    "icon": "grave_host",
+    "visibleFlag": "zin_oxur_robing_opened",
+    "politicalPower": 75,
+    "manpower": 1000,
+    "pool": [
+      { "id": "zin_regional_oxur_ruvex", "role": "commander" },
+      { "id": "zin_regional_oxur_nolqex", "role": "advisor" },
+      { "id": "zin_regional_oxur_dumarix", "role": "commander" },
+      { "id": "zin_regional_oxur_tavex", "role": "advisor" },
+      { "id": "zin_regional_oxur_pemox", "role": "commander" },
+      { "id": "zin_regional_oxur_halvex", "role": "advisor" }
+    ],
+    "startCaptains": 2,
+    "hostsPerCaptain": 6,
+    "ai": { "base": 5, "reservePoliticalPower": 50, "reserveManpower": 2000 }
+  }
+}

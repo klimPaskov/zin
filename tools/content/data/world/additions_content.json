@@ -1,0 +1,5579 @@
+{
+ "schema": "zin-additions-content-realms-1",
+ "owner": "tools/migrations/additions_content.mjs; regenerate with --apply, never by hand",
+ "note": "The game content of each row of roster.json `additions`, from data/additions_content.json (the design per kind) and data/behaviour.json (the code). lib/roster.mjs fills the gaps of a row from it, so a row that moves to `realms` needs nothing more. `start` and `army` are read by the technologies and forces modules through the country table.",
+ "realms": [
+  {
+   "key": "sorrolo",
+   "tag": "SRR",
+   "kind": "gnomes",
+   "code": "T",
+   "peoples": {
+    "gnomes": 1
+   },
+   "politicalForm": "moot",
+   "population": 20000,
+   "governmentNote": "Every village has one king, who keeps the tally of the pots and crowns the gnome whose pot is full; the villages meet only when they are found.",
+   "focusTier": "shared",
+   "focusTree": "shared_middle_free",
+   "mechanics": [],
+   "extent": "Stone Forest by Deodolor (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.6,
+    "mult": {
+     "hill": 1,
+     "siege": 0.5,
+     "riders": 0.3,
+     "knights": 0
+    },
+    "sea": 0,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Sorrolan",
+   "capital": {
+    "name": "Tanoporret",
+    "why": "Seat of Sorrolo: Stone Forest by Deodolor."
+   }
+  },
+  {
+   "key": "brekund",
+   "tag": "BEK",
+   "kind": "dwarves",
+   "code": "T",
+   "peoples": {
+    "dwarves": 1
+   },
+   "politicalForm": "hold",
+   "population": 40000,
+   "governmentNote": "A council of clan-elders under the Lord of the Deep Hall; contracts are law and are cut in stone.",
+   "focusTier": "shared",
+   "focusTree": "shared_delving_holds",
+   "mechanics": [],
+   "extent": "Giant Mountains' west face above Herez (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": [
+     "hall_delving",
+     "deep_forges"
+    ],
+    "land": "zin_gd_shield_wall"
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "heavy": 3,
+     "siege": 1.5,
+     "hill": 2,
+     "riders": 0.2,
+     "knights": 0.2
+    },
+    "sea": 0.3,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Brekundish",
+   "capital": {
+    "name": "Thur",
+    "why": "Seat of Brekund: Giant Mountains' west face above Herez."
+   }
+  },
+  {
+   "key": "rhavoth",
+   "tag": "RHV",
+   "kind": "kuthar",
+   "code": "H",
+   "peoples": {
+    "kuthar": 1
+   },
+   "politicalForm": "kingdom",
+   "population": 30000,
+   "governmentNote": "A dead king holds court in his barrow-field, with the oath-sworn of his realm around him.",
+   "focusTier": "shared",
+   "focusTree": "shared_kuthar",
+   "mechanics": [],
+   "extent": "Grey Hills barrow-field (claims Herez; a lesser Kalioth crown) (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": [],
+    "land": "zin_gd_grave_muster"
+   },
+   "army": {
+    "martial": 1.2,
+    "sea": 0,
+    "garrison": 0.35,
+    "xp": 0.1,
+    "share": 0.3
+   },
+   "adjective": "Rhavothian",
+   "capital": {
+    "name": "Rhachichoria",
+    "why": "Seat of Rhavoth: Grey Hills barrow-field (claims Herez; a lesser Kalioth crown)."
+   }
+  },
+  {
+   "key": "talsel",
+   "tag": "TLS",
+   "kind": "taxum",
+   "code": "H",
+   "peoples": {
+    "taxum": 1
+   },
+   "politicalForm": "order",
+   "population": 15000,
+   "governmentNote": "The school is ruled by its readers, who choose one Keeper of the Books.",
+   "focusTier": "shared",
+   "focusTree": "shared_taxum",
+   "mechanics": [],
+   "extent": "the Stone Forest (crown scholars, secretly Elzon's remnant) (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": [
+     "libraries"
+    ]
+   },
+   "army": {
+    "martial": 0.5,
+    "mult": {
+     "siege": 1.5,
+     "knights": 0
+    },
+    "sea": 0.5,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Talselish",
+   "capital": {
+    "name": "Izetume",
+    "why": "Seat of Talsel: the Stone Forest (crown scholars, secretly Elzon's remnant)."
+   }
+  },
+  {
+   "key": "etzurrin",
+   "tag": "ETZ",
+   "kind": "ulazek",
+   "code": "T",
+   "peoples": {
+    "ulazek": 1
+   },
+   "politicalForm": "council",
+   "population": 12000,
+   "governmentNote": "Each coven is ruled by its mothers; the covens meet when the bog demands.",
+   "focusTier": "shared",
+   "focusTree": "shared_ulazek",
+   "mechanics": [],
+   "extent": "Saeton Swamp (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.6,
+    "mult": {
+     "rangers": 1.5,
+     "knights": 0
+    },
+    "sea": 0.3,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Etzurrinish",
+   "capital": {
+    "name": "Bazullekaz",
+    "why": "Seat of Etzurrin: Saeton Swamp."
+   }
+  },
+  {
+   "key": "otkrag",
+   "tag": "OTR",
+   "kind": "venkir",
+   "code": "R",
+   "peoples": {
+    "venkir": 1
+   },
+   "politicalForm": "clan",
+   "population": 15000,
+   "governmentNote": "The roost-mother of the highest ledge rules the cliff.",
+   "focusTier": "shared",
+   "focusTree": "shared_venkir",
+   "mechanics": [],
+   "extent": "outer Hiloff Rim cliffs (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_warband"
+   },
+   "army": {
+    "martial": 1,
+    "mult": {
+     "riders": 3
+    },
+    "sea": 0,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Otkragese",
+   "capital": {
+    "name": "Tekkaderik",
+    "why": "Seat of Otkrag: outer Hiloff Rim cliffs."
+   }
+  },
+  {
+   "key": "korrazek",
+   "tag": "KRR",
+   "kind": "tzurkan",
+   "code": "H",
+   "peoples": {
+    "tzurkan": 1
+   },
+   "politicalForm": "house",
+   "population": 15000,
+   "governmentNote": "The Horn Court sits at the centre of the oldest maze.",
+   "focusTier": "shared",
+   "focusTree": "shared_tzurkan",
+   "mechanics": [],
+   "extent": "Cursed Lands gullies by the South Pass (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 0,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Korrazekish",
+   "capital": {
+    "name": "Tzarokorm",
+    "why": "Seat of Korrazek: Cursed Lands gullies by the South Pass."
+   }
+  },
+  {
+   "key": "kaurnolk",
+   "tag": "KAU",
+   "kind": "rudthel",
+   "code": "H",
+   "peoples": {
+    "rudthel": 1
+   },
+   "politicalForm": "house",
+   "population": 8000,
+   "governmentNote": "Each house is ruled by its eldest, who answers only to the Night Court.",
+   "focusTier": "shared",
+   "focusTree": "shared_rudthel",
+   "mechanics": [],
+   "extent": "Semi Sea under the Organ foothills (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.7,
+    "mult": {
+     "knights": 2,
+     "riders": 0.5,
+     "siege": 0
+    },
+    "sea": 0.3,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Kaurnolkish",
+   "capital": {
+    "name": "Saelaul",
+    "why": "Seat of Kaurnolk: Semi Sea under the Organ foothills."
+   }
+  },
+  {
+   "key": "ukhazorr",
+   "tag": "UKA",
+   "kind": "tzorrin",
+   "code": "H",
+   "peoples": {
+    "tzorrin": 1
+   },
+   "politicalForm": "household",
+   "population": 4000,
+   "governmentNote": "The Eldest Mother rules with the moot of mothers, as in the Low Country.",
+   "focusTier": "shared",
+   "focusTree": "shared_tzorrin",
+   "mechanics": [],
+   "extent": "Tinta Hills on Aenor Isle (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.6,
+    "sea": 0,
+    "garrison": 0.35,
+    "xp": 0
+   },
+   "adjective": "Ukhazorrish",
+   "capital": {
+    "name": "Pael",
+    "why": "Seat of Ukhazorr: Tinta Hills on Aenor Isle."
+   }
+  },
+  {
+   "key": "noloreh",
+   "tag": "NOH",
+   "kind": "esiroth",
+   "code": "R",
+   "peoples": {
+    "esiroth": 1
+   },
+   "politicalForm": "confederation",
+   "population": 70000,
+   "governmentNote": "The herd follows the lead mare, and the herds meet at the spring grazing.",
+   "focusTier": "shared",
+   "focusTree": "shared_esiroth",
+   "mechanics": [],
+   "extent": "the Noloreh march south-east of the Hunhun Downs (2 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_horse_and_lance"
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "riders": 4,
+     "knights": 0.3,
+     "siege": 0
+    },
+    "sea": 0,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Nolorehi",
+   "capital": {
+    "name": "Saelhaf",
+    "why": "Seat of Noloreh: the Noloreh march south-east of the Hunhun Downs."
+   }
+  },
+  {
+   "key": "verdahil",
+   "tag": "VRD",
+   "kind": "chorwyn",
+   "code": "R",
+   "peoples": {
+    "chorwyn": 1
+   },
+   "politicalForm": "fellowship",
+   "population": 20000,
+   "governmentNote": "The revel-master of the summer leads the autumn raids.",
+   "focusTier": "shared",
+   "focusTree": "shared_chorwyn",
+   "mechanics": [],
+   "extent": "Konori Heights (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_warband"
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "rangers": 2,
+     "hill": 1.5,
+     "riders": 1,
+     "knights": 0
+    },
+    "sea": 0.5,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Verdahili",
+   "capital": {
+    "name": "Chotar-Tolipi",
+    "why": "Seat of Verdahil: Konori Heights."
+   }
+  },
+  {
+   "key": "sulbael",
+   "tag": "SUL",
+   "kind": "chalgwyn",
+   "code": "T",
+   "peoples": {
+    "chalgwyn": 1
+   },
+   "politicalForm": "wardenship",
+   "population": 6000,
+   "governmentNote": "Each grove is kept by its eldest keeper, who answers to the spring.",
+   "focusTier": "shared",
+   "focusTree": "shared_chalgwyn",
+   "mechanics": [],
+   "extent": "Safeton Wood (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.7,
+    "sea": 0,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Sulbaelish",
+   "capital": {
+    "name": "Heshahenoch",
+    "why": "Seat of Sulbael: Safeton Wood."
+   }
+  },
+  {
+   "key": "vaemur",
+   "tag": "VAE",
+   "kind": "streimai",
+   "code": "R",
+   "peoples": {
+    "streimai": 1
+   },
+   "politicalForm": "league",
+   "population": 30000,
+   "governmentNote": "The tide hall chooses a Pilot of the Hall for each season.",
+   "focusTier": "shared",
+   "focusTree": "shared_streimai",
+   "mechanics": [],
+   "extent": "Dumgil isle (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "sea": 3,
+     "knights": 0
+    },
+    "sea": 2,
+    "garrison": -0.05,
+    "xp": 0.05
+   },
+   "adjective": "Vaemuri",
+   "capital": {
+    "name": "Mortalastrei",
+    "why": "Seat of Vaemur: Dumgil isle."
+   }
+  },
+  {
+   "key": "lomkerm",
+   "tag": "LMK",
+   "kind": "dwarves",
+   "code": "V",
+   "peoples": {
+    "dwarves": 1
+   },
+   "politicalForm": "hold",
+   "population": 80000,
+   "governmentNote": "The Lord of the White Hall with a council of clans; the Hill Pact binds the hold to the Heodwa council.",
+   "focusTier": "shared",
+   "focusTree": "shared_delving_holds",
+   "mechanics": [],
+   "extent": "Wely and Fair ring (2 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": [
+     "hall_delving",
+     "deep_forges"
+    ],
+    "land": "zin_gd_shield_wall"
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "heavy": 3,
+     "siege": 1.5,
+     "hill": 2,
+     "riders": 0.2,
+     "knights": 0.2
+    },
+    "sea": 0.3,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Lomkermese",
+   "capital": {
+    "name": "Siraham",
+    "why": "Seat of Lomkerm: Wely and Fair ring."
+   }
+  },
+  {
+   "key": "horrost",
+   "tag": "HOT",
+   "kind": "dwarves",
+   "code": "H",
+   "peoples": {
+    "dwarves": 1
+   },
+   "politicalForm": "hold",
+   "population": 40000,
+   "governmentNote": "The Lord of the White Hall with a council of clans; the Hill Pact binds the hold to the Heodwa council.",
+   "focusTier": "shared",
+   "focusTree": "shared_delving_holds",
+   "mechanics": [],
+   "extent": "Loron Mountains (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": [
+     "hall_delving",
+     "deep_forges"
+    ],
+    "land": "zin_gd_shield_wall"
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "heavy": 3,
+     "siege": 1.5,
+     "hill": 2,
+     "riders": 0.2,
+     "knights": 0.2
+    },
+    "sea": 0.3,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Horrostese",
+   "capital": {
+    "name": "Dasktorund",
+    "why": "Seat of Horrost: Loron Mountains."
+   }
+  },
+  {
+   "key": "moggrum",
+   "tag": "MGG",
+   "kind": "trolls",
+   "code": "R",
+   "peoples": {
+    "trolls": 1
+   },
+   "politicalForm": "clan",
+   "population": 30000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_troll_lands",
+   "mechanics": [],
+   "extent": "Dwarc Forest (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.1,
+    "sea": 0,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Moggrumian",
+   "capital": {
+    "name": "Oomarok",
+    "why": "Seat of Moggrum: Dwarc Forest."
+   }
+  },
+  {
+   "key": "nuhihal",
+   "tag": "NUH",
+   "kind": "yeti",
+   "code": "H",
+   "peoples": {
+    "yeti": 1
+   },
+   "politicalForm": "clan",
+   "population": 12000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_yeti_clans",
+   "mechanics": [],
+   "extent": "snows of Lerendor's North (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "sea": 0,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Nuhihalian",
+   "capital": {
+    "name": "Paredor",
+    "why": "Seat of Nuhihal: snows of Lerendor's North."
+   }
+  },
+  {
+   "key": "sessur",
+   "tag": "SEU",
+   "kind": "gwyrrith",
+   "code": "T",
+   "peoples": {
+    "gwyrrith": 1
+   },
+   "politicalForm": "league",
+   "population": 25000,
+   "governmentNote": "A coil of elders rules each fen; the eldest skin speaks.",
+   "focusTier": "shared",
+   "focusTree": "shared_gwyrrith",
+   "mechanics": [],
+   "extent": "Eekedor Reeds (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "rangers": 3,
+     "sea": 0.5,
+     "knights": 0
+    },
+    "sea": 1,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Sessurish",
+   "capital": {
+    "name": "Ylissen",
+    "why": "Seat of Sessur: Eekedor Reeds."
+   }
+  },
+  {
+   "key": "neelkarun",
+   "tag": "NLK",
+   "kind": "rudthel",
+   "code": "H",
+   "peoples": {
+    "rudthel": 1
+   },
+   "politicalForm": "house",
+   "population": 8000,
+   "governmentNote": "Each house is ruled by its eldest, who answers only to the Night Court.",
+   "focusTier": "shared",
+   "focusTree": "shared_rudthel",
+   "mechanics": [],
+   "extent": "Etonia ridge above R'en (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.7,
+    "mult": {
+     "knights": 2,
+     "riders": 0.5,
+     "siege": 0
+    },
+    "sea": 0.3,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Neelkarunese",
+   "capital": {
+    "name": "Wendaul",
+    "why": "Seat of Neelkarun: Etonia ridge above R'en."
+   }
+  },
+  {
+   "key": "nimdol",
+   "tag": "NIM",
+   "kind": "rundhrem",
+   "code": "T",
+   "peoples": {
+    "rundhrem": 1
+   },
+   "politicalForm": "commune",
+   "population": 30000,
+   "governmentNote": "The gallery-elders meet in the deepest hall.",
+   "focusTier": "shared",
+   "focusTree": "shared_rundhrem",
+   "mechanics": [],
+   "extent": "Mina's ore hills (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "hill": 3,
+     "siege": 1.5,
+     "riders": 0.2,
+     "knights": 0
+    },
+    "sea": 0,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Nimdolian",
+   "capital": {
+    "name": "Bedrem",
+    "why": "Seat of Nimdol: Mina's ore hills."
+   }
+  },
+  {
+   "key": "dransel",
+   "tag": "DRN",
+   "kind": "selaar",
+   "code": "H",
+   "peoples": {
+    "selaar": 1
+   },
+   "politicalForm": "moot",
+   "population": 15000,
+   "governmentNote": "The one who sheds the widest crown speaks at the moot.",
+   "focusTier": "shared",
+   "focusTree": "shared_selaar",
+   "mechanics": [],
+   "extent": "east Swy Forest (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "riders": 2,
+     "rangers": 1
+    },
+    "sea": 0,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Dranselese",
+   "capital": {
+    "name": "Mooren",
+    "why": "Seat of Dransel: east Swy Forest."
+   }
+  },
+  {
+   "key": "isdun",
+   "tag": "ISD",
+   "kind": "iselwen",
+   "code": "T",
+   "peoples": {
+    "iselwen": 1
+   },
+   "politicalForm": "council",
+   "population": 5000,
+   "governmentNote": "A circle of readers; the one who has given the most true counsel presides.",
+   "focusTier": "shared",
+   "focusTree": "shared_iselwen",
+   "mechanics": [],
+   "extent": "Eagle Forest (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.6,
+    "sea": 0,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Isdunish",
+   "capital": {
+    "name": "Noswemornis",
+    "why": "Seat of Isdun: Eagle Forest."
+   }
+  },
+  {
+   "key": "knorskar",
+   "tag": "KNO",
+   "kind": "kuthar",
+   "code": "H",
+   "peoples": {
+    "kuthar": 1
+   },
+   "politicalForm": "kingdom",
+   "population": 30000,
+   "governmentNote": "A dead king holds court in his barrow-field, with the oath-sworn of his realm around him.",
+   "focusTier": "shared",
+   "focusTree": "shared_kuthar",
+   "mechanics": [],
+   "extent": "Deelor isle (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": [],
+    "land": "zin_gd_grave_muster"
+   },
+   "army": {
+    "martial": 1.2,
+    "sea": 0,
+    "garrison": 0.35,
+    "xp": 0.1,
+    "share": 0.3
+   },
+   "adjective": "Knorskarish",
+   "capital": {
+    "name": "Kourmur",
+    "why": "Seat of Knorskar: Deelor isle."
+   }
+  },
+  {
+   "key": "hullbrum",
+   "tag": "HLL",
+   "kind": "trolls",
+   "code": "R",
+   "peoples": {
+    "trolls": 1
+   },
+   "politicalForm": "clan",
+   "population": 60000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_troll_lands",
+   "mechanics": [],
+   "extent": "Olsuaon Massif (2 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.1,
+    "sea": 0,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Hullbrumese",
+   "capital": {
+    "name": "Nuunrug",
+    "why": "Seat of Hullbrum: Olsuaon Massif."
+   }
+  },
+  {
+   "key": "vestmurt",
+   "tag": "VST",
+   "kind": "koldrok",
+   "code": "R",
+   "peoples": {
+    "koldrok": 1
+   },
+   "politicalForm": "clan",
+   "population": 50000,
+   "governmentNote": "The heaviest troll of a glacier leads it until the thaw.",
+   "focusTier": "shared",
+   "focusTree": "shared_troll_lands",
+   "mechanics": [],
+   "extent": "glacier valleys below the Icy crest (2 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.1,
+    "sea": 0.5,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Vestmurtish",
+   "capital": {
+    "name": "Hilfas",
+    "why": "Seat of Vestmurt: glacier valleys below the Icy crest."
+   }
+  },
+  {
+   "key": "vorheul",
+   "tag": "VRH",
+   "kind": "kuthar",
+   "code": "H",
+   "peoples": {
+    "kuthar": 1
+   },
+   "politicalForm": "kingdom",
+   "population": 90000,
+   "governmentNote": "A dead king holds court in his barrow-field, with the oath-sworn of his realm around him.",
+   "focusTier": "shared",
+   "focusTree": "shared_kuthar",
+   "mechanics": [],
+   "extent": "the north snowfields toward the Roof Cliffs (the K87 wasteland realm: the oldest Sunfields barrows) (3 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": [],
+    "land": "zin_gd_grave_muster"
+   },
+   "army": {
+    "martial": 1.2,
+    "sea": 0,
+    "garrison": 0.35,
+    "xp": 0.1,
+    "share": 0.3
+   },
+   "adjective": "Vorheulish",
+   "capital": {
+    "name": "Karunathur",
+    "why": "Seat of Vorheul: the north snowfields toward the Roof Cliffs (the K87 wasteland realm: the oldest Sunfields barrows)."
+   }
+  },
+  {
+   "key": "torrum",
+   "tag": "TRR",
+   "kind": "koldrok",
+   "code": "R",
+   "peoples": {
+    "koldrok": 1
+   },
+   "politicalForm": "clan",
+   "population": 25000,
+   "governmentNote": "The heaviest troll of a glacier leads it until the thaw.",
+   "focusTier": "shared",
+   "focusTree": "shared_troll_lands",
+   "mechanics": [],
+   "extent": "below the Fearno crest (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.1,
+    "sea": 0.5,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Torrumian",
+   "capital": {
+    "name": "Blegrok",
+    "why": "Seat of Torrum: below the Fearno crest."
+   }
+  },
+  {
+   "key": "hiimarhu",
+   "tag": "HII",
+   "kind": "yeti",
+   "code": "H",
+   "peoples": {
+    "yeti": 1
+   },
+   "politicalForm": "clan",
+   "population": 12000,
+   "governmentNote": "A clan web under the Eldest's song; no envoy reaches them unless a shelf eldest vouches for him.",
+   "focusTier": "shared",
+   "focusTree": "shared_yeti_clans",
+   "mechanics": [],
+   "extent": "the Cold Mountains' north arc (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "sea": 0,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Hiimarhuish",
+   "capital": {
+    "name": "Tumedor",
+    "why": "Seat of Hiimarhu: the Cold Mountains' north arc."
+   }
+  },
+  {
+   "key": "oraunos",
+   "tag": "ORN",
+   "kind": "tiruun",
+   "code": "T",
+   "peoples": {
+    "tiruun": 1
+   },
+   "politicalForm": "hold",
+   "population": 4000,
+   "governmentNote": "The eldest giant of a pass keeps its toll and speaks for its hold.",
+   "focusTier": "shared",
+   "focusTree": "shared_giant_holds",
+   "mechanics": [],
+   "extent": "above Austklev (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 0,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Oraunosese",
+   "capital": {
+    "name": "Urmaarodorun",
+    "why": "Seat of Oraunos: above Austklev."
+   }
+  },
+  {
+   "key": "dountumm",
+   "tag": "DNT",
+   "kind": "rundhrem",
+   "code": "V",
+   "peoples": {
+    "rundhrem": 1
+   },
+   "politicalForm": "commune",
+   "population": 30000,
+   "governmentNote": "The gallery-elders meet in the deepest hall.",
+   "focusTier": "shared",
+   "focusTree": "shared_rundhrem",
+   "mechanics": [],
+   "extent": "Hendair Hills (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "hill": 3,
+     "siege": 1.5,
+     "riders": 0.2,
+     "knights": 0
+    },
+    "sea": 0,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Dountummi",
+   "capital": {
+    "name": "Ludheludre",
+    "why": "Seat of Dountumm: Hendair Hills."
+   }
+  },
+  {
+   "key": "saenntarv",
+   "tag": "SAE",
+   "kind": "selaar",
+   "code": "H",
+   "peoples": {
+    "selaar": 1
+   },
+   "politicalForm": "moot",
+   "population": 15000,
+   "governmentNote": "The one who sheds the widest crown speaks at the moot.",
+   "focusTier": "shared",
+   "focusTree": "shared_selaar",
+   "mechanics": [],
+   "extent": "Austklev's coast forest (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "riders": 2,
+     "rangers": 1
+    },
+    "sea": 0,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Saenntarvi",
+   "capital": {
+    "name": "Morvosoolden",
+    "why": "Seat of Saenntarv: Austklev's coast forest."
+   }
+  },
+  {
+   "key": "ulvark",
+   "tag": "ULV",
+   "kind": "ulvkarn",
+   "code": "R",
+   "peoples": {
+    "ulvkarn": 1
+   },
+   "politicalForm": "clan",
+   "population": 15000,
+   "governmentNote": "The clan follows the one who has run the most moons.",
+   "focusTier": "shared",
+   "focusTree": "shared_ulvkarn",
+   "mechanics": [],
+   "extent": "east Worlond Forest (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_warband"
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "rangers": 2.5,
+     "hill": 1.5,
+     "knights": 0
+    },
+    "sea": 0.3,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Ulvarki",
+   "capital": {
+    "name": "Halv",
+    "why": "Seat of Ulvark: east Worlond Forest."
+   }
+  },
+  {
+   "key": "glimzit",
+   "tag": "GLM",
+   "kind": "goblins",
+   "code": "T",
+   "peoples": {
+    "goblins": 1
+   },
+   "politicalForm": "clan",
+   "population": 60000,
+   "governmentNote": "A warren-valley under a hobgoblin chief.",
+   "focusTier": "shared",
+   "focusTree": "shared_warrens",
+   "mechanics": [],
+   "extent": "western Coldor glens (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.3,
+    "mult": {
+     "riders": 2,
+     "siege": 1.5
+    },
+    "sea": 0.5,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Glimzitian",
+   "capital": {
+    "name": "Glintburrik",
+    "why": "Seat of Glimzit: western Coldor glens."
+   }
+  },
+  {
+   "key": "halgloch",
+   "tag": "HLG",
+   "kind": "chalgwyn",
+   "code": "H",
+   "peoples": {
+    "chalgwyn": 1
+   },
+   "politicalForm": "wardenship",
+   "population": 6000,
+   "governmentNote": "Each grove is kept by its eldest keeper, who answers to the spring.",
+   "focusTier": "shared",
+   "focusTree": "shared_chalgwyn",
+   "mechanics": [],
+   "extent": "the Cold Tarn (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.7,
+    "sea": 0,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Halglochi",
+   "capital": {
+    "name": "Wefen",
+    "why": "Seat of Halgloch: the Cold Tarn."
+   }
+  },
+  {
+   "key": "vindklev",
+   "tag": "VID",
+   "kind": "venkir",
+   "code": "R",
+   "peoples": {
+    "venkir": 1
+   },
+   "politicalForm": "clan",
+   "population": 15000,
+   "governmentNote": "The roost-mother of the highest ledge rules the cliff.",
+   "focusTier": "shared",
+   "focusTree": "shared_venkir",
+   "mechanics": [],
+   "extent": "Braenndor isle (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_warband"
+   },
+   "army": {
+    "martial": 1,
+    "mult": {
+     "riders": 3
+    },
+    "sea": 0,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Vindklevian",
+   "capital": {
+    "name": "Verrash",
+    "why": "Seat of Vindklev: Braenndor isle."
+   }
+  },
+  {
+   "key": "vatolt",
+   "tag": "VAT",
+   "kind": "streimai",
+   "code": "T",
+   "peoples": {
+    "streimai": 1
+   },
+   "politicalForm": "league",
+   "population": 30000,
+   "governmentNote": "The tide hall chooses a Pilot of the Hall for each season.",
+   "focusTier": "shared",
+   "focusTree": "shared_streimai",
+   "mechanics": [],
+   "extent": "Lochvait isle (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "sea": 3,
+     "knights": 0
+    },
+    "sea": 2,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Vatoltese",
+   "capital": {
+    "name": "Saelmur",
+    "why": "Seat of Vatolt: Lochvait isle."
+   }
+  },
+  {
+   "key": "sempos",
+   "tag": "SMP",
+   "kind": "men",
+   "code": null,
+   "peoples": {
+    "men": 1
+   },
+   "politicalForm": "commune",
+   "population": 23000,
+   "governmentNote": "A Hill-Reeve chosen by the terrace-holders at the harvest-oath; the press council keeps the measures.",
+   "focusTier": "shared",
+   "focusTree": "shared_west_lands",
+   "mechanics": [],
+   "extent": "Corogon Highlands (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Semposian",
+   "capital": {
+    "name": "Gildanedor",
+    "why": "Seat of Sempos: Corogon Highlands."
+   }
+  },
+  {
+   "key": "daskund",
+   "tag": "DSK",
+   "kind": "dwarves",
+   "code": "V",
+   "peoples": {
+    "dwarves": 1
+   },
+   "politicalForm": "hold",
+   "population": 40000,
+   "governmentNote": "Each hold obeys the lord of its deepest hall, advised by the masters of the forges.",
+   "focusTier": "shared",
+   "focusTree": "shared_delving_holds",
+   "mechanics": [],
+   "extent": "Fog and Eye western peaks (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": [
+     "hall_delving",
+     "deep_forges"
+    ],
+    "land": "zin_gd_shield_wall"
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "heavy": 3,
+     "siege": 1.5,
+     "hill": 2,
+     "riders": 0.2,
+     "knights": 0.2
+    },
+    "sea": 0.3,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Daskundish",
+   "capital": {
+    "name": "Hrim",
+    "why": "Seat of Daskund: Fog and Eye western peaks."
+   }
+  },
+  {
+   "key": "pellkith",
+   "tag": "PEK",
+   "kind": "gwyrrith",
+   "code": "R",
+   "peoples": {
+    "gwyrrith": 1
+   },
+   "politicalForm": "league",
+   "population": 25000,
+   "governmentNote": "A coil of elders rules each fen; the eldest skin speaks.",
+   "focusTier": "shared",
+   "focusTree": "shared_gwyrrith",
+   "mechanics": [],
+   "extent": "Kulolo Fen (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "rangers": 3,
+     "sea": 0.5,
+     "knights": 0
+    },
+    "sea": 1,
+    "garrison": -0.05,
+    "xp": 0.05
+   },
+   "adjective": "Pellkithian",
+   "capital": {
+    "name": "Yrrenkerrith",
+    "why": "Seat of Pellkith: Kulolo Fen."
+   }
+  },
+  {
+   "key": "morwelc",
+   "tag": "MRW",
+   "kind": "ulazek",
+   "code": "T",
+   "peoples": {
+    "ulazek": 1
+   },
+   "politicalForm": "council",
+   "population": 12000,
+   "governmentNote": "Each coven is ruled by its mothers; the covens meet when the bog demands.",
+   "focusTier": "shared",
+   "focusTree": "shared_ulazek",
+   "mechanics": [],
+   "extent": "Papz Swamp (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.6,
+    "mult": {
+     "rangers": 1.5,
+     "knights": 0
+    },
+    "sea": 0.3,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Morwelcian",
+   "capital": {
+    "name": "Bazulkulz",
+    "why": "Seat of Morwelc: Papz Swamp."
+   }
+  },
+  {
+   "key": "welcegwit",
+   "tag": "WEL",
+   "kind": "chalgwyn",
+   "code": "T",
+   "peoples": {
+    "chalgwyn": 1
+   },
+   "politicalForm": "wardenship",
+   "population": 6000,
+   "governmentNote": "Each grove is kept by its eldest keeper, who answers to the spring.",
+   "focusTier": "shared",
+   "focusTree": "shared_chalgwyn",
+   "mechanics": [],
+   "extent": "Swamp Forests by the Herlitz (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.7,
+    "sea": 0,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Welcean",
+   "capital": {
+    "name": "Shaolhae",
+    "why": "Seat of Welce-Gwit: Swamp Forests by the Herlitz."
+   }
+  },
+  {
+   "key": "bethulun",
+   "tag": "BLU",
+   "kind": "chalgwyn",
+   "code": "H",
+   "peoples": {
+    "chalgwyn": 1
+   },
+   "politicalForm": "wardenship",
+   "population": 6000,
+   "governmentNote": "Each grove is kept by its eldest keeper, who answers to the spring.",
+   "focusTier": "shared",
+   "focusTree": "shared_chalgwyn",
+   "mechanics": [],
+   "extent": "Cologon Forest (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.7,
+    "sea": 0,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Bethuish",
+   "capital": {
+    "name": "Fochael",
+    "why": "Seat of Bethu-Lun: Cologon Forest."
+   }
+  },
+  {
+   "key": "ulwmoruk",
+   "tag": "ULW",
+   "kind": "ulvkarn",
+   "code": "R",
+   "peoples": {
+    "ulvkarn": 1
+   },
+   "politicalForm": "clan",
+   "population": 15000,
+   "governmentNote": "The clan follows the one who has run the most moons.",
+   "focusTier": "shared",
+   "focusTree": "shared_ulvkarn",
+   "mechanics": [],
+   "extent": "West Wood (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_warband"
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "rangers": 2.5,
+     "hill": 1.5,
+     "knights": 0
+    },
+    "sea": 0.3,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Ulwian",
+   "capital": {
+    "name": "Chus-Faenn",
+    "why": "Seat of Ulw-Moruk: West Wood."
+   }
+  },
+  {
+   "key": "tarweligh",
+   "tag": "TRW",
+   "kind": "chorwyn",
+   "code": "R",
+   "peoples": {
+    "chorwyn": 1
+   },
+   "politicalForm": "fellowship",
+   "population": 20000,
+   "governmentNote": "The revel-master of the summer leads the autumn raids.",
+   "focusTier": "shared",
+   "focusTree": "shared_chorwyn",
+   "mechanics": [],
+   "extent": "North Forests (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_warband"
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "rangers": 2,
+     "hill": 1.5,
+     "riders": 1,
+     "knights": 0
+    },
+    "sea": 0.5,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Tarweish",
+   "capital": {
+    "name": "Charot-Toroch",
+    "why": "Seat of Tarwe-Ligh: North Forests."
+   }
+  },
+  {
+   "key": "tummmelk",
+   "tag": "TUM",
+   "kind": "rundhrem",
+   "code": "T",
+   "peoples": {
+    "rundhrem": 1
+   },
+   "politicalForm": "commune",
+   "population": 30000,
+   "governmentNote": "The gallery-elders meet in the deepest hall.",
+   "focusTier": "shared",
+   "focusTree": "shared_rundhrem",
+   "mechanics": [],
+   "extent": "Black Hills (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "hill": 3,
+     "siege": 1.5,
+     "riders": 0.2,
+     "knights": 0
+    },
+    "sea": 0,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Tummish",
+   "capital": {
+    "name": "Belruldrem",
+    "why": "Seat of Tumm-Melk: Black Hills."
+   }
+  },
+  {
+   "key": "sterrchalwe",
+   "tag": "STE",
+   "kind": "iselwen",
+   "code": "T",
+   "peoples": {
+    "iselwen": 1
+   },
+   "politicalForm": "council",
+   "population": 5000,
+   "governmentNote": "A circle of readers; the one who has given the most true counsel presides.",
+   "focusTier": "shared",
+   "focusTree": "shared_iselwen",
+   "mechanics": [],
+   "extent": "Ergo highlands (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.6,
+    "sea": 0,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Sterrese",
+   "capital": {
+    "name": "Lomenmornis",
+    "why": "Seat of Sterr-Chalwe: Ergo highlands."
+   }
+  },
+  {
+   "key": "murthdoun",
+   "tag": "MUD",
+   "kind": "tzurkan",
+   "code": "H",
+   "peoples": {
+    "tzurkan": 1
+   },
+   "politicalForm": "house",
+   "population": 15000,
+   "governmentNote": "The Horn Court sits at the centre of the oldest maze.",
+   "focusTier": "shared",
+   "focusTree": "shared_tzurkan",
+   "mechanics": [],
+   "extent": "Erg Mountains (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 0,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Murthian",
+   "capital": {
+    "name": "Datzdrog",
+    "why": "Seat of Murth-Doun: Erg Mountains."
+   }
+  },
+  {
+   "key": "maruunos",
+   "tag": "MAS",
+   "kind": "groonar",
+   "code": "H",
+   "peoples": {
+    "groonar": 1
+   },
+   "politicalForm": "hold",
+   "population": 8000,
+   "governmentNote": "No king; the hold that has thrown the most stones speaks first.",
+   "focusTier": "shared",
+   "focusTree": "shared_giant_holds",
+   "mechanics": [],
+   "extent": "Giant Forest on the Giant River (the K66 giants) (2 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.1,
+    "sea": 0,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Maruunosese",
+   "capital": {
+    "name": "Oruunotarmon",
+    "why": "Seat of Maruunos: Giant Forest on the Giant River (the K66 giants)."
+   }
+  },
+  {
+   "key": "brakurg",
+   "tag": "BAU",
+   "kind": "orcs",
+   "code": "V",
+   "peoples": {
+    "orcs": 1
+   },
+   "politicalForm": "clan",
+   "population": 60000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_orc_warbands",
+   "mechanics": [],
+   "extent": "the Volcano Clans on the Fire-Mountain above Cocanoor, sworn to Goldoroth (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.2,
+    "mult": {
+     "riders": 1.5,
+     "siege": 1
+    },
+    "sea": 0.5,
+    "garrison": 0.05,
+    "xp": 0.05
+   },
+   "adjective": "Brakurgian",
+   "capital": {
+    "name": "Durg",
+    "why": "Seat of Brakurg: the Volcano Clans on the Fire-Mountain above Cocanoor, sworn to Goldoroth."
+   }
+  },
+  {
+   "key": "mosgul",
+   "tag": "MSG",
+   "kind": "ulazek",
+   "code": "T",
+   "peoples": {
+    "ulazek": 1
+   },
+   "politicalForm": "council",
+   "population": 12000,
+   "governmentNote": "Each coven is ruled by its mothers; the covens meet when the bog demands.",
+   "focusTier": "shared",
+   "focusTree": "shared_ulazek",
+   "mechanics": [],
+   "extent": "Dondor Fen (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.6,
+    "mult": {
+     "rangers": 1.5,
+     "knights": 0
+    },
+    "sea": 0.3,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Mosgulese",
+   "capital": {
+    "name": "Zelavlekaz",
+    "why": "Seat of Mosgul: Dondor Fen."
+   }
+  },
+  {
+   "key": "wulgruk",
+   "tag": "WUL",
+   "kind": "ulvkarn",
+   "code": "R",
+   "peoples": {
+    "ulvkarn": 1
+   },
+   "politicalForm": "clan",
+   "population": 15000,
+   "governmentNote": "The clan follows the one who has run the most moons.",
+   "focusTier": "shared",
+   "focusTree": "shared_ulvkarn",
+   "mechanics": [],
+   "extent": "Dark Forests (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_warband"
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "rangers": 2.5,
+     "hill": 1.5,
+     "knights": 0
+    },
+    "sea": 0.3,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Wulgrukese",
+   "capital": {
+    "name": "Noalbur",
+    "why": "Seat of Wulgruk: Dark Forests."
+   }
+  },
+  {
+   "key": "duskit",
+   "tag": "DUS",
+   "kind": "goblins",
+   "code": "R",
+   "peoples": {
+    "goblins": 1
+   },
+   "politicalForm": "clan",
+   "population": 60000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_warrens",
+   "mechanics": [],
+   "extent": "by the Path of Dark (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.3,
+    "mult": {
+     "riders": 2,
+     "siege": 1.5
+    },
+    "sea": 0.5,
+    "garrison": -0.1,
+    "xp": 0.05
+   },
+   "adjective": "Duskitish",
+   "capital": {
+    "name": "Duskikhatik",
+    "why": "Seat of Duskit: by the Path of Dark."
+   }
+  },
+  {
+   "key": "skurmash",
+   "tag": "SKU",
+   "kind": "zhavesh",
+   "code": "H",
+   "peoples": {
+    "zhavesh": 1
+   },
+   "politicalForm": "hold",
+   "population": 10000,
+   "governmentNote": "The wraiths of one fire follow the oldest of them.",
+   "focusTier": "shared",
+   "focusTree": "shared_zhavesh",
+   "mechanics": [],
+   "extent": "north rim of the Goldoroth Ash Fields (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": [],
+    "land": "zin_gd_grave_muster"
+   },
+   "army": {
+    "martial": 1,
+    "sea": 0,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Skurmashi",
+   "capital": {
+    "name": "Naghdurg",
+    "why": "Seat of Skurmash: north rim of the Goldoroth Ash Fields."
+   }
+  },
+  {
+   "key": "naghkrum",
+   "tag": "NGH",
+   "kind": "kuthar",
+   "code": "H",
+   "peoples": {
+    "kuthar": 1
+   },
+   "politicalForm": "kingdom",
+   "population": 30000,
+   "governmentNote": "A dead king holds court in his barrow-field, with the oath-sworn of his realm around him.",
+   "focusTier": "shared",
+   "focusTree": "shared_kuthar",
+   "mechanics": [],
+   "extent": "Nothingness Peninsula (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": [],
+    "land": "zin_gd_grave_muster"
+   },
+   "army": {
+    "martial": 1.2,
+    "sea": 0,
+    "garrison": 0.35,
+    "xp": 0.1,
+    "share": 0.3
+   },
+   "adjective": "Naghkrumi",
+   "capital": {
+    "name": "Zoalbas",
+    "why": "Seat of Naghkrum: Nothingness Peninsula."
+   }
+  },
+  {
+   "key": "noaldel",
+   "tag": "NLD",
+   "kind": "rudthel",
+   "code": "H",
+   "peoples": {
+    "rudthel": 1
+   },
+   "politicalForm": "house",
+   "population": 8000,
+   "governmentNote": "Each house is ruled by its eldest, who answers only to the Night Court.",
+   "focusTier": "shared",
+   "focusTree": "shared_rudthel",
+   "mechanics": [],
+   "extent": "inland of the Blackton coast (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.7,
+    "mult": {
+     "knights": 2,
+     "riders": 0.5,
+     "siege": 0
+    },
+    "sea": 0.3,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Noaldelese",
+   "capital": {
+    "name": "Kuthamur",
+    "why": "Seat of Noaldel: inland of the Blackton coast."
+   }
+  },
+  {
+   "key": "gull_kingdom",
+   "tag": "GLL",
+   "kind": "venkir",
+   "code": "R",
+   "peoples": {
+    "venkir": 1
+   },
+   "politicalForm": "clan",
+   "population": 15000,
+   "governmentNote": "The roost-mother of the highest ledge rules the cliff.",
+   "focusTier": "shared",
+   "focusTree": "shared_venkir",
+   "mechanics": [],
+   "extent": "its drawn cliffs in Belonton's isles (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_warband"
+   },
+   "army": {
+    "martial": 1,
+    "mult": {
+     "riders": 3
+    },
+    "sea": 0,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Gullish",
+   "capital": {
+    "name": "Tirenterrek",
+    "why": "Seat of The Gull Kingdom: its drawn cliffs in Belonton's isles."
+   }
+  },
+  {
+   "key": "abyss",
+   "tag": "ABY",
+   "kind": "lone_powers",
+   "code": "H",
+   "peoples": {
+    "rokas_people": 1
+   },
+   "politicalForm": "household",
+   "population": 10000,
+   "governmentNote": "Roka is served in his great castle; his people keep apart and gather only at his hall.",
+   "focusTier": "shared",
+   "focusTree": "shared_lone_powers",
+   "mechanics": [],
+   "extent": "the Abyss floor (2 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.8,
+    "sea": 0,
+    "garrison": 0.3,
+    "xp": 0
+   },
+   "adjective": "Abyssal",
+   "capital": {
+    "name": "Roka's Hall",
+    "why": "Seat of The Abyss: the Abyss floor."
+   }
+  },
+  {
+   "key": "noquis",
+   "tag": "NOQ",
+   "kind": "taxum",
+   "code": "V",
+   "peoples": {
+    "taxum": 1
+   },
+   "politicalForm": "order",
+   "population": 15000,
+   "governmentNote": "The school is ruled by its readers, who choose one Keeper of the Books.",
+   "focusTier": "shared",
+   "focusTree": "shared_taxum",
+   "mechanics": [],
+   "extent": "Unlo isle (Elzon's book of names) (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": [
+     "libraries"
+    ]
+   },
+   "army": {
+    "martial": 0.5,
+    "mult": {
+     "siege": 1.5,
+     "knights": 0
+    },
+    "sea": 0.5,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Noquisian",
+   "capital": {
+    "name": "Xulaul",
+    "why": "Seat of Noquis: Unlo isle (Elzon's book of names)."
+   }
+  },
+  {
+   "key": "zhavokh",
+   "tag": "ZHA",
+   "kind": "zhavesh",
+   "code": "V",
+   "peoples": {
+    "zhavesh": 1
+   },
+   "politicalForm": "hold",
+   "population": 20000,
+   "governmentNote": "The wraiths of one fire follow the oldest of them.",
+   "focusTier": "shared",
+   "focusTree": "shared_zhavesh",
+   "mechanics": [],
+   "extent": "Vokh-Gul and Vokh-Ashkar (2 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": [],
+    "land": "zin_gd_grave_muster"
+   },
+   "army": {
+    "martial": 1,
+    "sea": 0,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Zhavokhian",
+   "capital": {
+    "name": "Khazel-Khazu",
+    "why": "Seat of Zhavokh: Vokh-Gul and Vokh-Ashkar."
+   }
+  },
+  {
+   "key": "khrazael",
+   "tag": "KHR",
+   "kind": "hoolshiin",
+   "code": "H",
+   "peoples": {
+    "hoolshiin": 1
+   },
+   "politicalForm": "hold",
+   "population": 3000,
+   "governmentNote": "The glass-born of one strike follow the first to rise from it.",
+   "focusTier": "shared",
+   "focusTree": "shared_hoolshiin",
+   "mechanics": [],
+   "extent": "Fornia isle (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 0,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Khrazaelish",
+   "capital": {
+    "name": "Shelooshil",
+    "why": "Seat of Khrazael: Fornia isle."
+   }
+  },
+  {
+   "key": "krittik",
+   "tag": "KRT",
+   "kind": "goblins",
+   "code": "R",
+   "peoples": {
+    "goblins": 1
+   },
+   "politicalForm": "clan",
+   "population": 60000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_warrens",
+   "mechanics": [],
+   "extent": "east end of the Mirolon Mountains (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.3,
+    "mult": {
+     "riders": 2,
+     "siege": 1.5
+    },
+    "sea": 0.5,
+    "garrison": -0.1,
+    "xp": 0.05
+   },
+   "adjective": "Krittikian",
+   "capital": {
+    "name": "Izedor",
+    "why": "Seat of Krittik: east end of the Mirolon Mountains."
+   }
+  },
+  {
+   "key": "vengaron",
+   "tag": "VNG",
+   "kind": "venkir",
+   "code": "R",
+   "peoples": {
+    "venkir": 1
+   },
+   "politicalForm": "clan",
+   "population": 15000,
+   "governmentNote": "The roost-mother of the highest ledge rules the cliff.",
+   "focusTier": "shared",
+   "focusTree": "shared_venkir",
+   "mechanics": [],
+   "extent": "Dolgarunon isle (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_warband"
+   },
+   "army": {
+    "martial": 1,
+    "mult": {
+     "riders": 3
+    },
+    "sea": 0,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Vengaronian",
+   "capital": {
+    "name": "Kivensitre",
+    "why": "Seat of Vengaron: Dolgarunon isle."
+   }
+  },
+  {
+   "key": "mohelin",
+   "tag": "MOH",
+   "kind": "gwyrrith",
+   "code": "T",
+   "peoples": {
+    "gwyrrith": 1
+   },
+   "politicalForm": "league",
+   "population": 25000,
+   "governmentNote": "A coil of elders rules each fen; the eldest skin speaks.",
+   "focusTier": "shared",
+   "focusTree": "shared_gwyrrith",
+   "mechanics": [],
+   "extent": "east edge of the Great Swamp (Hiravorn's keepers) (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "rangers": 3,
+     "sea": 0.5,
+     "knights": 0
+    },
+    "sea": 1,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Mohelinian",
+   "capital": {
+    "name": "Siredor",
+    "why": "Seat of Mohelin: east edge of the Great Swamp (Hiravorn's keepers)."
+   }
+  },
+  {
+   "key": "zhen",
+   "tag": "ZHN",
+   "kind": "arcanists",
+   "code": "T",
+   "peoples": {
+    "arcanists": 1
+   },
+   "politicalForm": "council",
+   "population": 4000,
+   "governmentNote": "Not known outside the hills.",
+   "focusTier": "shared",
+   "focusTree": "shared_arcanists",
+   "mechanics": [],
+   "extent": "north foot of the Lozo Heights (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.5,
+    "mult": {
+     "siege": 1,
+     "knights": 0
+    },
+    "sea": 0,
+    "garrison": 0.2,
+    "xp": 0
+   },
+   "adjective": "Zhenese",
+   "capital": {
+    "name": "Nimetume",
+    "why": "Seat of Zhen: north foot of the Lozo Heights."
+   }
+  },
+  {
+   "key": "medek",
+   "tag": "MDK",
+   "kind": "dwarf_goblins",
+   "code": "T",
+   "peoples": {
+    "dwarf_goblins": 1
+   },
+   "politicalForm": "league",
+   "population": 30000,
+   "governmentNote": "Boss-warrens with no king: each cave obeys the boss who receives what the travellers bring and gives iron to the smiths; bound labourers work the caves.",
+   "focusTier": "shared",
+   "focusTree": "shared_north_lands",
+   "mechanics": [],
+   "extent": "Medek isle (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "hill": 2,
+     "heavy": 1.5,
+     "siege": 1.5
+    },
+    "sea": 0,
+    "garrison": 0.1,
+    "xp": 0
+   },
+   "adjective": "Medekese",
+   "capital": {
+    "name": "Kurst",
+    "why": "Seat of Medek: Medek isle."
+   }
+  },
+  {
+   "key": "filion",
+   "tag": "FIL",
+   "kind": "nyelith",
+   "code": "H",
+   "peoples": {
+    "nyelith": 1
+   },
+   "politicalForm": "council",
+   "population": 60000,
+   "governmentNote": "The eldest of the held souls speaks for the shore; the others keep still.",
+   "focusTier": "shared",
+   "focusTree": "shared_nyelith",
+   "mechanics": [],
+   "extent": "the Lost Lands under the Herrodon crest (3 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": [],
+    "land": "zin_gd_grave_muster"
+   },
+   "army": {
+    "martial": 0.8,
+    "sea": 0,
+    "garrison": 0.4,
+    "xp": 0,
+    "share": 0.3
+   },
+   "adjective": "Filionian",
+   "capital": {
+    "name": "Nerilaethiel",
+    "why": "Seat of Filion: the Lost Lands under the Herrodon crest."
+   }
+  },
+  {
+   "key": "isemkei",
+   "tag": "ISM",
+   "kind": "iselwen",
+   "code": "V",
+   "peoples": {
+    "iselwen": 1
+   },
+   "politicalForm": "council",
+   "population": 5000,
+   "governmentNote": "A circle of readers; the one who has given the most true counsel presides.",
+   "focusTier": "shared",
+   "focusTree": "shared_iselwen",
+   "mechanics": [],
+   "extent": "the Magic Islands (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.6,
+    "sea": 0,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Isemkeian",
+   "capital": {
+    "name": "Elhul",
+    "why": "Seat of Isemkei: the Magic Islands."
+   }
+  },
+  {
+   "key": "thylumi",
+   "tag": "THY",
+   "kind": "lumwen",
+   "code": "T",
+   "peoples": {
+    "lumwen": 1
+   },
+   "politicalForm": "commune",
+   "population": 20000,
+   "governmentNote": "The hive decides as one.",
+   "focusTier": "shared",
+   "focusTree": "shared_lumwen",
+   "mechanics": [],
+   "extent": "Mushroom Head (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.7,
+    "sea": 0,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Thylumian",
+   "capital": {
+    "name": "Liyelelim",
+    "why": "Seat of Thylumi: Mushroom Head."
+   }
+  },
+  {
+   "key": "zilmora",
+   "tag": "ZIL",
+   "kind": "gwyrrith",
+   "code": "V",
+   "peoples": {
+    "gwyrrith": 1
+   },
+   "politicalForm": "league",
+   "population": 25000,
+   "governmentNote": "A coil of elders rules each fen; the eldest skin speaks.",
+   "focusTier": "shared",
+   "focusTree": "shared_gwyrrith",
+   "mechanics": [],
+   "extent": "Zilin Fens (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "rangers": 3,
+     "sea": 0.5,
+     "knights": 0
+    },
+    "sea": 1,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Zilmorani",
+   "capital": {
+    "name": "Thelmekesseth",
+    "why": "Seat of Zilmora: Zilin Fens."
+   }
+  },
+  {
+   "key": "mishaleth",
+   "tag": "MIH",
+   "kind": "selaar",
+   "code": "V",
+   "peoples": {
+    "selaar": 1
+   },
+   "politicalForm": "moot",
+   "population": 15000,
+   "governmentNote": "The one who sheds the widest crown speaks at the moot.",
+   "focusTier": "shared",
+   "focusTree": "shared_selaar",
+   "mechanics": [],
+   "extent": "the Fallen Forest's south edge (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "riders": 2,
+     "rangers": 1
+    },
+    "sea": 0,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Mishalethian",
+   "capital": {
+    "name": "Sooravelsaa",
+    "why": "Seat of Mishaleth: the Fallen Forest's south edge."
+   }
+  },
+  {
+   "key": "ilathel",
+   "tag": "ILA",
+   "kind": "meqqar",
+   "code": "T",
+   "peoples": {
+    "meqqar": 1
+   },
+   "politicalForm": "league",
+   "population": 15000,
+   "governmentNote": "The largest shell of a shore keeps its toll.",
+   "focusTier": "shared",
+   "focusTree": "shared_meqqar",
+   "mechanics": [],
+   "extent": "Lake Lozo (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "heavy": 2,
+     "sea": 1
+    },
+    "sea": 1,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Ilathelian",
+   "capital": {
+    "name": "Melqatarreq",
+    "why": "Seat of Ilathel: Lake Lozo."
+   }
+  },
+  {
+   "key": "dlomntod",
+   "tag": "DLO",
+   "kind": "streimai",
+   "code": "R",
+   "peoples": {
+    "streimai": 1
+   },
+   "politicalForm": "league",
+   "population": 30000,
+   "governmentNote": "The tide hall chooses a Pilot of the Hall for each season.",
+   "focusTier": "shared",
+   "focusTree": "shared_streimai",
+   "mechanics": [],
+   "extent": "Dlomntod isle (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "sea": 3,
+     "knights": 0
+    },
+    "sea": 2,
+    "garrison": -0.05,
+    "xp": 0.05
+   },
+   "adjective": "Dlomntodi",
+   "capital": {
+    "name": "Velmalorvai",
+    "why": "Seat of Dlomntod: Dlomntod isle."
+   }
+  },
+  {
+   "key": "aelisiel",
+   "tag": "AEL",
+   "kind": "chalgwyn",
+   "code": "V",
+   "peoples": {
+    "chalgwyn": 1
+   },
+   "politicalForm": "wardenship",
+   "population": 6000,
+   "governmentNote": "Each grove is kept by its eldest keeper, who answers to the spring.",
+   "focusTier": "shared",
+   "focusTree": "shared_chalgwyn",
+   "mechanics": [],
+   "extent": "Zilin Forests (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.7,
+    "sea": 0,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Aelisielese",
+   "capital": {
+    "name": "Olhae",
+    "why": "Seat of Aelisiel: Zilin Forests."
+   }
+  },
+  {
+   "key": "neshil",
+   "tag": "NSH",
+   "kind": "venkir",
+   "code": "R",
+   "peoples": {
+    "venkir": 1
+   },
+   "politicalForm": "clan",
+   "population": 15000,
+   "governmentNote": "The roost-mother of the highest ledge rules the cliff.",
+   "focusTier": "shared",
+   "focusTree": "shared_venkir",
+   "mechanics": [],
+   "extent": "Neshil isle (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_warband"
+   },
+   "army": {
+    "martial": 1,
+    "mult": {
+     "riders": 3
+    },
+    "sea": 0,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Neshilish",
+   "capital": {
+    "name": "Tekkakishte",
+    "why": "Seat of Neshil: Neshil isle."
+   }
+  },
+  {
+   "key": "darkhere",
+   "tag": "DAE",
+   "kind": "ulvkarn",
+   "code": "R",
+   "peoples": {
+    "ulvkarn": 1
+   },
+   "politicalForm": "clan",
+   "population": 15000,
+   "governmentNote": "The clan follows the one who has run the most moons.",
+   "focusTier": "shared",
+   "focusTree": "shared_ulvkarn",
+   "mechanics": [],
+   "extent": "Forests of Darkhere (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_warband"
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "rangers": 2.5,
+     "hill": 1.5,
+     "knights": 0
+    },
+    "sea": 0.3,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Darkherean",
+   "capital": {
+    "name": "Masetume",
+    "why": "Seat of Darkhere: Forests of Darkhere."
+   }
+  },
+  {
+   "key": "ghurgorak",
+   "tag": "GHU",
+   "kind": "orcs",
+   "code": "R",
+   "peoples": {
+    "orcs": 1
+   },
+   "politicalForm": "clan",
+   "population": 120000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_orc_warbands",
+   "mechanics": [],
+   "extent": "western Reeto Heights (2 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.2,
+    "mult": {
+     "riders": 1.5,
+     "siege": 1
+    },
+    "sea": 0.5,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Ghurgorakese",
+   "capital": {
+    "name": "Lithafas",
+    "why": "Seat of Ghurgorak: western Reeto Heights."
+   }
+  },
+  {
+   "key": "ergos",
+   "tag": "ERG",
+   "kind": "lone_powers",
+   "code": "H",
+   "peoples": {
+    "devils": 1
+   },
+   "politicalForm": "household",
+   "population": 5000,
+   "governmentNote": "The devil of Ergos rules its thralls by fear.",
+   "focusTier": "shared",
+   "focusTree": "shared_lone_powers",
+   "mechanics": [],
+   "extent": "Ergos caldera (holds the Ergos Throat) (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.8,
+    "sea": 0,
+    "garrison": 0.3,
+    "xp": 0
+   },
+   "adjective": "Ergosish",
+   "capital": {
+    "name": "Casnamo",
+    "why": "Seat of Ergos: Ergos caldera (holds the Ergos Throat)."
+   }
+  },
+  {
+   "key": "bruunar",
+   "tag": "BUU",
+   "kind": "tiruun",
+   "code": "T",
+   "peoples": {
+    "tiruun": 1
+   },
+   "politicalForm": "hold",
+   "population": 4000,
+   "governmentNote": "The eldest giant of a pass keeps its toll and speaks for its hold.",
+   "focusTier": "shared",
+   "focusTree": "shared_giant_holds",
+   "mechanics": [],
+   "extent": "the Melty pocket (holds the Melty Pass) (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 0,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Bruunarese",
+   "capital": {
+    "name": "Hoorunogorun",
+    "why": "Seat of Bruunar: the Melty pocket (holds the Melty Pass)."
+   }
+  },
+  {
+   "key": "burndrik",
+   "tag": "BUD",
+   "kind": "goblins",
+   "code": "T",
+   "peoples": {
+    "goblins": 1
+   },
+   "politicalForm": "clan",
+   "population": 60000,
+   "governmentNote": "A warren-valley under a hobgoblin chief.",
+   "focusTier": "shared",
+   "focusTree": "shared_warrens",
+   "mechanics": [],
+   "extent": "hot springs above the Hot Lake (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.3,
+    "mult": {
+     "riders": 2,
+     "siege": 1.5
+    },
+    "sea": 0.5,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Burndrikian",
+   "capital": {
+    "name": "Murkaer",
+    "why": "Seat of Burndrik: hot springs above the Hot Lake."
+   }
+  },
+  {
+   "key": "melmeq",
+   "tag": "MLM",
+   "kind": "meqqar",
+   "code": "T",
+   "peoples": {
+    "meqqar": 1
+   },
+   "politicalForm": "league",
+   "population": 15000,
+   "governmentNote": "The largest shell of a shore keeps its toll.",
+   "focusTier": "shared",
+   "focusTree": "shared_meqqar",
+   "mechanics": [],
+   "extent": "Hot Lake Reeds (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "heavy": 2,
+     "sea": 1
+    },
+    "sea": 1,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Melmeqi",
+   "capital": {
+    "name": "Qorakortek",
+    "why": "Seat of Melmeq: Hot Lake Reeds."
+   }
+  },
+  {
+   "key": "nurolena",
+   "tag": "NUR",
+   "kind": "nuurlen",
+   "code": "T",
+   "peoples": {
+    "nuurlen": 1
+   },
+   "politicalForm": "commune",
+   "population": 10000,
+   "governmentNote": "The spinners of a forest choose a Silk-Mother each season.",
+   "focusTier": "shared",
+   "focusTree": "shared_nuurlen",
+   "mechanics": [],
+   "extent": "Flaming Forests (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.7,
+    "sea": 0,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Nurolenan",
+   "capital": {
+    "name": "Alfaeruvel",
+    "why": "Seat of Nurolena: Flaming Forests."
+   }
+  },
+  {
+   "key": "kaaloor",
+   "tag": "KAA",
+   "kind": "ushkaal",
+   "code": "H",
+   "peoples": {
+    "ushkaal": 1
+   },
+   "politicalForm": "household",
+   "population": 20000,
+   "governmentNote": "The Brood-Mother rules the brood.",
+   "focusTier": "shared",
+   "focusTree": "shared_ushkaal",
+   "mechanics": [],
+   "extent": "deep Obmi Jungle (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 0,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Kaaloorish",
+   "capital": {
+    "name": "Ushekshakku",
+    "why": "Seat of Kaaloor: deep Obmi Jungle."
+   }
+  },
+  {
+   "key": "rakhool",
+   "tag": "RAK",
+   "kind": "suunaq",
+   "code": "R",
+   "peoples": {
+    "suunaq": 1
+   },
+   "politicalForm": "clan",
+   "population": 20000,
+   "governmentNote": "The band follows whoever led the last good night march.",
+   "focusTier": "shared",
+   "focusTree": "shared_suunaq",
+   "mechanics": [],
+   "extent": "Alodale Desert (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_warband"
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "riders": 3
+    },
+    "sea": 0,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Rakhoolish",
+   "capital": {
+    "name": "Rekhihuul",
+    "why": "Seat of Rakhool: Alodale Desert."
+   }
+  },
+  {
+   "key": "nurathis",
+   "tag": "NUA",
+   "kind": "nurioth",
+   "code": "H",
+   "peoples": {
+    "nurioth": 1
+   },
+   "politicalForm": "confederation",
+   "population": 25000,
+   "governmentNote": "A vent is ruled by the one who hatched nearest its heart.",
+   "focusTier": "shared",
+   "focusTree": "shared_nurioth",
+   "mechanics": [],
+   "extent": "Rhachia Fires (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "heavy": 1.5
+    },
+    "sea": 0.3,
+    "garrison": 0.15,
+    "xp": 0.05
+   },
+   "adjective": "Nurathisi",
+   "capital": {
+    "name": "Hesunrusk",
+    "why": "Seat of Nurathis: Rhachia Fires."
+   }
+  },
+  {
+   "key": "dunorum",
+   "tag": "DNR",
+   "kind": "dunorar",
+   "code": "T",
+   "peoples": {
+    "dunorar": 1
+   },
+   "politicalForm": "hold",
+   "population": 3000,
+   "governmentNote": "The master of the hottest forge rules the mountain.",
+   "focusTier": "shared",
+   "focusTree": "shared_dunorar",
+   "mechanics": [],
+   "extent": "Drak Furnace (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 0,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Dunorumi",
+   "capital": {
+    "name": "Urmaarobruun",
+    "why": "Seat of Dunorum: Drak Furnace."
+   }
+  },
+  {
+   "key": "khaarbaaz",
+   "tag": "KHB",
+   "kind": "baazir",
+   "code": "R",
+   "peoples": {
+    "baazir": 1
+   },
+   "politicalForm": "clan",
+   "population": 6000,
+   "governmentNote": "The riders of an eyrie choose their Eyrie-Lord from the oldest bonded pairs.",
+   "focusTier": "shared",
+   "focusTree": "shared_baazir",
+   "mechanics": [],
+   "extent": "Ernois Mountains (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_horse_and_lance"
+   },
+   "army": {
+    "martial": 1,
+    "mult": {
+     "riders": 2,
+     "knights": 1.5,
+     "hill": 0
+    },
+    "sea": 0,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Khaarbaazian",
+   "capital": {
+    "name": "Aviintiizar",
+    "why": "Seat of Khaarbaaz: Ernois Mountains."
+   }
+  },
+  {
+   "key": "rhumarae",
+   "tag": "RHM",
+   "kind": "esiroth",
+   "code": "V",
+   "peoples": {
+    "esiroth": 1
+   },
+   "politicalForm": "confederation",
+   "population": 70000,
+   "governmentNote": "The herd follows the lead mare, and the herds meet at the spring grazing.",
+   "focusTier": "shared",
+   "focusTree": "shared_esiroth",
+   "mechanics": [],
+   "extent": "southern Delbiz Grasslands (2 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": [],
+    "land": "zin_gd_horse_and_lance"
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "riders": 4,
+     "knights": 0.3,
+     "siege": 0
+    },
+    "sea": 0,
+    "garrison": 0.05,
+    "xp": 0.05
+   },
+   "adjective": "Rhumaraean",
+   "capital": {
+    "name": "Rahelisiha",
+    "why": "Seat of Rhumarae: southern Delbiz Grasslands."
+   }
+  },
+  {
+   "key": "barzoth",
+   "tag": "BRZ",
+   "kind": "kaar",
+   "code": "H",
+   "peoples": {
+    "kaar": 1
+   },
+   "politicalForm": "order",
+   "population": 5000,
+   "governmentNote": "Not known: the Kaar keep whatever order they last received.",
+   "focusTier": "shared",
+   "focusTree": "shared_kaar",
+   "mechanics": [],
+   "extent": "the Barzoth ruin by Erco's Kalioth (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 0,
+    "garrison": 0.35,
+    "xp": 0
+   },
+   "adjective": "Barzothian",
+   "capital": {
+    "name": "Litedor",
+    "why": "Seat of Barzoth: the Barzoth ruin by Erco's Kalioth."
+   }
+  },
+  {
+   "key": "sheekhadar",
+   "tag": "SHH",
+   "kind": "koldrok",
+   "code": "R",
+   "peoples": {
+    "koldrok": 1
+   },
+   "politicalForm": "clan",
+   "population": 25000,
+   "governmentNote": "The heaviest troll of a glacier leads it until the thaw.",
+   "focusTier": "shared",
+   "focusTree": "shared_troll_lands",
+   "mechanics": [],
+   "extent": "Woqood Spires (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.1,
+    "sea": 0.5,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Sheekhadarese",
+   "capital": {
+    "name": "Kauraul",
+    "why": "Seat of Sheekhadar: Woqood Spires."
+   }
+  },
+  {
+   "key": "nuurkhaar",
+   "tag": "NUU",
+   "kind": "nurioth",
+   "code": "H",
+   "peoples": {
+    "nurioth": 1
+   },
+   "politicalForm": "confederation",
+   "population": 25000,
+   "governmentNote": "A vent is ruled by the one who hatched nearest its heart.",
+   "focusTier": "shared",
+   "focusTree": "shared_nurioth",
+   "mechanics": [],
+   "extent": "Reeto Fire spur (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "heavy": 1.5
+    },
+    "sea": 0.3,
+    "garrison": 0.15,
+    "xp": 0.05
+   },
+   "adjective": "Nuurkhaarese",
+   "capital": {
+    "name": "Ulanedor",
+    "why": "Seat of Nuurkhaar: Reeto Fire spur."
+   }
+  },
+  {
+   "key": "zaahduum",
+   "tag": "ZAA",
+   "kind": "kaar",
+   "code": "H",
+   "peoples": {
+    "kaar": 1
+   },
+   "politicalForm": "order",
+   "population": 10000,
+   "governmentNote": "Not known: the Kaar keep whatever order they last received.",
+   "focusTier": "shared",
+   "focusTree": "shared_kaar",
+   "mechanics": [],
+   "extent": "caves of the southern Noris Desert belt (2 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 0,
+    "garrison": 0.35,
+    "xp": 0
+   },
+   "adjective": "Zaahduumi",
+   "capital": {
+    "name": "Viik-Leb",
+    "why": "Seat of Zaahduum: caves of the southern Noris Desert belt."
+   }
+  },
+  {
+   "key": "shachihata",
+   "tag": "SHC",
+   "kind": "lone_powers",
+   "code": "H",
+   "peoples": {
+    "demons": 1
+   },
+   "politicalForm": "household",
+   "population": 10000,
+   "governmentNote": "The march is held by the strongest of the Shachihata, who answers to no lord of the Nether.",
+   "focusTier": "shared",
+   "focusTree": "shared_lone_powers",
+   "mechanics": [],
+   "extent": "the Line of Sun rim (2 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.8,
+    "sea": 0,
+    "garrison": 0.3,
+    "xp": 0
+   },
+   "adjective": "Shachihatani",
+   "capital": {
+    "name": "Tumasul",
+    "why": "Seat of Shachihata: the Line of Sun rim."
+   }
+  },
+  {
+   "key": "atssuun",
+   "tag": "ATS",
+   "kind": "suunaq",
+   "code": "R",
+   "peoples": {
+    "suunaq": 1
+   },
+   "politicalForm": "clan",
+   "population": 20000,
+   "governmentNote": "The band follows whoever led the last good night march.",
+   "focusTier": "shared",
+   "focusTree": "shared_suunaq",
+   "mechanics": [],
+   "extent": "north margin of the dune sea (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_warband"
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "riders": 3
+    },
+    "sea": 0,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Atssuunian",
+   "capital": {
+    "name": "Kutsek",
+    "why": "Seat of Atssuun: north margin of the dune sea."
+   }
+  },
+  {
+   "key": "lebshiin",
+   "tag": "LBS",
+   "kind": "hoolshiin",
+   "code": "H",
+   "peoples": {
+    "hoolshiin": 1
+   },
+   "politicalForm": "hold",
+   "population": 3000,
+   "governmentNote": "The glass-born of one strike follow the first to rise from it.",
+   "focusTier": "shared",
+   "focusTree": "shared_hoolshiin",
+   "mechanics": [],
+   "extent": "white dunes at the Hardtmuth foot (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 0,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Lebshiinese",
+   "capital": {
+    "name": "Dusenkrooma",
+    "why": "Seat of Lebshiin: white dunes at the Hardtmuth foot."
+   }
+  },
+  {
+   "key": "dwaarqaad",
+   "tag": "DWA",
+   "kind": "shemaar",
+   "code": "H",
+   "peoples": {
+    "shemaar": 1
+   },
+   "politicalForm": "order",
+   "population": 4000,
+   "governmentNote": "The pride's eldest keeps the riddle and the watch.",
+   "focusTier": "shared",
+   "focusTree": "shared_shemaar",
+   "mechanics": [],
+   "extent": "the sealed tomb plateau (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 0,
+    "garrison": 0.3,
+    "xp": 0
+   },
+   "adjective": "Dwaarqaadish",
+   "capital": {
+    "name": "Daqqaad",
+    "why": "Seat of Dwaarqaad: the sealed tomb plateau."
+   }
+  },
+  {
+   "key": "ashnuur",
+   "tag": "ASH",
+   "kind": "nurioth",
+   "code": "R",
+   "peoples": {
+    "nurioth": 1
+   },
+   "politicalForm": "confederation",
+   "population": 25000,
+   "governmentNote": "A vent is ruled by the one who hatched nearest its heart.",
+   "focusTier": "shared",
+   "focusTree": "shared_nurioth",
+   "mechanics": [],
+   "extent": "vent valley under the Fire Mountain (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "heavy": 1.5
+    },
+    "sea": 0.3,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Ashnuurese",
+   "capital": {
+    "name": "Fesikothi",
+    "why": "Seat of Ashnuur: vent valley under the Fire Mountain."
+   }
+  },
+  {
+   "key": "yaalkhoor",
+   "tag": "YLK",
+   "kind": "tzurkan",
+   "code": "H",
+   "peoples": {
+    "tzurkan": 1
+   },
+   "politicalForm": "house",
+   "population": 15000,
+   "governmentNote": "The Horn Court sits at the centre of the oldest maze.",
+   "focusTier": "shared",
+   "focusTree": "shared_tzurkan",
+   "mechanics": [],
+   "extent": "gorge-maze of the Noris Wadi (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 0,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Yaalkhoorian",
+   "capital": {
+    "name": "Nomgar",
+    "why": "Seat of Yaalkhoor: gorge-maze of the Noris Wadi."
+   }
+  },
+  {
+   "key": "selbaaz",
+   "tag": "SEB",
+   "kind": "baazir",
+   "code": "T",
+   "peoples": {
+    "baazir": 1
+   },
+   "politicalForm": "clan",
+   "population": 6000,
+   "governmentNote": "The riders of an eyrie choose their Eyrie-Lord from the oldest bonded pairs.",
+   "focusTier": "shared",
+   "focusTree": "shared_baazir",
+   "mechanics": [],
+   "extent": "Hardtmuth western foothills (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": [],
+    "land": "zin_gd_horse_and_lance"
+   },
+   "army": {
+    "martial": 1,
+    "mult": {
+     "riders": 2,
+     "knights": 1.5,
+     "hill": 0
+    },
+    "sea": 0,
+    "garrison": 0.05,
+    "xp": 0.05
+   },
+   "adjective": "Selbaazish",
+   "capital": {
+    "name": "Razhintarun",
+    "why": "Seat of Selbaaz: Hardtmuth western foothills."
+   }
+  },
+  {
+   "key": "lunts",
+   "tag": "LUN",
+   "kind": "goblins",
+   "code": "R",
+   "peoples": {
+    "goblins": 1
+   },
+   "politicalForm": "clan",
+   "population": 60000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_warrens",
+   "mechanics": [],
+   "extent": "Hol's Great Volcano (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.3,
+    "mult": {
+     "riders": 2,
+     "siege": 1.5
+    },
+    "sea": 0.5,
+    "garrison": -0.1,
+    "xp": 0.05
+   },
+   "adjective": "Luntish",
+   "capital": {
+    "name": "Drikhatik",
+    "why": "Seat of The Lunts: Hol's Great Volcano."
+   }
+  },
+  {
+   "key": "hailasang",
+   "tag": "HLS",
+   "kind": "nurioth",
+   "code": "T",
+   "peoples": {
+    "nurioth": 1
+   },
+   "politicalForm": "confederation",
+   "population": 25000,
+   "governmentNote": "A vent is ruled by the one who hatched nearest its heart.",
+   "focusTier": "shared",
+   "focusTree": "shared_nurioth",
+   "mechanics": [],
+   "extent": "the Good Volcanoes (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "heavy": 1.5
+    },
+    "sea": 0.3,
+    "garrison": 0.05,
+    "xp": 0.05
+   },
+   "adjective": "Hailasangish",
+   "capital": {
+    "name": "Tiskunthe",
+    "why": "Seat of Hailasang: the Good Volcanoes."
+   }
+  },
+  {
+   "key": "alangsol",
+   "tag": "ALN",
+   "kind": "baazir",
+   "code": "V",
+   "peoples": {
+    "baazir": 1
+   },
+   "politicalForm": "clan",
+   "population": 6000,
+   "governmentNote": "The riders of an eyrie choose their Eyrie-Lord from the oldest bonded pairs.",
+   "focusTier": "shared",
+   "focusTree": "shared_baazir",
+   "mechanics": [],
+   "extent": "Sun Mountains (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": [],
+    "land": "zin_gd_horse_and_lance"
+   },
+   "army": {
+    "martial": 1,
+    "mult": {
+     "riders": 2,
+     "knights": 1.5,
+     "hill": 0
+    },
+    "sea": 0,
+    "garrison": 0.05,
+    "xp": 0.05
+   },
+   "adjective": "Alangsolian",
+   "capital": {
+    "name": "Baaladbardul",
+    "why": "Seat of Alangsol: Sun Mountains."
+   }
+  },
+  {
+   "key": "yailanga",
+   "tag": "YAI",
+   "kind": "esiroth",
+   "code": "R",
+   "peoples": {
+    "esiroth": 1
+   },
+   "politicalForm": "confederation",
+   "population": 70000,
+   "governmentNote": "The herd follows the lead mare, and the herds meet at the spring grazing.",
+   "focusTier": "shared",
+   "focusTree": "shared_esiroth",
+   "mechanics": [],
+   "extent": "western Sun Grasslands (2 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_horse_and_lance"
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "riders": 4,
+     "knights": 0.3,
+     "siege": 0
+    },
+    "sea": 0,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Yailangani",
+   "capital": {
+    "name": "Lathero",
+    "why": "Seat of Yailanga: western Sun Grasslands."
+   }
+  },
+  {
+   "key": "laisura",
+   "tag": "LAI",
+   "kind": "chorwyn",
+   "code": "R",
+   "peoples": {
+    "chorwyn": 1
+   },
+   "politicalForm": "fellowship",
+   "population": 20000,
+   "governmentNote": "The revel-master of the summer leads the autumn raids.",
+   "focusTier": "shared",
+   "focusTree": "shared_chorwyn",
+   "mechanics": [],
+   "extent": "Hot Forest (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_warband"
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "rangers": 2,
+     "hill": 1.5,
+     "riders": 1,
+     "knights": 0
+    },
+    "sea": 0.5,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Laisurani",
+   "capital": {
+    "name": "Siramur",
+    "why": "Seat of Laisura: Hot Forest."
+   }
+  },
+  {
+   "key": "ilamola",
+   "tag": "ILM",
+   "kind": "meqqar",
+   "code": "T",
+   "peoples": {
+    "meqqar": 1
+   },
+   "politicalForm": "league",
+   "population": 15000,
+   "governmentNote": "The largest shell of a shore keeps its toll.",
+   "focusTier": "shared",
+   "focusTree": "shared_meqqar",
+   "mechanics": [],
+   "extent": "Sun Lake Shallows (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "heavy": 2,
+     "sea": 1
+    },
+    "sea": 1,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Ilamolani",
+   "capital": {
+    "name": "Teqotaqar",
+    "why": "Seat of Ilamola: Sun Lake Shallows."
+   }
+  },
+  {
+   "key": "sang_tilu",
+   "tag": "STI",
+   "kind": "streimai",
+   "code": "T",
+   "peoples": {
+    "streimai": 1
+   },
+   "politicalForm": "league",
+   "population": 30000,
+   "governmentNote": "The tide hall chooses a Pilot of the Hall for each season.",
+   "focusTier": "shared",
+   "focusTree": "shared_streimai",
+   "mechanics": [],
+   "extent": "Sang Tilu isle (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "sea": 3,
+     "knights": 0
+    },
+    "sea": 2,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Sangi",
+   "capital": {
+    "name": "Dranaul",
+    "why": "Seat of Sang Tilu: Sang Tilu isle."
+   }
+  },
+  {
+   "key": "sukro",
+   "tag": "SUK",
+   "kind": "dunorar",
+   "code": "T",
+   "peoples": {
+    "dunorar": 1
+   },
+   "politicalForm": "hold",
+   "population": 3000,
+   "governmentNote": "The master of the hottest forge rules the mountain.",
+   "focusTier": "shared",
+   "focusTree": "shared_dunorar",
+   "mechanics": [],
+   "extent": "Sukro Mountains (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 0,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Sukrese",
+   "capital": {
+    "name": "Ooloram",
+    "why": "Seat of Sukro: Sukro Mountains."
+   }
+  },
+  {
+   "key": "tariyyan",
+   "tag": "TRY",
+   "kind": "venkir",
+   "code": "R",
+   "peoples": {
+    "venkir": 1
+   },
+   "politicalForm": "clan",
+   "population": 15000,
+   "governmentNote": "The roost-mother of the highest ledge rules the cliff.",
+   "focusTier": "shared",
+   "focusTree": "shared_venkir",
+   "mechanics": [],
+   "extent": "Tariyyan isle (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_warband"
+   },
+   "army": {
+    "martial": 1,
+    "mult": {
+     "riders": 3
+    },
+    "sea": 0,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Tariyyanish",
+   "capital": {
+    "name": "Kishte",
+    "why": "Seat of Tariyyan: Tariyyan isle."
+   }
+  },
+  {
+   "key": "tamoyyan",
+   "tag": "TAM",
+   "kind": "streimai",
+   "code": "T",
+   "peoples": {
+    "streimai": 1
+   },
+   "politicalForm": "league",
+   "population": 30000,
+   "governmentNote": "The tide hall chooses a Pilot of the Hall for each season.",
+   "focusTier": "shared",
+   "focusTree": "shared_streimai",
+   "mechanics": [],
+   "extent": "null (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "sea": 3,
+     "knights": 0
+    },
+    "sea": 2,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Tamoyyanese",
+   "capital": {
+    "name": "Tolvelastrei",
+    "why": "Seat of Tamoyyan: null."
+   }
+  },
+  {
+   "key": "nipalawun",
+   "tag": "NIP",
+   "kind": "streimai",
+   "code": "R",
+   "peoples": {
+    "streimai": 1
+   },
+   "politicalForm": "league",
+   "population": 30000,
+   "governmentNote": "The tide hall chooses a Pilot of the Hall for each season.",
+   "focusTier": "shared",
+   "focusTree": "shared_streimai",
+   "mechanics": [],
+   "extent": "Kamu Kolan isle (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "sea": 3,
+     "knights": 0
+    },
+    "sea": 2,
+    "garrison": -0.05,
+    "xp": 0.05
+   },
+   "adjective": "Nipalawunish",
+   "capital": {
+    "name": "Tarvei",
+    "why": "Seat of Nipalawun: Kamu Kolan isle."
+   }
+  },
+  {
+   "key": "ngiruwa",
+   "tag": "NGI",
+   "kind": "nuurlen",
+   "code": "T",
+   "peoples": {
+    "nuurlen": 1
+   },
+   "politicalForm": "commune",
+   "population": 10000,
+   "governmentNote": "The spinners of a forest choose a Silk-Mother each season.",
+   "focusTier": "shared",
+   "focusTree": "shared_nuurlen",
+   "mechanics": [],
+   "extent": "Light Forests of Yang (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.7,
+    "sea": 0,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Ngiruwan",
+   "capital": {
+    "name": "Silvualnuu",
+    "why": "Seat of Ngiruwa: Light Forests of Yang."
+   }
+  },
+  {
+   "key": "korasuna",
+   "tag": "KOA",
+   "kind": "meqqar",
+   "code": "T",
+   "peoples": {
+    "meqqar": 1
+   },
+   "politicalForm": "league",
+   "population": 15000,
+   "governmentNote": "The largest shell of a shore keeps its toll.",
+   "focusTier": "shared",
+   "focusTree": "shared_meqqar",
+   "mechanics": [],
+   "extent": "Bukonyan lagoon (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "heavy": 2,
+     "sea": 1
+    },
+    "sea": 1,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Korasunani",
+   "capital": {
+    "name": "Ormekk",
+    "why": "Seat of Korasuna: Bukonyan lagoon."
+   }
+  },
+  {
+   "key": "yasohata",
+   "tag": "YAS",
+   "kind": "venkir",
+   "code": "R",
+   "peoples": {
+    "venkir": 1
+   },
+   "politicalForm": "clan",
+   "population": 15000,
+   "governmentNote": "The roost-mother of the highest ledge rules the cliff.",
+   "focusTier": "shared",
+   "focusTree": "shared_venkir",
+   "mechanics": [],
+   "extent": "Yongka Sinya isle (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_warband"
+   },
+   "army": {
+    "martial": 1,
+    "mult": {
+     "riders": 3
+    },
+    "sea": 0,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Yasohatani",
+   "capital": {
+    "name": "Nekkterrek",
+    "why": "Seat of Yasohata: Yongka Sinya isle."
+   }
+  },
+  {
+   "key": "nuwanuwa",
+   "tag": "NUW",
+   "kind": "gwyrrith",
+   "code": "T",
+   "peoples": {
+    "gwyrrith": 1
+   },
+   "politicalForm": "league",
+   "population": 25000,
+   "governmentNote": "A coil of elders rules each fen; the eldest skin speaks.",
+   "focusTier": "shared",
+   "focusTree": "shared_gwyrrith",
+   "mechanics": [],
+   "extent": "Verde Mangroves (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "rangers": 3,
+     "sea": 0.5,
+     "knights": 0
+    },
+    "sea": 1,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Nuwanuwani",
+   "capital": {
+    "name": "Ylwylissen",
+    "why": "Seat of Nuwanuwa: Verde Mangroves."
+   }
+  },
+  {
+   "key": "suyotamo",
+   "tag": "SUY",
+   "kind": "chalgwyn",
+   "code": "T",
+   "peoples": {
+    "chalgwyn": 1
+   },
+   "politicalForm": "wardenship",
+   "population": 6000,
+   "governmentNote": "Each grove is kept by its eldest keeper, who answers to the spring.",
+   "focusTier": "shared",
+   "focusTree": "shared_chalgwyn",
+   "mechanics": [],
+   "extent": "rain-grove of the Wide Mountains (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.7,
+    "sea": 0,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Suyotaman",
+   "capital": {
+    "name": "Henoch",
+    "why": "Seat of Suyotamo: rain-grove of the Wide Mountains."
+   }
+  },
+  {
+   "key": "rongayaso",
+   "tag": "RON",
+   "kind": "nurioth",
+   "code": "H",
+   "peoples": {
+    "nurioth": 1
+   },
+   "politicalForm": "confederation",
+   "population": 25000,
+   "governmentNote": "A vent is ruled by the one who hatched nearest its heart.",
+   "focusTier": "shared",
+   "focusTree": "shared_nurioth",
+   "mechanics": [],
+   "extent": "Lua the waking islet (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "heavy": 1.5
+    },
+    "sea": 0.3,
+    "garrison": 0.15,
+    "xp": 0.05
+   },
+   "adjective": "Rongayasan",
+   "capital": {
+    "name": "Oruthfosk",
+    "why": "Seat of Rongayaso: Lua the waking islet."
+   }
+  },
+  {
+   "key": "poolho",
+   "tag": "PLH",
+   "kind": "yeti",
+   "code": "T",
+   "peoples": {
+    "yeti": 1
+   },
+   "politicalForm": "clan",
+   "population": 12000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_yeti_clans",
+   "mechanics": [],
+   "extent": "a northern isle for the drawn Poolho (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "sea": 0,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Poolhese",
+   "capital": {
+    "name": "Drankaer",
+    "why": "Seat of Poolho: a northern isle for the drawn Poolho."
+   }
+  },
+  {
+   "key": "kitodolwai",
+   "tag": "KTD",
+   "kind": "venkir",
+   "code": "R",
+   "peoples": {
+    "venkir": 1
+   },
+   "politicalForm": "clan",
+   "population": 15000,
+   "governmentNote": "The roost-mother of the highest ledge rules the cliff.",
+   "focusTier": "shared",
+   "focusTree": "shared_venkir",
+   "mechanics": [],
+   "extent": "null (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_warband"
+   },
+   "army": {
+    "martial": 1,
+    "mult": {
+     "riders": 3
+    },
+    "sea": 0,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Kitodolwaite",
+   "capital": {
+    "name": "Nirraverrash",
+    "why": "Seat of Kitodolwai: null."
+   }
+  },
+  {
+   "key": "rifaiwe",
+   "tag": "RFW",
+   "kind": "streimai",
+   "code": "T",
+   "peoples": {
+    "streimai": 1
+   },
+   "politicalForm": "league",
+   "population": 30000,
+   "governmentNote": "The tide hall chooses a Pilot of the Hall for each season.",
+   "focusTier": "shared",
+   "focusTree": "shared_streimai",
+   "mechanics": [],
+   "extent": "Margolohu isle (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "sea": 3,
+     "knights": 0
+    },
+    "sea": 2,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Rifaiweish",
+   "capital": {
+    "name": "Stemalorvai",
+    "why": "Seat of Rifaiwe: Margolohu isle."
+   }
+  },
+  {
+   "key": "hapos",
+   "tag": "HAP",
+   "kind": "groonar",
+   "code": "H",
+   "peoples": {
+    "groonar": 1
+   },
+   "politicalForm": "hold",
+   "population": 4000,
+   "governmentNote": "No king; the hold that has thrown the most stones speaks first.",
+   "focusTier": "shared",
+   "focusTree": "shared_giant_holds",
+   "mechanics": [],
+   "extent": "Hapos Mountains on Raerby (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.1,
+    "sea": 0,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Haposian",
+   "capital": {
+    "name": "Maranooloram",
+    "why": "Seat of Hapos: Hapos Mountains on Raerby."
+   }
+  },
+  {
+   "key": "sterrotumai",
+   "tag": "STO",
+   "kind": "kuthar",
+   "code": "H",
+   "peoples": {
+    "kuthar": 1
+   },
+   "politicalForm": "kingdom",
+   "population": 30000,
+   "governmentNote": "A dead king holds court in his barrow-field, with the oath-sworn of his realm around him.",
+   "focusTier": "shared",
+   "focusTree": "shared_kuthar",
+   "mechanics": [],
+   "extent": "Sterrotumai isle (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": [],
+    "land": "zin_gd_grave_muster"
+   },
+   "army": {
+    "martial": 1.2,
+    "sea": 0,
+    "garrison": 0.35,
+    "xp": 0.1,
+    "share": 0.3
+   },
+   "adjective": "Sterrotumaite",
+   "capital": {
+    "name": "Melkogardai",
+    "why": "Seat of Sterrotumai: Sterrotumai isle."
+   }
+  },
+  {
+   "key": "austoklevo",
+   "tag": "AUO",
+   "kind": "ulazek",
+   "code": "H",
+   "peoples": {
+    "ulazek": 1
+   },
+   "politicalForm": "council",
+   "population": 12000,
+   "governmentNote": "Each coven is ruled by its mothers; the covens meet when the bog demands.",
+   "focusTier": "shared",
+   "focusTree": "shared_ulazek",
+   "mechanics": [],
+   "extent": "Austoklevo isle (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.6,
+    "mult": {
+     "rangers": 1.5,
+     "knights": 0
+    },
+    "sea": 0.3,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Austoklevan",
+   "capital": {
+    "name": "Velzukulz",
+    "why": "Seat of Austoklevo: Austoklevo isle."
+   }
+  },
+  {
+   "key": "tathai",
+   "tag": "TTH",
+   "kind": "selaar",
+   "code": "H",
+   "peoples": {
+    "selaar": 1
+   },
+   "politicalForm": "moot",
+   "population": 15000,
+   "governmentNote": "The one who sheds the widest crown speaks at the moot.",
+   "focusTier": "shared",
+   "focusTree": "shared_selaar",
+   "mechanics": [],
+   "extent": "Tath Forests on Adel (1 state).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.9,
+    "mult": {
+     "riders": 2,
+     "rangers": 1
+    },
+    "sea": 0,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Tathaian",
+   "capital": {
+    "name": "Dorratarrel",
+    "why": "Seat of Tathai: Tath Forests on Adel."
+   }
+  },
+  {
+   "key": "tinton",
+   "tag": "TIN",
+   "kind": "koldrok",
+   "code": "R",
+   "peoples": {
+    "koldrok": 1
+   },
+   "politicalForm": "clan",
+   "population": 225000,
+   "governmentNote": "The heaviest troll of a glacier leads it until the thaw.",
+   "focusTier": "shared",
+   "focusTree": "shared_troll_lands",
+   "mechanics": [],
+   "extent": "Tinton (9 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.1,
+    "sea": 0.5,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Tintonese",
+   "capital": {
+    "name": "Lyrim",
+    "why": "Seat of Tinton: Tinton."
+   }
+  },
+  {
+   "key": "ronbo",
+   "tag": "RNB",
+   "kind": "dwarves",
+   "code": "T",
+   "peoples": {
+    "dwarves": 1
+   },
+   "politicalForm": "hold",
+   "population": 80000,
+   "governmentNote": "Each hold obeys the lord of its deepest hall, advised by the masters of the forges.",
+   "focusTier": "shared",
+   "focusTree": "shared_delving_holds",
+   "mechanics": [],
+   "extent": "Ronbo Grasslands (2 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": [
+     "hall_delving",
+     "deep_forges"
+    ],
+    "land": "zin_gd_shield_wall"
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "heavy": 3,
+     "siege": 1.5,
+     "hill": 2,
+     "riders": 0.2,
+     "knights": 0.2
+    },
+    "sea": 0.3,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Ronbese",
+   "capital": {
+    "name": "Durmahruk",
+    "why": "Seat of Ronbo: Ronbo Grasslands."
+   }
+  },
+  {
+   "key": "hornans_kos",
+   "tag": "HRN",
+   "kind": "men",
+   "code": null,
+   "peoples": {
+    "men": 1
+   },
+   "politicalForm": "clan",
+   "population": 360000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_middle_free",
+   "mechanics": [],
+   "extent": "Hornan's Kos (4 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Hornanese",
+   "capital": {
+    "name": "Kharazt Tzalir",
+    "why": "Seat of Hornan's Kos: Hornan's Kos."
+   }
+  },
+  {
+   "key": "arcedor",
+   "tag": "ARO",
+   "kind": "men",
+   "code": "V",
+   "peoples": {
+    "men": 1
+   },
+   "politicalForm": "lordship",
+   "population": 360000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_concord_dominions",
+   "mechanics": [],
+   "extent": "Arcedor (3 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Arcedorese",
+   "capital": {
+    "name": "Tume",
+    "why": "Seat of Arcedor: Arcedor."
+   }
+  },
+  {
+   "key": "leimon",
+   "tag": "LEI",
+   "kind": "men",
+   "code": "V",
+   "peoples": {
+    "men": 1
+   },
+   "politicalForm": "lordship",
+   "population": 480000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_concord_dominions",
+   "mechanics": [],
+   "extent": "Leimon (4 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Leimonish",
+   "capital": {
+    "name": "Masehaf",
+    "why": "Seat of Leimon: Leimon."
+   }
+  },
+  {
+   "key": "infous",
+   "tag": "IFO",
+   "kind": "men",
+   "code": "V",
+   "peoples": {
+    "men": 1
+   },
+   "politicalForm": "lordship",
+   "population": 360000,
+   "governmentNote": "A pass lordship under a Pass-Lord, a chartered dominion of the Oath.",
+   "focusTier": "shared",
+   "focusTree": "shared_concord_dominions",
+   "mechanics": [],
+   "extent": "Infous (3 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Infousese",
+   "capital": {
+    "name": "Saeletume",
+    "why": "Seat of Infous: Infous."
+   }
+  },
+  {
+   "key": "eronola",
+   "tag": "ERO",
+   "kind": "men",
+   "code": "V",
+   "peoples": {
+    "men": 1
+   },
+   "politicalForm": "lordship",
+   "population": 480000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_concord_dominions",
+   "mechanics": [],
+   "extent": "Eronola (4 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Eronolani",
+   "capital": {
+    "name": "Dranetume",
+    "why": "Seat of Eronola: Eronola."
+   }
+  },
+  {
+   "key": "daldar",
+   "tag": "DLD",
+   "kind": "gnomes",
+   "code": "T",
+   "peoples": {
+    "gnomes": 1
+   },
+   "politicalForm": "moot",
+   "population": 40000,
+   "governmentNote": "Every village has one king, who keeps the tally of the pots and crowns the gnome whose pot is full; the villages meet only when they are found.",
+   "focusTier": "shared",
+   "focusTree": "shared_middle_free",
+   "mechanics": [],
+   "extent": "Daldar (2 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.6,
+    "mult": {
+     "hill": 1,
+     "siege": 0.5,
+     "riders": 0.3,
+     "knights": 0
+    },
+    "sea": 0,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Daldarese",
+   "capital": {
+    "name": "Lithard",
+    "why": "Seat of Daldar: Daldar."
+   }
+  },
+  {
+   "key": "perlona",
+   "tag": "PRL",
+   "kind": "men",
+   "code": null,
+   "peoples": {
+    "men": 1
+   },
+   "politicalForm": "march",
+   "population": 240000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_concord_dominions",
+   "mechanics": [],
+   "extent": "Perlona (2 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Perlonani",
+   "capital": {
+    "name": "Doletume",
+    "why": "Seat of Perlona: Perlona."
+   }
+  },
+  {
+   "key": "esiurth",
+   "tag": "ESI",
+   "kind": "tiruun",
+   "code": "T",
+   "peoples": {
+    "tiruun": 1
+   },
+   "politicalForm": "hold",
+   "population": 36000,
+   "governmentNote": "The eldest giant of a pass keeps its toll and speaks for its hold.",
+   "focusTier": "shared",
+   "focusTree": "shared_giant_holds",
+   "mechanics": [],
+   "extent": "Esiurth (9 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 0,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Esiurthian",
+   "capital": {
+    "name": "Oruunogorun",
+    "why": "Seat of Esiurth: Esiurth."
+   }
+  },
+  {
+   "key": "liotus",
+   "tag": "LIO",
+   "kind": "men",
+   "code": null,
+   "peoples": {
+    "men": 1
+   },
+   "politicalForm": "kingdom",
+   "population": 5120000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_east_lands",
+   "mechanics": [],
+   "extent": "Lands of Liotus (32 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Liotusish",
+   "capital": {
+    "name": "Rhemvikia",
+    "why": "Seat of Liotus: Lands of Liotus."
+   }
+  },
+  {
+   "key": "shindor",
+   "tag": "SHN",
+   "kind": "suunaq",
+   "code": "R",
+   "peoples": {
+    "suunaq": 1
+   },
+   "politicalForm": "clan",
+   "population": 240000,
+   "governmentNote": "The band follows whoever led the last good night march.",
+   "focusTier": "shared",
+   "focusTree": "shared_suunaq",
+   "mechanics": [],
+   "extent": "Shindor (12 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": [],
+    "land": "zin_gd_warband"
+   },
+   "army": {
+    "martial": 1.1,
+    "mult": {
+     "riders": 3
+    },
+    "sea": 0,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Shindori",
+   "capital": {
+    "name": "Hesakhoss",
+    "why": "Seat of Shindor: Shindor."
+   }
+  },
+  {
+   "key": "hardfich",
+   "tag": "HRD",
+   "kind": "dunorar",
+   "code": "T",
+   "peoples": {
+    "dunorar": 1
+   },
+   "politicalForm": "hold",
+   "population": 18000,
+   "governmentNote": "The master of the hottest forge rules the mountain.",
+   "focusTier": "shared",
+   "focusTree": "shared_dunorar",
+   "mechanics": [],
+   "extent": "Hardfich (6 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 0,
+    "garrison": 0.05,
+    "xp": 0
+   },
+   "adjective": "Hardfichi",
+   "capital": {
+    "name": "Lithathur",
+    "why": "Seat of Hardfich: Hardfich."
+   }
+  },
+  {
+   "key": "tumo",
+   "tag": "TUO",
+   "kind": "shemaar",
+   "code": "H",
+   "peoples": {
+    "shemaar": 1
+   },
+   "politicalForm": "order",
+   "population": 12000,
+   "governmentNote": "The pride's eldest keeps the riddle and the watch.",
+   "focusTier": "shared",
+   "focusTree": "shared_shemaar",
+   "mechanics": [],
+   "extent": "Tumo (3 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 0,
+    "garrison": 0.3,
+    "xp": 0
+   },
+   "adjective": "Tumese",
+   "capital": {
+    "name": "Dweeqem Nesheem",
+    "why": "Seat of Tumo: Tumo."
+   }
+  },
+  {
+   "key": "luthuus",
+   "tag": "LUT",
+   "kind": "men",
+   "code": null,
+   "peoples": {
+    "men": 1
+   },
+   "politicalForm": "kingdom",
+   "population": 2880000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_east_lands",
+   "mechanics": [],
+   "extent": "Luthuus (18 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Luthuusish",
+   "capital": {
+    "name": "Lebporia",
+    "why": "Seat of Luthuus: Luthuus."
+   }
+  },
+  {
+   "key": "finingrenros",
+   "tag": "FII",
+   "kind": "hoolshiin",
+   "code": "H",
+   "peoples": {
+    "hoolshiin": 1
+   },
+   "politicalForm": "hold",
+   "population": 24000,
+   "governmentNote": "The glass-born of one strike follow the first to rise from it.",
+   "focusTier": "shared",
+   "focusTree": "shared_hoolshiin",
+   "mechanics": [],
+   "extent": "Finingrenros (8 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 0,
+    "garrison": 0.25,
+    "xp": 0
+   },
+   "adjective": "Finingrenrosish",
+   "capital": {
+    "name": "Faspael",
+    "why": "Seat of Finingrenros: Finingrenros."
+   }
+  },
+  {
+   "key": "modhi_rodirik",
+   "tag": "MDH",
+   "kind": "iselwen",
+   "code": "T",
+   "peoples": {
+    "iselwen": 1
+   },
+   "politicalForm": "council",
+   "population": 25000,
+   "governmentNote": "A circle of readers; the one who has given the most true counsel presides.",
+   "focusTier": "shared",
+   "focusTree": "shared_iselwen",
+   "mechanics": [],
+   "extent": "Modhi Rodirik (5 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 0.6,
+    "sea": 0,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Modhite",
+   "capital": {
+    "name": "Dolmu",
+    "why": "Seat of Modhi Rodirik: Modhi Rodirik."
+   }
+  },
+  {
+   "key": "nerivaellora",
+   "tag": "NRV",
+   "kind": "men",
+   "code": null,
+   "peoples": {
+    "elves": 1
+   },
+   "politicalForm": "lordship",
+   "population": 720000,
+   "governmentNote": "Each house is led by its eldest, who answers to the house, never to a crown.",
+   "focusTier": "shared",
+   "focusTree": "shared_middle_free",
+   "mechanics": [],
+   "extent": "the coast forest of the Noloreh shore (6 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Nerivaellorani",
+   "capital": {
+    "name": "Nethaleth",
+    "why": "Seat of Nerivaellora: the coast forest of the Noloreh shore."
+   }
+  },
+  {
+   "key": "skurmoroth",
+   "tag": "SKO",
+   "kind": "orcs",
+   "code": "R",
+   "peoples": {
+    "orcs": 1
+   },
+   "politicalForm": "clan",
+   "population": 240000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_orc_warbands",
+   "mechanics": [],
+   "extent": "the summer pastures of the southern Gigantic range (4 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.2,
+    "mult": {
+     "riders": 1.5,
+     "siege": 1
+    },
+    "sea": 0.5,
+    "garrison": -0.05,
+    "xp": 0.1
+   },
+   "adjective": "Skurmorothian",
+   "capital": {
+    "name": "Ghorzurk",
+    "why": "Seat of Skurmoroth: the summer pastures of the southern Gigantic range."
+   }
+  },
+  {
+   "key": "skribik",
+   "tag": "SKB",
+   "kind": "goblins",
+   "code": "T",
+   "peoples": {
+    "goblins": 1
+   },
+   "politicalForm": "clan",
+   "population": 120000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_warrens",
+   "mechanics": [],
+   "extent": "the outer slope of the range between Kingson and Burrikkrit (2 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.3,
+    "mult": {
+     "riders": 2,
+     "siege": 1.5
+    },
+    "sea": 0.5,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Skribikish",
+   "capital": {
+    "name": "Blikdip",
+    "why": "Seat of Skribik: the outer slope of the range between Kingson and Burrikkrit."
+   }
+  },
+  {
+   "key": "kvitloch",
+   "tag": "KVT",
+   "kind": "men",
+   "code": null,
+   "peoples": {
+    "men": 1
+   },
+   "politicalForm": "lordship",
+   "population": 840000,
+   "governmentNote": "A moot of the hall-heads of the loch, with a speaker chosen each winter.",
+   "focusTier": "shared",
+   "focusTree": "shared_magical_lands",
+   "mechanics": [],
+   "extent": "the white lake under the Great Wall, beside Teste and Medek (7 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Kvitlochian",
+   "capital": {
+    "name": "Jokulhalv",
+    "why": "Seat of Kvitloch: the white lake under the Great Wall, beside Teste and Medek."
+   }
+  },
+  {
+   "key": "naitalor",
+   "tag": "NTL",
+   "kind": "men",
+   "code": null,
+   "peoples": {
+    "men": 1
+   },
+   "politicalForm": "lordship",
+   "population": 1200000,
+   "governmentNote": "A valley commune under Herrodon's protection, run by a moot of farms.",
+   "focusTier": "shared",
+   "focusTree": "shared_magical_lands",
+   "mechanics": [],
+   "extent": "the upper Andos valley inside the Great Wall (10 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Naitalorese",
+   "capital": {
+    "name": "Litemur",
+    "why": "Seat of Naitalor: the upper Andos valley inside the Great Wall."
+   }
+  },
+  {
+   "key": "zarghoroth",
+   "tag": "ZRG",
+   "kind": "orcs",
+   "code": "H",
+   "peoples": {
+    "orcs": 1
+   },
+   "politicalForm": "clan",
+   "population": 420000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_orc_warbands",
+   "mechanics": [],
+   "extent": "the Great Wall's eastern foothills (7 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.2,
+    "mult": {
+     "riders": 1.5,
+     "siege": 1
+    },
+    "sea": 0.5,
+    "garrison": 0.15,
+    "xp": 0.05
+   },
+   "adjective": "Zarghorothi",
+   "capital": {
+    "name": "Braghratz",
+    "why": "Seat of Zarghoroth: the Great Wall's eastern foothills."
+   }
+  },
+  {
+   "key": "living_forest",
+   "tag": "LVF",
+   "kind": "men",
+   "code": null,
+   "peoples": {
+    "elves": 1
+   },
+   "politicalForm": "lordship",
+   "population": 1440000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_magical_lands",
+   "mechanics": [],
+   "extent": "the Living Forest under the Great Wall (12 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Livingese",
+   "capital": {
+    "name": "Aelsarnion",
+    "why": "Seat of Living Forest: the Living Forest under the Great Wall."
+   }
+  },
+  {
+   "key": "vardorn",
+   "tag": "VDN",
+   "kind": "men",
+   "code": null,
+   "peoples": {
+    "elves": 1
+   },
+   "politicalForm": "lordship",
+   "population": 960000,
+   "governmentNote": "The houses of the burned forest, led by the keeper of the oldest sapling.",
+   "focusTier": "shared",
+   "focusTree": "shared_magical_lands",
+   "mechanics": [],
+   "extent": "the Fallen Forest between Lccimio and the Magical Forest (8 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Vardornish",
+   "capital": {
+    "name": "Ornilond",
+    "why": "Seat of Vardorn: the Fallen Forest between Lccimio and the Magical Forest."
+   }
+  },
+  {
+   "key": "lebsahia",
+   "tag": "LBH",
+   "kind": "men",
+   "code": null,
+   "peoples": {
+    "men": 1
+   },
+   "politicalForm": "lordship",
+   "population": 1440000,
+   "governmentNote": "A free port of quay-houses: the heads of the houses sit as a council.",
+   "focusTier": "shared",
+   "focusTree": "shared_magical_lands",
+   "mechanics": [],
+   "extent": "the Rift coast between Isemkei and Eldafaen, to the Elwen's mouth (12 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Lebsahian",
+   "capital": {
+    "name": "Sendumis",
+    "why": "Seat of Lebsahia: the Rift coast between Isemkei and Eldafaen, to the Elwen's mouth."
+   }
+  },
+  {
+   "key": "rikskrit",
+   "tag": "RIX",
+   "kind": "goblins",
+   "code": "R",
+   "peoples": {
+    "goblins": 1
+   },
+   "politicalForm": "clan",
+   "population": 420000,
+   "governmentNote": "The goblin who holds the top of the rope-way leads until a cleverer one takes it.",
+   "focusTier": "shared",
+   "focusTree": "shared_warrens",
+   "mechanics": [],
+   "extent": "the southern foothills of the Great Wall above Greenland (7 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.25,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.3,
+    "mult": {
+     "riders": 2,
+     "siege": 1.5
+    },
+    "sea": 0.5,
+    "garrison": -0.1,
+    "xp": 0.05
+   },
+   "adjective": "Rikskriti",
+   "capital": {
+    "name": "Upitkrick",
+    "why": "Seat of Rikskrit: the southern foothills of the Great Wall above Greenland."
+   }
+  },
+  {
+   "key": "glitritik",
+   "tag": "GLT",
+   "kind": "goblins",
+   "code": "T",
+   "peoples": {
+    "goblins": 1
+   },
+   "politicalForm": "clan",
+   "population": 300000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_warrens",
+   "mechanics": [],
+   "extent": "a deep-forest river valley between the Magical Forest and the Mushroom Forest (5 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.65,
+    "war": 0.15,
+    "extras": []
+   },
+   "army": {
+    "martial": 1.3,
+    "mult": {
+     "riders": 2,
+     "siege": 1.5
+    },
+    "sea": 0.5,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Glitritiki",
+   "capital": {
+    "name": "Gribzwick",
+    "why": "Seat of Glitritik: a deep-forest river valley between the Magical Forest and the Mushroom Forest."
+   }
+  },
+  {
+   "key": "eldalaeth",
+   "tag": "ELL",
+   "kind": "men",
+   "code": null,
+   "peoples": {
+    "elves": 1
+   },
+   "politicalForm": "lordship",
+   "population": 840000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_magical_lands",
+   "mechanics": [],
+   "extent": "the old wood on the shore of Lake Lozo (7 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Eldalaethian",
+   "capital": {
+    "name": "Neriryniel",
+    "why": "Seat of Eldalaeth: the old wood on the shore of Lake Lozo."
+   }
+  },
+  {
+   "key": "gloam_rings",
+   "tag": "GLR",
+   "kind": "men",
+   "code": null,
+   "peoples": {
+    "mycids": 1
+   },
+   "politicalForm": "lordship",
+   "population": 840000,
+   "governmentNote": "Open in the vault; nothing about their rule is invented here.",
+   "focusTier": "shared",
+   "focusTree": "shared_magical_lands",
+   "mechanics": [],
+   "extent": "the fungus rings of the forest south of Glitritik (7 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Gloamish",
+   "capital": {
+    "name": "the Heart Ring",
+    "why": "Seat of Gloam Rings: the fungus rings of the forest south of Glitritik."
+   }
+  },
+  {
+   "key": "luniwelo",
+   "tag": "LNW",
+   "kind": "men",
+   "code": null,
+   "peoples": {
+    "elves": 1
+   },
+   "politicalForm": "lordship",
+   "population": 1080000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_magical_lands",
+   "mechanics": [],
+   "extent": "the Rift coast north of the Elwen's mouth (9 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Luniwelan",
+   "capital": {
+    "name": "Kaeralond",
+    "why": "Seat of Luniwelo: the Rift coast north of the Elwen's mouth."
+   }
+  },
+  {
+   "key": "naelmora",
+   "tag": "NMR",
+   "kind": "men",
+   "code": null,
+   "peoples": {
+    "elves": 1
+   },
+   "politicalForm": "lordship",
+   "population": 600000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_magical_lands",
+   "mechanics": [],
+   "extent": "the river marshes of the upper Elwen (5 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Naelmoran",
+   "capital": {
+    "name": "Lunithamion",
+    "why": "Seat of Naelmora: the river marshes of the upper Elwen."
+   }
+  },
+  {
+   "key": "nurlaeth",
+   "tag": "UNS",
+   "kind": "men",
+   "code": "H",
+   "peoples": {
+    "dark_elves": 1
+   },
+   "politicalForm": "lordship",
+   "population": 600000,
+   "governmentNote": "The Still Court: the Weir-Lord who made the bargain and has never died, with a council of the held houses.",
+   "focusTier": "shared",
+   "focusTree": "shared_magical_lands",
+   "mechanics": [],
+   "extent": "the fens south of the Andos Water, under the Great Wall (5 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.3,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0.15,
+    "xp": 0
+   },
+   "adjective": "Nurlaethi",
+   "capital": {
+    "name": "Umbethaleth",
+    "why": "Seat of Nurlaeth: the fens south of the Andos Water, under the Great Wall."
+   }
+  },
+  {
+   "key": "eilaar",
+   "tag": "ELR",
+   "kind": "men",
+   "code": null,
+   "peoples": {
+    "men": 1
+   },
+   "politicalForm": "lordship",
+   "population": 1920000,
+   "governmentNote": null,
+   "focusTier": "shared",
+   "focusTree": "shared_north_lands",
+   "mechanics": [],
+   "extent": "The snow country of the west (16 states).",
+   "start": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2,
+    "extras": []
+   },
+   "army": {
+    "martial": 1,
+    "sea": 1,
+    "garrison": 0,
+    "xp": 0
+   },
+   "adjective": "Eilaarese",
+   "capital": {
+    "name": "Seeldun",
+    "why": "Seat of Eilaar: The snow country of the west."
+   }
+  }
+ ]
+}

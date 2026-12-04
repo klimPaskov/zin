@@ -1,0 +1,188 @@
+{
+  "tree": "shared_hoolshiin",
+  "category": {
+    "id": "zin_kind_hoolshiin_stroke_book",
+    "icon": "GFX_idea_zin_storm_veil",
+    "priority": 5,
+    "name": "The Book of the Stroke",
+    "desc": "The sky gives and the sand keeps. Banked strokes in the rods: [?zin_hoolshiin_charge|0] of 100. Born living in the count: [?zin_hoolshiin_glass|0]. A rod filled past 100 overreaches, and the sky takes its share from the born.",
+    "visible": [
+      "has_country_flag = zin_hoolshiin_decisions_open"
+    ]
+  },
+  "loc": {
+    "zin_kind_hoolshiin_tip_charge_birth": "At least 30 strokes are banked in the rods.",
+    "zin_kind_hoolshiin_tip_charge_ward": "At least 60 strokes are banked in the rods.",
+    "zin_kind_hoolshiin_tip_charge_low": "Fewer than 60 strokes are banked in the rods.",
+    "zin_kind_hoolshiin_tip_glass_ward": "At least 30 born live in the Glass Count.",
+    "zin_kind_hoolshiin_tip_glass_host": "At least 40 born live in the Glass Count.",
+    "zin_kind_hoolshiin_tip_glass_room": "Fewer than 120 born live in the Glass Count.",
+    "zin_kind_hoolshiin_tip_at_war": "The realm is at war.",
+    "zin_kind_hoolshiin_tip_ground": "Takes 30 strokes out of the rods.",
+    "zin_kind_hoolshiin_tip_ground_cool": "The Long Cool spares the born: 5 born join the count.",
+    "zin_kind_hoolshiin_tip_birth": "Spends 20 strokes and adds 5 born to the count.",
+    "zin_kind_hoolshiin_tip_birth_ringed": "The Ringers tune the heart: 10 more strokes spent, 5 more born, and the glass comes up clear.",
+    "zin_kind_hoolshiin_tip_birth_open": "The unringed rise cheap: 10 strokes are saved.",
+    "zin_kind_hoolshiin_tip_birth_stroke": "The great birth has taught the field: 5 more born.",
+    "zin_kind_hoolshiin_tip_call": "Fills the rods by 35 strokes. Past 100 the sky overreaches and takes born from the count.",
+    "zin_kind_hoolshiin_tip_call_great": "The Great Calling adds 10 strokes to the call.",
+    "zin_kind_hoolshiin_tip_call_rods": "The Calling Rods bring 5 born to the count.",
+    "zin_kind_hoolshiin_tip_walk": "Adds 10 strokes to the rods and 5 born to the count.",
+    "zin_kind_hoolshiin_tip_walk_dawn": "The Dawn Fields add 5 more born.",
+    "zin_kind_hoolshiin_tip_muster": "Ten born leave the count and march out as a host, with arms from the hall.",
+    "zin_kind_hoolshiin_tip_muster_woken": "The woken fields send out a larger host.",
+    "zin_kind_hoolshiin_tip_turn": "Takes 40 strokes out of the rods, lights the mirrors for 63 days and teaches the host.",
+    "zin_kind_hoolshiin_tip_turn_court": "The Mirror Court keeps the mirrors lit for 105 days."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_hoolshiin_ground_the_stroke",
+      "icon": "GFX_idea_zin_rune_stone",
+      "name": "Ground the Stroke",
+      "cost": 25,
+      "desc": "The Ringers dig a pit in the wet sand below the field and lead the banked fire into it, one rod at a time. A rod that has been grounded is a rod that cannot overreach, and the sand there rings for a week.",
+      "visible": [
+        "has_country_flag = zin_hoolshiin_decisions_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_hoolshiin_tip_charge_birth\n\tzin_shared_hoolshiin_charge_birth = yes\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_hoolshiin_ground = yes",
+        "custom_effect_tooltip = zin_kind_hoolshiin_tip_ground",
+        "if = {\n\tlimit = { has_country_flag = zin_hoolshiin_long_cool }\n\tcustom_effect_tooltip = zin_kind_hoolshiin_tip_ground_cool\n}"
+      ],
+      "days_remove": 35,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tzin_shared_hoolshiin_charge_danger = yes\n}",
+        "modifier = {\n\tadd = 10\n\tzin_shared_hoolshiin_charge_ward = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_hoolshiin_raise_a_born",
+      "icon": "GFX_idea_zin_birth_rolls",
+      "name": "Raise a Born",
+      "cost": 50,
+      "desc": "A rod is rung against the sand it stands in, and the fire in it is spent on a new heart. The Struck Field takes a month to settle, and the Ringers do not leave it.",
+      "visible": [
+        "has_country_flag = zin_hoolshiin_decisions_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_hoolshiin_tip_charge_birth\n\tzin_shared_hoolshiin_charge_birth = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_hoolshiin_tip_glass_room\n\tcheck_variable = { zin_hoolshiin_glass < 120 }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_hoolshiin_birth = yes",
+        "custom_effect_tooltip = zin_kind_hoolshiin_tip_birth",
+        "if = {\n\tlimit = { has_country_flag = zin_hoolshiin_ringers_sworn }\n\tcustom_effect_tooltip = zin_kind_hoolshiin_tip_birth_ringed\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_hoolshiin_field_open }\n\tcustom_effect_tooltip = zin_kind_hoolshiin_tip_birth_open\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_hoolshiin_birth_stroke }\n\tcustom_effect_tooltip = zin_kind_hoolshiin_tip_birth_stroke\n}"
+      ],
+      "days_remove": 70,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tzin_shared_hoolshiin_charge_ward = yes\n}",
+        "modifier = {\n\tadd = 20\n\tzin_shared_hoolshiin_glass_thin = yes\n}",
+        "modifier = {\n\tadd = 20\n\tzin_shared_hoolshiin_charge_danger = yes\n}",
+        "modifier = {\n\tfactor = 0.5\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_hoolshiin_call_the_storm",
+      "icon": "GFX_idea_zin_staff_arcane",
+      "name": "Call a Storm",
+      "cost": 75,
+      "desc": "The Ringers go up to the rods in the dark and sing the one note the sky answers to. It comes down fast and takes what it likes, and whatever the rods cannot hold goes into the field.",
+      "visible": [
+        "has_country_flag = zin_hoolshiin_sky_called"
+      ],
+      "complete_effect": [
+        "zin_shared_hoolshiin_call_storm = yes",
+        "custom_effect_tooltip = zin_kind_hoolshiin_tip_call",
+        "if = {\n\tlimit = { has_country_flag = zin_hoolshiin_great_calling }\n\tcustom_effect_tooltip = zin_kind_hoolshiin_tip_call_great\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_hoolshiin_calling_rods }\n\tcustom_effect_tooltip = zin_kind_hoolshiin_tip_call_rods\n}"
+      ],
+      "days_remove": 90,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tNOT = { zin_shared_hoolshiin_charge_birth = yes }\n}",
+        "modifier = {\n\tadd = 10\n\tzin_shared_hoolshiin_glass_thin = yes\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_hoolshiin_charge_ward = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_hoolshiin_walk_the_struck_field",
+      "icon": "GFX_idea_zin_sun_flowers",
+      "name": "Walk the Struck Field",
+      "cost": 25,
+      "desc": "The Ringers walk the field at first light and dig up whatever the night has left in the sand, and a patient realm gets more out of the walk than a hurried one. Nothing is called and nothing is hurried.",
+      "visible": [
+        "has_country_flag = zin_hoolshiin_sky_waited"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_hoolshiin_tip_charge_low\n\tNOT = { zin_shared_hoolshiin_charge_ward = yes }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_hoolshiin_walk_field = yes",
+        "custom_effect_tooltip = zin_kind_hoolshiin_tip_walk",
+        "if = {\n\tlimit = { has_country_flag = zin_hoolshiin_dawn_walk }\n\tcustom_effect_tooltip = zin_kind_hoolshiin_tip_walk_dawn\n}"
+      ],
+      "days_remove": 105,
+      "ai_will_do": [
+        "base = 10",
+        "modifier = {\n\tadd = 30\n\tzin_shared_hoolshiin_glass_thin = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_hoolshiin_muster_the_born",
+      "icon": "GFX_idea_zin_levy_muster",
+      "name": "Muster the Born",
+      "cost": 75,
+      "desc": "The Hall opens its doors and the born file out of it in the order of their notes. They go as far as the edge of the claimed fields and no further, and some of them do not come back to be counted.",
+      "visible": [
+        "has_country_flag = zin_hoolshiin_hall_raised"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_hoolshiin_tip_glass_host\n\tzin_shared_hoolshiin_glass_host = yes\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_hoolshiin_muster = yes",
+        "custom_effect_tooltip = zin_kind_hoolshiin_tip_muster",
+        "if = {\n\tlimit = { has_country_flag = zin_hoolshiin_fields_woken }\n\tcustom_effect_tooltip = zin_kind_hoolshiin_tip_muster_woken\n}"
+      ],
+      "days_remove": 140,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 25\n\thas_war = yes\n}",
+        "modifier = {\n\tadd = 15\n\thas_country_flag = zin_hoolshiin_reprisal_claims\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_hoolshiin_glass_thin = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_hoolshiin_turn_the_strike",
+      "icon": "GFX_idea_zin_mirror_rain",
+      "name": "Turn the Strike",
+      "cost": 50,
+      "desc": "Every mirror on the ward line is turned a hand to the left, and the banked fire in the rods goes into them. For a season the walls of the realm answer whatever comes at them in their own voice.",
+      "visible": [
+        "has_country_flag = zin_hoolshiin_turn_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_hoolshiin_tip_charge_ward\n\tzin_shared_hoolshiin_charge_ward = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_hoolshiin_tip_at_war\n\thas_war = yes\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_hoolshiin_turn_strike = yes",
+        "custom_effect_tooltip = zin_kind_hoolshiin_tip_turn",
+        "if = {\n\tlimit = { has_country_flag = zin_hoolshiin_mirror_court }\n\tcustom_effect_tooltip = zin_kind_hoolshiin_tip_turn_court\n}"
+      ],
+      "days_remove": 105,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\thas_war = yes\n}",
+        "modifier = {\n\tfactor = 0\n\tNOT = { zin_shared_hoolshiin_charge_ward = yes }\n}"
+      ]
+    }
+  ]
+}

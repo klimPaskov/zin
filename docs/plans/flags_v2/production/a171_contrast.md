@@ -1,0 +1,240 @@
+# Answer 171: contrast before and after
+
+WCAG luminance ratios from `scripts/contrast_check.py` on the cut cells: the main charge against its ground (gate 3:1), the weakest pair of neighbouring fields (gate 1.8:1), the share of mid-grey (gate 45%) and the pixels standing off the median at 10x7 blurred (gate 3). Before is the cell the owner saw; after is the redrawn cell on sheets 334 to 357 (pages `a171_1.jpg` onward).
+
+- Corduma (CUR, aenor_crowns)
+  - Wild: before charge 13.36, fields 6.78, grey 59%, 10x7 20px (failed: grey 59%); after charge 16.0, fields 16.34, grey 4%, 10x7 39px
+  - Light: before charge 13.66, fields 6.72, grey 55%, 10x7 20px (failed: grey 55%); after charge 16.15, fields 16.34, grey 2%, 10x7 46px
+  - Dominion: before charge 13.16, fields 6.68, grey 53%, 10x7 19px (failed: grey 53%); after charge 16.01, fields 1.88, grey 2%, 10x7 42px
+- Eronola (ERO, aenor_crowns)
+  - Wild: before charge 2.8, fields 2.22, grey 0%, 10x7 4px (failed: charge 2.8:1); after charge 8.96, fields 2.73, grey 0%, 10x7 6px
+  - Light: before charge 2.07, fields 3.52, grey 1%, 10x7 23px (failed: charge 2.07:1); after charge 8.12, fields 1.92, grey 0%, 10x7 4px
+- Fotan (FOT, aenor_crowns)
+  - Shadow: before charge 3.49, fields 3.58, grey 0%, 10x7 0px (failed: distance 0px); after charge 7.99, fields 2.35, grey 0%, 10x7 27px
+- Herez (HER, aenor_crowns)
+  - Light: before charge 2.85, grey 0%, 10x7 15px (failed: charge 2.85:1); after charge 3.07, fields 3.06, grey 0%, 10x7 13px
+- Hunhun (HNH, aenor_crowns)
+  - Wild: before charge 1.93, fields 8.45, grey 0%, 10x7 27px (failed: charge 1.93:1); after charge 7.94, fields 7.98, grey 0%, 10x7 45px
+- Klungori Guard (KLU, aenor_crowns)
+  - Shadow: before charge 4.52, grey 50%, 10x7 46px (failed: grey 50%); after charge 18.89, fields 19.64, grey 3%, 10x7 38px
+- Pazoma (PAZ, aenor_crowns)
+  - Shadow: before charge 2.06, fields 2.09, grey 0%, 10x7 0px (failed: charge 2.06:1; distance 0px); after charge 10.67, fields 1.79, grey 0%, 10x7 12px (by eye: fields 1.79:1)
+- Safeton (SFT, aenor_crowns)
+  - Light: before charge 1.67, fields 8.62, grey 2%, 10x7 50px (failed: charge 1.67:1); after charge 6.93, fields 7.32, grey 1%, 10x7 32px
+  - Dominion: before charge 1.92, fields 7.44, grey 0%, 10x7 38px (failed: charge 1.92:1); after charge 9.92, fields 7.29, grey 0%, 10x7 16px
+  - Shadow: before fields 2.37, grey 0%, 10x7 0px (failed: no charge area found (read by eye); distance 0px); after charge 10.79, fields 1.81, grey 0%, 10x7 30px
+- Tezmona (PRL, aenor_crowns)
+  - Wild: before charge 3.73, fields 6.16, grey 54%, 10x7 26px (failed: grey 54%); after charge 5.8, fields 3.37, grey 1%, 10x7 60px
+  - Light: before charge 3.13, fields 6.16, grey 54%, 10x7 30px (failed: grey 54%); after charge 5.74, fields 19.59, grey 2%, 10x7 50px
+- Austklev (AUT, cold_lands)
+  - Dominion: before charge 20.09, fields 4.03, grey 57%, 10x7 21px (failed: grey 57%); after charge 20.47, fields 20.82, grey 2%, 10x7 55px
+- Omar (OMR, cold_lands)
+  - Shadow: before charge 6.43, fields 2.49, grey 67%, 10x7 18px (failed: grey 67%); after charge 19.5, fields 20.82, grey 3%, 10x7 26px
+- Vindael (VND, cold_lands)
+  - Wild: before charge 7.49, fields 1.14, grey 52%, 10x7 12px (failed: fields 1.14:1; grey 52%); after fields 6.61, grey 0%, 10x7 21px (by eye: no charge area found (read by eye))
+  - Light: before charge 8.69, fields 1.21, grey 56%, 10x7 12px (failed: fields 1.21:1; grey 56%); after charge 6.51, fields 6.67, grey 0%, 10x7 13px
+  - Dominion: before charge 7.44, fields 2.41, grey 59%, 10x7 12px (failed: grey 59%); after charge 20.35, fields 20.82, grey 2%, 10x7 52px
+  - Shadow: before charge 6.31, fields 2.45, grey 70%, 10x7 4px (failed: grey 70%); after charge 20.55, fields 20.82, grey 3%, 10x7 43px
+- Xison (XIS, cold_lands)
+  - Light: before charge 2.98, fields 6.9, grey 0%, 10x7 50px (failed: charge 2.98:1); after charge 6.42, fields 6.61, grey 0%, 10x7 45px
+- Belonton (BLN, dark_lands)
+  - Dominion: before charge 2.63, fields 6.8, grey 0%, 10x7 36px (failed: charge 2.63:1); after charge 5.17, fields 3.39, grey 0%, 10x7 33px
+- Blackton (BLK, dark_lands)
+  - Shadow: before charge 7.55, fields 7.64, grey 63%, 10x7 24px (failed: grey 63%); after charge 18.01, fields 18.16, grey 3%, 10x7 39px
+- Bordon (BOR, dark_lands)
+  - Shadow: before charge 6.67, fields 8.53, grey 53%, 10x7 38px (failed: grey 53%); after charge 17.51, fields 18.06, grey 3%, 10x7 54px
+- Brakurg (BAU, dark_lands)
+  - Wild: before charge 2.37, fields 2.39, grey 0%, 10x7 0px (failed: charge 2.37:1; distance 0px); after charge 7.33, fields 2.5, grey 0%, 10x7 14px
+  - Light: before charge 3.01, fields 3.07, grey 0%, 10x7 0px (failed: distance 0px); after charge 6.62, fields 3.12, grey 0%, 10x7 14px
+  - Dominion: before charge 2.38, fields 2.41, grey 0%, 10x7 0px (failed: charge 2.38:1; distance 0px); after charge 20.41, fields 3.14, grey 1%, 10x7 17px
+- Britadon (BRT, dark_lands)
+  - Wild: before charge 2.86, fields 2.89, grey 0%, 10x7 0px (failed: charge 2.86:1; distance 0px); after charge 18.01, fields 2.48, grey 2%, 10x7 11px
+  - Light: before charge 1.84, fields 3.09, grey 2%, 10x7 2px (failed: charge 1.84:1; distance 2px); after charge 5.42, fields 2.5, grey 0%, 10x7 8px
+  - Dominion: before charge 2.87, fields 2.89, grey 0%, 10x7 0px (failed: charge 2.87:1; distance 0px); after charge 17.76, fields 2.5, grey 1%, 10x7 20px
+- Doldes (DRK, dark_lands)
+  - Light: before charge 2.65, fields 3.47, grey 3%, 10x7 27px (failed: charge 2.65:1); after charge 7.98, fields 3.5, grey 0%, 10x7 24px
+  - Shadow: before charge 7.24, fields 7.47, grey 64%, 10x7 23px (failed: grey 64%); after charge 19.59, fields 19.99, grey 2%, 10x7 54px
+- Dondor (DND, dark_lands)
+  - Light: before charge 2.15, fields 1.53, grey 65%, 10x7 0px (failed: charge 2.15:1; fields 1.53:1; grey 65%; distance 0px); after charge 6.27, fields 3.3, grey 0%, 10x7 14px
+  - Dominion: before charge 3.03, fields 1.51, grey 41%, 10x7 0px (failed: fields 1.51:1; distance 0px); after charge 20.0, fields 8.18, grey 1%, 10x7 41px
+  - Shadow: before charge 2.18, fields 2.62, grey 14%, 10x7 19px (failed: charge 2.18:1); after charge 8.03, fields 2.49, grey 0%, 10x7 22px
+- Dreson (DRE, dark_lands)
+  - Shadow: before charge 6.12, fields 8.84, grey 77%, 10x7 21px (failed: grey 77%); after charge 19.63, fields 20.0, grey 2%, 10x7 27px
+- Dulundur (DUL, dark_lands)
+  - Wild: before charge 2.51, grey 6%, 10x7 0px (failed: charge 2.51:1; distance 0px); after charge 6.18, fields 3.41, grey 1%, 10x7 34px
+  - Light: before charge 2.61, fields 1.6, grey 11%, 10x7 0px (failed: charge 2.61:1; fields 1.6:1; distance 0px); after charge 5.95, fields 3.41, grey 0%, 10x7 27px
+  - Dominion: before charge 2.66, fields 2.16, grey 0%, 10x7 0px (failed: charge 2.66:1; distance 0px); after charge 5.98, fields 3.39, grey 0%, 10x7 17px
+- Dun (DUN, dark_lands)
+  - Light: before charge 2.97, fields 6.95, grey 0%, 10x7 50px (failed: charge 2.97:1); after charge 6.01, fields 6.05, grey 0%, 10x7 22px
+- Mukogh (DAK, dark_lands)
+  - Wild: before charge 3.74, fields 3.25, grey 0%, 10x7 0px (failed: distance 0px); after charge 20.1, fields 2.53, grey 1%, 10x7 5px
+  - Light: before charge 2.51, fields 3.38, grey 14%, 10x7 19px (failed: charge 2.51:1); after charge 8.1, fields 2.53, grey 0%, 10x7 15px
+  - Shadow: before charge 8.37, fields 8.25, grey 69%, 10x7 30px (failed: grey 69%); after charge 17.88, fields 18.15, grey 4%, 10x7 45px
+- Naghesh (WIL, dark_lands)
+  - Dominion: before charge 2.17, fields 3.07, grey 0%, 10x7 0px (failed: charge 2.17:1; distance 0px); after charge 19.33, fields 3.14, grey 3%, 10x7 4px
+  - Shadow: before charge 6.87, fields 7.26, grey 71%, 10x7 24px (failed: grey 71%); after charge 18.63, fields 18.99, grey 2%, 10x7 27px
+- Skragdurg (SKR, dark_lands)
+  - Wild: before charge 2.56, fields 2.75, grey 0%, 10x7 0px (failed: charge 2.56:1; distance 0px); after charge 18.21, fields 3.47, grey 4%, 10x7 1px (by eye: distance 1px)
+  - Dominion: before charge 2.73, fields 2.73, grey 5%, 10x7 6px (failed: charge 2.73:1); after charge 5.46, fields 3.44, grey 0%, 10x7 22px
+  - Shadow: before charge 6.35, fields 8.47, grey 70%, 10x7 28px (failed: grey 70%); after charge 18.58, fields 18.99, grey 3%, 10x7 28px
+- Brekund (BEK, dwarf_holds)
+  - Wild: before charge 16.53, fields 4.91, grey 59%, 10x7 26px (failed: grey 59%); after charge 20.46, fields 20.82, grey 2%, 10x7 47px
+  - Light: before charge 20.29, fields 7.51, grey 57%, 10x7 24px (failed: grey 57%); after charge 20.43, fields 20.82, grey 2%, 10x7 47px
+  - Dominion: before charge 2.65, fields 2.65, grey 57%, 10x7 18px (failed: charge 2.65:1; grey 57%); after charge 20.1, fields 20.82, grey 4%, 10x7 32px
+- Brundahrim (BRU, dwarf_holds)
+  - Wild: before charge 2.83, fields 2.01, grey 50%, 10x7 0px (failed: charge 2.83:1; grey 50%; distance 0px); after fields 5.62, grey 0%, 10x7 27px (by eye: no charge area found (read by eye))
+  - Dominion: before charge 5.22, fields 1.32, grey 47%, 10x7 8px (failed: fields 1.32:1; grey 47%); after charge 4.4, fields 3.14, grey 0%, 10x7 45px
+- Daskund (DSK, dwarf_holds)
+  - Wild: before charge 20.29, fields 7.75, grey 51%, 10x7 27px (failed: grey 51%); after charge 20.21, fields 20.82, grey 2%, 10x7 54px
+  - Light: before charge 4.46, fields 4.44, grey 57%, 10x7 30px (failed: grey 57%); after charge 19.85, fields 20.82, grey 5%, 10x7 51px
+- Dovhrim (KUN, dwarf_holds)
+  - Wild: before charge 6.19, fields 2.85, grey 74%, 10x7 16px (failed: grey 74%); after charge 2.33, fields 20.58, grey 3%, 10x7 48px (by eye: charge 2.33:1)
+  - Light: before charge 19.41, fields 2.18, grey 56%, 10x7 16px (failed: grey 56%); after charge 20.3, fields 20.58, grey 2%, 10x7 49px
+  - Dominion: before charge 6.21, fields 2.85, grey 74%, 10x7 8px (failed: grey 74%); after charge 11.92, fields 20.58, grey 4%, 10x7 56px
+  - Shadow: before charge 13.48, fields 2.21, grey 56%, 10x7 15px (failed: grey 56%); after charge 19.35, fields 20.82, grey 2%, 10x7 46px
+- Gromkerm (GRO, dwarf_holds)
+  - Wild: before charge 5.93, fields 2.73, grey 63%, 10x7 14px (failed: grey 63%); after charge 20.35, fields 20.82, grey 2%, 10x7 47px
+  - Light: before charge 7.27, fields 7.75, grey 70%, 10x7 28px (failed: grey 70%); after charge 19.64, fields 20.82, grey 1%, 10x7 27px
+  - Dominion: before charge 2.69, grey 73%, 10x7 12px (failed: charge 2.69:1; grey 73%); after charge 20.33, grey 1%, 10x7 41px
+- Horrost (HOT, dwarf_holds)
+  - Wild: before fields 4.43, grey 42%, 10x7 20px (failed: no charge area found (read by eye)); after charge 20.47, grey 2%, 10x7 29px
+  - Light: before charge 19.87, fields 9.9, grey 66%, 10x7 27px (failed: grey 66%); after charge 20.21, fields 20.82, grey 2%, 10x7 54px
+- Mostok (MOS, east)
+  - Wild: before charge 19.2, fields 2.9, grey 1%, 10x7 2px (failed: distance 2px); after charge 20.13, fields 2.63, grey 2%, 10x7 7px
+- Naamis (NAA, east)
+  - Dominion: before charge 1.83, fields 5.23, grey 0%, 10x7 20px (failed: charge 1.83:1); after charge 12.0, fields 4.51, grey 1%, 10x7 6px
+- Noris (NRS, east)
+  - Dominion: before charge 2.21, fields 5.95, grey 0%, 10x7 48px (failed: charge 2.21:1); after charge 11.92, fields 8.43, grey 0%, 10x7 22px
+  - Shadow: before charge 9.0, fields 9.27, grey 48%, 10x7 53px (failed: grey 48%); after charge 18.75, fields 18.79, grey 4%, 10x7 50px
+- Stabilo (STA, east)
+  - Light: before charge 2.51, fields 9.57, grey 1%, 10x7 28px (failed: charge 2.51:1); after charge 8.75, fields 8.87, grey 1%, 10x7 45px
+- Kaeraleth (ELL, elven_houses)
+  - Wild: before charge 5.33, fields 1.6, grey 1%, 10x7 6px (failed: fields 1.6:1); after charge 6.79, fields 10.54, grey 1%, 10x7 55px
+  - Dominion: before charge 2.07, fields 5.09, grey 0%, 10x7 29px (failed: charge 2.07:1); after charge 6.89, fields 6.61, grey 1%, 10x7 27px
+- Lyralora (MAG, elven_houses)
+  - Light: before charge 2.63, fields 4.34, grey 35%, 10x7 29px (failed: charge 2.63:1); after charge 10.0, fields 10.41, grey 1%, 10x7 50px
+- Naelmora (NMR, elven_houses)
+  - Wild: before charge 5.37, fields 1.57, grey 2%, 10x7 13px (failed: fields 1.57:1); after charge 8.62, fields 8.69, grey 1%, 10x7 45px
+  - Light: before charge 2.92, fields 2.2, grey 35%, 10x7 17px (failed: charge 2.92:1); after charge 10.21, fields 10.41, grey 0%, 10x7 31px
+- Nerivaellora (NRV, elven_houses)
+  - Light: before charge 6.41, fields 1.22, grey 1%, 10x7 10px (failed: fields 1.22:1); after charge 6.73, fields 6.42, grey 0%, 10x7 24px
+- Nolorim (NLR, elven_houses)
+  - Wild: before charge 4.12, fields 1.2, grey 0%, 10x7 0px (failed: fields 1.2:1; distance 0px); after charge 4.89, fields 1.61, grey 0%, 10x7 56px (by eye: fields 1.61:1)
+- Ruthiana (LVF, elven_houses)
+  - Wild: before charge 6.48, fields 1.2, grey 0%, 10x7 13px (failed: fields 1.2:1); after charge 6.65, fields 6.56, grey 0%, 10x7 23px
+  - Light: before charge 4.43, grey 1%, 10x7 0px (failed: distance 0px); after charge 10.16, fields 10.31, grey 0%, 10x7 34px
+  - Shadow: before charge 9.3, fields 9.68, grey 55%, 10x7 36px (failed: grey 55%); after charge 19.96, fields 20.48, grey 3%, 10x7 40px
+- Vardorn (VDN, elven_houses)
+  - Light: before charge 6.45, fields 1.22, grey 1%, 10x7 8px (failed: fields 1.22:1); after charge 6.6, fields 6.61, grey 0%, 10x7 21px
+  - Dominion: before charge 6.13, fields 1.22, grey 2%, 10x7 3px (failed: fields 1.22:1); after charge 7.19, fields 6.59, grey 0%, 10x7 50px
+- Glitritik (GLT, elzon_garrisons)
+  - Shadow: before grey 0%, 10x7 0px (failed: no charge area found (read by eye); distance 0px); after charge 16.78, fields 17.17, grey 3%, 10x7 42px
+- Rikskrit (RIX, elzon_garrisons)
+  - Light: before charge 3.05, fields 6.16, grey 67%, 10x7 24px (failed: grey 67%); after charge 16.95, fields 17.24, grey 2%, 10x7 50px
+  - Dominion: before charge 10.5, fields 1.77, grey 2%, 10x7 27px (failed: fields 1.77:1); after charge 16.75, fields 17.25, grey 4%, 10x7 42px
+- Skribik (SKB, elzon_garrisons)
+  - Shadow: before charge 1.57, fields 2.61, grey 49%, 10x7 41px (failed: charge 1.57:1; grey 49%); after charge 17.02, fields 17.17, grey 3%, 10x7 48px
+- Zarghoroth (ZRG, elzon_garrisons)
+  - Wild: before charge 18.53, fields 5.1, grey 55%, 10x7 24px (failed: grey 55%); after charge 18.8, fields 19.31, grey 3%, 10x7 44px
+  - Dominion: before charge 3.77, fields 5.05, grey 56%, 10x7 36px (failed: grey 56%); after charge 7.27, fields 2.49, grey 0%, 10x7 30px
+- Halia (HAL, ember_lands)
+  - Dominion: before charge 2.5, fields 4.25, grey 53%, 10x7 20px (failed: charge 2.5:1; grey 53%); after charge 15.56, fields 8.49, grey 0%, 10x7 43px
+- Mirolon (MIR, ember_lands)
+  - Wild: before charge 13.97, fields 3.84, grey 66%, 10x7 18px (failed: grey 66%); after charge 15.02, fields 15.08, grey 0%, 10x7 44px
+  - Light: before charge 2.51, fields 14.2, grey 0%, 10x7 30px (failed: charge 2.51:1); after charge 15.65, fields 16.08, grey 0%, 10x7 42px
+  - Dominion: before charge 1.73, fields 9.44, grey 0%, 10x7 47px (failed: charge 1.73:1); after charge 15.25, fields 16.04, grey 0%, 10x7 42px
+  - Shadow: before charge 1.82, fields 7.36, grey 33%, 10x7 28px (failed: charge 1.82:1); after charge 19.79, fields 20.82, grey 3%, 10x7 26px
+- Nan (NAN, ember_lands)
+  - Wild: before charge 18.28, fields 4.62, grey 57%, 10x7 19px (failed: grey 57%); after charge 19.71, fields 20.05, grey 2%, 10x7 49px
+  - Dominion: before charge 1.35, fields 1.6, grey 0%, 10x7 60px (failed: charge 1.35:1; fields 1.6:1); after charge 10.54, fields 10.64, grey 0%, 10x7 50px
+- Oxur (OXU, ember_lands)
+  - Wild: before charge 3.93, fields 2.13, grey 0%, 10x7 0px (failed: distance 0px); after charge 18.64, fields 2.43, grey 1%, 10x7 15px
+  - Light: before charge 2.98, fields 20.82, grey 2%, 10x7 30px (failed: charge 2.98:1); after charge 18.88, fields 19.77, grey 3%, 10x7 45px
+  - Shadow: before charge 2.06, fields 6.77, grey 24%, 10x7 28px (failed: charge 2.06:1); after charge 8.11, fields 19.06, grey 1%, 10x7 28px
+- Elvana (ELV, lands_of_the_sun)
+  - Wild: before charge 2.37, fields 2.4, grey 38%, 10x7 1px (failed: charge 2.37:1; distance 1px); after charge 13.18, fields 9.55, grey 0%, 10x7 31px
+  - Light: before charge 2.09, fields 3.37, grey 0%, 10x7 30px (failed: charge 2.09:1); after charge 9.34, fields 13.38, grey 0%, 10x7 26px
+  - Dominion: before charge 1.02, fields 2.11, grey 2%, 10x7 20px (failed: charge 1.02:1); after charge 8.53, fields 1.8, grey 0%, 10x7 18px
+- Gala (GAA, lands_of_the_sun)
+  - Shadow: before charge 2.63, fields 6.43, grey 42%, 10x7 39px (failed: charge 2.63:1); after charge 18.78, fields 18.96, grey 3%, 10x7 47px
+- Goodin (GOO, lands_of_the_sun)
+  - Wild: before fields 2.51, grey 1%, 10x7 21px (failed: no charge area found (read by eye)); after charge 7.48, fields 2.81, grey 0%, 10x7 29px
+  - Light: before charge 2.26, fields 8.5, grey 0%, 10x7 28px (failed: charge 2.26:1); after charge 7.2, fields 7.42, grey 0%, 10x7 22px
+- Igara (IGA, lands_of_the_sun)
+  - Wild: before charge 2.46, fields 2.07, grey 0%, 10x7 0px (failed: charge 2.46:1; distance 0px); after charge 9.61, fields 9.73, grey 1%, 10x7 40px
+  - Dominion: before charge 11.54, fields 6.84, grey 56%, 10x7 36px (failed: grey 56%); after charge 14.13, fields 8.05, grey 0%, 10x7 20px
+- Tor Luni (TOR, lands_of_the_sun)
+  - Wild: before charge 20.29, fields 6.81, grey 67%, 10x7 2px (failed: grey 67%; distance 2px); after charge 20.04, fields 20.16, grey 3%, 10x7 48px
+  - Light: before charge 4.21, fields 4.2, grey 73%, 10x7 18px (failed: grey 73%); after charge 18.67, fields 20.16, grey 3%, 10x7 44px
+  - Dominion: before charge 4.25, fields 4.18, grey 72%, 10x7 21px (failed: grey 72%); after charge 18.65, fields 20.16, grey 3%, 10x7 44px
+  - Shadow: before fields 5.77, grey 27%, 10x7 21px (failed: no charge area found (read by eye)); after charge 12.23, fields 18.6, grey 0%, 10x7 24px
+- Yeni Alang (YEN, lands_of_the_sun)
+  - Light: before charge 3.41, fields 1.42, grey 3%, 10x7 5px (failed: fields 1.42:1); after charge 6.13, fields 11.68, grey 0%, 10x7 40px
+- Benan (BEN, maelwen_isles)
+  - Shadow: before charge 1.5, fields 3.13, grey 4%, 10x7 4px (failed: charge 1.5:1); after charge 5.65, fields 3.03, grey 0%, 10x7 34px
+- Kapovordai (WND, maelwen_isles)
+  - Wild: before charge 3.13, fields 3.02, grey 60%, 10x7 20px (failed: grey 60%); after charge 3.05, fields 5.98, grey 0%, 10x7 46px
+  - Light: before charge 2.12, fields 2.08, grey 42%, 10x7 30px (failed: charge 2.12:1); after charge 6.57, fields 18.43, grey 2%, 10x7 49px
+  - Dominion: before charge 3.64, fields 2.14, grey 44%, 10x7 20px; after charge 3.02, fields 6.01, grey 0%, 10x7 41px
+- Lyktovordai (LEN, maelwen_isles)
+  - Light: before charge 1.73, fields 4.61, grey 0%, 10x7 48px (failed: charge 1.73:1); after charge 7.91, fields 5.47, grey 0%, 10x7 20px
+- Nondondor (NND, maelwen_isles)
+  - Shadow: before charge 3.45, fields 1.79, grey 6%, 10x7 4px (failed: fields 1.79:1); after charge 17.31, fields 20.82, grey 5%, 10x7 46px
+- Raerby (RAE, maelwen_isles)
+  - Dominion: before charge 1.35, fields 4.49, grey 0%, 10x7 45px (failed: charge 1.35:1); after charge 3.29, fields 5.54, grey 2%, 10x7 46px
+  - Shadow: before charge 1.82, fields 6.13, grey 15%, 10x7 12px (failed: charge 1.82:1); after charge 19.06, fields 3.32, grey 2%, 10x7 17px
+- Santon (SNT, maelwen_isles)
+  - Dominion: before charge 8.76, fields 2.18, grey 1%, 10x7 2px (failed: distance 2px); after charge 9.35, fields 3.06, grey 1%, 10x7 9px
+- Seitai (SEI, maelwen_isles)
+  - Wild: before charge 2.13, fields 3.76, grey 16%, 10x7 30px (failed: charge 2.13:1); after charge 6.1, fields 5.47, grey 0%, 10x7 22px
+  - Shadow: before charge 2.38, fields 3.88, grey 7%, 10x7 24px (failed: charge 2.38:1); after charge 5.68, fields 3.33, grey 1%, 10x7 26px
+- Surla (HLN, maelwen_isles)
+  - Wild: before charge 2.6, fields 2.75, grey 63%, 10x7 8px (failed: charge 2.6:1; grey 63%); after charge 3.09, fields 3.09, grey 0%, 10x7 40px
+  - Dominion: before charge 2.26, fields 2.22, grey 56%, 10x7 16px (failed: charge 2.26:1; grey 56%); after charge 6.17, fields 6.48, grey 0%, 10x7 42px
+- Dolpar (DOL, north)
+  - Dominion: before charge 10.13, fields 1.13, grey 0%, 10x7 10px (failed: fields 1.13:1); after charge 12.65, fields 6.79, grey 0%, 10x7 12px
+  - Shadow: before charge 7.37, fields 8.53, grey 66%, 10x7 40px (failed: grey 66%); after charge 18.08, fields 1.85, grey 4%, 10x7 19px
+- Eekedor (EEK, north)
+  - Shadow: before charge 8.59, fields 9.38, grey 69%, 10x7 20px (failed: grey 69%); after charge 19.42, fields 20.31, grey 3%, 10x7 38px
+- Mina (MIA, north)
+  - Wild: before charge 11.89, fields 7.92, grey 57%, 10x7 10px (failed: grey 57%); after charge 6.84, fields 20.47, grey 7%, 10x7 35px
+  - Light: before charge 6.44, fields 6.26, grey 68%, 10x7 13px (failed: grey 68%); after charge 20.22, fields 20.47, grey 2%, 10x7 48px
+  - Dominion: before charge 20.42, fields 6.25, grey 55%, 10x7 20px (failed: grey 55%); after charge 19.97, fields 20.47, grey 2%, 10x7 48px
+  - Shadow: before charge 6.76, fields 6.72, grey 70%, 10x7 17px (failed: grey 70%); after charge 19.67, fields 20.31, grey 3%, 10x7 43px
+- Silgour (KER, north)
+  - Wild: before charge 10.57, fields 1.28, grey 40%, 10x7 16px (failed: fields 1.28:1); after charge 12.7, fields 13.02, grey 0%, 10x7 40px
+- Tolhon (TOL, north)
+  - Shadow: before charge 1.55, fields 1.27, grey 0%, 10x7 0px (failed: charge 1.55:1; fields 1.27:1; distance 0px); after charge 15.95, fields 16.52, grey 0%, 10x7 30px
+- Dwaarqaad (DWA, south)
+  - Dominion: before charge 1.15, fields 6.05, grey 18%, 10x7 12px (failed: charge 1.15:1); after charge 2.46, fields 8.52, grey 0%, 10x7 24px (by eye: charge 2.46:1)
+- Ombarat (LUT, south)
+  - Wild: before charge 2.95, fields 2.81, grey 0%, 10x7 23px (failed: charge 2.95:1); after charge 8.35, fields 15.89, grey 0%, 10x7 27px
+- Howan (HWN, southern_isles)
+  - Dominion: before charge 11.91, fields 1.65, grey 0%, 10x7 38px (failed: fields 1.65:1); after charge 10.84, fields 5.44, grey 0%, 10x7 14px
+- Tamoyyan (TAM, southern_isles)
+  - Dominion: before charge 1.71, fields 3.17, grey 0%, 10x7 35px (failed: charge 1.71:1); after charge 10.94, fields 2.93, grey 0%, 10x7 23px
+- Buldor (BLD, west)
+  - Shadow: before charge 1.94, fields 3.33, grey 11%, 10x7 11px (failed: charge 1.94:1); after charge 6.58, fields 2.93, grey 0%, 10x7 34px
+- Corogon (CRG, west)
+  - Shadow: before charge 2.44, fields 8.57, grey 2%, 10x7 35px (failed: charge 2.44:1); after charge 8.86, fields 10.22, grey 0%, 10x7 20px
+- Kradlon (KRA, west)
+  - Dominion: before charge 2.78, fields 8.06, grey 0%, 10x7 28px (failed: charge 2.78:1); after charge 7.41, fields 7.48, grey 0%, 10x7 24px
+- Lambin (LAB, west)
+  - Shadow: before charge 3.39, fields 3.79, grey 0%, 10x7 0px (failed: distance 0px); after charge 4.49, fields 3.59, grey 0%, 10x7 6px
+- Pellkith (PEK, west)
+  - Wild: before charge 19.25, fields 5.24, grey 56%, 10x7 18px (failed: grey 56%); after charge 17.74, fields 20.82, grey 3%, 10x7 30px
+  - Shadow: before charge 3.43, fields 5.14, grey 47%, 10x7 15px (failed: grey 47%); after charge 18.59, fields 20.82, grey 5%, 10x7 42px
+- Sempos (SMP, west)
+  - Wild: before charge 2.87, fields 2.9, grey 32%, 10x7 6px (failed: charge 2.87:1); after charge 6.41, fields 6.5, grey 0%, 10x7 37px
+  - Light: before charge 2.61, fields 5.34, grey 0%, 10x7 19px (failed: charge 2.61:1); after charge 6.48, fields 6.67, grey 1%, 10x7 24px
+- Thenon (THN, west)
+  - Wild: before charge 2.56, fields 4.51, grey 0%, 10x7 30px (failed: charge 2.56:1); after charge 6.14, fields 3.18, grey 0%, 10x7 34px
+  - Shadow: before charge 1.67, fields 4.69, grey 4%, 10x7 14px (failed: charge 1.67:1); after charge 3.63, fields 5.26, grey 1%, 10x7 36px
+- Tumm-Melk (TUM, west)
+  - Wild: before charge 3.32, fields 3.36, grey 0%, 10x7 0px (failed: distance 0px); after charge 20.7, fields 3.5, grey 1%, 10x7 10px
+  - Dominion: before charge 12.95, fields 3.36, grey 0%, 10x7 2px (failed: distance 2px); after charge 10.83, fields 3.47, grey 0%, 10x7 2px (by eye: distance 2px)
+  - Shadow: before charge 2.23, fields 2.23, grey 0%, 10x7 0px (failed: charge 2.23:1; distance 0px); after charge 19.8, fields 3.47, grey 1%, 10x7 10px
+- Varnondor (VRN, west)
+  - Shadow: before charge 7.37, fields 3.15, grey 5%, 10x7 2px (failed: distance 2px); after charge 5.82, fields 3.5, grey 2%, 10x7 24px
+- Werlendor (WER, west)
+  - Light: before charge 2.62, fields 19.27, grey 1%, 10x7 22px (failed: charge 2.62:1); after charge 20.22, fields 20.82, grey 5%, 10x7 32px

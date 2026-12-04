@@ -1,0 +1,81 @@
+guiTypes = {
+	containerWindowType = {
+		name = "zin_politics_realm_window"
+		position = { x = 596 y = 12 }
+		size = { width = 156 height = 32 }
+		clipping = no
+
+		buttonType = {
+			name = "zin_politics_realm_toggle"
+			position = { x = 0 y = 0 }
+			quadTextureSprite = "GFX_zin_kit_tablet"
+			size = { x = 156 y = 32 }
+			buttonText = "zin_politics_realm_button"
+			buttonFont = "hoi_18mbs"
+			pdx_tooltip = "zin_politics_realm_button_desc"
+			clicksound = click_default
+		}
+	}
+
+	containerWindowType = {
+		name = "zin_politics_realm_page_window"
+		position = { x = 412 y = 240 }
+		size = { width = 388 height = 312 }
+		clipping = yes
+
+		background = {
+			name = "Background"
+			quadTextureSprite = "GFX_zin_kit_vellum"
+		}
+		containerWindowType = {
+			name = "zin_politics_realm_title_band"
+			position = { x = 12 y = 12 }
+			size = { width = 364 height = 32 }
+			clipping = no
+
+			background = {
+				name = "Background"
+				quadTextureSprite = "GFX_zin_kit_band"
+			}
+			instantTextboxType = {
+				name = "zin_politics_realm_title"
+				position = { x = 40 y = 4 }
+				font = "hoi_24header"
+				text_color_code = "W"
+				text = "zin_politics_realm_title"
+				maxWidth = 284
+				maxHeight = 24
+				fixedsize = yes
+				format = centre
+			}
+			buttonType = {
+				name = "zin_politics_realm_close"
+				position = { x = 332 y = 0 }
+				quadTextureSprite = "GFX_zin_kit_close"
+				pdx_tooltip = "CLOSE"
+				clicksound = click_close
+			}
+		}
+
+		containerWindowType = {
+			name = "zin_politics_realm_text_window"
+			position = { x = 12 y = 52 }
+			size = { width = 364 height = 248 }
+			margin = { top = 0 bottom = 16 }
+			verticalScrollbar = "zin_kit_vertical_slider"
+			scroll_wheel_factor = 40
+			smooth_scrolling = yes
+
+			instantTextboxType = {
+				name = "zin_politics_realm_text"
+				position = { x = 8 y = 8 }
+				font = "zin_ink_22"
+				text_color_code = "b"
+				text = "zin_politics_realm_text"
+				maxWidth = 316
+				maxHeight = 1200
+				format = left
+			}
+		}
+	}
+}

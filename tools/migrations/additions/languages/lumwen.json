@@ -1,0 +1,948 @@
+{
+ "id": "lumwen",
+ "name": "Hive Speech",
+ "endonym": "Lumwen",
+ "family": "isolate",
+ "parent": null,
+ "status": "living",
+ "summary": "The soft, bright speech of the lantern-hive: l, m, n, w and y between open vowels, in long words that glide and fade like a light dimming. A name is sung on the hive's own note before it is spoken, and the hive answers it. Members of one brood take their names from the same light.",
+ "speakers": [
+  "Thylumi"
+ ],
+ "script": {
+  "name": "Glow-pulses",
+  "feel": "none written; the hive speaks in long and short pulses of light, and men write the speech in the Common hand",
+  "status": "P"
+ },
+ "sound": {
+  "consonants": "l m n w y",
+  "vowels": "a e i o u",
+  "diphthongs": "",
+  "syllable": "(C)V(C)",
+  "codas": "n l m",
+  "stress": "second syllable",
+  "orthography": "Every consonant is soft and voiced. Vowels are open and never doubled.",
+  "rules": [
+   "no stops, no s, no h",
+   "no syllable is repeated within a name",
+   "words end in an open vowel or a soft n, l or m",
+   "names are long, three or four syllables"
+  ],
+  "signature": [
+   "initial a e i o u",
+   "el",
+   "il",
+   "ends in -el -en -il -al -in -mi -len"
+  ]
+ },
+ "morphology": {
+  "order": "mod-head",
+  "join": "closed",
+  "junction": {
+   "vv": "elide-left",
+   "cc": "link-if:e",
+   "maxC": 2
+  },
+  "junction_person": {
+   "vv": "elide-left",
+   "cc": "link-if:a",
+   "maxC": 2
+  },
+  "bound_stem_strip": null,
+  "notes": "Where two vowels meet the first gives way. The plural is a lengthened final vowel in song."
+ },
+ "sound_laws": null,
+ "elements": {
+  "river": {
+   "form": "yelom",
+   "bound": "yelom",
+   "tags": [
+    "f",
+    "w"
+   ],
+   "origin": "native"
+  },
+  "mountain": {
+   "form": "ilomen",
+   "bound": "ilomen",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "lake": {
+   "form": "oyenel",
+   "bound": "oyenel",
+   "tags": [
+    "f",
+    "w",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "valley": {
+   "form": "lanel",
+   "bound": "lanel",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "forest": {
+   "form": "ewel",
+   "bound": "ewel",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "ford": {
+   "form": "malun",
+   "bound": "malun",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "hill": {
+   "form": "imal",
+   "bound": "imal",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "coast": {
+   "form": "wimen",
+   "bound": "wimen",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "island": {
+   "form": "nemol",
+   "bound": "nemol",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "bridge": {
+   "form": "inol",
+   "bound": "inol",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "wall": {
+   "form": "amel",
+   "bound": "amel",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "fort": {
+   "form": "onil",
+   "bound": "onil",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "hall": {
+   "form": "elim",
+   "bound": "elim",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "high": {
+   "form": "yilan",
+   "bound": "yilan",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "low": {
+   "form": "olun",
+   "bound": "olun",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "old": {
+   "form": "inem",
+   "bound": "inem",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "new": {
+   "form": "wenu",
+   "bound": "wenu",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "red": {
+   "form": "nilim",
+   "bound": "nilim",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "white": {
+   "form": "luwil",
+   "bound": "luwil",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "dark": {
+   "form": "nowel",
+   "bound": "nowel",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "bright": {
+   "form": "awalun",
+   "bound": "awalun",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "holy": {
+   "form": "iluwen",
+   "bound": "iluwen",
+   "tags": [
+    "q",
+    "s"
+   ],
+   "origin": "native"
+  },
+  "king": {
+   "form": "wenalum",
+   "bound": "wenalum",
+   "tags": [
+    "r"
+   ],
+   "origin": "native"
+  },
+  "queen": {
+   "form": "olumel",
+   "bound": "olumel",
+   "tags": [
+    "r"
+   ],
+   "origin": "native"
+  },
+  "stone": {
+   "form": "menyal",
+   "bound": "menyal",
+   "tags": [
+    "m",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "iron": {
+   "form": "moyem",
+   "bound": "moyem",
+   "tags": [
+    "m"
+   ],
+   "origin": "native"
+  },
+  "gold": {
+   "form": "lemun",
+   "bound": "lemun",
+   "tags": [
+    "m"
+   ],
+   "origin": "native"
+  },
+  "light": {
+   "form": "lawel",
+   "bound": "lawel",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "glow": {
+   "form": "ayolem",
+   "bound": "ayolem",
+   "tags": [
+    "s",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "voice": {
+   "form": "omul",
+   "bound": "omul",
+   "tags": [
+    "s"
+   ],
+   "origin": "native"
+  },
+  "swarm": {
+   "form": "unam",
+   "bound": "unam",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "wing": {
+   "form": "ewim",
+   "bound": "ewim",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "larva": {
+   "form": "mulyo",
+   "bound": "mulyo",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "brood": {
+   "form": "mawin",
+   "bound": "mawin",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "comb": {
+   "form": "limon",
+   "bound": "limon",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "nest": {
+   "form": "anel",
+   "bound": "anel",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "dew": {
+   "form": "wimalo",
+   "bound": "wimalo",
+   "tags": [
+    "f",
+    "w"
+   ],
+   "origin": "native"
+  },
+  "mist": {
+   "form": "winol",
+   "bound": "winol",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "night": {
+   "form": "nyumon",
+   "bound": "nyumon",
+   "tags": [
+    "q",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "north": {
+   "form": "awen",
+   "bound": "awen",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "south": {
+   "form": "olan",
+   "bound": "olan",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "east": {
+   "form": "imul",
+   "bound": "imul",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "west": {
+   "form": "unew",
+   "bound": "unew",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "moon": {
+   "form": "liyel",
+   "bound": "liyel",
+   "tags": [
+    "s",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "water": {
+   "form": "amol",
+   "bound": "amol",
+   "tags": [
+    "w"
+   ],
+   "origin": "native"
+  },
+  "pool": {
+   "form": "inew",
+   "bound": "inew",
+   "tags": [
+    "f",
+    "w"
+   ],
+   "origin": "native"
+  },
+  "soft": {
+   "form": "emun",
+   "bound": "emun",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "pale": {
+   "form": "wilan",
+   "bound": "wilan",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "deep": {
+   "form": "olem",
+   "bound": "olem",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "great": {
+   "form": "anyal",
+   "bound": "anyal",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "spore": {
+   "form": "minyo",
+   "bound": "minyo",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "petal": {
+   "form": "elwin",
+   "bound": "elwin",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "grove": {
+   "form": "welon",
+   "bound": "welon",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "moss": {
+   "form": "lonyu",
+   "bound": "lonyu",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "ember": {
+   "form": "amelyn",
+   "bound": "amelyn",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  }
+ },
+ "suffixes": {
+  "settlement": [
+   {
+    "form": "mi",
+    "weight": 3,
+    "gloss": "glow"
+   },
+   {
+    "form": "len",
+    "weight": 3,
+    "gloss": "hive"
+   },
+   {
+    "form": "ya",
+    "weight": 3,
+    "gloss": "nest"
+   },
+   {
+    "form": "una",
+    "weight": 2,
+    "gloss": "bloom"
+   }
+  ],
+  "region": [
+   {
+    "form": "lumi",
+    "weight": 3,
+    "gloss": "hive-land"
+   },
+   {
+    "form": "ola",
+    "weight": 2,
+    "gloss": "reach"
+   }
+  ],
+  "river": [
+   {
+    "form": "wen",
+    "weight": 3,
+    "gloss": "flow"
+   }
+  ],
+  "sea": [
+   {
+    "form": "lumya",
+    "weight": 2,
+    "gloss": "water"
+   }
+  ],
+  "mountain": [
+   {
+    "form": "elum",
+    "weight": 3,
+    "gloss": "height"
+   }
+  ]
+ },
+ "suffix_kind_for": {
+  "settlement": "settlement",
+  "region": "region",
+  "river": "river",
+  "lake": "river",
+  "sea": "sea",
+  "mountain": "mountain",
+  "site": "settlement"
+ },
+ "person": {
+  "male": {
+   "stems": [
+    "ilum",
+    "nyel",
+    "wenal",
+    "elum",
+    "omen",
+    "yelin",
+    "alen",
+    "ulim",
+    "omal",
+    "inel",
+    "awen",
+    "olin",
+    "emal"
+   ],
+   "endings": [
+    "en",
+    "an",
+    "il",
+    "um",
+    "ol",
+    "ane"
+   ]
+  },
+  "female": {
+   "stems": [
+    "yela",
+    "nyma",
+    "wena",
+    "elu",
+    "ilo",
+    "amel",
+    "olwi",
+    "yuni",
+    "alin",
+    "imo"
+   ],
+   "endings": [
+    "a",
+    "ia",
+    "ela",
+    "umi",
+    "ene"
+   ]
+  },
+  "house": {
+   "style": "none",
+   "stems": [],
+   "suffixes": []
+  },
+  "patronymic": {
+   "forms": [],
+   "rule": "None; a brood is known by the light it was kindled from."
+  },
+  "epithets": [
+   [
+    "olem",
+    "the deep"
+   ],
+   [
+    "anyal",
+    "the great"
+   ],
+   [
+    "emun",
+    "the soft"
+   ],
+   [
+    "wilan",
+    "the pale"
+   ],
+   [
+    "liyel",
+    "the bright"
+   ],
+   [
+    "nyumon",
+    "the dark"
+   ],
+   [
+    "inem",
+    "the old"
+   ],
+   [
+    "wenu",
+    "the new"
+   ]
+  ],
+  "titles": {
+   "ruler_m": "Light-Father",
+   "ruler_f": "Light-Mother",
+   "keeper": "Lantern-Keeper"
+  },
+  "notes": "A new member is named in the glow of its brood-mother, whose name is sung three times over it."
+ },
+ "established_names": [
+  {
+   "name": "Thylumi",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  }
+ ],
+ "samples": {
+  "places": [
+   {
+    "name": "Ilomenya",
+    "recipe": "mountain +ya",
+    "gloss": "mountain -nest"
+   },
+   {
+    "name": "Unamya",
+    "recipe": "swarm +ya",
+    "gloss": "swarm -nest"
+   },
+   {
+    "name": "Ilomenlanel",
+    "recipe": "mountain valley",
+    "gloss": "mountain valley"
+   },
+   {
+    "name": "Iluwenoyenel",
+    "recipe": "holy lake",
+    "gloss": "holy lake"
+   },
+   {
+    "name": "Lanelyelom",
+    "recipe": "valley river",
+    "gloss": "valley river"
+   },
+   {
+    "name": "Unewamol",
+    "recipe": "west water",
+    "gloss": "west water"
+   },
+   {
+    "name": "Ewelola",
+    "recipe": "forest +ola",
+    "gloss": "forest -reach"
+   },
+   {
+    "name": "Anyalonil",
+    "recipe": "great fort",
+    "gloss": "great fort"
+   },
+   {
+    "name": "Iluweninol",
+    "recipe": "holy bridge",
+    "gloss": "holy bridge"
+   },
+   {
+    "name": "Unewanel",
+    "recipe": "west nest",
+    "gloss": "west nest"
+   },
+   {
+    "name": "Nowelanel",
+    "recipe": "dark nest",
+    "gloss": "dark nest"
+   },
+   {
+    "name": "Lanellumi",
+    "recipe": "valley +lumi",
+    "gloss": "valley -hive-land"
+   },
+   {
+    "name": "Awenamol",
+    "recipe": "north water",
+    "gloss": "north water"
+   },
+   {
+    "name": "Lonyamol",
+    "recipe": "moss water",
+    "gloss": "moss water"
+   },
+   {
+    "name": "Imulyelom",
+    "recipe": "east river",
+    "gloss": "east river"
+   },
+   {
+    "name": "Malunimal",
+    "recipe": "ford hill",
+    "gloss": "ford hill"
+   },
+   {
+    "name": "Malunola",
+    "recipe": "ford +ola",
+    "gloss": "ford -reach"
+   },
+   {
+    "name": "Nilimamel",
+    "recipe": "red wall",
+    "gloss": "red wall"
+   },
+   {
+    "name": "Olunlimon",
+    "recipe": "low comb",
+    "gloss": "low comb"
+   },
+   {
+    "name": "Nyumonmi",
+    "recipe": "night +mi",
+    "gloss": "night -glow"
+   },
+   {
+    "name": "Inemwimenuna",
+    "recipe": "old coast +una",
+    "gloss": "old coast -bloom"
+   },
+   {
+    "name": "Inemilomen",
+    "recipe": "old mountain",
+    "gloss": "old mountain"
+   },
+   {
+    "name": "Luwilwimalo",
+    "recipe": "white dew",
+    "gloss": "white dew"
+   },
+   {
+    "name": "Emunwimalo",
+    "recipe": "soft dew",
+    "gloss": "soft dew"
+   },
+   {
+    "name": "Inewyelom",
+    "recipe": "pool river",
+    "gloss": "pool river"
+   },
+   {
+    "name": "Oyenelewel",
+    "recipe": "lake forest",
+    "gloss": "lake forest"
+   },
+   {
+    "name": "Lanelelim",
+    "recipe": "valley hall",
+    "gloss": "valley hall"
+   },
+   {
+    "name": "Wimenuna",
+    "recipe": "coast +una",
+    "gloss": "coast -bloom"
+   },
+   {
+    "name": "Inolya",
+    "recipe": "bridge +ya",
+    "gloss": "bridge -nest"
+   },
+   {
+    "name": "Imalyelomya",
+    "recipe": "hill river +ya",
+    "gloss": "hill river -nest"
+   }
+  ],
+  "persons": [
+   {
+    "name": "Ilumen",
+    "recipe": "G ilum+en",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Nyelan",
+    "recipe": "G nyel+an",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Wenalil",
+    "recipe": "G wenal+il",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Elumum",
+    "recipe": "G elum+um",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Omenol",
+    "recipe": "G omen+ol",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Yelinane",
+    "recipe": "G yelin+ane",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Alenen",
+    "recipe": "G alen+en",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Uliman",
+    "recipe": "G ulim+an",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Omalil",
+    "recipe": "G omal+il",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Inelum",
+    "recipe": "G inel+um",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Yela",
+    "recipe": "F yela+a",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Nymela",
+    "recipe": "F nyma+ela",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Wenene",
+    "recipe": "F wena+ene",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Elia",
+    "recipe": "F elu+ia",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Ilumi",
+    "recipe": "F ilo+umi",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Amela",
+    "recipe": "F amel+a",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Olwela",
+    "recipe": "F olwi+ela",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Yunene",
+    "recipe": "F yuni+ene",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Alinia",
+    "recipe": "F alin+ia",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Imumi",
+    "recipe": "F imo+umi",
+    "gloss": "given name, female"
+   }
+  ]
+ },
+ "measured_capacity": {
+  "places": 2500,
+  "persons": 500
+ }
+}

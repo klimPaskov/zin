@@ -1,0 +1,11 @@
+# Doctrine B (Altarpiece II, owner answer 389): the track arch, v1
+
+Route: `hoi4.image_interface`, family `gui_texture`, provider `chatgpt_login`, model gpt-6-luna, canvas 1024 x 1536, transparent background.
+References: `docs/assets/doctrine_b/refs/arch_guide.png` (geometry), `docs/assets/doctrine_b/refs/b_panel_foot.png` (style: concept B's first panel), the kit frame sheet `art/source/ui/kit/kit_frame.png` (style: ZIN's carved walnut and gilt).
+Use: `GFX_zin_doctrine_arch`, one sprite for every track of the doctrine window (424 x 760 from the slot's y 8). The kit engine lays the left half of the drawing and that half mirrored, so the half columns at the two edges meet the neighbouring arches' as one symmetric column.
+
+## Prompt
+
+One empty carved gothic altarpiece arch for a game interface, straight on, flat front view, filling the canvas exactly as the geometry guide: carved dark walnut with gilded mouldings in the manner of a late-medieval polyptych. At the left and right edges, half of a slim fluted walnut column each, cut down its middle by the canvas edge, with a gilded acanthus capital at the springing line and a gilded base at the foot. Between them a pointed gothic arch with a gilded moulding and small gilded cusps; the arch's head above the name plate filled with carved walnut tracery and gilt acanthus, a small gilded finial at the apex. Across the head of the opening a long empty woad-blue name plate with a thin gilded rim and small gilded scrolled ends, as in the style reference. Above the arch's shoulders, at the top corners, carved walnut spandrels with gilt scrollwork that run to the canvas edges. Below the name plate the opening is completely empty and transparent down to the bottom edge of the canvas: no sill, no floor, no ledge, no back panel, nothing drawn inside the opening. Everything outside the arch and the columns is transparent.
+
+Requirements: no text, no letters, no numbers, no emblem, no heraldry, no figures, no scenes, no buttons; the name plate empty; the two half columns identical in width and drawn to the very edges of the canvas; symmetric left to right; the opening's edges straight and vertical below the springing line; warm lighting from the upper left, soft shadows only on the carving itself.

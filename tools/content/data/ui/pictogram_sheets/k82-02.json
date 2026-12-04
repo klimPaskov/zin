@@ -1,0 +1,261 @@
+{
+ "id": "k82-02",
+ "grid": [
+  5,
+  5
+ ],
+ "model": "gpt-6-luna",
+ "provider": "chatgpt_login",
+ "candidate": "interface_pictograms.sheet_k82_02-v1",
+ "artifact": "interface_pictograms.sheet_k82_02-v1-p1",
+ "processed": "docs/assets/interface_pictograms/processed_png/sheet_k82_02-v1-p1.png",
+ "sha256": "25f9eb0e74e09173473cbe18b8923eaed8cedbe2866391ff5f1088f2ff089884",
+ "providerRequest": "resp_0cf06277468fee38016aeda1f9764c87d29059f41d06d6ae1e",
+ "idempotencyKey": "k82-sheet-02",
+ "anchors": [
+  "art/source/ui/reskin/icons-w4-war.png",
+  "art/source/ui/reskin/icons-w4-host.png",
+  "art/source/ui/reskin/ui-chrome-chancery.png",
+  "art/source/ui/pictograms/category_all_infantry.png",
+  "art/source/ui/pictograms/sheets/k82-01.png"
+ ],
+ "approval": "apr-840338b57e6cbc98",
+ "reviewer": "claude-k82-pictograms",
+ "reviewedAt": "2026-11-06T09:49:40.000Z",
+ "cells": [
+  {
+   "key": "plate_select",
+   "subject": "an empty square plate of dark iron, filled solid, with a broad bevelled bright gilt rim"
+  },
+  {
+   "key": "plate_hover",
+   "subject": "an empty square plate of warm lit bronze, filled solid, with a broad bevelled rim"
+  },
+  {
+   "key": "plate_press",
+   "subject": "an empty square plate of deep shadowed iron, its broad rim darkened as if pressed in"
+  },
+  {
+   "key": "corps_army_doctrine",
+   "subject": "an iron helm beside a carved wooden war-table marker"
+  },
+  {
+   "key": "spirit_dive_support",
+   "subject": "a winged beast diving steeply, its rider levelling a lance downward"
+  },
+  {
+   "key": "spirit_overbearing_army",
+   "subject": "a huge armoured gauntlet pressing down on a small council table"
+  },
+  {
+   "key": "spirit_subservient_court",
+   "subject": "a courtier in robes kneeling before a tall war banner"
+  },
+  {
+   "key": "spirit_queen_of_battle",
+   "subject": "a dense block of raised spears with helmets beneath them"
+  },
+  {
+   "key": "battle_log_lens",
+   "subject": "a hand lens lying over an open ship's log book"
+  },
+  {
+   "key": "phase_chevrons",
+   "subject": "three verdigris-green arrowheads pointing right in a row"
+  },
+  {
+   "key": "arrow_left",
+   "subject": "a broad bronze arrow pointing left"
+  },
+  {
+   "key": "arrow_right",
+   "subject": "a broad bronze arrow pointing right"
+  },
+  {
+   "key": "unassign_gate",
+   "subject": "an open wooden gate with a red arrow passing out through it"
+  },
+  {
+   "key": "cohesion_balanced",
+   "subject": "two foot soldiers side by side, shields touching"
+  },
+  {
+   "key": "cohesion_immobile",
+   "subject": "two foot soldiers behind an iron stake driven into the ground"
+  },
+  {
+   "key": "cohesion_loose",
+   "subject": "three foot soldiers standing far apart from each other"
+  },
+  {
+   "key": "cohesion_strict",
+   "subject": "three foot soldiers in a tight file, spears upright"
+  },
+  {
+   "key": "pull_tab",
+   "subject": "a tall narrow bronze tab with a small left-pointing arrowhead on it"
+  },
+  {
+   "key": "filter_marshal",
+   "subject": "a crested iron helm, front view"
+  },
+  {
+   "key": "filter_admiral",
+   "subject": "a ship's iron anchor"
+  },
+  {
+   "key": "filter_all_commanders",
+   "subject": "a crested helm and an anchor side by side"
+  },
+  {
+   "key": "sort_rank",
+   "subject": "three stacked bronze bars of falling length"
+  },
+  {
+   "key": "sort_skill",
+   "subject": "a laurel sprig above three stacked bronze bars"
+  },
+  {
+   "key": "disband_spear",
+   "subject": "a spear snapped in two"
+  },
+  {
+   "key": "torn_order",
+   "subject": "a torn parchment order scroll"
+  }
+ ],
+ "reject": [],
+ "textures": {
+  "gfx/interface/officer_corp/officer_corp_army_doctrine_banner_icon.dds": [
+   "corps_army_doctrine"
+  ],
+  "gfx/interface/officer_corp/spirits/spirit_idea_battlefield_support.dds": [
+   "spirit_dive_support"
+  ],
+  "gfx/interface/officer_corp/spirits/spirit_idea_overbearing_army.dds": [
+   "spirit_overbearing_army"
+  ],
+  "gfx/interface/officer_corp/spirits/spirit_idea_subservience_to_army.dds": [
+   "spirit_subservient_court"
+  ],
+  "gfx/interface/officer_corp/spirits/spirit_idea_the_queen_of_battle.dds": [
+   "spirit_queen_of_battle"
+  ],
+  "gfx/interface/toggle_navalbattle_details.dds": [
+   "battle_log_lens",
+   [
+    "plate_hover",
+    "battle_log_lens"
+   ]
+  ],
+  "gfx/interface/unitcontrol/active_phase_anim.dds": [
+   "phase_chevrons",
+   "phase_chevrons",
+   "phase_chevrons",
+   "phase_chevrons",
+   "phase_chevrons",
+   "phase_chevrons",
+   "phase_chevrons",
+   "phase_chevrons",
+   "phase_chevrons",
+   "phase_chevrons",
+   "phase_chevrons",
+   "phase_chevrons"
+  ],
+  "gfx/interface/unitcontrol/btn_unassign.dds": [
+   "unassign_gate"
+  ],
+  "gfx/interface/unitcontrol/cohesion_balanced.dds": [
+   [
+    "plate_select",
+    "cohesion_balanced"
+   ],
+   "cohesion_balanced"
+  ],
+  "gfx/interface/unitcontrol/cohesion_immobile.dds": [
+   [
+    "plate_select",
+    "cohesion_immobile"
+   ],
+   "cohesion_immobile"
+  ],
+  "gfx/interface/unitcontrol/cohesion_loose.dds": [
+   [
+    "plate_select",
+    "cohesion_loose"
+   ],
+   "cohesion_loose"
+  ],
+  "gfx/interface/unitcontrol/cohesion_strict.dds": [
+   [
+    "plate_select",
+    "cohesion_strict"
+   ],
+   "cohesion_strict"
+  ],
+  "gfx/interface/unitcontrol/color_picker_close.dds": [
+   "pull_tab"
+  ],
+  "gfx/interface/unitcontrol/commander_filter_FM.dds": [
+   "filter_marshal",
+   [
+    "plate_hover",
+    "filter_marshal"
+   ],
+   [
+    "plate_press",
+    "filter_marshal"
+   ]
+  ],
+  "gfx/interface/unitcontrol/commander_filter_admiral.dds": [
+   "filter_admiral",
+   [
+    "plate_hover",
+    "filter_admiral"
+   ],
+   [
+    "plate_press",
+    "filter_admiral"
+   ]
+  ],
+  "gfx/interface/unitcontrol/commander_filter_all.dds": [
+   "filter_all_commanders",
+   [
+    "plate_hover",
+    "filter_all_commanders"
+   ],
+   [
+    "plate_press",
+    "filter_all_commanders"
+   ]
+  ],
+  "gfx/interface/unitcontrol/commander_sort_blue.dds": [
+   "sort_rank",
+   [
+    "plate_hover",
+    "sort_rank"
+   ],
+   [
+    "plate_press",
+    "sort_rank"
+   ]
+  ],
+  "gfx/interface/unitcontrol/commander_sort_green.dds": [
+   "sort_skill",
+   [
+    "plate_hover",
+    "sort_skill"
+   ],
+   [
+    "plate_press",
+    "sort_skill"
+   ]
+  ],
+  "gfx/interface/unitcontrol/disband.dds": [
+   "disband_spear"
+  ],
+  "gfx/interface/unitcontrol/disband_orders_group.dds": [
+   "torn_order"
+  ]
+ }
+}

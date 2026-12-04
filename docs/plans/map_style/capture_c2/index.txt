@@ -1,0 +1,52 @@
+capture steps of the storybook look, trial C2: written by commands.py; edit the script, never the files.
+run: DRIVE_OVERLAY=/mnt/c/Users/klimp/OneDrive/Documents/Paradox Interactive/Hearts of Iron IV/mod/zin/tools/acceptance/work/map-style-c1 (the overlay keeps its path; it holds C2), these cmd files.
+d00 the start: the camera as the game opens it on Parim (mid zoom), default map mode, paused. Assumes nothing; leaves the start camera.
+1 nearest zoom (the camera floor), default map mode. Assumes: the start camera on Parim, default mode, paused, nothing open. Leaves: the camera at its floor over Parim.
+2 near zoom (3 steps out from the floor), default mode. Assumes: the floor. Leaves: near.
+3 mid zoom (8 steps out from the floor, sweep.sh's mid), default mode. Assumes: near. Leaves: mid.
+4 far zoom (20 steps out from the floor, sweep.sh's far), default mode. Assumes: mid. Leaves: far.
+5 far zoom, map mode F2. Assumes: far, default mode. Leaves: far, F2.
+6 far zoom, map mode F3. Assumes: far, F2. Leaves: far, F3.
+7 mid zoom again (12 steps in from far), map mode F2. Assumes: far, F3. Leaves: mid, F2.
+8 mid zoom, map mode F3. Assumes: mid, F2. Leaves: mid, F3.
+9 mid zoom, map mode F4. Assumes: mid, F3. Leaves: mid, F4.
+10 mid zoom, map mode F5. Assumes: mid, F4. Leaves: mid, F5.
+11 mid zoom, map mode F6. Assumes: mid, F5. Leaves: mid, F6.
+12 mid zoom, map mode F7. Assumes: mid, F6. Leaves: mid, F7.
+13 mid zoom, map mode F8. Assumes: mid, F7. Leaves: mid, F8.
+14 mid zoom, map mode F9. Assumes: mid, F8. Leaves: mid, F9.
+15 mid zoom, map mode F10. Assumes: mid, F9. Leaves: mid, F10.
+16 near zoom again (5 steps in from mid), map mode F2. Assumes: mid, F10. Leaves: near, F2.
+17 near zoom, map mode F3. Assumes: near, F2. Leaves: near, F3.
+18 near zoom, default mode again (beside d2 it shows whether the wheel returns the camera). Assumes: near, F3. Leaves: near, default mode.
+19 far zoom (the ceiling) after T0, default mode (b32 d19). Assumes: near over Parim, default mode. Leaves: the ceiling.
+20 the ceiling after b32's drag (b32 d20), default mode. Assumes: the ceiling. Leaves: the ceiling, moved as in b32.
+21 mid zoom, default mode: the centre on map (3333, 1328) as in b32 d21 (Aenor, Kingson and the Living Forest). Assumes: the ceiling, moved as in b32. Leaves: mid, default mode, centre as b32 d21.
+22 mid zoom over Kingson (the drag's result: Kingson at the screen's centre), default mode. Assumes: mid, default mode, over the last place. Leaves: mid over Kingson, default mode.
+23 mid zoom over Kingson, map mode F2. Assumes: mid over Kingson, default mode. Leaves: mid over Kingson, F2.
+24 near zoom over Kingson (one step out from the floor), default mode. Assumes: mid over Kingson, F2. Leaves: near over Kingson, default mode.
+25 near zoom over Kingson, map mode F2. Assumes: near over Kingson, default mode. Leaves: near over Kingson, F2.
+26 mid zoom over Kingson again (floor, then 3 out), default mode. Assumes: near over Kingson, F2. Leaves: mid over Kingson, default mode.
+27 mid zoom over the Great Wall's south leg (the drag's result: the Great Wall's south leg at the screen's centre), default mode. Assumes: mid, default mode, over the last place. Leaves: mid over the Great Wall's south leg, default mode.
+28 mid zoom over the Great Wall's south leg, map mode F2. Assumes: mid over the Great Wall's south leg, default mode. Leaves: mid over the Great Wall's south leg, F2.
+29 near zoom over the Great Wall's south leg (one step out from the floor), default mode. Assumes: mid over the Great Wall's south leg, F2. Leaves: near over the Great Wall's south leg, default mode.
+30 near zoom over the Great Wall's south leg, map mode F2. Assumes: near over the Great Wall's south leg, default mode. Leaves: near over the Great Wall's south leg, F2.
+31 mid zoom over the Great Wall's south leg again (floor, then 3 out), default mode. Assumes: near over the Great Wall's south leg, F2. Leaves: mid over the Great Wall's south leg, default mode.
+32 mid zoom over the East Lands (the drag's result: the East Lands at the screen's centre), default mode. Assumes: mid, default mode, over the last place. Leaves: mid over the East Lands, default mode.
+33 mid zoom over the East Lands, map mode F2. Assumes: mid over the East Lands, default mode. Leaves: mid over the East Lands, F2.
+34 near zoom over the East Lands (one step out from the floor), default mode. Assumes: mid over the East Lands, F2. Leaves: near over the East Lands, default mode.
+35 near zoom over the East Lands, map mode F2. Assumes: near over the East Lands, default mode. Leaves: near over the East Lands, F2.
+36 mid zoom over the East Lands again (floor, then 3 out), default mode. Assumes: near over the East Lands, F2. Leaves: mid over the East Lands, default mode.
+37 mid zoom over Aenor's west coast, default mode (the water band, the beach, the sea). Assumes: mid over the East Lands, default mode. Leaves: mid over the coast.
+38 near zoom over Aenor's west coast, default mode. Assumes: mid over the coast. Leaves: near over the coast.
+39 the floor over Aenor's west coast, default mode. Assumes: near over the coast. Leaves: the floor over the coast.
+timing: 39 steps sleep 232 s in all; with the drive's capture time per command (about 9 s) the run takes about 10 minutes after d00.
+
+What each picture answers:
+- 1 to 18 as in capture_t0 (index there); beside the earlier runs' pictures of the same number they show the look's changes.
+  The T0 labels name the wheel counts, not the zoom: b32 showed that 3 steps out from the floor is already a middle zoom.
+- 19 to 21 repeat b32's path to a known place (21: the centre on map 3333, 1328). If 21 differs from b32 d21, the later
+  steps are off by that difference.
+- 22 to 36: mid and near, default and F2, over Kingson (22 to 26), the Great Wall's south leg (27 to 31) and the East Lands
+  (32 to 36); each place at the screen's centre.
+- 37 to 39: Aenor's west coast at mid, near and the floor: the water, the coast band, the sea's colour.

@@ -1,0 +1,586 @@
+{
+  "asset_id": "flags_v3.DRE_crown",
+  "family": "flag",
+  "generated_at": "2026-11-28T12:43:09Z",
+  "last_install": {
+    "approval_id": "apr-7fd3d1f14fc3f402",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/DRE_crown.tga",
+        "pixels_sha256": "949fc10e9a5ee38014538466969f71c5328263276bce897edb713a5c3b35d02f",
+        "sha256": "371397600bcd43a6fb4f4d53cbd4bb5e7cb490486e802b33abe314991203aacd"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/DRE_crown.tga",
+        "pixels_sha256": "e9641f0b09add7b73950db04641aef83a6698d987130863eff5c22d42e95857c",
+        "sha256": "44207edfce8d6baa7ac083aa04e0ae4fad3302c8a41f097e03dab1c09edb907b"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/DRE_crown.tga",
+        "pixels_sha256": "eb7230bf7cdb6e57ad8b472f93af0ea70145d44df9c3482a7122456c5e87fdac",
+        "sha256": "055d17d18ec06289d35a9f33b9c3389be84fdc10f24d4e7b5d3d309356804985"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.DRE_fascism-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.DRE_crown",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "552ebb8f28fe4975d67b22634eaf50347414f612d87ad40a78983414ff777a15",
+        "plan_id": "plan-552ebb8f28fe4975",
+        "provider": "chatgpt_login"
+      },
+      "hash": "ba5727f9e592599d1ff0895716d73d26b28f5086a249815631fa6159c877b1b0",
+      "kind": "plan_created",
+      "prev": "b9f93b4cdc375b021a893c2947bbbc295cf691478b5cf870b98e07d55545526c",
+      "seq": 27616,
+      "ts": "2026-11-27T15:59:08Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.DRE_crown",
+      "data": {
+        "asset_id": "flags_v3.DRE_crown",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-DRE_fascism-v1",
+        "job_id": "job-0dd09e317a3b",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Dominion flag of Dreson, a realm of The orc clans, painted in the manner of Scythian and Hunnic steppe animal art. Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. The flag: A black field with a broad reed-yellow border. One large fen-green war-warg crouched in the Scythian manner, three broad yellow debt-scars across its flank..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "317db5cb61e6ca9436d4e0376f692905bd5034085502f22611b169e2e4cd02a7",
+        "template": {
+          "asset": "DRE_crown",
+          "asset_id": "flags_v3.DRE_crown",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-DRE_fascism-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "552ebb8f28fe4975d67b22634eaf50347414f612d87ad40a78983414ff777a15",
+          "plan_id": "plan-552ebb8f28fe4975",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "7b08e2359190ff1aa2f6b14662df9c15c05d667b8c90add0e6d89b815e26fd09",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/zafarnama_1436_china_campaign.jpg",
+              "role": "style_anchor",
+              "sha256": "2d9fb5f1d60f975f884c2c47a97a7412ba9910c0ddf04b6edb0bdbad62e0f862"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/zafarnama_1533_amlu_khan.jpg",
+              "role": "style_anchor",
+              "sha256": "1d44235123bcce9d399f43552ff24948ae295b315c9d1f941419a9740df4e2bc"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/mongol_banner_redraw_c1310.png",
+              "role": "style_anchor",
+              "sha256": "d5408fd94d45ed253a80999ec61e6449eb713244cdedd791c54ee94bacd87a95"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f022.jpg",
+              "role": "style_anchor",
+              "sha256": "947fb8c49de5ccb776300644b24c4560b43386429293f315d7ffb92b0c315adf"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f053.jpg",
+              "role": "style_anchor",
+              "sha256": "60fcb3c1bbbb3f793f9817eaeca7af53df1b359c2bc86a3bedce8a4461b7a0e1"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_flag_c1490_1701_redraw.png",
+              "role": "style_anchor",
+              "sha256": "aa2dbcb3ab8c0426892ee38f16f139824fcd93a2ea811d3d5653ff37497c640d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/golden_horde_catalan_1375.png",
+              "role": "style_anchor",
+              "sha256": "9a60b92828ca782f74ca99117544cfced8f94909c611be33f3fb1aeb059b98c1"
+            }
+          ],
+          "request_hash": "317db5cb61e6ca9436d4e0376f692905bd5034085502f22611b169e2e4cd02a7",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "9594327a714df5e788a0f2682c6b5d671339d010082695d50519224cffa99fff",
+      "kind": "job_intent",
+      "prev": "ba5727f9e592599d1ff0895716d73d26b28f5086a249815631fa6159c877b1b0",
+      "seq": 27617,
+      "ts": "2026-11-27T15:59:13Z"
+    },
+    {
+      "artifact_id": "flags_v3.DRE_fascism-v1",
+      "asset_id": "flags_v3.DRE_crown",
+      "data": {
+        "asset": "DRE_crown",
+        "asset_id": "flags_v3.DRE_crown",
+        "candidate_id": "flags_v3.DRE_fascism-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-DRE_fascism-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: low; image background: opaque; image output_format: png; revised prompt: Create exactly one finished Hearts of Iron IV-style national flag, wide horizontal 3:2 rectangle filling the entire canvas edge-to-edge. Flat, straight-on, perfectly rectangular cloth graphic with no folds, shadow, pole, scene, margin, or framing. Entire field is solid near-black. A broad reed-yellow border runs continuously along all four edges, clean and bold, occupying about 8% of flag height/width. Center the composition within the field: one large fen-green war-warg crouching low in a dynamic Scythian/Hunnic steppe animal-art style, facing left, filling most of the interior and clearly readable at tiny icon size. Make it a fierce lean wolf-like beast, stylized curled limbs, arched back, long tail, pointed ears, short muzzle, bold silhouette; lively hand-drawn outlines of varying weight, flat rich colors with minimal painted modeling, heraldic manuscript/roll-of-arms painting manner, sophisticated non-cute proportions. Across its visible flank place exactly three broad distinct reed-yellow horizontal scar stripes, large and unmistakable. The second required element is the broad reed-yellow border, prominent and clear. Use only black field, reed-yellow border and scars, fen-green beast, plus restrained dark outline and tiny accents in those same named colors; no gray, no holes, no other motifs. Keep the flag fully rectangular and artwork centered with good negative space. No letters, symbols, text, watermark, texture, aging, damage, extra animals, birds, fish, crescents, or scenery.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/DRE_fascism-v1.png",
+        "pixels_sha256": "6a009869636da25eede01d977af4ab0cf8dd7c9e6ad1a404c129ac88607d93f1",
+        "plan_hash": "552ebb8f28fe4975d67b22634eaf50347414f612d87ad40a78983414ff777a15",
+        "plan_id": "plan-552ebb8f28fe4975",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "7b08e2359190ff1aa2f6b14662df9c15c05d667b8c90add0e6d89b815e26fd09",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_0e44a7f1fb72f89a016b09a8d2a7f487d2b5435d84a74ad095",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/zafarnama_1436_china_campaign.jpg",
+            "role": "style_anchor",
+            "sha256": "2d9fb5f1d60f975f884c2c47a97a7412ba9910c0ddf04b6edb0bdbad62e0f862"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/zafarnama_1533_amlu_khan.jpg",
+            "role": "style_anchor",
+            "sha256": "1d44235123bcce9d399f43552ff24948ae295b315c9d1f941419a9740df4e2bc"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/mongol_banner_redraw_c1310.png",
+            "role": "style_anchor",
+            "sha256": "d5408fd94d45ed253a80999ec61e6449eb713244cdedd791c54ee94bacd87a95"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f022.jpg",
+            "role": "style_anchor",
+            "sha256": "947fb8c49de5ccb776300644b24c4560b43386429293f315d7ffb92b0c315adf"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f053.jpg",
+            "role": "style_anchor",
+            "sha256": "60fcb3c1bbbb3f793f9817eaeca7af53df1b359c2bc86a3bedce8a4461b7a0e1"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_flag_c1490_1701_redraw.png",
+            "role": "style_anchor",
+            "sha256": "aa2dbcb3ab8c0426892ee38f16f139824fcd93a2ea811d3d5653ff37497c640d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/golden_horde_catalan_1375.png",
+            "role": "style_anchor",
+            "sha256": "9a60b92828ca782f74ca99117544cfced8f94909c611be33f3fb1aeb059b98c1"
+          }
+        ],
+        "request_hash": "317db5cb61e6ca9436d4e0376f692905bd5034085502f22611b169e2e4cd02a7",
+        "sha256": "45766b4c061d6cb413b6c69b8cb45235ba9c0d9982f7551c258fb8223f6cbaff",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 12138,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 330,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 12468
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "d6163fb96e1560c40ac83bb6584d19c43660cd41c281be87222363f810fa91a0",
+      "kind": "generated",
+      "prev": "4c2e71764414fa3f851bc6960b7a8f96a74a124822b6a44541fd819fd04c6319",
+      "seq": 27721,
+      "ts": "2026-11-27T16:01:52Z"
+    },
+    {
+      "artifact_id": "flags_v3.DRE_fascism-v1",
+      "asset_id": "flags_v3.DRE_crown",
+      "data": {
+        "candidate_id": "flags_v3.DRE_fascism-v1",
+        "job_id": "job-0dd09e317a3b",
+        "outcome": "completed"
+      },
+      "hash": "46ea913650310743f29c5c1211b37bdfc4bc4950f2b2f9de5038eb56f3d1478e",
+      "kind": "job_ended",
+      "prev": "d6163fb96e1560c40ac83bb6584d19c43660cd41c281be87222363f810fa91a0",
+      "seq": 27722,
+      "ts": "2026-11-27T16:01:52Z"
+    },
+    {
+      "artifact_id": "flags_v3.DRE_fascism-v1-p1",
+      "asset_id": "flags_v3.DRE_crown",
+      "data": {
+        "artifact_id": "flags_v3.DRE_fascism-v1-p1",
+        "asset_id": "flags_v3.DRE_crown",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/DRE_fascism-v1-p1_medium.png",
+            "pixels_sha256": "e9641f0b09add7b73950db04641aef83a6698d987130863eff5c22d42e95857c",
+            "sha256": "bf69442c9a9c7665fdd6b1b8a898fef306b661acbe82d674d7a246334a2cda45",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/DRE_fascism-v1-p1_small.png",
+            "pixels_sha256": "eb7230bf7cdb6e57ad8b472f93af0ea70145d44df9c3482a7122456c5e87fdac",
+            "sha256": "817772113b6ad3f55541ce070247fa5845091cb6566e4b3c4ab08166edddd92c",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/DRE_fascism-v1-p1.png",
+        "pixels_sha256": "949fc10e9a5ee38014538466969f71c5328263276bce897edb713a5c3b35d02f",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "6a009869636da25eede01d977af4ab0cf8dd7c9e6ad1a404c129ac88607d93f1",
+              "name": "flag_ladder",
+              "output_sha256": "949fc10e9a5ee38014538466969f71c5328263276bce897edb713a5c3b35d02f"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "5c0ef4ebc2d3df979a372d71597f6e1dee4ef6629cc1b7336039108c420c46f1",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.DRE_fascism-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "6a009869636da25eede01d977af4ab0cf8dd7c9e6ad1a404c129ac88607d93f1",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "6a009869636da25eede01d977af4ab0cf8dd7c9e6ad1a404c129ac88607d93f1",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "ead9af8f3958b56c2158ad642220a42070f25ac71b1eed95d33d2b5176276802",
+      "kind": "processed",
+      "prev": "7b9fcbe5e6ff93f6a60f72ee8ce54092df8f82cb823afaa0749c79bfe8e5edd0",
+      "seq": 30084,
+      "ts": "2026-11-27T17:02:02Z"
+    },
+    {
+      "artifact_id": "flags_v3.DRE_fascism-v1-p1",
+      "asset_id": "flags_v3.DRE_crown",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "edge_density",
+                  "z": 2.97
+                },
+                {
+                  "dimension": "lab_l_mean",
+                  "z": -1.816
+                },
+                {
+                  "dimension": "hue_green",
+                  "z": 1.521
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.159
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.16, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "8d344154cd9536099bce15b86a0400e8477968b8f20e220ebfd95a000156730c",
+        "status": "pass",
+        "target": "flags_v3.DRE_fascism-v1-p1",
+        "warnings": 0
+      },
+      "hash": "e44fdb43ec33d932f7e611da4fc3123f073cabd56b1c43d86a45bb000776c46d",
+      "kind": "validated",
+      "prev": "a09aa1f7a6c401b9b465b7110dfea7b5b363cff851c9dcb23504b2bd4a238a3e",
+      "seq": 30088,
+      "ts": "2026-11-27T17:02:08Z"
+    },
+    {
+      "artifact_id": "flags_v3.DRE_fascism-v1-p1",
+      "asset_id": "flags_v3.DRE_crown",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "8d344154cd9536099bce15b86a0400e8477968b8f20e220ebfd95a000156730c",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_DRE_fascism-v1-p1-preview-v1.png",
+        "sheet_sha256": "ab6eaf31324531d76359bbe94f3b28c598d378393ae402dd63eaa89ab33b4f3f",
+        "target": "flags_v3.DRE_fascism-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "825eb1c7f9dabc32dc65dcdf93bd37c015b49968ad00cdc7afaf70619f89d94c",
+      "kind": "previewed",
+      "prev": "5388ce967e4cacbd67861084f42035d602e7f122f494d0e8558687ac6730c6e9",
+      "seq": 52313,
+      "ts": "2026-11-28T12:39:34Z"
+    },
+    {
+      "artifact_id": "flags_v3.DRE_fascism-v1-p1",
+      "asset_id": "flags_v3.DRE_crown",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-7fd3d1f14fc3f402",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "8d344154cd9536099bce15b86a0400e8477968b8f20e220ebfd95a000156730c",
+        "target": "flags_v3.DRE_fascism-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "795747d48dceb3918686146ec5eafb6ded3f03c4b2cd1d7258ae2aff5522d406",
+      "kind": "reviewed",
+      "prev": "825eb1c7f9dabc32dc65dcdf93bd37c015b49968ad00cdc7afaf70619f89d94c",
+      "seq": 52314,
+      "ts": "2026-11-28T12:39:36Z"
+    },
+    {
+      "artifact_id": "flags_v3.DRE_fascism-v1-p1",
+      "asset_id": "flags_v3.DRE_crown",
+      "data": {
+        "approval_id": "apr-7fd3d1f14fc3f402",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/DRE_crown.tga",
+            "pixels_sha256": "949fc10e9a5ee38014538466969f71c5328263276bce897edb713a5c3b35d02f",
+            "sha256": "371397600bcd43a6fb4f4d53cbd4bb5e7cb490486e802b33abe314991203aacd"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/DRE_crown.tga",
+            "pixels_sha256": "e9641f0b09add7b73950db04641aef83a6698d987130863eff5c22d42e95857c",
+            "sha256": "44207edfce8d6baa7ac083aa04e0ae4fad3302c8a41f097e03dab1c09edb907b"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/DRE_crown.tga",
+            "pixels_sha256": "eb7230bf7cdb6e57ad8b472f93af0ea70145d44df9c3482a7122456c5e87fdac",
+            "sha256": "055d17d18ec06289d35a9f33b9c3389be84fdc10f24d4e7b5d3d309356804985"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.DRE_fascism-v1-p1"
+      },
+      "hash": "53304767fb43f89987c1abc96edf3b561ee9e0268017375a014798c33051aced",
+      "kind": "installed",
+      "prev": "c1ae014b8a48d36cd5b8e66bfb0cbcb54db9b8d809bc97542e782a3c6a034aaa",
+      "seq": 52330,
+      "ts": "2026-11-28T12:43:08Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

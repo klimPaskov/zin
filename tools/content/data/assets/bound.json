@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "note": "Shipped files that the engine loads by path or name with no script reference (05_asset_manifest.md check AC11). Each row says why. A file that replaces a vanilla path is never an orphan either (the manifest sets 'replaces'). Intentionally unreferenced spares go in 'spares' with a reason and an owner; an empty list means none.",
+  "bound": [
+    { "match": "^gfx/flags/(medium/|small/)?[A-Za-z0-9]{3}\\.tga$", "reason": "flags are bound by country tag (checked by AC9)" },
+    { "match": "^gfx/flags/(medium/|small/)?([A-Za-z0-9]{3}_(crown|council|temple|moot|shadow|kinship|warhost|grave)|ZIN_PP_[A-Z_]+(_(crown|council|temple|moot|shadow|kinship|warhost|grave))?|zin_cosmetic_[a-z_]+)\\.tga$", "reason": "the engine reads TAG_<form>.tga (the forms of rule, owner answer 385) for a country's government and <cosmetic id>.tga for a cosmetic tag by name; flags v3 records each file in art/source/flags_v3_manifest.json (worker 7, 28 November 2026)" },
+    { "match": "^gfx/loadingscreens/load_[0-9]+\\.dds$", "reason": "the engine picks loading screens by number" },
+    { "match": "^gfx/cursors/", "reason": "cursors are bound by the engine's fixed cursor names (AC8)" },
+    { "match": "^gfx/fonts/", "reason": "font pages are bound by bitmapfont entries" },
+    { "match": "^map/.+\\.(bmp|dds|png|tga)$", "reason": "map textures are named by default.map or the engine and are written by the map pipeline" },
+    { "match": "^gfx/achievements/[a-z0-9_]+\\.dds$", "reason": "achievement icons are bound by achievement id: the engine reads gfx/achievements/<id>.dds, <id>_grey.dds and <id>_not_eligible.dds for each id in common/achievements (lanes I11 and I12; the rows are in art/source/achievement_art_manifest.json, and the shipped pictures are hoi4-imagegen 0.2.1 triplets under art/source/achievement/imagegen/)" },
+    { "match": "^sound/", "reason": "sound files are bound by sound assets (AC6)" },
+    { "match": "^music/", "reason": "music files are bound by music assets (AC6)" },
+    { "match": "^gfx/world/zin_[a-z0-9_]+\\.tga$", "reason": "the map look's grade tables (modules/map_look.mjs): gfx/posteffect_volumes.txt names each one as the lut of a posteffect_values block, a file the asset reader does not follow" }
+  ],
+  "spares": []
+}

@@ -1,0 +1,69 @@
+{
+ "source": "Names that ZIN files use and a module not yet written will define, grouped by that owner (integration round 3, docs/design/stage2/integration_r3.md section \"Pending names\"). The final C3 pass of tools/content/build.mjs gives each an inert stand-in (modules/pending_names.mjs) and stops the build on any dangling name not listed here, on a listed name a module now defines, and on a listed name nothing uses. Remove a row when its owner lands.",
+ "owners": [
+  {
+   "id": "politics",
+   "owner": "the foundation politics module",
+   "spec": "docs/specs/00_foundation/02_ideologies_and_politics.md",
+   "names": {
+    "effect": [
+     "zin_politics_add_drift",
+     "zin_politics_set_stance"
+    ],
+    "idea": [
+     "zin_stance_zin_council_wardens",
+     "zin_stance_zin_crown_warlord",
+     "zin_stance_zin_temple_sanctuary"
+    ]
+   }
+  },
+  {
+   "id": "diplomacy_gameplay",
+   "owner": "the diplomacy gameplay effects (not part of the diplomacy slice, docs/design/stage2/diplomacy.md item 8)",
+   "spec": "docs/specs/03_gameplay/03_diplomacy_and_factions.md",
+   "names": {
+    "effect": [
+     "zin_diplo_grant_cb",
+     "zin_lost_cause_add_strength"
+    ]
+   }
+  },
+  {
+   "id": "start",
+   "owner": "the start situation module",
+   "spec": "docs/specs/02_lore/01_start_situation.md",
+   "names": {
+    "idea": [
+     "zin_elves_the_old_refusal",
+     "zin_west_old_claims"
+    ],
+    "opinion_modifier": [
+     "zin_opinion_grey_ford_truce",
+     "zin_opinion_old_rivalry",
+     "zin_opinion_toll_of_1716"
+    ]
+   }
+  },
+  {
+   "id": "names",
+   "owner": "the names and terms module (start situation)",
+   "spec": "docs/specs/02_lore/01_start_situation.md",
+   "names": {
+    "trigger": [
+     "zin_einar_known_by_name"
+    ]
+   }
+  },
+  {
+   "id": "peoples",
+   "owner": "the peoples table: goblins and ogres are not peoples of 03_peoples.md (the ten peoples have their triggers in modules/peoples.mjs); the Dark Lands trees test them as minor peoples",
+   "spec": "docs/specs/00_foundation/03_peoples.md",
+   "names": {
+    "trigger": [
+     "zin_people_includes_goblins",
+     "zin_people_includes_ogres"
+    ]
+   }
+  }
+ ]
+}

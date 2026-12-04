@@ -1,0 +1,201 @@
+{
+  "tree": "shared_yeti_clans",
+  "category": {
+    "id": "zin_kind_yeti_clans_the_clan_and_its_songs",
+    "icon": "GFX_idea_zin_yeti_claw",
+    "priority": 5,
+    "name": "The Songs and the Hum",
+    "desc": "The clan keeps [?zin_yeti_songs|0] songs of a hundred, and its hum stands at [?zin_yeti_pitch|0]. The songs open paths, passes and trade. A high hum, from seventy, is for war and the fairs, and a low hum, from thirty down, is for hunger and quarrel. Nobody knows who first decided that.",
+    "visible": [
+      "has_country_flag = zin_shared_yeti_clans_started"
+    ]
+  },
+  "loc": {
+    "zin_kind_yeti_clans_tip_walk": "Songs Kept rise by 5, or by 10 once the long song is sung. Once a singer sits at the fire the walkers carry their own food, and the walking costs 10 authority less.",
+    "zin_kind_yeti_clans_tip_far": "Songs Kept rise by 10 and the clan gains 15 army experience.",
+    "zin_kind_yeti_clans_tip_quiet": "The Hum's Pitch falls by 10.",
+    "zin_kind_yeti_clans_tip_raise": "The Hum's Pitch rises by 10.",
+    "zin_kind_yeti_clans_tip_herd_chosen": "The clan has chosen to follow the wild herd or to pen the calves.",
+    "zin_kind_yeti_clans_tip_herd": "A clan that follows the wild herd gains 5 Songs Kept and 5 Pitch. A clan that keeps its calves in the pens gains 100 levies and the Hum's Pitch falls by 5.",
+    "zin_kind_yeti_clans_tip_toll": "The clan gains 50 authority, or 75 once the roads are kept, and the Hum's Pitch falls by 5.",
+    "zin_kind_yeti_clans_tip_pitch_forty": "The Hum's Pitch stands at 40 or more.",
+    "zin_kind_yeti_clans_tip_pitch_sixty": "The Hum's Pitch stands at 60 or more.",
+    "zin_kind_yeti_clans_tip_songs_room": "The songs are not yet all sung: Songs Kept stand below 100.",
+    "zin_kind_yeti_clans_tip_fair": "The clan gains 50 authority and the Hum's Pitch rises by 5. Where the toll at the cairns is taken the clan gains 25 more, and Lerendor resents it if the clan is Nuhihal. Where the skippers carry the furs Fineger thinks the better of the clan, and where the fair stands on the strand the clan gains 10 army experience.",
+    "zin_kind_yeti_clans_tip_high_fair": "The clan gains 100 authority and the High Fair stands for half a year, and the Hum's Pitch falls by 10 as the fair is set down. While the fair stands the clan holds no hum, and Fat Calves give way to it."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_yeti_clans_walk_the_songline",
+      "icon": "GFX_idea_zin_footprints_snow",
+      "name": "Walk the Songline",
+      "desc": "The clan goes up the old line from camp to cairn to pass, singing each verse where it belongs, and the verses are found to be where they were left. It takes some days and a good deal of breath.",
+      "cost": 25,
+      "visible": [
+        "has_country_flag = zin_shared_yeti_clans_songline_open",
+        "check_variable = { zin_yeti_songs < 100 }"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_value = 5 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_yeti_clans_long_song }\n\t\tset_temp_variable = { zin_arg_value = 10 }\n\t}\n\tzin_shared_yeti_clans_add_songs = yes\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_yeti_clans_singers_seat }\n\t\tadd_political_power = 10\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_yeti_clans_tip_walk"
+      ],
+      "days_remove": 60,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tcheck_variable = { zin_yeti_songs < 70 }\n\thas_political_power > 74\n\thas_war = no\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_yeti_clans_walk_the_far_line",
+      "icon": "GFX_idea_zin_map_unrolled",
+      "name": "Walk the Far Line",
+      "desc": "Beyond the last cairn the line runs on through lands the clan has not seen since the verses were made, and the walkers have to take the verses on trust. Those who come back are said to sing them a little differently.",
+      "cost": 50,
+      "visible": [
+        "has_country_flag = zin_shared_yeti_clans_songline_far",
+        "check_variable = { zin_yeti_songs < 100 }"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_value = 10 }\n\tzin_shared_yeti_clans_add_songs = yes\n\tarmy_experience = 15\n}",
+        "custom_effect_tooltip = zin_kind_yeti_clans_tip_far"
+      ],
+      "days_remove": 120,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tcheck_variable = { zin_yeti_songs < 85 }\n\thas_political_power > 99\n}",
+        "modifier = {\n\tfactor = 0.5\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_yeti_clans_quiet_the_hum",
+      "icon": "GFX_idea_zin_snow_peak",
+      "name": "Quiet the Hum",
+      "desc": "The elders lay a hand on the nearest rock and hum one note lower, and the camps below take it up one by one until the whole valley has stopped muttering. Hunger and quarrel both prefer a low hum, which the elders have never said aloud.",
+      "cost": 0,
+      "visible": [
+        "has_country_flag = zin_shared_yeti_clans_hum_open"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_value = -10 }\n\tzin_shared_yeti_clans_add_pitch = yes\n}",
+        "custom_effect_tooltip = zin_kind_yeti_clans_tip_quiet"
+      ],
+      "days_remove": 30,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tcheck_variable = { zin_yeti_pitch > 60 }\n\thas_war = no\n}",
+        "modifier = {\n\tfactor = 0\n\tcheck_variable = { zin_yeti_pitch < 40 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_yeti_clans_raise_the_hum",
+      "icon": "GFX_idea_zin_beacon",
+      "name": "Raise the Hum",
+      "desc": "The dusk choir sings its first line a little higher than the last, and the hum climbs through the camps like a rumour, until every yeti in the valley is awake and ready to be cross about something. It is hungry work.",
+      "cost": 25,
+      "visible": [
+        "has_country_flag = zin_shared_yeti_clans_dusk_choir"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_value = 10 }\n\tzin_shared_yeti_clans_add_pitch = yes\n}",
+        "custom_effect_tooltip = zin_kind_yeti_clans_tip_raise"
+      ],
+      "days_remove": 30,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\thas_war = yes\n}",
+        "modifier = {\n\tadd = 20\n\thas_war = no\n\tcheck_variable = { zin_yeti_pitch < 60 }\n\thas_country_flag = zin_shared_yeti_clans_fair_ground\n}",
+        "modifier = {\n\tfactor = 0\n\thas_war = no\n\tcheck_variable = { zin_yeti_pitch > 69 }\n}",
+        "modifier = {\n\tfactor = 0\n\tcheck_variable = { zin_yeti_pitch > 89 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_yeti_clans_move_the_herd",
+      "icon": "GFX_idea_zin_herds",
+      "name": "Move the Herd",
+      "desc": "The herd goes up to the high grass in spring and down in autumn, and the clan goes with it or keeps its calves in the pens, depending on how it feels about the weather. Either way somebody is counting the calves.",
+      "cost": 25,
+      "visible": [
+        "has_country_flag = zin_shared_yeti_clans_herd_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_yeti_clans_tip_herd_chosen\n\tOR = {\n\t\thas_country_flag = zin_shared_yeti_clans_herd_wild\n\t\thas_country_flag = zin_shared_yeti_clans_herd_kept\n\t}\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_yeti_clans_herd_wild }\n\t\tset_temp_variable = { zin_arg_value = 5 }\n\t\tzin_shared_yeti_clans_add_songs = yes\n\t\tset_temp_variable = { zin_arg_value = 5 }\n\t\tzin_shared_yeti_clans_add_pitch = yes\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_yeti_clans_herd_kept }\n\t\tadd_manpower = 100\n\t\tset_temp_variable = { zin_arg_value = -5 }\n\t\tzin_shared_yeti_clans_add_pitch = yes\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_yeti_clans_tip_herd"
+      ],
+      "days_remove": 90,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\thas_war = no\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_yeti_clans_set_a_meat_toll",
+      "icon": "GFX_idea_zin_coin_chest",
+      "name": "Set a Meat-Toll",
+      "desc": "A cairn on the herd road and a clan with a long arm: every drover going through leaves an ox, a bale or a promise, and the clan writes it on a rock with a stick of charcoal. Nobody has ever disputed the tally, partly because it is written very large.",
+      "cost": 40,
+      "visible": [
+        "has_country_flag = zin_shared_yeti_clans_herd_toll"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tadd_political_power = 50\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_yeti_clans_roads_kept }\n\t\tadd_political_power = 25\n\t}\n\tset_temp_variable = { zin_arg_value = -5 }\n\tzin_shared_yeti_clans_add_pitch = yes\n}",
+        "custom_effect_tooltip = zin_kind_yeti_clans_tip_toll"
+      ],
+      "days_remove": 90,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tNOT = { has_political_power > 99 }\n}",
+        "modifier = {\n\tfactor = 0\n\tcheck_variable = { zin_yeti_pitch < 35 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_yeti_clans_light_the_fair_fire",
+      "icon": "GFX_idea_zin_market_stalls",
+      "name": "Light the Fair-Fire",
+      "desc": "A fire is lit on the fair-ground at dusk and the neighbours who have furs, salt or opinions come up to it by whatever road they trust. The clan watches them from the ridge and sings the price of everything, loud enough for the buyers to hear.",
+      "cost": 40,
+      "visible": [
+        "has_country_flag = zin_shared_yeti_clans_fair_ground"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_yeti_clans_tip_pitch_forty\n\tcheck_variable = { zin_yeti_pitch > 39 }\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tadd_political_power = 50\n\tset_temp_variable = { zin_arg_value = 5 }\n\tzin_shared_yeti_clans_add_pitch = yes\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_yeti_clans_toll_cairns }\n\t\tadd_political_power = 25\n\t\tif = {\n\t\t\tlimit = {\n\t\t\t\toriginal_tag = NUH\n\t\t\t\tcountry_exists = LER\n\t\t\t}\n\t\t\tadd_opinion_modifier = { target = LER modifier = zin_shared_yeti_clans_toll_taken }\n\t\t\tLER = { add_opinion_modifier = { target = PREV modifier = zin_shared_yeti_clans_toll_taken } }\n\t\t}\n\t}\n\tif = {\n\t\tlimit = {\n\t\t\thas_country_flag = zin_shared_yeti_clans_skippers_carry\n\t\t\tcountry_exists = FNG\n\t\t}\n\t\tadd_opinion_modifier = { target = FNG modifier = zin_shared_yeti_clans_skippers_paid }\n\t\tFNG = { add_opinion_modifier = { target = PREV modifier = zin_shared_yeti_clans_skippers_paid } }\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_yeti_clans_strand_open }\n\t\tarmy_experience = 10\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_yeti_clans_tip_fair"
+      ],
+      "days_remove": 180,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tNOT = { has_political_power > 99 }\n}",
+        "modifier = {\n\tfactor = 0.5\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_yeti_clans_hold_the_high_fair",
+      "icon": "GFX_idea_zin_gala_sun",
+      "name": "Hold the High Fair",
+      "desc": "Once a year the hum is brought up as high as it will go, the fires are lit along the whole ridge, and every clan within a long walk comes to find out why. The furs change hands for more than they are worth, which the clan considers the point.",
+      "cost": 50,
+      "visible": [
+        "has_country_flag = zin_shared_yeti_clans_fair_high"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_yeti_clans_tip_pitch_sixty\n\tzin_shared_yeti_clans_hum_gathered = yes\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_yeti_clans_season_fair = yes",
+        "hidden_effect = {\n\tadd_political_power = 100\n\tset_temp_variable = { zin_arg_value = -10 }\n\tzin_shared_yeti_clans_add_pitch = yes\n}",
+        "custom_effect_tooltip = zin_kind_yeti_clans_tip_high_fair"
+      ],
+      "days_remove": 365,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 50\n\tzin_shared_yeti_clans_hum_gathered = yes\n}",
+        "modifier = {\n\tfactor = 0\n\thas_war = yes\n}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4323 @@
+{
+ "id": "shared_nuurlen",
+ "tier": "shared",
+ "countries": [],
+ "kinds": [
+  "nuurlen"
+ ],
+ "summary": "The moth-folk of Nurolena and Ngiruwa (proposed lore): the Silk Store spun in one tide and spent in the next, the Dusk Flame of lit lamps that draws guests, the swarm and the burning, three families (Silk Season, Flame Dance, Swarm Shield) and a Wheel of four tides that the three families turn. A trading people that keeps its roads shut until the toll is agreed.",
+ "spirits": {
+  "lit_forest": {
+   "name": "The Lit Forest",
+   "desc": "The canopy of [ROOT.GetName] holds a few lamps and a great many moths, and the spinners work by the one and fear the other. The realm is rich in thread and poor in hands, and everybody in it can dance.",
+   "modifier": {
+    "production_speed_buildings_factor": 0.1,
+    "conscription_factor": -0.1
+   }
+  },
+  "bright_court": {
+   "name": "The Bright Court",
+   "desc": "The lamps of [ROOT.GetName] are never lowered, and guests come in from the dark to see what is being danced. The Silk-Mother's court is the best-lit room for a hundred miles, and the likeliest to catch fire.",
+   "modifier": {
+    "political_power_gain": 0.15,
+    "trade_opinion_factor": 0.2,
+    "army_core_defence_factor": -0.05
+   }
+  },
+  "veiled_forest": {
+   "name": "The Veiled Forest",
+   "desc": "The lamps of [ROOT.GetName] are hooded and the paths are greyed with cloth, and a stranger at the edge of the forest sees nothing worth the climb. The folk of the canopy are safe, and a little forgotten.",
+   "modifier": {
+    "army_core_defence_factor": 0.15,
+    "stability_factor": 0.05,
+    "political_power_gain": -0.1
+   }
+  },
+  "scorched_wing": {
+   "name": "The Scorched Wing",
+   "desc": "The grove burned, and every spinner of [ROOT.GetName] has a burnt edge on some wing or other. The looms are quiet, the lamps are lit again with a little shame, and the dance is danced with an eye on the floor.",
+   "icon": "crown_broken",
+   "modifier": {
+    "stability_factor": -0.15,
+    "production_speed_buildings_factor": -0.15,
+    "political_power_gain": -0.1
+   }
+  },
+  "year_entire": {
+   "name": "The Year Entire",
+   "desc": "Spinning, lamps, swarm and dusk have each had their Silk-Mother, and [ROOT.GetName] knows what it will do in every season. The year no longer happens to the realm: the realm happens to the year.",
+   "modifier": {
+    "stability_factor": 0.1,
+    "political_power_gain": 0.1,
+    "army_core_defence_factor": 0.1
+   }
+  },
+  "loom_loft": {
+   "name": "The Loom-Lofts",
+   "desc": "High in the branches the lofts of [ROOT.GetName] hum from first light to last, and the red silk piles up faster than it can be sold. The spinners eat badly and dress well.",
+   "modifier": {
+    "consumer_goods_factor": -0.1,
+    "research_speed_factor": 0.1
+   }
+  },
+  "guild_of_looms": {
+   "name": "The Guild of Looms",
+   "desc": "The lofts keep one book now, and the Silk-Mother of the season can read it. A bolt that leaves [ROOT.GetName] carries a border that tells the buyer who spun it and when.",
+   "modifier": {
+    "consumer_goods_factor": -0.15,
+    "research_speed_factor": 0.1,
+    "political_power_gain": 0.1
+   }
+  },
+  "swarm_cloud": {
+   "name": "The Swarm Cloud",
+   "desc": "The roost-trees of [ROOT.GetName] are thick with sleeping moths, and a lamp lit at dusk brings a cloud of them down the forest road within the hour. They are not soldiers and they are not pets, and the folk are careful to say so.",
+   "modifier": {
+    "army_core_defence_factor": 0.1,
+    "supply_consumption_factor": -0.1
+   }
+  },
+  "swarm_shield": {
+   "name": "The Shield of Wings",
+   "desc": "A cloud of moths hangs over [ROOT.GetName] in every season, drawn there by lamps that are never quite put out. Anything that comes up the road meets wings first, and the lamps pay for it.",
+   "modifier": {
+    "army_core_defence_factor": 0.2,
+    "army_speed_factor": 0.1,
+    "supply_consumption_factor": -0.1
+   }
+  }
+ },
+ "opinion_modifiers": {
+  "lamp_guest": {
+   "value": 25,
+   "name": "Guest of the Lamps",
+   "months": 24
+  }
+ },
+ "events": {
+  "spinning_tide": {
+   "n": 1,
+   "title": "The Spinning Tide",
+   "picture": "houses",
+   "desc": "The red leaves are at their best and the Silk-Mother of the season has climbed to the highest loft with her shuttle. The grubs are fat and the lamps are low, and the spinners are waiting to be told how late they may work.",
+   "options": [
+    {
+     "name": "Spin by day and sleep by night.",
+     "effects": [
+      {
+       "call": "zin_shared_nuurlen_silk_change",
+       "args": {
+        "number": 15
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_nuurlen_spinning_round"
+         }
+        ],
+        "then": [
+         {
+          "call": "zin_shared_nuurlen_silk_change",
+          "args": {
+           "number": 10
+          }
+         }
+        ]
+       }
+      },
+      {
+       "call": "zin_shared_nuurlen_next_lamp_tide"
+      },
+      {
+       "tooltip": "Fifteen silk enter the store."
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Spin through the dark by the long lamps.",
+     "effects": [
+      {
+       "call": "zin_shared_nuurlen_silk_change",
+       "args": {
+        "number": 30
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_nuurlen_spinning_round"
+         }
+        ],
+        "then": [
+         {
+          "call": "zin_shared_nuurlen_silk_change",
+          "args": {
+           "number": 10
+          }
+         }
+        ]
+       }
+      },
+      {
+       "call": "zin_shared_nuurlen_flame_change",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "political_power": -25
+      },
+      {
+       "call": "zin_shared_nuurlen_next_lamp_tide"
+      },
+      {
+       "tooltip": "Thirty silk enter the store and ten lamps are lit."
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_nuurlen_flame_blaze"
+         }
+        ]
+       },
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_nuurlen_silk_thin"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Let the looms rest and feed the grubs.",
+     "effects": [
+      {
+       "call": "zin_shared_nuurlen_silk_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "stability": 0.05
+      },
+      {
+       "flag": {
+        "name": "zin_nuurlen_fat_grubs",
+        "days": 70
+       }
+      },
+      {
+       "call": "zin_shared_nuurlen_next_lamp_tide"
+      },
+      {
+       "tooltip": "Five silk enter the store. For seventy days every spinning by lamplight adds 10 silk more."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_nuurlen_silk_rich"
+         }
+        ]
+       },
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "check": "zin_shared_nuurlen_silk_thin"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "lamp_tide": {
+   "n": 2,
+   "title": "The Lamp Tide",
+   "picture": "black_isles_lights",
+   "desc": "The dry nights come and the Night of Lamps is near. The forest is hung with glass and clay, and every spinner wants to know whether the lamps will be lit for the guests or only for the moths.",
+   "options": [
+    {
+     "name": "Light the house-lamps only.",
+     "effects": [
+      {
+       "call": "zin_shared_nuurlen_flame_change",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "political_power": 25
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_nuurlen_lamp_round"
+         }
+        ],
+        "then": [
+         {
+          "political_power": 50
+         }
+        ]
+       }
+      },
+      {
+       "call": "zin_shared_nuurlen_next_swarm_tide"
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Light the whole grove and dance.",
+     "effects": [
+      {
+       "call": "zin_shared_nuurlen_flame_change",
+       "args": {
+        "number": 25
+       }
+      },
+      {
+       "political_power": 75
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_nuurlen_lamp_round"
+         }
+        ],
+        "then": [
+         {
+          "political_power": 50
+         }
+        ]
+       }
+      },
+      {
+       "call": "zin_shared_nuurlen_next_swarm_tide"
+      },
+      {
+       "tooltip": "Twenty-five lamps are lit. Past 100 the grove burns."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_nuurlen_flame_bright"
+         }
+        ]
+       },
+       {
+        "add": 20,
+        "if": [
+         {
+          "flag": "zin_nuurlen_bright_dance"
+         },
+         {
+          "not": [
+           {
+            "check": "zin_shared_nuurlen_flame_bright"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "add": 20,
+        "if": [
+         {
+          "country": "Ngiruwa"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Dance with the silk and light the rest.",
+     "effects": [
+      {
+       "call": "zin_shared_nuurlen_silk_change",
+       "args": {
+        "number": -20
+       }
+      },
+      {
+       "call": "zin_shared_nuurlen_flame_change",
+       "args": {
+        "number": 15
+       }
+      },
+      {
+       "political_power": 100
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_nuurlen_lamp_round"
+         }
+        ],
+        "then": [
+         {
+          "political_power": 50
+         }
+        ]
+       }
+      },
+      {
+       "call": "zin_shared_nuurlen_next_swarm_tide"
+      },
+      {
+       "tooltip": "Twenty silk leave the store and fifteen lamps are lit."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "not": [
+           {
+            "check": "zin_shared_nuurlen_silk_stock"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_nuurlen_flame_blaze"
+         }
+        ]
+       },
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_nuurlen_silk_rich"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "swarm_tide": {
+   "n": 3,
+   "title": "The Swarm Tide",
+   "picture": "generic_wilds",
+   "desc": "The moths come up out of the leaf-litter in their ten thousands and gather round every lit lamp, and the roads through the grove close behind them. Whoever travels in the coming days will do so by the Silk-Mother's leave.",
+   "options": [
+    {
+     "name": "Hold the roads and take the toll.",
+     "effects": [
+      {
+       "political_power": 50
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_nuurlen_swarm_round"
+         }
+        ],
+        "then": [
+         {
+          "political_power": 50
+         }
+        ]
+       }
+      },
+      {
+       "call": "zin_shared_nuurlen_flame_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "call": "zin_shared_nuurlen_next_dusk_tide"
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Loose the swarm on the road.",
+     "effects": [
+      {
+       "call": "zin_shared_nuurlen_flame_change",
+       "args": {
+        "number": 15
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "check": "zin_shared_nuurlen_flame_bright"
+         }
+        ],
+        "then": [
+         {
+          "manpower": 5000
+         },
+         {
+          "army_experience": 20
+         }
+        ],
+        "else": [
+         {
+          "manpower": 2000
+         },
+         {
+          "army_experience": 10
+         }
+        ]
+       }
+      },
+      {
+       "call": "zin_shared_nuurlen_next_dusk_tide"
+      },
+      {
+       "tooltip": "Fifteen lamps are lit. A swarm that gathers at bright lamps is a larger swarm."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_nuurlen_flame_bright"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_nuurlen_flame_blaze"
+         }
+        ]
+       },
+       {
+        "add": 20,
+        "if": [
+         {
+          "at_war": true
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Send the swarm into the walls.",
+     "effects": [
+      {
+       "call": "zin_shared_nuurlen_silk_change",
+       "args": {
+        "number": -10
+       }
+      },
+      {
+       "building": {
+        "type": "bunker",
+        "level": 1,
+        "where": "capital"
+       }
+      },
+      {
+       "equipment": {
+        "type": "zin_elven_arms_equipment",
+        "amount": 500
+       }
+      },
+      {
+       "call": "zin_shared_nuurlen_flame_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "call": "zin_shared_nuurlen_next_dusk_tide"
+      },
+      {
+       "tooltip": "Ten silk seal the hollows. Five lamps are lit."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "not": [
+           {
+            "check": "zin_shared_nuurlen_silk_stock"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "add": 20,
+        "if": [
+         {
+          "flag": "zin_nuurlen_hive_wall"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "dusk_tide": {
+   "n": 4,
+   "title": "The Dusk Tide",
+   "picture": "hermitage",
+   "desc": "The leaves go brown and the damp comes up from the roots. Silk that is not sold or woven goes soft in the store, and the Silk-Mother of the season has begun to count what will not last the winter.",
+   "options": [
+    {
+     "name": "Let the damp take what it takes.",
+     "effects": [
+      {
+       "if": {
+        "limit": [
+         {
+          "not_flag": "zin_nuurlen_dusk_round"
+         },
+         {
+          "variable": {
+           "name": "zin_nuurlen_silk",
+           "above": 60
+          }
+         }
+        ],
+        "then": [
+         {
+          "raw": "hidden_effect = {\n\tset_variable = { zin_nuurlen_silk = 60 }\n}"
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_nuurlen_dusk_round"
+         },
+         {
+          "not_flag": "zin_nuurlen_reserved_loft"
+         },
+         {
+          "variable": {
+           "name": "zin_nuurlen_silk",
+           "above": 80
+          }
+         }
+        ],
+        "then": [
+         {
+          "raw": "hidden_effect = {\n\tset_variable = { zin_nuurlen_silk = 80 }\n}"
+         }
+        ]
+       }
+      },
+      {
+       "call": "zin_shared_nuurlen_flame_change",
+       "args": {
+        "number": -10
+       }
+      },
+      {
+       "call": "zin_shared_nuurlen_next_spinning_tide"
+      },
+      {
+       "tooltip": "Silk above 60 spoils, and ten lamps burn down. The Dusk Round spares silk up to 80 and the Reserved Loft spares it all."
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "check": "zin_shared_nuurlen_silk_rich"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Wax and hang the bolts.",
+     "effects": [
+      {
+       "political_power": -50
+      },
+      {
+       "call": "zin_shared_nuurlen_flame_change",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "call": "zin_shared_nuurlen_next_spinning_tide"
+      },
+      {
+       "tooltip": "The store is kept whole. Five lamps burn down."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_nuurlen_silk_rich"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "not": [
+           {
+            "check": "zin_shared_nuurlen_silk_stock"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Sell the surplus at the last fair.",
+     "effects": [
+      {
+       "call": "zin_shared_nuurlen_silk_change",
+       "args": {
+        "number": -30
+       }
+      },
+      {
+       "political_power": 100
+      },
+      {
+       "call": "zin_shared_nuurlen_next_spinning_tide"
+      },
+      {
+       "tooltip": "Thirty silk leave the store."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "not": [
+           {
+            "check": "zin_shared_nuurlen_silk_stock"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "add": 20,
+        "if": [
+         {
+          "flag": "zin_nuurlen_fair_cloth"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "the_burning": {
+   "n": 5,
+   "title": "The Burning",
+   "picture": "ember_lands_storm",
+   "desc": "A lamp has fallen in the dry leaves, and the grove of [ROOT.GetName] is alight from the lofts to the roots. The dancers have gone to the edge of it, and nobody will say which of them will come back.",
+   "options": [
+    {
+     "name": "Let the grove burn itself out.",
+     "effects": [
+      {
+       "raw": "hidden_effect = {\n\tset_variable = { zin_nuurlen_flame = 40 }\n}"
+      },
+      {
+       "call": "zin_shared_nuurlen_silk_change",
+       "args": {
+        "number": -30
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "spirit": "lit_forest"
+         }
+        ],
+        "then": [
+         {
+          "swap_spirit": [
+           "lit_forest",
+           "scorched_wing"
+          ]
+         },
+         {
+          "flag": "zin_nuurlen_scorched"
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "spirit": "bright_court"
+         }
+        ],
+        "then": [
+         {
+          "swap_spirit": [
+           "bright_court",
+           "scorched_wing"
+          ]
+         },
+         {
+          "flag": "zin_nuurlen_scorched"
+         }
+        ]
+       }
+      },
+      {
+       "tooltip": "The lamps fall to 40 and 30 silk burn. A realm that has not yet turned the Year Entire takes the Scorched Wing until the Dusk Round."
+      }
+     ],
+     "ai_chance": {
+      "base": 10
+     }
+    },
+    {
+     "name": "Beat it out with wet silk.",
+     "effects": [
+      {
+       "call": "zin_shared_nuurlen_silk_change",
+       "args": {
+        "number": -25
+       }
+      },
+      {
+       "raw": "hidden_effect = {\n\tset_variable = { zin_nuurlen_flame = 50 }\n}"
+      },
+      {
+       "political_power": -25
+      },
+      {
+       "tooltip": "Twenty-five silk are lost and the lamps fall to 50. The grove does not scorch."
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "not": [
+           {
+            "check": "zin_shared_nuurlen_silk_stock"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Call the swarm to smother it.",
+     "effects": [
+      {
+       "raw": "hidden_effect = {\n\tset_variable = { zin_nuurlen_flame = 45 }\n}"
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_nuurlen_roost_trees"
+         }
+        ],
+        "then": [
+         {
+          "manpower": -2000
+         }
+        ],
+        "else": [
+         {
+          "manpower": -5000
+         }
+        ]
+       }
+      },
+      {
+       "tooltip": "The lamps fall to 45 and the swarm pays in lives, fewer of them if the realm keeps roost-trees."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "flag": "zin_nuurlen_roost_trees"
+         }
+        ]
+       },
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "not": [
+           {
+            "flag": "zin_nuurlen_roost_trees"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "lamp_guests": {
+   "n": 6,
+   "title": "Guests at the Lamps",
+   "picture": "generic_court",
+   "desc": "Strangers have followed the lamps out of the dark: salt-masters, canoe-men and a few who will not say what they sell. They stand at the edge of the light and look at the silk.",
+   "options": [
+    {
+     "name": "Feed them and let them go.",
+     "effects": [
+      {
+       "political_power": 50
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Sell them silk by the bolt.",
+     "effects": [
+      {
+       "call": "zin_shared_nuurlen_silk_change",
+       "args": {
+        "number": -20
+       }
+      },
+      {
+       "political_power": 125
+      },
+      {
+       "tooltip": "Twenty silk leave the store."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "not": [
+           {
+            "check": "zin_shared_nuurlen_silk_stock"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "add": 20,
+        "if": [
+         {
+          "flag": "zin_nuurlen_fair_cloth"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Ask them to stay the season.",
+     "effects": [
+      {
+       "call": "zin_shared_nuurlen_flame_change",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "building": {
+        "type": "infrastructure",
+        "level": 1,
+        "where": "random_owned"
+       }
+      },
+      {
+       "building": {
+        "type": "industrial_complex",
+        "level": 1,
+        "where": "random_owned"
+       }
+      },
+      {
+       "tooltip": "Ten lamps are lit to keep them."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_nuurlen_flame_blaze"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "scripted_effects": {
+  "zin_shared_nuurlen_silk_change": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Changes the Silk Store by zin_arg_number and keeps it between 0 and 100.\nhidden_effect = {\n\tadd_to_variable = { zin_nuurlen_silk = zin_arg_number }\n\tif = {\n\t\tlimit = { check_variable = { zin_nuurlen_silk < 0 } }\n\t\tset_variable = { zin_nuurlen_silk = 0 }\n\t}\n\tif = {\n\t\tlimit = { check_variable = { zin_nuurlen_silk > 100 } }\n\t\tset_variable = { zin_nuurlen_silk = 100 }\n\t}\n}"
+    }
+   ]
+  },
+  "zin_shared_nuurlen_flame_change": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Changes the lamps lit by zin_arg_number and keeps them between 0 and 100 (0 and 60 under the Dusk Ward, where the grove cannot burn). A rise past 100 sets the grove alight (event 5) once per 30 days.\nhidden_effect = {\n\tadd_to_variable = { zin_nuurlen_flame = zin_arg_number }\n\tif = {\n\t\tlimit = { check_variable = { zin_nuurlen_flame < 0 } }\n\t\tset_variable = { zin_nuurlen_flame = 0 }\n\t}\n\tif = {\n\t\tlimit = {\n\t\t\thas_country_flag = zin_nuurlen_dusk_ward\n\t\t\tcheck_variable = { zin_nuurlen_flame > 60 }\n\t\t}\n\t\tset_variable = { zin_nuurlen_flame = 60 }\n\t}\n\tif = {\n\t\tlimit = { check_variable = { zin_nuurlen_flame > 100 } }\n\t\tset_variable = { zin_nuurlen_flame = 100 }\n\t\tif = {\n\t\t\tlimit = { NOT = { has_country_flag = zin_nuurlen_burn_pending } }\n\t\t\tset_country_flag = { flag = zin_nuurlen_burn_pending days = 30 }\n\t\t\tcountry_event = zin_shared_nuurlen.5\n\t\t}\n\t}\n}"
+    }
+   ]
+  },
+  "zin_shared_nuurlen_spin": {
+   "effects": [
+    {
+     "call": "zin_shared_nuurlen_silk_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_loft"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_nuurlen_silk_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_guild_of_looms"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_nuurlen_silk_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_spinning_round"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_nuurlen_silk_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_fat_grubs"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_nuurlen_silk_change",
+        "args": {
+         "number": 10
+        }
+       }
+      ]
+     }
+    },
+    {
+     "call": "zin_shared_nuurlen_flame_change",
+     "args": {
+      "number": -5
+     }
+    }
+   ]
+  },
+  "zin_shared_nuurlen_light": {
+   "effects": [
+    {
+     "call": "zin_shared_nuurlen_flame_change",
+     "args": {
+      "number": 20
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_lantern_posts"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_nuurlen_flame_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_long_lanterns"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_nuurlen_flame_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_nuurlen_douse": {
+   "effects": [
+    {
+     "call": "zin_shared_nuurlen_flame_change",
+     "args": {
+      "number": -25
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_grey_veils"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_nuurlen_silk_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_nuurlen_cut_bolt": {
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_guild_of_looms"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_nuurlen_silk_change",
+        "args": {
+         "number": -20
+        }
+       }
+      ],
+      "else": [
+       {
+        "call": "zin_shared_nuurlen_silk_change",
+        "args": {
+         "number": -30
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_fair_cloth"
+       }
+      ],
+      "then": [
+       {
+        "political_power": 75
+       },
+       {
+        "if": {
+         "limit": [
+          {
+           "flag": "zin_nuurlen_dye_vats"
+          }
+         ],
+         "then": [
+          {
+           "political_power": 25
+          }
+         ]
+        }
+       },
+       {
+        "if": {
+         "limit": [
+          {
+           "flag": "zin_nuurlen_fair_roads"
+          }
+         ],
+         "then": [
+          {
+           "political_power": 25
+          }
+         ]
+        }
+       },
+       {
+        "if": {
+         "limit": [
+          {
+           "flag": "zin_nuurlen_lamp_stalls"
+          }
+         ],
+         "then": [
+          {
+           "political_power": 25
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_war_silk"
+       }
+      ],
+      "then": [
+       {
+        "equipment": {
+         "type": "zin_elven_arms_equipment",
+         "amount": 500
+        }
+       },
+       {
+        "army_experience": 10
+       },
+       {
+        "if": {
+         "limit": [
+          {
+           "flag": "zin_nuurlen_stitched_wings"
+          }
+         ],
+         "then": [
+          {
+           "equipment": {
+            "type": "zin_elven_arms_equipment",
+            "amount": 500
+           }
+          }
+         ]
+        }
+       },
+       {
+        "if": {
+         "limit": [
+          {
+           "flag": "zin_nuurlen_cocoon_barracks"
+          }
+         ],
+         "then": [
+          {
+           "equipment": {
+            "type": "zin_elven_arms_equipment",
+            "amount": 500
+           }
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_nuurlen_loose_swarm": {
+   "effects": [
+    {
+     "call": "zin_shared_nuurlen_flame_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_shield_of_wings"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_nuurlen_flame_change",
+        "args": {
+         "number": -5
+        }
+       },
+       {
+        "manpower": 3000
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_cloud_road"
+       }
+      ],
+      "then": [
+       {
+        "manpower": 5000
+       },
+       {
+        "army_experience": 20
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_hive_wall"
+       }
+      ],
+      "then": [
+       {
+        "equipment": {
+         "type": "zin_elven_arms_equipment",
+         "amount": 1000
+        }
+       },
+       {
+        "army_experience": 10
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_nuurlen_long_night": {
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_bright_dance"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_nuurlen_flame_change",
+        "args": {
+         "number": 20
+        }
+       },
+       {
+        "political_power": 125
+       },
+       {
+        "if": {
+         "limit": [
+          {
+           "flag": "zin_nuurlen_dancing_floors"
+          }
+         ],
+         "then": [
+          {
+           "political_power": 50
+          }
+         ]
+        }
+       },
+       {
+        "event": {
+         "key": "lamp_guests",
+         "days": 3
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_dusk_ward"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_nuurlen_flame_change",
+        "args": {
+         "number": -20
+        }
+       },
+       {
+        "call": "zin_shared_nuurlen_silk_change",
+        "args": {
+         "number": 25
+        }
+       },
+       {
+        "stability": 0.05
+       },
+       {
+        "if": {
+         "limit": [
+          {
+           "flag": "zin_nuurlen_quiet_court"
+          }
+         ],
+         "then": [
+          {
+           "call": "zin_shared_nuurlen_silk_change",
+           "args": {
+            "number": 10
+           }
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_nuurlen_next_lamp_tide": {
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_year_entire"
+       }
+      ],
+      "then": [
+       {
+        "event": {
+         "key": "lamp_tide",
+         "days": 56
+        }
+       }
+      ],
+      "else": [
+       {
+        "event": {
+         "key": "lamp_tide",
+         "days": 70
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_nuurlen_next_swarm_tide": {
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_year_entire"
+       }
+      ],
+      "then": [
+       {
+        "event": {
+         "key": "swarm_tide",
+         "days": 56
+        }
+       }
+      ],
+      "else": [
+       {
+        "event": {
+         "key": "swarm_tide",
+         "days": 70
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_nuurlen_next_dusk_tide": {
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_year_entire"
+       }
+      ],
+      "then": [
+       {
+        "event": {
+         "key": "dusk_tide",
+         "days": 56
+        }
+       }
+      ],
+      "else": [
+       {
+        "event": {
+         "key": "dusk_tide",
+         "days": 70
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_nuurlen_next_spinning_tide": {
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_year_entire"
+       }
+      ],
+      "then": [
+       {
+        "event": {
+         "key": "spinning_tide",
+         "days": 56
+        }
+       }
+      ],
+      "else": [
+       {
+        "event": {
+         "key": "spinning_tide",
+         "days": 70
+        }
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "scripted_triggers": {
+  "zin_shared_nuurlen_silk_stock": {
+   "conditions": [
+    {
+     "raw": "# Enough silk to spend or to weave: at least 40.\ncheck_variable = { var = zin_nuurlen_silk value = 40 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_nuurlen_silk_rich": {
+   "conditions": [
+    {
+     "raw": "# A store that will spoil at the dusk tide: at least 80.\ncheck_variable = { var = zin_nuurlen_silk value = 80 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_nuurlen_silk_thin": {
+   "conditions": [
+    {
+     "raw": "# Too little silk to trade: fewer than 15.\ncheck_variable = { var = zin_nuurlen_silk value = 15 compare = less_than }"
+    }
+   ]
+  },
+  "zin_shared_nuurlen_flame_glow": {
+   "conditions": [
+    {
+     "raw": "# Enough light to spin by: at least 20 lamps.\ncheck_variable = { var = zin_nuurlen_flame value = 20 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_nuurlen_flame_lit": {
+   "conditions": [
+    {
+     "raw": "# Enough light to draw guests: at least 30 lamps.\ncheck_variable = { var = zin_nuurlen_flame value = 30 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_nuurlen_flame_bright": {
+   "conditions": [
+    {
+     "raw": "# Enough light to gather the swarm: at least 60 lamps.\ncheck_variable = { var = zin_nuurlen_flame value = 60 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_nuurlen_flame_blaze": {
+   "conditions": [
+    {
+     "raw": "# The grove is in danger: at least 80 lamps.\ncheck_variable = { var = zin_nuurlen_flame value = 80 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_nuurlen_flame_low": {
+   "conditions": [
+    {
+     "raw": "# A hidden grove: fewer than 40 lamps.\ncheck_variable = { var = zin_nuurlen_flame value = 40 compare = less_than }"
+    }
+   ]
+  }
+ },
+ "ai_strategies": [
+  {
+   "country": "Nurolena",
+   "type": "befriend",
+   "target": "Gala",
+   "value": 30
+  },
+  {
+   "country": "Ngiruwa",
+   "type": "befriend",
+   "target": "Gala",
+   "value": 30
+  },
+  {
+   "country": "Nurolena",
+   "type": "befriend",
+   "target": "Ngiruwa",
+   "value": 20
+  },
+  {
+   "country": "Ngiruwa",
+   "type": "befriend",
+   "target": "Nurolena",
+   "value": 20
+  }
+ ],
+ "focuses": [
+  {
+   "key": "the_silk_mothers_year",
+   "name": "The Silk-Mother's Year",
+   "desc": "[ROOT.GetName] begins the year as it begins every year, with a Silk-Mother chosen from among the spinners, a few lamps in the canopy and a store of red silk that is not large. The moths come to the lamps, and so, in time, does everyone else.",
+   "icon": "kilinti_grove",
+   "x": 9,
+   "y": 0,
+   "days": 35,
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "raw": "hidden_effect = {\n\tset_variable = { zin_nuurlen_silk = 20 }\n}"
+    },
+    {
+     "raw": "hidden_effect = {\n\tset_variable = { zin_nuurlen_flame = 20 }\n}"
+    },
+    {
+     "add_spirit": "lit_forest"
+    },
+    {
+     "flag": "zin_nuurlen_decisions_open"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "event": {
+      "key": "spinning_tide",
+      "days": 35
+     }
+    },
+    {
+     "tooltip": "Opens the Loom and Lamp Book in the decision list: the Silk Store (0 to 100) and the lamps lit (0 to 100) are kept there. Four tides turn the year, and the silk spun in one is spent in the next. A grove lit past 100 burns."
+    }
+   ]
+  },
+  {
+   "key": "the_first_skein",
+   "name": "The First Skein",
+   "desc": "The Silk-Mother of the season climbs to the oldest loft and draws the first red thread of the year off the cocoon, and every spinner in [ROOT.GetName] stops to watch it come. It is thin, and it is the colour of the fire that nobody lit.",
+   "icon": "workshop_tools",
+   "x": 3,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_silk_mothers_year"
+    ]
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Ngiruwa"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_nuurlen_silk_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_nuurlen_skein"
+    },
+    {
+     "tooltip": "Fifteen silk enter the store."
+    }
+   ]
+  },
+  {
+   "key": "the_loft_of_looms",
+   "name": "The Loft of Looms",
+   "desc": "A second tier of lofts is hung among the upper branches, with the looms on one side and the grubs on the other. The spinners complain of the climb and make it twice a day.",
+   "icon": "timber_mill",
+   "x": 3,
+   "y": 2,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_first_skein"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "add_spirit": "loom_loft"
+    },
+    {
+     "call": "zin_shared_nuurlen_silk_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_nuurlen_loft"
+    },
+    {
+     "tooltip": "Ten silk enter the store. Spinning by lamplight adds 5 silk more."
+    }
+   ]
+  },
+  {
+   "key": "fair_cloth",
+   "name": "Cloth for the Lamp Fairs",
+   "desc": "The Silk-Mother decides that the best silk is the silk that leaves. Bolts are cut to the length a buyer can carry and hemmed with the border of the realm, and the fairs are told to expect them.",
+   "icon": "market_stalls",
+   "x": 1,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_loft_of_looms"
+    ]
+   ],
+   "mutually_exclusive": [
+    "war_silk"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Ngiruwa"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Nurolena"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 50
+    },
+    {
+     "call": "zin_shared_nuurlen_silk_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_nuurlen_fair_cloth"
+    },
+    {
+     "tooltip": "Opens Cut the Bolt: a bolt cut from the store is sold at the fairs. Ten silk enter the store."
+    }
+   ]
+  },
+  {
+   "key": "war_silk",
+   "name": "Bolts of War-Silk",
+   "desc": "Red silk wound tight in forty layers will turn a spear point, and the spinners have always known it and always preferred not to say. The Silk-Mother says it, and the looms are restrung for the thicker thread.",
+   "icon": "banner_plain",
+   "x": 5,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_loft_of_looms"
+    ]
+   ],
+   "mutually_exclusive": [
+    "fair_cloth"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Nurolena"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Ngiruwa"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "equipment": {
+      "type": "zin_elven_arms_equipment",
+      "amount": 500
+     }
+    },
+    {
+     "army_experience": 10
+    },
+    {
+     "call": "zin_shared_nuurlen_silk_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_nuurlen_war_silk"
+    },
+    {
+     "tooltip": "Opens Cut the Bolt: a bolt cut from the store is woven into arms for the levies. Ten silk enter the store."
+    }
+   ]
+  },
+  {
+   "key": "the_dye_vats",
+   "name": "The Dye Vats",
+   "desc": "Vats of boiled leaf and root are dug into the forest floor, and the dyers learn which of them keeps its red against the sun. A colour that does not fade is worth twice the thread it is dyed on.",
+   "icon": "healer_herbs",
+   "x": 1,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "fair_cloth"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "industry",
+    "research"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "call": "zin_shared_nuurlen_silk_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "flag": "zin_nuurlen_dye_vats"
+    },
+    {
+     "tooltip": "The vats take 10 silk from the store, and every bolt cut for the fairs brings in more."
+    }
+   ]
+  },
+  {
+   "key": "the_fair_roads",
+   "name": "The Fair Roads",
+   "desc": "Plank roads are laid from the foot of the great trees to wherever the fairs are held, and the bolts go down them in waxed baskets on the backs of porters. The porters are paid in thread and are beginning to dress better than the spinners.",
+   "icon": "roads_paved",
+   "x": 1,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_dye_vats"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Ngiruwa"
+       }
+      ],
+      "then": [
+       {
+        "building": {
+         "type": "dockyard",
+         "level": 1,
+         "where": "random_coastal"
+        }
+       }
+      ],
+      "else": [
+       {
+        "building": {
+         "type": "infrastructure",
+         "level": 1,
+         "where": "random_owned"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_nuurlen_fair_roads"
+    },
+    {
+     "tooltip": "Every bolt cut for the fairs brings in more."
+    }
+   ]
+  },
+  {
+   "key": "the_lamp_stalls",
+   "name": "The Lamp Stalls",
+   "desc": "Stalls are hung with lamps at the foot of the trees, so that a buyer can judge the red of the silk by night, when it is at its best. The stallholders sell the lamps as well, and sell more of them than of silk.",
+   "icon": "lantern_chain",
+   "x": 1,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_fair_roads"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nuurlen_tip_flame_lit\n\tzin_shared_nuurlen_flame_lit = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "check": "zin_shared_nuurlen_flame_blaze"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "call": "zin_shared_nuurlen_silk_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "call": "zin_shared_nuurlen_flame_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_nuurlen_lamp_stalls"
+    },
+    {
+     "tooltip": "Ten silk enter the store and ten lamps are lit. Every bolt cut for the fairs brings in more."
+    }
+   ]
+  },
+  {
+   "key": "the_far_bolts",
+   "name": "The Far Bolts",
+   "desc": "A bolt of the best red is sent to every realm that has ever bought thread of [ROOT.GetName], with no price and the border turned outward. It is the oldest way of asking for a second order.",
+   "icon": "caravan",
+   "x": 1,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_lamp_stalls"
+    ]
+   ],
+   "ai": {
+    "base": 25
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Gala"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Gala",
+         "modifier": "lamp_guest"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "flag": "zin_nuurlen_far_bolts"
+    },
+    {
+     "tooltip": "The realm courts a great realm with gifts of silk."
+    }
+   ]
+  },
+  {
+   "key": "the_stitched_wings",
+   "name": "The Stitched Wings",
+   "desc": "The spinners sew silk over frames of reed and withy, wing-shaped, and the young of the canopy wear them to learn how a cloud moves. A wing that turns a spear is not a toy, and the old ones have stopped calling it one.",
+   "icon": "bracelet_seal",
+   "x": 5,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "war_silk"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "equipment": {
+      "type": "zin_elven_arms_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "army_experience": 15
+    },
+    {
+     "call": "zin_shared_nuurlen_silk_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "flag": "zin_nuurlen_stitched_wings"
+    },
+    {
+     "tooltip": "The frames take 10 silk from the store, and every bolt of war-silk weaves more arms."
+    }
+   ]
+  },
+  {
+   "key": "the_cocoon_barracks",
+   "name": "The Cocoon Barracks",
+   "desc": "Long lofts of hanging cocoons are made over to the levy, so that a spinner's son sleeps in the silk he will wear. It is warm, and it has a very particular smell.",
+   "icon": "granary",
+   "x": 5,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_stitched_wings"
+    ]
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "manpower"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "arms_factory",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "manpower": 2000
+    },
+    {
+     "flag": "zin_nuurlen_cocoon_barracks"
+    },
+    {
+     "tooltip": "Every bolt of war-silk weaves more arms."
+    }
+   ]
+  },
+  {
+   "key": "the_red_banners",
+   "name": "The Red Banners",
+   "desc": "Every cocoon-tree raises its own banner of the red silk that does not fade, and the banners are hung along the forest road as far as the eye can follow them. A caravan that reads them knows whose road it is on.",
+   "icon": "banner_league",
+   "x": 5,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_cocoon_barracks"
+    ]
+   ],
+   "available": [
+    {
+     "focus_done": "the_first_cloud"
+    }
+   ],
+   "ai": {
+    "base": 25
+   },
+   "filters": [
+    "army",
+    "war_support"
+   ],
+   "effects": [
+    {
+     "war_support": 0.1
+    },
+    {
+     "army_experience": 20
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_arms"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_nuurlen_red_banners"
+    }
+   ]
+  },
+  {
+   "key": "the_cocoon_levies",
+   "name": "The Cocoon Levies",
+   "desc": "A call goes down every thread of the cocoon-trees, and the sons of the spinners come out of the lofts in silk coats stitched to measure. They have never been to a war, and they have all been to a dance.",
+   "icon": "levy_muster",
+   "x": 5,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_red_banners"
+    ]
+   ],
+   "ai": {
+    "base": 25
+   },
+   "filters": [
+    "manpower"
+   ],
+   "effects": [
+    {
+     "manpower": 5000
+    },
+    {
+     "equipment": {
+      "type": "zin_elven_arms_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "call": "zin_shared_nuurlen_silk_change",
+     "args": {
+      "number": -15
+     }
+    },
+    {
+     "flag": "zin_nuurlen_cocoon_levies"
+    },
+    {
+     "tooltip": "The levy takes 15 silk from the store for its coats."
+    }
+   ]
+  },
+  {
+   "key": "the_guild_of_looms",
+   "name": "The Guild of Looms",
+   "desc": "The lofts, the vats and the fairs are written into one book, and the Silk-Mother of each season is bound to read it before she is crowned. A guild that keeps its own accounts is hard to cheat and very hard to hurry.",
+   "icon": "guild_hall",
+   "x": 3,
+   "y": 8,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_far_bolts",
+     "the_cocoon_levies"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nuurlen_tip_silk_stock\n\tzin_shared_nuurlen_silk_stock = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political",
+    "industry"
+   ],
+   "effects": [
+    {
+     "swap_spirit": [
+      "loom_loft",
+      "guild_of_looms"
+     ]
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "political_power": 100
+    },
+    {
+     "flag": "zin_nuurlen_guild_of_looms"
+    },
+    {
+     "tooltip": "The Loom-Lofts become the Guild of Looms. Cutting a bolt takes 20 silk instead of 30, and spinning by lamplight adds 5 silk more."
+    }
+   ]
+  },
+  {
+   "key": "the_first_flame",
+   "name": "The First Flame",
+   "desc": "A single fire is lit at dusk on the oldest branch and the dancers go round it, and the moths come in to see. The spinners of [ROOT.GetName] have said for as long as there have been spinners that a forest without a fire is only a very large tree.",
+   "icon": "giant_hammer",
+   "x": 9,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_silk_mothers_year"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_nuurlen_flame_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_beacons"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "flag": "zin_nuurlen_first_flame"
+    },
+    {
+     "tooltip": "Fifteen lamps are lit. Light the Lamps and Douse the Lamps are in the decision list."
+    }
+   ]
+  },
+  {
+   "key": "the_lantern_posts",
+   "name": "The Lantern Posts",
+   "desc": "Posts of split wood are driven into the canopy road at every thousandth pace, each with a clay lamp on a chain, and the dancers learn to find their way home by counting them. A lamp lit by a guide is a lamp that a stranger will not knock over.",
+   "icon": "lighthouse",
+   "x": 9,
+   "y": 2,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_first_flame"
+    ]
+   ],
+   "ai": {
+    "base": 45
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "call": "zin_shared_nuurlen_flame_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_nuurlen_lantern_posts"
+    },
+    {
+     "tooltip": "Ten lamps are lit. Light the Lamps raises the lamps by 5 more."
+    }
+   ]
+  },
+  {
+   "key": "the_bright_dance",
+   "name": "The Bright Dance",
+   "desc": "The dancers say that fire is master only of those who hide from it, and the Silk-Mother has every lamp in the grove lit for the season. Guests come in from the dark to watch, and the realm learns that a bright court is a rich one.",
+   "icon": "gala_sun",
+   "x": 7,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_lantern_posts"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_dusk_ward"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Ngiruwa"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Nurolena"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_nuurlen_flame_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "lit_forest"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "lit_forest",
+         "bright_court"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "flag": "zin_nuurlen_bright_dance"
+    },
+    {
+     "event": {
+      "key": "lamp_guests",
+      "days": 14
+     }
+    },
+    {
+     "tooltip": "The lamps may rise to 100. Past 80 the grove is in danger, and past 100 it burns. Guests come to the lamps within a fortnight."
+    }
+   ]
+  },
+  {
+   "key": "the_dusk_ward",
+   "name": "The Dusk Ward",
+   "desc": "The Silk-Mother has the lamps hooded and the paths greyed with cloth, so that a stranger at the edge of the forest sees only trees. The dance goes on, but in the dark, and a dancer who burns is lit by nothing at all.",
+   "icon": "storm_veil",
+   "x": 11,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_lantern_posts"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_bright_dance"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Nurolena"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Ngiruwa"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "variable": {
+         "name": "zin_nuurlen_flame",
+         "above": 30
+        }
+       }
+      ],
+      "then": [
+       {
+        "raw": "hidden_effect = {\n\tset_variable = { zin_nuurlen_flame = 30 }\n}"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "lit_forest"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "lit_forest",
+         "veiled_forest"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_nuurlen_dusk_ward"
+    },
+    {
+     "tooltip": "The lamps fall to 30 and can never rise above 60. The grove cannot burn."
+    }
+   ]
+  },
+  {
+   "key": "the_long_lanterns",
+   "name": "The Long Lanterns",
+   "desc": "Lanterns of waxed paper a spear's length tall are hung from the highest branches, and they can be seen from the ground a day's walk away. The moths come to them in rings, one ring inside another.",
+   "icon": "beacon",
+   "x": 7,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_bright_dance"
+    ]
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "check": "zin_shared_nuurlen_flame_blaze"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry",
+    "research"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_nuurlen_flame_change",
+     "args": {
+      "number": 20
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_beacons"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_nuurlen_long_lanterns"
+    },
+    {
+     "tooltip": "Twenty lamps are lit. Light the Lamps raises the lamps by 5 more."
+    }
+   ]
+  },
+  {
+   "key": "the_dancing_floors",
+   "name": "The Dancing Floors",
+   "desc": "Floors of polished branch-wood are laid out in the high canopy, wide enough for a hundred dancers and lit from below. Spinners come to them in their best silk, and the best silk is always the silk that is for sale.",
+   "icon": "feast_table",
+   "x": 7,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_long_lanterns"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nuurlen_tip_silk_stock\n\tzin_shared_nuurlen_silk_stock = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 75
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_nuurlen_dancing_floors"
+    },
+    {
+     "tooltip": "The Long Night brings in more."
+    }
+   ]
+  },
+  {
+   "key": "the_lamp_fair",
+   "name": "The Lamp Fair",
+   "desc": "Once a season the spinners hang every lamp in the grove and let anybody come who will pay the lamp-fat. Salt-masters, canoe-men and quieter people arrive, and the dancers go round all of them.",
+   "icon": "sun_flowers",
+   "x": 7,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_dancing_floors"
+    ]
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "check": "zin_shared_nuurlen_flame_blaze"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political",
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "call": "zin_shared_nuurlen_flame_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_nuurlen_lamp_fair"
+    },
+    {
+     "event": {
+      "key": "lamp_guests",
+      "days": 7
+     }
+    },
+    {
+     "tooltip": "Guests come to the lamps within the week. Ten lamps are lit."
+    }
+   ]
+  },
+  {
+   "key": "the_lamp_envoys",
+   "name": "The Lamp Envoys",
+   "desc": "A pair of dancers in their best silk is sent to a great realm with a lit lamp in each hand, and told to keep the lamps lit until they are heard. A realm that sends light as its envoy has already said what it wants.",
+   "icon": "envoy",
+   "x": 7,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_lamp_fair"
+    ]
+   ],
+   "ai": {
+    "base": 25
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Gala"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Gala"
+       }
+      ]
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_nuurlen_lamp_envoys"
+    },
+    {
+     "tooltip": "The realm signs a pact of no aggression with a great realm. It joins no alliance."
+    }
+   ]
+  },
+  {
+   "key": "the_grey_veils",
+   "name": "The Grey Veils",
+   "desc": "Veils of grey gauze are drawn over every lamp, and the light that comes through them is the colour of nothing in particular. A moth will not come to a lamp that does not shine, and a spy will not either.",
+   "icon": "mask_veiled",
+   "x": 11,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_dusk_ward"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army",
+    "research"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_wards"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "call": "zin_shared_nuurlen_flame_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "flag": "zin_nuurlen_grey_veils"
+    },
+    {
+     "tooltip": "Ten lamps are put out. Douse the Lamps now spins 5 silk by day."
+    }
+   ]
+  },
+  {
+   "key": "the_hidden_paths",
+   "name": "The Hidden Paths",
+   "desc": "Branch-roads are relaid on the far side of the great trunks, and the old signposts are turned to face the wrong way. A stranger can walk for three days in [ROOT.GetName] and never meet anyone who has been told he is there.",
+   "icon": "river_ford",
+   "x": 11,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_grey_veils"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_walls"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_nuurlen_hidden_paths"
+    }
+   ]
+  },
+  {
+   "key": "the_quiet_court",
+   "name": "The Quiet Court",
+   "desc": "The Silk-Mother keeps her court by day, in a loft with no lamp at all, and speaks in a voice that carries no further than the next chair. The spinners find that a court which whispers is a court which listens.",
+   "icon": "hermitage_hills",
+   "x": 11,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_hidden_paths"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political",
+    "stability"
+   ],
+   "effects": [
+    {
+     "stability": 0.1
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "call": "zin_shared_nuurlen_silk_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "flag": "zin_nuurlen_quiet_court"
+    },
+    {
+     "tooltip": "Fifteen silk enter the store. The Long Night spins 10 silk more."
+    }
+   ]
+  },
+  {
+   "key": "the_unlit_watch",
+   "name": "The Unlit Watch",
+   "desc": "Watchers sit through every night on the edge of the canopy with no lamp and no fire, and learn to hear a company on the road a mile off. They are paid in silk, and they are the only people in the realm who do not dance.",
+   "icon": "eye_watchful",
+   "x": 11,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_quiet_court"
+    ]
+   ],
+   "ai": {
+    "base": 25
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "equipment": {
+      "type": "zin_elven_arms_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "army_experience": 15
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Ngiruwa"
+       }
+      ],
+      "then": [
+       {
+        "building": {
+         "type": "coastal_bunker",
+         "level": 1,
+         "where": "random_coastal"
+        }
+       }
+      ],
+      "else": [
+       {
+        "building": {
+         "type": "bunker",
+         "level": 1,
+         "where": "random_owned"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "flag": "zin_nuurlen_unlit_watch"
+    }
+   ]
+  },
+  {
+   "key": "the_long_dance",
+   "name": "The Long Dance",
+   "desc": "Every dancer in [ROOT.GetName] goes out on the same night and dances until the lamps burn down, or until nobody can see them at all. The realm that comes through it has said everything it means to say about fire.",
+   "icon": "crown_radiant",
+   "x": 9,
+   "y": 8,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_lamp_envoys",
+     "the_unlit_watch"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nuurlen_tip_dance_ready\n\tOR = {\n\t\tAND = {\n\t\t\thas_country_flag = zin_nuurlen_bright_dance\n\t\t\tzin_shared_nuurlen_flame_bright = yes\n\t\t}\n\t\tAND = {\n\t\t\thas_country_flag = zin_nuurlen_dusk_ward\n\t\t\tzin_shared_nuurlen_flame_low = yes\n\t\t}\n\t}\n}"
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_bright_dance"
+       }
+      ],
+      "then": [
+       {
+        "political_power": 100
+       },
+       {
+        "building": {
+         "type": "industrial_complex",
+         "level": 1,
+         "where": "random_owned"
+        }
+       },
+       {
+        "call": "zin_shared_nuurlen_flame_change",
+        "args": {
+         "number": 10
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nuurlen_dusk_ward"
+       }
+      ],
+      "then": [
+       {
+        "stability": 0.1
+       },
+       {
+        "political_power": 100
+       },
+       {
+        "building": {
+         "type": "bunker",
+         "level": 2,
+         "where": "capital"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "flag": "zin_nuurlen_long_dance"
+    },
+    {
+     "tooltip": "Opens the decision The Long Night: a night of dancing under the Bright Dance, a night of dark under the Dusk Ward."
+    }
+   ]
+  },
+  {
+   "key": "the_first_cloud",
+   "name": "The First Cloud",
+   "desc": "A lamp is lit in the roost-trees at dusk and the moths come down in a cloud so thick that the lamp cannot be seen through it. The folk stand underneath with their hands up and are not touched, which is the whole point.",
+   "icon": "storm_sea",
+   "x": 15,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_silk_mothers_year"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "manpower"
+   ],
+   "effects": [
+    {
+     "manpower": 2000
+    },
+    {
+     "call": "zin_shared_nuurlen_flame_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_nuurlen_first_cloud"
+    },
+    {
+     "tooltip": "Ten lamps are lit: the swarm gathers where the lamps are."
+    }
+   ]
+  },
+  {
+   "key": "the_roost_trees",
+   "name": "The Roost Trees",
+   "desc": "A grove of old trees is given over to the moths, and no axe is allowed within a mile of it. In return the cloud keeps the road, and the road keeps the realm.",
+   "icon": "forest_ancient",
+   "x": 15,
+   "y": 2,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_first_cloud"
+    ]
+   ],
+   "ai": {
+    "base": 45
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "add_spirit": "swarm_cloud"
+    },
+    {
+     "flag": "zin_nuurlen_roost_trees"
+    },
+    {
+     "tooltip": "Opens the decision Loose the Swarm: it needs 60 lamps lit and sets the lamps higher each time."
+    }
+   ]
+  },
+  {
+   "key": "the_cloud_over_the_road",
+   "name": "The Cloud over the Road",
+   "desc": "The swarm is not kept at home. It goes out on the roads at the Silk-Mother's word, and any traveller who has not paid the toll finds a very quiet sky turning very loud.",
+   "icon": "wild_hunt",
+   "x": 13,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_roost_trees"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_hive_in_the_wall"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Nurolena"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Ngiruwa"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "manpower"
+   ],
+   "effects": [
+    {
+     "manpower": 3000
+    },
+    {
+     "army_experience": 15
+    },
+    {
+     "flag": "zin_nuurlen_cloud_road"
+    },
+    {
+     "tooltip": "Loose the Swarm brings 5000 recruits and 20 experience."
+    }
+   ]
+  },
+  {
+   "key": "the_hive_in_the_wall",
+   "name": "The Hive in the Wall",
+   "desc": "The swarm is kept at home, in wax-lined hollows in the walls of every loft, and woken only by a lamp lit in the right window. An enemy at the foot of such a wall soon learns what lives in it.",
+   "icon": "ward_circle",
+   "x": 17,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_roost_trees"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_cloud_over_the_road"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Ngiruwa"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Nurolena"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "equipment": {
+      "type": "zin_elven_arms_equipment",
+      "amount": 500
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "flag": "zin_nuurlen_hive_wall"
+    },
+    {
+     "tooltip": "Loose the Swarm brings 1000 arms and 10 experience."
+    }
+   ]
+  },
+  {
+   "key": "the_wing_wardens",
+   "name": "The Wing Wardens",
+   "desc": "The boldest of the young are taught to fly with the swarm instead of under it, and are given a short bow of black wood and a lamp on a cord. They are very hard to hit and very bad at standing still.",
+   "icon": "elven_bow",
+   "x": 13,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_cloud_over_the_road"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "equipment": {
+      "type": "zin_elven_arms_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "army_experience": 15
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_bows"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_nuurlen_wing_wardens"
+    }
+   ]
+  },
+  {
+   "key": "the_pollen_roads",
+   "name": "The Pollen Roads",
+   "desc": "Every road through the grove is dusted by the swarm in the dry season and becomes, for a month, a road that only the paid may use. The toll is posted on a leaf at every crossing, and nobody has ever argued with the leaf.",
+   "icon": "camel_rider",
+   "x": 13,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_wing_wardens"
+    ]
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "check": "zin_shared_nuurlen_flame_blaze"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political",
+    "industry"
+   ],
+   "effects": [
+    {
+     "political_power": 75
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "call": "zin_shared_nuurlen_flame_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_nuurlen_pollen_roads"
+    },
+    {
+     "tooltip": "Ten lamps are lit at the toll posts."
+    }
+   ]
+  },
+  {
+   "key": "the_ember_moths",
+   "name": "The Ember Moths",
+   "desc": "In the driest weeks the ember-moths come out of the bark, red as coals and nearly as hot, and the folk learn to steer them with smoke. A swarm of them will strip a grove or turn an army, and it does not much care which.",
+   "icon": "ember_desert",
+   "x": 13,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_pollen_roads"
+    ]
+   ],
+   "ai": {
+    "base": 25,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "check": "zin_shared_nuurlen_flame_blaze"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "manpower"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_nuurlen_flame_change",
+     "args": {
+      "number": 20
+     }
+    },
+    {
+     "manpower": 3000
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_skies"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_nuurlen_ember_moths"
+    },
+    {
+     "tooltip": "Twenty lamps are lit: the ember-moths burn where the lamps burn."
+    }
+   ]
+  },
+  {
+   "key": "the_chasing_cloud",
+   "name": "The Chasing Cloud",
+   "desc": "A swarm loosed down the road does not come back until it has found whatever it was sent after, and the folk have learned to send it only after what they mean to lose. It is very fast, and it is not at all kind.",
+   "icon": "griffin_rider",
+   "x": 13,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_ember_moths"
+    ]
+   ],
+   "ai": {
+    "base": 25,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "manpower"
+   ],
+   "effects": [
+    {
+     "army_experience": 20
+    },
+    {
+     "manpower": 3000
+    },
+    {
+     "equipment": {
+      "type": "zin_elven_arms_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "flag": "zin_nuurlen_chasing_cloud"
+    }
+   ]
+  },
+  {
+   "key": "the_wall_hives",
+   "name": "The Wall Hives",
+   "desc": "Hollows are cut into the trunks of the great trees on the road side and lined with wax, and the swarm is put to bed in them. On a quiet day the whole wall hums, and the people of [ROOT.GetName] have stopped hearing it.",
+   "icon": "mushroom_grove",
+   "x": 17,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_hive_in_the_wall"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_walls"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_nuurlen_wall_hives"
+    }
+   ]
+  },
+  {
+   "key": "the_comb_towers",
+   "name": "The Comb Towers",
+   "desc": "Towers of wax and branch rise above the canopy, each one a single hive, and the swarm streams from the top of them at the first strange lamp. The wax is sealed with silk, and a good tower outlasts three Silk-Mothers.",
+   "icon": "wizard_tower",
+   "x": 17,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_wall_hives"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nuurlen_tip_silk_stock\n\tzin_shared_nuurlen_silk_stock = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army",
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "anti_air_building",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "call": "zin_shared_nuurlen_silk_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "flag": "zin_nuurlen_comb_towers"
+    },
+    {
+     "tooltip": "The towers take 10 silk from the store for their seals."
+    }
+   ]
+  },
+  {
+   "key": "the_waxed_gates",
+   "name": "The Waxed Gates",
+   "desc": "Gates of waxed wicker close every path at dusk, and the swarm is let out through the gaps at the first knock. A stranger who has been turned away from one of them describes the sound for the rest of his life.",
+   "icon": "pass_fort",
+   "x": 17,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_comb_towers"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Ngiruwa"
+       }
+      ],
+      "then": [
+       {
+        "building": {
+         "type": "coastal_bunker",
+         "level": 2,
+         "where": "random_coastal"
+        }
+       }
+      ],
+      "else": [
+       {
+        "building": {
+         "type": "bunker",
+         "level": 2,
+         "where": "random_owned"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_nuurlen_waxed_gates"
+    }
+   ]
+  },
+  {
+   "key": "the_sleeping_hives",
+   "name": "The Sleeping Hives",
+   "desc": "The swarm is let to sleep through the winter in the walls, and the lamps over them are put out one by one. A realm that can rest its defence is a realm that is not afraid of it.",
+   "icon": "ice_cavern",
+   "x": 17,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_waxed_gates"
+    ]
+   ],
+   "ai": {
+    "base": 25
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "equipment": {
+      "type": "zin_elven_arms_equipment",
+      "amount": 1500
+     }
+    },
+    {
+     "army_experience": 15
+    },
+    {
+     "call": "zin_shared_nuurlen_flame_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "flag": "zin_nuurlen_sleeping_hives"
+    },
+    {
+     "tooltip": "Ten lamps are put out."
+    }
+   ]
+  },
+  {
+   "key": "the_shield_of_wings",
+   "name": "The Shield of Wings",
+   "desc": "The swarm is raised above the whole of [ROOT.GetName] and kept there by lamps that are never put out. Nothing comes up the road without meeting wings, and the lamps pay for it every night.",
+   "icon": "dragon_wing",
+   "x": 15,
+   "y": 8,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_chasing_cloud",
+     "the_sleeping_hives"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nuurlen_tip_flame_bright\n\tzin_shared_nuurlen_flame_bright = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "check": "zin_shared_nuurlen_flame_blaze"
+       },
+       {
+        "not_flag": "zin_nuurlen_dusk_ward"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "swap_spirit": [
+      "swarm_cloud",
+      "swarm_shield"
+     ]
+    },
+    {
+     "call": "zin_shared_nuurlen_flame_change",
+     "args": {
+      "number": 25
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "manpower": 5000
+    },
+    {
+     "flag": "zin_nuurlen_shield_of_wings"
+    },
+    {
+     "tooltip": "The Swarm Cloud becomes the Shield of Wings. Twenty-five lamps are lit, and a lamp lit past 100 burns the grove. Loose the Swarm costs 5 fewer lamps and brings 3000 more recruits."
+    }
+   ]
+  },
+  {
+   "key": "the_spinning_round",
+   "name": "The Spinning Round",
+   "desc": "The Silk-Mother of the first tide is given a second loft and a longer season, and the lofts spin through the Spinning Tide at the pace of the best of them. It is the first turn of the year, and it sets the turns after it.",
+   "icon": "book_lore",
+   "x": 3,
+   "y": 9,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_guild_of_looms"
+    ]
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_nuurlen_silk_change",
+     "args": {
+      "number": 20
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_nuurlen_spinning_round"
+    },
+    {
+     "tooltip": "Twenty silk enter the store. The Spinning Tide spins 10 silk more in every choice, and spinning by lamplight adds 5."
+    }
+   ]
+  },
+  {
+   "key": "the_lamp_round",
+   "name": "The Lamp Round",
+   "desc": "The Lamp Tide is given a Silk-Mother of its own, with a lamp she carries herself and the right to be late. She will not hurry the lamps, and the guests have learned to arrive when she says they may.",
+   "icon": "miracle_light",
+   "x": 9,
+   "y": 9,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_long_dance"
+    ]
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_nuurlen_flame_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "political_power": 100
+    },
+    {
+     "flag": "zin_nuurlen_lamp_round"
+    },
+    {
+     "tooltip": "Ten lamps are lit. The Lamp Tide pays more in every choice."
+    }
+   ]
+  },
+  {
+   "key": "the_swarm_round",
+   "name": "The Swarm Round",
+   "desc": "The Swarm Tide is given a Silk-Mother who has been stung, and so knows what she is asking of it. She sits in the roost-trees through the whole tide and tells the cloud where it may go.",
+   "icon": "alliance_rings",
+   "x": 15,
+   "y": 9,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_shield_of_wings"
+    ]
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "army_experience": 20
+    },
+    {
+     "manpower": 3000
+    },
+    {
+     "equipment": {
+      "type": "zin_elven_arms_equipment",
+      "amount": 500
+     }
+    },
+    {
+     "flag": "zin_nuurlen_swarm_round"
+    },
+    {
+     "tooltip": "The Swarm Tide's toll is larger."
+    }
+   ]
+  },
+  {
+   "key": "the_dusk_round",
+   "name": "The Dusk Round",
+   "desc": "The last tide has no Silk-Mother. It has a store, a ledger and a long silence, and once the three rounds before it are turned the realm learns to close the year in good order. What is not spent by then is kept.",
+   "icon": "concord_circle",
+   "x": 9,
+   "y": 10,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_lamp_round"
+    ],
+    [
+     "the_spinning_round"
+    ],
+    [
+     "the_swarm_round"
+    ]
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "scorched_wing"
+       },
+       {
+        "flag": "zin_nuurlen_bright_dance"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "scorched_wing",
+         "bright_court"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "scorched_wing"
+       },
+       {
+        "flag": "zin_nuurlen_dusk_ward"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "scorched_wing",
+         "veiled_forest"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "scorched_wing"
+       },
+       {
+        "not_flag": "zin_nuurlen_bright_dance"
+       },
+       {
+        "not_flag": "zin_nuurlen_dusk_ward"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "scorched_wing",
+         "lit_forest"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "clear_flag": "zin_nuurlen_scorched"
+    },
+    {
+     "political_power": 100
+    },
+    {
+     "flag": "zin_nuurlen_dusk_round"
+    },
+    {
+     "tooltip": "A Scorched Wing is mended into the court the realm kept before the fire. The Dusk Tide spoils silk only above 80."
+    }
+   ]
+  },
+  {
+   "key": "the_guest_roads",
+   "name": "The Guest Roads",
+   "desc": "Roads are cut from the lit places to the places guests come from, and a lamp is hung at every bend a stranger might miss. A guest who arrives without being lost arrives in a good temper, and spends accordingly.",
+   "icon": "bridge_oaths",
+   "x": 7,
+   "y": 11,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_dusk_round"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "industry",
+    "political"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Ngiruwa"
+       }
+      ],
+      "then": [
+       {
+        "building": {
+         "type": "dockyard",
+         "level": 1,
+         "where": "random_coastal"
+        }
+       }
+      ],
+      "else": [
+       {
+        "building": {
+         "type": "industrial_complex",
+         "level": 1,
+         "where": "random_owned"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "flag": "zin_nuurlen_guest_roads"
+    }
+   ]
+  },
+  {
+   "key": "the_reserved_loft",
+   "name": "The Reserved Loft",
+   "desc": "One loft in every grove is sealed against the damp and kept dry by a fire that is never allowed to go out. Silk laid by in it keeps through the dusk tide, and the spinners say that a realm with a dry loft cannot be surprised by a bad year.",
+   "icon": "coin_chest",
+   "x": 11,
+   "y": 11,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_dusk_round"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "industry",
+    "research"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_nuurlen_silk_change",
+     "args": {
+      "number": 20
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_granaries"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_nuurlen_reserved_loft"
+    },
+    {
+     "tooltip": "Twenty silk enter the store. The Dusk Tide no longer spoils silk."
+    }
+   ]
+  },
+  {
+   "key": "the_year_entire",
+   "name": "The Year Entire",
+   "desc": "Spinning, lamps, swarm and dusk have each had their Silk-Mother and been given their due, and [ROOT.GetName] knows what it will do in every season. The year no longer happens to the realm: the realm happens to the year.",
+   "icon": "order_great",
+   "x": 9,
+   "y": 12,
+   "days": 140,
+   "prerequisite": [
+    [
+     "the_guest_roads",
+     "the_reserved_loft"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nuurlen_tip_year_ready\n\tzin_shared_nuurlen_silk_stock = yes\n\tzin_shared_nuurlen_flame_lit = yes\n\tNOT = { zin_shared_nuurlen_flame_blaze = yes }\n\tNOT = { has_country_flag = zin_nuurlen_scorched }\n}"
+    }
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "political",
+    "stability"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "bright_court"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "bright_court",
+         "year_entire"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "veiled_forest"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "veiled_forest",
+         "year_entire"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "lit_forest"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "lit_forest",
+         "year_entire"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "political_power": 100
+    },
+    {
+     "flag": "zin_nuurlen_year_entire"
+    },
+    {
+     "tooltip": "The Year Entire replaces the court spirit, and the tides turn every 56 days instead of 70."
+    }
+   ]
+  }
+ ]
+}

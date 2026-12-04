@@ -1,0 +1,131 @@
+{
+ "id": "k184-vp",
+ "grid": [
+  5,
+  4
+ ],
+ "model": "gpt-6-luna",
+ "provider": "chatgpt_login",
+ "candidate": "interface_pictograms.sheet_k184_vp-v1",
+ "artifact": "interface_pictograms.sheet_k184_vp-v1-p1",
+ "processed": "docs/assets/interface_pictograms/processed_png/sheet_k184_vp-v1-p1.png",
+ "sha256": "f15267b1c35fce7117cd400f1b1f3461e2e3b1d7ee36f186603a378f32be2fe7",
+ "providerRequest": "resp_01f5fa3ff7ecb17b016afb76d4b1b487d2ab5cbda086bc5901",
+ "idempotencyKey": "k184-vp-sheet-1",
+ "anchors": [
+  "art/source/ui/pictograms/vp_capital_red.png",
+  "art/source/ui/pictograms/vp_city_blue.png",
+  "art/source/ui/pictograms/sheets/k82-04.png"
+ ],
+ "approval": "apr-d3b02c114994fe76",
+ "reviewer": "interface_r3_lane (the lead accepted the twenty at 1x on pale and dark map, 16 November 2026, K184)",
+ "reviewedAt": "2026-11-16T22:12:24.374Z",
+ "prompt": "Create one Hearts of Iron IV GUI texture: An asset sheet of 20 separate map markers for the towns of a dark-fantasy strategy map, in an exact grid of 5 columns and 4 rows in reading order, each marker centred in its own cell with wide empty transparent gutters, no marker touching another or a cell edge. Transparent background everywhere. Each marker is ONE solid building silhouette, seen straight on, slightly wider than tall, drawn to be read at 29 by 27 pixels: thick simple shapes, two or three flat tones of grey stone plus the coloured roofs, a thick near-black outline round the whole silhouette, lit from the upper left. The colour of a marker is carried INSIDE its silhouette, by its roofs only: every roof of that marker is painted in its column's colour. Nothing stands beside or over the building: no flags, no banners, no pennants on poles, no smoke, no ground, no shadow, no plinth, no circle, socket or badge behind it. No text, letters or numerals.\nThe four rows are four ranks, each with ONE silhouette shape repeated across its row, and the shapes must tell the ranks apart by outline alone:\nRow 1, capital: a tall square keep with a high pointed roof crowned by a small gilt crown, flanked by two shorter round towers with pointed roofs: the tallest and broadest marker.\nRow 2, city: a wide stretch of crenellated wall with two square towers at its ends, each with a pointed roof, and a gate in the middle.\nRow 3, town: one square tower with a pointed roof beside a short low wall with a small gable roof.\nRow 4, village: two small houses side by side with steep gable roofs, the smallest and lowest marker.\nThe five columns are the five colours of the roofs, the same in every row: column 1 deep red, column 2 royal blue, column 3 bright green, column 4 golden yellow, column 5 off-white.\n\nRequirements:\n- Take the frame, outline and overall form from the style anchor images, not from a fixed family form; the size, transparency, margin and readability requirements here still apply.\n- The exact size is 1254x1254 pixels, and the texture fills it the way the element it is made for does.\n- Real transparent background (alpha), not a drawn checkerboard.\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: text; letters or numbers; watermark or signature; a drawn checkerboard pattern; a scene or a single object; perspective.\n\nProduce exactly one image.\n",
+ "derivation": "hoi4-imagegen interface_pictograms.sheet_k184_vp-v1-p1 (family gui_texture: defringe, trim, fit), copied byte-identical",
+ "cells": [
+  {
+   "key": "vp2_capital_red",
+   "subject": "a tall square keep with a high pointed roof crowned by a small gilt crown, flanked by two shorter round towers with pointed roofs, its roofs deep red"
+  },
+  {
+   "key": "vp2_capital_blue",
+   "subject": "a tall square keep with a high pointed roof crowned by a small gilt crown, flanked by two shorter round towers with pointed roofs, its roofs royal blue"
+  },
+  {
+   "key": "vp2_capital_green",
+   "subject": "a tall square keep with a high pointed roof crowned by a small gilt crown, flanked by two shorter round towers with pointed roofs, its roofs bright green"
+  },
+  {
+   "key": "vp2_capital_yellow",
+   "subject": "a tall square keep with a high pointed roof crowned by a small gilt crown, flanked by two shorter round towers with pointed roofs, its roofs golden yellow"
+  },
+  {
+   "key": "vp2_capital_white",
+   "subject": "a tall square keep with a high pointed roof crowned by a small gilt crown, flanked by two shorter round towers with pointed roofs, its roofs off-white"
+  },
+  {
+   "key": "vp2_city_red",
+   "subject": "a wide crenellated wall with two square towers at its ends, each with a pointed roof, and a gate in the middle, its roofs deep red"
+  },
+  {
+   "key": "vp2_city_blue",
+   "subject": "a wide crenellated wall with two square towers at its ends, each with a pointed roof, and a gate in the middle, its roofs royal blue"
+  },
+  {
+   "key": "vp2_city_green",
+   "subject": "a wide crenellated wall with two square towers at its ends, each with a pointed roof, and a gate in the middle, its roofs bright green"
+  },
+  {
+   "key": "vp2_city_yellow",
+   "subject": "a wide crenellated wall with two square towers at its ends, each with a pointed roof, and a gate in the middle, its roofs golden yellow"
+  },
+  {
+   "key": "vp2_city_white",
+   "subject": "a wide crenellated wall with two square towers at its ends, each with a pointed roof, and a gate in the middle, its roofs off-white"
+  },
+  {
+   "key": "vp2_town_red",
+   "subject": "one square tower with a pointed roof beside a short low wall with a small gable roof, its roofs deep red"
+  },
+  {
+   "key": "vp2_town_blue",
+   "subject": "one square tower with a pointed roof beside a short low wall with a small gable roof, its roofs royal blue"
+  },
+  {
+   "key": "vp2_town_green",
+   "subject": "one square tower with a pointed roof beside a short low wall with a small gable roof, its roofs bright green"
+  },
+  {
+   "key": "vp2_town_yellow",
+   "subject": "one square tower with a pointed roof beside a short low wall with a small gable roof, its roofs golden yellow"
+  },
+  {
+   "key": "vp2_town_white",
+   "subject": "one square tower with a pointed roof beside a short low wall with a small gable roof, its roofs off-white"
+  },
+  {
+   "key": "vp2_village_red",
+   "subject": "two small houses side by side with steep gable roofs, its roofs deep red"
+  },
+  {
+   "key": "vp2_village_blue",
+   "subject": "two small houses side by side with steep gable roofs, its roofs royal blue"
+  },
+  {
+   "key": "vp2_village_green",
+   "subject": "two small houses side by side with steep gable roofs, its roofs bright green"
+  },
+  {
+   "key": "vp2_village_yellow",
+   "subject": "two small houses side by side with steep gable roofs, its roofs golden yellow"
+  },
+  {
+   "key": "vp2_village_white",
+   "subject": "two small houses side by side with steep gable roofs, its roofs off-white"
+  }
+ ],
+ "textures": {
+  "gfx/interface/onmap_victorypoints_strip.dds": [
+   "vp2_capital_red",
+   "vp2_capital_blue",
+   "vp2_capital_green",
+   "vp2_capital_yellow",
+   "vp2_capital_white",
+   "vp2_city_red",
+   "vp2_city_blue",
+   "vp2_city_green",
+   "vp2_city_yellow",
+   "vp2_city_white",
+   "vp2_town_red",
+   "vp2_town_blue",
+   "vp2_town_green",
+   "vp2_town_yellow",
+   "vp2_town_white",
+   "vp2_village_red",
+   "vp2_village_blue",
+   "vp2_village_green",
+   "vp2_village_yellow",
+   "vp2_village_white"
+  ]
+ }
+}

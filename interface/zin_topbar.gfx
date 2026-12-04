@@ -1,0 +1,299 @@
+# The K156 top bar (modules/ui_topbar.mjs; data/ui/topbar_k156.json), drawn by interface/topbar.gui.
+spriteTypes = {
+	progressbartype = {
+		name = "GFX_zin_tb_value_bar"
+		color = { 0.0 0.5 0.0 }
+		colortwo = { 1.0 0.0 0.0 }
+		textureFile1 = "gfx/interface/zin/kit/bar_fill.dds"
+		textureFile2 = "gfx/interface/zin/kit/bar_ground.dds"
+		size = { x = 45 y = 4 }
+		effectFile = "gfx/FX/progress_startend.lua"
+	}
+	maskedShieldType = {
+		name = "GFX_zin_tb_flag"
+		textureFile1 = "gfx/interface/zin/topbar/flag_overlay.dds"
+		textureFile2 = "gfx/interface/zin/topbar/flag_mask.dds"
+		effectFile = "gfx/FX/maskedflag.lua"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_gd_lantern"
+		texturefile = "gfx/interface/zin/topbar/gd_lantern.dds"
+		noOfFrames = 10
+	}
+	spriteType = {
+		name = "GFX_zin_tb_alert_amber"
+		texturefile = "gfx/interface/zin/topbar/alert_amber.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_alert_red"
+		texturefile = "gfx/interface/zin/topbar/alert_red.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_speed_1"
+		texturefile = "gfx/interface/zin/topbar/speed_1.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_zin_tb_speed_2"
+		texturefile = "gfx/interface/zin/topbar/speed_2.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_zin_tb_speed_3"
+		texturefile = "gfx/interface/zin/topbar/speed_3.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_zin_tb_speed_4"
+		texturefile = "gfx/interface/zin/topbar/speed_4.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_zin_tb_speed_5"
+		texturefile = "gfx/interface/zin/topbar/speed_5.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_zin_tb_speed_down"
+		texturefile = "gfx/interface/zin/topbar/speed_down.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_speed_up"
+		texturefile = "gfx/interface/zin/topbar/speed_up.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_housing"
+		texturefile = "gfx/interface/zin/topbar/housing.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_bar"
+		texturefile = "gfx/interface/zin/topbar/bar.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_alert_plank"
+		texturefile = "gfx/interface/zin/topbar/alert_plank.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_alert_cap"
+		texturefile = "gfx/interface/zin/topbar/alert_cap.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_alert_cap_left"
+		texturefile = "gfx/interface/zin/topbar/alert_cap_left.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_bar_end"
+		texturefile = "gfx/interface/zin/topbar/bar_end.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_x10_label_54x29"
+		texturefile = "gfx/interface/zin/topbar/x10_label_54x29.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_x10_label_57x29"
+		texturefile = "gfx/interface/zin/topbar/x10_label_57x29.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_x10_label_80x29"
+		texturefile = "gfx/interface/zin/topbar/x10_label_80x29.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_x10_label_52x29"
+		texturefile = "gfx/interface/zin/topbar/x10_label_52x29.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_x10_label_68x29"
+		texturefile = "gfx/interface/zin/topbar/x10_label_68x29.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_x10_label_59x29"
+		texturefile = "gfx/interface/zin/topbar/x10_label_59x29.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_x10_label_36x23"
+		texturefile = "gfx/interface/zin/topbar/x10_label_36x23.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_x10_label_34x23"
+		texturefile = "gfx/interface/zin/topbar/x10_label_34x23.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_x10_label_114x28"
+		texturefile = "gfx/interface/zin/topbar/x10_label_114x28.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_x10_label_48x28"
+		texturefile = "gfx/interface/zin/topbar/x10_label_48x28.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_x10_label_46x28"
+		texturefile = "gfx/interface/zin/topbar/x10_label_46x28.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_x10_label_102x30"
+		texturefile = "gfx/interface/zin/topbar/x10_label_102x30.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_x10_navy_102x30"
+		texturefile = "gfx/interface/zin/topbar/x10_navy_102x30.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_finial_menu"
+		texturefile = "gfx/interface/zin/topbar/finial_menu.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_finial_help"
+		texturefile = "gfx/interface/zin/topbar/finial_help.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_finial_dismissed"
+		texturefile = "gfx/interface/zin/topbar/finial_dismissed.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_finial_music"
+		texturefile = "gfx/interface/zin/topbar/finial_music.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_finial_deeds"
+		texturefile = "gfx/interface/zin/topbar/finial_deeds.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_finial_seat"
+		texturefile = "gfx/interface/zin/topbar/finial_seat.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_decisions"
+		texturefile = "gfx/interface/zin/topbar/decisions.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_faction"
+		texturefile = "gfx/interface/zin/topbar/faction.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_intelligence"
+		texturefile = "gfx/interface/zin/topbar/intelligence.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_technology"
+		texturefile = "gfx/interface/zin/topbar/technology.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_diplomacy"
+		texturefile = "gfx/interface/zin/topbar/diplomacy.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_trade"
+		texturefile = "gfx/interface/zin/topbar/trade.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_construction"
+		texturefile = "gfx/interface/zin/topbar/construction.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_production"
+		texturefile = "gfx/interface/zin/topbar/production.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_deployment"
+		texturefile = "gfx/interface/zin/topbar/deployment.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_logistics"
+		texturefile = "gfx/interface/zin/topbar/logistics.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_officer_corp"
+		texturefile = "gfx/interface/zin/topbar/officer_corp.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_army"
+		texturefile = "gfx/interface/zin/topbar/army.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_navy"
+		texturefile = "gfx/interface/zin/topbar/navy.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_air"
+		texturefile = "gfx/interface/zin/topbar/air.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_val_pol_power"
+		texturefile = "gfx/interface/zin/topbar/val_pol_power.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_val_stability"
+		texturefile = "gfx/interface/zin/topbar/val_stability.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_val_war_support"
+		texturefile = "gfx/interface/zin/topbar/val_war_support.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_val_manpower"
+		texturefile = "gfx/interface/zin/topbar/val_manpower.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_val_factories"
+		texturefile = "gfx/interface/zin/topbar/val_factories.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_tb_val_fuel"
+		texturefile = "gfx/interface/zin/topbar/val_fuel.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_zin_tb_val_supply"
+		texturefile = "gfx/interface/zin/topbar/val_supply.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_val_convoys"
+		texturefile = "gfx/interface/zin/topbar/val_convoys.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_val_command_power"
+		texturefile = "gfx/interface/zin/topbar/val_command_power.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_xp_army"
+		texturefile = "gfx/interface/zin/topbar/xp_army.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_xp_navy"
+		texturefile = "gfx/interface/zin/topbar/xp_navy.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_xp_air"
+		texturefile = "gfx/interface/zin/topbar/xp_air.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_tb_gd_plaque"
+		texturefile = "gfx/interface/zin/topbar/gd_plaque.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_zin_tb_divider"
+		texturefile = "gfx/interface/zin/topbar/divider.dds"
+	}
+}

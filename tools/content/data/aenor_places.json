@@ -1,0 +1,39 @@
+{
+  "note": "The realms and places Aenor's reworked tree needs that today's map and roster do not have (docs/plans/aenor_rework/plan.md; the lead's ruling of 27 November 2026). The owner of K180 C1 (docs/plans/aenor_fall/k180_tranche_plan.md) and of roster v2 fills each entry: a realm's tag, once it is on the roster, and a place's site trigger, once tools/content/data/sites.json names it. A row of the tree or its decisions that needs an entry still empty is left out of the compiled game; a test lists those rows and fails on any left once roster v2 and C1 have landed (pending_until). Nothing here invents a stand-in state.",
+  "pending_until": ["roster_v2", "k180_c1"],
+  "realms": {
+    "merandor": { "name": "Merandor", "tag": null, "source": "K180 C1 (an old crown, released in the fall)", "role": "the Ship Law of the Mantle; the crown port given back" },
+    "avenora": { "name": "Avenora", "tag": null, "source": "K180 C1 (an old crown, released in the fall)", "role": "the Bride Law of the Mantle" },
+    "torenor": { "name": "Torenor", "tag": "IFO", "source": "K180 C1 (an old crown, released in the fall; replaces Infous)", "role": "the Pass Law of the Mantle; the Wall Gates' tolls" },
+    "dovhrim": { "name": "Dovhrim", "tag": "KUN", "source": "roster v2", "role": "holds Gaeletanon in pledge (the Smelters' Pledge, Owlmead)" },
+    "velmeron": { "name": "Velmeron", "tag": null, "source": "roster v2", "role": "the beacon-towns chartered under the Wall" },
+    "wardon": { "name": "Wardon", "tag": null, "source": "roster v2", "role": "the stone watchers of Dardan, woken by the White Charter" },
+    "irukir": { "name": "Irukir", "tag": null, "source": "roster v2", "role": "the Skyblood's dragons" },
+    "nazerun": { "name": "Nazerun", "tag": "PUV", "source": "roster v2 (Volgan's realm)", "role": "Volgan's host on the Southern Front; the Black Oath broken" },
+    "kingdom_of_light": { "name": "The Kingdom of Light", "tag": "WOR", "source": "the Worshipdom under its proclaimed name (the lead's ruling of 28 November 2026: zin_light_proclaim sets the Kingdom's cosmetic tag on the Worshipdom, Aurevan's hub renamed)", "role": "the viceroy's overlord; the Lamp broken" }
+  },
+  "places": {
+    "naizim": { "name": "Naizim", "kind": "state", "site": null, "source": "K180 C1 (pledged to Konori)", "role": "Pay the Remount Debt, Ride for Naizim" },
+    "gaeletanon": { "name": "Gaeletanon (Owlmead)", "kind": "state", "site": null, "source": "K180 C1 (pledged to Dovhrim)", "role": "Pay the Iron Debt, Take Back Owlmead" },
+    "tirizetume": { "name": "Tirizetume", "kind": "state", "site": null, "source": "K180 C1 (treaty land: the Truce of the Remount)", "role": "a treaty land" },
+    "cairn_foothills": { "name": "the foothills under the Eldest Cairn", "kind": "state", "site": null, "source": "K180 C1 (treaty land: the Cairn Accord)", "role": "a treaty land" },
+    "boundary_oaks": { "name": "the oaks on Kilinti's edge", "kind": "state", "site": null, "source": "K180 C1 (treaty land: the Boundary Oaks)", "role": "a treaty land" },
+    "eronola_royal_town": { "name": "Eronola's royal town", "kind": "state", "site": null, "source": "K180 C1 (treaty land: the Folding Terms)", "role": "a treaty land" },
+    "lamp_shore": { "name": "Parim's lake shore and bluff", "kind": "states", "site": null, "source": "K180 C1 (treaty land: the Lamp's Peace)", "role": "a treaty land; Fortress Parim; the Abandoned Throne" },
+    "irosem": { "name": "Irosem", "kind": "state", "site": null, "source": "K180 C1 (a guild town of the lake)", "role": "the MIO The Guild Court of Irosem" },
+    "calaron": { "name": "Calaron", "kind": "state", "site": null, "source": "K180 C1 (Merandor's seat and yards)", "role": "the MIO The Huno Yards of Calaron; the Ship Law" },
+    "seat_leimon": { "name": "Tavunel", "kind": "state", "site": null, "source": "K180 C1 (Leimon's seat)", "role": "the Shares; re-sworn seat" },
+    "seat_arcedor": { "name": "Rodenel", "kind": "state", "site": null, "source": "K180 C1 (Arcedor's seat)", "role": "the Shield" },
+    "seat_eronola": { "name": "Belmora", "kind": "state", "site": null, "source": "K180 C1 (Eronola's seat)", "role": "the Stone Oath" },
+    "seat_avenora": { "name": "Merezon", "kind": "state", "site": null, "source": "K180 C1 (Avenora's seat)", "role": "the Bride" },
+    "seat_torenor": { "name": "Tellaron", "kind": "state", "site": null, "source": "K180 C1 (Torenor's seat)", "role": "the Pass" },
+    "seat_aenoro": { "name": "Suvaira", "kind": "state", "site": null, "source": "K180 C1 (Aenoro's seat)", "role": "the Tide-Moot" },
+    "paleron": { "name": "Paleron", "kind": "state", "site": null, "source": "K180 C1 (the Wall forts)", "role": "the Wall Gates; Hold the Wall Gates" },
+    "lororotume": { "name": "the Lororotume waste", "kind": "states", "site": null, "source": "K180 C1", "role": "Raise Dardan Again (the survey, the settlers)" },
+    "dardan": { "name": "Dardan's ruin and its coast", "kind": "state", "site": null, "source": "K180 C1", "role": "The White Charter" },
+    "lake_ring_sees": { "name": "the Lamp sees of the lake ring", "kind": "states", "site": null, "source": "K180 C1", "role": "The Loyal Clergy; the viceroy's crown; the Lake Ring Returned" },
+    "pilots_quay": { "name": "Lerendor's pilots' quay", "kind": "state", "site": null, "source": "K180 C1 or the map lane", "role": "The Pilots' Quay, Ride for the Quay" },
+    "safeton_west_bank": { "name": "Safeton's west bank", "kind": "state", "site": null, "source": "the map lane", "role": "The Great Lake Ports' claim; the Bride's price" },
+    "kingson_plateau": { "name": "Kingson's plateau", "kind": "states", "site": null, "source": "the map lane (today: zin_is_site_kingson may cover it)", "role": "The Plateau Retaken, The Plateau Resettled" }
+  }
+}

@@ -1,0 +1,633 @@
+# The ZIN window kit (modules/ui_kit.mjs; data/ui/kit.json; docs/plans/interface_r3/kit.md). Do not edit by hand.
+spriteTypes = {
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_frame"
+		size = { x = 384 y = 384 }
+		texturefile = "gfx/interface/zin/kit/frame.dds"
+		borderSize = { x = 96 y = 96 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_frame_cloth"
+		size = { x = 384 y = 384 }
+		texturefile = "gfx/interface/zin/kit/frame_cloth.dds"
+		borderSize = { x = 96 y = 96 }
+		tilingCenter = yes
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_title"
+		size = { x = 512 y = 48 }
+		texturefile = "gfx/interface/zin/kit/title.dds"
+		borderSize = { x = 56 y = 12 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_vellum"
+		size = { x = 384 y = 192 }
+		texturefile = "gfx/interface/zin/kit/vellum.dds"
+		borderSize = { x = 28 y = 28 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_band"
+		size = { x = 512 y = 32 }
+		texturefile = "gfx/interface/zin/kit/band.dds"
+		borderSize = { x = 48 y = 8 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_tablet"
+		size = { x = 400 y = 40 }
+		texturefile = "gfx/interface/zin/kit/tablet_normal.dds"
+		borderSize = { x = 28 y = 12 }
+		tilingCenter = no
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_tablet_hover"
+		size = { x = 400 y = 40 }
+		texturefile = "gfx/interface/zin/kit/tablet_hover.dds"
+		borderSize = { x = 28 y = 12 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_tablet_selected"
+		size = { x = 400 y = 40 }
+		texturefile = "gfx/interface/zin/kit/tablet_selected.dds"
+		borderSize = { x = 28 y = 12 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_tablet_disabled"
+		size = { x = 400 y = 40 }
+		texturefile = "gfx/interface/zin/kit/tablet_disabled.dds"
+		borderSize = { x = 28 y = 12 }
+		tilingCenter = no
+	}
+	spriteType = {
+		name = "GFX_zin_kit_tablet_frames"
+		texturefile = "gfx/interface/zin/kit/tablet.dds"
+		noOfFrames = 4
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_tablet_lit"
+		size = { x = 400 y = 40 }
+		texturefile = "gfx/interface/zin/kit/tablet_lit_normal.dds"
+		borderSize = { x = 28 y = 12 }
+		tilingCenter = no
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_tablet_lit_hover"
+		size = { x = 400 y = 40 }
+		texturefile = "gfx/interface/zin/kit/tablet_lit_hover.dds"
+		borderSize = { x = 28 y = 12 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_tablet_lit_selected"
+		size = { x = 400 y = 40 }
+		texturefile = "gfx/interface/zin/kit/tablet_lit_selected.dds"
+		borderSize = { x = 28 y = 12 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_tablet_lit_disabled"
+		size = { x = 400 y = 40 }
+		texturefile = "gfx/interface/zin/kit/tablet_lit_disabled.dds"
+		borderSize = { x = 28 y = 12 }
+		tilingCenter = no
+	}
+	spriteType = {
+		name = "GFX_zin_kit_tablet_lit_frames"
+		texturefile = "gfx/interface/zin/kit/tablet_lit.dds"
+		noOfFrames = 4
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_tablet_small"
+		size = { x = 120 y = 28 }
+		texturefile = "gfx/interface/zin/kit/tablet_small_normal.dds"
+		borderSize = { x = 14 y = 8 }
+		tilingCenter = no
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_tablet_small_hover"
+		size = { x = 120 y = 28 }
+		texturefile = "gfx/interface/zin/kit/tablet_small_hover.dds"
+		borderSize = { x = 14 y = 8 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_tablet_small_selected"
+		size = { x = 120 y = 28 }
+		texturefile = "gfx/interface/zin/kit/tablet_small_selected.dds"
+		borderSize = { x = 14 y = 8 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_tablet_small_disabled"
+		size = { x = 120 y = 28 }
+		texturefile = "gfx/interface/zin/kit/tablet_small_disabled.dds"
+		borderSize = { x = 14 y = 8 }
+		tilingCenter = no
+	}
+	spriteType = {
+		name = "GFX_zin_kit_tablet_small_frames"
+		texturefile = "gfx/interface/zin/kit/tablet_small.dds"
+		noOfFrames = 4
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_tab"
+		size = { x = 176 y = 36 }
+		texturefile = "gfx/interface/zin/kit/tab_normal.dds"
+		borderSize = { x = 24 y = 12 }
+		tilingCenter = no
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_tab_hover"
+		size = { x = 176 y = 36 }
+		texturefile = "gfx/interface/zin/kit/tab_hover.dds"
+		borderSize = { x = 24 y = 12 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_tab_selected"
+		size = { x = 176 y = 36 }
+		texturefile = "gfx/interface/zin/kit/tab_selected.dds"
+		borderSize = { x = 24 y = 12 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_tab_disabled"
+		size = { x = 176 y = 36 }
+		texturefile = "gfx/interface/zin/kit/tab_disabled.dds"
+		borderSize = { x = 24 y = 12 }
+		tilingCenter = no
+	}
+	spriteType = {
+		name = "GFX_zin_kit_tab_frames"
+		texturefile = "gfx/interface/zin/kit/tab.dds"
+		noOfFrames = 4
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_tab_engine"
+		size = { x = 176 y = 36 }
+		texturefile = "gfx/interface/zin/kit/tab_selected.dds"
+		borderSize = { x = 24 y = 12 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_tab_engine_normal"
+		size = { x = 176 y = 36 }
+		texturefile = "gfx/interface/zin/kit/tab_normal.dds"
+		borderSize = { x = 24 y = 12 }
+		tilingCenter = no
+	}
+	spriteType = {
+		name = "GFX_zin_kit_tab_engine_frames"
+		texturefile = "gfx/interface/zin/kit/tab_engine.dds"
+		noOfFrames = 2
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_row"
+		size = { x = 400 y = 32 }
+		texturefile = "gfx/interface/zin/kit/row_normal.dds"
+		borderSize = { x = 16 y = 10 }
+		tilingCenter = no
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_row_hover"
+		size = { x = 400 y = 32 }
+		texturefile = "gfx/interface/zin/kit/row_hover.dds"
+		borderSize = { x = 16 y = 10 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_row_selected"
+		size = { x = 400 y = 32 }
+		texturefile = "gfx/interface/zin/kit/row_selected.dds"
+		borderSize = { x = 16 y = 10 }
+		tilingCenter = no
+	}
+	spriteType = {
+		name = "GFX_zin_kit_row_frames"
+		texturefile = "gfx/interface/zin/kit/row.dds"
+		noOfFrames = 3
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_well"
+		size = { x = 128 y = 36 }
+		texturefile = "gfx/interface/zin/kit/well.dds"
+		borderSize = { x = 14 y = 12 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_zin_kit_slot"
+		texturefile = "gfx/interface/zin/kit/slot.dds"
+		noOfFrames = 3
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_plate"
+		size = { x = 140 y = 130 }
+		texturefile = "gfx/interface/zin/kit/plate_normal.dds"
+		borderSize = { x = 14 y = 16 }
+		tilingCenter = yes
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_plate_hover"
+		size = { x = 140 y = 130 }
+		texturefile = "gfx/interface/zin/kit/plate_hover.dds"
+		borderSize = { x = 14 y = 16 }
+		tilingCenter = yes
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_plate_selected"
+		size = { x = 140 y = 130 }
+		texturefile = "gfx/interface/zin/kit/plate_selected.dds"
+		borderSize = { x = 14 y = 16 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_zin_kit_plate_frames"
+		texturefile = "gfx/interface/zin/kit/plate.dds"
+		noOfFrames = 3
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_scroll_track"
+		size = { x = 18 y = 128 }
+		texturefile = "gfx/interface/zin/kit/scroll_track.dds"
+		borderSize = { x = 6 y = 2 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_scroll_thumb"
+		size = { x = 18 y = 32 }
+		texturefile = "gfx/interface/zin/kit/scroll_thumb.dds"
+		borderSize = { x = 6 y = 10 }
+		tilingCenter = no
+	}
+	spriteType = {
+		name = "GFX_zin_kit_scroll_up"
+		texturefile = "gfx/interface/zin/kit/scroll_up.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_zin_kit_scroll_down"
+		texturefile = "gfx/interface/zin/kit/scroll_down.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_zin_kit_check"
+		texturefile = "gfx/interface/zin/kit/check.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_kit_close"
+		texturefile = "gfx/interface/zin/kit/close.dds"
+		noOfFrames = 2
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_bar_ground"
+		size = { x = 256 y = 16 }
+		texturefile = "gfx/interface/zin/kit/bar_ground.dds"
+		borderSize = { x = 26 y = 6 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_bar_fill"
+		size = { x = 256 y = 16 }
+		texturefile = "gfx/interface/zin/kit/bar_fill.dds"
+		borderSize = { x = 6 y = 4 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_tooltip"
+		size = { x = 192 y = 128 }
+		texturefile = "gfx/interface/zin/kit/tooltip.dds"
+		borderSize = { x = 24 y = 24 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_vellum_plate"
+		size = { x = 96 y = 56 }
+		texturefile = "gfx/interface/zin/kit/vellum_plate.dds"
+		borderSize = { x = 10 y = 10 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_rule"
+		size = { x = 256 y = 6 }
+		texturefile = "gfx/interface/zin/kit/rule.dds"
+		borderSize = { x = 24 y = 2 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_rule_v"
+		size = { x = 6 y = 256 }
+		texturefile = "gfx/interface/zin/kit/rule_v.dds"
+		borderSize = { x = 0 y = 2 }
+		tilingCenter = no
+	}
+	spriteType = {
+		name = "GFX_zin_kit_alert"
+		texturefile = "gfx/interface/zin/kit/alert.dds"
+		noOfFrames = 3
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_scroll_track_h"
+		size = { x = 128 y = 18 }
+		texturefile = "gfx/interface/zin/kit/scroll_track_h.dds"
+		borderSize = { x = 2 y = 6 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_scroll_thumb_h"
+		size = { x = 32 y = 18 }
+		texturefile = "gfx/interface/zin/kit/scroll_thumb_h.dds"
+		borderSize = { x = 10 y = 6 }
+		tilingCenter = no
+	}
+	spriteType = {
+		name = "GFX_zin_kit_scroll_left"
+		texturefile = "gfx/interface/zin/kit/scroll_left.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_zin_kit_scroll_right"
+		texturefile = "gfx/interface/zin/kit/scroll_right.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_zin_kit_zoom_in"
+		texturefile = "gfx/interface/zin/kit/zoom_in.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_zin_kit_zoom_out"
+		texturefile = "gfx/interface/zin/kit/zoom_out.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_zin_kit_close_small"
+		texturefile = "gfx/interface/zin/kit/close_small.dds"
+		noOfFrames = 2
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_cloth"
+		size = { x = 512 y = 512 }
+		texturefile = "gfx/interface/zin/kit/cloth.dds"
+		borderSize = { x = 0 y = 0 }
+		tilingCenter = yes
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_ground"
+		size = { x = 512 y = 512 }
+		texturefile = "gfx/interface/zin/kit/ground.dds"
+		borderSize = { x = 0 y = 0 }
+		tilingCenter = yes
+	}
+	spriteType = {
+		name = "GFX_zin_kit_pillar"
+		texturefile = "gfx/interface/zin/kit/pillar.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_kit_pillar_fill"
+		texturefile = "gfx/interface/zin/kit/pillar_fill.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_group_add_marshal_bg"
+		texturefile = "gfx/interface/unitcontrol/group_add_marshal_bg.dds"
+		effectFile = "gfx/FX/buttonstate_nodownordisableeffect.lua"
+	}
+	spriteType = {
+		name = "GFX_zin_group_add_leader_bg"
+		texturefile = "gfx/interface/unitcontrol/group_add_leader_bg.dds"
+		effectFile = "gfx/FX/buttonstate_nodownordisableeffect.lua"
+	}
+	spriteType = {
+		name = "GFX_zin_group_add_operative_bg"
+		texturefile = "gfx/interface/operatives/group_add_operative_bg.dds"
+		effectFile = "gfx/FX/buttonstate_nodownordisableeffect.lua"
+	}
+	spriteType = {
+		name = "GFX_zin_LG_select_group_btn"
+		texturefile = "gfx/interface/unitcontrol/group_add_leader.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate_nodownordisableeffect.lua"
+	}
+	spriteType = {
+		name = "GFX_zin_LG_select_group_marshal_btn"
+		texturefile = "gfx/interface/unitcontrol/group_add_marshal.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate_nodownordisableeffect.lua"
+	}
+	spriteType = {
+		name = "GFX_zin_tray_add_leader_plinth"
+		texturefile = "gfx/interface/zin/kit/tray_add_leader_plinth.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate_nodownordisableeffect.lua"
+	}
+	spriteType = {
+		name = "GFX_zin_tray_add_marshal_plinth"
+		texturefile = "gfx/interface/zin/kit/tray_add_marshal_plinth.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate_nodownordisableeffect.lua"
+	}
+	spriteType = {
+		name = "GFX_zin_mapmode_console"
+		texturefile = "gfx/interface/zin/kit/mapmode_console.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_message_scroll"
+		texturefile = "gfx/interface/zin/kit/message_scroll.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_group_add_operative_anim"
+		texturefile = "gfx/interface/operatives/group_add_operative_glow.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate_nodownordisableeffect.lua"
+	}
+	spriteType = {
+		name = "GFX_zin_air_split"
+		texturefile = "gfx/interface/zin/kit/air_split.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_air_join_flights"
+		texturefile = "gfx/interface/zin/kit/air_join_flights.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_air_hold"
+		texturefile = "gfx/interface/zin/kit/air_hold.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_air_select_half"
+		texturefile = "gfx/interface/zin/kit/air_select_half.dds"
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_frame_thin"
+		size = { x = 192 y = 192 }
+		texturefile = "gfx/interface/zin/kit/frame_thin.dds"
+		borderSize = { x = 56 y = 56 }
+		tilingCenter = no
+	}
+	corneredTileSpriteType = {
+		name = "GFX_zin_kit_rail"
+		size = { x = 384 y = 96 }
+		texturefile = "gfx/interface/zin/kit/rail.dds"
+		borderSize = { x = 12 y = 12 }
+		tilingCenter = no
+	}
+	spriteType = {
+		name = "GFX_zin_frontend_realm_arrow"
+		texturefile = "gfx/interface/zin/kit/realm_arrow.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_diplo_auto_response"
+		texturefile = "gfx/interface/zin/kit/diplo_auto_response.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_diplo_tab"
+		texturefile = "gfx/interface/zin/kit/diplo_tab.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_unit_tab"
+		texturefile = "gfx/interface/zin/kit/unit_tab.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_diplo_filter"
+		texturefile = "gfx/interface/zin/kit/diplo_filter.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_diplo_sort"
+		texturefile = "gfx/interface/zin/kit/diplo_sort.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_card_select_divisions"
+		texturefile = "gfx/interface/zin/kit/card_select_divisions.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_card_select_flights"
+		texturefile = "gfx/interface/zin/kit/card_select_flights.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_card_carriage"
+		texturefile = "gfx/interface/zin/kit/card_carriage.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_card_carriage_levels"
+		texturefile = "gfx/interface/zin/kit/card_carriage_levels.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_zin_card_siege"
+		texturefile = "gfx/interface/zin/kit/card_siege.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_card_armies_divisions"
+		texturefile = "gfx/interface/zin/kit/card_armies_divisions.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_card_colour"
+		texturefile = "gfx/interface/zin/kit/card_colour.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_card_skill"
+		texturefile = "gfx/interface/zin/kit/card_skill.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_divlist_row"
+		texturefile = "gfx/interface/zin/kit/divlist_row.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_zin_divlist_info"
+		texturefile = "gfx/interface/zin/kit/divlist_info.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_zin_fleet_chosen"
+		texturefile = "gfx/interface/zin/kit/fleet_chosen.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_taskforce_chosen"
+		texturefile = "gfx/interface/zin/kit/taskforce_chosen.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_fleet_taskforces"
+		texturefile = "gfx/interface/zin/kit/fleet_taskforces.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_navres_details"
+		texturefile = "gfx/interface/zin/kit/navres_details.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_air_wing_row"
+		texturefile = "gfx/interface/zin/kit/air_wing_row.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_zin_mapmode_find"
+		texturefile = "gfx/interface/zin/kit/mapmode_find.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_mapmode_all"
+		texturefile = "gfx/interface/zin/kit/mapmode_all.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_mapmode_buttons_deselected_small_zin_footholds_map_mode"
+		texturefile = "gfx/interface/zin/kit/footholds_deselected.dds"
+	}
+	spriteType = {
+		name = "GFX_mapmode_buttons_selected_small_zin_footholds_map_mode"
+		texturefile = "gfx/interface/zin/kit/footholds_selected.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_navalcombat_break_off"
+		texturefile = "gfx/interface/zin/kit/navalcombat_break_off.dds"
+	}
+	spriteType = {
+		name = "GFX_zin_decision_marker"
+		texturefile = "gfx/interface/zin/kit/decision_marker.dds"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_zin_coin_row"
+		texturefile = "gfx/interface/zin/kit/coin_row.dds"
+		noOfFrames = 2
+		effectFile = "gfx/FX/buttonstate.lua"
+	}
+	spriteType = {
+		name = "GFX_zin_harbour_marker"
+		texturefile = "gfx/interface/zin/kit/harbour_marker.dds"
+		noOfFrames = 11
+	}
+	spriteType = {
+		name = "GFX_zin_eyrie_marker"
+		texturefile = "gfx/interface/zin/kit/eyrie_marker.dds"
+		noOfFrames = 7
+	}
+	spriteType = {
+		name = "GFX_zin_ledger_tab"
+		texturefile = "gfx/interface/zin/kit/ledger_tab.dds"
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_zin_ledger_tab_large"
+		texturefile = "gfx/interface/zin/kit/ledger_tab_large.dds"
+		noOfFrames = 2
+	}
+}

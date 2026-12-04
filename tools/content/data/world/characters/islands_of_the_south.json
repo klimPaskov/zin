@@ -1,0 +1,2964 @@
+[
+  {
+    "tag": "ENH",
+    "key": "enhis_is_rond",
+    "name": "Enhis Is Rond",
+    "stance": "zin_wild_freeholds",
+    "court": "story",
+    "ruler": {
+      "id": "ENH_zin_ruler",
+      "name": "Priest-Elder Taoyan nau Suyowan",
+      "given": "Taoyan",
+      "house": "the Priest-Elders of the Tide Shrine",
+      "title": {
+        "native": null,
+        "english": "Priest-Elder of the Tide Shrine"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6758,
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_reader_of_names",
+        "zin_trait_guest_right"
+      ],
+      "bio": "The tally-keepers chose Taoyan nau Suyowan as Priest-Elder of the shrine beneath the tide, and he reads the tally at every Calling of Names, as the Priest-Elders have done since Nuoyo swam down to the drowned shrine after the Rising Tide. He holds the lagoon, the Wide Mountains, the Enhis Forest, the salt coast of Angsun and the smoking islet of Lua, and nobody on the Great Isle has doubted the Priest-Elders since the smoke of the Year of Ash stopped when they read the tally at its foot. The shrine still repeats a name the islanders read as Aen, and Taoyan reads it with the others without knowing why it is there.",
+      "portrait": {
+        "appearance": "A thin, very upright old man with a shaven head and the tally-marks of the dead tattooed in waves along his arms.",
+        "dress": "A plain sea-grey wrap, a necklace of shell tally-beads and a diver's stone weight on a cord.",
+        "colours": "Lagoon blue (#3f9aa8), sand pale (#efe6c8), coral red (#c9644a)."
+      },
+      "canon": "H",
+      "formerName": "Priest-Elder Enhis (characters spec); the histories name him Taoyan nau Suyowan",
+      "note": "Nau Suyowan is a Yonic byname (raised at Suyowan), the custom of the islands; kept from the histories."
+    },
+    "heir": {
+      "note": "No heir: the tally-keepers choose the next Priest-Elder at the drowned shrine.",
+      "succession": "The tally-keepers choose the Priest-Elder from among themselves."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_enhis_is_rond_tally",
+        "name": "Anui nau Enhis, First Tally-Keeper",
+        "given": "Anui",
+        "office": "First Tally-Keeper",
+        "gender": "male",
+        "people": "men",
+        "born": 6765,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_tally_keeper"
+        ],
+        "role": "Keeps the tally of names beneath the tide between the Callings and dives to the drowned shrine more often than anyone alive.",
+        "portrait": "A strong, lean man diver with a tally-cord in his teeth.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_enhis_is_rond_reef",
+        "name": "Kenua nau Lua, Keeper of the Reef Road",
+        "given": "Kenua",
+        "office": "Keeper of the Reef Road",
+        "gender": "male",
+        "people": "men",
+        "born": 6770,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Keeps the peace of the Reef Road that every islander may walk to the shrine, and the year's pilgrims fed on the way.",
+        "portrait": "A cheerful man with a walking-staff of driftwood.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_enhis_is_rond_salt",
+        "name": "Anyo nau Angsun, Master of the Salt Pans",
+        "given": "Anyo",
+        "office": "Master of the Salt Pans",
+        "gender": "male",
+        "people": "men",
+        "born": 6773,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Keeps the salt pans of Angsun that the lagoon villages rebuilt after a storm year, and sells their salt to every island.",
+        "portrait": "A salt-crusted man with a rake and a woven basket.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_enhis_is_rond_guests",
+        "name": "Wanyo nau Rumi, Keeper of the Guests",
+        "given": "Wanyo",
+        "office": "Keeper of the Guests",
+        "gender": "male",
+        "people": "men",
+        "born": 6776,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Receives the strangers the sea brings to the lagoon and the envoys of the other islands, and feeds them all before asking anyone's business.",
+        "portrait": "A broad, smiling man with a bowl of rice and a shell horn.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_enhis_is_rond_canoes",
+        "name": "Tikayo nau Suyowan, Captain of the Lagoon Canoes",
+        "given": "Tikayo",
+        "office": "Captain of the Lagoon Canoes",
+        "gender": "male",
+        "people": "men",
+        "born": 6779,
+        "type": "navy_leader",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 2,
+          "maneuvering": 3,
+          "coordination": 2
+        },
+        "traits": [
+          "green_water_expert"
+        ],
+        "role": "Leads the lagoon's war-canoes, which have not gone to war in living memory and race each other at every Calling of Names.",
+        "portrait": "A young paddler at the stern of a long canoe.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_enhis_is_rond_mountains",
+        "name": "Howo of the Wide Mountains",
+        "given": "Howo",
+        "office": "Warden of the Wide Mountains",
+        "gender": "male",
+        "people": "men",
+        "born": 6777,
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "ranger"
+        ],
+        "role": "Keeps the hill villages of the Wide Mountains and the forest paths of the Enhis Forest.",
+        "portrait": "A wiry man with a fish-spear and a palm-leaf cloak.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_enhis_is_rond_ash",
+        "name": "Rumang nau Lua, Watcher of the Smoking Islet",
+        "given": "Rumang",
+        "office": "Watcher of the Smoking Islet",
+        "gender": "male",
+        "people": "men",
+        "born": 6772,
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 1
+        },
+        "traits": [
+          "defensive_doctrine"
+        ],
+        "role": "Watches the volcano islet of Lua and the villages below it, and sends word to the Priest-Elder at the first wisp of smoke.",
+        "portrait": "An ash-dusted man on a rocky slope with a horn.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "HWN",
+    "key": "howan",
+    "name": "Howan",
+    "stance": "zin_council_free",
+    "court": "story",
+    "ruler": {
+      "id": "HWN_zin_ruler",
+      "name": "Speaker Anui nau Tich",
+      "given": "Anui",
+      "house": "the terrace-heads of the Moot",
+      "title": {
+        "native": null,
+        "english": "Speaker of the Terrace-Heads"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6767,
+      "stance": "zin_council_free",
+      "traits": [
+        "zin_trait_guest_right",
+        "zin_trait_elected_speaker"
+      ],
+      "bio": "The terrace-heads at Lamowan chose Anui nau Tich as Speaker, and he will hold the office for as long as the terraces of the River Tich stay well watered. He keeps the house for the shipwrecked that Maiyan nau Lamowan proposed after the Fever Years, where every stranger the sea throws ashore is fed, housed and kept apart for a month before he is made welcome. His divers sell pearls for iron in the markets of Parim, and his terraces feed half the south.",
+      "portrait": {
+        "appearance": "A broad-faced, sun-dark man with a wide smile and grey-streaked hair coiled with a shell comb.",
+        "dress": "A terrace-head's rice-straw mantle over a blue wrap and a Speaker's staff of polished palm-wood.",
+        "colours": "Lagoon blue (#3f9aa8), sand pale (#efe6c8), coral red (#c9644a)."
+      },
+      "canon": "H",
+      "formerName": "Speaker Tich Howa (characters spec); the histories name his Anui nau Tich"
+    },
+    "heir": {
+      "note": "No heir: the moot at Lamowan chooses again after a bad season or when Wikuana steps down.",
+      "succession": "The moot of terrace-heads chooses a Speaker for as long as the terraces are well watered."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_howan_house",
+        "name": "Howa nau Lamowan, Keeper of the House for the Shipwrecked",
+        "given": "Howa",
+        "office": "Keeper of the House for the Shipwrecked",
+        "gender": "male",
+        "people": "men",
+        "born": 6771,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Runs the house at Lamowan where the wrecked are fed and kept apart for a month, and decides when each stranger may be made welcome.",
+        "portrait": "A calm man at a doorway with a lamp and a bowl.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_howan_water",
+        "name": "Kean nau Tich, Keeper of the River Water",
+        "given": "Kean",
+        "office": "Keeper of the River Water",
+        "gender": "male",
+        "people": "men",
+        "born": 6763,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Shares the water of the River Tich among the terraces through the moot, and is the most argued-with man on the Great Isle.",
+        "portrait": "An old terrace-farmer with a sluice-paddle.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_howan_pearls",
+        "name": "Anyo the Diver",
+        "given": "Anyo",
+        "office": "Master of the Pearl-Divers",
+        "gender": "male",
+        "people": "men",
+        "born": 6778,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Leads the pearl-divers and sells their pearls on the pilgrim ships to Parim, coming home with iron, which the islands want more than anything.",
+        "portrait": "A sleek young diver with a pearl-net and a knife.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_howan_healer",
+        "name": "Howi nau Lamowan, Healer of the House",
+        "given": "Howi",
+        "office": "Healer of the House",
+        "gender": "male",
+        "people": "men",
+        "born": 6761,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_tally_keeper"
+        ],
+        "role": "Tends the sick strangers in the house for the shipwrecked and keeps the names of those who die there for the tally.",
+        "portrait": "A grey-haired man with healing leaves and a tally-cord.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_howan_whales",
+        "name": "Rumayo of Yowi-yoor",
+        "given": "Rumayo",
+        "office": "Captain of the Whale-Canoes",
+        "gender": "male",
+        "people": "men",
+        "born": 6775,
+        "type": "navy_leader",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "maneuvering": 3,
+          "coordination": 2
+        },
+        "traits": [
+          "green_water_expert"
+        ],
+        "role": "Leads the whaling canoes of the south-western lobe that joined Howan's moot after the quarrel over the whale-road.",
+        "portrait": "A powerful paddler with a whale-harpoon.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_howan_terraces",
+        "name": "Howo of the Terraces",
+        "given": "Howo",
+        "office": "Captain of the Terrace Levy",
+        "gender": "male",
+        "people": "men",
+        "born": 6780,
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "organizer"
+        ],
+        "role": "Leads the terrace families' levy, who have never fought but can move a hillside of earth in a week.",
+        "portrait": "A young man with a digging-stick and a basket.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_howan_far",
+        "name": "Tikoan of the Far Islands",
+        "given": "Tikoan",
+        "office": "Captain of the Far Islands",
+        "gender": "male",
+        "people": "men",
+        "born": 6773,
+        "type": "navy_leader",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 1,
+          "maneuvering": 3,
+          "coordination": 2
+        },
+        "traits": [
+          "blue_water_expert"
+        ],
+        "role": "Keeps the canoes of the Far Islands, which bring word of every storm and every strange sail.",
+        "portrait": "A weathered navigator with a star-stick.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "VER",
+    "key": "verde",
+    "name": "Verde",
+    "stance": "zin_wild_freeholds",
+    "court": "standard",
+    "ruler": {
+      "id": "VER_zin_ruler",
+      "name": "Chief Ruan nau Lua",
+      "given": "Ruan",
+      "house": "the Chiefs of the Clan Hall",
+      "title": {
+        "native": null,
+        "english": "Chief of the Clan Hall"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6765,
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_storm_pilot",
+        "zin_trait_caravan_broker"
+      ],
+      "bio": "The clans of the hills and the mangroves chose Ruan nau Lua as chief in the hall of Pelo Tamo after he had sailed to the edge of the islands' charts, as every chief must. He sells hull-timber to the shipwrights of Aenoro, as Verde has done since the Isle House ships came in a storm year, and pilots to any ship that needs to cross the southern seas. Since the mangrove fire no Verdean cuts a mangrove without his leave, and he gives it rarely.",
+      "portrait": {
+        "appearance": "A tall, lean, deeply tanned man with a navigator's star-tattoos across his shoulders.",
+        "dress": "A timber-clan wrap of green cloth, a carved hull-adze worn as a badge and a necklace of turtle-shell.",
+        "colours": "Lagoon blue (#3f9aa8), sand pale (#efe6c8), coral red (#c9644a)."
+      },
+      "canon": "H",
+      "formerName": "Chief Lua Verd (characters spec); the histories name him Ruan nau Lua",
+      "note": "Nau Lua is a byname (raised by an elder of Lua); kept from the histories."
+    },
+    "heir": {
+      "note": "No heir: the clan hall chooses again from those who have sailed to the edge of the charts.",
+      "succession": "The clans choose a chief who has sailed to the edge of the islands' charts."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_verde_stars",
+        "name": "Howi the Star-Reader",
+        "given": "Howi",
+        "office": "First of the Navigators",
+        "gender": "male",
+        "people": "men",
+        "born": 6764,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_star_reader"
+        ],
+        "role": "Reads the stars that bring a hull home and teaches the young navigators the Star Road to the Sunhot isles.",
+        "portrait": "An old man with a stick-chart of shells and cords.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_verde_timber",
+        "name": "Veryo nau Pelo, Master of the Timber",
+        "given": "Veryo",
+        "office": "Master of the Timber",
+        "gender": "male",
+        "people": "men",
+        "born": 6770,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Chooses the trees that become hulls and sells the timber to the shipwrights of Aenoro.",
+        "portrait": "A broad woodsman with an adze and a measuring cord.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_verde_mangroves",
+        "name": "Anui of the Mangroves",
+        "given": "Anui",
+        "office": "Keeper of the Mangroves",
+        "gender": "male",
+        "people": "men",
+        "born": 6776,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Keeps the mangroves replanted after the fire of 4A 1690 and gives the chief's leave to cut them, or more often does not.",
+        "portrait": "A muddy man among mangrove seedlings.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_verde_navigators",
+        "name": "Anang of the Star Road",
+        "given": "Anang",
+        "office": "Captain of the Navigators",
+        "gender": "male",
+        "people": "men",
+        "born": 6772,
+        "type": "navy_leader",
+        "skill": {
+          "level": 3,
+          "attack": 2,
+          "defense": 2,
+          "maneuvering": 4,
+          "coordination": 3
+        },
+        "traits": [
+          "blue_water_expert"
+        ],
+        "role": "Has sailed the Star Road to the Sunhot isles and back in one season three times, and leads the hall's best hulls.",
+        "portrait": "A navigator in a sailing canoe under a woven sail.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_verde_hills",
+        "name": "Lanio of the Hills",
+        "given": "Lanio",
+        "office": "Captain of the Timber Clans",
+        "gender": "male",
+        "people": "men",
+        "born": 6778,
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "ranger"
+        ],
+        "role": "Leads the timber clans of the forested hills, who know every path under the trees.",
+        "portrait": "A young woodsman with a bow of black wood.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "NAR",
+    "key": "nara",
+    "name": "Nara",
+    "stance": "zin_council_free",
+    "court": "standard",
+    "ruler": {
+      "id": "NAR_zin_ruler",
+      "name": "Elder Panui nau Ancha",
+      "given": "Panui",
+      "house": "the Elders of Ancha",
+      "title": {
+        "native": null,
+        "english": "Eldest of the Elders of Ancha"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6748,
+      "stance": "zin_council_free",
+      "traits": [
+        "zin_trait_guest_right",
+        "zin_trait_elected_speaker"
+      ],
+      "bio": "Panui nau Ancha is the eldest of the elders whom the villages of Ancha send to the moot at Riwang, and so he speaks for Nara. He keeps the Day Rule as every elder has kept it for four ages, so that nobody of Nara fishes the reef after dark or crosses the Night Reef for anyone. His grandmother's village took in the survivors of the Aenoran ship that wrecked on the reef in the Third Age, and he still greets northern captains with three words of their tongue.",
+      "portrait": {
+        "appearance": "A small, very old man with white hair to his shoulders and clouded eyes.",
+        "dress": "A fisher's wrap, a staff of reef-coral and a shell lamp that he carries even by day.",
+        "colours": "Lagoon blue (#3f9aa8), sand pale (#efe6c8), coral red (#c9644a)."
+      },
+      "canon": "H",
+      "formerName": "Elder Ancha (characters spec); the histories name him Panui nau Ancha"
+    },
+    "heir": {
+      "note": "No heir: when Panui dies the next-eldest elder of the moot will speak for Nara.",
+      "succession": "The eldest of the elders sent by the villages of Ancha speaks for the island."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_nara_dayrule",
+        "name": "Anan nau Riwang, Keeper of the Day Rule",
+        "given": "Anan",
+        "office": "Keeper of the Day Rule",
+        "gender": "male",
+        "people": "men",
+        "born": 6762,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_tally_keeper"
+        ],
+        "role": "Keeps the Day Rule and the verses of the drowned voices, and rings the shell horn at dusk to call the boats in.",
+        "portrait": "A grave man with a shell horn at the water's edge.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_nara_reef",
+        "name": "Wanga nau Ancha, Master of the Reef Fisheries",
+        "given": "Wanga",
+        "office": "Master of the Reef Fisheries",
+        "gender": "male",
+        "people": "men",
+        "born": 6771,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Shares the reef fisheries among the villages, by day, and sells the catch that the island does not eat.",
+        "portrait": "A sturdy fisherman with a fish-trap.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_nara_words",
+        "name": "Old Yonai",
+        "given": "Yonai",
+        "office": "Speaker of the Northern Words",
+        "gender": "male",
+        "people": "men",
+        "born": 6752,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Speaks the few Aenoran words the refugees' grandchildren kept, and so talks to every northern captain who puts in at Riwang.",
+        "portrait": "An old man with a carved wooden ship-model.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_nara_boats",
+        "name": "Nuoang of the Day Boats",
+        "given": "Nuoang",
+        "office": "Captain of the Day Boats",
+        "gender": "male",
+        "people": "men",
+        "born": 6778,
+        "type": "navy_leader",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "maneuvering": 2,
+          "coordination": 2
+        },
+        "traits": [
+          "green_water_expert"
+        ],
+        "role": "Leads the fishing boats of Ancha, which come home before dusk whatever is chasing them.",
+        "portrait": "A young fisherman hauling a boat ashore at sunset.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_nara_villages",
+        "name": "Anui of the Long Island",
+        "given": "Anui",
+        "office": "Captain of the Village Spears",
+        "gender": "male",
+        "people": "men",
+        "born": 6780,
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine"
+        ],
+        "role": "Leads the villages' spears, who guard the shore and the shipwrecked strangers it brings.",
+        "portrait": "A tall man with a spear and a palm shield.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "YON",
+    "key": "yongyong",
+    "name": "Yongyong",
+    "stance": "zin_wild_freeholds",
+    "court": "standard",
+    "ruler": {
+      "id": "YON_zin_ruler",
+      "name": "Elder Howo nau Yongwa",
+      "given": "Howo",
+      "house": "elder of Yongwa",
+      "title": {
+        "native": null,
+        "english": "Caller of the Ring-Council"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6766,
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_elected_speaker",
+        "zin_trait_truce_maker"
+      ],
+      "bio": "Howo nau Yongwa calls the ring-council of the Yong elders, an office with no other power, since the council speaks with one voice only when every elder agrees. He keeps the oath sworn on the shrine stone of Yongrost after the Year of the Red Wind, so that the lagoon is never again divided by fire, and he fears the Yong villages' feuds more than any foreign fleet. His island carves shell, makes the south's rope and nets and cuts its shrine stone, and its elders argue about all three.",
+      "portrait": {
+        "appearance": "A wiry, sharp-eyed man in middle years with shell-carved earrings.",
+        "dress": "A rope-maker's wrap of undyed fibre and the caller's staff of shrine stone.",
+        "colours": "Lagoon blue (#3f9aa8), sand pale (#efe6c8), coral red (#c9644a)."
+      },
+      "canon": "P",
+      "formerName": "Maiyan nau Yongwa (histories); Maiyan is the histories' Maiyan nau Lamowan, founder of Howan's house for the shipwrecked"
+    },
+    "heir": {
+      "note": "No heir: the villages of Yongwa choose their elder, who calls the ring.",
+      "succession": "The elder of Yongwa calls the ring-council; every Yong village sends its elder."
+    },
+    "advisors": [
+      {
+        "id": "zin_yongyong_shell",
+        "name": "Koranyo nau Jingar, Master of the Shell-Carvers",
+        "given": "Koranyo",
+        "office": "Master of the Shell-Carvers",
+        "gender": "male",
+        "people": "men",
+        "born": 6771,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Leads the shell-carvers and rope-makers, whose work goes to every island and some way beyond.",
+        "portrait": "A broad man with a carving-knife and a coil of rope.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_yongyong_stone",
+        "name": "Tonkan of Yongrost",
+        "given": "Tonkan",
+        "office": "Keeper of the Shrine Stone",
+        "gender": "male",
+        "people": "men",
+        "born": 6758,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_tally_keeper"
+        ],
+        "role": "Keeps the shrine stone on which the ring-council was sworn and cuts shrine stone for the other islands.",
+        "portrait": "An old stone-cutter with a mallet and a carved stone.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_yongyong_traps",
+        "name": "Anui nau Torsor, Keeper of the Fish-Traps",
+        "given": "Anui",
+        "office": "Keeper of the Fish-Traps",
+        "gender": "male",
+        "people": "men",
+        "born": 6775,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Shares out the fish-traps of the lagoon among the Yong villages, which is how the old feuds began and how he keeps them from starting again.",
+        "portrait": "A patient man mending a fish-trap.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_yongyong_lagoon",
+        "name": "Yonang of the Lagoon",
+        "given": "Yonang",
+        "office": "Captain of the Lagoon Canoes",
+        "gender": "male",
+        "people": "men",
+        "born": 6779,
+        "type": "navy_leader",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "maneuvering": 2,
+          "coordination": 2
+        },
+        "traits": [
+          "green_water_expert"
+        ],
+        "role": "Leads the canoes of the Yong lagoon, which every village thinks it should lead.",
+        "portrait": "A young paddler with a shell-trumpet.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_yongyong_sand",
+        "name": "Howa of Suna Pilu",
+        "given": "Howa",
+        "office": "Warden of the White Sand",
+        "gender": "male",
+        "people": "men",
+        "born": 6781,
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine"
+        ],
+        "role": "Keeps the beach isle that joined the ring for protection in the shark season, and its watch-fires.",
+        "portrait": "A sun-browned man on a white beach with a spear.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "KAM",
+    "key": "kamu_lamo",
+    "name": "Kamu Lamo",
+    "stance": "zin_wild_freeholds",
+    "court": "standard",
+    "ruler": {
+      "id": "KAM_zin_ruler",
+      "name": "Elder Zitix Blikkit",
+      "given": "Zitix",
+      "house": "the Elders of the Tally-Caves",
+      "title": {
+        "native": null,
+        "english": "Elder of the Tally-Caves"
+      },
+      "gender": "male",
+      "people": "goblins",
+      "born": 6754,
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_reader_of_names",
+        "zin_trait_elected_speaker"
+      ],
+      "bio": "The keepers of the tally-caves chose Zitix Blikkit as elder, and he keeps the oldest tally of the south, where the islanders have counted their dead as waves on the cave walls since before any Aenoran sailor saw the arcs. Every island sends its tally-keepers to his caves to learn the oldest names, and he teaches them himself in the deepest cave, which the islanders say is cold because of the names of the Fever Years. The men who come to learn find a goblin waiting for them in the dark with a lamp. He has never let a foreigner read the oldest tally, and has never been asked by one.",
+      "portrait": {
+          "appearance": "A bent, thin old goblin with long ears, a pale, lumpy hide and wave-marks scratched across his brow.",
+          "dress": "A cave-keeper's dark wrap, a lamp of bound reeds and a tally-cord wound round his wrist.",
+          "colours": "Moss green (#5a6a3a), cave dark (#3a3a2a), lamp yellow (#c8b868)."
+      },
+      "canon": "H"
+    },
+    "heir": {
+      "note": "No heir: the cave-keepers choose again.",
+      "succession": "The keepers of the tally-caves choose the elder from among themselves."
+    },
+    "advisors": [
+      {
+        "id": "zin_kamu_lamo_school",
+        "name": "Dwibit Plickit, Teacher of the Tally-Keepers",
+        "given": "Dwibit",
+        "office": "Teacher of the Tally-Keepers",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6767,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_tally_keeper"
+        ],
+        "role": "Teaches the tally-keepers of every island in the caves, the school the elders opened in 4A 640.",
+        "portrait": "A patient goblin pointing to waves cut in a cave wall.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_kamu_lamo_birds",
+        "name": "Pip of Kamu Hawin",
+        "given": "Pip",
+        "office": "Master of the Egg-Gatherers",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6773,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Leads the egg-gatherers of the bird isle and sells its guano to the terraces of the south.",
+        "portrait": "A wiry goblin climber with an egg-basket on a rope.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_kamu_lamo_caves",
+        "name": "Rikik of the Deep Cave",
+        "given": "Rikik",
+        "office": "Keeper of the Deep Cave",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6759,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Keeps the deepest cave, where the names of the plague dead were cut, and lets nobody in without the elder.",
+        "portrait": "A silent goblin holding a reed lamp in a cave mouth.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_kamu_lamo_canoes",
+        "name": "Blikix of the Deep Isle",
+        "given": "Blikix",
+        "office": "Captain of the Isle Canoes",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6780,
+        "type": "navy_leader",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 1,
+          "maneuvering": 2,
+          "coordination": 2
+        },
+        "traits": [
+          "green_water_expert"
+        ],
+        "role": "Leads the island's few canoes and carries the tally-keepers to and from their islands.",
+        "portrait": "A young goblin paddler with a passenger in a canoe.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_kamu_lamo_cliffs",
+        "name": "Nubik of the Cliffs",
+        "given": "Nubik",
+        "office": "Keeper of the Cliff Paths",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6777,
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 3,
+          "planning": 1,
+          "logistics": 1
+        },
+        "traits": [
+          "hill_fighter"
+        ],
+        "role": "Keeps the cliff paths to the tally-caves, which one goblin with a spear could hold against many.",
+        "portrait": "A wiry goblin on a narrow cliff path with a spear.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "KEA",
+    "key": "kea",
+    "name": "Kea",
+    "stance": "zin_wild_freeholds",
+    "court": "standard",
+    "ruler": {
+      "id": "KEA_zin_ruler",
+      "name": "Water-Keeper Noppan Buppip",
+      "given": "Noppan",
+      "house": "the Terrace Council",
+      "title": {
+        "native": null,
+        "english": "Water-Keeper of the Terrace Council"
+      },
+      "gender": "male",
+      "people": "small_folk",
+      "born": 6768,
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_warden_of_the_fields",
+        "zin_trait_guest_right"
+      ],
+      "bio": "The heads of the terrace households of Kea, Agla and the Rice Islands chose Noppan Buppip as Water-Keeper for this dry season, as they choose one each year, and he shares the water of the cisterns of Tuwang by council rather than by war. The rice of the Rice Islands feeds every island that has a bad harvest, as the council has promised since the Fever Years, and Noppan keeps a store for that purpose that he will not let anyone touch. His own island paid Agla in rice after the cistern quarrel of 4A 1480, and Agla has never let Kea forget it.",
+      "portrait": {
+          "appearance": "A small, round-faced, bare-footed householder with curly greying hair and sun-creased eyes.",
+          "dress": "A rice-farmer's wrap kilted to the knee, a cistern-keeper's carved water-gauge and a broad straw hat.",
+          "colours": "Terrace green (#4f7a3a), straw (#e3c77a), clay brown (#8a5a33)."
+      },
+      "canon": "H",
+      "note": "Owner decision K86 (5 November 2026): Kea is a realm of the small folk. The earlier Water-Keeper Anan nau Kea of the histories is renamed in the small folk's own tongue."
+    },
+    "heir": {
+      "note": "No heir: the terrace council chooses again at the next dry season.",
+      "succession": "The terrace council chooses a Water-Keeper each dry season."
+    },
+    "advisors": [
+      {
+        "id": "zin_kea_cisterns",
+        "name": "Luppard Tibbum, Keeper of the Cisterns",
+        "given": "Luppard",
+        "office": "Keeper of the Cisterns",
+        "gender": "male",
+        "people": "small_folk",
+        "born": 6765,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Keeps the cisterns of Tuwang that the terrace households dug in the Year of the Dry Wind, and measures every jar drawn from them.",
+        "portrait": "A thin, bare-footed householder with a water-jar and a measuring stick.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_kea_agla",
+        "name": "Pomard of Agla",
+        "given": "Pomard",
+        "office": "Voice of Agla",
+        "gender": "male",
+        "people": "small_folk",
+        "born": 6771,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Speaks for Agla on the council and reminds it of the cistern quarrel whenever water is short.",
+        "portrait": "A sharp-tongued small householder with a rice-sack.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_kea_rice",
+        "name": "Gubbard of the Rice Ships",
+        "given": "Gubbard",
+        "office": "Master of the Rice Ships",
+        "gender": "male",
+        "people": "small_folk",
+        "born": 6774,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Sends the council's rice to any island with a bad harvest and keeps account of every boatload.",
+        "portrait": "A stout little householder on a laden rice-boat.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_kea_boats",
+        "name": "Wobbip of the Rice Islands",
+        "given": "Wobbip",
+        "office": "Captain of the Rice Boats",
+        "gender": "male",
+        "people": "small_folk",
+        "born": 6779,
+        "type": "navy_leader",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 1,
+          "maneuvering": 2,
+          "coordination": 3
+        },
+        "traits": [
+          "green_water_expert"
+        ],
+        "role": "Leads the rice boats between the islands, a fleet built to carry food and never to fight.",
+        "portrait": "A young small-folk sailor on a broad, heavily laden boat.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_kea_terraces",
+        "name": "Hubbard of the Terraces",
+        "given": "Hubbard",
+        "office": "Captain of the Terrace Families",
+        "gender": "male",
+        "people": "small_folk",
+        "born": 6782,
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "organizer"
+        ],
+        "role": "Leads the terrace households when there is a wall to build or a cistern to dig, and would lead them if there were a wall to defend.",
+        "portrait": "A muddy young householder with a digging-stick.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "SDE",
+    "key": "sidea",
+    "name": "Sidea",
+    "stance": "zin_wild_freeholds",
+    "court": "standard",
+    "ruler": {
+      "id": "SDE_zin_ruler",
+      "name": "Elder Nuoan nau Pon",
+      "given": "Nuoan",
+      "house": "the Elders of the Western Islets",
+      "title": {
+        "native": null,
+        "english": "Elder of the Western Islets"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6760,
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_elected_speaker",
+        "zin_trait_lord_of_the_boats"
+      ],
+      "bio": "The families of Sidea, Pon and Yumbo chose Nuoan nau Pon as their one elder, and he will hold the office until the drummers of Yumbo will no longer beat his summons. His drummers carry the first warning of every storm to the Great Isle faster than a canoe can sail, and his islets are the first land of the south that a ship blown down from the West will see. Sidea still sends its first catch of every year to the drowned shrine, in thanks for the canoes the Great Isle rebuilt in 4A 1550.",
+      "portrait": {
+        "appearance": "A stocky, weather-dark man with grey hair tied back and a drummer's calloused hands.",
+        "dress": "A fisher's wrap, a carved drum-stick worn through his belt and a necklace of storm-shells.",
+        "colours": "Lagoon blue (#3f9aa8), sand pale (#efe6c8), coral red (#c9644a)."
+      },
+      "canon": "H",
+      "note": "Nau Pon is a byname (raised on Pon), the custom of the islands; kept from the histories."
+    },
+    "heir": {
+      "note": "No heir: when the drummers stop beating Nuoan's summons the families choose again.",
+      "succession": "One elder is chosen by the families of all the islets and holds office until the drummers will no longer beat his summons."
+    },
+    "advisors": [
+      {
+        "id": "zin_sidea_drums",
+        "name": "Yunbang of the Drums",
+        "given": "Yunbang",
+        "office": "First of the Drummers of Yumbo",
+        "gender": "male",
+        "people": "men",
+        "born": 6772,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_master_of_scouts"
+        ],
+        "role": "Leads the drummers who beat messages from islet to islet and warn the Great Isle of every storm and strange sail.",
+        "portrait": "A powerful man at a great log-drum.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_sidea_wrecks",
+        "name": "Anan of the Landfall",
+        "given": "Anan",
+        "office": "Keeper of the Landfall",
+        "gender": "male",
+        "people": "men",
+        "born": 6775,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Decides with the elder whether a wreck's survivors go on to the house at Lamowan or stay on Pon, and feeds them either way.",
+        "portrait": "A kindly man on a beach with a water-gourd.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_sidea_catch",
+        "name": "Anui nau Sidea, Keeper of the First Catch",
+        "given": "Anui",
+        "office": "Keeper of the First Catch",
+        "gender": "male",
+        "people": "men",
+        "born": 6763,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_tally_keeper"
+        ],
+        "role": "Carries the first catch of every year to the drowned shrine and brings back the names for the islets' tally.",
+        "portrait": "An old man in a canoe with a basket of fish.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_sidea_canoes",
+        "name": "Lanuyo of the Western Arc",
+        "given": "Lanuyo",
+        "office": "Captain of the Islet Canoes",
+        "gender": "male",
+        "people": "men",
+        "born": 6780,
+        "type": "navy_leader",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 1,
+          "maneuvering": 3,
+          "coordination": 2
+        },
+        "traits": [
+          "green_water_expert"
+        ],
+        "role": "Leads the fishing canoes of the islets, rebuilt by the Great Isle after the storm of 4A 1550.",
+        "portrait": "A young fisherman in a canoe with a net.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_sidea_watch",
+        "name": "Howi of the Watch-Rocks",
+        "given": "Howi",
+        "office": "Keeper of the Watch-Rocks",
+        "gender": "male",
+        "people": "men",
+        "born": 6782,
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 1
+        },
+        "traits": [
+          "defensive_doctrine"
+        ],
+        "role": "Keeps the watch-rocks of the western islets, from which the first sail from the West is seen.",
+        "portrait": "A young man on a rock looking out to sea.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "TAM",
+    "key": "tamoyyan",
+    "name": "Tamoyyan",
+    "stance": "zin_wild_freeholds",
+    "stanceNote": "No countries.csv row. A trading ring of tide halls that pilots the canoes of the south for a share of their catch, so Freeholds.",
+    "court": "standard",
+    "ruler": {
+      "id": "TAM_zin_ruler",
+      "name": "Wailmai of the Neap",
+      "given": "Wailmai",
+      "title": {
+        "native": "Tolvestroven",
+        "english": "Tide-Lord of the Tamoyyan Reefs"
+      },
+      "gender": "male",
+      "people": "streimai",
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_storm_pilot",
+        "zin_trait_guest_right"
+      ],
+      "bio": "The halls of the Tamoyyan reefs chose Wailmai Pilot of the Hall for the season, and the canoes of the great isle and the reef-islands sail with his pilots in their sterns whenever they can pay for one. He keeps both of the customs the reef shares with the islanders of the Yonic speech: what the sea gives up belongs to the tide-folk, and a guest the sea throws ashore is fed first and billed after. At the Low Water of Ailtal he lays his oar on the lowest stair with every other pilot's, and the whole ring comes out of its halls for that one day.",
+      "portrait": {
+        "appearance": "A tide-dweller with a crest of dark green kelp-like fins, a mottled brown and sea-green scaled face, one brown eye and one pearl eye under heavy lids, gill slits and finned ears.",
+        "dress": "A bronze circlet and a dark green mantle.",
+        "colours": "Tide grey (#7a8484), oar brown (#6a4a2e), cord green (#3e7a4a)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_tamoyyan_lortol",
+      "name": "Lortol of the Turning Wind",
+      "given": "Lortol",
+      "office": "Keeper of the Oldest Oar",
+      "gender": "male",
+      "people": "streimai",
+      "role": "Keeps the oldest oar of the ring and renews its loop of green cord each season, and steers the canoes through the turning-wind storms when Wailmai cannot.",
+      "succession": "Each tide hall chooses a Pilot of the Hall for the season, and the ring follows the pilot of the oldest hall.",
+      "portrait": "A tide-dweller with a sea-green scaled face, a dark green kelp-like crest and pearl eyes without whites.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_tamoyyan_solamai",
+        "name": "Solamai the Wave-Counter",
+        "given": "Solamai",
+        "office": "Wave-Caller of the Reefs",
+        "gender": "male",
+        "people": "streimai",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_tally_keeper"
+        ],
+        "role": "Sings the drownings of the year to the deep kin and counts them as waves on the reef, as the islanders of the Yonic speech count their dead.",
+        "portrait": "An old tide-dweller with a grey fin crest and pale eyes, counting on webbed fingers.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_tamoyyan_tiromai",
+        "name": "Tiromai the Guest-Feeder",
+        "given": "Tiromai",
+        "office": "Keeper of the Thrown Ashore",
+        "gender": "male",
+        "people": "streimai",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_trait_pilgrim_steward"
+        ],
+        "role": "Feeds whoever the sea throws onto the reefs before anyone asks who they are, and sends the bill after them.",
+        "portrait": "A tide-dweller with mottled brown and green scales carrying a bowl of fish.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_tamoyyan_nalei",
+        "name": "Nalei Catch-Weigher",
+        "given": "Nalei",
+        "office": "Weigher of the Pilots' Share",
+        "gender": "male",
+        "people": "streimai",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Weighs the share of the catch that each canoe owes for its pilot, and is not thought a generous weigher.",
+        "portrait": "A tide-dweller with a blue-grey scaled face and a bronze balance.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_tamoyyan_stroimai",
+        "name": "Stroimai of the Stern",
+        "given": "Stroimai",
+        "office": "Captain of the Reef Pilots",
+        "gender": "male",
+        "people": "streimai",
+        "type": "navy_leader",
+        "skill": {
+          "level": 3,
+          "attack": 2,
+          "defense": 2,
+          "maneuvering": 4,
+          "coordination": 3
+        },
+        "traits": [
+          "inshore_fighter",
+          "spotter"
+        ],
+        "role": "Has brought more swamped canoes home through the turning-wind storms than any pilot living, steering alone in the dark while the crews bailed.",
+        "portrait": "A tide-dweller at a long steering oar with a loop of green cord on his arm.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_tamoyyan_winatol",
+        "name": "Winatol of the Ring",
+        "given": "Winatol",
+        "office": "Warden of the Reef Halls",
+        "gender": "male",
+        "people": "streimai",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "naval_invader",
+          "ambusher"
+        ],
+        "role": "Holds the halls of the reef ring, and can bring the whole ring's spears to any reef by water before an enemy reaches it by boat.",
+        "portrait": "A tide-dweller with a fishing spear on a reef at low tide.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "NIP",
+    "key": "nipalawun",
+    "name": "Nipalawun",
+    "stance": "zin_wild_clans",
+    "stanceNote": "No countries.csv row. The tide hall chooses a Pilot each season and its black boats raid in the storm season (behaviour R), so Clan Moot.",
+    "court": "standard",
+    "ruler": {
+      "id": "NIP_zin_ruler",
+      "name": "Laveitol of the Night Tide",
+      "given": "Laveitol",
+      "title": {
+        "native": "Tolvestroven",
+        "english": "Tide-Lord of Nipalawun"
+      },
+      "gender": "male",
+      "people": "streimai",
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_wreck_right",
+        "zin_trait_ransom_tide"
+      ],
+      "bio": "The tide hall under the cliffs of Kamu Kolan chose Laveitol Pilot of the Hall for the season, and with the office goes the Wreck-Right: a ship that wrecks on the reef is the hall's, its cargo is the hall's, and its crew are taken in as guests or left to the deep kin as he decides. His lantern hangs from the rib-gate at the cliff's foot for any ship that wants a pilot, and some of the canoes of the south that have followed it have come home. In the storm season his low black boats take what the reef has not, and at the Low Water of Ailtal the cliff stays dark for one night.",
+      "portrait": {
+        "appearance": "A tide-dweller with a short crest of grey fin spines, a face of fine blue-grey scales with two nostril slits, pearl-pale eyes without whites narrowed in a suspicious squint, finned ears and gill slits.",
+        "dress": "A bronze circlet and a dark green coat with a high collar.",
+        "colours": "Cliff grey (#6a6e70), rib black (#1a1a1a), lantern gold (#d8a83a)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_nipalawun_marletol",
+      "name": "Marletol of the Rib-Gate",
+      "given": "Marletol",
+      "office": "Keeper of the Lantern",
+      "gender": "male",
+      "people": "streimai",
+      "role": "Hangs the pilot's lantern from the rib-gate each dusk, and decides with Laveitol which ships it calls to a harbour and which to the reef.",
+      "succession": "The tide hall chooses a Pilot of the Hall for each season, and the Wreck-Right passes with the office.",
+      "portrait": "A tide-dweller with a fully scaled blue-grey face, a grey fin-spine crest, finned ears and pale eyes without whites.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_nipalawun_lemoi",
+        "name": "Lemoi the Kin-Feeder",
+        "given": "Lemoi",
+        "office": "Wave-Caller of the Rib Hall",
+        "gender": "male",
+        "people": "streimai",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_high_priest"
+        ],
+        "role": "Feeds the deep kin below the hall with every drowning the reef gives, and keeps the songs the tide-singers sing to them.",
+        "portrait": "An old tide-dweller with a dark kelp crest, singing over black water.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_nipalawun_rontol",
+        "name": "Rontol Wreck-Reckoner",
+        "given": "Rontol",
+        "office": "Reckoner of the Wreck-Right",
+        "gender": "male",
+        "people": "streimai",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Reckons what each wreck is worth to the hall before the tide has finished with it.",
+        "portrait": "A tide-dweller in a dark coat holding a lantern over a broken hull.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_nipalawun_nesoi",
+        "name": "Nesoi Reef-Reader",
+        "given": "Nesoi",
+        "office": "Reader of the Weed-Reef",
+        "gender": "male",
+        "people": "streimai",
+        "slot": "navy_chief",
+        "traits": [
+          "zin_adv_weather_reader"
+        ],
+        "role": "Reads the weed-green reef by its colour in any light, and knows to a hand where a keel will strike.",
+        "portrait": "A tide-dweller with mottled scales and one brown and one pearl eye, watching the surf.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_nipalawun_tolmaron",
+        "name": "Tolmaron of the Black Boats",
+        "given": "Tolmaron",
+        "office": "Captain of the Storm Boats",
+        "gender": "male",
+        "people": "streimai",
+        "type": "navy_leader",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 2,
+          "maneuvering": 3,
+          "coordination": 2
+        },
+        "traits": [
+          "inshore_fighter",
+          "green_water_expert"
+        ],
+        "role": "Leads the low black boats out in the storm season to take what the reef has not, and brings them home before the storm has finished.",
+        "portrait": "A tide-dweller in a low black boat with a hook and a shuttered lantern.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_nipalawun_elvoi",
+        "name": "Elvoi of the Cliff Foot",
+        "given": "Elvoi",
+        "office": "Warden of the Cliff Halls",
+        "gender": "male",
+        "people": "streimai",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "ambusher",
+          "naval_invader"
+        ],
+        "role": "Holds the halls half under the water at the foot of the cliff, and brings the crews of wrecked ships ashore, as guests or otherwise.",
+        "portrait": "A tide-dweller wading out of the surf under a black cliff.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "NGI",
+    "key": "ngiruwa",
+    "name": "Ngiruwa",
+    "stance": "zin_council_free",
+    "stanceNote": "No countries.csv row. The spinners of the forest choose a Silk-Mother each season, so Free Council.",
+    "court": "standard",
+    "ruler": {
+      "id": "NGI_zin_ruler",
+      "name": "Silk-Mother Seluuree",
+      "given": "Seluuree",
+      "title": {
+        "native": "Silvuluuse",
+        "english": "Silk-Mother of the Light Forests"
+      },
+      "gender": "none",
+      "people": "nuurlen",
+      "stance": "zin_council_free",
+      "traits": [
+        "zin_trait_elected_speaker",
+        "zin_trait_caravan_master"
+      ],
+      "bio": "The spinners of the Light Forests of Yang chose Seluuree Silk-Mother for this season, and it began the season as every Silk-Mother does, by winding red thread three times round the great branch-tree beside the faded thread of the last. It opens the forest paths when the swarms of the silk season close them, sells the red silk that does not fade to the Yonic canoes and the terrace farmers, and gives a free road to any trader who brings lamp-fat. Its name was breathed once at its first lamp-lighting and has only been written since, for in Ngiruwa it is a grave rudeness to say a living moth's name aloud.",
+      "portrait": {
+        "appearance": "A moth-folk Nuurlen with a soft round face of pale cream down, large dark compound eyes, broad feathery comb antennae, a tiny curled proboscis and powdery folded wings marked with orange eye-spots behind the shoulders.",
+        "dress": "A gold diadem set with a pale rose stone, and a collar of gold beads and pearls.",
+        "colours": "Forest dusk green (#2e4a3a), silk red (#b02a2a), trunk grey (#8a8680)."
+      },
+      "canon": "P",
+      "note": "No sex, as every Nuurlen picture shows. Silk-Mother is the office of the roster, the roots and the kind's decisions, a title of the spinners' custom, not a sex (K54); native Silvuluuse (\"silk-lamp\")."
+    },
+    "heir": {
+      "id": "zin_ngiruwa_rinaelis",
+      "name": "Rinaelis of the Cocoon-Tree",
+      "given": "Rinaelis",
+      "office": "Lamp-Keeper of the Night of Lamps",
+      "gender": "none",
+      "people": "nuurlen",
+      "role": "Lights every lamp of Ngiruwa from a single flame on the Night of Lamps, and is the spinner the forest names most often for the next season.",
+      "succession": "The spinners of a forest choose a Silk-Mother each season, and every Silk-Mother begins its season at the great branch-tree.",
+      "portrait": "A moth-folk with pale lime-green fur, feathery comb antennae, large dark compound eyes and grey eye-spotted wings.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_ngiruwa_nuveluur",
+        "name": "Nuveluur Dusk-Reader",
+        "given": "Nuveluur",
+        "office": "Dusk-Reader of the Forest",
+        "gender": "none",
+        "people": "nuurlen",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Reads the swarms at dusk and says when the silk season will close the paths and when it will open them.",
+        "portrait": "A moth-folk with grey-brown downy fur, broad feathery antennae and rust and cream eye-spot wings.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ngiruwa_heerunar",
+        "name": "Heerunar the Thread-Seller",
+        "given": "Heerunar",
+        "office": "Seller of the Red Silk",
+        "gender": "none",
+        "people": "nuurlen",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Packs the red silk in waxed baskets for the Yonic canoes and sells it to the terrace farmers for their weddings.",
+        "portrait": "A moth-folk with pale cream fur and a coil of red thread over one arm.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ngiruwa_varisuur",
+        "name": "Varisuur Flame-Dancer",
+        "given": "Varisuur",
+        "office": "Master of the Flame Dance",
+        "gender": "none",
+        "people": "nuurlen",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_lantern_warden"
+        ],
+        "role": "Teaches every child of the forest to dance round the fire before it is taught to spin, and dances closer to the flame than anyone has seen.",
+        "portrait": "A moth-folk with one torn antenna and singed wing-edges, lit by firelight.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_ngiruwa_ervuen",
+        "name": "Ervuen of the Swarm",
+        "given": "Ervuen",
+        "office": "Leader of the Swarm Shield",
+        "gender": "none",
+        "people": "nuurlen",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "ambusher",
+          "trickster"
+        ],
+        "role": "Leads the swarms that close the forest paths, where an army walks in a cloud of wing-dust that blinds it and lulls it.",
+        "portrait": "A moth-folk with ghostly pale wings spread in a cloud of small moths.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ngiruwa_silfeen",
+        "name": "Silfeen the Unburnt",
+        "given": "Silfeen",
+        "office": "Warden of the Light Forests",
+        "gender": "none",
+        "people": "nuurlen",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "ranger",
+          "defensive_doctrine"
+        ],
+        "role": "Holds the thin bright woods of Yang, where there is little cover for an enemy and every step below is seen from the canopy.",
+        "portrait": "A moth-folk with pale lime-green fur among tall bare trunks.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "KOA",
+    "key": "korasuna",
+    "name": "Korasuna",
+    "stance": "zin_wild_freeholds",
+    "stanceNote": "No countries.csv row. The largest shell of the sandbars keeps the lagoon toll under the custom of the shell-folk, so Freeholds.",
+    "court": "standard",
+    "ruler": {
+      "id": "KOA_zin_ruler",
+      "name": "Teqor of Kemen's Shell",
+      "given": "Teqor",
+      "title": {
+        "native": "Qoraqorrat",
+        "english": "Shell-Warden of the Bukonyan Lagoon"
+      },
+      "gender": "none",
+      "people": "meqqar",
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_guest_right",
+        "zin_trait_port_master"
+      ],
+      "bio": "Teqor wears the largest shell on the sandbars of the Bukonyan lagoon, so the lagoon's toll is its own, on the salt of the lagoon pans and on every canoe that anchors there, and it asks the toll lightly. The lagoon is known for its borrowed houses, the great empty shells lent to a neighbour's orphan until its own is grown, and Teqor was raised in one itself, which it mentions to every buyer who haggles over salt. At Rasthel it closes the lagoon to everyone but the shell-folk for the Great Moult, and the Yonic canoes keep away without being asked.",
+      "portrait": {
+        "appearance": "Living steam tinted orange, housed in a spiral shell banded red, blue, gold and white, with two great orange and blue hands of vapour raised at its face of beaded condensation.",
+        "dress": "A hammered bronze band about the rim beneath the shell.",
+        "colours": "Lagoon teal (#2a8080), lamp gold (#d8a830), shell cream (#efe2c6)."
+      },
+      "canon": "P",
+      "note": "It keeps the name of Kemen, who found its last shell, as a boast. The picture is of no clear sex, so the court gives Teqor none and the text says \"it\"."
+    },
+    "heir": {
+      "id": "zin_korasuna_mekkel",
+      "name": "Mekkel of the Lit Shell",
+      "given": "Mekkel",
+      "office": "Lender of the Borrowed Houses",
+      "gender": "none",
+      "people": "meqqar",
+      "role": "Keeps the great empty shells that the lagoon lends to its orphans, lights the lamp in each lent shell itself, and wears the second-largest shell of the sandbars.",
+      "succession": "The largest shell of a shore keeps its toll; when a Meqqar grows into a larger shell than the keeper's, the toll goes with it.",
+      "portrait": "Living steam, flushed rose at its edges and beaded white, housed in a spiral sea-shell, its face thinned on one side and long amber-lit hands of vapour raised.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_korasuna_teqel",
+        "name": "Teqel Salt-Panner",
+        "given": "Teqel",
+        "office": "Keeper of the Lagoon Pans",
+        "gender": "none",
+        "people": "meqqar",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Keeps the salt pans of the lagoon and sells their salt to the Yonic canoes and the markets of the great isle.",
+        "portrait": "Blue-grey living steam housed in a carved wooden bowl, crusted with salt at the rim.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_korasuna_roleq",
+        "name": "Roleq Toll-Asker",
+        "given": "Roleq",
+        "office": "Asker of the Anchor Toll",
+        "gender": "none",
+        "people": "meqqar",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Paddles out to every canoe that anchors in the lagoon to ask the toll, and asks it so politely that most pay it twice.",
+        "portrait": "Living steam tinted orange, housed in an earthen pot banded with bronze.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_korasuna_ekkam",
+        "name": "Ekkam the Moult-Warden",
+        "given": "Ekkam",
+        "office": "Pool-Keeper of the Lagoon",
+        "gender": "none",
+        "people": "meqqar",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Guards the moulting grounds of the lagoon and nurses the young through the week between shells.",
+        "portrait": "A weary Sulvaith, flushed rose at its edges and beaded white, settled in shallow water.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_korasuna_rakken",
+        "name": "Rakken of the Long Reef",
+        "given": "Rakken",
+        "office": "Captain of the Lagoon Rafts",
+        "gender": "none",
+        "people": "meqqar",
+        "type": "navy_leader",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "maneuvering": 2,
+          "coordination": 3
+        },
+        "traits": [
+          "inshore_fighter"
+        ],
+        "role": "Keeps the rafts that guard the gap in the long reef, the only way a hull can come into the lagoon.",
+        "portrait": "A Sulvaith on a reed raft with both hands of vapour raised.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_korasuna_attam",
+        "name": "Attam the Heavy Shell",
+        "given": "Attam",
+        "office": "Captain of the Sandbars",
+        "gender": "none",
+        "people": "meqqar",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "unyielding_defender",
+          "naval_invader"
+        ],
+        "role": "Holds the sandbars in the heaviest shell of the lagoon, and has never been moved from one it meant to keep.",
+        "portrait": "A Sulvaith under an enormous spiral shell on a sandbar.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "YAS",
+    "key": "yasohata",
+    "name": "Yasohata",
+    "stance": "zin_wild_tribes",
+    "stanceNote": "No countries.csv row. The roost-mother of the highest ledge rules a raiding roost and its kin, so Tribal Chieftaincy.",
+    "court": "standard",
+    "ruler": {
+      "id": "YAS_zin_ruler",
+      "name": "Roost-Mother Ilerane Sedrannas",
+      "given": "Ilerane",
+      "house": "the Sedrannas roost of the south cliffs",
+      "title": {
+        "native": "Ikkakirra",
+        "english": "Roost-Mother of Yongka Sinya"
+      },
+      "gender": "female",
+      "people": "venkir",
+      "stance": "zin_wild_tribes",
+      "traits": [
+        "zin_trait_caravan_broker",
+        "zin_trait_ransom_tide"
+      ],
+      "bio": "Ilerane holds the highest ledge of the south cliffs of Yongka Sinya, so the roost takes its tribute where she says, and what it takes is nets. When the turning-wind storms bring the shoals onto the reef and the Yonic canoes spread their nets, her roost drops on them as the storm rises and carries them up whole, and the fishermen buy them back in rice and the weight of the catch. She keeps the nets nobody comes for, and the folk below the cliff hold that she does not steal, but collects.",
+      "portrait": {
+        "appearance": "A vulture-headed cliff harpy with a bald, scarred head bearing a few white feathers, a heavy hooked beak ringed with brass bands, heavy-lidded pale grey eyes and grey feathered wings behind the shoulders.",
+        "dress": "A plain bronze torc on the scaled neck.",
+        "colours": "Cliff violet (#5a4a6e), net grey (#8a8a86), talon black (#141216)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_yasohata_reshiki",
+      "name": "Reshiki rai Ilerane",
+      "given": "Reshiki",
+      "office": "Mother of the Net Ledge",
+      "gender": "female",
+      "people": "venkir",
+      "role": "Hatched in Ilerane's nest, she keeps the ledge where the unclaimed nets are hung, and names the price of each net the canoes come up to buy.",
+      "succession": "The roost-mother of the highest ledge rules the cliff; when she falls, the mother of the next ledge takes the high ledge.",
+      "portrait": "A cliff harpy with a black crest, a notched hooked beak, yellow eyes and a grim mouth.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_yasohata_avekkir",
+        "name": "Avekkir Net-Keeper",
+        "given": "Avekkir",
+        "office": "Keeper of the Nets",
+        "gender": "none",
+        "people": "venkir",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Keeps the tally of every net the roost has taken and what it was bought back for, in rice and in the weight of the catch.",
+        "portrait": "A cliff harpy with a rust-red crest and a torn net over one wing.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_yasohata_nirresh",
+        "name": "Nirresh the Eldest Wing",
+        "given": "Nirresh",
+        "office": "Eldest Wing of Yasohata",
+        "gender": "none",
+        "people": "venkir",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Keeps the roll of names and the rule that a harpy who dies in a storm is carried and that the net that wraps it is never sold back.",
+        "portrait": "An old cliff harpy with a bald, scarred scale neck and a dark crest.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_yasohata_vellri",
+        "name": "Vellri Cliff-Watcher",
+        "given": "Vellri",
+        "office": "Cliff-Watcher of the South Face",
+        "gender": "none",
+        "people": "venkir",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_warden_of_beacons"
+        ],
+        "role": "Watches the reef for the shoals the storms bring and for the canoes that come to spread their nets over them.",
+        "portrait": "A cliff harpy with yellow eyes on a ledge above rice terraces.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_yasohata_serikk",
+        "name": "Serikk the Dropper",
+        "given": "Serikk",
+        "office": "Leader of the Net Raids",
+        "gender": "none",
+        "people": "venkir",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 1,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "ambusher",
+          "trickster"
+        ],
+        "role": "Leads the wings that drop on the nets as the storm rises, and carries the heaviest net of every storm itself.",
+        "portrait": "A cliff harpy carrying a dripping net up through the rain.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_yasohata_iletkir",
+        "name": "Iletkir of the Terraces",
+        "given": "Iletkir",
+        "office": "Keeper of the South Cliffs",
+        "gender": "none",
+        "people": "venkir",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "hill_fighter",
+          "defensive_doctrine"
+        ],
+        "role": "Holds the south cliffs above the rice terraces, where a climber is seen from every ledge at once.",
+        "portrait": "A cliff harpy with folded wings and a notched beak above a rope bridge far below.",
+        "canon": "P"
+      }
+    ],
+    "figures": [],
+    "notes": "The roost-mother and her heir are women because the roost-mother's rule is the realm's defining custom (the roster's note on how it is ruled, and its roots; K54 allows the roost-mothers and their heirs); the other Venkir of the court have no sex, as their pictures show."
+  },
+  {
+    "tag": "NUW",
+    "key": "nuwanuwa",
+    "name": "Nuwanuwa",
+    "stance": "zin_wild_freeholds",
+    "stanceNote": "No countries.csv row. Coils of elders keep the inner channels under a pact with the timber clans of Verde, so Freeholds.",
+    "court": "standard",
+    "ruler": {
+      "id": "NUW_zin_ruler",
+      "name": "Yrrenyss Gwyris Sellern",
+      "given": "Yrrenyss",
+      "title": {
+        "native": "Syrren",
+        "english": "Eldest Skin of the Inner Channels"
+      },
+      "gender": "none",
+      "people": "gwyrrith",
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_treaty_keeper",
+        "zin_trait_caravan_broker"
+      ],
+      "bio": "Yrrenyss has shed more skins than any elder of the inner channels of the Verde Mangroves and carries their names strung together, so its voice is the one that speaks for the coils there. It keeps the pact of the outer roots, older than any chief of the timber clans or any eldest of the coils: the clans never cut inside the skin-pools, and the Gwyrrith never take a ferry-fee from a timber barge. Everyone else pays, for passage on the black channels, for venom or for its cure, and Yrrenyss calls it a living.",
+      "portrait": {
+        "appearance": "A reed-serpent with a smooth wedge-shaped snout, olive and cream banded scales, a crest of reed-like spines, gold slit-pupil eyes and a flicking forked tongue.",
+        "dress": "A dark reedwood circlet and an olive mantle draped over a brown one.",
+        "colours": "Mangrove green (#3a5a30), root black (#181a14), pool white (#ece8dc)."
+      },
+      "canon": "P",
+      "note": "A Gwyrrith keeps the names of its old skins as a string. The picture is of no clear sex, so the court gives no sex and the text says \"it\"."
+    },
+    "heir": {
+      "id": "zin_nuwanuwa_thiryss",
+      "name": "Thiryss Welleth",
+      "given": "Thiryss",
+      "office": "Elder of the Root-Arch",
+      "gender": "none",
+      "people": "gwyrrith",
+      "role": "Rose from the pool under the arch of the two roots at the last renewal of the pact, as the eldest of the coils did at its making, and is the elder the coils heed after Yrrenyss.",
+      "succession": "A coil of elders rules each fen and the eldest skin speaks for it; when it returns its last skin to the old coils, the next eldest speaks.",
+      "portrait": "A reed-green reptile-serpent with a frill behind the jaw, slit-pupil gold eyes and a dark formal collar.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_nuwanuwa_gwesern",
+        "name": "Gwesern Venom-Seller",
+        "given": "Gwesern",
+        "office": "Seller of Venom and Cure",
+        "gender": "none",
+        "people": "gwyrrith",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Sells venom or its cure from the same fang to whoever pays, and has never told any buyer which the other buyers took.",
+        "portrait": "A reed-serpent with dark marsh-brown scales, gold slit eyes and a forked tongue.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_nuwanuwa_syllis",
+        "name": "Syllis the Skin-Keeper",
+        "given": "Syllis",
+        "office": "Skin-Keeper of the Pools",
+        "gender": "none",
+        "people": "gwyrrith",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_high_priest"
+        ],
+        "role": "Keeps the skin-pools, the holy places of the realm, where the whole realm sheds at once on the day of the Moult.",
+        "portrait": "A reed-serpent with olive and cream banded scales and one milky scarred eye.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_nuwanuwa_lyneth",
+        "name": "Lyneth of the Timber Pact",
+        "given": "Lyneth",
+        "office": "Speaker to the Timber Clans",
+        "gender": "none",
+        "people": "gwyrrith",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Carries the coils' word to the chief of the timber clans of Verde, and makes sure that both sides remember the pact the same way.",
+        "portrait": "A reed-green reptile-serpent in profile with a frill behind the jaw.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_nuwanuwa_nemmyss",
+        "name": "Nemmyss of the Black Channels",
+        "given": "Nemmyss",
+        "office": "Master of the Channel Ferries",
+        "gender": "none",
+        "people": "gwyrrith",
+        "type": "navy_leader",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 2,
+          "maneuvering": 3,
+          "coordination": 3
+        },
+        "traits": [
+          "inshore_fighter"
+        ],
+        "role": "Keeps the ferries of the inner channels, where the water goes black under the leaves and only the Gwyrrith know the way.",
+        "portrait": "A reed-serpent poling a flat ferry under arching roots.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_nuwanuwa_welyss",
+        "name": "Welyss Root-Walker",
+        "given": "Welyss",
+        "office": "Warden of the Stilt-Roots",
+        "gender": "none",
+        "people": "gwyrrith",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "ranger",
+          "trickster"
+        ],
+        "role": "Keeps the arched stilt-roots and brackish channels, where a stranger who leaves the reed paths does not find them again.",
+        "portrait": "A reed-serpent coiled on a mangrove root with a short spear.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "SUY",
+    "key": "suyotamo",
+    "name": "Suyotamo",
+    "stance": "zin_council_wardens",
+    "stanceNote": "No countries.csv row. A wardenship of grove-keepers who hold the rain-grove and its springs, so Warden Host.",
+    "court": "standard",
+    "ruler": {
+      "id": "SUY_zin_ruler",
+      "name": "Weshael of the Rain-Grove",
+      "given": "Weshael",
+      "title": {
+        "native": "Osael",
+        "english": "Eldest Keeper of the Rain-Grove"
+      },
+      "gender": "none",
+      "people": "chalgwyn",
+      "stance": "zin_council_wardens",
+      "traits": [
+        "zin_trait_secluded_eldest",
+        "zin_trait_warden_of_the_fields"
+      ],
+      "bio": "Weshael keeps the oldest spring of the rain-grove high in the Wide Mountains, where the rain does not stop, and the other keepers of the grove answer to Weshael because that spring is the oldest. The grove's springs feed the rivers of the great isle, so the terraces of the lowland owe Weshael their water without knowing it, and it has never troubled to tell them. It trades rainwater cures, moss-cloth and grove-honey for rice and salt at the foot of the mountain and never in the grove, and at the First Water it pours one cup from its spring on the grove's oldest root.",
+      "portrait": {
+        "appearance": "A grove spirit with a dark, wet face of fibrous bark, glowing amber eyes and a crest of white twigs dusted with snow, over pale grey lichened bark.",
+        "dress": "A thin birch circlet bound about the twigs, and shoulders of woven roots with a single white flower.",
+        "colours": "Rain grey (#8a9094), comb gold (#d0a040), bough green (#4a6a36)."
+      },
+      "canon": "P",
+      "note": "The picture is of no clear sex, so the court gives Weshael none and the text says \"it\"."
+    },
+    "heir": {
+      "id": "zin_suyotamo_chelael",
+      "name": "Chelael of the Seven Combs",
+      "given": "Chelael",
+      "office": "Keeper of the River Springs",
+      "gender": "none",
+      "people": "chalgwyn",
+      "role": "Hangs the comb of seven cells at each spring that feeds the rivers of the great isle, and is the eldest keeper of the grove after Weshael.",
+      "succession": "Each grove is kept by its eldest keeper, who answers to the spring; a keeper given a new tree takes a new name with it.",
+      "portrait": "A grove spirit with a flat birch-bark mask of a face, a split-slit mouth, green-gold eyes and a mane of twigs and snow.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_suyotamo_weloen",
+        "name": "Weloen Honey-Bearer",
+        "given": "Weloen",
+        "office": "Bearer of the Grove-Honey",
+        "gender": "none",
+        "people": "chalgwyn",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Carries the grove-honey and the moss-cloth down to the foot of the mountain and brings back rice and salt, and has never led a buyer up.",
+        "portrait": "A grove spirit with a stern fissured bark face and a basket of honey cakes.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_suyotamo_wolafen",
+        "name": "Wolafen the Rain-Healer",
+        "given": "Wolafen",
+        "office": "Maker of the Rain-Cures",
+        "gender": "none",
+        "people": "chalgwyn",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Makes the rainwater cures that the keepers sell at the mountain's foot, and will not say from which spring each one comes.",
+        "portrait": "A grove spirit with birch-bark skin, silver eyes and a snow-dusted twig mane.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_suyotamo_hoshose",
+        "name": "Hoshose the Cup-Pourer",
+        "given": "Hoshose",
+        "office": "Keeper of the Cups of Rain",
+        "gender": "none",
+        "people": "chalgwyn",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_high_priest"
+        ],
+        "role": "Receives the cups of rain the islanders leave for the grove at the start of the wet season, and pours them where the springs want them.",
+        "portrait": "A grove spirit with a moss and twig mane holding a wooden cup.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_suyotamo_fenach",
+        "name": "Fenach of the Clouds",
+        "given": "Fenach",
+        "office": "Warden of the Rain-Grove",
+        "gender": "none",
+        "people": "chalgwyn",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 4,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "trait_mountaineer",
+          "defensive_doctrine"
+        ],
+        "role": "Holds the rain-grove high in the Wide Mountains, where an army spends more days in the wet than it has bread for.",
+        "portrait": "A grove spirit with a dark wet bark face standing in heavy rain.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_suyotamo_wohael",
+        "name": "Wohael Spring-Guard",
+        "given": "Wohael",
+        "office": "Guard of the Springs",
+        "gender": "none",
+        "people": "chalgwyn",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "ranger",
+          "ambusher"
+        ],
+        "role": "Hunts down whoever comes for the spirit of a spring; the keepers never forgive a taker, and Wohael is how they show it.",
+        "portrait": "A grove spirit with amber eyes among the trunks of a rain-soaked grove.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "RON",
+    "key": "rongayaso",
+    "name": "Rongayaso",
+    "stance": "zin_wild_seclusion",
+    "stanceNote": "No countries.csv row. The islet keeps no ships, bars every landing and refuses the guest-right (behaviour H), so Seclusion.",
+    "court": "standard",
+    "ruler": {
+      "id": "RON_zin_ruler",
+      "name": "Fire-Lord Mionush Skorithioth",
+      "given": "Mionush",
+      "house": "the Skorithioth, a line of the deep fire",
+      "title": {
+        "native": "Ikosithor",
+        "english": "Fire-Lord of Lua"
+      },
+      "gender": "male",
+      "people": "nurioth",
+      "stance": "zin_wild_seclusion",
+      "traits": [
+        "zin_trait_secluded_eldest",
+        "zin_trait_hidden_king"
+      ],
+      "bio": "Mionush hatched nearer the heart of Lua's vent than any Nurioth now on the islet, so the vent is his to rule, and the islet with it. Each year's hatchings have come out larger than the last, and his people say it is the islet that is hatching them; Mionush keeps no ships, wants none and bars the canoes of the great isle from every shore. The Yonic fishermen now give Lua a wide berth and say that it does not welcome a guest, and Mionush, when he answers them at all, says that the vent has asked it of him.",
+      "portrait": {
+        "appearance": "A salamander Nurioth with charcoal skin veined with glowing lava-orange, a broad flat head with a wide mouth, scarred red frilled gills and round dark eyes above a proud raised chin.",
+        "dress": "A hammered copper circlet and a dark mantle.",
+        "colours": "Sea black (#121418), smoke grey (#6e6e6c), ember red (#c03a22)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_rongayaso_thesioth",
+      "name": "Thesioth Toskinush",
+      "given": "Thesioth",
+      "house": "the Toskinush, a line of the shore stones",
+      "office": "Keeper of the Vent's Lip",
+      "gender": "male",
+      "people": "nurioth",
+      "role": "Sits at the lip of the vent through the Kindling Night, as the first hatchling of Lua did, and hatched second nearest its heart.",
+      "succession": "A vent is ruled by the one who hatched nearest its heart; when he dies, the next nearest rules.",
+      "portrait": "A salamander Nurioth with orange and black mottled skin, torn frilled gills and lava-orange cheek cracks, in a dark high-collared coat.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_rongayaso_kensieth",
+        "name": "Kensieth Ember-Keeper",
+        "given": "Kensieth",
+        "office": "Flame-Keeper of Lua",
+        "gender": "male",
+        "people": "nurioth",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_high_priest"
+        ],
+        "role": "Keeps count of the ember of every Nurioth hatched on Lua, and knows which line would end if any one of them went out.",
+        "portrait": "A salamander Nurioth with dark red skin spotted black and soot on the brow, holding a glowing ember.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_rongayaso_nithun",
+        "name": "Nithun Shore-Watcher",
+        "given": "Nithun",
+        "office": "Watcher of the Shores",
+        "gender": "male",
+        "people": "nurioth",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_warden_of_beacons"
+        ],
+        "role": "Watches every shore of the islet for canoes that come in for water, and turns them away before they touch.",
+        "portrait": "A salamander Nurioth with charcoal skin on a black cinder shore.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_rongayaso_ferkos",
+        "name": "Ferkos the Counter",
+        "given": "Ferkos",
+        "office": "Counter of the Hatchings",
+        "gender": "male",
+        "people": "nurioth",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Counts the hatchings of each year, each larger than the last, and keeps the count from the islanders.",
+        "portrait": "A salamander Nurioth with orange and black mottled skin and a stern stare.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_rongayaso_sketos",
+        "name": "Sketos of the Cinder Rock",
+        "given": "Sketos",
+        "office": "Warden of the Cinder Shore",
+        "gender": "male",
+        "people": "nurioth",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 4,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "unyielding_defender",
+          "defensive_doctrine"
+        ],
+        "role": "Holds the round of cinder rock that is the whole of Lua, where a landing party stands on warm ground and goes no further.",
+        "portrait": "A salamander Nurioth with scarred gills on a smoking black shore.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_rongayaso_toskun",
+        "name": "Toskun Lava-Born",
+        "given": "Toskun",
+        "office": "Captain of the Vent-Guard",
+        "gender": "male",
+        "people": "nurioth",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "desert_fox",
+          "trait_reckless"
+        ],
+        "role": "Leads the young of the larger hatchings, who walk on ground hot enough to burn an enemy's boots through.",
+        "portrait": "A young salamander Nurioth with glowing cheek cracks and a weary look turned aside.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "ELV",
+    "key": "elvana",
+    "name": "Elvana",
+    "stance": "zin_temple_sanctuary",
+    "court": "standard",
+    "ruler": {
+      "id": "ELV_zin_ruler",
+      "name": "Speaker Elan of Googavis",
+      "given": "Elan",
+      "house": "of Googavis",
+      "title": {
+        "native": null,
+        "english": "Speaker of Elvana"
+      },
+      "gender": "male",
+      "people": "sun_elves",
+      "stance": "zin_temple_sanctuary",
+      "traits": [
+        "zin_trait_sanctuary_speaker",
+        "zin_trait_elected_speaker"
+      ],
+      "bio": "Elan was chosen Speaker by the sanctuary of Googavis and has argued Elvana's cause at the Noon Council longer than anyone there can remember. He leads the Cape of Elvana and the Elvini shore, a small, gentle house of weavers and healers. His only quarrel in the world is with Igara over the sun-cranes of the Sun Lake Shallows, fought with songs, weavings and petitions, and he would not give it up for anything.",
+      "portrait": {
+        "appearance": "A tall, gold-skinned elf-man with a patient, amused face and long braided hair; no visible age.",
+        "dress": "A woven robe of saffron and white in the cape's patterns, a crane-feather pin, a weaver's shuttle on a cord.",
+        "colours": "Terrace gold (#d89a2a), noon white (#f2e6c4), clay red (#a8452a)."
+      },
+      "canon": "P",
+      "formerName": "Elvae (named after the realm; renamed under the place-name rule)"
+    },
+    "heir": {
+      "note": "No heir: the sanctuary of Googavis chooses each Speaker.",
+      "succession": "Elective (the sanctuary of Googavis)."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_elvana_weavers",
+        "name": "Elang of the Looms",
+        "given": "Elang",
+        "office": "Master of the Weavers",
+        "gender": "male",
+        "people": "sun_elves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Leads the weavers of the cape, whose cloth the Noon Council once judged equal to Igara's, which he has not accepted.",
+        "portrait": "An elf-man at a loom with crane patterns in the cloth.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_elvana_healer",
+        "name": "Sengi the Healer",
+        "given": "Sengi",
+        "office": "First Healer of Googavis",
+        "gender": "male",
+        "people": "sun_elves",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_sun_healer"
+        ],
+        "role": "Leads the healers of the sanctuary, who heal with warmth gathered from the noon.",
+        "portrait": "A gentle elf with warm hands held over a bowl of light.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_elvana_cranes",
+        "name": "Hele of the Cranes",
+        "given": "Hele",
+        "office": "Keeper of the Crane-Songs",
+        "gender": "male",
+        "people": "sun_elves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Composes the petitions and crane-songs that Elvana sends to the Noon Council against Igara, two a season.",
+        "portrait": "An elf-man with a crane feather and a sheaf of songs.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_elvana_guard",
+        "name": "Tanga of the Cape Guard",
+        "given": "Tanga",
+        "office": "Captain of the Cape Guard",
+        "gender": "male",
+        "people": "sun_elves",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine"
+        ],
+        "role": "Commands the tall guards of the cape sanctuaries.",
+        "portrait": "A tall elf guard with a spear and a saffron cloak.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_elvana_shore",
+        "name": "Heli of the Elvini Shore",
+        "given": "Heli",
+        "office": "Captain of the Shore Levies",
+        "gender": "male",
+        "people": "men",
+        "born": 6781,
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "organizer"
+        ],
+        "role": "A Sunfolk captain of the shore levies.",
+        "portrait": "A Sunfolk man with a fishing spear.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "IHU",
+    "key": "ihuy",
+    "name": "Ihuj",
+    "stance": "zin_temple_sanctuary",
+    "court": "standard",
+    "ruler": {
+      "id": "IHU_zin_ruler",
+      "name": "Speaker Lovin of Hol",
+      "given": "Lovin",
+      "house": "of Hol",
+      "title": {
+        "native": null,
+        "english": "Speaker of the Island Council"
+      },
+      "gender": "male",
+      "people": "sun_elves",
+      "stance": "zin_temple_sanctuary",
+      "traits": [
+        "zin_trait_elected_speaker",
+        "zin_trait_port_master"
+      ],
+      "bio": "Lovin of Hol was chosen by the island Speakers at Holang to speak for all the Ihuj isles, a council of pearl-farmers, sailors and fishers among the isle Sunhot and the Sunfolk. The council trades pearls, fish and salt with the Islands of the South and the mainland and uses the reef-words of the south for its pilots. Lovin keeps one eye on the smoke of Hol, which the isle folk say smokes harder whenever a ship is lost, and he has seen it smoke very hard this year.",
+      "portrait": {
+        "appearance": "A tall, sea-tanned isle elf with salt-bleached hair and a pearl-diver's easy breathing; no visible age.",
+        "dress": "A teal sea-robe with a pearl collar, bare feet, a reed-pilot's knotted cord at the wrist.",
+        "colours": "Lagoon teal (#2f8a8a), sun gold (#e0b23a), shell white (#f0e8cc)."
+      },
+      "canon": "H"
+    },
+    "heir": {
+      "note": "No heir: each island sends its Speaker to the council at Holang, which chooses one to speak for all.",
+      "succession": "Elective (the Council of Island Speakers)."
+    },
+    "advisors": [
+      {
+        "id": "zin_ihuy_pearls",
+        "name": "Elan of the Lagoons",
+        "given": "Elan",
+        "office": "Master of the Pearl Lagoons",
+        "gender": "male",
+        "people": "sun_elves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Keeps the pearl lagoons and sells their pearls to the south and the mainland.",
+        "portrait": "An elf-man with a basket of pearls and wet hair.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ihuy_smoke",
+        "name": "Yunge the Smoke-Watcher",
+        "given": "Yunge",
+        "office": "Watcher of Hol",
+        "gender": "male",
+        "people": "sun_elves",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_sage"
+        ],
+        "role": "Watches the smoke of the Great Volcano on Hol and moves the council to Tei when it grows too thick.",
+        "portrait": "An elf on a black-sand shore looking up at a smoking peak.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ihuy_pilot",
+        "name": "Pangi the Reef-Pilot",
+        "given": "Pangi",
+        "office": "First of the Reef-Pilots",
+        "gender": "male",
+        "people": "men",
+        "born": 6771,
+        "slot": "navy_chief",
+        "traits": [
+          "zin_adv_weather_reader"
+        ],
+        "role": "A Sunfolk pilot who speaks the reef-words of the south and can bring a boat through any shallows in Ihuj.",
+        "portrait": "A Sunfolk sailor with a sounding-pole and a cord of reef-knots.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_ihuy_fleet",
+        "name": "Tangi of the Island Boats",
+        "given": "Tangi",
+        "office": "Captain of the Island Boats",
+        "gender": "male",
+        "people": "sun_elves",
+        "type": "navy_leader",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "maneuvering": 3,
+          "coordination": 2
+        },
+        "traits": [
+          "green_water_expert"
+        ],
+        "role": "Commands the island council's boats.",
+        "portrait": "An elf captain on a teal-sailed boat.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ihuy_guard",
+        "name": "Elang of Holang",
+        "given": "Elang",
+        "office": "Captain of the Isle Guard",
+        "gender": "male",
+        "people": "sun_elves",
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine"
+        ],
+        "role": "Commands the guard of the council isle.",
+        "portrait": "A tall elf-man with a shell-crested spear.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "SOY",
+    "key": "soyano",
+    "name": "Soyano",
+    "stance": "zin_temple_sanctuary",
+    "court": "standard",
+    "ruler": {
+      "id": "SOY_zin_ruler",
+      "name": "Tide-Speaker Yunga of Ileslia",
+      "given": "Yunga",
+      "house": "of Ileslia",
+      "title": {
+        "native": null,
+        "english": "Tide-Speaker of the Archipelago Council"
+      },
+      "gender": "male",
+      "people": "sun_elves",
+      "stance": "zin_temple_sanctuary",
+      "traits": [
+        "zin_trait_captains_blood",
+        "zin_trait_elected_speaker"
+      ],
+      "bio": "Yunga was a pilot before the Archipelago Council chose him Tide-Speaker at the turn of the tide, as every Tide-Speaker has been chosen since the council was founded. The northern isles build the white ships of the south and the hulls of Gala's court, trade on the Bright Sea and grow rich on the fastest ships anywhere. His is the one realm of the region whose ships could carry a host north if the Noon Council ever asked, and he hopes it never will.",
+      "portrait": {
+        "appearance": "A lean, tanned isle elf with a pilot's squint and sea-salt in long dark hair; no visible age.",
+        "dress": "A white sailing coat over teal, a tide-staff carved with reef-lines, a shipwright's rule at the belt.",
+        "colours": "Lagoon teal (#2f8a8a), sun gold (#e0b23a), shell white (#f0e8cc)."
+      },
+      "canon": "P",
+      "formerName": "Soyai (named after the realm; renamed under the place-name rule)"
+    },
+    "heir": {
+      "note": "No heir: the Archipelago Council chooses a Tide-Speaker from the isles' shipwrights and pilots.",
+      "succession": "Elective (the Archipelago Council)."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_hengyang_shipwright",
+        "name": "Elan of Ossi Luni",
+        "given": "Elan",
+        "office": "Master Shipwright of Ossi Luni",
+        "gender": "male",
+        "people": "sun_elves",
+        "slot": "navy_chief",
+        "traits": [
+          "zin_adv_master_of_ships"
+        ],
+        "role": "Leads the shipwrights of Ossi Luni who build Gala's white ships.",
+        "portrait": "An elf-man with an adze beside a white hull.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_hengyang_reef",
+        "name": "Sanga of the Reef Line",
+        "given": "Sanga",
+        "office": "Keeper of the Reef Line",
+        "gender": "male",
+        "people": "sun_elves",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_weather_reader"
+        ],
+        "role": "Keeps the reef line by which the Noon Council divided the strait with Ihuj, and watches Ihuj's boats along it.",
+        "portrait": "An elf on a reef with a sounding-line.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_hengyang_gala",
+        "name": "Elang, Envoy to Sodoli",
+        "given": "Elang",
+        "office": "Envoy to the Gala Court",
+        "gender": "male",
+        "people": "sun_elves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Carries the council's ship-contracts to High Lord Lerion's court and brings back the Gala's orders, which are few and courteous.",
+        "portrait": "An elf-man in white with a ship-contract case.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_hengyang_white",
+        "name": "Selang of the White Ships",
+        "given": "Selang",
+        "office": "Captain of the White Ships",
+        "gender": "male",
+        "people": "sun_elves",
+        "type": "navy_leader",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 2,
+          "maneuvering": 4,
+          "coordination": 3
+        },
+        "traits": [
+          "blue_water_expert"
+        ],
+        "role": "Commands the archipelago's white ships on the Bright Sea.",
+        "portrait": "An elf captain on the deck of a white ship.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_hengyang_guard",
+        "name": "Heli of Ileslia",
+        "given": "Heli",
+        "office": "Captain of the Isle Guard",
+        "gender": "male",
+        "people": "sun_elves",
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "naval_invader"
+        ],
+        "role": "Commands the guard of the council isle.",
+        "portrait": "A tall elf-man with a spear on a white quay.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "LUN",
+    "key": "lunts",
+    "name": "The Lunts",
+    "stance": "zin_wild_tribes",
+    "stanceNote": "No countries.csv row. The loudest goblin of the hole keeps the flame and leads the raids, so Tribal Chieftaincy.",
+    "court": "standard",
+    "ruler": {
+      "id": "LUN_zin_ruler",
+      "name": "Big Snik Ritik the Loud",
+      "given": "Ritik",
+      "title": {
+        "native": "Snikbak",
+        "english": "Big Snik of the Lunts"
+      },
+      "gender": "male",
+      "people": "goblins",
+      "born": 6762,
+      "stance": "zin_wild_tribes",
+      "traits": [
+        "zin_trait_big_snik",
+        "zin_trait_warband_chief"
+      ],
+      "bio": "Ritik is the loudest goblin of the great warren on the warm slopes of Hol, so he keeps the flame from which every lamp of the Lunts is lit again on Lamp-Night. He sells the fire-lizard cloth to the smiths of the mainland for iron and has never once let them see the skins drying, and he raids every boat of the isles except an outrigger with seven paddles, which is how the warrens repay the canoes that fed them when the ash fell in 3A 66. He counts which paddles are owed with great care, and he counts them loudly.",
+      "portrait": {
+        "appearance": "A small, worn goblin with grey-green warty skin, a ruddy face of broken red veins, a long pointed nose, small sharp teeth, bent and torn ears laid back and a white tuft of hair.",
+        "dress": "A copper circlet and a dark coat buttoned to the chin, one hand on a staff that stands taller than he does.",
+        "colours": "Skin green (#6a8a3a), lamp gold (#e0b030), ash black (#1c1a18)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_lunts_zigix",
+      "name": "Zigix Skin-Weaver",
+      "given": "Zigix",
+      "office": "First of the Skin-Weavers",
+      "gender": "male",
+      "people": "goblins",
+      "born": 6780,
+      "role": "Weaves the shed skins of the fire-lizards into the cloth that does not catch fire, and shouts very nearly as loudly as Ritik.",
+      "succession": "The warren obeys its loudest and cleverest goblin, who keeps the flame; a quarrel settles who that is.",
+      "portrait": "A young goblin with olive warty skin, a long nose and a bolt of lizard-skin cloth over his shoulder.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_lunts_dwib",
+        "name": "Dwib Cloth-Seller",
+        "given": "Dwib",
+        "office": "Seller of the Fire-Cloth",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6770,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Carries the fire-lizard cloth to the mainland smiths and holds it over a lamp in front of them before every sale, as the first weaver did.",
+        "portrait": "A sharp-eyed goblin with a roll of green-grey cloth and a small lamp.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_lunts_zibbik",
+        "name": "Zibbik Vent-Lighter",
+        "given": "Zibbik",
+        "office": "Keeper of the Vent Flame",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6758,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_lantern_warden"
+        ],
+        "role": "Keeps the vent flame from which the lamps of the Lunts are lit again on Lamp-Night, and puts out every lamp of Hol himself the night before.",
+        "portrait": "A soot-faced old goblin holding a lamp up to a smoking crack in the rock.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_lunts_gruzzik",
+        "name": "Gruzzik Paddle-Counter",
+        "given": "Gruzzik",
+        "office": "Counter of Paddles",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6775,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_master_of_scouts"
+        ],
+        "role": "Counts the paddles of every outrigger that comes near Hol, so that the raiders know which boat is the one with seven.",
+        "portrait": "A thin goblin squinting out to sea with a knotted tally-cord.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_lunts_nipit",
+        "name": "Nipit of the Raiding Canoes",
+        "given": "Nipit",
+        "office": "Captain of the Raiding Canoes",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6773,
+        "type": "navy_leader",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 1,
+          "maneuvering": 2,
+          "coordination": 2
+        },
+        "traits": [
+          "inshore_fighter"
+        ],
+        "role": "Leads the warren's canoes against every boat of the isles but one, and once let a six-paddled outrigger go by mistake and has not been allowed to forget it.",
+        "portrait": "A grinning goblin standing in a canoe with a sling and a hooked pole.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_lunts_tazzik",
+        "name": "Tazzik Trap-Setter",
+        "given": "Tazzik",
+        "office": "Warden of the Warm Slopes",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6766,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 3,
+          "logistics": 1
+        },
+        "traits": [
+          "ambusher",
+          "trickster"
+        ],
+        "role": "Sets the traps of the warm slopes, where an enemy who gets through the snares meets the slingers behind them.",
+        "portrait": "A squat goblin with a coil of snare-cord and a sling.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "TRY",
+    "key": "tariyyan",
+    "name": "Tariyyan",
+    "stance": "zin_wild_tribes",
+    "stanceNote": "No countries.csv row. The roost-mother of the highest ledge rules a raiding roost and its kin, so Tribal Chieftaincy.",
+    "court": "standard",
+    "ruler": {
+      "id": "TRY_zin_ruler",
+      "name": "Roost-Mother Tiresha Kessiresk",
+      "given": "Tiresha",
+      "house": "the Kessiresk roost of the north cliffs",
+      "title": {
+        "native": "Ikkakirra",
+        "english": "Roost-Mother of Tariyyan"
+      },
+      "gender": "female",
+      "people": "venkir",
+      "stance": "zin_wild_tribes",
+      "traits": [
+        "zin_trait_wreck_right",
+        "zin_trait_warband_chief"
+      ],
+      "bio": "Tiresha holds the highest ledge of the north cliffs of Tariyyan, where a ship's bronze bell taken from a wreck hangs and the wind rings it to call the roost in. The ships of the Sunfolk that sail the old voyages of the Soyano keels pay her in bells, iron and eggs to cross under the cliff in peace, and the ships that do not pay are taken by the storm and the roost together. She throws her egg to the wind each spring, and like every roost-mother before her she has hung a new bell beside the first.",
+      "portrait": {
+        "appearance": "A cliff harpy with a ragged crest of grey feathers, a long straight beak with a chipped tip, large yellow eyes in a weary, watchful look, a bare scaled neck and folded wings.",
+        "dress": "An austere bronze circlet and a plain dark mantle over the shoulders.",
+        "colours": "Storm purple (#4a3a5e), bell bronze (#a8743a), talon black (#141216)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_tariyyan_vessane",
+      "name": "Vessane rai Tiresha",
+      "given": "Vessane",
+      "office": "Mother of the Bell Ledge",
+      "gender": "female",
+      "people": "venkir",
+      "role": "Hatched in Tiresha's nest, she hangs the bells the roost takes from ships that do not pay, and will hang her own beside them when she takes the high ledge.",
+      "succession": "The roost-mother of the highest ledge rules the cliff; when she falls, the mother of the next ledge takes the high ledge.",
+      "portrait": "A cliff harpy with a black crest, a notched hooked beak, yellow eyes and a grim mouth.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_tariyyan_dakiri",
+        "name": "Dakiri Bell-Ringer",
+        "given": "Dakiri",
+        "office": "Keeper of the Wind-Bell",
+        "gender": "none",
+        "people": "venkir",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_storm_speaker"
+        ],
+        "role": "Keeps the ship's bell on the highest ledge, and reads the coming storms by the way the wind rings it.",
+        "portrait": "A cliff harpy with a dark crest beside a green bronze bell on a ledge.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_tariyyan_ilkarri",
+        "name": "Ilkarri the Eldest Wing",
+        "given": "Ilkarri",
+        "office": "Eldest Wing of Tariyyan",
+        "gender": "none",
+        "people": "venkir",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Keeps the roll of names of the roost and the roll of every harpy the storm has carried.",
+        "portrait": "An old cliff harpy with a bald, scarred scale neck and folded wing joints.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_tariyyan_kiranvek",
+        "name": "Kiranvek Tribute-Taker",
+        "given": "Kiranvek",
+        "office": "Taker of the Bell-Tribute",
+        "gender": "none",
+        "people": "venkir",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Asks each ship for the bell first and for the iron and eggs after, and knows by its sound whether a bell is bronze or something cheaper.",
+        "portrait": "A cliff harpy with a rust-red crest and a ship's bell hooked in one talon.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_tariyyan_vellesh",
+        "name": "Vellesh Storm-Rider",
+        "given": "Vellesh",
+        "office": "Leader of the Falling Wings",
+        "gender": "none",
+        "people": "venkir",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 1,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "bold",
+          "ambusher"
+        ],
+        "role": "Leads the roost down on ships the storm drives under the cliff, in the dark, by the sound of the bell.",
+        "portrait": "A cliff harpy diving through rain with its wings half folded.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_tariyyan_rekkari",
+        "name": "Rekkari of the North Cliff",
+        "given": "Rekkari",
+        "office": "Keeper of the North Cliff",
+        "gender": "none",
+        "people": "venkir",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "hill_fighter",
+          "defensive_doctrine"
+        ],
+        "role": "Holds the roosts of the north face, which an enemy can reach only from the sea and then only by climbing.",
+        "portrait": "A cliff harpy with folded wings on a sheer cliff above the sea.",
+        "canon": "P"
+      }
+    ],
+    "figures": [],
+    "notes": "The roost-mother and her heir are women because the roost-mother's rule is the realm's defining custom (the roster's note on how it is ruled, and its roots; K54 allows the roost-mothers and their heirs); the other Venkir of the court have no sex, as their pictures show."
+  }
+]

@@ -1,0 +1,221 @@
+{
+ "id": "k82-21",
+ "grid": [
+  5,
+  5
+ ],
+ "model": "gpt-6-luna",
+ "provider": "chatgpt_login",
+ "candidate": "interface_pictograms.sheet_k82_21-v1",
+ "artifact": "interface_pictograms.sheet_k82_21-v1-p1",
+ "processed": "docs/assets/interface_pictograms/processed_png/sheet_k82_21-v1-p1.png",
+ "sha256": "6c3682357900b654580ac2948dd63bb36e57275fa77b6d581e28e7a14c67c02b",
+ "providerRequest": "resp_029dda6ee7e09170016aedb63729f487d2b2b7b989625f7569",
+ "idempotencyKey": "k82-sheet-21",
+ "anchors": [
+  "art/source/ui/reskin/icons-w4-war.png",
+  "art/source/ui/reskin/icons-w4-host.png",
+  "art/source/ui/reskin/ui-chrome-chancery.png",
+  "art/source/ui/pictograms/sheets/k82-02.png",
+  "art/source/ui/pictograms/sheets/k82-04.png"
+ ],
+ "approval": "apr-be6f303e7891b93b",
+ "reviewer": "claude-k82-pictograms",
+ "reviewedAt": "2026-11-06T12:03:43.000Z",
+ "cells": [
+  {
+   "key": "raid_mark_alert",
+   "subject": "a red raid marker of two crossed spear-heads with an amber spike"
+  },
+  {
+   "key": "raid_mark_horn",
+   "subject": "a red raid marker of two crossed spear-heads with a horn"
+  },
+  {
+   "key": "raid_fail",
+   "subject": "a bleached skull over a broken spear"
+  },
+  {
+   "key": "raid_win",
+   "subject": "a gilt laurel over a spear"
+  },
+  {
+   "key": "raid_horn_all",
+   "subject": "a raiding horn with three arrows"
+  },
+  {
+   "key": "raid_horn",
+   "subject": "a raiding horn"
+  },
+  {
+   "key": "key_up",
+   "subject": "an iron key standing upright"
+  },
+  {
+   "key": "key_half",
+   "subject": "an iron key half turned in a lock"
+  },
+  {
+   "key": "key_turned",
+   "subject": "an iron key turned in a lock with a green mark"
+  },
+  {
+   "key": "grain_hourglass",
+   "subject": "a sack of grain beside an hourglass"
+  },
+  {
+   "key": "anchor_hourglass",
+   "subject": "an anchor beside an hourglass"
+  },
+  {
+   "key": "provisions",
+   "subject": "a basket of provisions: bread, cheese and a flask"
+  },
+  {
+   "key": "flooded",
+   "subject": "a flooded field under water"
+  },
+  {
+   "key": "impassable",
+   "subject": "a sheer cliff with a broad red bar"
+  },
+  {
+   "key": "mud",
+   "subject": "a boot sunk in thick mud"
+  },
+  {
+   "key": "snow_boot",
+   "subject": "a boot in shallow snow"
+  },
+  {
+   "key": "snow_deep",
+   "subject": "a boot buried in deep snow"
+  },
+  {
+   "key": "watchtower_pass",
+   "subject": "a watchtower on a mountain pass"
+  },
+  {
+   "key": "great_wall",
+   "subject": "a long stone wall with towers"
+  },
+  {
+   "key": "boot_barred",
+   "subject": "a marching boot struck through by a red bar"
+  },
+  {
+   "key": "winding_key",
+   "subject": "a large brass winding key"
+  },
+  {
+   "key": "eye_open",
+   "subject": "an open eye"
+  },
+  {
+   "key": "collab_key",
+   "subject": "a collaborator handing a key to a soldier"
+  },
+  {
+   "key": "key_sword",
+   "subject": "a key and a sword crossed"
+  },
+  {
+   "key": "bowed_head",
+   "subject": "a figure with a bowed head"
+  }
+ ],
+ "reject": [],
+ "textures": {
+  "gfx/interface/military_raids/map_icons/on_map_raids_icons_frame_strip.dds": [
+   "raid_mark",
+   [
+    "plate_hover",
+    "raid_mark"
+   ],
+   [
+    "plate_press",
+    "raid_mark"
+   ],
+   "raid_mark_alert",
+   "raid_mark_horn",
+   "raid_mark_alert"
+  ],
+  "gfx/interface/military_raids/map_icons/raid_type_icon_unknown.dds": [
+   "rule_unknown"
+  ],
+  "gfx/interface/military_raids/raid_outcome_failure_icon.dds": [
+   "raid_fail"
+  ],
+  "gfx/interface/military_raids/raid_outcome_success_icon.dds": [
+   "raid_win"
+  ],
+  "gfx/interface/military_raids/raids_launch_all_button.dds": [
+   "raid_horn_all"
+  ],
+  "gfx/interface/military_raids/raids_launch_button_single.dds": [
+   "raid_horn"
+  ],
+  "gfx/interface/military_raids/raids_launch_keys.dds": [
+   "key_up",
+   "key_half",
+   "key_turned"
+  ],
+  "gfx/interface/modifiers/MODIFIER_NAVAL_SUPPLY_CONSUMPTION_FACTOR.dds": [
+   "anchor_hourglass"
+  ],
+  "gfx/interface/modifiers/MODIFIER_SUPPLY_CONSUMPTION_FACTOR.dds": [
+   "grain_hourglass"
+  ],
+  "gfx/interface/modifiers/modifiers_energy.dds": [
+   "provisions"
+  ],
+  "gfx/interface/modifiers_flooded_icon.dds": [
+   "flooded"
+  ],
+  "gfx/interface/modifiers_impassable_icon.dds": [
+   "impassable"
+  ],
+  "gfx/interface/modifiers_mud_icon.dds": [
+   "mud"
+  ],
+  "gfx/interface/modifiers_snow_icons.dds": [
+   "snow_boot",
+   "snow_deep"
+  ],
+  "gfx/interface/modifiers_strategic_location_icon.dds": [
+   "watchtower_pass"
+  ],
+  "gfx/interface/modifiers_the_great_wall_icon.dds": [
+   "great_wall"
+  ],
+  "gfx/interface/modifiers_unplanned_offensive_icon.dds": [
+   "boot_barred"
+  ],
+  "gfx/interface/naval_automate_button.dds": [
+   "winding_key",
+   [
+    "plate_hover",
+    "winding_key"
+   ]
+  ],
+  "gfx/interface/observer_button.dds": [
+   "eye_open"
+  ],
+  "gfx/interface/occupation/collaboration_and_exiles_icon.dds": [
+   "collab_key"
+  ],
+  "gfx/interface/occupation/collaboration_wargoal_icon.dds": [
+   "key_sword"
+  ],
+  "gfx/interface/occupation/compliance_icon.dds": [
+   "white_flag"
+  ],
+  "gfx/interface/privacy_reveal_eye.dds": [
+   "eye_open",
+   "closed_eye"
+  ],
+  "gfx/interface/password_icon.dds": [
+   "key_up"
+  ]
+ }
+}

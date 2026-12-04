@@ -1,0 +1,987 @@
+{
+ "id": "ulazek",
+ "name": "Coven Cant",
+ "endonym": "Ulazek",
+ "family": "isolate",
+ "parent": null,
+ "status": "living",
+ "summary": "The low, closed speech of the bog covens: heavy z and zh, hard k, and only the vowels u, a and e, shut in by consonants on every side. It is murmured, never called, and a stranger who hears it takes it for the sound of the bog itself. A witch is known by her coven name and her mother-line.",
+ "speakers": [
+  "Etzurrin",
+  "Morwelc",
+  "Mosgul",
+  "Austoklevo"
+ ],
+ "script": {
+  "name": "Knot-cords",
+  "feel": "cords tied with knots of different thickness and hung from a hag-tree; the knots are read in the dark by touch",
+  "status": "P"
+ },
+ "sound": {
+  "consonants": "z zh k l v r m n b g",
+  "vowels": "u a e",
+  "diphthongs": "",
+  "syllable": "CVC",
+  "codas": "k l z zh m n r",
+  "stress": "last syllable",
+  "orthography": "zh is the sound of the s in pleasure. Where consonants clash a short u is breathed between them.",
+  "rules": [
+   "no o, no i, no s, no t",
+   "every syllable closes on a consonant",
+   "names end in -ek -az -ul -zha or -uz",
+   "a z or a zh is in nearly every name"
+  ],
+  "signature": [
+   "z",
+   "zh",
+   "initial zh z",
+   "ends in -ek -az -ul -zha"
+  ]
+ },
+ "morphology": {
+  "order": "mod-head",
+  "join": "closed",
+  "junction": {
+   "vv": "elide-left",
+   "cc": "link-if:u",
+   "maxC": 2
+  },
+  "junction_person": {
+   "vv": "elide-left",
+   "cc": "link-if:u",
+   "maxC": 2
+  },
+  "bound_stem_strip": null,
+  "notes": "A breathed u joins two syllables only where their consonants clash. A name said in anger drops the u."
+ },
+ "sound_laws": null,
+ "elements": {
+  "river": {
+   "form": "luz",
+   "bound": "luz",
+   "tags": [
+    "f",
+    "w"
+   ],
+   "origin": "native"
+  },
+  "mountain": {
+   "form": "kuvak",
+   "bound": "kuvak",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "lake": {
+   "form": "zhem",
+   "bound": "zhem",
+   "tags": [
+    "f",
+    "w",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "valley": {
+   "form": "vulak",
+   "bound": "vulak",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "forest": {
+   "form": "ruz",
+   "bound": "ruz",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "ford": {
+   "form": "kezul",
+   "bound": "kezul",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "hill": {
+   "form": "bruk",
+   "bound": "bruk",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "coast": {
+   "form": "velz",
+   "bound": "velz",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "island": {
+   "form": "zhuv",
+   "bound": "zhuv",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "bridge": {
+   "form": "lekaz",
+   "bound": "lekaz",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "wall": {
+   "form": "gruv",
+   "bound": "gruv",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "native"
+  },
+  "fort": {
+   "form": "kulz",
+   "bound": "kulz",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "hall": {
+   "form": "zhuk",
+   "bound": "zhuk",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "high": {
+   "form": "zelav",
+   "bound": "zelav",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "low": {
+   "form": "ulum",
+   "bound": "ulum",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "old": {
+   "form": "mur",
+   "bound": "mur",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "new": {
+   "form": "kuz",
+   "bound": "kuz",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "red": {
+   "form": "zhur",
+   "bound": "zhur",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "white": {
+   "form": "vul",
+   "bound": "vul",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "dark": {
+   "form": "zhug",
+   "bound": "zhug",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "bright": {
+   "form": "lez",
+   "bound": "lez",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "holy": {
+   "form": "zavul",
+   "bound": "zavul",
+   "tags": [
+    "q",
+    "s"
+   ],
+   "origin": "native"
+  },
+  "king": {
+   "form": "zurek",
+   "bound": "zurek",
+   "tags": [
+    "r"
+   ],
+   "origin": "native"
+  },
+  "queen": {
+   "form": "mezul",
+   "bound": "mezul",
+   "tags": [
+    "r"
+   ],
+   "origin": "native"
+  },
+  "stone": {
+   "form": "gaz",
+   "bound": "gaz",
+   "tags": [
+    "m",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "iron": {
+   "form": "mulz",
+   "bound": "mulz",
+   "tags": [
+    "m"
+   ],
+   "origin": "native"
+  },
+  "gold": {
+   "form": "kuzel",
+   "bound": "kuzel",
+   "tags": [
+    "m"
+   ],
+   "origin": "native"
+  },
+  "bog": {
+   "form": "muk",
+   "bound": "muk",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "mire": {
+   "form": "bulz",
+   "bound": "bulz",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "native"
+  },
+  "coven": {
+   "form": "ulaz",
+   "bound": "ulaz",
+   "tags": [
+    "s"
+   ],
+   "origin": "native"
+  },
+  "crone": {
+   "form": "kez",
+   "bound": "kez",
+   "tags": [
+    "s"
+   ],
+   "origin": "native"
+  },
+  "hex": {
+   "form": "zhek",
+   "bound": "zhek",
+   "tags": [
+    "s"
+   ],
+   "origin": "native"
+  },
+  "brew": {
+   "form": "luv",
+   "bound": "luv",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "toad": {
+   "form": "bruz",
+   "bound": "bruz",
+   "tags": [
+    "a"
+   ],
+   "origin": "native"
+  },
+  "bone": {
+   "form": "ker",
+   "bound": "ker",
+   "tags": [
+    "m"
+   ],
+   "origin": "native"
+  },
+  "fog": {
+   "form": "mulz",
+   "bound": "mulz",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "moon": {
+   "form": "zhel",
+   "bound": "zhel",
+   "tags": [
+    "s",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "night": {
+   "form": "vuz",
+   "bound": "vuz",
+   "tags": [
+    "q",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "whisper": {
+   "form": "zulv",
+   "bound": "zulv",
+   "tags": [
+    "s"
+   ],
+   "origin": "native"
+  },
+  "root": {
+   "form": "gruv",
+   "bound": "gruv",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "fen": {
+   "form": "ven",
+   "bound": "ven",
+   "tags": [
+    "f",
+    "w"
+   ],
+   "origin": "native"
+  },
+  "witchfire": {
+   "form": "zavek",
+   "bound": "zavek",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  },
+  "raven": {
+   "form": "kruv",
+   "bound": "kruv",
+   "tags": [
+    "a"
+   ],
+   "origin": "native"
+  },
+  "cat": {
+   "form": "mek",
+   "bound": "mek",
+   "tags": [
+    "a"
+   ],
+   "origin": "native"
+  },
+  "north": {
+   "form": "zurem",
+   "bound": "zurem",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "south": {
+   "form": "kalz",
+   "bound": "kalz",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "east": {
+   "form": "vezul",
+   "bound": "vezul",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "west": {
+   "form": "mulek",
+   "bound": "mulek",
+   "tags": [
+    "n"
+   ],
+   "origin": "native"
+  },
+  "water": {
+   "form": "zelum",
+   "bound": "zelum",
+   "tags": [
+    "w"
+   ],
+   "origin": "native"
+  },
+  "deep": {
+   "form": "gulz",
+   "bound": "gulz",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "great": {
+   "form": "bazul",
+   "bound": "bazul",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "grey": {
+   "form": "velug",
+   "bound": "velug",
+   "tags": [
+    "q"
+   ],
+   "origin": "native"
+  },
+  "house": {
+   "form": "kub",
+   "bound": "kub",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "den": {
+   "form": "zugul",
+   "bound": "zugul",
+   "tags": [
+    "h"
+   ],
+   "origin": "native"
+  },
+  "pit": {
+   "form": "zham",
+   "bound": "zham",
+   "tags": [
+    "h",
+    "f"
+   ],
+   "origin": "native"
+  },
+  "mist": {
+   "form": "lavez",
+   "bound": "lavez",
+   "tags": [
+    "f"
+   ],
+   "origin": "native"
+  }
+ },
+ "suffixes": {
+  "settlement": [
+   {
+    "form": "ek",
+    "weight": 3,
+    "gloss": "hollow"
+   },
+   {
+    "form": "az",
+    "weight": 3,
+    "gloss": "den"
+   },
+   {
+    "form": "ul",
+    "weight": 3,
+    "gloss": "place"
+   },
+   {
+    "form": "zha",
+    "weight": 2,
+    "gloss": "house"
+   }
+  ],
+  "region": [
+   {
+    "form": "uzha",
+    "weight": 3,
+    "gloss": "fen"
+   },
+   {
+    "form": "ek",
+    "weight": 2,
+    "gloss": "country"
+   }
+  ],
+  "river": [
+   {
+    "form": "ul",
+    "weight": 3,
+    "gloss": "seep"
+   }
+  ],
+  "sea": [
+   {
+    "form": "uzh",
+    "weight": 2,
+    "gloss": "water"
+   }
+  ],
+  "mountain": [
+   {
+    "form": "ak",
+    "weight": 3,
+    "gloss": "mound"
+   }
+  ]
+ },
+ "suffix_kind_for": {
+  "settlement": "settlement",
+  "region": "region",
+  "river": "river",
+  "lake": "river",
+  "sea": "sea",
+  "mountain": "mountain",
+  "site": "settlement"
+ },
+ "person": {
+  "male": {
+   "stems": [
+    "zhur",
+    "kuv",
+    "vul",
+    "lek",
+    "gruz",
+    "mulk",
+    "zhek",
+    "ruv",
+    "kalv",
+    "bul",
+    "nuz",
+    "velk",
+    "zul",
+    "kurm"
+   ],
+   "endings": [
+    "ek",
+    "az",
+    "ul",
+    "uz",
+    "uk",
+    "en"
+   ]
+  },
+  "female": {
+   "stems": [
+    "zhul",
+    "vela",
+    "luza",
+    "kuz",
+    "mera",
+    "zhela",
+    "nuva",
+    "kelu",
+    "bruz",
+    "mulza"
+   ],
+   "endings": [
+    "zha",
+    "ula",
+    "ava",
+    "uzha",
+    "a"
+   ]
+  },
+  "house": {
+   "style": "clan",
+   "stems": [
+    "zhuv",
+    "kulz",
+    "vurm",
+    "bruz",
+    "mulg",
+    "gruzh"
+   ],
+   "suffixes": [
+    "ul",
+    "ek"
+   ],
+   "notes": "A coven is the name of its bog with -ul or -ek. A witch gives her coven first, then her own name."
+  },
+  "patronymic": {
+   "forms": [
+    "zha"
+   ],
+   "rule": "The mother-line is counted: a daughter adds -zha and her mother's name."
+  },
+  "epithets": [
+   [
+    "gulz",
+    "the deep"
+   ],
+   [
+    "bazul",
+    "the great"
+   ],
+   [
+    "velug",
+    "the grey"
+   ],
+   [
+    "mur",
+    "the old"
+   ],
+   [
+    "kuz",
+    "the new"
+   ],
+   [
+    "zhur",
+    "the red"
+   ],
+   [
+    "vul",
+    "the white"
+   ],
+   [
+    "zhug",
+    "the dark"
+   ]
+  ],
+  "titles": {
+   "ruler_m": "Coven-Warden",
+   "ruler_f": "Coven-Mother",
+   "seer": "Mire-Seer"
+  },
+  "notes": "The eldest crone of a coven names the girls at the dark of the moon and ties the name into the coven's cords."
+ },
+ "established_names": [
+  {
+   "name": "Etzurrin",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  },
+  {
+   "name": "Morwelc",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  },
+  {
+   "name": "Mosgul",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  },
+  {
+   "name": "Austoklevo",
+   "kind": "country",
+   "fit": "adopted-as-drawn"
+  }
+ ],
+ "samples": {
+  "places": [
+   {
+    "name": "Luzkulz",
+    "recipe": "river fort",
+    "gloss": "river fort"
+   },
+   {
+    "name": "Kalzuzugul",
+    "recipe": "south den",
+    "gloss": "south den"
+   },
+   {
+    "name": "Vulgazuzha",
+    "recipe": "white stone +uzha",
+    "gloss": "white stone -fen"
+   },
+   {
+    "name": "Lezvuzuzha",
+    "recipe": "bright night +uzha",
+    "gloss": "bright night -fen"
+   },
+   {
+    "name": "Mulekuzhem",
+    "recipe": "west lake",
+    "gloss": "west lake"
+   },
+   {
+    "name": "Kezulluz",
+    "recipe": "ford river",
+    "gloss": "ford river"
+   },
+   {
+    "name": "Zelavluz",
+    "recipe": "high river",
+    "gloss": "high river"
+   },
+   {
+    "name": "Zhamzelum",
+    "recipe": "pit water",
+    "gloss": "pit water"
+   },
+   {
+    "name": "Zhuruzhuv",
+    "recipe": "red island",
+    "gloss": "red island"
+   },
+   {
+    "name": "Ruzuzha",
+    "recipe": "forest +uzha",
+    "gloss": "forest -fen"
+   },
+   {
+    "name": "Zhuguzham",
+    "recipe": "dark pit",
+    "gloss": "dark pit"
+   },
+   {
+    "name": "Kuzkezul",
+    "recipe": "new ford",
+    "gloss": "new ford"
+   },
+   {
+    "name": "Zurekuzhuk",
+    "recipe": "king hall",
+    "gloss": "king hall"
+   },
+   {
+    "name": "Zhuvuzha",
+    "recipe": "island +uzha",
+    "gloss": "island -fen"
+   },
+   {
+    "name": "Lekazuzha",
+    "recipe": "bridge +uzha",
+    "gloss": "bridge -fen"
+   },
+   {
+    "name": "Kuzuzhem",
+    "recipe": "new lake",
+    "gloss": "new lake"
+   },
+   {
+    "name": "Zhugven",
+    "recipe": "dark fen",
+    "gloss": "dark fen"
+   },
+   {
+    "name": "Zhugluz",
+    "recipe": "dark river",
+    "gloss": "dark river"
+   },
+   {
+    "name": "Zurekruz",
+    "recipe": "king forest",
+    "gloss": "king forest"
+   },
+   {
+    "name": "Lavezuzha",
+    "recipe": "mist +uzha",
+    "gloss": "mist -fen"
+   },
+   {
+    "name": "Gruv",
+    "recipe": "+ek wall",
+    "gloss": "-hollow wall"
+   },
+   {
+    "name": "Zhemaz",
+    "recipe": "lake +az",
+    "gloss": "lake -den"
+   },
+   {
+    "name": "Mekuzhuk",
+    "recipe": "cat hall",
+    "gloss": "cat hall"
+   },
+   {
+    "name": "Zavuluzhuk",
+    "recipe": "holy hall",
+    "gloss": "holy hall"
+   },
+   {
+    "name": "Zhuruzhuvuzha",
+    "recipe": "red island +uzha",
+    "gloss": "red island -fen"
+   },
+   {
+    "name": "Kezulzelum",
+    "recipe": "ford water",
+    "gloss": "ford water"
+   },
+   {
+    "name": "Zurekzelum",
+    "recipe": "king water",
+    "gloss": "king water"
+   },
+   {
+    "name": "Zhuruzhem",
+    "recipe": "red lake",
+    "gloss": "red lake"
+   },
+   {
+    "name": "Kalzuven",
+    "recipe": "south fen",
+    "gloss": "south fen"
+   },
+   {
+    "name": "Zhemruz",
+    "recipe": "lake forest",
+    "gloss": "lake forest"
+   }
+  ],
+  "persons": [
+   {
+    "name": "Zhurek",
+    "recipe": "G zhur+ek",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Kuvaz",
+    "recipe": "G kuv+az",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Vulul",
+    "recipe": "G vul+ul",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Lekuz",
+    "recipe": "G lek+uz",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Gruzuk",
+    "recipe": "G gruz+uk",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Mulken",
+    "recipe": "G mulk+en",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Zhekek",
+    "recipe": "G zhek+ek",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Ruvaz",
+    "recipe": "G ruv+az",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Kalvul",
+    "recipe": "G kalv+ul",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Buluz",
+    "recipe": "G bul+uz",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Zhuluzha",
+    "recipe": "F zhul+zha",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Velava",
+    "recipe": "F vela+ava",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Luza",
+    "recipe": "F luza+a",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Kuzula",
+    "recipe": "F kuz+ula",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Meruzha",
+    "recipe": "F mera+uzha",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Zhelazha",
+    "recipe": "F zhela+zha",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Nuvava",
+    "recipe": "F nuva+ava",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Kela",
+    "recipe": "F kelu+a",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Bruzula",
+    "recipe": "F bruz+ula",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Mulzuzha",
+    "recipe": "F mulza+uzha",
+    "gloss": "given name, female"
+   }
+  ]
+ },
+ "measured_capacity": {
+  "places": 2500,
+  "persons": 500
+ }
+}

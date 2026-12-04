@@ -1,0 +1,51 @@
+{
+ "batch": "b120",
+ "sheets": {
+  "decision-08": {
+   "raw": "docs/assets/assets_bulk/source_png/decision_08-v2.png",
+   "dir": "docs/assets/assets_bulk/batches/b120/decision-08",
+   "gate": "pass",
+   "fails": [],
+   "reviewed": {
+    "by": "assets-lead",
+    "form": "icon (answer 179 first ten)",
+    "note": "read at full size beside the approved first-ten page",
+    "result": "pass"
+   },
+   "hold": []
+  },
+  "decision-07": {
+   "raw": "docs/assets/assets_bulk/source_png/decision_07-v1.png",
+   "dir": "docs/assets/assets_bulk/batches/b120/decision-07",
+   "gate": "pass",
+   "fails": [],
+   "reviewed": {
+    "by": "assets-lead",
+    "form": "icon (answer 179 first ten)",
+    "result": "pass",
+    "note": "read at full size beside the approved first-ten page"
+   },
+   "hold": []
+  },
+  "decision-09": {
+   "raw": "docs/assets/assets_bulk/source_png/decision_09-v1.png",
+   "dir": "docs/assets/assets_bulk/batches/b120/decision-09",
+   "gate": "fail",
+   "fails": [
+    "zin_dev_endow_learning: style: near-white sheen 0.17 is over the first ten's 0.14"
+   ],
+   "reviewed": {
+    "by": "assets-lead",
+    "form": "icon (answer 179 first ten)",
+    "result": "pass with holds",
+    "note": "read at full size beside the approved first-ten page"
+   },
+   "hold": [
+    {
+     "key": "zin_dev_endow_learning",
+     "reason": "style gate: near-white sheen 0.17 is over the first ten's 0.14"
+    }
+   ]
+  }
+ }
+}

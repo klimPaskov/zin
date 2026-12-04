@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "owner": "the world-build lane; read by tools/migrations/roster_v2_labelled.py (roster rows and state rulings), tools/migrations/roster_v2_returning.py (the states leave the realm they are cut from) and docs/plans/world_build/scripts/merge_tags.mjs (the tag)",
+ "note": "New realms cut from a roster realm by an owner answer, not from a map label. Each takes the listed states of today (ids of ownership_v2.json) and is seeded at its point in the re-cut. Answer 299: every strange people but the yeti has one realm, remote, small and insignificant; the moth-folk keep two states at the Flaming Forests' heart and Nurolena is men of the canopy clans (the lore lane's realm file, 572239a17).",
+ "realms": [
+  {
+   "key": "the_bloodsap_wood",
+   "name": "The Bloodsap Wood",
+   "land": "east_lands",
+   "people": "the Nuurlen, moth-folk of the Flaming Forests' red canopy",
+   "seat": "the silk lofts of the Bloodsap Wood",
+   "tongue": "Nuurlen",
+   "culture": "moth_folk",
+   "ruler": "the Silk-Mother, chosen each season",
+   "standing": "free",
+   "target": 2,
+   "states": [1576, 1715],
+   "at": [4720, 1817],
+   "cutFrom": "nurolena",
+   "answer": 299,
+   "why": "answer 299: the moth-folk's one realm, two states at the forest's heart cut from Nurolena (Siruulen and Yavuuenuur, both wholly inside Nurolena; Nurolena keeps its capital state 1648)",
+   "source": "docs/world/realms/east_lands.md (The Bloodsap Wood, Nurolena)"
+  }
+ ]
+}

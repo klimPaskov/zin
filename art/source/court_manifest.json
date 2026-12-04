@@ -1,0 +1,433 @@
+{
+ "generator": "tools/content/modules/ui_court.mjs",
+ "files": [
+  {
+   "out": "gfx/interface/zin/court/branch_card.dds",
+   "sprite": "GFX_zin_court_branch_card",
+   "source": "art/source/ui/court/whisper_branch_card.png",
+   "sourceSha256": "edf5070603b5dccadb10222c8a1b574b82164c687407a008a7350b92b836b150",
+   "ops": [
+    "crop 1,49 1535 x 926",
+    "resize 124 x 75 (stretched; lanczos3)",
+    "dds A8R8G8B8, no mipmaps",
+    "a nine-slice: border 10 x 10, drawn at 96 x 76"
+   ],
+   "sha256": "c474e1692d4faa0a4ccd0f9fa10c141a913327fd2fdac96e8599767a7e64decf"
+  },
+  {
+   "out": "gfx/interface/zin/court/league_campaigns.dds",
+   "sprite": "GFX_zin_court_league_campaigns",
+   "source": "art/source/ui/court/league_section_emblems.png",
+   "sourceSha256": "0b1bf876cb7332dd1e1908c7de913c066c009aab7e5601b561c286a02e6750c7",
+   "ops": [
+    "crop 135,544 539 x 479",
+    "resize 32 x 32 (aspect kept, transparent around; lanczos3)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "43751b7da4adc2c11a89cc37c4058cb9c13c433b3ad8fd86ab199c860ee9995d"
+  },
+  {
+   "out": "gfx/interface/zin/court/league_goals.dds",
+   "sprite": "GFX_zin_court_league_goals",
+   "source": "art/source/ui/court/league_section_emblems.png",
+   "sourceSha256": "0b1bf876cb7332dd1e1908c7de913c066c009aab7e5601b561c286a02e6750c7",
+   "ops": [
+    "crop 73,5 343 x 506",
+    "resize 32 x 32 (aspect kept, transparent around; lanczos3)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "c12ed66be99c4e1f28ae672e2a182ae7f99ed06f6d85fd633d8316b8152b3510"
+  },
+  {
+   "out": "gfx/interface/zin/court/league_intrigue.dds",
+   "sprite": "GFX_zin_court_league_intrigue",
+   "source": "art/source/ui/court/league_section_emblems.png",
+   "sourceSha256": "0b1bf876cb7332dd1e1908c7de913c066c009aab7e5601b561c286a02e6750c7",
+   "ops": [
+    "crop 782,548 587 x 459",
+    "resize 32 x 32 (aspect kept, transparent around; lanczos3)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "8cac57b3f8c6a299c8b373b80452c2e6f63d040925c4f15783e4975eeff5cf94"
+  },
+  {
+   "out": "gfx/interface/zin/court/league_rules.dds",
+   "sprite": "GFX_zin_court_league_rules",
+   "source": "art/source/ui/court/league_section_emblems.png",
+   "sourceSha256": "0b1bf876cb7332dd1e1908c7de913c066c009aab7e5601b561c286a02e6750c7",
+   "ops": [
+    "crop 492,67 485 x 436",
+    "resize 32 x 32 (aspect kept, transparent around; lanczos3)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "8107698395e21377d489955cb6e4b0b2bbe7b552f8d3bb5af77a3844e6689a39"
+  },
+  {
+   "out": "gfx/interface/zin/court/league_study.dds",
+   "sprite": "GFX_zin_court_league_study",
+   "source": "art/source/ui/court/league_section_emblems.png",
+   "sourceSha256": "0b1bf876cb7332dd1e1908c7de913c066c009aab7e5601b561c286a02e6750c7",
+   "ops": [
+    "crop 1002,1 461 x 527",
+    "resize 32 x 32 (aspect kept, transparent around; lanczos3)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "62f7bc7215fe304d71213ec9d3463401b69105e42e3248faeadafe8e940d54a6"
+  },
+  {
+   "out": "gfx/interface/zin/court/league_tab.dds",
+   "sprite": "GFX_zin_court_league_tab",
+   "source": "art/source/ui/kit/kit_tabs_rows.png",
+   "sourceSha256": "67b6072520c52c421c1fbc5d055a1824c7fd61f9b16be073f37a054d80b5c2ed",
+   "ops": [
+    "frame 1: crop 779,186 348 x 112",
+    "frame 2: crop 45,186 348 x 112",
+    "each laid out at 96 x 40 by its nine regions (corners 47 x 37 resized to 24 x 13, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "68d0167c7e3daac917380107b3320e5b1bae83962b149faeafe2bcfd1f4e97e0"
+  },
+  {
+   "out": "gfx/interface/zin/court/market_tab.dds",
+   "sprite": "GFX_zin_court_market_tab",
+   "source": "art/source/ui/kit/kit_tabs_rows.png",
+   "sourceSha256": "67b6072520c52c421c1fbc5d055a1824c7fd61f9b16be073f37a054d80b5c2ed",
+   "ops": [
+    "frame 1: crop 45,186 348 x 112",
+    "frame 2: crop 779,186 348 x 112",
+    "each laid out at 176 x 36 by its nine regions (corners 47 x 37 resized to 24 x 12, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "77fac0595a538478b6ebe1d1114b4da8f00956a81143eead7c3d9aa872d79f01"
+  },
+  {
+   "out": "gfx/interface/zin/court/pc_action_46.dds",
+   "sprite": "GFX_zin_court_pc_action",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "ops": [
+    "frame 1: crop 51,130 1435 x 134",
+    "frame 2: crop 51,559 1435 x 134",
+    "each laid out at 46 x 46 by its nine regions (corners 100 x 40 resized to 10 x 10, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "c8faa90f136fdbbe8f1a622b26439b7f5f32004142c0a4bf0674888c0959378b"
+  },
+  {
+   "out": "gfx/interface/zin/court/pc_tab.dds",
+   "sprite": "GFX_zin_court_pc_tab",
+   "source": "art/source/ui/kit/kit_tabs_rows.png",
+   "sourceSha256": "67b6072520c52c421c1fbc5d055a1824c7fd61f9b16be073f37a054d80b5c2ed",
+   "ops": [
+    "frame 1: crop 45,186 348 x 112",
+    "frame 2: crop 779,186 348 x 112",
+    "each laid out at 150 x 34 by its nine regions (corners 47 x 37 resized to 24 x 12, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "2ece8ec34208e7ea57184463ae114c515a8c634a89438595c5470456a3941525"
+  },
+  {
+   "out": "gfx/interface/zin/court/row_231x74.dds",
+   "sprite": "GFX_zin_court_row_231x74",
+   "source": "art/source/ui/kit/kit_tabs_rows.png",
+   "sourceSha256": "67b6072520c52c421c1fbc5d055a1824c7fd61f9b16be073f37a054d80b5c2ed",
+   "ops": [
+    "frame 1: crop 83,565 1372 x 88",
+    "frame 2: crop 83,845 1372 x 88",
+    "each laid out at 231 x 74 by its nine regions (corners 55 x 28 resized to 16 x 10, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "bdaeb49487467e4d197430c519102e14921999ee160245166c2024eeb4dd4e2b"
+  },
+  {
+   "out": "gfx/interface/zin/court/row_462x75.dds",
+   "sprite": "GFX_zin_court_row_462x75",
+   "source": "art/source/ui/kit/kit_tabs_rows.png",
+   "sourceSha256": "67b6072520c52c421c1fbc5d055a1824c7fd61f9b16be073f37a054d80b5c2ed",
+   "ops": [
+    "frame 1: crop 83,565 1372 x 88",
+    "frame 2: crop 83,845 1372 x 88",
+    "each laid out at 462 x 75 by its nine regions (corners 55 x 28 resized to 16 x 10, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "127ee771450d0b8a23195caa4de94e7775517d34c0dc3322bc3aebaba81a2509"
+  },
+  {
+   "out": "gfx/interface/zin/court/row_519x89.dds",
+   "sprite": "GFX_zin_court_row_519x89",
+   "source": "art/source/ui/kit/kit_tabs_rows.png",
+   "sourceSha256": "67b6072520c52c421c1fbc5d055a1824c7fd61f9b16be073f37a054d80b5c2ed",
+   "ops": [
+    "frame 1: crop 83,565 1372 x 88",
+    "frame 2: crop 83,845 1372 x 88",
+    "each laid out at 519 x 89 by its nine regions (corners 55 x 28 resized to 16 x 10, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "7ac4a67b67f78ce703878ac35acaaae00b88124305e5694761c272c56acd93f9"
+  },
+  {
+   "out": "gfx/interface/zin/court/row_selected_516x87.dds",
+   "sprite": "GFX_zin_court_row_selected_516x87",
+   "source": "art/source/ui/kit/kit_tabs_rows.png",
+   "sourceSha256": "67b6072520c52c421c1fbc5d055a1824c7fd61f9b16be073f37a054d80b5c2ed",
+   "ops": [
+    "frame 1: crop 83,845 1372 x 88",
+    "each laid out at 516 x 87 by its nine regions (corners 55 x 28 resized to 16 x 10, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 1 frames, no mipmaps"
+   ],
+   "sha256": "a5222432c859e6cc250b8a72170c5bf7881cb8459655a4433877e90a353e96b5"
+  },
+  {
+   "out": "gfx/interface/zin/court/seat_air_chief.dds",
+   "sprite": "GFX_idea_slot_air_chief",
+   "source": "art/source/ui/court/empty_seat_emblems.png",
+   "sourceSha256": "d2b14cfdd17fc0d2b014a2ab212f33d842b97d3d9283a701207870e9d8577fe9",
+   "ops": [
+    "crop 542,552 451 x 443",
+    "resize 48 x 48 (stretched; lanczos3)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "ef760b6427cecde0f2898534240c24ace379e1cf1fcd3b94a8de00f185de207d"
+  },
+  {
+   "out": "gfx/interface/zin/court/seat_army_chief.dds",
+   "sprite": "GFX_idea_slot_army_chief",
+   "source": "art/source/ui/court/empty_seat_emblems.png",
+   "sourceSha256": "d2b14cfdd17fc0d2b014a2ab212f33d842b97d3d9283a701207870e9d8577fe9",
+   "ops": [
+    "crop 1084,28 452 x 441",
+    "resize 48 x 48 (stretched; lanczos3)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "ec1a8671aaaffd295d215d4837e84adfe8e7707d33655781ff02760b9d22b269"
+  },
+  {
+   "out": "gfx/interface/zin/court/seat_high_command.dds",
+   "sprite": "GFX_idea_slot_high_command",
+   "source": "art/source/ui/court/empty_seat_emblems.png",
+   "sourceSha256": "d2b14cfdd17fc0d2b014a2ab212f33d842b97d3d9283a701207870e9d8577fe9",
+   "ops": [
+    "crop 1084,552 452 x 443",
+    "resize 48 x 48 (stretched; lanczos3)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "4e238b44cbe51a2a64f5b2231303c0de73fb9fb16c31768f733731ce27efdcbd"
+  },
+  {
+   "out": "gfx/interface/zin/court/seat_navy_chief.dds",
+   "sprite": "GFX_idea_slot_navy_chief",
+   "source": "art/source/ui/court/empty_seat_emblems.png",
+   "sourceSha256": "d2b14cfdd17fc0d2b014a2ab212f33d842b97d3d9283a701207870e9d8577fe9",
+   "ops": [
+    "crop 0,552 451 x 443",
+    "resize 48 x 48 (stretched; lanczos3)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "e6bd9d9de58d2d601d625c7323257b2b1033cfdd5d0bde8860a9cd771ba65072"
+  },
+  {
+   "out": "gfx/interface/zin/court/seat_political_advisor.dds",
+   "sprite": "GFX_idea_slot_political_advisor",
+   "source": "art/source/ui/court/empty_seat_emblems.png",
+   "sourceSha256": "d2b14cfdd17fc0d2b014a2ab212f33d842b97d3d9283a701207870e9d8577fe9",
+   "ops": [
+    "crop 0,28 451 x 441",
+    "resize 48 x 48 (stretched; lanczos3)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "76151a18e94f5666b556b810ed85a565ac5dba86a4e4f13acb51f1b7a5ed26ec"
+  },
+  {
+   "out": "gfx/interface/zin/court/seat_theorist.dds",
+   "sprite": "GFX_idea_slot_theorist",
+   "source": "art/source/ui/court/empty_seat_emblems.png",
+   "sourceSha256": "d2b14cfdd17fc0d2b014a2ab212f33d842b97d3d9283a701207870e9d8577fe9",
+   "ops": [
+    "crop 542,28 451 x 441",
+    "resize 48 x 48 (stretched; lanczos3)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "5f3361d6ddeaff5f1885a9b2da9eadd7052f6b1540806dcaedc84f1f805177f9"
+  },
+  {
+   "out": "gfx/interface/zin/court/spirit_bad_enabled.dds",
+   "sprite": "GFX_officer_corp_spirit_bg_bad_enabled",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "ops": [
+    "frame 1: crop 51,559 1435 x 134",
+    "each laid out at 150 x 56 by its nine regions (corners 100 x 40 resized to 28 x 12, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 1 frames, no mipmaps"
+   ],
+   "sha256": "b5a14368080c13ceab3dcf921671909d80c39ee9eebfbeb2cee27d4ec6ed412f"
+  },
+  {
+   "out": "gfx/interface/zin/court/spirit_clicked.dds",
+   "sprite": "GFX_officer_corp_spirit_bg_clicked",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "ops": [
+    "frame 1: crop 51,347 1435 x 134",
+    "each laid out at 150 x 56 by its nine regions (corners 100 x 40 resized to 28 x 12, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 1 frames, no mipmaps"
+   ],
+   "sha256": "99481c90401a80a1e3cca4c901b6bf31f2abcbc58bc2e835bda482503f5197f3"
+  },
+  {
+   "out": "gfx/interface/zin/court/spirit_disabled.dds",
+   "sprite": "GFX_officer_corp_spirit_bg_disabled",
+   "source": "art/source/ui/kit/kit_plates.png",
+   "sourceSha256": "4a25ffb734be4049b2ecdce0f508cdaa607abb9b8c5524371b7173c7b71dce3a",
+   "ops": [
+    "frame 1: crop 410,738 716 x 166",
+    "each laid out at 150 x 56 by its nine regions (corners 78 x 55 resized to 14 x 12, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 1 frames, no mipmaps"
+   ],
+   "sha256": "9f1ddb1ffab3860f032f8c8e915775e0313a90c256f11e3aef8022d63d98bd78"
+  },
+  {
+   "out": "gfx/interface/zin/court/spirit_enabled.dds",
+   "sprite": "GFX_officer_corp_spirit_bg_enabled",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "ops": [
+    "frame 1: crop 51,130 1435 x 134",
+    "each laid out at 150 x 56 by its nine regions (corners 100 x 40 resized to 28 x 12, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 1 frames, no mipmaps"
+   ],
+   "sha256": "44f92c071d35cfb8932a2025a7ef2c779b2310ce1c9c20a4c8a0b1add377527c"
+  },
+  {
+   "out": "gfx/interface/zin/court/study_row.dds",
+   "sprite": "GFX_research_line_bg",
+   "source": "art/source/ui/kit/kit_vellum.png",
+   "sourceSha256": "0b89b8d30258fd7c1789b2f78c89ab2b1460992455962e3e55f798eec1b7929b",
+   "ops": [
+    "frame 1: crop 71,328 842 x 391",
+    "each laid out at 486 x 82 by its nine regions (corners 61 x 57 resized to 28 x 28, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 1 frames, no mipmaps"
+   ],
+   "sha256": "54b90c2c08b2cc8a8b87e55c13ab233a07a84253d74c114b94d293ae686805e8"
+  },
+  {
+   "out": "gfx/interface/zin/court/tablet_140x36.dds",
+   "sprite": "GFX_zin_court_tablet_140x36",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "ops": [
+    "frame 1: crop 51,130 1435 x 134",
+    "frame 2: crop 51,347 1435 x 134",
+    "frame 3: crop 51,559 1435 x 134",
+    "frame 4: crop 51,769 1435 x 134",
+    "each laid out at 140 x 36 by its nine regions (corners 100 x 40 resized to 28 x 12, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 4 frames, no mipmaps"
+   ],
+   "sha256": "99b2902de24e9a733f5cfde659fd5a41b1262d98ee8742ec044e2edd76cf0274"
+  },
+  {
+   "out": "gfx/interface/zin/court/tablet_144x32.dds",
+   "sprite": "GFX_zin_court_tablet_144x32",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "ops": [
+    "frame 1: crop 51,130 1435 x 134",
+    "frame 2: crop 51,347 1435 x 134",
+    "frame 3: crop 51,559 1435 x 134",
+    "frame 4: crop 51,769 1435 x 134",
+    "each laid out at 144 x 32 by its nine regions (corners 100 x 40 resized to 28 x 12, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 4 frames, no mipmaps"
+   ],
+   "sha256": "f2115560daecb472a87020f8a25c6f98fb5131c7e7243564ae0508734f6983d0"
+  },
+  {
+   "out": "gfx/interface/zin/court/tablet_160x36.dds",
+   "sprite": "GFX_zin_court_tablet_160x36",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "ops": [
+    "frame 1: crop 51,130 1435 x 134",
+    "frame 2: crop 51,347 1435 x 134",
+    "frame 3: crop 51,559 1435 x 134",
+    "frame 4: crop 51,769 1435 x 134",
+    "each laid out at 160 x 36 by its nine regions (corners 100 x 40 resized to 28 x 12, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 4 frames, no mipmaps"
+   ],
+   "sha256": "fcf9cc15666487e689d316db35b2d06432fbe04ea5f5724e2b0ca9432529ff6f"
+  },
+  {
+   "out": "gfx/interface/zin/court/tablet_180x36.dds",
+   "sprite": "GFX_zin_court_tablet_180x36",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "ops": [
+    "frame 1: crop 51,130 1435 x 134",
+    "frame 2: crop 51,347 1435 x 134",
+    "frame 3: crop 51,559 1435 x 134",
+    "frame 4: crop 51,769 1435 x 134",
+    "each laid out at 180 x 36 by its nine regions (corners 100 x 40 resized to 28 x 12, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 4 frames, no mipmaps"
+   ],
+   "sha256": "5863ba1abc796b3b58db5cffadba9dfe79de24a40100db2fca7406eb316ac8e7"
+  },
+  {
+   "out": "gfx/interface/zin/court/tablet_260x40.dds",
+   "sprite": "GFX_zin_court_tablet_260x40",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "ops": [
+    "frame 1: crop 51,130 1435 x 134",
+    "frame 2: crop 51,347 1435 x 134",
+    "frame 3: crop 51,559 1435 x 134",
+    "frame 4: crop 51,769 1435 x 134",
+    "each laid out at 260 x 40 by its nine regions (corners 100 x 40 resized to 28 x 12, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 4 frames, no mipmaps"
+   ],
+   "sha256": "0a8eba64dfe647f9ffc3fb28fb8f74babc10fcc7c8f35681155443772f859585"
+  },
+  {
+   "out": "gfx/interface/zin/court/tablet_324x36.dds",
+   "sprite": "GFX_zin_court_tablet_324x36",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "ops": [
+    "frame 1: crop 51,130 1435 x 134",
+    "frame 2: crop 51,347 1435 x 134",
+    "frame 3: crop 51,559 1435 x 134",
+    "frame 4: crop 51,769 1435 x 134",
+    "each laid out at 324 x 36 by its nine regions (corners 100 x 40 resized to 28 x 12, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 4 frames, no mipmaps"
+   ],
+   "sha256": "23549a818f7e8f8cea1f81619a70b36174b6d360ff975a1d8f5d3161a706fba4"
+  },
+  {
+   "out": "gfx/interface/zin/court/tablet_508x99.dds",
+   "sprite": "GFX_zin_court_tablet_508x99",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "ops": [
+    "frame 1: crop 51,130 1435 x 134",
+    "frame 2: crop 51,347 1435 x 134",
+    "frame 3: crop 51,559 1435 x 134",
+    "frame 4: crop 51,769 1435 x 134",
+    "each laid out at 508 x 99 by its nine regions (corners 100 x 40 resized to 44 x 18, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 4 frames, no mipmaps"
+   ],
+   "sha256": "70f7b049e38ac6fff23c5f83e94f41df6ac11f6b0b9fc6e76b1789ce9abbe456"
+  },
+  {
+   "out": "gfx/interface/zin/court/tactic_button.dds",
+   "sprite": "GFX_preferred_tactic_button",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "ops": [
+    "frame 1: crop 51,130 1435 x 134",
+    "frame 2: crop 51,347 1435 x 134",
+    "frame 3: crop 51,559 1435 x 134",
+    "frame 4: crop 51,769 1435 x 134",
+    "each laid out at 96 x 46 by its nine regions (corners 100 x 40 resized to 28 x 12, edges and middle stretched; lanczos3)",
+    "dds A8R8G8B8, 4 frames, no mipmaps"
+   ],
+   "sha256": "d3f0ffc9e36911dd1c0ab62fcbbe9951ed70ffbc1cab4da1b2f842327d05286e"
+  }
+ ]
+}

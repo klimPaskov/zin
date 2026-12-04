@@ -1,0 +1,127 @@
+{
+ "schema": 1,
+ "groups": [
+  {
+   "tree": "shared_chorwyn",
+   "category": {
+    "id": "zin_kind_chorwyn_revel",
+    "icon": "GFX_idea_zin_feast_table",
+    "priority": 5,
+    "name": "The Revel and the Hills",
+    "desc": "The wild folk keep their year in cups: the revel on the high lawn, the vintage ride, the long song and the hallowing of a grove. Each deed is open once its focus is taken, and each adds to the fervour of the hills.",
+    "visible": [
+     "has_country_flag = zin_shared_chorwyn_poured"
+    ]
+   },
+   "loc": {
+    "zin_kind_chorwyn_revel_rested_tt": "No revel has been held in the last six months.",
+    "zin_kind_chorwyn_vintage_rested_tt": "No vintage ride has been made in the last six months.",
+    "zin_kind_chorwyn_song_rested_tt": "The long song has not been played in the last six months.",
+    "zin_kind_chorwyn_grove_rested_tt": "No grove has been hallowed in the last six months.",
+    "zin_kind_chorwyn_cups_tt": "The fervour of the hills stands above twenty cups."
+   },
+   "decisions": [
+    {
+     "id": "zin_kind_chorwyn_hold_a_revel",
+     "icon": "GFX_idea_zin_sun_flowers",
+     "name": "Hold a Revel",
+     "desc": "A fire is lit on the high lawn at dusk, the pipers take their places and by midnight the whole hill is dancing. In the morning a good many things are settled that nobody remembers discussing.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_chorwyn_revel_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_chorwyn_revel_rested_tt\n\tNOT = { has_country_flag = zin_kind_chorwyn_revel_held }\n}"
+     ],
+     "complete_effect": [
+      "add_stability = 0.05",
+      "add_to_variable = { zin_chorwyn_revel = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_chorwyn_ordered_revel }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_chorwyn_wild_revel }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_chorwyn_grand_revel }\n\tadd_to_variable = { zin_chorwyn_revel = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_chorwyn_revel_held\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8",
+      "modifier = {\n\tadd = 12\n\thas_stability < 0.55\n}"
+     ]
+    },
+    {
+     "id": "zin_kind_chorwyn_ride_for_the_vintage",
+     "icon": "GFX_idea_zin_corsair_raider",
+     "name": "Ride for the Vintage",
+     "desc": "The riders go down over the hills with skins and carts and a great deal of cheerful confidence, and come back a fortnight later with the wine, the stories and an unexplained goat.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_chorwyn_raids_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_chorwyn_vintage_rested_tt\n\tNOT = { has_country_flag = zin_kind_chorwyn_vintage_ridden }\n}",
+      "has_manpower > 400"
+     ],
+     "complete_effect": [
+      "add_equipment_to_stockpile = {\n\ttype = zin_arms_equipment\n\tamount = 50\n}",
+      "army_experience = 10",
+      "add_manpower = -100",
+      "add_to_variable = { zin_chorwyn_revel = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_chorwyn_quiet_raiders }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_chorwyn_loud_raiders }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_chorwyn_vintage_host }\n\tadd_to_variable = { zin_chorwyn_revel = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_chorwyn_vintage_ridden\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 5",
+      "modifier = {\n\tadd = 15\n\thas_war = yes\n}"
+     ]
+    },
+    {
+     "id": "zin_kind_chorwyn_play_the_long_song",
+     "icon": "GFX_idea_zin_hymn_choir",
+     "name": "Play the Long Song",
+     "desc": "The pipers go down to the market square at noon with the forty-verse song and play it through twice, and the townsfolk, who have never heard it, find that it ends rather well.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_chorwyn_pipe_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_chorwyn_song_rested_tt\n\tNOT = { has_country_flag = zin_kind_chorwyn_song_played }\n}"
+     ],
+     "complete_effect": [
+      "add_to_variable = { zin_chorwyn_revel = 5 }",
+      "add_stability = 0.05",
+      "if = {\n\tlimit = { has_idea = zin_shared_chorwyn_beast_songs }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_chorwyn_men_songs }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_chorwyn_great_song }\n\tadd_to_variable = { zin_chorwyn_revel = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_chorwyn_song_played\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8"
+     ]
+    },
+    {
+     "id": "zin_kind_chorwyn_hallow_a_grove",
+     "icon": "GFX_idea_zin_forest_ancient",
+     "name": "Hallow a Grove",
+     "desc": "A ring of old trees is hung with garlands and set apart, and the wardens walk the circle with horns. Nobody carries a weapon in it again, and nobody is quite sure how that was decided.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_chorwyn_groves_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_chorwyn_grove_rested_tt\n\tNOT = { has_country_flag = zin_kind_chorwyn_grove_hallowed }\n}",
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_chorwyn_cups_tt\n\tcheck_variable = { zin_chorwyn_revel > 20 }\n}"
+     ],
+     "complete_effect": [
+      "add_stability = 0.05",
+      "add_war_support = 0.05",
+      "add_to_variable = { zin_chorwyn_revel = 5 }",
+      "set_country_flag = {\n\tflag = zin_kind_chorwyn_grove_hallowed\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 5"
+     ]
+    }
+   ]
+  }
+ ]
+}

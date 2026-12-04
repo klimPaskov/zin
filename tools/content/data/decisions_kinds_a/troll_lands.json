@@ -1,0 +1,213 @@
+{
+  "tree": "shared_troll_lands",
+  "category": {
+    "id": "zin_kind_troll_lands_the_hold_and_the_dark",
+    "icon": "GFX_idea_zin_troll_club",
+    "priority": 5,
+    "name": "The Hold and the Dark",
+    "desc": "The hold has kept [?zin_shared_troll_lands_nights|0] nights of a hundred, and the dawn has caught [?zin_shared_troll_lands_stones|0] of its own. [?zin_shared_troll_lands_payers|0] villages and halls pay it to be left alone or to hire it. The dark is the hold's hour, and the first grey light is not.",
+    "visible": [
+      "has_country_flag = zin_shared_troll_lands_root"
+    ]
+  },
+  "loc": {
+    "zin_kind_troll_lands_tip_may_walk": "The hold has kept at least 10 Nights and no band is out in the dark.",
+    "zin_kind_troll_lands_tip_season": "Forest trolls walk in every season, and the ice trolls only in the cold season.",
+    "zin_kind_troll_lands_tip_winter": "The cold season is on the glaciers.",
+    "zin_kind_troll_lands_tip_not_abroad": "No band of the hold is out in the dark.",
+    "zin_kind_troll_lands_tip_nights_ten": "The hold has kept at least 10 Nights.",
+    "zin_kind_troll_lands_tip_nights_high": "The hold has kept at least 60 Nights.",
+    "zin_kind_troll_lands_tip_walk": "A band goes out for thirty days and Nights Kept rise with it, by 5 for a quiet band, 10 for the usual size and 15 for the whole hold. When it comes home the dawn may find it, and a stone is raised if it does.",
+    "zin_kind_troll_lands_tip_spoils": "Once in 150 days the walk brings home spoils: a larder for 90 days from the herds, a hundred arms and the neighbours' anger from the steadings, or a little army experience from an empty road. A larder from the walk is given only when no other timed spirit of the hold is running.",
+    "zin_kind_troll_lands_tip_spoils_ice": "Once in 150 days the walk brings home spoils: a larder for 90 days from the meat road, a hundred troll gear from the iron road (two hundred once the Ice Road is open), or a little army experience from an empty one. A larder from the walk is given only when no other timed spirit of the hold is running.",
+    "zin_kind_troll_lands_tip_great_walk": "The whole hold goes out for thirty days whatever its usual manner of walking, and Nights Kept rise by 15. The dawn finds a band three times in four. The Night Host is renewed for half a year. Only one timed spirit of the hold runs at a time, and the newest takes the place of the rest.",
+    "zin_kind_troll_lands_tip_come_down": "A band comes down from the ice for thirty days and Nights Kept rise with it, by 10 for the usual size. When it comes home the dawn may find it. A hold that goes sleepless through the summer leaves a stone on the ice each time.",
+    "zin_kind_troll_lands_tip_come_down_whole": "The weighed hold comes down whole for thirty days and Nights Kept rise by 15. The dawn finds a band three times in four. The hold gains 15 army experience. A hold that goes sleepless through the summer leaves a stone on the ice each time.",
+    "zin_kind_troll_lands_tip_stones_five": "The dawn has caught at least 5 of the hold.",
+    "zin_kind_troll_lands_tip_wake": "A Wake for a Stone lasts 90 days. Where the stones stand on the border the Stone Vigil keeps them watched for half a year in its place, and where they stand at the gate the elders give 25 authority. With the Ring raised the hold gains 10 army experience. Only one timed spirit of the hold runs at a time, and the newest takes the place of the rest.",
+    "zin_kind_troll_lands_tip_payers_five": "At least 5 villages and halls pay the hold.",
+    "zin_kind_troll_lands_tip_feast": "The Larder Full lasts half a year, or a whole year once the smokehouses stand. Only one timed spirit of the hold runs at a time, and the newest takes the place of the rest.",
+    "zin_kind_troll_lands_tip_hire_open": "The hold stands open to hire.",
+    "zin_kind_troll_lands_tip_captains": "The realms that hire the hold think the better of it, both ways, and the villages and halls that pay it rise by 1. Once the captains are known the bands are abroad for a year. Only one timed spirit of the hold runs at a time, and the newest takes the place of the rest."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_troll_lands_walk_by_night",
+      "icon": "GFX_idea_zin_wild_hunt",
+      "name": "Walk by Night",
+      "desc": "When the sun is well down, a band of the hold goes out over the ridge to see what the neighbours have left lying about. The band is under strict orders to be home before the light, which the trolls take very much to heart, having seen what happens to the ones who are not.",
+      "cost": 25,
+      "visible": [
+        "has_country_flag = zin_shared_troll_lands_walks_open",
+        "NOT = { has_country_flag = zin_shared_troll_lands_shell_open }",
+        "NOT = { has_country_flag = zin_shared_troll_lands_settled }"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_troll_lands_tip_may_walk\n\tzin_shared_troll_lands_may_walk = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_troll_lands_tip_season\n\tOR = {\n\t\tNOT = {\n\t\t\tOR = {\n\t\t\t\toriginal_tag = VST\n\t\t\t\toriginal_tag = TRR\n\t\t\t\toriginal_tag = SHH\n\t\t\t\toriginal_tag = TIN\n\t\t\t}\n\t\t}\n\t\thas_global_flag = zin_cold_winter_season\n\t}\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tzin_shared_troll_lands_walk_out = yes\n\tif = {\n\t\tlimit = { NOT = { has_country_flag = zin_kind_troll_lands_spoils_rested } }\n\t\tset_country_flag = { flag = zin_kind_troll_lands_spoils_rested days = 150 }\n\t\tif = {\n\t\t\tlimit = { has_country_flag = zin_shared_troll_lands_raids_herds }\n\t\t\tzin_shared_troll_lands_hour_larder_full_90 = yes\n\t\t}\n\t\telse_if = {\n\t\t\tlimit = { has_country_flag = zin_shared_troll_lands_raids_steadings }\n\t\t\tset_temp_variable = { zin_kd_amount = constant:zin_kind_equipment.troll_steadings_arms }\n\t\t\tadd_equipment_to_stockpile = {\n\t\t\t\ttype = zin_arms_equipment\n\t\t\t\tamount = zin_kd_amount\n\t\t\t}\n\t\t\tzin_shared_troll_lands_neighbours_raided = yes\n\t\t}\n\t\telse = { army_experience = 10 }\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_troll_lands_tip_walk",
+        "custom_effect_tooltip = zin_kind_troll_lands_tip_spoils"
+      ],
+      "days_remove": 60,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tzin_shared_troll_lands_nights_low = no\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_troll_lands_the_great_walk",
+      "icon": "GFX_idea_zin_war_drums",
+      "name": "The Great Walk",
+      "desc": "On the longest nights the whole hold goes out together, down to the last grandmother, and the valleys below hear it a long way off. The drums are meant to give the neighbours time to find somewhere else to be.",
+      "cost": 50,
+      "visible": [
+        "has_country_flag = zin_shared_troll_lands_night_masters",
+        "has_country_flag = zin_shared_troll_lands_walks_open",
+        "NOT = { has_country_flag = zin_shared_troll_lands_settled }"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_troll_lands_tip_nights_high\n\tzin_shared_troll_lands_nights_high = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_troll_lands_tip_not_abroad\n\tNOT = { has_country_flag = zin_shared_troll_lands_abroad }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_troll_lands_tip_season\n\tOR = {\n\t\tNOT = {\n\t\t\tOR = {\n\t\t\t\toriginal_tag = VST\n\t\t\t\toriginal_tag = TRR\n\t\t\t\toriginal_tag = SHH\n\t\t\t\toriginal_tag = TIN\n\t\t\t}\n\t\t}\n\t\thas_global_flag = zin_cold_winter_season\n\t}\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tset_temp_variable = { zin_kind_quiet_was = 0 }\n\tset_temp_variable = { zin_kind_whole_was = 0 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_troll_lands_quiet_bands }\n\t\tset_temp_variable = { zin_kind_quiet_was = 1 }\n\t\tclr_country_flag = zin_shared_troll_lands_quiet_bands\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_troll_lands_hold_walks }\n\t\tset_temp_variable = { zin_kind_whole_was = 1 }\n\t}\n\tset_country_flag = zin_shared_troll_lands_hold_walks\n\tzin_shared_troll_lands_walk_out = yes\n\tif = {\n\t\tlimit = { check_variable = { zin_kind_whole_was = 0 } }\n\t\tclr_country_flag = zin_shared_troll_lands_hold_walks\n\t}\n\tif = {\n\t\tlimit = { check_variable = { zin_kind_quiet_was = 1 } }\n\t\tset_country_flag = zin_shared_troll_lands_quiet_bands\n\t}\n}",
+        "zin_shared_troll_lands_hour_night_host_180 = yes",
+        "custom_effect_tooltip = zin_kind_troll_lands_tip_great_walk"
+      ],
+      "days_remove": 365,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 25\n\thas_war = no\n}",
+        "modifier = {\n\tadd = 65\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_troll_lands_come_down_from_the_ice",
+      "icon": "GFX_idea_zin_snow_peak",
+      "name": "Come Down from the Ice",
+      "desc": "In the cold season the ice trolls come down from the glaciers in a long grey line, the snow keeping the sun off for most of the day. They walk quickly and rather early, and the carters of the lowlands have learned to be elsewhere.",
+      "cost": 25,
+      "visible": [
+        "has_country_flag = zin_shared_troll_lands_shell_open",
+        "NOT = { has_country_flag = zin_shared_troll_lands_long_dark_masters }"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_troll_lands_tip_winter\n\thas_global_flag = zin_cold_winter_season\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_troll_lands_tip_not_abroad\n\tNOT = { has_country_flag = zin_shared_troll_lands_abroad }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_troll_lands_tip_nights_ten\n\tcheck_variable = { zin_shared_troll_lands_nights > 9 }\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tzin_shared_troll_lands_walk_out = yes\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_troll_lands_sleepless }\n\t\tset_temp_variable = { zin_arg_value = 1 }\n\t\tzin_shared_troll_lands_dawn_catches = yes\n\t}\n\tif = {\n\t\tlimit = { NOT = { has_country_flag = zin_kind_troll_lands_spoils_rested } }\n\t\tset_country_flag = { flag = zin_kind_troll_lands_spoils_rested days = 150 }\n\t\tif = {\n\t\t\tlimit = { has_country_flag = zin_shared_troll_lands_pay_meat }\n\t\t\tzin_shared_troll_lands_hour_larder_full_90 = yes\n\t\t}\n\t\telse_if = {\n\t\t\tlimit = { has_country_flag = zin_shared_troll_lands_pay_iron }\n\t\t\tset_temp_variable = { zin_kd_amount = constant:zin_kind_equipment.troll_pay_iron_gear }\n\t\t\tadd_equipment_to_stockpile = {\n\t\t\t\ttype = zin_troll_gear_equipment\n\t\t\t\tamount = zin_kd_amount\n\t\t\t}\n\t\t\tif = {\n\t\t\t\tlimit = { has_country_flag = zin_shared_troll_lands_winter_road }\n\t\t\t\tset_temp_variable = { zin_kd_amount = constant:zin_kind_equipment.troll_winter_road_gear }\n\t\t\t\tadd_equipment_to_stockpile = {\n\t\t\t\t\ttype = zin_troll_gear_equipment\n\t\t\t\t\tamount = zin_kd_amount\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\telse = { army_experience = 10 }\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_troll_lands_tip_come_down",
+        "custom_effect_tooltip = zin_kind_troll_lands_tip_spoils_ice"
+      ],
+      "days_remove": 60,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\thas_global_flag = zin_cold_winter_season\n\tzin_shared_troll_lands_nights_low = no\n}",
+        "modifier = {\n\tfactor = 0\n\tNOT = { has_global_flag = zin_cold_winter_season }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_troll_lands_come_down_in_the_long_dark",
+      "icon": "GFX_idea_zin_frozen_gate",
+      "name": "Come Down in the Long Dark",
+      "desc": "The weighed hold comes down whole, heaviest first, and the lowland roads empty well before it arrives. By the time the thaw is talked of the ice trolls are home again and a good deal better fed.",
+      "cost": 50,
+      "visible": [
+        "has_country_flag = zin_shared_troll_lands_long_dark_masters"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_troll_lands_tip_winter\n\thas_global_flag = zin_cold_winter_season\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_troll_lands_tip_not_abroad\n\tNOT = { has_country_flag = zin_shared_troll_lands_abroad }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_troll_lands_tip_nights_ten\n\tcheck_variable = { zin_shared_troll_lands_nights > 9 }\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_troll_lands_sleepless }\n\t\tset_temp_variable = { zin_arg_value = 1 }\n\t\tzin_shared_troll_lands_dawn_catches = yes\n\t}\n\tif = {\n\t\tlimit = { NOT = { has_country_flag = zin_kind_troll_lands_spoils_rested } }\n\t\tset_country_flag = { flag = zin_kind_troll_lands_spoils_rested days = 150 }\n\t\tif = {\n\t\t\tlimit = { has_country_flag = zin_shared_troll_lands_pay_meat }\n\t\t\tzin_shared_troll_lands_hour_larder_full_90 = yes\n\t\t}\n\t\telse_if = {\n\t\t\tlimit = { has_country_flag = zin_shared_troll_lands_pay_iron }\n\t\t\tset_temp_variable = { zin_kd_amount = constant:zin_kind_equipment.troll_pay_iron_gear }\n\t\t\tadd_equipment_to_stockpile = {\n\t\t\t\ttype = zin_troll_gear_equipment\n\t\t\t\tamount = zin_kd_amount\n\t\t\t}\n\t\t\tif = {\n\t\t\t\tlimit = { has_country_flag = zin_shared_troll_lands_winter_road }\n\t\t\t\tset_temp_variable = { zin_kd_amount = constant:zin_kind_equipment.troll_winter_road_gear }\n\t\t\t\tadd_equipment_to_stockpile = {\n\t\t\t\t\ttype = zin_troll_gear_equipment\n\t\t\t\t\tamount = zin_kd_amount\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\telse = { army_experience = 10 }\n\t}\n}",
+        "hidden_effect = {\n\tset_temp_variable = { zin_kind_quiet_was = 0 }\n\tset_temp_variable = { zin_kind_whole_was = 0 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_troll_lands_quiet_bands }\n\t\tset_temp_variable = { zin_kind_quiet_was = 1 }\n\t\tclr_country_flag = zin_shared_troll_lands_quiet_bands\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_troll_lands_hold_walks }\n\t\tset_temp_variable = { zin_kind_whole_was = 1 }\n\t}\n\tset_country_flag = zin_shared_troll_lands_hold_walks\n\tzin_shared_troll_lands_walk_out = yes\n\tif = {\n\t\tlimit = { check_variable = { zin_kind_whole_was = 0 } }\n\t\tclr_country_flag = zin_shared_troll_lands_hold_walks\n\t}\n\tif = {\n\t\tlimit = { check_variable = { zin_kind_quiet_was = 1 } }\n\t\tset_country_flag = zin_shared_troll_lands_quiet_bands\n\t}\n}",
+        "army_experience = 15",
+        "custom_effect_tooltip = zin_kind_troll_lands_tip_come_down_whole",
+        "custom_effect_tooltip = zin_kind_troll_lands_tip_spoils_ice"
+      ],
+      "days_remove": 60,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\thas_global_flag = zin_cold_winter_season\n\tzin_shared_troll_lands_nights_low = no\n}",
+        "modifier = {\n\tadd = 20\n\thas_war = yes\n}",
+        "modifier = {\n\tfactor = 0\n\tNOT = { has_global_flag = zin_cold_winter_season }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_troll_lands_hold_a_wake",
+      "icon": "GFX_idea_zin_grave_field",
+      "name": "Hold a Wake",
+      "desc": "Each stone the dawn has caught is heaped, named and sung over by the troll who knew it longest, who is allowed to take as long as he likes. The trolls will tell you it is the only time they are in no hurry for the evening.",
+      "cost": 25,
+      "visible": [
+        "has_country_flag = zin_shared_troll_lands_wake_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_troll_lands_tip_stones_five\n\tzin_shared_troll_lands_stones_stand = yes\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_troll_lands_hour_dawn_mourning = yes",
+        "hidden_effect = {\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_troll_lands_border_stones }\n\t\tzin_shared_troll_lands_hour_stone_vigil_180 = yes\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_troll_lands_gate_stones }\n\t\tadd_political_power = 25\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_troll_lands_stone_ring }\n\t\tarmy_experience = 10\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_troll_lands_tip_wake"
+      ],
+      "days_remove": 180,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tzin_shared_troll_lands_stones_stand = yes\n}",
+        "modifier = {\n\tadd = 20\n\tzin_shared_troll_lands_stones_ring = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_troll_lands_feast_on_the_toll",
+      "icon": "GFX_idea_zin_feast_table",
+      "name": "Feast on the Toll",
+      "desc": "The oxen of the toll are brought up to the smokehouses, and the hold sits down to the first full meal it has had in a month, with the villages that paid for it invited to watch from the road. Few of them accept.",
+      "cost": 25,
+      "visible": [
+        "has_country_flag = zin_shared_troll_lands_toll_set"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_troll_lands_tip_payers_five\n\tcheck_variable = { zin_shared_troll_lands_payers > 4 }\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_troll_lands_smokehouses }\n\t\tzin_shared_troll_lands_hour_larder_full_365 = yes\n\t}\n\telse = {\n\t\tzin_shared_troll_lands_hour_larder_full_180 = yes\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_troll_lands_tip_feast"
+      ],
+      "days_remove": 365,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_shared_troll_lands_payers > 4 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_troll_lands_send_the_captains_out",
+      "icon": "GFX_idea_zin_lone_sword",
+      "name": "Send the Captains Out",
+      "desc": "The hold's captains go down to the hirers' halls with their best clubs oiled and their manners tied up in a sack, and the hirers, who have heard the stories, ask them to wait outside until someone has fetched the steward.",
+      "cost": 25,
+      "visible": [
+        "has_country_flag = zin_shared_troll_lands_hire_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_troll_lands_tip_hire_open\n\tzin_shared_troll_lands_open_to_hire = yes\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tzin_shared_troll_lands_hirers_pleased = yes\n\tset_temp_variable = { zin_arg_value = 1 }\n\tzin_shared_troll_lands_add_payers = yes\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_troll_lands_captains_known }\n\t\tzin_shared_troll_lands_hour_bands_abroad = yes\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_troll_lands_tip_captains"
+      ],
+      "days_remove": 365,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 25\n\thas_war = no\n}"
+      ]
+    }
+  ]
+}

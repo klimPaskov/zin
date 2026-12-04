@@ -1,0 +1,69 @@
+{
+ "note": "The hunters on Einar's road (owner K138 and K139; design: docs/plans/einar_watch/k138_hunters.md, proposed). After the naming and before the Return, each move may bring a hunt: one of four kinds, each at most per_kind times, never two within cooldown days. The host answers; the roll weighs foiled (foil, the guard and what the Company brings against this kind), wounded and a companion fallen. The hunters never take or kill him (K138: Aurevan keeps failing).",
+ "constants": {
+  "chance": 40,
+  "cooldown": 90,
+  "per_kind": 2,
+  "foil": 40,
+  "wound": 30,
+  "companion": 30,
+  "guard": 30,
+  "guard_cost": 25,
+  "bait": -20,
+  "pay_lord": 40,
+  "pay_lord_cost": 50,
+  "hedge_wise": 25,
+  "hedge_wise_cost": 25,
+  "scatter": 30,
+  "blade": 15,
+  "guide": 15,
+  "wizard": 60,
+  "lore": 20,
+  "band": 20,
+  "envoy": 10,
+  "outcome_days": 5,
+  "last_stage": 9,
+  "scatter_stability": 0.03,
+  "scatter_regard": 10,
+  "bottled": 20
+ },
+ "kinds": [
+  {
+   "key": "knives",
+   "id": 1,
+   "weight": 30,
+   "first": 230,
+   "outcome": 231,
+   "part": "blade",
+   "against": "blade",
+   "bottled": true
+  },
+  {
+   "key": "lords",
+   "id": 2,
+   "weight": 30,
+   "first": 232,
+   "outcome": 233,
+   "part": "guide",
+   "against": "guide"
+  },
+  {
+   "key": "pact",
+   "id": 3,
+   "weight": 20,
+   "first": 234,
+   "outcome": 235,
+   "part": "wizard",
+   "against": "wizard",
+   "bottled": true
+  },
+  {
+   "key": "faithful",
+   "id": 4,
+   "weight": 20,
+   "first": 236,
+   "outcome": 237,
+   "against": "bands"
+  }
+ ]
+}

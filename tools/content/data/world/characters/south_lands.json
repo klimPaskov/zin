@@ -1,0 +1,1723 @@
+[
+  {
+    "tag": "WAH",
+    "key": "wahatud",
+    "name": "Wahatud",
+    "stance": "zin_wild_freeholds",
+    "stanceNote": "No row in countries.csv; a league of well-clans that never joins a war reads as Freeholds. Owner to confirm.",
+    "court": "standard",
+    "ruler": {
+      "id": "WAH_zin_ruler",
+      "name": "Alod ben Nurud, Keeper of the Moot",
+      "given": "Alod",
+      "house": "of the Zahui well",
+      "title": {
+        "native": null,
+        "english": "Keeper of the Well-Moot"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6772,
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_keeper_of_the_moot",
+        "zin_trait_well_lord"
+      ],
+      "bio": "Alod bat Nurud of the Zahui well holds the keeping of the Well-Moot this year, chosen at Biir-Raab from a different clan, as every Keeper is. He keeps the oath the clan-fathers swore after the War of the Poisoned Wells, with water in their mouths so that no one could lie while swearing: no clan may close or poison a well, and every quarrel over water goes to the Moot. His league never joins a war, always gives water to refugees before asking their names, and sells it by the skin to every caravan that is not fleeing.",
+      "portrait": {
+        "appearance": "A sun-browned, calm-eyed desert man with silver rings in his ears and a weathered smile.",
+        "dress": "Pale wrapped robes and a blue head-cloth, a water-skin of the Moot on a cord, a palm-wood staff.",
+        "colours": "Oasis green (#3a8a7a), dune pale (#e8d8a8), date brown (#8a6a3a)."
+      },
+      "canon": "H"
+    },
+    "heir": {
+      "note": "No heir: the Well-Moot chooses a Keeper each year from a different clan.",
+      "succession": "Elective, yearly (the Well-Moot)."
+    },
+    "advisors": [
+      {
+        "id": "zin_wahatud_guides",
+        "name": "Tumar of Wahat-Rakh",
+        "given": "Tumar",
+        "office": "Master of the Guides' School",
+        "gender": "male",
+        "people": "men",
+        "born": 6764,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_master_of_scouts"
+        ],
+        "role": "Teaches the guides of the red oasis, the only people who cross the dune sea without fear, and leaves water on the Angels' Dune each month and asks nothing for it.",
+        "portrait": "A lean old guide with a staff and a water-skin, squinting at the dunes.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_wahatud_mothers",
+        "name": "Alodim ben Shinud, Clan-Father",
+        "given": "Alodim",
+        "office": "Eldest of the Clan-Fathers",
+        "gender": "male",
+        "people": "men",
+        "born": 6750,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Grandson of Yarah bat Kersud, who wrote the oath of the Well-Moot, and the clan-father who reminds each Keeper of it.",
+        "portrait": "A very old man in dark robes with a cup of water held in both hands.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_wahatud_water",
+        "name": "Nurak the Water-Seller",
+        "given": "Nurak",
+        "office": "Seller of Water to the Caravans",
+        "gender": "male",
+        "people": "men",
+        "born": 6771,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Sells water by the skin to caravans that are not refugees, and has never once sold it to one that was.",
+        "portrait": "A merchant beside a line of full water-skins.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_wahatud_riders",
+        "name": "Barqud of the Four Strings",
+        "given": "Barqud",
+        "office": "Captain of the Well Riders",
+        "gender": "male",
+        "people": "men",
+        "born": 6776,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "desert_fox"
+        ],
+        "role": "Leads the camel riders who keep the four strings of wells, and has never yet been sent to a war.",
+        "portrait": "A camel rider in pale robes with a spear.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_wahatud_dunes",
+        "name": "Alodiq of the Dune Roads",
+        "given": "Alodiq",
+        "office": "Warden of the Dune Roads",
+        "gender": "male",
+        "people": "men",
+        "born": 6782,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "desert_fox",
+          "trickster"
+        ],
+        "role": "Keeps the dune roads open and knows where the sand golems sleep.",
+        "portrait": "A veiled guide with a staff on a dune crest.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "SHC",
+    "key": "shachihata",
+    "name": "Shachihata",
+    "stance": "zin_shadow_dread",
+    "stanceNote": "No countries.csv row (roster addition): a demon march that answers to no lord of the Nether (behaviour H); the builder's default for demons. Its pact-rite would also suit Worship-Cult, which no court uses yet.",
+    "court": "standard",
+    "ruler": {
+      "id": "SHC_zin_ruler",
+      "name": "The Ash-Named Warden",
+      "given": "Ash-Named",
+      "title": {
+        "native": "Vorath-Ashkar",
+        "english": "Warden of the Burning Rim"
+      },
+      "gender": "male",
+      "people": "demons",
+      "stance": "zin_shadow_dread",
+      "traits": [
+        "zin_trait_pact_lord",
+        "zin_trait_secluded_eldest"
+      ],
+      "bio": "The strongest of the Shachihata holds the march along the rim where the Line of Sun burns, and the pact-heralds burned this warden's name on the Ash Night so that no mouth can speak it, as they burn every new warden's. He answers to no lord of the Nether, takes no allies, keeps the forts of the burning rim and hunts thralls only from what strays to their foot, and he swears the march's oaths in blood and ash on the rim wall at dawn, when the sun runs along the cliff-line before it rises clear. What the march holds the rim against, and for whom, the caravans of the south have never learned, and the warden has never told them.",
+      "portrait": {
+        "appearance": "A towering, gaunt demon with brick-red withered skin over a spiked, skull-like face, a lipless grin of ugly teeth, two great curved black horns and bat wings, with a small chained thrall at the lower edge for scale; not a red muscular man.",
+        "dress": "A plain iron circlet set between the horns and a dark mantle.",
+        "colours": "Ember black (#1c1716), pact gold (#c99a3a), dawn red (#a7352a)."
+      },
+      "canon": "P",
+      "note": "The roots have each new warden's name burned on the Ash Night, so the warden is shown by the byname his neighbours give him and no personal name is invented. The scholars' belief that the Shachihata were angels stays attributed (knowledge layer C19)."
+    },
+    "heir": {
+      "id": "zin_shachihata_vazrek",
+      "name": "Vazrek of the Dawn Wall",
+      "given": "Vazrek",
+      "office": "Second of the March",
+      "gender": "male",
+      "people": "demons",
+      "traits": [
+        "zin_trait_pact_lord"
+      ],
+      "role": "The strongest of the Shachihata after the warden, who keeps the dawn wall where the oaths are sworn; if he ever holds the march, the heralds will burn his name as well.",
+      "succession": "The strongest holds the march; the pact-heralds burn each new warden's name on the Ash Night.",
+      "portrait": "A towering demon with ram-curled horns, red skin stretched over bone and a lipless grin.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_shachihata_khezuum",
+        "name": "Khezuum the Pact-Herald",
+        "given": "Khezuum",
+        "office": "Pact-Herald of the March",
+        "gender": "male",
+        "people": "demons",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_pact_broker"
+        ],
+        "role": "Burns each new warden's name on the Ash Night and keeps every Shachihata's pact and pact-name, which only the pact knows and the herald does not say.",
+        "portrait": "A demon with long curved black horns, brick-red withered skin and rotten fangs.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_shachihata_ozrath",
+        "name": "Ozrath of the Foot",
+        "given": "Ozrath",
+        "office": "Taker of Strays",
+        "gender": "male",
+        "people": "demons",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Takes the march's thralls from whatever strays to the foot of the rim, and never from anything that stays away.",
+        "portrait": "A demon with broken stumps of horns and dark crimson cracked skin.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_shachihata_urzael",
+        "name": "Urzael of the Dawn",
+        "given": "Urzael",
+        "office": "Watcher of the Dawn Rim",
+        "gender": "male",
+        "people": "demons",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_warden_of_beacons"
+        ],
+        "role": "Watches the rim at every dawn, when the sun runs along the cliff-line, and marks whatever has crossed in the night.",
+        "portrait": "A demon with two short black horns, a wide mouth of jagged fangs and a scarred cheek.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_shachihata_thaavek",
+        "name": "Thaavek of the Rim Forts",
+        "given": "Thaavek",
+        "office": "Keeper of the Rim Forts",
+        "gender": "male",
+        "people": "demons",
+        "type": "field_marshal",
+        "skill": {
+          "level": 4,
+          "attack": 3,
+          "defense": 4,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "unyielding_defender",
+          "defensive_doctrine"
+        ],
+        "role": "Keeps the forts along the burning rim, on whose gates the gold sign is drawn in one unbroken stroke.",
+        "portrait": "A towering demon with ram-curled horns and a burn scar over the jaw.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_shachihata_nazruum",
+        "name": "Nazruum the Burning",
+        "given": "Nazruum",
+        "office": "Captain of the March",
+        "gender": "male",
+        "people": "demons",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "offensive_doctrine",
+          "harsh_leader"
+        ],
+        "role": "Leads the march's few against whatever comes up to the rim, and fights for the rim and for nothing else.",
+        "portrait": "A demon with dark crimson skin, ram-curled horns and a crooked, flattened nose.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "ATS",
+    "key": "atssuun",
+    "name": "Atssuun",
+    "stance": "zin_wild_tribes",
+    "stanceNote": "No countries.csv row (roster addition): scorpion bands that hold the oasis road by the Tithe of Nights (behaviour R).",
+    "court": "standard",
+    "ruler": {
+      "id": "ATS_zin_ruler",
+      "name": "Ilkhessaq Sulanii",
+      "given": "Ilkhessaq",
+      "house": "Sulanii",
+      "title": {
+        "native": "Tuqir",
+        "english": "Leader of the Longest Roof"
+      },
+      "gender": "male",
+      "people": "suunaq",
+      "stance": "zin_wild_tribes",
+      "traits": [
+        "zin_trait_warband_chief",
+        "zin_trait_caravan_broker"
+      ],
+      "bio": "Ilkhessaq led the last good night march of the north margin of the dune sea, and his band has cut the most notches in its burrow roof, one for every march, so the bands of Atssuun follow him where the sand meets the oasis road. A caravan that pays the Tithe of Nights, a share of its water and salt, crosses his margin untouched, and one that does not is found in the spring. Wahatud gives water to every stranger and Ilkhessaq takes his share of what that water carries, which the Well-Moot has never once called theft and never once called a tax.",
+      "portrait": {
+        "appearance": "A scorpion nomad with a dark brown chitin face with pale joints, four small black eyes and curved mandibles, a barbed tail curling over one shoulder; not a man in a costume.",
+        "dress": "A black veil hung with cowrie shells and strings of beads.",
+        "colours": "Dusk red (#9a3a2e), sand gold (#c9a45a), burrow black (#1d1a17)."
+      },
+      "canon": "P",
+      "note": "Sulanii is a line of the open sand (Dune Speech -ii)."
+    },
+    "heir": {
+      "id": "zin_atssuun_nusraq",
+      "name": "Nusraq Sulanii",
+      "given": "Nusraq",
+      "house": "Sulanii",
+      "office": "Leader of the Second Roof",
+      "gender": "male",
+      "people": "suunaq",
+      "traits": [
+        "zin_trait_warband_chief"
+      ],
+      "role": "Leads the band with the second longest roof, which cuts a notch on every night it can find a reason to march.",
+      "succession": "The bands follow whoever led the last good night march, and the band with the longest roof leads.",
+      "portrait": "A scorpion nomad with grey sand-chitin and a faded blue veil.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_atssuun_teskhool",
+        "name": "Teskhool of the Notches",
+        "given": "Teskhool",
+        "office": "Keeper of the Roof-Notches",
+        "gender": "male",
+        "people": "suunaq",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_tally_keeper"
+        ],
+        "role": "Keeps the notched roofs of the oldest burrows, which are the bands' only histories and hold more notches than any band can count.",
+        "portrait": "A scorpion nomad with dark brown chitin, pale joints and an ochre veil.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_atssuun_sulkhaq",
+        "name": "Sulkhaq of the Tithe",
+        "given": "Sulkhaq",
+        "office": "Taker of the Tithe of Nights",
+        "gender": "male",
+        "people": "suunaq",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Takes the Tithe of Nights from each caravan in water and salt, and measures the water more carefully than the salt.",
+        "portrait": "A scorpion nomad with brown chitin and a black veil threaded with silver.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_atssuun_huraq",
+        "name": "Huraq of the Dew",
+        "given": "Huraq",
+        "office": "Keeper of the Dew-Sting",
+        "gender": "male",
+        "people": "suunaq",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Tells the story of the leader who gave the one drop of dew from his sting to the youngest, and keeps the bands alive on very little.",
+        "portrait": "A scorpion nomad with grey chitin and a bronze-capped tail.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_atssuun_ostuun",
+        "name": "Ostuun of the Margin",
+        "given": "Ostuun",
+        "office": "Captain of the Night Marches",
+        "gender": "male",
+        "people": "suunaq",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "desert_fox",
+          "ambusher"
+        ],
+        "role": "Leads the night marches across the margin and raises his tail above the dune so that the band can follow it against the stars.",
+        "portrait": "A scorpion nomad with dark chitin and a raised barbed tail.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_atssuun_ilsuun",
+        "name": "Ilsuun of the Oasis Road",
+        "given": "Ilsuun",
+        "office": "Keeper of the Oasis Road",
+        "gender": "male",
+        "people": "suunaq",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "desert_fox",
+          "organizer"
+        ],
+        "role": "Holds the stretch of the oasis road that the bands took for their own, and knows to the cup what each caravan owes.",
+        "portrait": "A scorpion nomad with grey sand-chitin and a faded blue veil.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "LBS",
+    "key": "lebshiin",
+    "name": "Lebshiin",
+    "stance": "zin_wild_seclusion",
+    "stanceNote": "No countries.csv row (roster addition): glass-born of one great strike who do not bargain (behaviour H).",
+    "court": "standard",
+    "ruler": {
+      "id": "LBS_zin_ruler",
+      "name": "Kresiil, First of the Great Strike",
+      "given": "Kresiil",
+      "title": {
+        "native": "Ilorserun",
+        "english": "First of the Great Strike of Lebshiin"
+      },
+      "gender": "none",
+      "people": "hoolshiin",
+      "stance": "zin_wild_seclusion",
+      "traits": [
+        "zin_trait_secluded_eldest",
+        "zin_trait_marcher_lord"
+      ],
+      "bio": "Kresiil was the first to rise from the great strike of the white dunes at the Hardtmuth foot, the night when the whole dune lit from within and was one clear sheet for the space of a breath, and the glass-born of that strike have followed it since. It trusts nobody who did not stand in that light, and every new glass-born of Lebshiin is shown the crack of the strike in a plate of fused sand on the morning it first stands. It does not bargain, and the sand-diggers of Miaed who come back from its dunes come back with a missing tool, never with a missing hand.",
+      "portrait": {
+        "appearance": "A glass-born of faceted amber crystal veined with gold light, a smooth flat face with no nose or mouth and two glowing eye slits; not a man in a glass mask.",
+        "dress": "A thin gold circlet grown into the brow.",
+        "colours": "Glass white (#f2efe8), desert gold (#d8b45c), amber (#c27a26)."
+      },
+      "canon": "P",
+      "note": "The glass-born show no sex in their pictures, so the court gives no sex and the text says \"it\"."
+    },
+    "heir": {
+      "id": "zin_lebshiin_siilra",
+      "name": "Siilra, Second of the Strike",
+      "given": "Siilra",
+      "office": "Second to Rise from the Great Strike",
+      "gender": "none",
+      "people": "hoolshiin",
+      "traits": [
+        "zin_trait_secluded_eldest"
+      ],
+      "role": "Rose second from the great strike, and keeps the plate of fused sand over the cairn at the dune's edge, past which the caravans of Miaed do not go.",
+      "succession": "The glass-born of one strike follow the first to rise from it; if the first is broken, they follow the second.",
+      "portrait": "A glass-born of smoked dark glass with white veins and a crack across one cheek.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_lebshiin_masool",
+        "name": "Masool of the Plate",
+        "given": "Masool",
+        "office": "Keeper of the Strike-Plate",
+        "gender": "none",
+        "people": "hoolshiin",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Shows each new glass-born the crack in the plate of fused sand on the morning it first stands, and tells it nothing else.",
+        "portrait": "A glass-born of clear faceted crystal with blue veins.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_lebshiin_ooshiil",
+        "name": "Ooshiil of the Storm Season",
+        "given": "Ooshiil",
+        "office": "Listener to the Strikes",
+        "gender": "none",
+        "people": "hoolshiin",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_warden_of_beacons"
+        ],
+        "role": "Listens to the dune ring like a bell with each strike of the Storm Season and knows where every new glass-born will stand.",
+        "portrait": "A glass-born of amber crystal with a chipped brow.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_lebshiin_oolimar",
+        "name": "Oolimar of the Tools",
+        "given": "Oolimar",
+        "office": "Keeper of the Taken Tools",
+        "gender": "none",
+        "people": "hoolshiin",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Keeps the spades and sieves taken from the sand-diggers who dig too near, and has a great many more of them than Lebshiin has any use for.",
+        "portrait": "A glass-born of smoked dark glass with white light veins.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_lebshiin_liinosh",
+        "name": "Liinosh of the White Dunes",
+        "given": "Liinosh",
+        "office": "Keeper of the White Dunes",
+        "gender": "none",
+        "people": "hoolshiin",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine",
+          "desert_fox"
+        ],
+        "role": "Holds the white dunes over the glass, where a digger's spade finds the realm's kin a hand below the sand.",
+        "portrait": "A glass-born of clear crystal with lightning veins.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_lebshiin_tooriil",
+        "name": "Tooriil of the Sheet",
+        "given": "Tooriil",
+        "office": "Captain of the Glass Sheet",
+        "gender": "none",
+        "people": "hoolshiin",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "ambusher",
+          "unyielding_defender"
+        ],
+        "role": "Stands among the risen glass of the dune with the others of the strike, so still by day that a party walks among them before it sees them.",
+        "portrait": "A glass-born of amber glass with gold veins and white glowing eyes.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "ASH",
+    "key": "ashnuur",
+    "name": "Ashnuur",
+    "stance": "zin_wild_tribes",
+    "stanceNote": "No countries.csv row (roster addition): salamander raiders who call a raid a spreading of the fire (behaviour R).",
+    "court": "standard",
+    "ruler": {
+      "id": "ASH_zin_ruler",
+      "name": "Riskush of the Feskitioth",
+      "given": "Riskush",
+      "house": "the Feskitioth",
+      "title": {
+        "native": "Thesor",
+        "english": "First of the Ember-Bearers of the Fire Mountain"
+      },
+      "gender": "male",
+      "people": "nurioth",
+      "stance": "zin_wild_tribes",
+      "traits": [
+        "zin_trait_warband_chief",
+        "zin_trait_war_party"
+      ],
+      "bio": "Riskush hatched nearest the heart of the first hatching vent in the valley under the Fire Mountain, a hole in the rock that has never been allowed to cool, and the ember-bearers who keep it follow him. He calls a raid a spreading of the fire: his raiders carry an ember down to the caravan roads of the Hardtmuth foot and leave a smoking ruin where a toll-house stood, and between raids he sells the valley's cinder-cloth where he does not raid. Where his people came to the vents from, before the first hatching, he does not say, and on the Kindling Night each Irumas the valley's neighbours bar their doors.",
+      "portrait": {
+        "appearance": "A salamander folk with mottled orange-and-black skin, frilled red gills, glowing lava cracks along the cheeks and round black eyes, with tired, heavy lids; not a man with orange paint.",
+        "dress": "A collar of shells and teeth over dark plated armour.",
+        "colours": "Vent grey (#6e6a66), hatch red (#b1362a), ember orange (#e57b2c)."
+      },
+      "canon": "P",
+      "note": "The Feskitioth are a line of the deep fire (Ember Speech -ioth)."
+    },
+    "heir": {
+      "id": "zin_ashnuur_tholenth",
+      "name": "Tholenth of the Feskitioth",
+      "given": "Tholenth",
+      "house": "the Feskitioth",
+      "office": "Second-Nearest of the First Vent",
+      "gender": "male",
+      "people": "nurioth",
+      "traits": [
+        "zin_trait_war_party"
+      ],
+      "role": "Hatched second nearest the first vent and was carried back to it once as a hatchling for a spot too few, which he has been making up for ever since.",
+      "succession": "A vent is ruled by the one who hatched nearest its heart; when that one's ember goes out, the next nearest rules.",
+      "portrait": "A salamander folk with orange and black mottled skin and torn, frilled gills.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_ashnuur_sketh",
+        "name": "Sketh of the First Vent",
+        "given": "Sketh",
+        "office": "Keeper of the First Vent",
+        "gender": "male",
+        "people": "nurioth",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_fire_speaker"
+        ],
+        "role": "Keeps the first hatching vent from ever cooling and counts the five red spots on each new hatchling.",
+        "portrait": "A salamander folk with charcoal skin mottled orange and lava cracks on the cheeks.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ashnuur_kothenth",
+        "name": "Kothenth of the Cinder-Cloth",
+        "given": "Kothenth",
+        "office": "Seller of the Cinder-Cloth",
+        "gender": "male",
+        "people": "nurioth",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Weaves cinder-cloth from the ash-wool of the valley's goats and sells it in the towns that the raiders have agreed to leave alone this year.",
+        "portrait": "A salamander folk with dark red skin spotted black, in a dark uniform coat.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ashnuur_feskun",
+        "name": "Feskun the Raid-Caller",
+        "given": "Feskun",
+        "office": "Caller of the Spreading",
+        "gender": "male",
+        "people": "nurioth",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_war_speaker"
+        ],
+        "role": "Calls the valley to a spreading of the fire and says where the banner will be planted, so that the ground there begins to warm.",
+        "portrait": "A salamander folk with orange and black skin, frilled gills and a stern stare.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_ashnuur_nithioth",
+        "name": "Nithioth the Spreader",
+        "given": "Nithioth",
+        "office": "Captain of the Spreading",
+        "gender": "male",
+        "people": "nurioth",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "trait_reckless",
+          "ambusher"
+        ],
+        "role": "Leads the raiders down to the caravan roads with an ember in a clay pot and leaves the toll-houses smoking.",
+        "portrait": "A salamander folk with charcoal skin and red frilled gills.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ashnuur_ulthos",
+        "name": "Ulthos of the Singing Rocks",
+        "given": "Ulthos",
+        "office": "Keeper of the Vent Valley",
+        "gender": "male",
+        "people": "nurioth",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine",
+          "desert_fox"
+        ],
+        "role": "Keeps the vent valley, where the rocks sing at night and the heat would kill any army that followed the raiders home.",
+        "portrait": "A salamander folk with orange-black skin and soot on the brow.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "SEB",
+    "key": "selbaaz",
+    "name": "Selbaaz",
+    "stance": "zin_wild_clans",
+    "stanceNote": "No countries.csv row (roster addition): roc riders who sell a day of their eyes to whoever pays (behaviour T).",
+    "court": "standard",
+    "ruler": {
+      "id": "SEB_zin_ruler",
+      "name": "Eyrie-Lord Vaarzhin of the Lusazir",
+      "given": "Vaarzhin",
+      "house": "the Lusazir",
+      "title": {
+        "native": "Baaruz",
+        "english": "Eyrie-Lord of the Western Hardtmuth"
+      },
+      "gender": "male",
+      "people": "baazir",
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_warden_of_the_passes",
+        "zin_trait_caravan_broker"
+      ],
+      "bio": "Vaarzhin rides the oldest bird of the western foothills, the first high ground that a flying thing meets coming in from the sea, and the riders of the eyrie chose him Eyrie-Lord for it. He sells what the riders see by the day, to a pass-lord of Miaed who wants to know whether the gorge is clear, a caravan prince who needs the edge of the ash-cloud or a captain who must find the next well, and he keeps a sold day as faithfully as the bond with the bird. No rider of his lies about what he saw, because a lie loses the bird, and no lord has yet found a way to buy one twice.",
+      "portrait": {
+        "appearance": "An eagle-headed roc rider with golden-brown feathers, a long hooked yellow beak chipped at the tip and hard amber eyes, facing straight ahead; not a man in a feather headdress.",
+        "dress": "A gold circlet among the feathers, a feather cloak and a leather riding harness, with a spear-long roc feather across the lower edge.",
+        "colours": "Sky blue (#7aa6c8), eye gold (#d4a83a), peak brown (#7a5a3a)."
+      },
+      "canon": "P",
+      "note": "The Lusazir are the line of the first roc of the western eyrie (Rider Speech -zir)."
+    },
+    "heir": {
+      "id": "zin_selbaaz_azhiir",
+      "name": "Azhiir of the Lusazir",
+      "given": "Azhiir",
+      "house": "the Lusazir",
+      "office": "Rider of the Second Bird",
+      "gender": "male",
+      "people": "baazir",
+      "traits": [
+        "zin_trait_warden_of_the_passes"
+      ],
+      "role": "Rides the second oldest bird of the eyrie and flies the pass-houses' errands that Vaarzhin no longer takes.",
+      "succession": "The riders of an eyrie choose their Eyrie-Lord from the oldest bonded pairs.",
+      "portrait": "A roc rider with grey-brown streaked feathers and a dark, chipped beak.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_selbaaz_luzaar",
+        "name": "Luzaar, Seller of Days",
+        "given": "Luzaar",
+        "office": "Seller of the Day's Eye",
+        "gender": "male",
+        "people": "baazir",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_master_of_scouts"
+        ],
+        "role": "Takes the gold for each sold day and gives the buyer the rider who saw it, and keeps both sides of every sale in his head.",
+        "portrait": "A roc rider with a white eagle head and a hooked yellow beak.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_selbaaz_bariiz",
+        "name": "Bariiz of the Egg-Oath",
+        "given": "Bariiz",
+        "office": "Keeper of the Egg-Oath",
+        "gender": "male",
+        "people": "baazir",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_trait_lawspeaker"
+        ],
+        "role": "Keeps the eyrie door with the gold eye cut into it and the oath sworn on every egg, and leads the hunt of any thief who takes one.",
+        "portrait": "A roc rider with golden-brown feathers and a bronze-banded beak.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_selbaaz_zhadaar",
+        "name": "Zhadaar of the Ash-Clouds",
+        "given": "Zhadaar",
+        "office": "Reader of the Ash-Clouds",
+        "gender": "male",
+        "people": "baazir",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_star_reader"
+        ],
+        "role": "Reads the ash-clouds of the Hardtmuth from the saddle and tells the riders where the edge of the cloud will lie by noon.",
+        "portrait": "A roc rider with grey-brown feathers and one amber eye.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_selbaaz_iilaz",
+        "name": "Iilaz of the Foothills",
+        "given": "Iilaz",
+        "office": "Captain of the Sky-Guards",
+        "gender": "male",
+        "people": "baazir",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "cavalry_leader",
+          "trait_mountaineer"
+        ],
+        "role": "Leads the riders hired out as sky-guards for the caravans of the Hardtmuth, and has never lost a caravan he was paid to watch.",
+        "portrait": "A roc rider with golden-brown feathers, a harness and a long roc feather.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_selbaaz_talvaaz",
+        "name": "Talvaaz of the Eyrie",
+        "given": "Talvaaz",
+        "office": "Keeper of the Western Eyrie",
+        "gender": "male",
+        "people": "baazir",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "hill_fighter",
+          "ambusher"
+        ],
+        "role": "Keeps the western eyrie and its eggs, and watches the sea for anything else that flies in.",
+        "portrait": "A roc rider with a white eagle head and a dark harness.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "SHN",
+    "key": "shindor",
+    "name": "Shindor",
+    "stance": "zin_wild_tribes",
+    "stanceNote": "No countries.csv row (roster addition): the great realm of the Cold Moon bands; the roster gives no behaviour yet, so it keeps the stance of the scorpion bands.",
+    "court": "standard",
+    "ruler": {
+      "id": "SHN_zin_ruler",
+      "name": "Sting-Lord Ranissu Hutesaat",
+      "given": "Ranissu",
+      "house": "Hutesaat",
+      "title": {
+        "native": "Taleqtuqir",
+        "english": "Sting-Lord of the Moon-Stones"
+      },
+      "gender": "male",
+      "people": "suunaq",
+      "stance": "zin_wild_tribes",
+      "traits": [
+        "zin_trait_well_lord",
+        "zin_trait_warband_chief"
+      ],
+      "bio": "Ranissu led the last good night march along the old night roads of the southern dune sea, and the bands of Shindor, the largest of the Cold Moon that have not taken the oasis road, follow him from moon-stone to moon-stone. He keeps the Full Moon Truce, which holds even between bands at war, and the caravans of Wahatud pay him the Tithe of Nights, while those that do not are found in the spring. His bands turn back at the grey ground at the edge of the Dead Lands, and when he is asked why, he says only that the moon does not rise there.",
+      "portrait": {
+        "appearance": "A scorpion nomad with grey sand-chitin streaked with dust, four small black eyes, curved mandibles and a barbed tail tipped with bronze over the shoulder; not a man in a costume.",
+        "dress": "A deep ochre veil over the head and shoulders.",
+        "colours": "Night black (#16151a), bone white (#e8e3d6), moon silver (#bcc2c8)."
+      },
+      "canon": "P",
+      "note": "The Hutesaat are a line that holds a well (Dune Speech -aat). The reading of Shindor awaits the owner."
+    },
+    "heir": {
+      "id": "zin_shindor_tekhuun",
+      "name": "Tekhuun Hutesaat",
+      "given": "Tekhuun",
+      "house": "Hutesaat",
+      "office": "Keeper of the Oldest Well",
+      "gender": "male",
+      "people": "suunaq",
+      "traits": [
+        "zin_trait_well_lord"
+      ],
+      "role": "Keeps the oldest well of the Hutesaat line, which is why the bands count him next whenever a march fails.",
+      "succession": "The bands follow whoever led the last good night march; between marches, the line that holds the oldest well leads.",
+      "portrait": "A scorpion nomad with brown sand-chitin and a black veil threaded with silver.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_shindor_solukaq",
+        "name": "Solukaq of the Moon-Stones",
+        "given": "Solukaq",
+        "office": "Keeper of the Moon-Stones",
+        "gender": "male",
+        "people": "suunaq",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_star_reader"
+        ],
+        "role": "Sets the tall flat moon-stones upright on the old night roads to catch the first light of the moon, and scratches the two open claws on each new one.",
+        "portrait": "A scorpion nomad with dark chitin, pale joints and an ochre veil.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_shindor_hasaq",
+        "name": "Hasaq of the Tithe",
+        "given": "Hasaq",
+        "office": "Taker of the Tithe of Nights",
+        "gender": "male",
+        "people": "suunaq",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Takes the Tithe of Nights from the caravans of Wahatud and keeps the count on a cord of night-tent hide.",
+        "portrait": "A scorpion nomad with grey chitin and a faded blue veil.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_shindor_talsaq",
+        "name": "Talsaq of the Truce",
+        "given": "Talsaq",
+        "office": "Speaker of the Truce",
+        "gender": "male",
+        "people": "suunaq",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Speaks between bands at war on the night of the full moon, when the claws stay open, and has ended more feuds than any sting.",
+        "portrait": "A scorpion nomad with brown chitin and a cord-wrapped tail.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_shindor_retsaq",
+        "name": "Retsaq of the Night Roads",
+        "given": "Retsaq",
+        "office": "Captain of the Night Roads",
+        "gender": "male",
+        "people": "suunaq",
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 3,
+          "planning": 3,
+          "logistics": 3
+        },
+        "traits": [
+          "desert_fox",
+          "organizer"
+        ],
+        "role": "Leads the great night marches of Shindor, the longest that any band makes, and has turned every one of them back at the grey ground.",
+        "portrait": "A scorpion nomad with grey, dust-streaked chitin and a bronze-tipped tail.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_shindor_ulaanos",
+        "name": "Ulaanos of the Dune Sea",
+        "given": "Ulaanos",
+        "office": "Captain of the Dune Sea",
+        "gender": "male",
+        "people": "suunaq",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "desert_fox",
+          "ambusher"
+        ],
+        "role": "Lies under the dunes by day with his band and comes out under the new moon onto whatever has not paid.",
+        "portrait": "A scorpion nomad with dark brown chitin and a raised barbed tail.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "TUO",
+    "key": "tumo",
+    "name": "Tumo",
+    "stance": "zin_council_wardens",
+    "stanceNote": "No countries.csv row (roster addition): the lion-guardian pride that watches the rim of the Line of Sun; the roster gives no behaviour yet.",
+    "court": "standard",
+    "ruler": {
+      "id": "TUO_zin_ruler",
+      "name": "Reemaar, Eldest of the Watch",
+      "given": "Reemaar",
+      "title": {
+        "native": "Qaarem Reeshad",
+        "english": "Eldest of the Watch on the Rim"
+      },
+      "gender": "male",
+      "people": "shemaar",
+      "stance": "zin_council_wardens",
+      "traits": [
+        "zin_trait_warden_of_the_passes",
+        "zin_trait_secluded_eldest"
+      ],
+      "bio": "Reemaar is the eldest of the smallest pride of the Shemaar, the one that sits nearest the end of the world, and he keeps the riddle and the watch on the plateau above the Shachihata's march. Each dusk he counts the fires lit on the rim of the Line of Sun and cuts the count into the plateau stone, as the pride has done beyond the memory of any pride, and he neither fights the march nor trades with it. Everyone who comes up the plateau is asked the riddle, because anyone could come from the south, and whoever does not answer is carried back down.",
+      "portrait": {
+        "appearance": "A winged lion-guardian with a gold-streaked mane, grey stone eyes and great feathered wings folded behind, his chin raised, the head filling the frame beside a sealed tomb door; not a man in a lion mask.",
+        "dress": "A collar of bronze plates over the chest.",
+        "colours": "Dusk blue (#3e4a6e), wing gold (#cfa64a), fire red (#b13a26)."
+      },
+      "canon": "P",
+      "note": "The reading of Tumo awaits the owner."
+    },
+    "heir": {
+      "id": "zin_tumo_dwaresh",
+      "name": "Dwaresh of the Dusk",
+      "given": "Dwaresh",
+      "office": "Second Counter of the Fires",
+      "gender": "male",
+      "people": "shemaar",
+      "traits": [
+        "zin_trait_warden_of_the_passes"
+      ],
+      "role": "Counts the rim's fires beside Reemaar each dusk and keeps the count when the eldest sleeps; he is the next eldest of the pride.",
+      "succession": "The pride's eldest keeps the riddle and the watch; when the eldest falls, the next eldest is told the riddle.",
+      "portrait": "A winged lion-guardian with a dark stone-grey mane, amber eyes and a collar of bronze plates.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_tumo_leeqaad",
+        "name": "Leeqaad of the Cut Stone",
+        "given": "Leeqaad",
+        "office": "Cutter of the Dusk-Counts",
+        "gender": "male",
+        "people": "shemaar",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_tally_keeper"
+        ],
+        "role": "Cuts each dusk's count into the plateau stone in rows that are the pride's only history, and has never been asked what they mean.",
+        "portrait": "A winged lion-guardian with a white mane and a gold collar with old seals.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_tumo_shelaar",
+        "name": "Shelaar of the Riddle",
+        "given": "Shelaar",
+        "office": "Asker of the Riddle",
+        "gender": "male",
+        "people": "shemaar",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_trait_lawspeaker"
+        ],
+        "role": "Asks the riddle of everyone who comes up the plateau, and carries back down, gently, whoever cannot answer it.",
+        "portrait": "A winged lion-guardian with a stone-grey face and a gold mane.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_tumo_meraar",
+        "name": "Meraar of the Seven Flames",
+        "given": "Meraar",
+        "office": "Watcher of the Rim Fires",
+        "gender": "male",
+        "people": "shemaar",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_warden_of_beacons"
+        ],
+        "role": "Spreads one wing at dusk to shade the eyes, as the first watcher did, and counts the fires beneath the feather until dawn.",
+        "portrait": "A winged lion-guardian with a dark stone-grey mane and amber eyes.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_tumo_neshaadem",
+        "name": "Neshaadem of the Plateau",
+        "given": "Neshaadem",
+        "office": "Keeper of the Plateau Edge",
+        "gender": "male",
+        "people": "shemaar",
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 2,
+          "defense": 4,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "unyielding_defender",
+          "defensive_doctrine"
+        ],
+        "role": "Holds the edge of the plateau over the land that the pride shares with the march, and has never struck first, because a watcher that counts does not strike.",
+        "portrait": "A winged lion-guardian with a gold-streaked mane and folded wings.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_tumo_sheelesh",
+        "name": "Sheelesh of the Wing",
+        "given": "Sheelesh",
+        "office": "Captain of the Wings",
+        "gender": "male",
+        "people": "shemaar",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "desert_fox",
+          "hill_fighter"
+        ],
+        "role": "Leads the pride's flights over the land below the plateau, where whatever moves is seen long before it arrives.",
+        "portrait": "A winged lion-guardian with a white mane and wings spread at the edge.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "FII",
+    "key": "finingrenros",
+    "name": "Finingrenros",
+    "stance": "zin_wild_seclusion",
+    "stanceNote": "No countries.csv row (roster addition): the glass-born of the strike-fields under the Fire Mountain; the roster gives no behaviour yet.",
+    "court": "standard",
+    "ruler": {
+      "id": "FII_zin_ruler",
+      "name": "Kroonel, First of the Great Field",
+      "given": "Kroonel",
+      "title": {
+        "native": "Kroonserun",
+        "english": "First of the Great Field"
+      },
+      "gender": "none",
+      "people": "hoolshiin",
+      "stance": "zin_wild_seclusion",
+      "traits": [
+        "zin_trait_secluded_eldest",
+        "zin_trait_unknown_counsel"
+      ],
+      "bio": "Kroonel rose first from the strike-field with the longest reach, and so it speaks for Finingrenros at the great field under the Fire Mountain, where the first spire stands taller than a tower. The glass-born follow the strike where it falls, which is why they hold eight times the land of a single dune, and each field of risings follows its own first, as Kroonel's has followed it since it rose. At the Storm Season at Rasthel it stands in the open with the whole realm and lets the lightning fall, and the caravans that pass at night hear the spires ring and turn south.",
+      "portrait": {
+        "appearance": "A glass-born of clear faceted crystal veined with blue lightning, a bare unbroken face with no nose or mouth and two white glowing eye slits; not a man in a glass mask.",
+        "dress": "A circlet of blue crystal grown about the brow.",
+        "colours": "Storm white (#f0f2f6), glass blue (#5f9fd8), ash black (#1b1c1f)."
+      },
+      "canon": "P",
+      "note": "The glass-born show no sex in their pictures, so the court gives no sex and the text says \"it\". The reading of Finingrenros awaits the owner."
+    },
+    "heir": {
+      "id": "zin_finingrenros_shirool",
+      "name": "Shirool of the Second Field",
+      "given": "Shirool",
+      "office": "First of the Second Field",
+      "gender": "none",
+      "people": "hoolshiin",
+      "traits": [
+        "zin_trait_secluded_eldest"
+      ],
+      "role": "The first to rise from the second longest strike-field, which would speak for the realm at the great field if Kroonel's field fell silent.",
+      "succession": "Each field of risings follows the first to rise from it, and the first with the longest field speaks for the realm.",
+      "portrait": "A glass-born of amber glass with gold veins and a chipped brow.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_finingrenros_sooliin",
+        "name": "Sooliin of the Spires",
+        "given": "Sooliin",
+        "office": "Keeper of the Great Spire",
+        "gender": "none",
+        "people": "hoolshiin",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_song_warden"
+        ],
+        "role": "Keeps the first spire of the great field and knows the note that each spire gives when the wind crosses it.",
+        "portrait": "A glass-born of clear crystal with blue veins and pale glowing eyes.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_finingrenros_ilorra",
+        "name": "Ilorra of the Strike-Fields",
+        "given": "Ilorra",
+        "office": "Walker of the Strike-Fields",
+        "gender": "none",
+        "people": "hoolshiin",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Walks after the strike wherever it falls and marks each new field of risings with its spire.",
+        "portrait": "A glass-born of smoked dark glass with white veins and a cracked cheek.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_finingrenros_ishkool",
+        "name": "Ishkool of the Ash Storms",
+        "given": "Ishkool",
+        "office": "Reader of the Ash Storms",
+        "gender": "none",
+        "people": "hoolshiin",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_warden_of_beacons"
+        ],
+        "role": "Watches the black ash storms come down the slope in the dry months and says where the lightning will go into the sand.",
+        "portrait": "A glass-born of amber crystal with gold veins and white eyes.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_finingrenros_ferool",
+        "name": "Ferool of the Great Field",
+        "given": "Ferool",
+        "office": "Keeper of the Great Field",
+        "gender": "none",
+        "people": "hoolshiin",
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 2,
+          "defense": 4,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine",
+          "desert_fox"
+        ],
+        "role": "Holds the great field under the Fire Mountain, whose ringing spires the caravans take for a warning, and rightly.",
+        "portrait": "A glass-born of clear crystal with lightning veins.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_finingrenros_kooril",
+        "name": "Kooril of the Fork",
+        "given": "Kooril",
+        "office": "Captain of the Forked Fields",
+        "gender": "none",
+        "people": "hoolshiin",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "ambusher",
+          "unyielding_defender"
+        ],
+        "role": "Leads the glass-born of the forked fields, who are rarely at war, because what they fear is not reflected in an enemy.",
+        "portrait": "A glass-born of smoked dark glass with light behind its eyes.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "HRD",
+    "key": "hardfich",
+    "name": "Hardfich",
+    "stance": "zin_wild_freeholds",
+    "stanceNote": "No countries.csv row (roster addition): forge giants who work for the scribes and weigh-houses of the south, as Dunorum works for Drak; the reading of Hardfich awaits the owner.",
+    "court": "standard",
+    "ruler": {
+      "id": "HRD_zin_ruler",
+      "name": "Lorvaaron, Master of the Hardtmuth Fire",
+      "given": "Lorvaaron",
+      "title": {
+        "native": "Dunororonar",
+        "english": "Master of the Hottest Forge of the Hardtmuth Fire"
+      },
+      "gender": "male",
+      "people": "dunorar",
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_forge_prince",
+        "zin_trait_well_lord"
+      ],
+      "bio": "Lorvaaron named every fault of every blade in the Test of the Single Eye, as no other forge-elder of the Hardtmuth Fire could, and so he holds the hottest forge at the lip of the lava and rules the mountain. His iron goes into the gate-plates and sluice-frames of Alerhia's river towns and the canals of the neighbouring river-kings, and the price is paid in water before the metal is cool, since the Fire has no spring. He keeps the price of every blade in his head, and nobody has cheated him twice.",
+      "portrait": {
+        "appearance": "A towering one-eyed forge giant with a single pale-blue eye centred in the brow, soot-black skin, a scorched beard and lower tusks, with a tiny smith at the anvil below him for scale; not a tall man.",
+        "dress": "A band of iron about the brow and a leather forge apron on straps.",
+        "colours": "Furnace red (#a3301f), white heat (#f4efe6), soot black (#1d1b1a)."
+      },
+      "canon": "P",
+      "note": "The roots say that Alerhia holds the land of Hardfich now, while the row has no overlord; the bio leaves it out until the owner confirms the reading."
+    },
+    "heir": {
+      "id": "zin_hardfich_ossarun",
+      "name": "Ossarun of the Second Forge",
+      "given": "Ossarun",
+      "office": "Master of the Second Forge",
+      "gender": "male",
+      "people": "dunorar",
+      "traits": [
+        "zin_trait_forge_prince"
+      ],
+      "role": "Named every fault but the last in the Test of the Single Eye, and has looked at nothing but blades since.",
+      "succession": "The master of the hottest forge rules the mountain, chosen among the forge-elders by the Test of the Single Eye.",
+      "portrait": "A one-eyed forge giant with soot-black skin, burn scars and underbite tusks.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_hardfich_teloron",
+        "name": "Teloron of the Water-Price",
+        "given": "Teloron",
+        "office": "Keeper of the Water-Price",
+        "gender": "male",
+        "people": "dunorar",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Takes the price of every plate in jars of water at the anvil, and keeps the count of the jars in his head beside the price of every blade.",
+        "portrait": "A one-eyed forge giant with a red-orange eye under a leather brow strap.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_hardfich_raumaros",
+        "name": "Raumaros of the Weigh-Houses",
+        "given": "Raumaros",
+        "office": "Speaker to the Weigh-Houses",
+        "gender": "male",
+        "people": "dunorar",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Takes the commissions of the scribes and weigh-houses of the south and paints the white eye on each gate-plate where no buyer will notice it for a year.",
+        "portrait": "A one-eyed forge giant with an amber eye and a scorched beard.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_hardfich_vaaldorum",
+        "name": "Vaaldorum of the Quenching",
+        "given": "Vaaldorum",
+        "office": "Keeper of the Quenching Jars",
+        "gender": "male",
+        "people": "dunorar",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_high_priest"
+        ],
+        "role": "Keeps the seven jars of the first flood-water that ring the Quenching at Kerun, where the giants swear by the Eye-Fire.",
+        "portrait": "A one-eyed forge giant with soot-black skin and burn scars, a tiny smith at the anvil.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_hardfich_hemaroon",
+        "name": "Hemaroon of the Lip",
+        "given": "Hemaroon",
+        "office": "Holder of the Lava's Lip",
+        "gender": "male",
+        "people": "dunorar",
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 4,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "unyielding_defender",
+          "hill_fighter"
+        ],
+        "role": "Holds the forges on the lip of the lava, and has thrown down the slope everyone who climbed it without meaning to pay on the day.",
+        "portrait": "A one-eyed forge giant with a single red-orange eye.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_hardfich_laanoron",
+        "name": "Laanoron the Plate-Breaker",
+        "given": "Laanoron",
+        "office": "Captain of the Forge-Hands",
+        "gender": "male",
+        "people": "dunorar",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "fortress_buster",
+          "trait_mountaineer"
+        ],
+        "role": "Knows every gate-plate he ever forged and the one blow that breaks each of them, which is why the river towns pay on the day.",
+        "portrait": "A one-eyed forge giant with underbite tusks and a leather apron.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "LUT",
+    "key": "luthuus",
+    "name": "Luthuus",
+    "stance": "zin_wild_freeholds",
+    "stanceNote": "No countries.csv row (roster addition): canal-kings of the desert edge, freeholds as the river realms of the East are; the reading of Luthuus awaits the owner.",
+    "court": "standard",
+    "ruler": {
+      "id": "LUT_zin_ruler",
+      "name": "King Ilothis Biriades",
+      "given": "Ilothis",
+      "house": "Biriades",
+      "title": {
+        "native": "Saria",
+        "english": "King of Luthuus, Warden of the First Gate"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6779,
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_river_king",
+        "zin_trait_warden_of_the_fields"
+      ],
+      "bio": "Ilothis Biriades lifts the third plank of the first sluice-gate himself on the day the first flood-water passes it, which is the Rising of Luthuus and the beginning of its year. He holds, as his people do, that water is not for sale at the desert's edge, whatever Miaed does at its passes, and that a sluice-gate left shut is the only crime that cannot be argued. He kneels to Alerhia's crown when the canals need it and to nobody when they do not, and he worries about both more than his wardens think a king should.",
+      "portrait": {
+        "appearance": "A thin, narrow-shouldered man in early middle age with a worried, drawn look, a short wide face with a low brow, a nose broken and set crooked, light brown skin, a braided beard and a gap of missing front teeth.",
+        "dress": "A plain wool tunic, a red cloak and a chain of office.",
+        "colours": "Desert ochre (#c39a52), sluice brown (#6e5233), flood blue (#8fb6d0)."
+      },
+      "canon": "P",
+      "note": "Biriades is built on the Alerhic biria, \"well\", with the river dynasties' -ides."
+    },
+    "heir": {
+      "id": "zin_luthuus_oresion",
+      "name": "Prince Oresion Biriades",
+      "given": "Oresion",
+      "house": "Biriades",
+      "office": "Heir of Luthuus",
+      "gender": "male",
+      "people": "men",
+      "born": 6800,
+      "traits": [
+        "zin_trait_river_king"
+      ],
+      "role": "The king's son, who has been taught which canals are Alerhia's by treaty and which are Luthuus's by digging, and recites them in his sleep.",
+      "succession": "Hereditary in the Biriades; the new king lifts the plank at the first gate on his first Rising.",
+      "portrait": "A boy-prince in a plain wool tunic with a small bronze key at his belt.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_luthuus_pheraeon",
+        "name": "Pheraeon of the First Gate",
+        "given": "Pheraeon",
+        "office": "Warden of the First Gate",
+        "gender": "male",
+        "people": "men",
+        "born": 6764,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Keeps the first sluice-gate and its iron frame from the Hardtmuth Fire, and gives every guest who asks at it a jar of water and the name of the canal to follow.",
+        "portrait": "A sunburned warden in a linen coat with a gate-key on a cord.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_luthuus_choreus",
+        "name": "Choreus of the Stair",
+        "given": "Choreus",
+        "office": "Priest of the Stair of the River",
+        "gender": "male",
+        "people": "men",
+        "born": 6756,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_high_priest"
+        ],
+        "role": "Measures the day of the flood rather than its height, and carries the jar of first water to the giants' anvil whenever a new plate is bought.",
+        "portrait": "A grey-bearded priest in a white linen robe with a water jar.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_luthuus_tulioth",
+        "name": "Tulioth the Envoy",
+        "given": "Tulioth",
+        "office": "Envoy to the Crown of Alerhia",
+        "gender": "male",
+        "people": "men",
+        "born": 6770,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Carries the king's kneeling to Alerhia when the canals need it and his silence when they do not, and keeps the treaty-maps that say which is which.",
+        "portrait": "A neat man in a blue cloak with a case of rolled maps.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_luthuus_lebrion",
+        "name": "Lebrion of the Canals",
+        "given": "Lebrion",
+        "office": "Captain of the Canal-Wardens",
+        "gender": "male",
+        "people": "men",
+        "born": 6766,
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 3,
+          "logistics": 3
+        },
+        "traits": [
+          "defensive_doctrine",
+          "organizer"
+        ],
+        "role": "Commands the wardens of every gate, who know which canals are theirs by digging and would hold them against anyone.",
+        "portrait": "A lean captain in a sun-faded coat with a short spear.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_luthuus_imaeon",
+        "name": "Imaeon of the Edge",
+        "given": "Imaeon",
+        "office": "Captain of the Desert Edge",
+        "gender": "male",
+        "people": "men",
+        "born": 6772,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "desert_fox",
+          "defensive_doctrine"
+        ],
+        "role": "Rides the edge of the Sun Desert along the last canal, where the water ends and the raiders begin.",
+        "portrait": "A dark-skinned rider in a desert wrap with a lance.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "OLE",
+    "key": "olen",
+    "name": "Olen",
+    "stance": "zin_wild_freeholds",
+    "stanceNote": "Kept as countries.csv has it; a shrine-realm that shelters refugees could also be zin_temple_sanctuary. Owner to decide.",
+    "court": "standard",
+    "ruler": {
+      "id": "OLE_zin_ruler",
+      "name": "First Keeper Almar of the Lamps",
+      "given": "Almar",
+      "house": "of the Lamps",
+      "title": {
+        "native": null,
+        "english": "First Keeper of the Lamps"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6768,
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_lamp_keeper",
+        "zin_trait_elected_speaker"
+      ],
+      "bio": "Almar was chosen First Keeper by the keepers of the cliff lamps, and he governs the isle of the Holy Breeze, the lamp-cliffs and Luminor from Gelbus. His lamps are the first lights a ship sees coming out of the storm belt, and he shelters whoever reaches the cliffs. When three hundred thralls fled Khorvrath across Veleeda he took them in, and he has refused every demand to give them back, though Olen still pays its toll to Nafeher.",
+      "portrait": {
+        "appearance": "A tall, calm man with a sun-tanned face and grey eyes, his hair covered by a hood.",
+        "dress": "A pale hooded robe with a lamp-badge of brass, a lit lamp in one hand.",
+        "colours": "Salt sand (#c9b58a), sea blue (#3e6b78), lamp gold."
+      },
+      "canon": "P",
+      "formerName": "Helia of the Lamps (one letter from the realm name Halia; renamed under the place-name rule)"
+    },
+    "heir": {
+      "note": "No heir: the keepers of the cliff lamps choose a First Keeper from among themselves.",
+      "succession": "Elective (the lamp-keepers)."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_olen_nael",
+        "name": "Nael of the Holy Breeze",
+        "given": "Nael",
+        "office": "Keeper of the Shrine of the Holy Breeze",
+        "gender": "male",
+        "people": "men",
+        "born": 6758,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_high_priest"
+        ],
+        "role": "Keeps the shrine at Gelbus where the Holy Breeze once kept the lamps lit through a whole winter.",
+        "portrait": "An old keeper in white with a brass lamp in the wind.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_olen_almell",
+        "name": "Almell of Luminor",
+        "given": "Almell",
+        "office": "Speaker of Luminor",
+        "gender": "male",
+        "people": "men",
+        "born": 6774,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Speaks for the freehold of Luminor, which joined the shrine-realm and still likes to be asked first.",
+        "portrait": "A sea-man in a blue hood with a freehold seal.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_olen_barlon",
+        "name": "Barlon of the Shelter",
+        "given": "Barlon",
+        "office": "Keeper of the Shelter",
+        "gender": "male",
+        "people": "men",
+        "born": 6779,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_trait_pilgrim_steward"
+        ],
+        "role": "Keeps the shelter where the runaway thralls of Khorvrath live, and the pilgrims who come by sea besides.",
+        "portrait": "A broad man with a ladle and a ring of shelter keys.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_olen_norell",
+        "name": "Norell of the Cliffs",
+        "given": "Norell",
+        "office": "Captain of the Cliff Guard",
+        "gender": "male",
+        "people": "men",
+        "born": 6777,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine"
+        ],
+        "role": "Guards the cliff paths of Gelbus with slingers and short swords.",
+        "portrait": "A guard on a cliff path with a sling.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_olen_almen",
+        "name": "Almen of the Lamp Boats",
+        "given": "Almen",
+        "office": "Captain of the Lamp Boats",
+        "gender": "male",
+        "people": "men",
+        "born": 6783,
+        "type": "navy_leader",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 3,
+          "maneuvering": 3,
+          "coordination": 2
+        },
+        "traits": [
+          "green_water_expert"
+        ],
+        "role": "Takes the lamp boats out to bring in ships lost in the storm belt.",
+        "portrait": "A boat-captain with a lantern at the bow.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  }
+]

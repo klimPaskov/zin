@@ -1,0 +1,5284 @@
+{
+  "id": "shared_orc_warbands",
+  "tier": "shared",
+  "countries": [],
+  "kinds": [
+    "orcs"
+  ],
+  "summary": "The orc warbands of the Volcano Clans of Brakurg, sworn to Cocanoor, and of Ghurgorak on the western Reeto Heights with its hired ogres: the moot and the loyalty of the bands, ogres hired for meat, the forge-pits, and the raiding season.",
+  "spirits": {
+    "moot_sullen": {
+      "name": "A Sullen Moot",
+      "desc": "The chiefs of [ROOT.GetName] come to the fire only to say what they will not do, and the Fire-Speakers have stopped reading the ash because nobody is listening to the answer.",
+      "icon": "chain_broken",
+      "modifier": {
+        "stability_factor": -0.1,
+        "army_org_factor": -0.05
+      }
+    },
+    "moot_steady": {
+      "name": "The Moot Holds",
+      "desc": "The moot of [ROOT.GetName] sits, shouts and, on most nights, reaches the end of the quarrel before the fire is out.",
+      "icon": "council_table",
+      "modifier": {
+        "stability_factor": 0.05,
+        "political_power_gain": 0.05
+      }
+    },
+    "moot_roaring": {
+      "name": "A Roaring Moot",
+      "desc": "Every banner of [ROOT.GetName] is at the fire and every chief is certain that he will lead the next raid, which makes the camp very loud and the host very hard to stop.",
+      "icon": "war_drums",
+      "modifier": {
+        "army_attack_factor": 0.1,
+        "army_morale_factor": 0.1,
+        "stability_factor": -0.05
+      }
+    },
+    "moot_sullen_ogres": {
+      "name": "A Sullen Moot and Ogres in the Camp",
+      "desc": "The chiefs of [ROOT.GetName] come to the fire only to say what they will not do, and the Fire-Speakers have stopped reading the ash because nobody is listening to the answer. A band of ogres is camped below the hold, eating a great deal and growing steadily less afraid of the chiefs.",
+      "icon": "giant_hammer",
+      "modifier": {
+        "stability_factor": -0.1,
+        "army_org_factor": -0.05,
+        "army_attack_factor": 0.05,
+        "breakthrough_factor": 0.1,
+        "supply_consumption_factor": 0.05
+      }
+    },
+    "moot_steady_ogres": {
+      "name": "The Moot Holds and Ogres in the Camp",
+      "desc": "The moot of [ROOT.GetName] sits, shouts and, on most nights, reaches the end of the quarrel before the fire is out. A band of ogres is camped below the hold, eating a great deal and growing steadily less afraid of the chiefs.",
+      "icon": "giant_hammer",
+      "modifier": {
+        "stability_factor": 0.05,
+        "political_power_gain": 0.05,
+        "army_attack_factor": 0.05,
+        "breakthrough_factor": 0.1,
+        "supply_consumption_factor": 0.05
+      }
+    },
+    "moot_roaring_ogres": {
+      "name": "A Roaring Moot and Ogres in the Camp",
+      "desc": "Every banner of [ROOT.GetName] is at the fire and every chief is certain that he will lead the next raid, which makes the camp very loud and the host very hard to stop. A band of ogres is camped below the hold, eating a great deal and growing steadily less afraid of the chiefs.",
+      "icon": "giant_hammer",
+      "modifier": {
+        "army_attack_factor": 0.15,
+        "army_morale_factor": 0.1,
+        "stability_factor": -0.05,
+        "breakthrough_factor": 0.1,
+        "supply_consumption_factor": 0.05
+      }
+    },
+    "moot_sullen_host": {
+      "name": "A Sullen Moot and the Ogre Host",
+      "desc": "The chiefs of [ROOT.GetName] come to the fire only to say what they will not do, and the Fire-Speakers have stopped reading the ash because nobody is listening to the answer. The pens are full and the camp smells of boiled ox from the hold to the ridge, and where the ogres go the enemy line does not remain a line for long.",
+      "icon": "troll_club",
+      "modifier": {
+        "stability_factor": -0.1,
+        "army_org_factor": -0.1,
+        "army_attack_factor": 0.1,
+        "breakthrough_factor": 0.15,
+        "supply_consumption_factor": 0.1
+      }
+    },
+    "moot_steady_host": {
+      "name": "The Moot Holds and the Ogre Host",
+      "desc": "The moot of [ROOT.GetName] sits, shouts and, on most nights, reaches the end of the quarrel before the fire is out. The pens are full and the camp smells of boiled ox from the hold to the ridge, and where the ogres go the enemy line does not remain a line for long.",
+      "icon": "troll_club",
+      "modifier": {
+        "stability_factor": 0.05,
+        "political_power_gain": 0.05,
+        "army_attack_factor": 0.1,
+        "breakthrough_factor": 0.15,
+        "supply_consumption_factor": 0.1,
+        "army_org_factor": -0.05
+      }
+    },
+    "moot_roaring_host": {
+      "name": "A Roaring Moot and the Ogre Host",
+      "desc": "Every banner of [ROOT.GetName] is at the fire and every chief is certain that he will lead the next raid, which makes the camp very loud and the host very hard to stop. The pens are full and the camp smells of boiled ox from the hold to the ridge, and where the ogres go the enemy line does not remain a line for long.",
+      "icon": "troll_club",
+      "modifier": {
+        "army_attack_factor": 0.2,
+        "army_morale_factor": 0.1,
+        "stability_factor": -0.05,
+        "breakthrough_factor": 0.15,
+        "supply_consumption_factor": 0.1,
+        "army_org_factor": -0.05
+      }
+    },
+    "banner_blades": {
+      "name": "Blades for Every Banner",
+      "desc": "Every banner of [ROOT.GetName] carries blades cast in the same pits, and the chiefs have found they have less to quarrel about when nobody can claim to have been given the worst.",
+      "icon": "orc_axe",
+      "modifier": {
+        "army_morale_factor": 0.05,
+        "recruitable_population_factor": 0.05
+      }
+    },
+    "banner_blades_deep": {
+      "name": "Iron Under Every Banner",
+      "desc": "The pits never go cold, and every banner has more blades than it has warriors to carry them, which the chiefs regard as a problem for the warriors.",
+      "icon": "forge_anvil",
+      "modifier": {
+        "army_morale_factor": 0.1,
+        "recruitable_population_factor": 0.05,
+        "production_speed_arms_factory_factor": 0.1
+      }
+    },
+    "big_iron": {
+      "name": "Iron for the Big Folk",
+      "desc": "The ogres of [ROOT.GetName] swing iron-headed clubs and wear iron collars, and the smiths now take their measurements from a safe distance.",
+      "icon": "foundry_fire",
+      "modifier": {
+        "army_attack_factor": 0.05,
+        "breakthrough_factor": 0.1
+      }
+    },
+    "big_iron_deep": {
+      "name": "The Deep-Cast Clubs",
+      "desc": "The great moulds turn out club-heads the size of a cart-wheel, and an ogre who has been given one can be heard approaching a day before he is seen.",
+      "icon": "forge_anvil",
+      "modifier": {
+        "army_attack_factor": 0.1,
+        "breakthrough_factor": 0.1,
+        "production_speed_arms_factory_factor": 0.05
+      }
+    },
+    "raid_season": {
+      "name": "The Raiding Season",
+      "desc": "The horn has been blown, the wurghs are out of the kennels and every band in [ROOT.GetName] is somewhere it should not be.",
+      "icon": "horse_cavalry",
+      "modifier": {
+        "army_speed_factor": 0.1,
+        "army_attack_factor": 0.05
+      }
+    },
+    "home_fires": {
+      "name": "Fires on the Home Slope",
+      "desc": "The bands that stay behind watch the beacons, and the bands that go out can look back and see them, which is the whole of the plan.",
+      "icon": "beacon",
+      "modifier": {
+        "army_speed_factor": 0.1,
+        "army_attack_factor": 0.05,
+        "army_core_defence_factor": 0.1,
+        "drift_defence_factor": 0.1
+      }
+    },
+    "gulmogh": {
+      "name": "The Gulmogh",
+      "desc": "Every banner of [ROOT.GetName] has been to the great fire, eaten the great meal and sworn the great oath, and the host that marches out is larger, louder and more certain of itself than any chief can account for.",
+      "icon": "banner_league",
+      "modifier": {
+        "army_attack_factor": 0.1,
+        "army_morale_factor": 0.1,
+        "recruitable_population_factor": 0.1,
+        "war_support_factor": 0.05
+      }
+    }
+  },
+  "events": {
+    "challenger_in_the_ring": {
+      "n": 1,
+      "title": "A Challenger in the Ring",
+      "picture": "generic_war",
+      "desc": "A chief of a smaller banner has stood up at the fire, thrown his axe down in the ring and said what the whole camp has been muttering for a month, which is that [ROOT.GetName] would do better under somebody who had not lost so much of the moot's goodwill. His name has already been cut into the scar-post, and the cuts are deep.",
+      "options": [
+        {
+          "name": "Hear him out and name no day.",
+          "effects": [
+            {
+              "call": "zin_shared_orc_warbands_loyalty_down",
+              "args": {
+                "amount": 5
+              }
+            }
+          ],
+          "ai_chance": {
+            "base": 10
+          }
+        },
+        {
+          "name": "Meet him in the ring tonight.",
+          "effects": [
+            {
+              "if": {
+                "limit": [
+                  {
+                    "flag": "zin_shared_orc_warbands_rule_ring"
+                  }
+                ],
+                "then": [
+                  {
+                    "call": "zin_shared_orc_warbands_loyalty_up",
+                    "args": {
+                      "amount": 25
+                    }
+                  },
+                  {
+                    "political_power": 25
+                  }
+                ],
+                "else": [
+                  {
+                    "call": "zin_shared_orc_warbands_loyalty_up",
+                    "args": {
+                      "amount": 10
+                    }
+                  },
+                  {
+                    "political_power": -25
+                  }
+                ]
+              }
+            }
+          ],
+          "ai_chance": {
+            "base": 40,
+            "modifiers": [
+              {
+                "factor": 2,
+                "if": [
+                  {
+                    "flag": "zin_shared_orc_warbands_rule_ring"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Buy his banners with spoils.",
+          "effects": [
+            {
+              "if": {
+                "limit": [
+                  {
+                    "variable": {
+                      "name": "zin_shared_orc_warbands_spoils",
+                      "above": 29
+                    }
+                  }
+                ],
+                "then": [
+                  {
+                    "call": "zin_shared_orc_warbands_spoils_down",
+                    "args": {
+                      "amount": 30
+                    }
+                  },
+                  {
+                    "call": "zin_shared_orc_warbands_loyalty_up",
+                    "args": {
+                      "amount": 15
+                    }
+                  }
+                ],
+                "else": [
+                  {
+                    "call": "zin_shared_orc_warbands_loyalty_down",
+                    "args": {
+                      "amount": 10
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "ai_chance": {
+            "base": 30,
+            "modifiers": [
+              {
+                "factor": 2,
+                "if": [
+                  {
+                    "variable": {
+                      "name": "zin_shared_orc_warbands_spoils",
+                      "above": 49
+                    }
+                  }
+                ]
+              },
+              {
+                "factor": 0,
+                "if": [
+                  {
+                    "variable": {
+                      "name": "zin_shared_orc_warbands_spoils",
+                      "below": 30
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Give him the lead of the next season.",
+          "effects": [
+            {
+              "flag": {
+                "name": "zin_shared_orc_warbands_rival_leads",
+                "days": 180
+              }
+            },
+            {
+              "call": "zin_shared_orc_warbands_loyalty_up",
+              "args": {
+                "amount": 15
+              }
+            },
+            {
+              "call": "zin_shared_orc_warbands_spoils_down",
+              "args": {
+                "amount": 10
+              }
+            },
+            {
+              "tooltip": "For half a year every won raid raises Loyalty by 5 more."
+            }
+          ],
+          "ai_chance": {
+            "base": 20
+          }
+        }
+      ]
+    },
+    "stranger_with_a_purse": {
+      "n": 2,
+      "title": "A Stranger with a Purse",
+      "picture": "generic_court",
+      "desc": "The stranger has a mule, a purse and a letter in a fine hand to say that his master would be glad of a few good banners for the summer, and would show his gratitude in a form that can be weighed. He has been told twice that the banners are not for sale, and has begun to name larger sums.",
+      "options": [
+        {
+          "name": "Feed him and send him down the slope.",
+          "effects": [
+            {
+              "call": "zin_shared_orc_warbands_loyalty_up",
+              "args": {
+                "amount": 5
+              }
+            }
+          ],
+          "ai_chance": {
+            "base": 40
+          }
+        },
+        {
+          "name": "Take the purse for one banner.",
+          "effects": [
+            {
+              "call": "zin_shared_orc_warbands_spoils_up",
+              "args": {
+                "amount": 20
+              }
+            },
+            {
+              "call": "zin_shared_orc_warbands_loyalty_down",
+              "args": {
+                "amount": 5
+              }
+            },
+            {
+              "flag": {
+                "name": "zin_shared_orc_warbands_banner_away",
+                "days": 120
+              }
+            },
+            {
+              "tooltip": "While the banner is away, every won raid takes 5 less Spoils."
+            }
+          ],
+          "ai_chance": {
+            "base": 40
+          }
+        },
+        {
+          "name": "Take the purse and keep the stranger for questioning.",
+          "effects": [
+            {
+              "call": "zin_shared_orc_warbands_spoils_up",
+              "args": {
+                "amount": 40
+              }
+            },
+            {
+              "call": "zin_shared_orc_warbands_loyalty_down",
+              "args": {
+                "amount": 15
+              }
+            }
+          ],
+          "ai_chance": {
+            "base": 20,
+            "modifiers": [
+              {
+                "factor": 0,
+                "if": [
+                  {
+                    "variable": {
+                      "name": "zin_shared_orc_warbands_loyalty",
+                      "below": 40
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ogres_walk_off": {
+      "n": 3,
+      "title": "The Ogres Are Not Content",
+      "picture": "generic_wilds",
+      "desc": "The meat did not stretch to the end of the season, and the ogres of the pen have gathered at the gate with their clubs resting on their shoulders in a way that is meant to be noticed. Their spokesman, who has few words and has already used most of them, says that a bargain is a bargain.",
+      "options": [
+        {
+          "name": "Let them go home and say nothing.",
+          "effects": [
+            {
+              "call": "zin_shared_orc_warbands_dismiss_band"
+            },
+            {
+              "call": "zin_shared_orc_warbands_loyalty_down",
+              "args": {
+                "amount": 5
+              }
+            }
+          ],
+          "ai_chance": {
+            "base": 30
+          }
+        },
+        {
+          "name": "Feed them from the chiefs' own pots.",
+          "effects": [
+            {
+              "call": "zin_shared_orc_warbands_loyalty_down",
+              "args": {
+                "amount": 10
+              }
+            }
+          ],
+          "ai_chance": {
+            "base": 40,
+            "modifiers": [
+              {
+                "factor": 0,
+                "if": [
+                  {
+                    "variable": {
+                      "name": "zin_shared_orc_warbands_loyalty",
+                      "below": 40
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Show them the fire-pots.",
+          "effects": [
+            {
+              "call": "zin_shared_orc_warbands_dismiss_band"
+            },
+            {
+              "call": "zin_shared_orc_warbands_loyalty_up",
+              "args": {
+                "amount": 5
+              }
+            },
+            {
+              "flag": {
+                "name": "zin_shared_orc_warbands_ogres_remember",
+                "days": 180
+              }
+            },
+            {
+              "tooltip": "No ogre band can be hired for half a year."
+            }
+          ],
+          "ai_chance": {
+            "base": 30
+          }
+        }
+      ]
+    },
+    "ogre_at_the_fire": {
+      "n": 4,
+      "title": "An Ogre at the Fire",
+      "picture": "generic_war",
+      "desc": "Zhagruk of Nugdurg has come down from the caves to take up the guest-right and has sat himself where the fire is warmest, which is also where the oldest chief sits. Nobody has explained this to Zhagruk, and nobody intends to.",
+      "options": [
+        {
+          "name": "Let him sit and say nothing.",
+          "effects": [
+            {
+              "call": "zin_shared_orc_warbands_loyalty_down",
+              "args": {
+                "amount": 5
+              }
+            }
+          ],
+          "ai_chance": {
+            "base": 40
+          }
+        },
+        {
+          "name": "Give him the oldest chief's seat and the oldest chief a bench by the door.",
+          "effects": [
+            {
+              "call": "zin_shared_orc_warbands_loyalty_down",
+              "args": {
+                "amount": 15
+              }
+            },
+            {
+              "call": "zin_shared_orc_warbands_raise_cap",
+              "args": {
+                "amount": 1
+              }
+            },
+            {
+              "army_experience": 10
+            },
+            {
+              "flag": "zin_shared_orc_warbands_ogre_seated"
+            },
+            {
+              "tooltip": "The clan-head eats the meat price of one band at every tally."
+            }
+          ],
+          "ai_chance": {
+            "base": 30
+          }
+        },
+        {
+          "name": "Feed him outside and call it a feast.",
+          "effects": [
+            {
+              "call": "zin_shared_orc_warbands_spoils_down",
+              "args": {
+                "amount": 10
+              }
+            },
+            {
+              "if": {
+                "limit": [
+                  {
+                    "raw": "check_variable = { zin_shared_orc_warbands_hired < zin_shared_orc_warbands_hire_cap }"
+                  }
+                ],
+                "then": [
+                  {
+                    "variable": {
+                      "name": "zin_shared_orc_warbands_hired",
+                      "add": 1
+                    }
+                  },
+                  {
+                    "call": "zin_shared_orc_warbands_refresh"
+                  }
+                ]
+              }
+            }
+          ],
+          "ai_chance": {
+            "base": 30
+          }
+        }
+      ]
+    },
+    "caravan_wants_big_folk": {
+      "n": 5,
+      "title": "Guards for a Caravan",
+      "picture": "strait_toll",
+      "desc": "A caravan-master of the Rift Road has climbed the heights with a contract in three languages, asking for ogre guards to see his wagons past a rival's ambush. He knows that ogres are hired for meat and fought off with fire, and he says that his master pays in coin, which is the one thing nobody has ever tried to fight off with fire.",
+      "options": [
+        {
+          "name": "Send him down with a promise to think about it.",
+          "effects": [],
+          "ai_chance": {
+            "base": 20
+          }
+        },
+        {
+          "name": "Lend him a band for a season.",
+          "effects": [
+            {
+              "if": {
+                "limit": [
+                  {
+                    "variable": {
+                      "name": "zin_shared_orc_warbands_hired",
+                      "above": 0
+                    }
+                  }
+                ],
+                "then": [
+                  {
+                    "call": "zin_shared_orc_warbands_dismiss_band"
+                  },
+                  {
+                    "call": "zin_shared_orc_warbands_spoils_up",
+                    "args": {
+                      "amount": 25
+                    }
+                  },
+                  {
+                    "call": "zin_shared_orc_warbands_loyalty_up",
+                    "args": {
+                      "amount": 5
+                    }
+                  },
+                  {
+                    "if": {
+                      "limit": [
+                        {
+                          "exists": "Mostok"
+                        }
+                      ],
+                      "then": [
+                        {
+                          "opinion": {
+                            "target": "Mostok",
+                            "modifier": "road_guards",
+                            "both_ways": true
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "ai_chance": {
+            "base": 40,
+            "modifiers": [
+              {
+                "factor": 0,
+                "if": [
+                  {
+                    "variable": {
+                      "name": "zin_shared_orc_warbands_hired",
+                      "below": 1
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Sell him the road-peace itself.",
+          "effects": [
+            {
+              "call": "zin_shared_orc_warbands_spoils_up",
+              "args": {
+                "amount": 35
+              }
+            },
+            {
+              "call": "zin_shared_orc_warbands_loyalty_down",
+              "args": {
+                "amount": 10
+              }
+            },
+            {
+              "flag": "zin_shared_orc_warbands_road_peace_sold"
+            },
+            {
+              "tooltip": "Each tally brings 5 Spoils from the road."
+            },
+            {
+              "if": {
+                "limit": [
+                  {
+                    "exists": "Mostok"
+                  }
+                ],
+                "then": [
+                  {
+                    "opinion": {
+                      "target": "Mostok",
+                      "modifier": "road_guards",
+                      "both_ways": true
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "ai_chance": {
+            "base": 40
+          }
+        }
+      ]
+    },
+    "tally_man_from_cocanoor": {
+      "n": 6,
+      "title": "The Tally-Man from Cocanoor",
+      "picture": "generic_court",
+      "desc": "The tally-man comes up the mountain every Ember-Night with a ledger of the iron, the meat and the blades that Cocanoor says it is owed, and the clans of [ROOT.GetName] say that he is wrong about every line, which is how the ceremony is supposed to go. This year he has brought a second ledger and a slightly larger escort.",
+      "options": [
+        {
+          "name": "Argue the ledger down, line by line.",
+          "effects": [
+            {
+              "call": "zin_shared_orc_warbands_loyalty_up",
+              "args": {
+                "amount": 5
+              }
+            },
+            {
+              "political_power": -25
+            }
+          ],
+          "ai_chance": {
+            "base": 40
+          }
+        },
+        {
+          "name": "Pay the arrears in spoils.",
+          "effects": [
+            {
+              "call": "zin_shared_orc_warbands_spoils_down",
+              "args": {
+                "amount": 25
+              }
+            },
+            {
+              "call": "zin_shared_orc_warbands_loyalty_down",
+              "args": {
+                "amount": 5
+              }
+            },
+            {
+              "if": {
+                "limit": [
+                  {
+                    "is_subject": true
+                  }
+                ],
+                "then": [
+                  {
+                    "opinion": {
+                      "target": "OVERLORD",
+                      "modifier": "oath_kept",
+                      "both_ways": true
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "ai_chance": {
+            "base": 30,
+            "modifiers": [
+              {
+                "factor": 2,
+                "if": [
+                  {
+                    "check": "zin_rules_is_historical"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Pay the arrears in iron.",
+          "effects": [
+            {
+              "raw": "add_equipment_to_stockpile = {\n\ttype = zin_arms_equipment\n\tamount = -200\n}"
+            },
+            {
+              "if": {
+                "limit": [
+                  {
+                    "is_subject": true
+                  }
+                ],
+                "then": [
+                  {
+                    "opinion": {
+                      "target": "OVERLORD",
+                      "modifier": "oath_kept",
+                      "both_ways": true
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "ai_chance": {
+            "base": 20
+          }
+        },
+        {
+          "name": "Send him down the mountain with a boot behind him.",
+          "effects": [
+            {
+              "call": "zin_shared_orc_warbands_loyalty_up",
+              "args": {
+                "amount": 15
+              }
+            },
+            {
+              "if": {
+                "limit": [
+                  {
+                    "is_subject": true
+                  }
+                ],
+                "then": [
+                  {
+                    "opinion": {
+                      "target": "OVERLORD",
+                      "modifier": "oath_slighted",
+                      "both_ways": true
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "ai_chance": {
+            "base": 10,
+            "modifiers": [
+              {
+                "factor": 0,
+                "if": [
+                  {
+                    "check": "zin_rules_is_historical"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "scripted_effects": {
+    "zin_shared_orc_warbands_set_up": {
+      "args": {},
+      "effects": [
+        {
+          "variable": {
+            "name": "zin_shared_orc_warbands_loyalty",
+            "set": 50
+          }
+        },
+        {
+          "variable": {
+            "name": "zin_shared_orc_warbands_spoils",
+            "set": 20
+          }
+        },
+        {
+          "variable": {
+            "name": "zin_shared_orc_warbands_hired",
+            "set": 0
+          }
+        },
+        {
+          "variable": {
+            "name": "zin_shared_orc_warbands_hire_cap",
+            "set": 0
+          }
+        },
+        {
+          "variable": {
+            "name": "zin_shared_orc_warbands_seasons",
+            "set": 0
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_refresh"
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_refresh": {
+      "args": {},
+      "effects": [
+        {
+          "remove_spirit": "moot_sullen"
+        },
+        {
+          "remove_spirit": "moot_steady"
+        },
+        {
+          "remove_spirit": "moot_roaring"
+        },
+        {
+          "remove_spirit": "moot_sullen_ogres"
+        },
+        {
+          "remove_spirit": "moot_steady_ogres"
+        },
+        {
+          "remove_spirit": "moot_roaring_ogres"
+        },
+        {
+          "remove_spirit": "moot_sullen_host"
+        },
+        {
+          "remove_spirit": "moot_steady_host"
+        },
+        {
+          "remove_spirit": "moot_roaring_host"
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_loyalty",
+                  "below": 30
+                }
+              }
+            ],
+            "then": [
+              {
+                "if": {
+                  "limit": [
+                    {
+                      "check": "zin_shared_orc_warbands_ogre_host_held"
+                    }
+                  ],
+                  "then": [
+                    {
+                      "add_spirit": "moot_sullen_host"
+                    }
+                  ],
+                  "else": [
+                    {
+                      "if": {
+                        "limit": [
+                          {
+                            "check": "zin_shared_orc_warbands_ogres_held"
+                          }
+                        ],
+                        "then": [
+                          {
+                            "add_spirit": "moot_sullen_ogres"
+                          }
+                        ],
+                        "else": [
+                          {
+                            "add_spirit": "moot_sullen"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "else": [
+              {
+                "if": {
+                  "limit": [
+                    {
+                      "variable": {
+                        "name": "zin_shared_orc_warbands_loyalty",
+                        "above": 69
+                      }
+                    }
+                  ],
+                  "then": [
+                    {
+                      "if": {
+                        "limit": [
+                          {
+                            "check": "zin_shared_orc_warbands_ogre_host_held"
+                          }
+                        ],
+                        "then": [
+                          {
+                            "add_spirit": "moot_roaring_host"
+                          }
+                        ],
+                        "else": [
+                          {
+                            "if": {
+                              "limit": [
+                                {
+                                  "check": "zin_shared_orc_warbands_ogres_held"
+                                }
+                              ],
+                              "then": [
+                                {
+                                  "add_spirit": "moot_roaring_ogres"
+                                }
+                              ],
+                              "else": [
+                                {
+                                  "add_spirit": "moot_roaring"
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "else": [
+                    {
+                      "if": {
+                        "limit": [
+                          {
+                            "check": "zin_shared_orc_warbands_ogre_host_held"
+                          }
+                        ],
+                        "then": [
+                          {
+                            "add_spirit": "moot_steady_host"
+                          }
+                        ],
+                        "else": [
+                          {
+                            "if": {
+                              "limit": [
+                                {
+                                  "check": "zin_shared_orc_warbands_ogres_held"
+                                }
+                              ],
+                              "then": [
+                                {
+                                  "add_spirit": "moot_steady_ogres"
+                                }
+                              ],
+                              "else": [
+                                {
+                                  "add_spirit": "moot_steady"
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_loyalty_up": {
+      "args": {
+        "amount": "number"
+      },
+      "effects": [
+        {
+          "raw": "add_to_variable = { zin_shared_orc_warbands_loyalty = zin_arg_amount }"
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_open_seats"
+              }
+            ],
+            "then": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_loyalty",
+                  "add": 5
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_loyalty",
+                  "above": 99
+                }
+              }
+            ],
+            "then": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_loyalty",
+                  "set": 100
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_old_banners"
+              },
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_loyalty",
+                  "above": 84
+                }
+              }
+            ],
+            "then": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_loyalty",
+                  "set": 85
+                }
+              }
+            ]
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_refresh"
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_loyalty_down": {
+      "args": {
+        "amount": "number"
+      },
+      "effects": [
+        {
+          "raw": "set_temp_variable = { zin_wb_cut = zin_arg_amount }\nif = {\n\tlimit = { has_country_flag = zin_shared_orc_warbands_open_seats }\n\tadd_to_temp_variable = { zin_wb_cut = 5 }\n}\nif = {\n\tlimit = {\n\t\thas_country_flag = zin_shared_orc_warbands_guest_right\n\t\tcheck_variable = { zin_shared_orc_warbands_hired > 0 }\n\t}\n\tsubtract_from_temp_variable = { zin_wb_cut = 5 }\n}\nif = {\n\tlimit = {\n\t\thas_country_flag = zin_shared_orc_warbands_oath_kept\n\t\tis_subject = yes\n\t}\n\tsubtract_from_temp_variable = { zin_wb_cut = 5 }\n}\nif = {\n\tlimit = { has_country_flag = zin_shared_orc_warbands_fire_kept }\n\tsubtract_from_temp_variable = { zin_wb_cut = 5 }\n}\nif = {\n\tlimit = { check_variable = { zin_wb_cut < 0 } }\n\tset_temp_variable = { zin_wb_cut = 0 }\n}\nsubtract_from_variable = { zin_shared_orc_warbands_loyalty = zin_wb_cut }"
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_loyalty",
+                  "below": 0
+                }
+              }
+            ],
+            "then": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_loyalty",
+                  "set": 0
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_old_banners"
+              },
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_loyalty",
+                  "below": 25
+                }
+              }
+            ],
+            "then": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_loyalty",
+                  "set": 25
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_loyalty",
+                  "below": 25
+                }
+              },
+              {
+                "not_flag": "zin_shared_orc_warbands_challenge_pending"
+              }
+            ],
+            "then": [
+              {
+                "flag": {
+                  "name": "zin_shared_orc_warbands_challenge_pending",
+                  "days": 180
+                }
+              },
+              {
+                "event": {
+                  "key": "challenger_in_the_ring",
+                  "days": 3
+                }
+              }
+            ]
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_refresh"
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_spoils_up": {
+      "args": {
+        "amount": "number"
+      },
+      "effects": [
+        {
+          "raw": "add_to_variable = { zin_shared_orc_warbands_spoils = zin_arg_amount }"
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_spoils",
+                  "above": 99
+                }
+              }
+            ],
+            "then": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_spoils",
+                  "set": 100
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_spoils_down": {
+      "args": {
+        "amount": "number"
+      },
+      "effects": [
+        {
+          "raw": "subtract_from_variable = { zin_shared_orc_warbands_spoils = zin_arg_amount }"
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_spoils",
+                  "below": 0
+                }
+              }
+            ],
+            "then": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_spoils",
+                  "set": 0
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_raise_cap": {
+      "args": {
+        "amount": "number"
+      },
+      "effects": [
+        {
+          "raw": "add_to_variable = { zin_shared_orc_warbands_hire_cap = zin_arg_amount }"
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_hire_cap",
+                  "above": 7
+                }
+              }
+            ],
+            "then": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_hire_cap",
+                  "set": 8
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_hire_band": {
+      "args": {},
+      "effects": [
+        {
+          "if": {
+            "limit": [
+              {
+                "check": "zin_shared_orc_warbands_can_hire"
+              }
+            ],
+            "then": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_hired",
+                  "add": 1
+                }
+              },
+              {
+                "if": {
+                  "limit": [
+                    {
+                      "flag": "zin_shared_orc_warbands_contracts_seasonal"
+                    }
+                  ],
+                  "then": [
+                    {
+                      "call": "zin_shared_orc_warbands_spoils_down",
+                      "args": {
+                        "amount": 15
+                      }
+                    }
+                  ],
+                  "else": [
+                    {
+                      "if": {
+                        "limit": [
+                          {
+                            "flag": "zin_shared_orc_warbands_guest_right"
+                          }
+                        ],
+                        "then": [
+                          {
+                            "call": "zin_shared_orc_warbands_spoils_down",
+                            "args": {
+                              "amount": 25
+                            }
+                          }
+                        ],
+                        "else": [
+                          {
+                            "call": "zin_shared_orc_warbands_spoils_down",
+                            "args": {
+                              "amount": 20
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "raw": "set_temp_variable = { zin_kd_amount = constant:zin_kind_equipment.orc_hire_gear }\nadd_equipment_to_stockpile = {\n\ttype = zin_ogre_gear_equipment\n\tamount = zin_kd_amount\n}"
+              },
+              {
+                "call": "zin_shared_orc_warbands_refresh"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_dismiss_band": {
+      "args": {},
+      "effects": [
+        {
+          "if": {
+            "limit": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_hired",
+                  "above": 0
+                }
+              }
+            ],
+            "then": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_hired",
+                  "add": -1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_refresh"
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_feast": {
+      "args": {},
+      "effects": [
+        {
+          "if": {
+            "limit": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_spoils",
+                  "above": 19
+                }
+              }
+            ],
+            "then": [
+              {
+                "call": "zin_shared_orc_warbands_spoils_down",
+                "args": {
+                  "amount": 20
+                }
+              },
+              {
+                "if": {
+                  "limit": [
+                    {
+                      "flag": "zin_shared_orc_warbands_rule_tally"
+                    }
+                  ],
+                  "then": [
+                    {
+                      "call": "zin_shared_orc_warbands_loyalty_up",
+                      "args": {
+                        "amount": 20
+                      }
+                    }
+                  ],
+                  "else": [
+                    {
+                      "if": {
+                        "limit": [
+                          {
+                            "flag": "zin_shared_orc_warbands_rule_ring"
+                          }
+                        ],
+                        "then": [
+                          {
+                            "call": "zin_shared_orc_warbands_loyalty_up",
+                            "args": {
+                              "amount": 10
+                            }
+                          }
+                        ],
+                        "else": [
+                          {
+                            "call": "zin_shared_orc_warbands_loyalty_up",
+                            "args": {
+                              "amount": 15
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_raid_won": {
+      "args": {},
+      "effects": [
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_season_long"
+              }
+            ],
+            "then": [
+              {
+                "call": "zin_shared_orc_warbands_spoils_up",
+                "args": {
+                  "amount": 25
+                }
+              }
+            ],
+            "else": [
+              {
+                "call": "zin_shared_orc_warbands_spoils_up",
+                "args": {
+                  "amount": 20
+                }
+              }
+            ]
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_loyalty_up",
+          "args": {
+            "amount": 5
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_rule_ring"
+              }
+            ],
+            "then": [
+              {
+                "call": "zin_shared_orc_warbands_loyalty_up",
+                "args": {
+                  "amount": 5
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_own_fire"
+              }
+            ],
+            "then": [
+              {
+                "call": "zin_shared_orc_warbands_loyalty_up",
+                "args": {
+                  "amount": 5
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_rival_leads"
+              }
+            ],
+            "then": [
+              {
+                "call": "zin_shared_orc_warbands_loyalty_up",
+                "args": {
+                  "amount": 5
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_banner_away"
+              }
+            ],
+            "then": [
+              {
+                "call": "zin_shared_orc_warbands_spoils_down",
+                "args": {
+                  "amount": 5
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_raid_failed": {
+      "args": {},
+      "effects": [
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_season_long"
+              }
+            ],
+            "then": [
+              {
+                "if": {
+                  "limit": [
+                    {
+                      "flag": "zin_shared_orc_warbands_luck_stones"
+                    }
+                  ],
+                  "then": [
+                    {
+                      "call": "zin_shared_orc_warbands_loyalty_down",
+                      "args": {
+                        "amount": 10
+                      }
+                    }
+                  ],
+                  "else": [
+                    {
+                      "call": "zin_shared_orc_warbands_loyalty_down",
+                      "args": {
+                        "amount": 15
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "else": [
+              {
+                "if": {
+                  "limit": [
+                    {
+                      "flag": "zin_shared_orc_warbands_season_near"
+                    }
+                  ],
+                  "then": [
+                    {
+                      "call": "zin_shared_orc_warbands_loyalty_down",
+                      "args": {
+                        "amount": 5
+                      }
+                    }
+                  ],
+                  "else": [
+                    {
+                      "if": {
+                        "limit": [
+                          {
+                            "flag": "zin_shared_orc_warbands_luck_stones"
+                          }
+                        ],
+                        "then": [
+                          {
+                            "call": "zin_shared_orc_warbands_loyalty_down",
+                            "args": {
+                              "amount": 5
+                            }
+                          }
+                        ],
+                        "else": [
+                          {
+                            "call": "zin_shared_orc_warbands_loyalty_down",
+                            "args": {
+                              "amount": 10
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_spoils_down",
+          "args": {
+            "amount": 5
+          }
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_fire_the_pits": {
+      "args": {},
+      "effects": [
+        {
+          "if": {
+            "limit": [
+              {
+                "check": "zin_shared_orc_warbands_can_cast"
+              }
+            ],
+            "then": [
+              {
+                "call": "zin_shared_orc_warbands_spoils_down",
+                "args": {
+                  "amount": 20
+                }
+              },
+              {
+                "if": {
+                  "limit": [
+                    {
+                      "flag": "zin_shared_orc_warbands_cast_blades"
+                    }
+                  ],
+                  "then": [
+                    {
+                      "raw": "set_temp_variable = { zin_kd_amount = constant:zin_kind_equipment.orc_blades }\nadd_equipment_to_stockpile = {\n\ttype = zin_arms_equipment\n\tamount = zin_kd_amount\n}"
+                    },
+                    {
+                      "call": "zin_shared_orc_warbands_loyalty_up",
+                      "args": {
+                        "amount": 5
+                      }
+                    },
+                    {
+                      "if": {
+                        "limit": [
+                          {
+                            "flag": "zin_shared_orc_warbands_banner_armouries"
+                          }
+                        ],
+                        "then": [
+                          {
+                            "call": "zin_shared_orc_warbands_loyalty_up",
+                            "args": {
+                              "amount": 5
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "if": {
+                        "limit": [
+                          {
+                            "flag": "zin_shared_orc_warbands_deep_cast"
+                          }
+                        ],
+                        "then": [
+                          {
+                            "raw": "set_temp_variable = { zin_kd_amount = constant:zin_kind_equipment.orc_blades_deep }\nadd_equipment_to_stockpile = {\n\ttype = zin_arms_equipment\n\tamount = zin_kd_amount\n}"
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "else": [
+                    {
+                      "if": {
+                        "limit": [
+                          {
+                            "flag": "zin_shared_orc_warbands_cast_big_iron"
+                          }
+                        ],
+                        "then": [
+                          {
+                            "raw": "set_temp_variable = { zin_kd_amount = constant:zin_kind_equipment.orc_big_iron }\nadd_equipment_to_stockpile = {\n\ttype = zin_ogre_gear_equipment\n\tamount = zin_kd_amount\n}"
+                          },
+                          {
+                            "if": {
+                              "limit": [
+                                {
+                                  "variable": {
+                                    "name": "zin_shared_orc_warbands_hired",
+                                    "above": 0
+                                  }
+                                }
+                              ],
+                              "then": [
+                                {
+                                  "raw": "set_temp_variable = { zin_kd_amount = constant:zin_kind_equipment.orc_big_iron_hired }\nadd_equipment_to_stockpile = {\n\ttype = zin_ogre_gear_equipment\n\tamount = zin_kd_amount\n}"
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "if": {
+                              "limit": [
+                                {
+                                  "flag": "zin_shared_orc_warbands_deep_cast"
+                                }
+                              ],
+                              "then": [
+                                {
+                                  "raw": "set_temp_variable = { zin_kd_amount = constant:zin_kind_equipment.orc_big_iron_deep }\nadd_equipment_to_stockpile = {\n\ttype = zin_ogre_gear_equipment\n\tamount = zin_kd_amount\n}"
+                                }
+                              ]
+                            }
+                          }
+                        ],
+                        "else": [
+                          {
+                            "raw": "set_temp_variable = { zin_kd_amount = constant:zin_kind_equipment.orc_plain_cast }\nadd_equipment_to_stockpile = {\n\ttype = zin_arms_equipment\n\tamount = zin_kd_amount\n}"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "if": {
+                  "limit": [
+                    {
+                      "flag": "zin_shared_orc_warbands_ogre_hauled"
+                    },
+                    {
+                      "variable": {
+                        "name": "zin_shared_orc_warbands_hired",
+                        "above": 1
+                      }
+                    }
+                  ],
+                  "then": [
+                    {
+                      "raw": "set_temp_variable = { zin_kd_amount = constant:zin_kind_equipment.orc_ogre_hauled }\nadd_equipment_to_stockpile = {\n\ttype = zin_arms_equipment\n\tamount = zin_kd_amount\n}"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_open_season": {
+      "args": {},
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_season_unsettled"
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_season_long"
+              }
+            ],
+            "then": [
+              {
+                "flag": {
+                  "name": "zin_shared_orc_warbands_season_on",
+                  "days": 120
+                }
+              }
+            ],
+            "else": [
+              {
+                "if": {
+                  "limit": [
+                    {
+                      "flag": "zin_shared_orc_warbands_season_near"
+                    }
+                  ],
+                  "then": [
+                    {
+                      "flag": {
+                        "name": "zin_shared_orc_warbands_season_on",
+                        "days": 60
+                      }
+                    }
+                  ],
+                  "else": [
+                    {
+                      "flag": {
+                        "name": "zin_shared_orc_warbands_season_on",
+                        "days": 90
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "not": [
+                  {
+                    "spirit": "gulmogh"
+                  }
+                ]
+              }
+            ],
+            "then": [
+              {
+                "remove_spirit": "raid_season"
+              },
+              {
+                "remove_spirit": "home_fires"
+              },
+              {
+                "if": {
+                  "limit": [
+                    {
+                      "flag": "zin_shared_orc_warbands_season_long"
+                    }
+                  ],
+                  "then": [
+                    {
+                      "timed_spirit": {
+                        "key": "raid_season",
+                        "days": 120
+                      }
+                    }
+                  ],
+                  "else": [
+                    {
+                      "if": {
+                        "limit": [
+                          {
+                            "flag": "zin_shared_orc_warbands_season_near"
+                          }
+                        ],
+                        "then": [
+                          {
+                            "timed_spirit": {
+                              "key": "home_fires",
+                              "days": 60
+                            }
+                          }
+                        ],
+                        "else": [
+                          {
+                            "timed_spirit": {
+                              "key": "raid_season",
+                              "days": 90
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_moot_votes"
+              }
+            ],
+            "then": [
+              {
+                "if": {
+                  "limit": [
+                    {
+                      "not": [
+                        {
+                          "check": "zin_shared_orc_warbands_moot_roaring"
+                        }
+                      ]
+                    }
+                  ],
+                  "then": [
+                    {
+                      "call": "zin_shared_orc_warbands_loyalty_down",
+                      "args": {
+                        "amount": 5
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "else": [
+              {
+                "political_power": -50
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_season_sung"
+              }
+            ],
+            "then": [
+              {
+                "call": "zin_shared_orc_warbands_loyalty_up",
+                "args": {
+                  "amount": 10
+                }
+              },
+              {
+                "call": "zin_shared_orc_warbands_spoils_up",
+                "args": {
+                  "amount": 10
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_settle_tally": {
+      "args": {},
+      "effects": [
+        {
+          "raw": "set_temp_variable = { zin_wb_due = zin_shared_orc_warbands_hired }\nmultiply_temp_variable = { zin_wb_due = 5 }\nif = {\n\tlimit = {\n\t\thas_country_flag = zin_shared_orc_warbands_ogre_seated\n\t\tcheck_variable = { zin_shared_orc_warbands_hired > 0 }\n\t}\n\tsubtract_from_temp_variable = { zin_wb_due = 5 }\n}"
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "raw": "check_variable = { zin_shared_orc_warbands_spoils < zin_wb_due }"
+              }
+            ],
+            "then": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_spoils",
+                  "set": 0
+                }
+              },
+              {
+                "if": {
+                  "limit": [
+                    {
+                      "flag": "zin_shared_orc_warbands_meat_ledger"
+                    },
+                    {
+                      "not_flag": "zin_shared_orc_warbands_meat_owed"
+                    }
+                  ],
+                  "then": [
+                    {
+                      "flag": {
+                        "name": "zin_shared_orc_warbands_meat_owed",
+                        "days": 180
+                      }
+                    },
+                    {
+                      "call": "zin_shared_orc_warbands_loyalty_down",
+                      "args": {
+                        "amount": 10
+                      }
+                    }
+                  ],
+                  "else": [
+                    {
+                      "event": {
+                        "key": "ogres_walk_off",
+                        "days": 2
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "else": [
+              {
+                "raw": "subtract_from_variable = { zin_shared_orc_warbands_spoils = zin_wb_due }"
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_oath_kept"
+              },
+              {
+                "not_flag": "zin_shared_orc_warbands_share_paid"
+              },
+              {
+                "is_subject": true
+              }
+            ],
+            "then": [
+              {
+                "call": "zin_shared_orc_warbands_spoils_down",
+                "args": {
+                  "amount": 10
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_banners_lent"
+              }
+            ],
+            "then": [
+              {
+                "call": "zin_shared_orc_warbands_spoils_up",
+                "args": {
+                  "amount": 10
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_road_peace_sold"
+              }
+            ],
+            "then": [
+              {
+                "call": "zin_shared_orc_warbands_spoils_up",
+                "args": {
+                  "amount": 5
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_ogre_van"
+              },
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_hired",
+                  "above": 1
+                }
+              }
+            ],
+            "then": [
+              {
+                "call": "zin_shared_orc_warbands_spoils_up",
+                "args": {
+                  "amount": 10
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_ogre_clan_settled"
+              },
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_hired",
+                  "above": 1
+                }
+              }
+            ],
+            "then": [
+              {
+                "call": "zin_shared_orc_warbands_loyalty_up",
+                "args": {
+                  "amount": 5
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_ogre_court"
+              },
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_hired",
+                  "above": 1
+                }
+              }
+            ],
+            "then": [
+              {
+                "call": "zin_shared_orc_warbands_loyalty_up",
+                "args": {
+                  "amount": 5
+                }
+              },
+              {
+                "call": "zin_shared_orc_warbands_spoils_up",
+                "args": {
+                  "amount": 10
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_road_lords"
+              }
+            ],
+            "then": [
+              {
+                "call": "zin_shared_orc_warbands_spoils_up",
+                "args": {
+                  "amount": 15
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_home_beacons"
+              }
+            ],
+            "then": [
+              {
+                "call": "zin_shared_orc_warbands_loyalty_up",
+                "args": {
+                  "amount": 5
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_feast_at_tally"
+              },
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_spoils",
+                  "above": 39
+                }
+              }
+            ],
+            "then": [
+              {
+                "call": "zin_shared_orc_warbands_spoils_down",
+                "args": {
+                  "amount": 20
+                }
+              },
+              {
+                "call": "zin_shared_orc_warbands_loyalty_up",
+                "args": {
+                  "amount": 10
+                }
+              }
+            ]
+          }
+        },
+        {
+          "variable": {
+            "name": "zin_shared_orc_warbands_seasons",
+            "add": 1
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "flag": "zin_shared_orc_warbands_contracts_seasonal"
+              }
+            ],
+            "then": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_hired",
+                  "set": 0
+                }
+              }
+            ]
+          }
+        },
+        {
+          "clear_flag": "zin_shared_orc_warbands_season_unsettled"
+        },
+        {
+          "call": "zin_shared_orc_warbands_refresh"
+        }
+      ]
+    }
+  },
+  "scripted_triggers": {
+    "zin_shared_orc_warbands_has_ogre_pacts": {
+      "conditions": [
+        {
+          "raw": "has_tech = zin_tech_ogre_pacts"
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_moot_sullen": {
+      "conditions": [
+        {
+          "variable": {
+            "name": "zin_shared_orc_warbands_loyalty",
+            "below": 30
+          }
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_moot_roaring": {
+      "conditions": [
+        {
+          "variable": {
+            "name": "zin_shared_orc_warbands_loyalty",
+            "above": 69
+          }
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_ogre_host_held": {
+      "conditions": [
+        {
+          "or": [
+            {
+              "variable": {
+                "name": "zin_shared_orc_warbands_hired",
+                "above": 2
+              }
+            },
+            {
+              "and": [
+                {
+                  "flag": "zin_shared_orc_warbands_ogre_host_sworn"
+                },
+                {
+                  "variable": {
+                    "name": "zin_shared_orc_warbands_hired",
+                    "above": 1
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_ogres_held": {
+      "conditions": [
+        {
+          "variable": {
+            "name": "zin_shared_orc_warbands_hired",
+            "above": 0
+          }
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_can_hire": {
+      "conditions": [
+        {
+          "raw": "check_variable = { zin_shared_orc_warbands_hired < zin_shared_orc_warbands_hire_cap }"
+        },
+        {
+          "or": [
+            {
+              "and": [
+                {
+                  "flag": "zin_shared_orc_warbands_contracts_seasonal"
+                },
+                {
+                  "variable": {
+                    "name": "zin_shared_orc_warbands_spoils",
+                    "above": 14
+                  }
+                }
+              ]
+            },
+            {
+              "and": [
+                {
+                  "flag": "zin_shared_orc_warbands_guest_right"
+                },
+                {
+                  "variable": {
+                    "name": "zin_shared_orc_warbands_spoils",
+                    "above": 24
+                  }
+                }
+              ]
+            },
+            {
+              "and": [
+                {
+                  "not_flag": "zin_shared_orc_warbands_contracts_seasonal"
+                },
+                {
+                  "not_flag": "zin_shared_orc_warbands_guest_right"
+                },
+                {
+                  "variable": {
+                    "name": "zin_shared_orc_warbands_spoils",
+                    "above": 19
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "not_flag": "zin_shared_orc_warbands_ogres_remember"
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_can_cast": {
+      "conditions": [
+        {
+          "flag": "zin_shared_orc_warbands_pits_open"
+        },
+        {
+          "variable": {
+            "name": "zin_shared_orc_warbands_spoils",
+            "above": 19
+          }
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_can_feast": {
+      "conditions": [
+        {
+          "flag": "zin_shared_orc_warbands_moot_open"
+        },
+        {
+          "variable": {
+            "name": "zin_shared_orc_warbands_spoils",
+            "above": 19
+          }
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_season_ready": {
+      "conditions": [
+        {
+          "flag": "zin_shared_orc_warbands_raid_open"
+        },
+        {
+          "not_flag": "zin_shared_orc_warbands_season_unsettled"
+        },
+        {
+          "variable": {
+            "name": "zin_shared_orc_warbands_loyalty",
+            "above": 29
+          }
+        }
+      ]
+    },
+    "zin_shared_orc_warbands_tally_ready": {
+      "conditions": [
+        {
+          "flag": "zin_shared_orc_warbands_season_unsettled"
+        },
+        {
+          "not_flag": "zin_shared_orc_warbands_season_on"
+        }
+      ]
+    }
+  },
+  "opinion_modifiers": {
+    "oath_kept": {
+      "value": 20,
+      "name": "The Oath Kept on the Mountain"
+    },
+    "oath_slighted": {
+      "value": -20,
+      "name": "The Tally-Man Sent Down",
+      "months": 24
+    },
+    "oath_broken": {
+      "value": -50,
+      "name": "The Mountain Taken Back",
+      "months": 60
+    },
+    "banners_lent": {
+      "value": 25,
+      "name": "Banners Lent to Cocanoor"
+    },
+    "meat_bargain": {
+      "value": 15,
+      "name": "A Bargain in Meat"
+    },
+    "iron_buyers": {
+      "value": 15,
+      "name": "Iron by the Load"
+    },
+    "road_robbed": {
+      "value": -30,
+      "name": "The Toll-Fires of the Rift Road",
+      "months": 36
+    },
+    "road_guards": {
+      "value": 20,
+      "name": "Ogre Guards on the Road"
+    }
+  },
+  "focuses": [
+    {
+      "key": "fire_and_banners",
+      "name": "The Fire and the Banners",
+      "icon": "beacon",
+      "x": 13,
+      "y": 0,
+      "days": 35,
+      "desc": "Every band that marches from [ROOT.GetName] carries its own banner and its own fire-pot, and the one thing the chiefs have ever agreed on is that nobody else's banner goes first. The moot has now been asked to keep a tally of who stands where, which several chiefs take as an insult and the rest as a way to win.",
+      "ai": {
+        "base": 100
+      },
+      "filters": [
+        "political"
+      ],
+      "effects": [
+        {
+          "call": "zin_shared_orc_warbands_set_up"
+        },
+        {
+          "tooltip": "Loyalty (0 to 100) is the war-chiefs' standing with the moot: spoils and victories raise it, defeat and strangers' gold lower it. Below 30 the moot sulks, and from 70 it roars."
+        },
+        {
+          "tooltip": "Spoils (0 to 100) are the take of the raids and pay for feasts, ogres and casting; every hired ogre band takes 5 Spoils at each season's tally."
+        }
+      ]
+    },
+    {
+      "key": "the_ring_decides",
+      "name": "The Ring Decides",
+      "icon": "yeti_claw",
+      "x": 12,
+      "y": 1,
+      "days": 35,
+      "prerequisite": [
+        [
+          "fire_and_banners"
+        ]
+      ],
+      "mutually_exclusive": [
+        "the_tally_decides"
+      ],
+      "desc": "A chief of [ROOT.GetName] keeps his seat until a stronger one breaks him in the ring, and the camp has always held this to be the fairest law there is, since the loser is seldom in a state to complain of it. Banners that settle their quarrels in the open are, at least, easy to count.",
+      "ai": {
+        "base": 30,
+        "modifiers": [
+          {
+            "factor": 2,
+            "if": [
+              {
+                "country": "Ghurgorak"
+              }
+            ]
+          }
+        ]
+      },
+      "filters": [
+        "political",
+        "stability"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_rule_ring"
+        },
+        {
+          "call": "zin_shared_orc_warbands_loyalty_up",
+          "args": {
+            "amount": 10
+          }
+        },
+        {
+          "political_power": 25
+        },
+        {
+          "tooltip": "While the ring rules, every won raid raises Loyalty by 5 more and a feast raises it by 10."
+        }
+      ]
+    },
+    {
+      "key": "the_tally_decides",
+      "name": "The Tally Decides",
+      "icon": "ledger_coins",
+      "x": 14,
+      "y": 1,
+      "days": 35,
+      "prerequisite": [
+        [
+          "fire_and_banners"
+        ]
+      ],
+      "mutually_exclusive": [
+        "the_ring_decides"
+      ],
+      "desc": "Every debt, kill and promise of the banners is cut into the scar-post with a flint knife, and the chief who has paid out the most meat and iron sits nearest the fire, which is how the cleverer chiefs have always preferred to win. A scar once cut cannot be argued with, though it can be argued about for years.",
+      "ai": {
+        "base": 30,
+        "modifiers": [
+          {
+            "factor": 2,
+            "if": [
+              {
+                "country": "Brakurg"
+              }
+            ]
+          }
+        ]
+      },
+      "filters": [
+        "political",
+        "stability"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_rule_tally"
+        },
+        {
+          "call": "zin_shared_orc_warbands_spoils_up",
+          "args": {
+            "amount": 20
+          }
+        },
+        {
+          "political_power": 25
+        },
+        {
+          "tooltip": "While the tally rules, a feast raises Loyalty by 20; a won raid raises it by 5."
+        }
+      ]
+    },
+    {
+      "key": "banners_sworn_at_the_fire",
+      "name": "Banners Sworn at the Fire",
+      "icon": "banner_league",
+      "x": 13,
+      "y": 2,
+      "days": 35,
+      "prerequisite": [
+        [
+          "the_ring_decides",
+          "the_tally_decides"
+        ]
+      ],
+      "desc": "The banners are planted round the fire in the order the ring or the tally has settled, the Fire-Speakers and the charm-wives throw ash and bones over them, and for one night every chief of [ROOT.GetName] is on the same side of the quarrel. Four matters are now to be decided, and all four will be argued loudly.",
+      "ai": {
+        "base": 100
+      },
+      "filters": [
+        "political"
+      ],
+      "effects": [
+        {
+          "call": "zin_shared_orc_warbands_loyalty_up",
+          "args": {
+            "amount": 5
+          }
+        },
+        {
+          "army_experience": 10
+        },
+        {
+          "political_power": 25
+        }
+      ]
+    },
+    {
+      "key": "the_moot_fire",
+      "name": "The Moot Fire",
+      "icon": "council_table",
+      "x": 4,
+      "y": 4,
+      "days": 35,
+      "prerequisite": [
+        [
+          "banners_sworn_at_the_fire"
+        ]
+      ],
+      "desc": "The moot of [ROOT.GetName] meets at a fire that is not allowed to go out between the first frost and the last, and any chief with a banner may speak at it, provided he is willing to be answered in the ring afterwards. The scar-post stands beside it, so that nobody can say later what was promised.",
+      "ai": {
+        "base": 60
+      },
+      "filters": [
+        "political"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_moot_open"
+        },
+        {
+          "political_power": 25
+        },
+        {
+          "tooltip": "Opens the decision family Call the Moot: a feast turns Spoils into Loyalty, and the moot may be summoned to hear the banners."
+        }
+      ]
+    },
+    {
+      "key": "old_banners_keep_their_seats",
+      "name": "The Old Banners Keep Their Seats",
+      "icon": "charter_old",
+      "x": 3,
+      "y": 5,
+      "days": 70,
+      "prerequisite": [
+        [
+          "the_moot_fire"
+        ]
+      ],
+      "mutually_exclusive": [
+        "a_seat_for_every_deed"
+      ],
+      "desc": "The banners that stood at the fire before the others had names keep the seats nearest the flames, which saves a great deal of ring-fighting and a great deal of young chiefs' temper. Nobody under the old banners has to prove anything, which is why the old banners like it.",
+      "ai": {
+        "base": 30,
+        "modifiers": [
+          {
+            "factor": 2,
+            "if": [
+              {
+                "country": "Brakurg"
+              }
+            ]
+          },
+          {
+            "factor": 2,
+            "if": [
+              {
+                "check": "zin_rules_is_historical"
+              }
+            ]
+          }
+        ]
+      },
+      "filters": [
+        "political",
+        "stability"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_old_banners"
+        },
+        {
+          "political_power": 50
+        },
+        {
+          "stability": 0.05
+        },
+        {
+          "tooltip": "Loyalty never falls below 25 and never rises above 85, so no challenger can unseat the chief."
+        }
+      ]
+    },
+    {
+      "key": "a_seat_for_every_deed",
+      "name": "A Seat for Every Deed",
+      "icon": "levy_muster",
+      "x": 5,
+      "y": 5,
+      "days": 70,
+      "prerequisite": [
+        [
+          "the_moot_fire"
+        ]
+      ],
+      "mutually_exclusive": [
+        "old_banners_keep_their_seats"
+      ],
+      "desc": "Any orc who brings home more spoils than the chief who sent him may sit at the fire, and the old banners have begun to notice that the fire has grown very crowded and very loud. The young chiefs are glad to give the old ones their opinion of this.",
+      "ai": {
+        "base": 25,
+        "modifiers": [
+          {
+            "factor": 2,
+            "if": [
+              {
+                "country": "Ghurgorak"
+              }
+            ]
+          }
+        ]
+      },
+      "filters": [
+        "political",
+        "manpower"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_open_seats"
+        },
+        {
+          "manpower": 5000
+        },
+        {
+          "political_power": 25
+        },
+        {
+          "tooltip": "Every rise and every fall of Loyalty is 5 greater, and a challenger may stand at the fire whenever Loyalty drops below 25."
+        }
+      ]
+    },
+    {
+      "key": "the_hall_of_black_timber",
+      "name": "The Hall of Black Timber",
+      "icon": "charter_golden",
+      "x": 4,
+      "y": 6,
+      "days": 70,
+      "prerequisite": [
+        [
+          "old_banners_keep_their_seats",
+          "a_seat_for_every_deed"
+        ]
+      ],
+      "desc": "The moot is given a roof at last, of black timber and ash-glass, so that the quarrels of the chiefs can go on through the rain. The hall has one door, which the chiefs regard as a sound precaution, and a very large hearth.",
+      "ai": {
+        "base": 30
+      },
+      "filters": [
+        "political",
+        "industry"
+      ],
+      "effects": [
+        {
+          "building": {
+            "type": "infrastructure",
+            "level": 1,
+            "where": "capital"
+          }
+        },
+        {
+          "building": {
+            "type": "bunker",
+            "level": 1,
+            "where": "capital"
+          }
+        },
+        {
+          "flag": "zin_shared_orc_warbands_moot_hall"
+        },
+        {
+          "call": "zin_shared_orc_warbands_loyalty_up",
+          "args": {
+            "amount": 5
+          }
+        },
+        {
+          "political_power": 50
+        },
+        {
+          "tooltip": "The Call the Moot family can now summon the banners to the hall."
+        }
+      ]
+    },
+    {
+      "key": "a_purse_comes_up_the_slope",
+      "name": "A Purse Comes Up the Slope",
+      "icon": "coin_chest",
+      "x": 1,
+      "y": 7,
+      "days": 35,
+      "prerequisite": [
+        [
+          "the_hall_of_black_timber"
+        ]
+      ],
+      "desc": "A stranger has come up the path with a mule, a purse and a very good opinion of what an orc will do for gold, and the chiefs have gone to the fire to decide how much of the purse to let him keep. What the moot decides about strangers' gold will be remembered by both sides.",
+      "ai": {
+        "base": 50
+      },
+      "filters": [
+        "political"
+      ],
+      "effects": [
+        {
+          "event": "stranger_with_a_purse"
+        }
+      ]
+    },
+    {
+      "key": "no_coin_for_the_banners",
+      "name": "No Coin for the Banners",
+      "icon": "chain_broken",
+      "x": 0,
+      "y": 8,
+      "days": 35,
+      "prerequisite": [
+        [
+          "a_purse_comes_up_the_slope"
+        ]
+      ],
+      "mutually_exclusive": [
+        "coin_shared_at_the_fire"
+      ],
+      "desc": "A banner is not for hire at any price a stranger can count, and the chiefs make the stranger repeat his sum twice, so that every ear at the fire hears how little it was. He leaves with his mule and his manners, and the banners are very pleased with themselves for days.",
+      "ai": {
+        "base": 25,
+        "modifiers": [
+          {
+            "factor": 2,
+            "if": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_loyalty",
+                  "below": 40
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "filters": [
+        "political",
+        "stability"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_no_coin"
+        },
+        {
+          "call": "zin_shared_orc_warbands_loyalty_up",
+          "args": {
+            "amount": 15
+          }
+        },
+        {
+          "political_power": 25
+        },
+        {
+          "tooltip": "Banners cannot be hired out for coin; refusing the stranger has raised Loyalty."
+        }
+      ]
+    },
+    {
+      "key": "coin_shared_at_the_fire",
+      "name": "Coin Shared at the Fire",
+      "icon": "market_stalls",
+      "x": 2,
+      "y": 8,
+      "days": 35,
+      "prerequisite": [
+        [
+          "a_purse_comes_up_the_slope"
+        ]
+      ],
+      "mutually_exclusive": [
+        "no_coin_for_the_banners"
+      ],
+      "desc": "The purse is emptied on the ground before the fire and divided by the tally to the last copper, which takes the whole night and ends several friendships. The stranger's master will want his banners next summer, and a banner that has been paid once finds it hard to say no.",
+      "ai": {
+        "base": 25,
+        "modifiers": [
+          {
+            "factor": 0,
+            "if": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_loyalty",
+                  "below": 40
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "filters": [
+        "political"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_coin_taken"
+        },
+        {
+          "call": "zin_shared_orc_warbands_spoils_up",
+          "args": {
+            "amount": 30
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_loyalty_down",
+          "args": {
+            "amount": 10
+          }
+        },
+        {
+          "tooltip": "Opens Hire Out a Banner among the raid decisions: a banner earns Spoils for a season and costs Loyalty."
+        }
+      ]
+    },
+    {
+      "key": "the_fire_kept_for_the_throne",
+      "name": "The Fire Kept for the Throne",
+      "icon": "seal_royal",
+      "x": 5,
+      "y": 7,
+      "days": 35,
+      "prerequisite": [
+        [
+          "the_hall_of_black_timber"
+        ]
+      ],
+      "mutually_exclusive": [
+        "a_fire_of_our_own"
+      ],
+      "allow_branch": [
+        {
+          "country": "Brakurg"
+        }
+      ],
+      "available": [
+        {
+          "is_subject": true
+        }
+      ],
+      "desc": "Every Ember-Night the Fire-Speakers carry a brand from the moot fire down to Cocanoor, and the throne sends back a tally-man with a very long ledger and a very short temper. The clans of [ROOT.GetName] call the arrangement the oath, and the tally-man calls it the arrears.",
+      "ai": {
+        "base": 40,
+        "modifiers": [
+          {
+            "factor": 2,
+            "if": [
+              {
+                "check": "zin_rules_is_historical"
+              }
+            ]
+          }
+        ]
+      },
+      "filters": [
+        "political"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_oath_kept"
+        },
+        {
+          "opinion": {
+            "target": "OVERLORD",
+            "modifier": "oath_kept",
+            "both_ways": true
+          }
+        },
+        {
+          "event": "tally_man_from_cocanoor"
+        },
+        {
+          "tooltip": "While the oath is kept the throne takes 10 Spoils at every tally, and its warrant makes every fall of Loyalty 5 shallower."
+        }
+      ]
+    },
+    {
+      "key": "a_fire_of_our_own",
+      "name": "A Fire of Our Own",
+      "icon": "banner_plain",
+      "x": 7,
+      "y": 7,
+      "days": 35,
+      "prerequisite": [
+        [
+          "the_hall_of_black_timber"
+        ]
+      ],
+      "mutually_exclusive": [
+        "the_fire_kept_for_the_throne"
+      ],
+      "allow_branch": [
+        {
+          "country": "Brakurg"
+        }
+      ],
+      "desc": "A brand is cut from the old fire and set on a hearthstone of the clans' own on the mountain's flank, where Cocanoor can see it from its walls and has so far chosen to take it for a very small fire. The clans of [ROOT.GetName] take care to keep it small and very bright.",
+      "ai": {
+        "base": 10,
+        "modifiers": [
+          {
+            "factor": 0,
+            "if": [
+              {
+                "check": "zin_rules_is_historical"
+              }
+            ]
+          }
+        ]
+      },
+      "filters": [
+        "political"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_own_fire"
+        },
+        {
+          "call": "zin_shared_orc_warbands_loyalty_up",
+          "args": {
+            "amount": 10
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "is_subject": true
+              }
+            ],
+            "then": [
+              {
+                "opinion": {
+                  "target": "OVERLORD",
+                  "modifier": "oath_slighted",
+                  "both_ways": true
+                }
+              }
+            ]
+          }
+        },
+        {
+          "tooltip": "Every won raid raises Loyalty by 5 more, and the throne does not take its share."
+        }
+      ]
+    },
+    {
+      "key": "the_moot_of_the_heights",
+      "name": "The Moot of the Heights",
+      "icon": "bracelet_seal",
+      "x": 3,
+      "y": 7,
+      "days": 35,
+      "prerequisite": [
+        [
+          "the_hall_of_black_timber"
+        ]
+      ],
+      "allow_branch": [
+        {
+          "country": "Ghurgorak"
+        }
+      ],
+      "desc": "The wild holds of the Reeto Heights meet where the lucky stones are piled highest, and no chief speaks until a charm-wife has thrown the bones, because a chief who argues with the bones is wrong in advance. It saves a great deal of time, and the charm-wives are careful that the time is saved in their favour.",
+      "ai": {
+        "base": 40
+      },
+      "filters": [
+        "political",
+        "stability"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_luck_stones"
+        },
+        {
+          "call": "zin_shared_orc_warbands_loyalty_up",
+          "args": {
+            "amount": 10
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_spoils_up",
+          "args": {
+            "amount": 10
+          }
+        },
+        {
+          "tooltip": "A failed raid costs 5 less Loyalty: the bones said it would."
+        }
+      ]
+    },
+    {
+      "key": "the_moot_names_the_season",
+      "name": "The Moot Names the Season",
+      "icon": "crown_iron",
+      "x": 4,
+      "y": 9,
+      "days": 70,
+      "prerequisite": [
+        [
+          "no_coin_for_the_banners",
+          "coin_shared_at_the_fire"
+        ],
+        [
+          "the_fire_kept_for_the_throne",
+          "a_fire_of_our_own",
+          "the_moot_of_the_heights"
+        ]
+      ],
+      "desc": "From now on the moot, and not the chief alone, says when the bands will march, and the chiefs who voted for the season go to it as men who have been listened to, which is the best thing a chief can give them short of a war. The ones who voted against it go too, to prove they were right.",
+      "ai": {
+        "base": 40
+      },
+      "filters": [
+        "political"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_moot_votes"
+        },
+        {
+          "call": "zin_shared_orc_warbands_loyalty_up",
+          "args": {
+            "amount": 10
+          }
+        },
+        {
+          "political_power": 75
+        },
+        {
+          "tooltip": "Opening the raid season costs 5 Loyalty instead of authority, and a roaring moot opens it for nothing."
+        }
+      ]
+    },
+    {
+      "key": "a_bargain_in_meat",
+      "name": "A Bargain in Meat",
+      "icon": "canal_lock",
+      "x": 11,
+      "y": 3,
+      "days": 35,
+      "prerequisite": [
+        [
+          "banners_sworn_at_the_fire"
+        ]
+      ],
+      "desc": "The big folk of the caves cannot be ordered or beaten, but they can be fed, and the chiefs of [ROOT.GetName] have found that a large enough ogre will carry a very large club a very long way for a roast ox. The first band has already arrived, a day early and a stone heavier than the messenger said.",
+      "ai": {
+        "base": 40
+      },
+      "filters": [
+        "army"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_hire_open"
+        },
+        {
+          "call": "zin_shared_orc_warbands_raise_cap",
+          "args": {
+            "amount": 2
+          }
+        },
+        {
+          "variable": {
+            "name": "zin_shared_orc_warbands_hired",
+            "add": 1
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "check": "zin_shared_orc_warbands_has_ogre_pacts"
+              }
+            ],
+            "then": [
+              {
+                "equipment": {
+                  "type": "zin_ogre_gear_equipment",
+                  "amount": 50
+                }
+              }
+            ],
+            "else": [
+              {
+                "equipment": {
+                  "type": "zin_arms_equipment",
+                  "amount": 50
+                }
+              }
+            ]
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_refresh"
+        },
+        {
+          "tooltip": "Opens the decision family Hire Ogres. A hired band wins battles but takes 5 Spoils at every tally; the contracts allow 2 bands."
+        }
+      ]
+    },
+    {
+      "key": "a_pen_below_the_camp",
+      "name": "A Pen Below the Camp",
+      "icon": "white_deer",
+      "x": 11,
+      "y": 4,
+      "days": 70,
+      "prerequisite": [
+        [
+          "a_bargain_in_meat"
+        ]
+      ],
+      "desc": "Ogres will not sleep in huts or stand in lines, so a pen of rough stone is built below the camp with a wide door, a deep trough and a roof that the ogres' own chiefs were asked to inspect. They said it was far too small, and then slept in it very soundly.",
+      "ai": {
+        "base": 30
+      },
+      "filters": [
+        "army"
+      ],
+      "effects": [
+        {
+          "building": {
+            "type": "bunker",
+            "level": 1,
+            "where": "capital"
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_raise_cap",
+          "args": {
+            "amount": 1
+          }
+        },
+        {
+          "research": {
+            "categories": [
+              "zin_cat_kin"
+            ],
+            "bonus": 0.5,
+            "uses": 1
+          }
+        },
+        {
+          "tooltip": "The contracts now allow 3 bands."
+        }
+      ]
+    },
+    {
+      "key": "meat_by_the_season",
+      "name": "Meat by the Season",
+      "icon": "griffin_rider",
+      "x": 10,
+      "y": 5,
+      "days": 35,
+      "prerequisite": [
+        [
+          "a_pen_below_the_camp"
+        ]
+      ],
+      "mutually_exclusive": [
+        "the_guest_right_of_the_caves"
+      ],
+      "desc": "Ogre bands come for the raiding season, eat as much as they can carry and go home when the meat is done, which suits the chiefs, who cannot afford them in winter, and suits the ogres, who cannot stand the chiefs in winter. A band is never owed more than a season's meat and never expects less.",
+      "ai": {
+        "base": 25,
+        "modifiers": [
+          {
+            "factor": 2,
+            "if": [
+              {
+                "country": "Ghurgorak"
+              }
+            ]
+          }
+        ]
+      },
+      "filters": [
+        "army"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_contracts_seasonal"
+        },
+        {
+          "call": "zin_shared_orc_warbands_raise_cap",
+          "args": {
+            "amount": 2
+          }
+        },
+        {
+          "tooltip": "A band costs 15 Spoils to hire, and every hired band goes home at the tally; the contracts allow 5 bands."
+        }
+      ]
+    },
+    {
+      "key": "the_guest_right_of_the_caves",
+      "name": "The Guest-Right of the Caves",
+      "icon": "handshake_oath",
+      "x": 12,
+      "y": 5,
+      "days": 35,
+      "prerequisite": [
+        [
+          "a_pen_below_the_camp"
+        ]
+      ],
+      "mutually_exclusive": [
+        "meat_by_the_season"
+      ],
+      "desc": "An ogre clan-head is given a seat at the fire, a share of every kill and a promise that nobody will try to drive him off with burning pitch while he is a guest. The chiefs say it is an honour, and keep one eye on the roof.",
+      "ai": {
+        "base": 20,
+        "modifiers": [
+          {
+            "factor": 2,
+            "if": [
+              {
+                "country": "Brakurg"
+              }
+            ]
+          }
+        ]
+      },
+      "filters": [
+        "army",
+        "political"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_guest_right"
+        },
+        {
+          "call": "zin_shared_orc_warbands_raise_cap",
+          "args": {
+            "amount": 1
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_loyalty_down",
+          "args": {
+            "amount": 10
+          }
+        },
+        {
+          "event": "ogre_at_the_fire"
+        },
+        {
+          "tooltip": "A band costs 25 Spoils to hire and stays; while a band is hired and the ogres sit at the fire, every fall of Loyalty is 5 shallower; the contracts allow 4 bands."
+        }
+      ]
+    },
+    {
+      "key": "ogres_in_the_van",
+      "name": "Ogres in the Van",
+      "icon": "giant_hammer",
+      "x": 10,
+      "y": 6,
+      "days": 35,
+      "prerequisite": [
+        [
+          "meat_by_the_season"
+        ]
+      ],
+      "desc": "The big folk go in front, because nothing else about them is any use behind, and the enemy line learns at its own expense what a thrown boulder does to a shield-wall. The raiders who follow find the road already cleared and the farms already frightened.",
+      "ai": {
+        "base": 25
+      },
+      "filters": [
+        "army"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_ogre_van"
+        },
+        {
+          "research": {
+            "categories": [
+              "zin_cat_siege"
+            ],
+            "bonus": 0.5,
+            "uses": 1
+          }
+        },
+        {
+          "army_experience": 15
+        },
+        {
+          "tooltip": "With two or more bands hired, each tally brings 10 more Spoils."
+        }
+      ]
+    },
+    {
+      "key": "the_whole_clan_comes_down",
+      "name": "The Whole Clan Comes Down",
+      "icon": "troll_club",
+      "x": 12,
+      "y": 6,
+      "days": 35,
+      "prerequisite": [
+        [
+          "the_guest_right_of_the_caves"
+        ]
+      ],
+      "desc": "The clan-head's cousins arrive in ones and twos, then in dozens, with their clubs, their children and a very old ogre who has to be carried in a cart. The pens are enlarged, the meat-store is enlarged, and the chiefs discover that an ogre's family also eats like an ogre.",
+      "ai": {
+        "base": 25
+      },
+      "filters": [
+        "army",
+        "manpower"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_ogre_clan_settled"
+        },
+        {
+          "call": "zin_shared_orc_warbands_raise_cap",
+          "args": {
+            "amount": 1
+          }
+        },
+        {
+          "manpower": 5000
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "check": "zin_shared_orc_warbands_has_ogre_pacts"
+              }
+            ],
+            "then": [
+              {
+                "equipment": {
+                  "type": "zin_ogre_gear_equipment",
+                  "amount": 100
+                }
+              }
+            ],
+            "else": [
+              {
+                "equipment": {
+                  "type": "zin_arms_equipment",
+                  "amount": 100
+                }
+              }
+            ]
+          }
+        },
+        {
+          "tooltip": "The contracts allow 5 bands; with two or more hired, each tally raises Loyalty by 5."
+        }
+      ]
+    },
+    {
+      "key": "the_meat_ledger",
+      "name": "The Meat-Ledger",
+      "icon": "scroll_treaty",
+      "x": 11,
+      "y": 7,
+      "days": 35,
+      "prerequisite": [
+        [
+          "ogres_in_the_van",
+          "the_whole_clan_comes_down"
+        ]
+      ],
+      "desc": "A second scar-post is set up beside the pen, and the ogres' share is cut into it with a notch for every ox, so that nobody can say afterwards that the big folk were cheated, or the chiefs. An ogre can count to exactly as many as the notches, which is as far as anybody has found it necessary to go.",
+      "ai": {
+        "base": 25
+      },
+      "filters": [
+        "army",
+        "political"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_meat_ledger"
+        },
+        {
+          "political_power": 25
+        },
+        {
+          "tooltip": "A short tally no longer sends a band home at once: it waits one season and costs 10 Loyalty, and if the meat is short again within half a year it leaves."
+        }
+      ]
+    },
+    {
+      "key": "guards_for_the_rift_road",
+      "name": "Guards for the Rift Road",
+      "icon": "caravan",
+      "x": 9,
+      "y": 8,
+      "days": 35,
+      "prerequisite": [
+        [
+          "the_meat_ledger"
+        ]
+      ],
+      "allow_branch": [
+        {
+          "country": "Ghurgorak"
+        }
+      ],
+      "desc": "Word has gone down the Rift Road that the orcs of the Reeto Heights keep ogres to spare, and the caravan-masters are beginning to climb the heights with contracts in three languages. The orcs are still deciding whether a caravan is a customer or a meal, and suspect it may be both.",
+      "ai": {
+        "base": 30
+      },
+      "filters": [
+        "army"
+      ],
+      "effects": [
+        {
+          "event": "caravan_wants_big_folk"
+        }
+      ]
+    },
+    {
+      "key": "ogres_from_the_dark_forests",
+      "name": "Ogres from the Dark Forests",
+      "icon": "mushroom_grove",
+      "x": 13,
+      "y": 8,
+      "days": 35,
+      "prerequisite": [
+        [
+          "the_meat_ledger"
+        ]
+      ],
+      "allow_branch": [
+        {
+          "country": "Brakurg"
+        }
+      ],
+      "desc": "A clan-head of the ogre moot in the Dark Forests has agreed to send bands over the hills for a season, on the understanding that the volcano clans feed their hirelings better than the Darks' own chiefs do, which is not a high standard. The clans of [ROOT.GetName] have taken it as a challenge.",
+      "ai": {
+        "base": 30
+      },
+      "filters": [
+        "army"
+      ],
+      "effects": [
+        {
+          "if": {
+            "limit": [
+              {
+                "exists": "The Darks"
+              }
+            ],
+            "then": [
+              {
+                "opinion": {
+                  "target": "The Darks",
+                  "modifier": "meat_bargain",
+                  "both_ways": true
+                }
+              }
+            ]
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_raise_cap",
+          "args": {
+            "amount": 1
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "check": "zin_shared_orc_warbands_has_ogre_pacts"
+              }
+            ],
+            "then": [
+              {
+                "equipment": {
+                  "type": "zin_ogre_gear_equipment",
+                  "amount": 100
+                }
+              }
+            ],
+            "else": [
+              {
+                "equipment": {
+                  "type": "zin_arms_equipment",
+                  "amount": 100
+                }
+              }
+            ]
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_spoils_down",
+          "args": {
+            "amount": 15
+          }
+        }
+      ]
+    },
+    {
+      "key": "the_big_folk_keep_faith",
+      "name": "The Big Folk Keep Faith",
+      "icon": "black_compact",
+      "x": 11,
+      "y": 9,
+      "days": 70,
+      "prerequisite": [
+        [
+          "the_meat_ledger"
+        ],
+        [
+          "guards_for_the_rift_road",
+          "ogres_from_the_dark_forests"
+        ]
+      ],
+      "available": [
+        {
+          "variable": {
+            "name": "zin_shared_orc_warbands_hired",
+            "above": 1
+          }
+        }
+      ],
+      "desc": "Two bands are under contract and nobody has been eaten, which the old chiefs say is the mark of a bargain that will last. The big folk now come to the fire as if they had always been invited, and the chiefs have stopped checking the roof.",
+      "ai": {
+        "base": 40
+      },
+      "filters": [
+        "army"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_ogre_host_sworn"
+        },
+        {
+          "call": "zin_shared_orc_warbands_raise_cap",
+          "args": {
+            "amount": 1
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "check": "zin_shared_orc_warbands_has_ogre_pacts"
+              }
+            ],
+            "then": [
+              {
+                "equipment": {
+                  "type": "zin_ogre_gear_equipment",
+                  "amount": 200
+                }
+              }
+            ],
+            "else": [
+              {
+                "equipment": {
+                  "type": "zin_arms_equipment",
+                  "amount": 200
+                }
+              }
+            ]
+          }
+        },
+        {
+          "army_experience": 20
+        },
+        {
+          "call": "zin_shared_orc_warbands_refresh"
+        },
+        {
+          "tooltip": "Two hired bands are now enough to field an ogre host."
+        }
+      ]
+    },
+    {
+      "key": "the_first_pit",
+      "name": "The First Pit",
+      "icon": "canal_lock",
+      "x": 16,
+      "y": 4,
+      "days": 70,
+      "prerequisite": [
+        [
+          "banners_sworn_at_the_fire"
+        ]
+      ],
+      "desc": "A pit is dug into the slope below the hold, lined with clay, roofed with turf and fed through the night by whoever lost the last quarrel, and by morning there are the first blades and the first complaints about the smoke. Nobody asked the smiths whether they minded, and the smiths have said so anyway.",
+      "ai": {
+        "base": 40
+      },
+      "filters": [
+        "industry"
+      ],
+      "effects": [
+        {
+          "building": {
+            "type": "arms_factory",
+            "level": 1,
+            "where": "capital"
+          }
+        },
+        {
+          "flag": "zin_shared_orc_warbands_pits_open"
+        },
+        {
+          "tooltip": "Opens the decision family Fire the Pits: Spoils are cast into arms."
+        }
+      ]
+    },
+    {
+      "key": "the_pits_of_brakghum",
+      "name": "The Pits of Brakghum",
+      "icon": "ashen_waste",
+      "x": 15,
+      "y": 5,
+      "days": 35,
+      "prerequisite": [
+        [
+          "the_first_pit"
+        ]
+      ],
+      "allow_branch": [
+        {
+          "country": "Brakurg"
+        }
+      ],
+      "desc": "Brakghum is the great pit on the mountain's flank, where the rock itself is warm enough to soften iron, and the smiths say the mountain does half the work and takes half the credit. The Fire-Speakers say it takes more, and are paid in iron to say so quietly.",
+      "ai": {
+        "base": 40
+      },
+      "filters": [
+        "industry",
+        "research"
+      ],
+      "effects": [
+        {
+          "building": {
+            "type": "arms_factory",
+            "level": 1,
+            "where": "random_owned"
+          }
+        },
+        {
+          "research": {
+            "categories": [
+              "zin_cat_arms"
+            ],
+            "bonus": 0.5,
+            "uses": 1
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_spoils_up",
+          "args": {
+            "amount": 10
+          }
+        }
+      ]
+    },
+    {
+      "key": "the_pits_of_urgratz",
+      "name": "The Pits of Urgratz",
+      "icon": "caravan",
+      "x": 17,
+      "y": 5,
+      "days": 35,
+      "prerequisite": [
+        [
+          "the_first_pit"
+        ]
+      ],
+      "allow_branch": [
+        {
+          "country": "Ghurgorak"
+        }
+      ],
+      "desc": "Urgratz lies in the Reeto caves, where ogres haul the ore up from the deep seams in baskets that would break a smaller back, and the charm-wives bless every load because nobody is certain what is down there. The ore is good, and nobody has asked the charm-wives to explain that either.",
+      "ai": {
+        "base": 40
+      },
+      "filters": [
+        "industry",
+        "research"
+      ],
+      "effects": [
+        {
+          "building": {
+            "type": "arms_factory",
+            "level": 1,
+            "where": "random_owned"
+          }
+        },
+        {
+          "research": {
+            "categories": [
+              "zin_cat_arms"
+            ],
+            "bonus": 0.5,
+            "uses": 1
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_spoils_up",
+          "args": {
+            "amount": 10
+          }
+        },
+        {
+          "flag": "zin_shared_orc_warbands_ogre_hauled"
+        },
+        {
+          "tooltip": "With two or more ogre bands hired, each cast brings 100 more arms."
+        }
+      ]
+    },
+    {
+      "key": "blades_for_every_banner",
+      "name": "Blades for Every Banner",
+      "icon": "orc_axe",
+      "x": 15,
+      "y": 6,
+      "days": 70,
+      "prerequisite": [
+        [
+          "the_pits_of_brakghum",
+          "the_pits_of_urgratz"
+        ]
+      ],
+      "mutually_exclusive": [
+        "iron_for_the_big_folk"
+      ],
+      "desc": "Every banner is issued the same number of blades and the same number of grumbles, and the smiths are told that a chief who gets fewer than his neighbour will be calling on the smith to ask why. It is the first time the whole host has been armed by one hand and cursed by every other.",
+      "ai": {
+        "base": 25,
+        "modifiers": [
+          {
+            "factor": 0.5,
+            "if": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_hired",
+                  "above": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "filters": [
+        "industry",
+        "army"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_cast_blades"
+        },
+        {
+          "add_spirit": "banner_blades"
+        },
+        {
+          "equipment": {
+            "type": "zin_arms_equipment",
+            "amount": 300
+          }
+        },
+        {
+          "tooltip": "Each cast gives 200 arms and raises Loyalty by 5."
+        }
+      ]
+    },
+    {
+      "key": "iron_for_the_big_folk",
+      "name": "Iron for the Big Folk",
+      "icon": "giant_hammer",
+      "x": 17,
+      "y": 6,
+      "days": 70,
+      "prerequisite": [
+        [
+          "the_pits_of_brakghum",
+          "the_pits_of_urgratz"
+        ]
+      ],
+      "mutually_exclusive": [
+        "blades_for_every_banner"
+      ],
+      "desc": "The pits begin casting club-heads, spiked collars and iron-bound doors for the ogre pens, since a hired ogre with iron on his club is worth three without and costs only twice as much meat. Smiths who once cast sword-blades now take their orders by the width of the door.",
+      "ai": {
+        "base": 25,
+        "modifiers": [
+          {
+            "factor": 2,
+            "if": [
+              {
+                "variable": {
+                  "name": "zin_shared_orc_warbands_hired",
+                  "above": 1
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "filters": [
+        "industry",
+        "army"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_cast_big_iron"
+        },
+        {
+          "add_spirit": "big_iron"
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "check": "zin_shared_orc_warbands_has_ogre_pacts"
+              }
+            ],
+            "then": [
+              {
+                "equipment": {
+                  "type": "zin_ogre_gear_equipment",
+                  "amount": 150
+                }
+              }
+            ],
+            "else": [
+              {
+                "equipment": {
+                  "type": "zin_arms_equipment",
+                  "amount": 150
+                }
+              }
+            ]
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_raise_cap",
+          "args": {
+            "amount": 1
+          }
+        },
+        {
+          "tooltip": "Each cast gives 100 ogre gear, and 50 more while any band is hired; the contracts allow one more band."
+        }
+      ]
+    },
+    {
+      "key": "the_banner_armouries",
+      "name": "The Banner Armouries",
+      "icon": "dragon_mountain",
+      "x": 15,
+      "y": 7,
+      "days": 70,
+      "prerequisite": [
+        [
+          "blades_for_every_banner"
+        ]
+      ],
+      "desc": "Each banner is given a store of black timber to keep its blades dry, with a lock the chief keeps and a second the smith keeps, so that neither can be accused of anything. The chiefs have noticed that a banner with a full armoury is much more patient about the moot.",
+      "ai": {
+        "base": 20
+      },
+      "filters": [
+        "industry",
+        "stability"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_banner_armouries"
+        },
+        {
+          "building": {
+            "type": "industrial_complex",
+            "level": 1,
+            "where": "random_owned"
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_loyalty_up",
+          "args": {
+            "amount": 5
+          }
+        },
+        {
+          "tooltip": "Each cast raises Loyalty by 10 instead of 5."
+        }
+      ]
+    },
+    {
+      "key": "the_big_castings",
+      "name": "The Big Castings",
+      "icon": "forge_anvil",
+      "x": 17,
+      "y": 7,
+      "days": 70,
+      "prerequisite": [
+        [
+          "iron_for_the_big_folk"
+        ]
+      ],
+      "desc": "A pit is lengthened and its moulds enlarged until it can cast an iron ram-head, or a club of a size no man could lift, in a single pour, and the smiths measure each casting by how far an ogre can throw it. The record stands at a barn.",
+      "ai": {
+        "base": 20
+      },
+      "filters": [
+        "industry",
+        "research"
+      ],
+      "effects": [
+        {
+          "research": {
+            "categories": [
+              "zin_cat_siege"
+            ],
+            "bonus": 1,
+            "uses": 1
+          }
+        },
+        {
+          "building": {
+            "type": "arms_factory",
+            "level": 1,
+            "where": "random_owned"
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "check": "zin_shared_orc_warbands_has_ogre_pacts"
+              }
+            ],
+            "then": [
+              {
+                "equipment": {
+                  "type": "zin_ogre_gear_equipment",
+                  "amount": 100
+                }
+              }
+            ],
+            "else": [
+              {
+                "equipment": {
+                  "type": "zin_arms_equipment",
+                  "amount": 100
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "iron_by_the_load",
+      "name": "Iron by the Load",
+      "icon": "roads_paved",
+      "x": 16,
+      "y": 8,
+      "days": 35,
+      "prerequisite": [
+        [
+          "the_banner_armouries",
+          "the_big_castings"
+        ]
+      ],
+      "desc": "A road of packed slag is laid from the pits to the nearest place that has money, and the iron goes down it in carts that the buyers insist on weighing and the smiths insist on weighing again. Neither side has ever been satisfied, and both keep coming back.",
+      "ai": {
+        "base": 25
+      },
+      "filters": [
+        "industry"
+      ],
+      "effects": [
+        {
+          "call": "zin_shared_orc_warbands_spoils_up",
+          "args": {
+            "amount": 30
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "country": "Ghurgorak"
+              },
+              {
+                "exists": "Mostok"
+              }
+            ],
+            "then": [
+              {
+                "opinion": {
+                  "target": "Mostok",
+                  "modifier": "iron_buyers",
+                  "both_ways": true
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "country": "Brakurg"
+              },
+              {
+                "exists": "Dark Gate"
+              }
+            ],
+            "then": [
+              {
+                "opinion": {
+                  "target": "Dark Gate",
+                  "modifier": "iron_buyers",
+                  "both_ways": true
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "cocanoors_share",
+      "name": "Cocanoor's Share",
+      "icon": "order_lesser",
+      "x": 19,
+      "y": 7,
+      "days": 35,
+      "prerequisite": [
+        [
+          "blades_for_every_banner",
+          "iron_for_the_big_folk"
+        ]
+      ],
+      "allow_branch": [
+        {
+          "country": "Brakurg"
+        }
+      ],
+      "available": [
+        {
+          "is_subject": true
+        },
+        {
+          "raw": "has_equipment = { zin_arms_equipment > 199 }"
+        }
+      ],
+      "desc": "Cocanoor sends a wagon for its share of the mountain's iron, and the wagon-master has learned to arrive in the week after the pit is lit and not before. The clans pay without much grace and the throne receives without much thanks, and both sides regard this as the oath working.",
+      "ai": {
+        "base": 30
+      },
+      "filters": [
+        "industry",
+        "political"
+      ],
+      "effects": [
+        {
+          "raw": "add_equipment_to_stockpile = {\n\ttype = zin_arms_equipment\n\tamount = -200\n}"
+        },
+        {
+          "for_country": {
+            "country": "OVERLORD",
+            "effects": [
+              {
+                "equipment": {
+                  "type": "zin_arms_equipment",
+                  "amount": 200
+                }
+              }
+            ]
+          }
+        },
+        {
+          "opinion": {
+            "target": "OVERLORD",
+            "modifier": "oath_kept",
+            "both_ways": true
+          }
+        },
+        {
+          "political_power": 50
+        },
+        {
+          "flag": "zin_shared_orc_warbands_share_paid"
+        },
+        {
+          "tooltip": "The throne has had its iron and no longer takes Spoils at the tally."
+        }
+      ]
+    },
+    {
+      "key": "the_deep_cast",
+      "name": "The Deep Cast",
+      "icon": "granary",
+      "x": 18,
+      "y": 9,
+      "days": 70,
+      "prerequisite": [
+        [
+          "the_banner_armouries",
+          "the_big_castings"
+        ],
+        [
+          "iron_by_the_load",
+          "cocanoors_share"
+        ]
+      ],
+      "desc": "The pits are lit in turn through the dark half of the year, one after another so that the smoke never stops, and the smiths say the iron is the better for never being allowed to cool and the smiths the worse for never being allowed to sleep. The result is a great deal of iron and a very short-tempered guild.",
+      "ai": {
+        "base": 30
+      },
+      "filters": [
+        "industry"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_deep_cast"
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "spirit": "banner_blades"
+              }
+            ],
+            "then": [
+              {
+                "swap_spirit": [
+                  "banner_blades",
+                  "banner_blades_deep"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "spirit": "big_iron"
+              }
+            ],
+            "then": [
+              {
+                "swap_spirit": [
+                  "big_iron",
+                  "big_iron_deep"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "building": {
+            "type": "arms_factory",
+            "level": 1,
+            "where": "capital"
+          }
+        },
+        {
+          "political_power": 50
+        },
+        {
+          "tooltip": "Each cast gives 100 more of its kind."
+        }
+      ]
+    },
+    {
+      "key": "the_season_horn",
+      "name": "The Season Horn",
+      "icon": "war_drums",
+      "x": 23,
+      "y": 4,
+      "days": 35,
+      "prerequisite": [
+        [
+          "banners_sworn_at_the_fire"
+        ]
+      ],
+      "desc": "The horn is blown once the Fire-Speakers have read the ash and the charm-wives have thrown the bones, and it is understood in every band that the season has not begun until the horn has been blown twice by people who disagree about the day. Between the first blast and the second the chiefs sharpen everything they own.",
+      "ai": {
+        "base": 50
+      },
+      "filters": [
+        "army"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_raid_open"
+        },
+        {
+          "tooltip": "Opens the decision family Open the Raid Season: a season lasts 90 days, raids add Spoils and Loyalty, and settling the tally closes it."
+        }
+      ]
+    },
+    {
+      "key": "wurgh_kennels",
+      "name": "Wurgh Kennels",
+      "icon": "demon_horn",
+      "x": 23,
+      "y": 5,
+      "days": 70,
+      "prerequisite": [
+        [
+          "the_season_horn"
+        ]
+      ],
+      "desc": "Wurghs are bred for temper and fed on what the ogres leave, and an orc on a wurgh reaches the farm before the dogs have finished barking and is gone before they have started. The kennels smell as the old chiefs say a good camp should, which is dreadful.",
+      "ai": {
+        "base": 30
+      },
+      "filters": [
+        "army"
+      ],
+      "effects": [
+        {
+          "building": {
+            "type": "infrastructure",
+            "level": 1,
+            "where": "random_owned"
+          }
+        },
+        {
+          "equipment": {
+            "type": "zin_mounts_equipment",
+            "amount": 200
+          }
+        },
+        {
+          "research": {
+            "categories": [
+              "zin_cat_mounts"
+            ],
+            "bonus": 0.5,
+            "uses": 1
+          }
+        }
+      ]
+    },
+    {
+      "key": "the_long_season",
+      "name": "The Long Season",
+      "icon": "bridge_oaths",
+      "x": 22,
+      "y": 6,
+      "days": 35,
+      "prerequisite": [
+        [
+          "wurgh_kennels"
+        ]
+      ],
+      "mutually_exclusive": [
+        "the_home_season"
+      ],
+      "desc": "The bands go out past the last smoke they know and come home with the first snow, carrying whatever the road has left lying about, which is how the old chiefs say a season should be done. The bands that do not come home are said to have found better work.",
+      "ai": {
+        "base": 25,
+        "modifiers": [
+          {
+            "factor": 2,
+            "if": [
+              {
+                "country": "Ghurgorak"
+              }
+            ]
+          }
+        ]
+      },
+      "filters": [
+        "army"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_season_long"
+        },
+        {
+          "tooltip": "A season lasts 120 days; a won raid takes 25 Spoils and a failed one costs 5 more Loyalty."
+        }
+      ]
+    },
+    {
+      "key": "the_home_season",
+      "name": "The Home Season",
+      "icon": "lantern_chain",
+      "x": 24,
+      "y": 6,
+      "days": 35,
+      "prerequisite": [
+        [
+          "wurgh_kennels"
+        ]
+      ],
+      "mutually_exclusive": [
+        "the_long_season"
+      ],
+      "desc": "The bands raid only where they can see their own smoke on the way home, which brings in less and loses fewer, and leaves a chief with something to defend while he is away. The old chiefs call it cowardice and have taken to saying so from the safety of the hall.",
+      "ai": {
+        "base": 25,
+        "modifiers": [
+          {
+            "factor": 2,
+            "if": [
+              {
+                "country": "Brakurg"
+              }
+            ]
+          }
+        ]
+      },
+      "filters": [
+        "army",
+        "stability"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_season_near"
+        },
+        {
+          "tooltip": "A season lasts 60 days; a failed raid costs 5 less Loyalty, and the home slopes are guarded while it lasts."
+        }
+      ]
+    },
+    {
+      "key": "past_the_last_smoke",
+      "name": "Past the Last Smoke",
+      "icon": "scout_lantern",
+      "x": 22,
+      "y": 7,
+      "days": 35,
+      "prerequisite": [
+        [
+          "the_long_season"
+        ]
+      ],
+      "desc": "Scouts go ahead of the long raids and come back with the name of every farm, fort and toll-house within ten days' march, scratched on bones in the order of their wealth. The bones are passed round the moot, and the order of their wealth is argued about for a week.",
+      "ai": {
+        "base": 25
+      },
+      "filters": [
+        "army"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_far_targets"
+        },
+        {
+          "army_experience": 20
+        },
+        {
+          "tooltip": "Opens far targets among the raid decisions: richer takes and longer marches."
+        }
+      ]
+    },
+    {
+      "key": "fires_on_the_home_slope",
+      "name": "Fires on the Home Slope",
+      "icon": "beacon",
+      "x": 24,
+      "y": 7,
+      "days": 35,
+      "prerequisite": [
+        [
+          "the_home_season"
+        ]
+      ],
+      "desc": "Beacons and a ring of timber forts are set on the slopes above the hold, so that the bands at home can see an enemy coming and the bands abroad can see where home is. The fire-tenders are the one trade in [ROOT.GetName] that nobody has ever tried to recruit.",
+      "ai": {
+        "base": 25
+      },
+      "filters": [
+        "army",
+        "stability"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_home_beacons"
+        },
+        {
+          "building": {
+            "type": "bunker",
+            "level": 1,
+            "where": "random_owned"
+          }
+        },
+        {
+          "building": {
+            "type": "bunker",
+            "level": 1,
+            "where": "capital"
+          }
+        },
+        {
+          "tooltip": "Each tally raises Loyalty by 5: the bands came home to a fire."
+        }
+      ]
+    },
+    {
+      "key": "the_feast_after_the_tally",
+      "name": "The Feast After the Tally",
+      "icon": "coin_chest",
+      "x": 23,
+      "y": 8,
+      "days": 35,
+      "prerequisite": [
+        [
+          "past_the_last_smoke",
+          "fires_on_the_home_slope"
+        ]
+      ],
+      "desc": "When the tally is cut and the ogres have had their share, whatever is left is eaten by the bands in one long evening, and the chiefs who go home hungry are remembered for it. Nobody can recall a feast that did not end in a quarrel, and the quarrels are remembered too.",
+      "ai": {
+        "base": 30
+      },
+      "filters": [
+        "political",
+        "stability"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_feast_at_tally"
+        },
+        {
+          "political_power": 25
+        },
+        {
+          "tooltip": "Settling the tally spends 20 Spoils on a feast when 40 or more remain, and raises Loyalty by 10."
+        }
+      ]
+    },
+    {
+      "key": "banners_lent_to_cocanoor",
+      "name": "Banners Lent to Cocanoor",
+      "icon": "alliance_rings",
+      "x": 21,
+      "y": 8,
+      "days": 35,
+      "prerequisite": [
+        [
+          "past_the_last_smoke",
+          "fires_on_the_home_slope"
+        ]
+      ],
+      "allow_branch": [
+        {
+          "country": "Brakurg"
+        }
+      ],
+      "available": [
+        {
+          "is_subject": true
+        }
+      ],
+      "desc": "The throne asks for the loan of the bands for the summer, and [ROOT.GetName] lends them, because a band that has been lent is fed from Cocanoor's stores and a band that refuses is visited. The clans take the view that a loan is a debt owed to them.",
+      "ai": {
+        "base": 30
+      },
+      "filters": [
+        "army",
+        "political"
+      ],
+      "effects": [
+        {
+          "for_country": {
+            "country": "OVERLORD",
+            "effects": [
+              {
+                "raw": "add_dynamic_modifier = {\n\tmodifier = zin_kind_orc_warbands_lent_banners\n\tdays = 180\n}"
+              }
+            ]
+          }
+        },
+        {
+          "opinion": {
+            "target": "OVERLORD",
+            "modifier": "banners_lent",
+            "both_ways": true
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_spoils_up",
+          "args": {
+            "amount": 15
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_loyalty_down",
+          "args": {
+            "amount": 5
+          }
+        },
+        {
+          "flag": "zin_shared_orc_warbands_banners_lent"
+        },
+        {
+          "tooltip": "While the bands are lent, each tally brings 10 Spoils from Cocanoor's stores."
+        }
+      ]
+    },
+    {
+      "key": "the_toll_fires_of_the_rift",
+      "name": "The Toll-Fires of the Rift Road",
+      "icon": "black_hulls",
+      "x": 25,
+      "y": 8,
+      "days": 35,
+      "prerequisite": [
+        [
+          "past_the_last_smoke",
+          "fires_on_the_home_slope"
+        ]
+      ],
+      "allow_branch": [
+        {
+          "country": "Ghurgorak"
+        }
+      ],
+      "desc": "Fires are lit along the ridge above the Rift Road, and every caravan that passes is shown where the toll is to be left, which the caravan-masters call robbery and the orcs call a very reasonable sum. The princes of the road are said to be hiring ogres of their own, which the orcs find touching.",
+      "ai": {
+        "base": 30
+      },
+      "filters": [
+        "army",
+        "industry"
+      ],
+      "effects": [
+        {
+          "call": "zin_shared_orc_warbands_spoils_up",
+          "args": {
+            "amount": 25
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_loyalty_up",
+          "args": {
+            "amount": 5
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "exists": "Mostok"
+              }
+            ],
+            "then": [
+              {
+                "opinion": {
+                  "target": "Mostok",
+                  "modifier": "road_robbed"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "exists": "Stabilo"
+              }
+            ],
+            "then": [
+              {
+                "opinion": {
+                  "target": "Stabilo",
+                  "modifier": "road_robbed"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "flag": "zin_shared_orc_warbands_rift_tolls"
+        }
+      ]
+    },
+    {
+      "key": "the_season_that_is_sung",
+      "name": "The Season That Is Sung",
+      "icon": "hymn_choir",
+      "x": 23,
+      "y": 9,
+      "days": 70,
+      "prerequisite": [
+        [
+          "the_feast_after_the_tally"
+        ],
+        [
+          "banners_lent_to_cocanoor",
+          "the_toll_fires_of_the_rift"
+        ]
+      ],
+      "available": [
+        {
+          "variable": {
+            "name": "zin_shared_orc_warbands_seasons",
+            "above": 2
+          }
+        }
+      ],
+      "desc": "The scar-singers have made a song of the last three seasons, called the Skargnagh, in which every chief is braver than he was and every farm richer, and the bands will now not begin a season without hearing it. The farmers who appear in the song have not been consulted.",
+      "ai": {
+        "base": 30
+      },
+      "filters": [
+        "army",
+        "political"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_season_sung"
+        },
+        {
+          "call": "zin_shared_orc_warbands_loyalty_up",
+          "args": {
+            "amount": 10
+          }
+        },
+        {
+          "call": "zin_shared_orc_warbands_spoils_up",
+          "args": {
+            "amount": 20
+          }
+        },
+        {
+          "tooltip": "Every season opens with Loyalty and Spoils raised by 10."
+        }
+      ]
+    },
+    {
+      "key": "the_gulmogh",
+      "name": "The Gulmogh",
+      "icon": "banner_league",
+      "x": 13,
+      "y": 10,
+      "days": 70,
+      "prerequisite": [
+        [
+          "the_moot_names_the_season",
+          "the_big_folk_keep_faith"
+        ],
+        [
+          "the_deep_cast",
+          "the_season_that_is_sung"
+        ]
+      ],
+      "available": [
+        {
+          "check": "zin_shared_orc_warbands_moot_roaring"
+        },
+        {
+          "variable": {
+            "name": "zin_shared_orc_warbands_spoils",
+            "above": 29
+          }
+        }
+      ],
+      "desc": "Once in a generation every banner of [ROOT.GetName] is called to a single fire for the muster the old folk name the Gulmogh, which is mostly eating, partly quarrelling and, on the third night, planning a war. Whoever is still sober by then is handed the plan.",
+      "ai": {
+        "base": 60
+      },
+      "filters": [
+        "army",
+        "political"
+      ],
+      "effects": [
+        {
+          "call": "zin_shared_orc_warbands_spoils_down",
+          "args": {
+            "amount": 30
+          }
+        },
+        {
+          "remove_spirit": "raid_season"
+        },
+        {
+          "remove_spirit": "home_fires"
+        },
+        {
+          "timed_spirit": {
+            "key": "gulmogh",
+            "days": 180
+          }
+        },
+        {
+          "manpower": 10000
+        },
+        {
+          "army_experience": 25
+        },
+        {
+          "call": "zin_shared_orc_warbands_loyalty_down",
+          "args": {
+            "amount": 30
+          }
+        },
+        {
+          "flag": "zin_shared_orc_warbands_gulmogh"
+        },
+        {
+          "tooltip": "The muster spends the chiefs' goodwill: Loyalty falls by 30 when the banners go home."
+        },
+        {
+          "tooltip": "The Gulmogh takes the place of any raiding-season spirit while it lasts."
+        }
+      ]
+    },
+    {
+      "key": "the_oath_cut_into_the_mountain",
+      "name": "The Oath Cut into the Mountain",
+      "icon": "crystal_green",
+      "x": 10,
+      "y": 11,
+      "days": 105,
+      "prerequisite": [
+        [
+          "the_gulmogh"
+        ]
+      ],
+      "mutually_exclusive": [
+        "the_mountain_is_ours"
+      ],
+      "allow_branch": [
+        {
+          "country": "Brakurg"
+        }
+      ],
+      "available": [
+        {
+          "is_subject": true
+        }
+      ],
+      "desc": "The oath is cut into the rock above the pits in letters a man could read from Cocanoor, and the throne, which cannot help reading it, takes the hint that something so well carved will be kept by people who can afford to keep it. It is the costliest piece of masonry in the clans' history, and they are very proud of it.",
+      "ai": {
+        "base": 40,
+        "modifiers": [
+          {
+            "factor": 3,
+            "if": [
+              {
+                "check": "zin_rules_is_historical"
+              }
+            ]
+          }
+        ]
+      },
+      "filters": [
+        "political",
+        "stability"
+      ],
+      "effects": [
+        {
+          "for_country": {
+            "country": "OVERLORD",
+            "effects": [
+              {
+                "guarantee": "ROOT"
+              }
+            ]
+          }
+        },
+        {
+          "flag": "zin_shared_orc_warbands_oath_cut"
+        },
+        {
+          "building": {
+            "type": "bunker",
+            "level": 1,
+            "where": "capital"
+          }
+        },
+        {
+          "building": {
+            "type": "bunker",
+            "level": 1,
+            "where": "random_owned"
+          }
+        },
+        {
+          "opinion": {
+            "target": "OVERLORD",
+            "modifier": "oath_kept",
+            "both_ways": true
+          }
+        },
+        {
+          "political_power": 100
+        },
+        {
+          "tooltip": "Cocanoor now guarantees the volcano clans."
+        }
+      ]
+    },
+    {
+      "key": "the_mountain_is_ours",
+      "name": "The Mountain Is Ours",
+      "icon": "crown_broken",
+      "x": 12,
+      "y": 11,
+      "days": 105,
+      "prerequisite": [
+        [
+          "the_gulmogh"
+        ]
+      ],
+      "mutually_exclusive": [
+        "the_oath_cut_into_the_mountain"
+      ],
+      "allow_branch": [
+        {
+          "country": "Brakurg"
+        }
+      ],
+      "available": [
+        {
+          "check": "zin_shared_orc_warbands_moot_roaring"
+        }
+      ],
+      "desc": "The clans have decided that a mountain they have burned on, fought on and buried on since before anybody at Cocanoor could count is theirs, and they say so at the fire in front of the Fire-Speakers, who agree, in a lower voice than usual. The throne will hear of it before the ash is cold.",
+      "ai": {
+        "base": 5,
+        "modifiers": [
+          {
+            "factor": 0,
+            "if": [
+              {
+                "check": "zin_rules_is_historical"
+              }
+            ]
+          },
+          {
+            "factor": 0,
+            "if": [
+              {
+                "not_flag": "zin_shared_orc_warbands_own_fire"
+              }
+            ]
+          }
+        ]
+      },
+      "filters": [
+        "political",
+        "annexation"
+      ],
+      "effects": [
+        {
+          "if": {
+            "limit": [
+              {
+                "is_subject": true
+              }
+            ],
+            "then": [
+              {
+                "opinion": {
+                  "target": "OVERLORD",
+                  "modifier": "oath_broken",
+                  "both_ways": true
+                }
+              },
+              {
+                "raw": "OVERLORD = { end_puppet = ROOT }"
+              }
+            ]
+          }
+        },
+        {
+          "flag": "zin_shared_orc_warbands_mountain_ours"
+        },
+        {
+          "call": "zin_shared_orc_warbands_loyalty_up",
+          "args": {
+            "amount": 15
+          }
+        },
+        {
+          "building": {
+            "type": "bunker",
+            "level": 1,
+            "where": "capital"
+          }
+        },
+        {
+          "political_power": 100
+        },
+        {
+          "tooltip": "If the clans are sworn to Cocanoor, the oath ends, and the throne will not forget it."
+        }
+      ]
+    },
+    {
+      "key": "lords_of_the_rift_road",
+      "name": "Lords of the Rift Road",
+      "icon": "corsair_raider",
+      "x": 14,
+      "y": 11,
+      "days": 70,
+      "prerequisite": [
+        [
+          "the_gulmogh"
+        ]
+      ],
+      "mutually_exclusive": [
+        "the_ogre_court_of_the_heights"
+      ],
+      "allow_branch": [
+        {
+          "country": "Ghurgorak"
+        }
+      ],
+      "desc": "The caravans of the Rift Road now come to the Reeto Heights before they come to anywhere else, with the toll already counted and a gift for the chief on top, because the princes have found it cheaper to be robbed in advance. The orcs have never been so well behaved, and they do not care for it.",
+      "ai": {
+        "base": 30
+      },
+      "filters": [
+        "industry",
+        "political"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_road_lords"
+        },
+        {
+          "call": "zin_shared_orc_warbands_spoils_up",
+          "args": {
+            "amount": 30
+          }
+        },
+        {
+          "political_power": 50
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "exists": "Mostok"
+              }
+            ],
+            "then": [
+              {
+                "opinion": {
+                  "target": "Mostok",
+                  "modifier": "road_guards",
+                  "both_ways": true
+                }
+              }
+            ]
+          }
+        },
+        {
+          "tooltip": "Each tally brings 15 Spoils from the road."
+        }
+      ]
+    },
+    {
+      "key": "the_ogre_court_of_the_heights",
+      "name": "The Ogre Court of the Heights",
+      "icon": "ent_branch",
+      "x": 16,
+      "y": 11,
+      "days": 70,
+      "prerequisite": [
+        [
+          "the_gulmogh"
+        ]
+      ],
+      "mutually_exclusive": [
+        "lords_of_the_rift_road"
+      ],
+      "allow_branch": [
+        {
+          "country": "Ghurgorak"
+        }
+      ],
+      "desc": "The ogre clan-head is given a hall of his own on the Heights, a seat at every council and a standing quarrel with the oldest chief about which of them matters more, which both take as a sign of respect. The big folk now count themselves among the holds of the Reeto Heights, and the holds have not yet decided whether to mind.",
+      "ai": {
+        "base": 30,
+        "modifiers": [
+          {
+            "factor": 2,
+            "if": [
+              {
+                "flag": "zin_shared_orc_warbands_guest_right"
+              }
+            ]
+          }
+        ]
+      },
+      "filters": [
+        "army",
+        "manpower"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_ogre_court"
+        },
+        {
+          "call": "zin_shared_orc_warbands_raise_cap",
+          "args": {
+            "amount": 1
+          }
+        },
+        {
+          "manpower": 10000
+        },
+        {
+          "if": {
+            "limit": [
+              {
+                "check": "zin_shared_orc_warbands_has_ogre_pacts"
+              }
+            ],
+            "then": [
+              {
+                "equipment": {
+                  "type": "zin_ogre_gear_equipment",
+                  "amount": 200
+                }
+              }
+            ],
+            "else": [
+              {
+                "equipment": {
+                  "type": "zin_arms_equipment",
+                  "amount": 200
+                }
+              }
+            ]
+          }
+        },
+        {
+          "research": {
+            "categories": [
+              "zin_cat_kin"
+            ],
+            "bonus": 1,
+            "uses": 1
+          }
+        },
+        {
+          "tooltip": "With two or more bands hired, each tally raises Loyalty by 5 and brings 10 Spoils."
+        }
+      ]
+    },
+    {
+      "key": "the_fire_that_is_kept",
+      "name": "The Fire That Is Kept",
+      "icon": "new_gods_light",
+      "x": 13,
+      "y": 12,
+      "days": 70,
+      "prerequisite": [
+        [
+          "the_oath_cut_into_the_mountain",
+          "the_mountain_is_ours",
+          "lords_of_the_rift_road",
+          "the_ogre_court_of_the_heights"
+        ]
+      ],
+      "desc": "The moot fire has burned through more seasons than anyone present can count, and the Fire-Speakers and the charm-wives, who agree about nothing, agree that it should not be allowed to go out. The banners come to it each year as to a hearth, which is the nearest thing to peace that [ROOT.GetName] has ever offered anyone.",
+      "ai": {
+        "base": 40
+      },
+      "filters": [
+        "political",
+        "stability"
+      ],
+      "effects": [
+        {
+          "flag": "zin_shared_orc_warbands_fire_kept"
+        },
+        {
+          "political_power": 100
+        },
+        {
+          "stability": 0.05
+        },
+        {
+          "call": "zin_shared_orc_warbands_loyalty_up",
+          "args": {
+            "amount": 10
+          }
+        },
+        {
+          "tooltip": "Every fall of Loyalty is 5 shallower, and no tally can shake the moot."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "tree": "shared_iselwen",
+  "category": {
+    "id": "zin_kind_iselwen_hoard",
+    "icon": "GFX_idea_zin_book_lore",
+    "priority": 5,
+    "name": "The Hoard",
+    "desc": "The hollows hold [?zin_iselwen_volumes|0] volumes of a possible [?zin_iselwen_volume_cap|0], and the ledger shows [?zin_iselwen_owed|0] of counsel owed. Volumes are copied slowly and lent out quickly. A ledger that grows too long is read aloud at court, and the sages are blamed for whatever is in it.",
+    "visible": [
+      "has_country_flag = zin_iselwen_decisions_open"
+    ]
+  },
+  "loc": {
+    "zin_kind_iselwen_tip_volumes_shelved": "At least 30 volumes are on the shelves.",
+    "zin_kind_iselwen_tip_volumes_deep": "At least 60 volumes are on the shelves.",
+    "zin_kind_iselwen_tip_volumes_lend": "At least 15 volumes are on the shelves.",
+    "zin_kind_iselwen_tip_owed_held": "At least 20 counsel are owed in the ledger.",
+    "zin_kind_iselwen_tip_owed_standing": "At least 40 counsel are owed in the ledger.",
+    "zin_kind_iselwen_tip_owed_or_desk": "At least 20 counsel are owed, or the hollows are open to buyers (The Dusk Hour).",
+    "zin_kind_iselwen_tip_ledger_room": "Fewer than 85 counsel are owed: the ledger has not yet turned the courts.",
+    "zin_kind_iselwen_tip_tables_kept": "The Long Tables or the Courtier's Almanac have been kept.",
+    "zin_kind_iselwen_tip_deep_line": "The Unread Shelves or the Walking Library have been finished.",
+    "zin_kind_iselwen_tip_door": "The hollows are open to buyers (The Dusk Hour) or closed to them (The Closed Door).",
+    "zin_kind_iselwen_tip_sky": "The stars have been opened to reading (The First Reading).",
+    "zin_kind_iselwen_tip_shelf_room": "The shelves are not full.",
+    "zin_kind_iselwen_tip_unsealed": "The hollows are not sealed, or the Hollow Oath lets them read for their own court.",
+    "zin_kind_iselwen_copy_rested_tt": "No volume has been copied in the last 70 days.",
+    "zin_kind_iselwen_sell_rested_tt": "No counsel has been sold in the last 70 days (35 with the Dusk Embassies).",
+    "zin_kind_iselwen_favour_rested_tt": "No favour has been called in during the last 70 days.",
+    "zin_kind_iselwen_sky_rested_tt": "No reading has been given in the last 105 days.",
+    "zin_kind_iselwen_seal_rested_tt": "The hollows have not been sealed in the last 140 days.",
+    "zin_kind_iselwen_speak_rested_tt": "The silence has not been broken in the last year.",
+    "zin_kind_iselwen_copy_tt": "Adds 5 volumes to the shelves. The Copying Room and the Night Catalogue add 5 more each. Scattered Copies add 5 more and 5 counsel owed.",
+    "zin_kind_iselwen_sell_tt": "Lends a volume (5 volumes leave the shelves), adds 15 counsel owed and pays a fee of 50. The Costly Answer and the Circle of Readers add 25 to the fee each.",
+    "zin_kind_iselwen_favour_tt": "Spends 20 counsel owed (10 with the Creditor Court) and brings home coin, a good word or books.",
+    "zin_kind_iselwen_sky_tt": "The tables are read in the night. Given plain, a reading is right more often than not and brings a foretold season. Sold, it pays and is owed, and a wrong reading angers the buyer and the nearest great realm.",
+    "zin_kind_iselwen_seal_tt": "Adds 10 volumes (15 with the Sealed Stacks) and strikes 10 counsel owed. The hollows are sealed for 140 days (210 with the Sealed Stacks): no ledger can be read aloud against the sages, and no reading is given.",
+    "zin_kind_iselwen_speak_tt": "Spends 30 volumes and adds 30 counsel owed for one great answer that pays a fee of 200. The seals are broken and the nearest great realm thinks well of the sages."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_iselwen_copy_a_volume",
+      "icon": "GFX_idea_zin_scroll_sealed",
+      "name": "Copy a Volume",
+      "cost": 25,
+      "desc": "A scribe is put to a single volume with a quill, a lamp and a rule that the work is to be finished before the lamp. A volume copied is a volume that cannot be lost to a single fire, and every sage in the realm will tell you so.",
+      "visible": [
+        "has_country_flag = zin_iselwen_decisions_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_copy_rested_tt\n\tNOT = { has_country_flag = zin_iselwen_copy_rested }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_shelf_room\n\tcheck_variable = { zin_iselwen_volumes < zin_iselwen_volume_cap }\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_iselwen_copy_tt",
+        "hidden_effect = {\n\tzin_shared_iselwen_copy = yes\n\tset_country_flag = { flag = zin_iselwen_copy_rested days = 70 }\n}"
+      ],
+      "ai_will_do": [
+        "base = 20",
+        "modifier = {\n\tadd = 20\n\tzin_shared_iselwen_volumes_thin = yes\n}",
+        "modifier = {\n\tfactor = 0.5\n\tzin_shared_iselwen_volumes_deep = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_iselwen_sell_counsel",
+      "icon": "GFX_idea_zin_coin_chest",
+      "name": "Sell Counsel",
+      "cost": 25,
+      "desc": "A court asks a question at dusk and the sages name their price. A volume is carried down the stair, a fee is counted into a bowl and a line is written in the grey book, and the court goes away both satisfied and in debt.",
+      "visible": [
+        "has_country_flag = zin_iselwen_desk_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_sell_rested_tt\n\tNOT = { has_country_flag = zin_iselwen_sell_rested }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_volumes_lend\n\tNOT = { zin_shared_iselwen_volumes_thin = yes }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_ledger_room\n\tNOT = { zin_shared_iselwen_owed_breaking = yes }\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_iselwen_sell_tt",
+        "hidden_effect = {\n\tzin_shared_iselwen_sell = yes\n\tif = {\n\t\tlimit = { has_country_flag = zin_iselwen_embassies }\n\t\tset_country_flag = { flag = zin_iselwen_sell_rested days = 35 }\n\t}\n\tif = {\n\t\tlimit = { NOT = { has_country_flag = zin_iselwen_embassies } }\n\t\tset_country_flag = { flag = zin_iselwen_sell_rested days = 70 }\n\t}\n}"
+      ],
+      "ai_will_do": [
+        "base = 10",
+        "modifier = {\n\tadd = 25\n\tNOT = { zin_shared_iselwen_owed_standing = yes }\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_iselwen_owed_heavy = yes\n}",
+        "modifier = {\n\tfactor = 0.5\n\tNOT = { zin_shared_iselwen_volumes_shelved = yes }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_iselwen_call_in_a_favour",
+      "icon": "GFX_idea_zin_ledger_coins",
+      "name": "Call in a Favour",
+      "cost": 50,
+      "desc": "The grey book is opened at a name and the sages send a polite note. The court has known for a year that the note would come, and chooses its answer carefully, because the sages will remember it.",
+      "visible": [
+        "has_country_flag = zin_iselwen_favours_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_favour_rested_tt\n\tNOT = { has_country_flag = zin_iselwen_favour_rested }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_owed_held\n\tzin_shared_iselwen_owed_held = yes\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_iselwen_favour_tt",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = -20 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_iselwen_creditor_court }\n\t\tset_temp_variable = { zin_arg_number = -10 }\n\t}\n\tzin_shared_iselwen_owed_change = yes\n\tset_country_flag = { flag = zin_iselwen_favour_rested days = 70 }\n\tcountry_event = zin_shared_iselwen.5\n}"
+      ],
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tzin_shared_iselwen_owed_standing = yes\n}",
+        "modifier = {\n\tadd = 40\n\tzin_shared_iselwen_owed_heavy = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_iselwen_read_the_sky",
+      "icon": "GFX_idea_zin_compass_rose",
+      "name": "Read the Sky",
+      "cost": 50,
+      "desc": "The tables are carried up the ledge on a clear night and the readers read the sign aloud, one to a quarter. The court below is waiting to learn what the sages have said, and what they would have said if it had been paid to hear something else.",
+      "visible": [
+        "has_country_flag = zin_iselwen_sky_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_sky_rested_tt\n\tNOT = { has_country_flag = zin_iselwen_sky_rested }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_volumes_shelved\n\tzin_shared_iselwen_volumes_shelved = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_unsealed\n\tOR = {\n\t\tNOT = { has_country_flag = zin_iselwen_sealed }\n\t\thas_country_flag = zin_iselwen_hollow_oath\n\t}\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_iselwen_sky_tt",
+        "hidden_effect = {\n\tset_country_flag = { flag = zin_iselwen_sky_rested days = 105 }\n\tcountry_event = zin_shared_iselwen.3\n}"
+      ],
+      "ai_will_do": [
+        "base = 10",
+        "modifier = {\n\tadd = 10\n\tzin_shared_iselwen_volumes_deep = yes\n}",
+        "modifier = {\n\tfactor = 0.5\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_iselwen_seal_a_hollow",
+      "icon": "GFX_idea_zin_charter_wall",
+      "name": "Seal a Hollow",
+      "cost": 50,
+      "desc": "A hollow is closed with wax and a grey ribbon, and the sages on its stair are told to answer nobody until the seal is broken. What was lent out is called home and what was owed is forgotten, and for a season the realm is as quiet as a stone.",
+      "visible": [
+        "has_country_flag = zin_iselwen_seal_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_seal_rested_tt\n\tNOT = { has_country_flag = zin_iselwen_seal_rested }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_shelf_room\n\tcheck_variable = { zin_iselwen_volumes < zin_iselwen_volume_cap }\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_iselwen_seal_tt",
+        "hidden_effect = {\n\tzin_shared_iselwen_seal = yes\n\tset_country_flag = { flag = zin_iselwen_seal_rested days = 140 }\n}"
+      ],
+      "ai_will_do": [
+        "base = 10",
+        "modifier = {\n\tadd = 20\n\tzin_shared_iselwen_volumes_thin = yes\n}",
+        "modifier = {\n\tfactor = 0.5\n\tzin_shared_iselwen_volumes_deep = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_iselwen_break_the_silence",
+      "icon": "GFX_idea_zin_lantern_chain",
+      "name": "Break the Silence",
+      "cost": 100,
+      "desc": "The seals are lifted from the lowest shelf and a single answer is given, in full, to a court that has waited a lifetime to hear it. The sages are paid so well that they look unhappy, and spend the next year not discussing it.",
+      "visible": [
+        "has_country_flag = zin_iselwen_speak_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_speak_rested_tt\n\tNOT = { has_country_flag = zin_iselwen_speak_rested }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_volumes_deep\n\tzin_shared_iselwen_volumes_deep = yes\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_iselwen_speak_tt",
+        "hidden_effect = {\n\tzin_shared_iselwen_break_silence = yes\n\tset_country_flag = { flag = zin_iselwen_speak_rested days = 365 }\n}"
+      ],
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 20\n\tzin_shared_iselwen_volumes_deep = yes\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_iselwen_owed_heavy = yes\n}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "groups": [
+  {
+   "tree": "shared_shemaar",
+   "category": {
+    "id": "zin_kind_shemaar_door",
+    "icon": "GFX_idea_zin_seal_wax",
+    "priority": 5,
+    "name": "The Pride at the Door",
+    "desc": "The guardians keep their year by the door: the seal to be walked, the riddles to be set, the wings to be taken and the question of the door to be asked. Each deed is open once its focus is taken, and each one adds to the standing of the pride.",
+    "visible": [
+     "has_country_flag = zin_shared_shemaar_at_the_door"
+    ]
+   },
+   "loc": {
+    "zin_kind_shemaar_seal_rested_tt": "The seal has not been walked in the last six months.",
+    "zin_kind_shemaar_riddle_rested_tt": "No riddle has been set in the last six months.",
+    "zin_kind_shemaar_wing_rested_tt": "The pride has not taken wing in the last six months.",
+    "zin_kind_shemaar_door_rested_tt": "The door has not been asked in the last six months.",
+    "zin_kind_shemaar_pride_tt": "The pride stands above twenty manes."
+   },
+   "decisions": [
+    {
+     "id": "zin_kind_shemaar_walk_the_seal",
+     "icon": "GFX_idea_zin_seal_wax",
+     "name": "Walk the Seal",
+     "desc": "A guardian walks the whole length of the golden script from the first word to the last, touching nothing and reading nothing, and returns to the half-circle with the air of a lion who has been given a very large and very dull duty.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_shemaar_seal_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_shemaar_seal_rested_tt\n\tNOT = { has_country_flag = zin_kind_shemaar_seal_walked }\n}"
+     ],
+     "complete_effect": [
+      "add_stability = 0.05",
+      "army_experience = 5",
+      "add_to_variable = { zin_shemaar_pride = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_shemaar_whole_seal }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_shemaar_read_seal }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_shemaar_tomb_secure }\n\tadd_to_variable = { zin_shemaar_pride = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_shemaar_seal_walked\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8"
+     ]
+    },
+    {
+     "id": "zin_kind_shemaar_set_a_riddle",
+     "icon": "GFX_idea_zin_scroll_sealed",
+     "name": "Set a Riddle",
+     "desc": "The lowest guardian on the stair asks the traveller a riddle, and sends him up or down according to the answer. The tolls are small and the stories are very large.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_shemaar_riddle_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_shemaar_riddle_rested_tt\n\tNOT = { has_country_flag = zin_kind_shemaar_riddle_set }\n}"
+     ],
+     "complete_effect": [
+      "add_to_variable = { zin_shemaar_pride = 5 }",
+      "add_stability = 0.05",
+      "if = {\n\tlimit = { has_idea = zin_shared_shemaar_fair_riddles }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_shemaar_hard_riddles }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_shemaar_riddle_court }\n\tadd_to_variable = { zin_shemaar_pride = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_shemaar_riddle_set\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8"
+     ]
+    },
+    {
+     "id": "zin_kind_shemaar_take_wing",
+     "icon": "GFX_idea_zin_griffin_rider",
+     "name": "Take Wing",
+     "desc": "The pride rises in one slow wheel over the sand and holds the air for an hour, and everyone on the southern road below looks up at the same moment and decides to be somewhere else.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_shemaar_pride_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_shemaar_wing_rested_tt\n\tNOT = { has_country_flag = zin_kind_shemaar_wing_taken }\n}"
+     ],
+     "complete_effect": [
+      "army_experience = 10",
+      "add_war_support = 0.05",
+      "add_to_variable = { zin_shemaar_pride = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_shemaar_high_patrol }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_shemaar_diving_pride }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_shemaar_pride_in_the_air }\n\tadd_to_variable = { zin_shemaar_pride = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_shemaar_wing_taken\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 6",
+      "modifier = {\n\tadd = 12\n\thas_war = yes\n}"
+     ]
+    },
+    {
+     "id": "zin_kind_shemaar_ask_the_door",
+     "icon": "GFX_idea_zin_frozen_gate",
+     "name": "Ask the Door",
+     "desc": "The oldest guardian walks to the door, lays one paw flat on the stone and asks the question in the old tongue, and the whole pride sits very still for as long as it takes to be answered. Most years the answer is that it has not yet been decided.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_shemaar_opening_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_shemaar_door_rested_tt\n\tNOT = { has_country_flag = zin_kind_shemaar_door_asked }\n}",
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_shemaar_pride_tt\n\tcheck_variable = { zin_shemaar_pride > 20 }\n}"
+     ],
+     "complete_effect": [
+      "add_stability = 0.05",
+      "add_to_variable = { zin_shemaar_pride = 5 }",
+      "set_country_flag = {\n\tflag = zin_kind_shemaar_door_asked\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 4"
+     ]
+    }
+   ]
+  }
+ ]
+}

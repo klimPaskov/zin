@@ -1,0 +1,47 @@
+{
+ "batch": "b159",
+ "sheets": {
+  "agency-logo-zin-agency-logo-yeti-snow": {
+   "raw": "docs/assets/assets_bulk/source_png/agency_logo_zin_agency_logo_yeti_snow-v1.png",
+   "dir": "docs/assets/assets_bulk/batches/b159/agency-logo-zin-agency-logo-yeti-snow",
+   "gate": "fail",
+   "fails": [
+    "zin_agency_logo_yeti_snow: style: saturation 0.16 is under the first ten's 0.17",
+    "zin_agency_logo_yeti_snow: style: near-white sheen 0.13 is over the first ten's 0.07"
+   ],
+   "reviewed": {
+    "by": "assets-lead",
+    "form": "icon (one per request, answer 232)",
+    "result": "pass",
+    "note": "gate fail on sheen and saturation from the snow itself; reads clean at 117 px: passed on review"
+   }
+  },
+  "agency-logo-zin-agency-logo-ents-roots": {
+   "raw": "docs/assets/assets_bulk/source_png/agency_logo_zin_agency_logo_ents_roots-v1.png",
+   "dir": "docs/assets/assets_bulk/batches/b159/agency-logo-zin-agency-logo-ents-roots",
+   "gate": "pass",
+   "fails": [],
+   "reviewed": {
+    "by": "assets-lead",
+    "form": "icon (one per request, answer 232)",
+    "result": "pass",
+    "note": "reads at game size; the subject matches"
+   }
+  },
+  "agency-logo-zin-agency-logo-worshipdom-roll": {
+   "raw": "docs/assets/assets_bulk/source_png/agency_logo_zin_agency_logo_worshipdom_roll-v1.png",
+   "dir": "docs/assets/assets_bulk/batches/b159/agency-logo-zin-agency-logo-worshipdom-roll",
+   "gate": "fail",
+   "fails": [
+    "zin_agency_logo_worshipdom_roll: style: brightness 171 is over the first ten's 164",
+    "zin_agency_logo_worshipdom_roll: style: near-white sheen 0.07 is over the first ten's 0.07"
+   ],
+   "reviewed": {
+    "by": "assets-lead",
+    "form": "icon (one per request, answer 232)",
+    "result": "pass",
+    "note": "gate fail on brightness from the pale parchment; reads clean: passed on review"
+   }
+  }
+ }
+}

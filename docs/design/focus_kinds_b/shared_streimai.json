@@ -1,0 +1,4367 @@
+{
+ "id": "shared_streimai",
+ "tier": "shared",
+ "countries": [],
+ "kinds": [
+  "streimai"
+ ],
+ "summary": "The tide-dwellers (proposed lore): the Tide Tally of wrecks claimed, guides lent and halls flooded or dry, the Tide Halls (open or sealed), Wreck-Right (a compact with sailors or the false lights), Guides for Hire (sell the stair to a sea power) and the Deep Kin (a voice at the ebb-door or the shut sluice). Island holds in which the tide decides the day.",
+ "spirits": {
+  "tide_law": {
+   "name": "The Tide-Law",
+   "desc": "The folk of [ROOT.GetName] live by the tide-table cut over the hall door: when the water is out the hall works, and when it is in the hall keeps its doors shut and its voice down. The law is old, thin and quite sure of itself.",
+   "modifier": {
+    "naval_detection": 0.1,
+    "production_speed_buildings_factor": -0.05
+   }
+  },
+  "tide_law_open": {
+   "name": "The Open Tide-Hall",
+   "desc": "Any hand that has paid its share may stand a tide-watch in [ROOT.GetName], and the halls are loud with people who each know best. Boats come and go at all hours, and the elders have given up counting them.",
+   "modifier": {
+    "trade_opinion_factor": 0.15,
+    "production_speed_dockyard_factor": 0.1,
+    "stability_factor": -0.05
+   }
+  },
+  "tide_law_sealed": {
+   "name": "The Sealed Tide-Hall",
+   "desc": "The wardens of [ROOT.GetName] keep the great doors shut between tides and hand out the keys one at a time. Little comes in, less goes missing, and the halls are very quiet.",
+   "modifier": {
+    "coastal_bunker_effectiveness_factor": 0.2,
+    "stability_factor": 0.1,
+    "trade_opinion_factor": -0.1
+   }
+  },
+  "tide_law_ebb": {
+   "name": "Dry Halls",
+   "desc": "The marks have run out of the post and the lower halls of [ROOT.GetName] stand dry and echoing. Nobody comes to the sea door, and the tide-table has begun to go out of date.",
+   "icon": "shipwreck",
+   "modifier": {
+    "stability_factor": -0.1,
+    "political_power_gain": -0.1,
+    "production_speed_buildings_factor": -0.1
+   }
+  },
+  "lawful_salvage": {
+   "name": "Salvage Under Compact",
+   "desc": "A wreck on the shelves of [ROOT.GetName] is shared by a table the sailors have signed, and nobody has yet lost a rope-fight over one. The sea-roads speak well of the halls, and the halls grow rich slowly.",
+   "modifier": {
+    "trade_opinion_factor": 0.15,
+    "opinion_gain_monthly_factor": 0.15,
+    "naval_retreat_chance": 0.05
+   }
+  },
+  "false_lights": {
+   "name": "The False Lights",
+   "desc": "Lamps burn on the reefs of [ROOT.GetName] where no harbour is, and the sea pays for the mistake. Fewer ships come the same way twice, and the ones that do bring their own spears.",
+   "modifier": {
+    "convoy_raiding_efficiency_factor": 0.15,
+    "naval_hit_chance": 0.05,
+    "trade_opinion_factor": -0.2
+   }
+  },
+  "kin_voice": {
+   "name": "The Voice Below",
+   "desc": "The Kin under the shallows have been given a seat at the ebb-door of [ROOT.GetName], and they speak when the water is lowest. What they say is practical and not always kind.",
+   "modifier": {
+    "naval_detection": 0.15,
+    "monthly_population": 0.05,
+    "stability_factor": -0.05
+   }
+  },
+  "kin_shut": {
+   "name": "The Shut Sluice",
+   "desc": "The deep gate of [ROOT.GetName] is bolted and salted, and the halls sleep better for it. The Kin are still down there, and the wardens have stopped saying their name.",
+   "modifier": {
+    "amphibious_invasion_defence": 0.25,
+    "coastal_bunker_effectiveness_factor": 0.15,
+    "stability_factor": 0.05
+   }
+  }
+ },
+ "events": {
+  "tide_turns": {
+   "n": 1,
+   "title": "The Tide Turns",
+   "picture": "generic_sea",
+   "desc": "The bell goes at the turn of the tide and the whole hall counts under its breath, as it does twice a day, but only now and then does somebody write the number down. The post at the door has a few notches fewer than it had at dusk.",
+   "options": [
+    {
+     "name": "Let the sea take what it takes.",
+     "effects": [
+      {
+       "call": "zin_shared_streimai_tally_change",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "tooltip": "The Tide Tally falls by 5."
+      },
+      {
+       "event": {
+        "key": "tide_turns",
+        "days": 140
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "check": "zin_shared_streimai_tally_dry"
+         }
+        ]
+       },
+       {
+        "factor": 2,
+        "if": [
+         {
+          "check": "zin_shared_streimai_tally_high"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Send the walkers out at ebb.",
+     "effects": [
+      {
+       "political_power": -25
+      },
+      {
+       "call": "zin_shared_streimai_tally_change",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "tooltip": "The Tide Tally rises by 10."
+      },
+      {
+       "event": {
+        "key": "tide_turns",
+        "days": 140
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "check": "zin_shared_streimai_tally_dry"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_streimai_tally_high"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Sell the turn's catch at the stair.",
+     "effects": [
+      {
+       "political_power": 50
+      },
+      {
+       "call": "zin_shared_streimai_tally_change",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "tooltip": "The Tide Tally falls by 5."
+      },
+      {
+       "event": {
+        "key": "tide_turns",
+        "days": 140
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "check": "zin_shared_streimai_tally_high"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "not": [
+           {
+            "check": "zin_shared_streimai_tally_mended"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "sea_asks": {
+   "n": 2,
+   "title": "The Sea Asks Its Share",
+   "picture": "generic_sea",
+   "desc": "The water stands at the third step of the hall, where it has not stood in living memory, and the oldest warden says the post is too full. The sea does not ask twice, and it does not say what it will take.",
+   "options": [
+    {
+     "name": "Pay it in marks and silver.",
+     "effects": [
+      {
+       "political_power": -50
+      },
+      {
+       "call": "zin_shared_streimai_tally_change",
+       "args": {
+        "number": -30
+       }
+      },
+      {
+       "tooltip": "The Tide Tally falls by 30."
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Pay it in hands.",
+     "effects": [
+      {
+       "manpower": -5000
+      },
+      {
+       "call": "zin_shared_streimai_tally_change",
+       "args": {
+        "number": -40
+       }
+      },
+      {
+       "tooltip": "The Tide Tally falls by 40."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "at_war": true
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Let the lower hall flood.",
+     "effects": [
+      {
+       "stability": -0.05
+      },
+      {
+       "call": "zin_shared_streimai_tally_change",
+       "args": {
+        "number": -50
+       }
+      },
+      {
+       "tooltip": "The Tide Tally falls by 50."
+      },
+      {
+       "flag": {
+        "name": "zin_streimai_hall_flooded",
+        "days": 140
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "flag": "zin_streimai_hall_sealed"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "wreck_dispute": {
+   "n": 3,
+   "title": "Two Crews, One Hull",
+   "picture": "black_ships_tale",
+   "desc": "A hull went onto the shelf in the night, and two crews rowed out at dawn, one from the hall and one from the next shore, each with a rope and each with a law. The Strand-Moot has been asked to say whose rope was first.",
+   "options": [
+    {
+     "name": "Divide it by the old strand-law.",
+     "effects": [
+      {
+       "political_power": 25
+      },
+      {
+       "call": "zin_shared_streimai_tally_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "tooltip": "The Tide Tally rises by 5."
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Give it to the drowned crew's kin.",
+     "effects": [
+      {
+       "stability": 0.05
+      },
+      {
+       "call": "zin_shared_streimai_warm_sea_power"
+      },
+      {
+       "tooltip": "The nearest sea power hears of it and thinks the better of the halls."
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "flag": "zin_streimai_compact"
+         }
+        ]
+       },
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "flag": "zin_streimai_dark_lights"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Take it and say nothing.",
+     "effects": [
+      {
+       "equipment": {
+        "type": "zin_arms_equipment",
+        "amount": 200
+       }
+      },
+      {
+       "call": "zin_shared_streimai_tally_change",
+       "args": {
+        "number": 15
+       }
+      },
+      {
+       "tooltip": "The Tide Tally rises by 15."
+      },
+      {
+       "flag": {
+        "name": "zin_streimai_ill_name",
+        "days": 140
+       }
+      },
+      {
+       "tooltip": "Word goes round the sea-roads: for 140 days no guide can be lent."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "flag": "zin_streimai_dark_lights"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "flag": "zin_streimai_compact"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "pilots_ask": {
+   "n": 4,
+   "title": "A Great Realm Asks for Guides",
+   "picture": "strait_toll",
+   "desc": "An envoy has come up the stair with a chart and a purse and a polite smile, asking for a guide who knows the reef-gate and does not talk. The old guides look at the purse and then at the sea.",
+   "options": [
+    {
+     "name": "Say the guides are all at sea.",
+     "effects": [
+      {
+       "call": "zin_shared_streimai_tally_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "tooltip": "The Tide Tally rises by 5."
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "flag": "zin_streimai_contract"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Lend a guide for a season.",
+     "effects": [
+      {
+       "political_power": 75
+      },
+      {
+       "call": "zin_shared_streimai_tally_change",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "tooltip": "The Tide Tally rises by 10."
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_streimai_every_sea"
+         }
+        ],
+        "then": [
+         {
+          "flag": {
+           "name": "zin_streimai_abroad",
+           "days": 55
+          }
+         }
+        ],
+        "else": [
+         {
+          "if": {
+           "limit": [
+            {
+             "flag": "zin_streimai_ledger"
+            }
+           ],
+           "then": [
+            {
+             "flag": {
+              "name": "zin_streimai_abroad",
+              "days": 70
+             }
+            }
+           ],
+           "else": [
+            {
+             "flag": {
+              "name": "zin_streimai_abroad",
+              "days": 105
+             }
+            }
+           ]
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "flag": "zin_streimai_ill_name"
+         }
+        ]
+       },
+       {
+        "factor": 1.5,
+        "if": [
+         {
+          "or": [
+           {
+            "country": "Vatolt"
+           },
+           {
+            "country": "Sang Tilu"
+           },
+           {
+            "country": "Tamoyyan"
+           },
+           {
+            "country": "Rifaiwe"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Lend a guide with his charts.",
+     "effects": [
+      {
+       "political_power": 100
+      },
+      {
+       "stability": -0.05
+      },
+      {
+       "call": "zin_shared_streimai_tally_change",
+       "args": {
+        "number": 15
+       }
+      },
+      {
+       "tooltip": "The Tide Tally rises by 15."
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_streimai_every_sea"
+         }
+        ],
+        "then": [
+         {
+          "flag": {
+           "name": "zin_streimai_abroad",
+           "days": 55
+          }
+         }
+        ],
+        "else": [
+         {
+          "if": {
+           "limit": [
+            {
+             "flag": "zin_streimai_ledger"
+            }
+           ],
+           "then": [
+            {
+             "flag": {
+              "name": "zin_streimai_abroad",
+              "days": 70
+             }
+            }
+           ],
+           "else": [
+            {
+             "flag": {
+              "name": "zin_streimai_abroad",
+              "days": 105
+             }
+            }
+           ]
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "flag": "zin_streimai_ill_name"
+         }
+        ]
+       },
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "or": [
+           {
+            "country": "Vaemur"
+           },
+           {
+            "country": "Dlomntod"
+           },
+           {
+            "country": "Nipalawun"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "kin_speak": {
+   "n": 5,
+   "title": "The Deep Speaks",
+   "picture": "generic_wilds",
+   "desc": "At the lowest ebb a voice answers from the drowned stair, in the old tongue, from a mouth that is not quite where it ought to be. The wardens agree it said a number, and cannot agree which.",
+   "options": [
+    {
+     "name": "Write down what was heard.",
+     "effects": [
+      {
+       "political_power": 25
+      },
+      {
+       "call": "zin_shared_streimai_tally_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "tooltip": "The Tide Tally rises by 5."
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Answer in the old tongue.",
+     "effects": [
+      {
+       "manpower": 5000
+      },
+      {
+       "call": "zin_shared_streimai_tally_change",
+       "args": {
+        "number": -10
+       }
+      },
+      {
+       "tooltip": "The Tide Tally falls by 10."
+      },
+      {
+       "flag": "zin_streimai_kin_answered"
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 1.5,
+        "if": [
+         {
+          "or": [
+           {
+            "country": "Vaemur"
+           },
+           {
+            "country": "Dlomntod"
+           },
+           {
+            "country": "Nipalawun"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "check": "zin_shared_streimai_tally_dry"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Leave a gift on the stair.",
+     "effects": [
+      {
+       "political_power": -25
+      },
+      {
+       "stability": 0.05
+      },
+      {
+       "call": "zin_shared_streimai_tally_change",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "tooltip": "The Tide Tally falls by 5."
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 1.5,
+        "if": [
+         {
+          "or": [
+           {
+            "country": "Vatolt"
+           },
+           {
+            "country": "Sang Tilu"
+           },
+           {
+            "country": "Tamoyyan"
+           },
+           {
+            "country": "Rifaiwe"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "halls_quarrel": {
+   "n": 6,
+   "title": "The Halls Quarrel",
+   "picture": "houses",
+   "desc": "When the wall stood, every hall on the isle found it had an opinion about it. The wardens have asked the elders to say whose door is first and whose is last, and the elders have asked for a night to think.",
+   "options": [
+    {
+     "name": "Let the elders sleep on it.",
+     "effects": [
+      {
+       "stability": 0.05
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    },
+    {
+     "name": "Give the wall to the open halls.",
+     "effects": [
+      {
+       "manpower": 5000
+      },
+      {
+       "call": "zin_shared_streimai_tally_change",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "tooltip": "The Tide Tally rises by 10."
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "flag": "zin_streimai_hall_open"
+         }
+        ]
+       },
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "flag": "zin_streimai_hall_sealed"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Give the wall to the sealed halls.",
+     "effects": [
+      {
+       "building": {
+        "type": "bunker",
+        "level": 1,
+        "where": "capital"
+       }
+      },
+      {
+       "stability": 0.05
+      },
+      {
+       "call": "zin_shared_streimai_tally_change",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "tooltip": "The Tide Tally falls by 5."
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "flag": "zin_streimai_hall_sealed"
+         }
+        ]
+       },
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "flag": "zin_streimai_hall_open"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "scripted_effects": {
+  "zin_shared_streimai_tally_change": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Changes the Tide Tally by zin_arg_number and keeps it between 0 and the cap. A Tally past the flood mark calls the sea to the door (event 2) once per 60 days.\nhidden_effect = {\n\tadd_to_variable = { zin_streimai_tally = zin_arg_number }\n\tif = {\n\t\tlimit = { check_variable = { zin_streimai_tally < 0 } }\n\t\tset_variable = { zin_streimai_tally = 0 }\n\t}\n\tif = {\n\t\tlimit = { check_variable = { zin_streimai_tally > zin_streimai_tally_cap } }\n\t\tset_variable = { zin_streimai_tally = zin_streimai_tally_cap }\n\t}\n\tzin_shared_streimai_tide_check = yes\n\tif = {\n\t\tlimit = {\n\t\t\tzin_shared_streimai_tally_flood = yes\n\t\t\tNOT = { has_country_flag = zin_streimai_sea_asked }\n\t\t}\n\t\tset_country_flag = { flag = zin_streimai_sea_asked days = 60 }\n\t\tcountry_event = { id = zin_shared_streimai.2 days = 3 }\n\t}\n}"
+    }
+   ]
+  },
+  "zin_shared_streimai_tide_check": {
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "check": "zin_shared_streimai_tally_dry"
+       },
+       {
+        "spirit": "tide_law"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "tide_law",
+         "tide_law_ebb"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "check": "zin_shared_streimai_tally_dry"
+       },
+       {
+        "spirit": "tide_law_open"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "tide_law_open",
+         "tide_law_ebb"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "check": "zin_shared_streimai_tally_dry"
+       },
+       {
+        "spirit": "tide_law_sealed"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "tide_law_sealed",
+         "tide_law_ebb"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "tide_law_ebb"
+       },
+       {
+        "check": "zin_shared_streimai_tally_mended"
+       },
+       {
+        "flag": "zin_streimai_hall_open"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "tide_law_ebb",
+         "tide_law_open"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "tide_law_ebb"
+       },
+       {
+        "check": "zin_shared_streimai_tally_mended"
+       },
+       {
+        "flag": "zin_streimai_hall_sealed"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "tide_law_ebb",
+         "tide_law_sealed"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "tide_law_ebb"
+       },
+       {
+        "check": "zin_shared_streimai_tally_mended"
+       },
+       {
+        "not_flag": "zin_streimai_hall_open"
+       },
+       {
+        "not_flag": "zin_streimai_hall_sealed"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "tide_law_ebb",
+         "tide_law"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_streimai_warm_sea_power": {
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Vaemur"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Aenor",
+         "modifier": "pilots_trusted",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Vatolt"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Coldor",
+         "modifier": "pilots_trusted",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Dlomntod"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Worshipdom",
+         "modifier": "pilots_trusted",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Sang Tilu"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Gala",
+         "modifier": "pilots_trusted",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Tamoyyan"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Nara",
+         "modifier": "pilots_trusted",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Nipalawun"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Howan",
+         "modifier": "pilots_trusted",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Rifaiwe"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Raerby",
+         "modifier": "pilots_trusted",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_streimai_chill_sea_power": {
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Vaemur"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Aenor",
+         "modifier": "false_lights_shown",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Vatolt"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Coldor",
+         "modifier": "false_lights_shown",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Dlomntod"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Worshipdom",
+         "modifier": "false_lights_shown",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Sang Tilu"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Gala",
+         "modifier": "false_lights_shown",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Tamoyyan"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Nara",
+         "modifier": "false_lights_shown",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Nipalawun"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Howan",
+         "modifier": "false_lights_shown",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Rifaiwe"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Raerby",
+         "modifier": "false_lights_shown",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "scripted_triggers": {
+  "zin_shared_streimai_tally_dry": {
+   "conditions": [
+    {
+     "raw": "# The post is nearly bare and the lower halls stand dry: fewer than 15 marks.\ncheck_variable = { var = zin_streimai_tally value = 15 compare = less_than }"
+    }
+   ]
+  },
+  "zin_shared_streimai_tally_mended": {
+   "conditions": [
+    {
+     "raw": "# Enough marks to leave the dry halls and to pay the tolls of the deep: more than 25.\ncheck_variable = { var = zin_streimai_tally value = 25 compare = greater_than }"
+    }
+   ]
+  },
+  "zin_shared_streimai_tally_rising": {
+   "conditions": [
+    {
+     "raw": "# A post worth showing to strangers: more than 40.\ncheck_variable = { var = zin_streimai_tally value = 40 compare = greater_than }"
+    }
+   ]
+  },
+  "zin_shared_streimai_tally_high": {
+   "conditions": [
+    {
+     "raw": "# The post is crowded and the sea is taking notice: more than 60.\ncheck_variable = { var = zin_streimai_tally value = 60 compare = greater_than }"
+    }
+   ]
+  },
+  "zin_shared_streimai_tally_flood": {
+   "conditions": [
+    {
+     "raw": "# The sea asks its share at the door: more than 85.\ncheck_variable = { var = zin_streimai_tally value = 85 compare = greater_than }"
+    }
+   ]
+  }
+ },
+ "opinion_modifiers": {
+  "pilots_trusted": {
+   "value": 20,
+   "name": "Guides Trusted at the Stair"
+  },
+  "false_lights_shown": {
+   "value": -20,
+   "name": "False Lights on the Reef"
+  }
+ },
+ "ai_strategies": [
+  {
+   "country": "Vatolt",
+   "type": "befriend",
+   "target": "Coldor",
+   "value": 30
+  },
+  {
+   "country": "Sang Tilu",
+   "type": "befriend",
+   "target": "Gala",
+   "value": 30
+  },
+  {
+   "country": "Tamoyyan",
+   "type": "befriend",
+   "target": "Nara",
+   "value": 30
+  },
+  {
+   "country": "Rifaiwe",
+   "type": "befriend",
+   "target": "Raerby",
+   "value": 30
+  },
+  {
+   "country": "Vaemur",
+   "type": "antagonize",
+   "target": "Aenor",
+   "value": 30,
+   "if": [
+    {
+     "flag": "zin_streimai_dark_lights"
+    }
+   ]
+  },
+  {
+   "country": "Nipalawun",
+   "type": "antagonize",
+   "target": "Howan",
+   "value": 30,
+   "if": [
+    {
+     "flag": "zin_streimai_dark_lights"
+    }
+   ]
+  }
+ ],
+ "focuses": [
+  {
+   "key": "first_notch",
+   "name": "The First Notch",
+   "icon": "black_isles",
+   "x": 11,
+   "y": 0,
+   "days": 35,
+   "filters": [
+    "political"
+   ],
+   "desc": "Before the first hall there was a post at the water's edge, and the first of the Streimai to cut a notch in it was counting how often the sea came back. [ROOT.GetName] keeps its Tally on a post of black oak at the hall door: every wreck, every guide lent and every night the lower hall stood dry is a notch.",
+   "ai": {
+    "base": 100
+   },
+   "effects": [
+    {
+     "political_power": 25
+    },
+    {
+     "variable": {
+      "name": "zin_streimai_tally",
+      "set": 20
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_streimai_tally_cap",
+      "set": 100
+     }
+    },
+    {
+     "flag": "zin_streimai_decisions_open"
+    },
+    {
+     "add_spirit": "tide_law"
+    },
+    {
+     "tooltip": "The Tide Tally is kept from now on and shown in the decision list. Wrecks claimed and guides lent raise it, offerings to the sea lower it, a Tally that runs dry leaves the halls bare, and a Tally that overflows brings the sea to the door."
+    }
+   ]
+  },
+  {
+   "key": "low_water_walk",
+   "name": "The Low-Water Walk",
+   "icon": "fishing_boats",
+   "x": 5,
+   "y": 1,
+   "days": 35,
+   "filters": [
+    "navy"
+   ],
+   "prerequisite": [
+    [
+     "first_notch"
+    ]
+   ],
+   "desc": "At the lowest ebb of the month the whole hall walks out onto the flats with baskets and poles, and comes back with what the sea forgot. The walkers know every shelf, and the first notches on the post are theirs.",
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vaemur"
+         },
+         {
+          "country": "Dlomntod"
+         },
+         {
+          "country": "Nipalawun"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "not": [
+         {
+          "check": "zin_shared_streimai_tally_mended"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "tooltip": "The Tide Tally rises by 10."
+    },
+    {
+     "building": {
+      "type": "naval_base",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "flag": "zin_streimai_walkers"
+    }
+   ]
+  },
+  {
+   "key": "turning_bell",
+   "name": "The Turning Bell",
+   "icon": "lighthouse",
+   "x": 11,
+   "y": 1,
+   "days": 35,
+   "filters": [
+    "political"
+   ],
+   "prerequisite": [
+    [
+     "first_notch"
+    ]
+   ],
+   "desc": "A bronze bell hangs over the sea door and is rung at every turning of the tide, so that nobody in the lower hall is ever surprised by water. The one who rings it also reads the post aloud, and the elders have learned to dread the reading.",
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "political_power": 25
+    },
+    {
+     "event": {
+      "key": "tide_turns",
+      "days": 60
+     }
+    },
+    {
+     "tooltip": "At the turning of the year the tide asks what [ROOT.GetName] will do with its marks, and the answer moves the Tide Tally. The question comes round again every 140 days."
+    }
+   ]
+  },
+  {
+   "key": "pilots_stair",
+   "name": "The Guide's Stair",
+   "icon": "ship_voyage",
+   "x": 17,
+   "y": 1,
+   "days": 35,
+   "filters": [
+    "navy"
+   ],
+   "prerequisite": [
+    [
+     "first_notch"
+    ]
+   ],
+   "desc": "A stair of nine hundred steps runs from the hall down to the water, and only those who have counted them in the dark are allowed to guide a boat past the reef. [ROOT.GetName] gives the stair a keeper and a berth at the bottom.",
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 1.2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vaemur"
+         },
+         {
+          "country": "Dlomntod"
+         },
+         {
+          "country": "Nipalawun"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "dockyard",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "navy_experience": 25
+    }
+   ]
+  },
+  {
+   "key": "hall_of_two_doors",
+   "name": "The Hall of Two Doors",
+   "icon": "lake_town",
+   "x": 2,
+   "y": 2,
+   "days": 70,
+   "filters": [
+    "industry"
+   ],
+   "prerequisite": [
+    [
+     "low_water_walk"
+    ]
+   ],
+   "desc": "Every hall has a land door and a sea door, and the sea door is the one that matters. [ROOT.GetName] sets its first great hall on the rock above the high mark, with a dry floor, a wet floor and a staircase between.",
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 1.2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    }
+   ]
+  },
+  {
+   "key": "weir_and_slip",
+   "name": "Weir and Slip",
+   "icon": "shipwright_yard",
+   "x": 0,
+   "y": 3,
+   "days": 70,
+   "filters": [
+    "navy",
+    "research"
+   ],
+   "prerequisite": [
+    [
+     "hall_of_two_doors"
+    ]
+   ],
+   "desc": "A stone weir holds the tide still in the hall's own basin, and a slip beside it lets a keel go down into water that is never rough. The wrights say the slip was cut before the hall was, which the elders deny.",
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 1,
+      "if": [
+       {
+        "not_flag": "zin_streimai_slip_open"
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "dockyard",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_yards"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_streimai_slip_open"
+    },
+    {
+     "tooltip": "Opens the decision Cut a Slip."
+    }
+   ]
+  },
+  {
+   "key": "kelp_granges",
+   "name": "The Kelp Granges",
+   "icon": "granary",
+   "x": 4,
+   "y": 3,
+   "days": 70,
+   "filters": [
+    "industry"
+   ],
+   "prerequisite": [
+    [
+     "hall_of_two_doors"
+    ]
+   ],
+   "desc": "Racks of black kelp dry on the upper terraces beside sacks of salt fish, and the hall eats well all winter. Whoever keeps the granges keeps a seat at the elders' table, and has never had to ask twice.",
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vaemur"
+         },
+         {
+          "country": "Dlomntod"
+         },
+         {
+          "country": "Nipalawun"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_granaries"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_hall_reckons",
+   "name": "The Hall Reckons",
+   "icon": "council_table",
+   "x": 2,
+   "y": 4,
+   "days": 70,
+   "filters": [
+    "political"
+   ],
+   "prerequisite": [
+    [
+     "weir_and_slip",
+     "kelp_granges"
+    ]
+   ],
+   "desc": "The Tally-Wardens take their seats under the post and read it out loud, notch by notch, so that nobody in the hall can say they did not know. A hall that has been read to is a hall that can be asked for something.",
+   "ai": {
+    "base": 60
+   },
+   "effects": [
+    {
+     "political_power": 50
+    },
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "The Tide Tally rises by 5."
+    },
+    {
+     "flag": "zin_streimai_wardens"
+    },
+    {
+     "tooltip": "The Tally-Wardens sit. Walk the Shallows brings 5 more marks."
+    }
+   ]
+  },
+  {
+   "key": "open_hall",
+   "name": "The Open Hall",
+   "icon": "harbour_lake",
+   "x": 0,
+   "y": 5,
+   "days": 35,
+   "filters": [
+    "political",
+    "industry"
+   ],
+   "prerequisite": [
+    [
+     "the_hall_reckons"
+    ]
+   ],
+   "mutually_exclusive": [
+    "sealed_hall"
+   ],
+   "desc": "The great doors of [ROOT.GetName] are propped open and any hand that has paid its share may stand a watch. Boats come in at all hours, the stalls on the quay never close, and the elders have stopped pretending to be able to hear themselves think.",
+   "ai": {
+    "base": 25,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vaemur"
+         },
+         {
+          "country": "Dlomntod"
+         },
+         {
+          "country": "Nipalawun"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "flag": "zin_streimai_hall_open"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "tide_law"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "tide_law",
+         "tide_law_open"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "tooltip": "The Tide Tally rises by 10."
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "political_power": -25
+    },
+    {
+     "tooltip": "Choosing the open hall closes the sealed hall. A hall that runs dry returns to the open hall when the Tally mends."
+    }
+   ]
+  },
+  {
+   "key": "low_beacons",
+   "name": "The Low Beacons",
+   "icon": "beacon",
+   "x": 2,
+   "y": 5,
+   "days": 70,
+   "filters": [
+    "navy",
+    "research"
+   ],
+   "prerequisite": [
+    [
+     "the_hall_reckons"
+    ]
+   ],
+   "desc": "A cairn is built at every ebb-door and a lamp is kept in it, so that a boat coming home at night can tell the hall from the rocks. The lamp-keepers are paid in fish and complaints.",
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 1.2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "naval_base",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_beacons"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    }
+   ]
+  },
+  {
+   "key": "sealed_hall",
+   "name": "The Sealed Hall",
+   "icon": "fort_wall",
+   "x": 4,
+   "y": 5,
+   "days": 35,
+   "filters": [
+    "political",
+    "army"
+   ],
+   "prerequisite": [
+    [
+     "the_hall_reckons"
+    ]
+   ],
+   "mutually_exclusive": [
+    "open_hall"
+   ],
+   "desc": "The great doors of [ROOT.GetName] are barred between the tides and the wardens carry the keys on a single ring. A sealed hall is slow to wake and very hard to enter, and what is inside it is nobody else's business.",
+   "ai": {
+    "base": 25,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vaemur"
+         },
+         {
+          "country": "Dlomntod"
+         },
+         {
+          "country": "Nipalawun"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "flag": "zin_streimai_hall_sealed"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "tide_law"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "tide_law",
+         "tide_law_sealed"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "coastal_bunker",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": -5
+     }
+    },
+    {
+     "tooltip": "The Tide Tally falls by 5."
+    },
+    {
+     "tooltip": "Choosing the sealed hall closes the open hall. A hall that runs dry returns to the sealed hall when the Tally mends."
+    }
+   ]
+  },
+  {
+   "key": "watch_of_any_hand",
+   "name": "The Watch of Any Hand",
+   "icon": "levy_muster",
+   "x": 0,
+   "y": 6,
+   "days": 70,
+   "filters": [
+    "manpower"
+   ],
+   "prerequisite": [
+    [
+     "open_hall"
+    ]
+   ],
+   "desc": "Every adult of the hall takes a turn at the tide-watch, from the wrights' sons to the oldest net-menders, and everyone learns the sea door by heart. The watch is cheap and loud and has never once been caught asleep.",
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "manpower": 5000
+    },
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "tooltip": "The Tide Tally rises by 10."
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    }
+   ]
+  },
+  {
+   "key": "harbour_chain",
+   "name": "The Harbour Chain",
+   "icon": "strait_chain",
+   "x": 2,
+   "y": 6,
+   "days": 70,
+   "filters": [
+    "navy",
+    "army"
+   ],
+   "prerequisite": [
+    [
+     "low_beacons"
+    ]
+   ],
+   "desc": "A chain of black iron is laid across the harbour mouth, with a capstan on each shore and a winch-crew that can raise it before a man has finished a sentence. Ships that come in without a guide learn what the chain is for.",
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "naval_base",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "building": {
+      "type": "coastal_bunker",
+      "level": 2,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_walls"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "check": "zin_has_overseas_holding"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_holding_reinforce"
+       },
+       {
+        "tooltip": "Our tide halls beyond the sea are given a larger harbour and a better road."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "ebb_vaults",
+   "name": "The Ebb Vaults",
+   "icon": "coin_chest",
+   "x": 4,
+   "y": 6,
+   "days": 70,
+   "filters": [
+    "industry",
+    "army"
+   ],
+   "prerequisite": [
+    [
+     "sealed_hall"
+    ]
+   ],
+   "desc": "Dry vaults are cut into the rock below the hall, above any tide, and the wardens fill them with goods, records and the quieter sort of debt. A vault that holds is worth more than a fleet that does not.",
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vaemur"
+         },
+         {
+          "country": "Dlomntod"
+         },
+         {
+          "country": "Nipalawun"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 200
+     }
+    },
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "The Tide Tally rises by 5."
+    }
+   ]
+  },
+  {
+   "key": "tide_wall",
+   "name": "The Tide-Wall",
+   "icon": "pass_fort",
+   "x": 2,
+   "y": 7,
+   "days": 105,
+   "filters": [
+    "army",
+    "navy"
+   ],
+   "prerequisite": [
+    [
+     "watch_of_any_hand",
+     "ebb_vaults"
+    ],
+    [
+     "harbour_chain"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_streimai_tip_tally_mended\n\tzin_shared_streimai_tally_mended = yes\n}"
+    }
+   ],
+   "desc": "The elders have the harbour chain, the hall and its hands, and they decide to join the lot into a single wall that the tide must walk round. When it is finished no hall on the isle can say the others were not consulted, and every hall says so.",
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "coastal_bunker",
+      "level": 2,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "event": {
+      "key": "halls_quarrel",
+      "days": 15
+     }
+    },
+    {
+     "flag": "zin_streimai_wall_raised"
+    },
+    {
+     "tooltip": "Cut a Slip costs 5 fewer marks."
+    }
+   ]
+  },
+  {
+   "key": "strand_moot",
+   "name": "The Strand-Moot",
+   "icon": "charter_old",
+   "x": 8,
+   "y": 2,
+   "days": 70,
+   "filters": [
+    "political"
+   ],
+   "prerequisite": [
+    [
+     "low_water_walk",
+     "turning_bell"
+    ]
+   ],
+   "desc": "On the day after a storm the whole hall meets on the beach and decides who may take what the sea has given. The oldest rule is that the one who touches the rope first owns the hull, and the second-oldest is that nobody has ever agreed who that was.",
+   "ai": {
+    "base": 60
+   },
+   "effects": [
+    {
+     "political_power": 50
+    },
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "The Tide Tally rises by 5."
+    },
+    {
+     "flag": "zin_streimai_wreck_open"
+    },
+    {
+     "tooltip": "Opens the decision Claim the Wreck."
+    }
+   ]
+  },
+  {
+   "key": "compact_of_keels",
+   "name": "The Compact of Keels",
+   "icon": "handshake_oath",
+   "x": 6,
+   "y": 3,
+   "days": 35,
+   "filters": [
+    "political"
+   ],
+   "prerequisite": [
+    [
+     "strand_moot"
+    ]
+   ],
+   "mutually_exclusive": [
+    "dark_lanterns"
+   ],
+   "desc": "The halls and the sailors who use their coast swear a table of shares: a tenth to the drowned crew's kin, a third to the salvors, and the rest to whoever owns the water. A sailor who knows the table steers closer to the halls, not further.",
+   "ai": {
+    "base": 25,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vaemur"
+         },
+         {
+          "country": "Dlomntod"
+         },
+         {
+          "country": "Nipalawun"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "add_spirit": "lawful_salvage"
+    },
+    {
+     "flag": "zin_streimai_compact"
+    },
+    {
+     "call": "zin_shared_streimai_warm_sea_power"
+    },
+    {
+     "tooltip": "The nearest sea power thinks well of the halls. Choosing the compact closes the false lights."
+    }
+   ]
+  },
+  {
+   "key": "dark_lanterns",
+   "name": "The Dark Lanterns",
+   "icon": "lantern_chain",
+   "x": 10,
+   "y": 3,
+   "days": 35,
+   "filters": [
+    "navy"
+   ],
+   "prerequisite": [
+    [
+     "strand_moot"
+    ]
+   ],
+   "mutually_exclusive": [
+    "compact_of_keels"
+   ],
+   "desc": "On the nights that suit it, a string of lamps is lit on a reef where no harbour has ever been, and a captain who trusts a lamp more than his chart finds out how much. The halls say it is the sea's doing, and have a long list of witnesses who say nothing.",
+   "ai": {
+    "base": 25,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vaemur"
+         },
+         {
+          "country": "Dlomntod"
+         },
+         {
+          "country": "Nipalawun"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "add_spirit": "false_lights"
+    },
+    {
+     "flag": "zin_streimai_dark_lights"
+    },
+    {
+     "call": "zin_shared_streimai_chill_sea_power"
+    },
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "tooltip": "The Tide Tally rises by 10."
+    },
+    {
+     "tooltip": "The nearest sea power distrusts the halls. Choosing the false lights closes the compact."
+    }
+   ]
+  },
+  {
+   "key": "drift_gleaners",
+   "name": "The Drift-Gleaners",
+   "icon": "timber_mill",
+   "x": 8,
+   "y": 3,
+   "days": 70,
+   "filters": [
+    "industry"
+   ],
+   "prerequisite": [
+    [
+     "strand_moot"
+    ]
+   ],
+   "desc": "The poorest folk of the hall walk the tide-line every morning for planks, rope, nails and the occasional barrel. A hall that feeds its gleaners has its yards stocked for nothing, and its quays tidy for nothing too.",
+   "ai": {
+    "base": 55
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 200
+     }
+    },
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "The Tide Tally rises by 5."
+    }
+   ]
+  },
+  {
+   "key": "mariners_table",
+   "name": "The Mariners' Table",
+   "icon": "feast_table",
+   "x": 6,
+   "y": 4,
+   "days": 70,
+   "filters": [
+    "political",
+    "research"
+   ],
+   "prerequisite": [
+    [
+     "compact_of_keels"
+    ]
+   ],
+   "desc": "A long table is set at the hall door where visiting masters sit with the wardens, and each side swears to the other what it will not do to a wrecked ship. The wardens learn something at every sitting, and the masters learn that the wardens are listening.",
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "political_power": 50
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_galleys"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    }
+   ]
+  },
+  {
+   "key": "widows_share",
+   "name": "The Widows' Share",
+   "icon": "alms_bread",
+   "x": 6,
+   "y": 5,
+   "days": 70,
+   "filters": [
+    "stability"
+   ],
+   "prerequisite": [
+    [
+     "mariners_table"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_streimai_tip_wardens\n\thas_country_flag = zin_streimai_wardens\n}"
+    }
+   ],
+   "desc": "A tenth of every wreck goes in a closed chest to the kin of the drowned, whoever they were and wherever they came from. The Tally-Wardens keep the chest and publish its figures, and the sea-roads have noticed.",
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 1.2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "stability": 0.05
+    },
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "tooltip": "The Tide Tally rises by 10."
+    },
+    {
+     "flag": "zin_streimai_widows"
+    },
+    {
+     "tooltip": "Claim the Wreck earns 25 favour at court under the compact."
+    }
+   ]
+  },
+  {
+   "key": "reef_lamps",
+   "name": "The Reef Lamps",
+   "icon": "corsair_raider",
+   "x": 10,
+   "y": 4,
+   "days": 70,
+   "filters": [
+    "navy",
+    "research"
+   ],
+   "prerequisite": [
+    [
+     "dark_lanterns"
+    ]
+   ],
+   "desc": "The hall builds proper lamp-houses on the reefs, with tallow and a keeper and a boat hidden beneath the rock. The keepers are told never to wave and never to be seen, and they have become very good at it.",
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vaemur"
+         },
+         {
+          "country": "Dlomntod"
+         },
+         {
+          "country": "Nipalawun"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_warships"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 200
+     }
+    },
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "tooltip": "The Tide Tally rises by 10."
+    }
+   ]
+  },
+  {
+   "key": "quiet_reefs",
+   "name": "The Quiet Reefs",
+   "icon": "black_hulls",
+   "x": 10,
+   "y": 5,
+   "days": 70,
+   "filters": [
+    "navy",
+    "war_support"
+   ],
+   "prerequisite": [
+    [
+     "reef_lamps"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_streimai_tip_pilots_open\n\thas_country_flag = zin_streimai_pilots_open\n}"
+    }
+   ],
+   "desc": "The guides of the stair know which reef will hold a hull and which will split it, and the hall puts the second sort exactly where the passing ships go. Nobody leaves the water alive who might say how many lamps there were.",
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vaemur"
+         },
+         {
+          "country": "Dlomntod"
+         },
+         {
+          "country": "Nipalawun"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "navy_experience": 25
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "tooltip": "The Tide Tally rises by 10."
+    },
+    {
+     "flag": "zin_streimai_quiet_reefs"
+    },
+    {
+     "tooltip": "Claiming a wreck brings 5 more marks."
+    }
+   ]
+  },
+  {
+   "key": "salvage_yard",
+   "name": "The Salvage Yard",
+   "icon": "forge_anvil",
+   "x": 8,
+   "y": 4,
+   "days": 70,
+   "filters": [
+    "industry",
+    "research"
+   ],
+   "prerequisite": [
+    [
+     "drift_gleaners"
+    ]
+   ],
+   "desc": "A great yard is walled off behind the gleaners' beach where iron from wrecks is drawn out, hammered straight and made into something the hall can use. The smiths keep the best nails and sell the rest.",
+   "ai": {
+    "base": 55
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "arms_factory",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_arms"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    }
+   ]
+  },
+  {
+   "key": "strand_right_sworn",
+   "name": "Strand-Right Sworn",
+   "icon": "shipwreck",
+   "x": 8,
+   "y": 6,
+   "days": 105,
+   "filters": [
+    "political",
+    "navy"
+   ],
+   "prerequisite": [
+    [
+     "widows_share",
+     "quiet_reefs"
+    ],
+    [
+     "salvage_yard"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_streimai_tip_tally_rising\n\tzin_shared_streimai_tally_rising = yes\n}"
+    }
+   ],
+   "desc": "The whole hall stands on the strand and swears the old rule in a new voice: what comes ashore is the hall's, and the hall will say how. [ROOT.GetName] keeps the oath by yard, by table or by lamp, and every wreck after it is written in the same book.",
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "dockyard",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 500
+     }
+    },
+    {
+     "event": {
+      "key": "wreck_dispute",
+      "days": 15
+     }
+    },
+    {
+     "flag": "zin_streimai_strand_right"
+    },
+    {
+     "tooltip": "Claim the Wreck can be made every 35 days instead of every 70."
+    }
+   ]
+  },
+  {
+   "key": "pilot_school",
+   "name": "The Guide-School",
+   "icon": "sea_charts",
+   "x": 14,
+   "y": 2,
+   "days": 70,
+   "filters": [
+    "navy",
+    "research"
+   ],
+   "prerequisite": [
+    [
+     "turning_bell",
+     "pilots_stair"
+    ]
+   ],
+   "desc": "Old guides take boys and girls down the nine hundred steps and teach them the reefs by touch, in the dark, with a rope round the waist. Those who finish know the coast better than the people who live on it, and charge accordingly.",
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 1.2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "political_power": 50
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_beacons"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "navy_experience": 25
+    },
+    {
+     "flag": "zin_streimai_pilots_open"
+    },
+    {
+     "tooltip": "Opens the decision Lend a Guide."
+    }
+   ]
+  },
+  {
+   "key": "the_sea_contract",
+   "name": "The Sea-Contract",
+   "icon": "scroll_treaty",
+   "x": 12,
+   "y": 3,
+   "days": 70,
+   "filters": [
+    "political"
+   ],
+   "prerequisite": [
+    [
+     "pilot_school"
+    ]
+   ],
+   "desc": "The nearest great sea power sends a clerk with a seal and a wax tablet, and the hall agrees what it will be paid for taking a fleet through the shallows. The tablet is read aloud twice, which is one more time than anybody likes.",
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vaemur"
+         },
+         {
+          "country": "Dlomntod"
+         },
+         {
+          "country": "Nipalawun"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "call": "zin_shared_streimai_warm_sea_power"
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_streimai_contract"
+    },
+    {
+     "tooltip": "The nearest sea power thinks well of the halls."
+    }
+   ]
+  },
+  {
+   "key": "home_hulls",
+   "name": "The Home Hulls",
+   "icon": "warship_sail",
+   "x": 16,
+   "y": 3,
+   "days": 70,
+   "filters": [
+    "navy"
+   ],
+   "prerequisite": [
+    [
+     "pilot_school"
+    ]
+   ],
+   "desc": "The hall builds a fleet of its own at last, low in the water, quick in the shallows and manned by the same guides who sell their charts abroad. They are not meant for open sea, and they have never been asked to go there.",
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vaemur"
+         },
+         {
+          "country": "Dlomntod"
+         },
+         {
+          "country": "Nipalawun"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "dockyard",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_warships"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    }
+   ]
+  },
+  {
+   "key": "rate_board",
+   "name": "The Rate-Board",
+   "icon": "ledger_coins",
+   "x": 12,
+   "y": 4,
+   "days": 70,
+   "filters": [
+    "political"
+   ],
+   "prerequisite": [
+    [
+     "the_sea_contract"
+    ]
+   ],
+   "desc": "A black board is hung at the foot of the stair with the price of a guide for a day, a week or a season, and the price of keeping quiet about it. A captain who argues is shown the rocks.",
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "political_power": 75
+    },
+    {
+     "event": {
+      "key": "pilots_ask",
+      "days": 15
+     }
+    },
+    {
+     "flag": "zin_streimai_rates"
+    },
+    {
+     "tooltip": "Lend a Guide pays 25 more."
+    }
+   ]
+  },
+  {
+   "key": "stair_ledger",
+   "name": "The Stair-Ledger",
+   "icon": "book_lore",
+   "x": 14,
+   "y": 3,
+   "days": 70,
+   "filters": [
+    "political"
+   ],
+   "prerequisite": [
+    [
+     "pilot_school"
+    ]
+   ],
+   "desc": "Every guide lent is written in a long ledger with the day he left, the name of the captain and the day he is owed back. The ledger is kept by a clerk who has never seen the sea and who is never wrong.",
+   "ai": {
+    "base": 50
+   },
+   "effects": [
+    {
+     "political_power": 25
+    },
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "The Tide Tally rises by 5."
+    },
+    {
+     "flag": "zin_streimai_ledger"
+    },
+    {
+     "tooltip": "A guide lent comes home after 70 days instead of 105."
+    }
+   ]
+  },
+  {
+   "key": "keel_yards",
+   "name": "The Keel-Yards",
+   "icon": "great_warship",
+   "x": 16,
+   "y": 4,
+   "days": 70,
+   "filters": [
+    "navy",
+    "industry"
+   ],
+   "prerequisite": [
+    [
+     "home_hulls"
+    ]
+   ],
+   "desc": "Two long yards are cut into the rock beside the slip, each with a roof of whale-ribs and a crew that works by lamp when the tide is wrong. What they launch is wide, shallow and very hard to catch.",
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vaemur"
+         },
+         {
+          "country": "Dlomntod"
+         },
+         {
+          "country": "Nipalawun"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "dockyard",
+      "level": 2,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "navy_experience": 25
+    }
+   ]
+  },
+  {
+   "key": "sea_pact",
+   "name": "The Pact of the Near Sea",
+   "icon": "envoy",
+   "x": 12,
+   "y": 5,
+   "days": 70,
+   "filters": [
+    "political",
+    "annexation"
+   ],
+   "prerequisite": [
+    [
+     "rate_board"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_streimai_tip_slip_open\n\thas_country_flag = zin_streimai_slip_open\n}"
+    }
+   ],
+   "desc": "The sea power that buys the most guides is invited to the hall and shown the harbour, the slip and the reef-gate, and everything else is left to guesswork. Realms that can afford a pact make one; the ones that cannot take the money anyway.",
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vaemur"
+         },
+         {
+          "country": "Dlomntod"
+         },
+         {
+          "country": "Nipalawun"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Vatolt"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Coldor"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Sang Tilu"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Gala"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Tamoyyan"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Nara"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Rifaiwe"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Raerby"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "or": [
+         {
+          "country": "Vaemur"
+         },
+         {
+          "country": "Dlomntod"
+         },
+         {
+          "country": "Nipalawun"
+         }
+        ]
+       }
+      ],
+      "then": [
+       {
+        "building": {
+         "type": "naval_base",
+         "level": 1,
+         "where": "random_coastal"
+        }
+       },
+       {
+        "navy_experience": 25
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "Trading realms make a pact of no attack with their nearest sea power. Raiding realms take a base and the experience of the road instead."
+    }
+   ]
+  },
+  {
+   "key": "long_roll",
+   "name": "The Long Roll",
+   "icon": "banner_laid_down",
+   "x": 14,
+   "y": 4,
+   "days": 70,
+   "filters": [
+    "manpower",
+    "stability"
+   ],
+   "prerequisite": [
+    [
+     "stair_ledger"
+    ]
+   ],
+   "desc": "Every guide who sailed and did not come back is cut into a long plank on the hall wall, and the plank grows by the width of a hand each year. The young read it on their way to the stair, and go down anyway.",
+   "ai": {
+    "base": 50
+   },
+   "effects": [
+    {
+     "manpower": 5000
+    },
+    {
+     "stability": 0.05
+    }
+   ]
+  },
+  {
+   "key": "reef_lanes",
+   "name": "The Reef Lanes",
+   "icon": "galley_oars",
+   "x": 16,
+   "y": 5,
+   "days": 70,
+   "filters": [
+    "navy",
+    "research"
+   ],
+   "prerequisite": [
+    [
+     "keel_yards"
+    ]
+   ],
+   "desc": "Three lanes are staked through the reefs, each wide enough for a laden ship and none wide enough for two. Whoever uses a lane pays at the stake, and whoever does not use one pays at the rock.",
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_galleys"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "building": {
+      "type": "naval_base",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "tooltip": "The Tide Tally rises by 10."
+    }
+   ]
+  },
+  {
+   "key": "pilots_of_every_sea",
+   "name": "Guides of Every Sea",
+   "icon": "river_ford",
+   "x": 14,
+   "y": 6,
+   "days": 105,
+   "filters": [
+    "political",
+    "navy"
+   ],
+   "prerequisite": [
+    [
+     "long_roll"
+    ],
+    [
+     "sea_pact",
+     "reef_lanes"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_streimai_tip_tally_rising\n\tzin_shared_streimai_tally_rising = yes\n}"
+    }
+   ],
+   "desc": "A guide of the stair can now be found on a keel in any sea that has a reef, and the hall has a name for each of them and a ledger line to prove it. The seas have noticed that they cannot get anywhere without paying the stair.",
+   "ai": {
+    "base": 50
+   },
+   "effects": [
+    {
+     "political_power": 100
+    },
+    {
+     "building": {
+      "type": "naval_base",
+      "level": 2,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "tooltip": "The Tide Tally rises by 10."
+    },
+    {
+     "flag": "zin_streimai_every_sea"
+    },
+    {
+     "tooltip": "Lend a Guide pays 25 more and a guide lent comes home sooner."
+    }
+   ]
+  },
+  {
+   "key": "the_shallows_end",
+   "name": "Where the Shallows End",
+   "icon": "abyss_stair",
+   "x": 20,
+   "y": 2,
+   "days": 70,
+   "filters": [
+    "research"
+   ],
+   "prerequisite": [
+    [
+     "pilots_stair"
+    ]
+   ],
+   "desc": "Past the last reef the water turns green and then black, and the guides do not go further. Things wash up on that line that nobody made: a bone comb, a net of hair, a coin with no face.",
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vaemur"
+         },
+         {
+          "country": "Dlomntod"
+         },
+         {
+          "country": "Nipalawun"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_kin"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "The Tide Tally rises by 5."
+    }
+   ]
+  },
+  {
+   "key": "drowned_stair",
+   "name": "The Drowned Stair",
+   "icon": "ring_doors",
+   "x": 20,
+   "y": 3,
+   "days": 70,
+   "filters": [
+    "political",
+    "army"
+   ],
+   "prerequisite": [
+    [
+     "the_shallows_end"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_streimai_tip_tally_mended\n\tzin_shared_streimai_tally_mended = yes\n}"
+    }
+   ],
+   "desc": "A second stair is cut below the first, going down under the water into a dark that the walkers enter with a rope and come out of without one. At the bottom there is a door, and on the door there is a mark that matches the post.",
+   "ai": {
+    "base": 50
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "coastal_bunker",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "tooltip": "The Tide Tally falls by 10."
+    },
+    {
+     "event": {
+      "key": "kin_speak",
+      "days": 5
+     }
+    },
+    {
+     "flag": "zin_streimai_kin_gate"
+    },
+    {
+     "tooltip": "Opens the decision Open the Deep Gate."
+    }
+   ]
+  },
+  {
+   "key": "voice_at_the_ebb_door",
+   "name": "A Voice at the Ebb-Door",
+   "icon": "necklace_deep",
+   "x": 18,
+   "y": 4,
+   "days": 35,
+   "filters": [
+    "political"
+   ],
+   "prerequisite": [
+    [
+     "drowned_stair"
+    ]
+   ],
+   "mutually_exclusive": [
+    "shut_the_sluice"
+   ],
+   "desc": "A seat is cut into the ebb-door for the Kin, at the height where the water is lowest, and the wardens agree to hear what is said from it. A realm that listens to the deep gets a great deal of advice, most of it correct.",
+   "ai": {
+    "base": 25,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vaemur"
+         },
+         {
+          "country": "Dlomntod"
+         },
+         {
+          "country": "Nipalawun"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Sang Tilu"
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "add_spirit": "kin_voice"
+    },
+    {
+     "flag": "zin_streimai_kin_voice"
+    },
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "tooltip": "The Tide Tally rises by 10."
+    },
+    {
+     "tooltip": "Choosing the voice closes the sluice."
+    }
+   ]
+  },
+  {
+   "key": "shut_the_sluice",
+   "name": "The Shut Sluice",
+   "icon": "canal_lock",
+   "x": 22,
+   "y": 4,
+   "days": 35,
+   "filters": [
+    "army"
+   ],
+   "prerequisite": [
+    [
+     "drowned_stair"
+    ]
+   ],
+   "mutually_exclusive": [
+    "voice_at_the_ebb_door"
+   ],
+   "desc": "The deep gate is bolted from the dry side and its hinges are salted, and the stair below the last reef is walled up with the stone it was cut from. Whatever lives down there is left to its own tide.",
+   "ai": {
+    "base": 25,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vaemur"
+         },
+         {
+          "country": "Dlomntod"
+         },
+         {
+          "country": "Nipalawun"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Vatolt"
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "add_spirit": "kin_shut"
+    },
+    {
+     "flag": "zin_streimai_kin_shut"
+    },
+    {
+     "building": {
+      "type": "coastal_bunker",
+      "level": 2,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": -5
+     }
+    },
+    {
+     "tooltip": "The Tide Tally falls by 5."
+    },
+    {
+     "tooltip": "Choosing the sluice closes the voice."
+    }
+   ]
+  },
+  {
+   "key": "tithe_stones",
+   "name": "The Tithe-Stones",
+   "icon": "rune_stone",
+   "x": 20,
+   "y": 5,
+   "days": 70,
+   "filters": [
+    "stability"
+   ],
+   "prerequisite": [
+    [
+     "drowned_stair"
+    ]
+   ],
+   "desc": "Flat stones are set at the high-water mark and each year the hall lays a share on them: fish, salt, a cut of the wreck-silver. By morning the stones are bare, and the wardens have trained themselves not to ask where it went.",
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "check": "zin_shared_streimai_tally_high"
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "tooltip": "The Tide Tally falls by 10."
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "flag": "zin_streimai_tithe_stones"
+    },
+    {
+     "tooltip": "Pay the Sea Its Share removes 30 marks instead of 25 and can be made every 70 days instead of 105."
+    }
+   ]
+  },
+  {
+   "key": "court_of_the_undertow",
+   "name": "The Court of the Undertow",
+   "icon": "ward_circle",
+   "x": 18,
+   "y": 5,
+   "days": 70,
+   "filters": [
+    "political",
+    "manpower"
+   ],
+   "prerequisite": [
+    [
+     "voice_at_the_ebb_door"
+    ]
+   ],
+   "desc": "The Kin judge disputes between the halls from a ring of stones at the bottom of the harbour, and the judgement is shouted up a pipe. It is always short, always fair and always followed.",
+   "ai": {
+    "base": 55
+   },
+   "effects": [
+    {
+     "political_power": 50
+    },
+    {
+     "manpower": 5000
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    }
+   ]
+  },
+  {
+   "key": "salt_wards",
+   "name": "The Salt Wards",
+   "icon": "glyph_fading",
+   "x": 22,
+   "y": 5,
+   "days": 70,
+   "filters": [
+    "army",
+    "research"
+   ],
+   "prerequisite": [
+    [
+     "shut_the_sluice"
+    ]
+   ],
+   "desc": "Lines of salt are drawn on every sill, and the wardens renew them at each tide with a long-handled scoop. A drowned thing cannot cross a line of salt, and a living one can only if it is told it may.",
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_wards"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 200
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    }
+   ]
+  },
+  {
+   "key": "undertow_levy",
+   "name": "The Undertow Levy",
+   "icon": "spear_levy",
+   "x": 18,
+   "y": 6,
+   "days": 70,
+   "filters": [
+    "manpower",
+    "army"
+   ],
+   "prerequisite": [
+    [
+     "court_of_the_undertow"
+    ]
+   ],
+   "desc": "The Kin send up walkers who are broad, grey and silent, and who carry bone spears they have not been taught to use and do not need to be. They ask nothing but a place to stand and a share of the tally.",
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vaemur"
+         },
+         {
+          "country": "Dlomntod"
+         },
+         {
+          "country": "Nipalawun"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "manpower": 5000
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 200
+     }
+    },
+    {
+     "call": "zin_shared_streimai_tally_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "tooltip": "The Tide Tally falls by 10."
+    }
+   ]
+  },
+  {
+   "key": "sea_bund",
+   "name": "The Sea-Bund",
+   "icon": "quarry_stone",
+   "x": 22,
+   "y": 6,
+   "days": 70,
+   "filters": [
+    "army",
+    "industry"
+   ],
+   "prerequisite": [
+    [
+     "salt_wards"
+    ]
+   ],
+   "desc": "A broad bank of piled stone is raised along the low shore, three men high and wide enough to drive a cart along. The sea pushes at it twice a day, and twice a day it loses the argument.",
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vatolt"
+         },
+         {
+          "country": "Sang Tilu"
+         },
+         {
+          "country": "Tamoyyan"
+         },
+         {
+          "country": "Rifaiwe"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "coastal_bunker",
+      "level": 2,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_walls"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    }
+   ]
+  },
+  {
+   "key": "undertow_charter",
+   "name": "The Undertow Charter",
+   "icon": "charter_shield",
+   "x": 20,
+   "y": 7,
+   "days": 105,
+   "filters": [
+    "political",
+    "army"
+   ],
+   "prerequisite": [
+    [
+     "undertow_levy",
+     "sea_bund"
+    ],
+    [
+     "tithe_stones"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_streimai_tip_strand_or_ledger\n\tOR = {\n\t\thas_country_flag = zin_streimai_strand_right\n\t\thas_country_flag = zin_streimai_ledger\n\t}\n}"
+    }
+   ],
+   "desc": "The halls and the Kin set down what each owes the other, on a stone that is lowered into the water at the spring tide and raised again at the neap. The Kin sign with a mark, and the wardens sign with their names, and both sides read the stone differently.",
+   "ai": {
+    "base": 50
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "coastal_bunker",
+      "level": 2,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "manpower": 5000
+    },
+    {
+     "flag": "zin_streimai_undertow_charter"
+    },
+    {
+     "tooltip": "Open the Deep Gate costs 5 fewer marks and brings 5000 more hands."
+    }
+   ]
+  }
+ ]
+}

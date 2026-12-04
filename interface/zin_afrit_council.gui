@@ -1,0 +1,812 @@
+guiTypes = {
+containerWindowType = {
+	name = "zin_council_window"
+	position = { x = 0 y = 110 }
+	size = { width = 840 height = 568 }
+	orientation = upper_left
+	moveable = yes
+	background = {
+		name = "zin_council_bg"
+		spriteType = "GFX_zin_kit_frame"
+	}
+	containerWindowType = {
+		name = "zin_council_title_plate"
+		position = { x = 240 y = 12 }
+		size = { width = 360 height = 40 }
+		background = {
+			name = "zin_council_title_plate_bg"
+			spriteType = "GFX_zin_kit_title"
+		}
+	}
+	instantTextBoxType = {
+		name = "zin_council_title"
+		position = { x = 256 y = 16 }
+		font = "hoi_24header"
+		text = "ZIN_COUNCIL_TITLE_hub"
+		maxWidth = 328
+		maxHeight = 32
+		format = centre
+		fixedsize = yes
+	}
+	buttonType = {
+		name = "zin_council_close"
+		position = { x = 792 y = 12 }
+		spriteType = "GFX_zin_kit_close"
+		shortcut = "ESCAPE"
+		pdx_tooltip = "ZIN_COUNCIL_TITLE_CLOSE_tt_hub"
+	}
+	containerWindowType = {
+		name = "zin_council_well"
+		position = { x = 40 y = 44 }
+		size = { width = 760 height = 480 }
+		background = {
+			name = "zin_council_well_bg"
+			spriteType = "GFX_zin_kit_well"
+		}
+	}
+	containerWindowType = {
+		name = "zin_council_header_rule"
+		position = { x = 48 y = 64 }
+		size = { width = 744 height = 104 }
+		background = {
+			name = "zin_council_header_rule_bg"
+			spriteType = "GFX_zin_kit_well"
+		}
+	}
+	iconType = {
+		name = "zin_council_header"
+		spriteType = "GFX_zin_header_council"
+		position = { x = 52 y = 68 }
+	}
+	containerWindowType = {
+		name = "zin_council_accent"
+		position = { x = 52 y = 164 }
+		size = { width = 736 height = 4 }
+		clipping = yes
+		background = {
+			name = "zin_council_accent_bg"
+			spriteType = "GFX_blank_leader_portrait"
+		}
+		iconType = {
+			name = "zin_council_accent_1"
+			spriteType = "GFX_zin_accent_council"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "zin_council_accent_2"
+			spriteType = "GFX_zin_accent_council"
+			position = { x = 128 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "zin_council_accent_3"
+			spriteType = "GFX_zin_accent_council"
+			position = { x = 256 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "zin_council_accent_4"
+			spriteType = "GFX_zin_accent_council"
+			position = { x = 384 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "zin_council_accent_5"
+			spriteType = "GFX_zin_accent_council"
+			position = { x = 512 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "zin_council_accent_6"
+			spriteType = "GFX_zin_accent_council"
+			position = { x = 640 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+	containerWindowType = {
+		name = "zin_council_tab_seat"
+		position = { x = 52 y = 208 }
+		size = { width = 736 height = 4 }
+		background = {
+			name = "zin_council_tab_seat_bg"
+			spriteType = "GFX_zin_kit_rule"
+		}
+	}
+	buttonType = {
+		name = "zin_council_tab_1"
+		position = { x = 52 y = 176 }
+		size = { x = 176 y = 32 }
+		quadTextureSprite = "GFX_zin_kit_tab"
+		buttonText = "ZIN_COUNCIL_TAB1_hub"
+		buttonFont = "hoi_16mbs"
+		pdx_tooltip = "ZIN_COUNCIL_TAB1_tt_hub"
+	}
+	buttonType = {
+		name = "zin_council_tab_1_on"
+		position = { x = 52 y = 176 }
+		size = { x = 176 y = 36 }
+		quadTextureSprite = "GFX_zin_kit_tab_selected"
+		buttonText = "ZIN_COUNCIL_TAB1_ON_hub"
+		buttonFont = "hoi_16mbs"
+		pdx_tooltip = "ZIN_COUNCIL_TAB1_tt_hub"
+	}
+	buttonType = {
+		name = "zin_council_tab_2"
+		position = { x = 236 y = 176 }
+		size = { x = 176 y = 32 }
+		quadTextureSprite = "GFX_zin_kit_tab"
+		buttonText = "ZIN_COUNCIL_TAB2_hub"
+		buttonFont = "hoi_16mbs"
+		pdx_tooltip = "ZIN_COUNCIL_TAB2_tt_hub"
+	}
+	buttonType = {
+		name = "zin_council_tab_2_on"
+		position = { x = 236 y = 176 }
+		size = { x = 176 y = 36 }
+		quadTextureSprite = "GFX_zin_kit_tab_selected"
+		buttonText = "ZIN_COUNCIL_TAB2_ON_hub"
+		buttonFont = "hoi_16mbs"
+		pdx_tooltip = "ZIN_COUNCIL_TAB2_tt_hub"
+	}
+	buttonType = {
+		name = "zin_council_tab_3"
+		position = { x = 420 y = 176 }
+		size = { x = 176 y = 32 }
+		quadTextureSprite = "GFX_zin_kit_tab"
+		buttonText = "ZIN_COUNCIL_TAB3_hub"
+		buttonFont = "hoi_16mbs"
+		pdx_tooltip = "ZIN_COUNCIL_TAB3_tt_hub"
+	}
+	buttonType = {
+		name = "zin_council_tab_3_on"
+		position = { x = 420 y = 176 }
+		size = { x = 176 y = 36 }
+		quadTextureSprite = "GFX_zin_kit_tab_selected"
+		buttonText = "ZIN_COUNCIL_TAB3_ON_hub"
+		buttonFont = "hoi_16mbs"
+		pdx_tooltip = "ZIN_COUNCIL_TAB3_tt_hub"
+	}
+	buttonType = {
+		name = "zin_council_tab_4"
+		position = { x = 604 y = 176 }
+		size = { x = 176 y = 32 }
+		quadTextureSprite = "GFX_zin_kit_tab"
+		buttonText = "ZIN_COUNCIL_TAB4_hub"
+		buttonFont = "hoi_16mbs"
+		pdx_tooltip = "ZIN_COUNCIL_TAB4_tt_hub"
+	}
+	buttonType = {
+		name = "zin_council_tab_4_on"
+		position = { x = 604 y = 176 }
+		size = { x = 176 y = 36 }
+		quadTextureSprite = "GFX_zin_kit_tab_selected"
+		buttonText = "ZIN_COUNCIL_TAB4_ON_hub"
+		buttonFont = "hoi_16mbs"
+		pdx_tooltip = "ZIN_COUNCIL_TAB4_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_veil"
+		position = { x = 68 y = 236 }
+		font = "hoi_20bs"
+		text = "ZIN_COUNCIL_T1_VEIL_hub"
+		maxWidth = 704
+		maxHeight = 28
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_T1_VEIL_tt_hub"
+	}
+	containerWindowType = {
+		name = "zin_council_veil_meter"
+		position = { x = 68 y = 268 }
+		size = { width = 256 height = 16 }
+		iconType = {
+			name = "zin_council_veil_meter_groove"
+			spriteType = "GFX_zin_meter_groove_chancery"
+			position = { x = 0 y = 0 }
+		}
+		containerWindowType = {
+			name = "zin_council_veil_meter_well"
+			position = { x = 12 y = 4 }
+			size = { width = 232 height = 8 }
+			clipping = yes
+			background = {
+				name = "zin_council_veil_meter_well_bg"
+				spriteType = "GFX_blank_leader_portrait"
+			}
+			containerWindowType = {
+				name = "zin_council_veil_meter_strip"
+				position = { x = -232 y = 0 }
+				size = { width = 464 height = 8 }
+				clipping = no
+				iconType = {
+					name = "zin_council_veil_meter_fill"
+					spriteType = "GFX_zin_meter_fill_chancery"
+					position = { x = 0 y = 0 }
+				}
+			}
+		}
+		iconType = {
+			name = "zin_council_veil_meter_mark_1"
+			spriteType = "GFX_zin_meter_mark_chancery"
+			position = { x = 72 y = 0 }
+		}
+	}
+	instantTextBoxType = {
+		name = "zin_council_plot"
+		position = { x = 68 y = 296 }
+		font = "hoi_18mbs"
+		text = "ZIN_COUNCIL_T1_PLOT_hub"
+		maxWidth = 704
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_T1_PLOT_tt_hub"
+	}
+	containerWindowType = {
+		name = "zin_council_plot_meter"
+		position = { x = 68 y = 324 }
+		size = { width = 256 height = 16 }
+		iconType = {
+			name = "zin_council_plot_meter_groove"
+			spriteType = "GFX_zin_meter_groove_chancery"
+			position = { x = 0 y = 0 }
+		}
+		containerWindowType = {
+			name = "zin_council_plot_meter_well"
+			position = { x = 12 y = 4 }
+			size = { width = 232 height = 8 }
+			clipping = yes
+			background = {
+				name = "zin_council_plot_meter_well_bg"
+				spriteType = "GFX_blank_leader_portrait"
+			}
+			containerWindowType = {
+				name = "zin_council_plot_meter_strip"
+				position = { x = -232 y = 0 }
+				size = { width = 464 height = 8 }
+				clipping = no
+				iconType = {
+					name = "zin_council_plot_meter_fill"
+					spriteType = "GFX_zin_meter_fill_chancery"
+					position = { x = 0 y = 0 }
+				}
+			}
+		}
+	}
+	instantTextBoxType = {
+		name = "zin_council_veil_note"
+		position = { x = 68 y = 360 }
+		font = "hoi_16mbs"
+		text = "ZIN_COUNCIL_T1_NOTE_hub"
+		maxWidth = 704
+		maxHeight = 60
+		format = left
+		fixedsize = yes
+	}
+	instantTextBoxType = {
+		name = "zin_council_seats"
+		position = { x = 68 y = 236 }
+		font = "hoi_20bs"
+		text = "ZIN_COUNCIL_T2_TOTAL_hub"
+		maxWidth = 704
+		maxHeight = 28
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_T2_TOTAL_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_seat_seals"
+		position = { x = 68 y = 276 }
+		font = "hoi_18mbs"
+		text = "ZIN_COUNCIL_T2_SEALS_hub"
+		maxWidth = 704
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_T2_SEALS_tt_hub"
+	}
+	containerWindowType = {
+		name = "zin_council_seat_seals_meter"
+		position = { x = 68 y = 304 }
+		size = { width = 256 height = 16 }
+		iconType = {
+			name = "zin_council_seat_seals_meter_groove"
+			spriteType = "GFX_zin_meter_groove_chancery"
+			position = { x = 0 y = 0 }
+		}
+		containerWindowType = {
+			name = "zin_council_seat_seals_meter_well"
+			position = { x = 12 y = 4 }
+			size = { width = 232 height = 8 }
+			clipping = yes
+			background = {
+				name = "zin_council_seat_seals_meter_well_bg"
+				spriteType = "GFX_blank_leader_portrait"
+			}
+			containerWindowType = {
+				name = "zin_council_seat_seals_meter_strip"
+				position = { x = -232 y = 0 }
+				size = { width = 464 height = 8 }
+				clipping = no
+				iconType = {
+					name = "zin_council_seat_seals_meter_fill"
+					spriteType = "GFX_zin_meter_fill_chancery"
+					position = { x = 0 y = 0 }
+				}
+			}
+		}
+	}
+	instantTextBoxType = {
+		name = "zin_council_seat_censers"
+		position = { x = 68 y = 332 }
+		font = "hoi_18mbs"
+		text = "ZIN_COUNCIL_T2_CENSERS_hub"
+		maxWidth = 704
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_T2_CENSERS_tt_hub"
+	}
+	containerWindowType = {
+		name = "zin_council_seat_censers_meter"
+		position = { x = 68 y = 360 }
+		size = { width = 256 height = 16 }
+		iconType = {
+			name = "zin_council_seat_censers_meter_groove"
+			spriteType = "GFX_zin_meter_groove_chancery"
+			position = { x = 0 y = 0 }
+		}
+		containerWindowType = {
+			name = "zin_council_seat_censers_meter_well"
+			position = { x = 12 y = 4 }
+			size = { width = 232 height = 8 }
+			clipping = yes
+			background = {
+				name = "zin_council_seat_censers_meter_well_bg"
+				spriteType = "GFX_blank_leader_portrait"
+			}
+			containerWindowType = {
+				name = "zin_council_seat_censers_meter_strip"
+				position = { x = -232 y = 0 }
+				size = { width = 464 height = 8 }
+				clipping = no
+				iconType = {
+					name = "zin_council_seat_censers_meter_fill"
+					spriteType = "GFX_zin_meter_fill_chancery"
+					position = { x = 0 y = 0 }
+				}
+			}
+		}
+	}
+	instantTextBoxType = {
+		name = "zin_council_seat_whispers"
+		position = { x = 68 y = 388 }
+		font = "hoi_18mbs"
+		text = "ZIN_COUNCIL_T2_WHISPERS_hub"
+		maxWidth = 704
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_T2_WHISPERS_tt_hub"
+	}
+	containerWindowType = {
+		name = "zin_council_seat_whispers_meter"
+		position = { x = 68 y = 416 }
+		size = { width = 256 height = 16 }
+		iconType = {
+			name = "zin_council_seat_whispers_meter_groove"
+			spriteType = "GFX_zin_meter_groove_chancery"
+			position = { x = 0 y = 0 }
+		}
+		containerWindowType = {
+			name = "zin_council_seat_whispers_meter_well"
+			position = { x = 12 y = 4 }
+			size = { width = 232 height = 8 }
+			clipping = yes
+			background = {
+				name = "zin_council_seat_whispers_meter_well_bg"
+				spriteType = "GFX_blank_leader_portrait"
+			}
+			containerWindowType = {
+				name = "zin_council_seat_whispers_meter_strip"
+				position = { x = -232 y = 0 }
+				size = { width = 464 height = 8 }
+				clipping = no
+				iconType = {
+					name = "zin_council_seat_whispers_meter_fill"
+					spriteType = "GFX_zin_meter_fill_chancery"
+					position = { x = 0 y = 0 }
+				}
+			}
+		}
+	}
+	instantTextBoxType = {
+		name = "zin_council_seat_relics"
+		position = { x = 68 y = 444 }
+		font = "hoi_18mbs"
+		text = "ZIN_COUNCIL_T2_RELICS_hub"
+		maxWidth = 704
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_T2_RELICS_tt_hub"
+	}
+	containerWindowType = {
+		name = "zin_council_seat_relics_meter"
+		position = { x = 68 y = 472 }
+		size = { width = 256 height = 16 }
+		iconType = {
+			name = "zin_council_seat_relics_meter_groove"
+			spriteType = "GFX_zin_meter_groove_chancery"
+			position = { x = 0 y = 0 }
+		}
+		containerWindowType = {
+			name = "zin_council_seat_relics_meter_well"
+			position = { x = 12 y = 4 }
+			size = { width = 232 height = 8 }
+			clipping = yes
+			background = {
+				name = "zin_council_seat_relics_meter_well_bg"
+				spriteType = "GFX_blank_leader_portrait"
+			}
+			containerWindowType = {
+				name = "zin_council_seat_relics_meter_strip"
+				position = { x = -232 y = 0 }
+				size = { width = 464 height = 8 }
+				clipping = no
+				iconType = {
+					name = "zin_council_seat_relics_meter_fill"
+					spriteType = "GFX_zin_meter_fill_chancery"
+					position = { x = 0 y = 0 }
+				}
+			}
+		}
+	}
+	instantTextBoxType = {
+		name = "zin_council_graces"
+		position = { x = 68 y = 236 }
+		font = "hoi_20bs"
+		text = "ZIN_COUNCIL_T3_GRACES_hub"
+		maxWidth = 704
+		maxHeight = 28
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_T3_GRACES_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_art_necklace_t"
+		position = { x = 112 y = 276 }
+		font = "hoi_18mbs"
+		text = "ZIN_COUNCIL_T3_NECKLACE_hub"
+		maxWidth = 660
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_T3_NECKLACE_tt_hub"
+	}
+	iconType = {
+		name = "zin_council_art_necklace"
+		spriteType = "GFX_zin_council_necklace"
+		position = { x = 68 y = 272 }
+		scale = 0.5
+	}
+	instantTextBoxType = {
+		name = "zin_council_art_ring_t"
+		position = { x = 112 y = 316 }
+		font = "hoi_18mbs"
+		text = "ZIN_COUNCIL_T3_RING_hub"
+		maxWidth = 660
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_T3_RING_tt_hub"
+	}
+	iconType = {
+		name = "zin_council_art_ring"
+		spriteType = "GFX_zin_council_ring"
+		position = { x = 68 y = 312 }
+		scale = 0.5
+	}
+	instantTextBoxType = {
+		name = "zin_council_art_crown_t"
+		position = { x = 112 y = 356 }
+		font = "hoi_18mbs"
+		text = "ZIN_COUNCIL_T3_CROWN_hub"
+		maxWidth = 660
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_T3_CROWN_tt_hub"
+	}
+	iconType = {
+		name = "zin_council_art_crown"
+		spriteType = "GFX_zin_council_crown"
+		position = { x = 68 y = 352 }
+		scale = 0.5
+	}
+	instantTextBoxType = {
+		name = "zin_council_art_bracelet_t"
+		position = { x = 112 y = 396 }
+		font = "hoi_18mbs"
+		text = "ZIN_COUNCIL_T3_BRACELET_hub"
+		maxWidth = 660
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_T3_BRACELET_tt_hub"
+	}
+	iconType = {
+		name = "zin_council_art_bracelet"
+		spriteType = "GFX_zin_council_bracelet"
+		position = { x = 68 y = 392 }
+		scale = 0.5
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_n"
+		position = { x = 68 y = 236 }
+		font = "hoi_20bs"
+		text = "ZIN_COUNCIL_T4_COUNT_hub"
+		maxWidth = 704
+		maxHeight = 28
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_T4_COUNT_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_head_1"
+		position = { x = 68 y = 276 }
+		font = "hoi_16mbs"
+		text = "ZIN_COUNCIL_ROW_HEAD_1_hub"
+		maxWidth = 436
+		maxHeight = 20
+		format = left
+		fixedsize = yes
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_head_2"
+		position = { x = 512 y = 276 }
+		font = "hoi_16mbs"
+		text = "ZIN_COUNCIL_ROW_HEAD_2_hub"
+		maxWidth = 100
+		maxHeight = 20
+		format = left
+		fixedsize = yes
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_head_3"
+		position = { x = 620 y = 276 }
+		font = "hoi_16mbs"
+		text = "ZIN_COUNCIL_ROW_HEAD_3_hub"
+		maxWidth = 152
+		maxHeight = 20
+		format = left
+		fixedsize = yes
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_1_1"
+		position = { x = 68 y = 300 }
+		font = "hoi_18mbs"
+		text = "ZIN_COUNCIL_ROW_1_1_hub"
+		maxWidth = 436
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_ROW_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_1_2"
+		position = { x = 512 y = 300 }
+		font = "hoi_16mbs"
+		text = "ZIN_COUNCIL_ROW_1_2_hub"
+		maxWidth = 100
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_ROW_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_1_3"
+		position = { x = 620 y = 300 }
+		font = "hoi_16mbs"
+		text = "ZIN_COUNCIL_ROW_1_3_hub"
+		maxWidth = 152
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_ROW_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_2_1"
+		position = { x = 68 y = 324 }
+		font = "hoi_18mbs"
+		text = "ZIN_COUNCIL_ROW_2_1_hub"
+		maxWidth = 436
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_ROW_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_2_2"
+		position = { x = 512 y = 324 }
+		font = "hoi_16mbs"
+		text = "ZIN_COUNCIL_ROW_2_2_hub"
+		maxWidth = 100
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_ROW_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_2_3"
+		position = { x = 620 y = 324 }
+		font = "hoi_16mbs"
+		text = "ZIN_COUNCIL_ROW_2_3_hub"
+		maxWidth = 152
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_ROW_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_3_1"
+		position = { x = 68 y = 348 }
+		font = "hoi_18mbs"
+		text = "ZIN_COUNCIL_ROW_3_1_hub"
+		maxWidth = 436
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_ROW_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_3_2"
+		position = { x = 512 y = 348 }
+		font = "hoi_16mbs"
+		text = "ZIN_COUNCIL_ROW_3_2_hub"
+		maxWidth = 100
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_ROW_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_3_3"
+		position = { x = 620 y = 348 }
+		font = "hoi_16mbs"
+		text = "ZIN_COUNCIL_ROW_3_3_hub"
+		maxWidth = 152
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_ROW_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_4_1"
+		position = { x = 68 y = 372 }
+		font = "hoi_18mbs"
+		text = "ZIN_COUNCIL_ROW_4_1_hub"
+		maxWidth = 436
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_ROW_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_4_2"
+		position = { x = 512 y = 372 }
+		font = "hoi_16mbs"
+		text = "ZIN_COUNCIL_ROW_4_2_hub"
+		maxWidth = 100
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_ROW_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_4_3"
+		position = { x = 620 y = 372 }
+		font = "hoi_16mbs"
+		text = "ZIN_COUNCIL_ROW_4_3_hub"
+		maxWidth = 152
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_ROW_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_5_1"
+		position = { x = 68 y = 396 }
+		font = "hoi_18mbs"
+		text = "ZIN_COUNCIL_ROW_5_1_hub"
+		maxWidth = 436
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_ROW_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_5_2"
+		position = { x = 512 y = 396 }
+		font = "hoi_16mbs"
+		text = "ZIN_COUNCIL_ROW_5_2_hub"
+		maxWidth = 100
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_ROW_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_5_3"
+		position = { x = 620 y = 396 }
+		font = "hoi_16mbs"
+		text = "ZIN_COUNCIL_ROW_5_3_hub"
+		maxWidth = 152
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_ROW_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_6_1"
+		position = { x = 68 y = 420 }
+		font = "hoi_18mbs"
+		text = "ZIN_COUNCIL_ROW_6_1_hub"
+		maxWidth = 436
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_ROW_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_6_2"
+		position = { x = 512 y = 420 }
+		font = "hoi_16mbs"
+		text = "ZIN_COUNCIL_ROW_6_2_hub"
+		maxWidth = 100
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_ROW_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_houses_6_3"
+		position = { x = 620 y = 420 }
+		font = "hoi_16mbs"
+		text = "ZIN_COUNCIL_ROW_6_3_hub"
+		maxWidth = 152
+		maxHeight = 24
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_ROW_tt_hub"
+	}
+	instantTextBoxType = {
+		name = "zin_council_page"
+		position = { x = 68 y = 476 }
+		font = "hoi_16mbs"
+		text = "ZIN_COUNCIL_TITLE_PAGE_hub"
+		maxWidth = 240
+		maxHeight = 20
+		format = left
+		fixedsize = yes
+		pdx_tooltip = "ZIN_COUNCIL_TITLE_PAGE_tt_hub"
+	}
+	buttonType = {
+		name = "zin_council_page_prev"
+		position = { x = 500 y = 468 }
+		size = { x = 132 y = 32 }
+		quadTextureSprite = "GFX_zin_kit_tablet"
+		buttonText = "ZIN_COUNCIL_TITLE_PREV_hub"
+		buttonFont = "hoi_16mbs"
+	}
+	buttonType = {
+		name = "zin_council_page_next"
+		position = { x = 640 y = 468 }
+		size = { x = 132 y = 32 }
+		quadTextureSprite = "GFX_zin_kit_tablet"
+		buttonText = "ZIN_COUNCIL_TITLE_NEXT_hub"
+		buttonFont = "hoi_16mbs"
+	}
+}
+}

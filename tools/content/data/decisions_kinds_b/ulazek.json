@@ -1,0 +1,227 @@
+{
+  "tree": "shared_ulazek",
+  "category": {
+    "id": "zin_kind_ulazek_cord_reckoning",
+    "icon": "GFX_idea_zin_necklace_deep",
+    "priority": 5,
+    "name": "The Cord-Reckoning",
+    "desc": "The hut holds [?zin_ulazek_cords|0] of 100 cords: favours and debts that the neighbourhood owes the covens. Past 100 a cord is cut in the night. The bog's hunger stands at [?zin_ulazek_hunger|0] of 100, and a bog that reaches 100 takes its own.",
+    "visible": [
+      "has_country_flag = zin_ulazek_decisions_open"
+    ]
+  },
+  "loc": {
+    "zin_kind_ulazek_tip_cords_30": "At least 30 cords are held.",
+    "zin_kind_ulazek_tip_cords_60": "At least 60 cords are held.",
+    "zin_kind_ulazek_tip_cords_20": "At least 20 cords are held.",
+    "zin_kind_ulazek_tip_cords_room": "Fewer than 100 cords are held.",
+    "zin_kind_ulazek_tip_cords_calm": "Fewer than 80 cords are held: the ring is not strained.",
+    "zin_kind_ulazek_tip_bog_calm": "The bog's hunger is below 85.",
+    "zin_kind_ulazek_tip_bog_hungry": "The bog's hunger is 60 or more.",
+    "zin_kind_ulazek_tip_bog_unsated": "The bog's hunger is 30 or more.",
+    "zin_kind_ulazek_tip_hand_chosen": "The mothers have chosen the hand that heals or the hand that cuts.",
+    "zin_kind_ulazek_tip_seat_named": "The ring has named its seat: a High Mother or a Ring of Equals.",
+    "zin_kind_ulazek_tip_ring_closed": "The Ring has been closed.",
+    "zin_kind_ulazek_tip_bog_bargain": "The bog has named its bargain.",
+    "zin_kind_ulazek_tip_not_knocked": "No door has been knocked at in the last 35 days.",
+    "zin_kind_ulazek_tip_not_forgave": "No household has been forgiven in the last 70 days.",
+    "zin_kind_ulazek_tip_not_paid": "The bog has not been paid in the last 70 days.",
+    "zin_kind_ulazek_tip_not_worked": "The hand has not been worked in the last 56 days.",
+    "zin_kind_ulazek_tip_not_called": "No cord has been called due in the last 105 days.",
+    "zin_kind_ulazek_tip_not_sold": "No cord has been sold in the last 70 days.",
+    "zin_kind_ulazek_tip_knock": "Tying a door adds 10 cords.",
+    "zin_kind_ulazek_tip_knock_heron": "The Heron Posts add 5 cords.",
+    "zin_kind_ulazek_tip_knock_healers": "The healers at every door add 5 cords.",
+    "zin_kind_ulazek_tip_knock_toll": "The Doorstep Toll adds 5 cords.",
+    "zin_kind_ulazek_tip_forgive": "Burns 20 cords and steadies the realm.",
+    "zin_kind_ulazek_tip_forgive_voices": "The Round of Voices steadies the realm once more.",
+    "zin_kind_ulazek_tip_forgive_slack": "The Slack Loop brings authority to the ring.",
+    "zin_kind_ulazek_tip_pay": "The bog's hunger falls by 30.",
+    "zin_kind_ulazek_tip_pay_fed": "A fed bog takes 10 more hunger away.",
+    "zin_kind_ulazek_tip_pay_circuit": "The Stone Circuit takes 10 more hunger away.",
+    "zin_kind_ulazek_tip_pay_name": "With no shared roll the due costs a name: one thousand people go into the water.",
+    "zin_kind_ulazek_tip_hand": "Adds 10 cords.",
+    "zin_kind_ulazek_tip_hand_heal": "The Healing Hand brings six hundred recruits home and steadies the realm.",
+    "zin_kind_ulazek_tip_hand_cut": "The Cutting Hand brings experience and fear, and unsettles the realm.",
+    "zin_kind_ulazek_tip_hand_rite": "The Rite of the Cut Cord adds 5 cords.",
+    "zin_kind_ulazek_tip_hand_court": "The Doorstep Court adds 5 cords and brings authority to the ring.",
+    "zin_kind_ulazek_tip_due": "Calls in 30 cords: a levy of one thousand and a new causeway, and the debtors remember it.",
+    "zin_kind_ulazek_tip_due_whole": "The Whole Ledger brings authority and one thousand more recruits.",
+    "zin_kind_ulazek_tip_sell": "Sells 25 cords abroad. The bog is jealous of strangers who hold its cords: its hunger rises by 5.",
+    "zin_kind_ulazek_tip_sell_debts": "Debts Bought and Sold bring in more."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_ulazek_knock_at_a_door",
+      "icon": "GFX_idea_zin_alms_bread",
+      "name": "Knock at a Door",
+      "cost": 25,
+      "desc": "A mother goes round the huts with a cure in one hand and a cord in the other, and no door within a day's wade stays shut. What is given at the threshold is paid in whatever the house has, and a cord is tied for the rest.",
+      "visible": [
+        "has_country_flag = zin_ulazek_decisions_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_cords_room\n\tcheck_variable = { zin_ulazek_cords < 100 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_not_knocked\n\tNOT = { has_country_flag = zin_ulazek_knocked }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_ulazek_knot = yes",
+        "custom_effect_tooltip = zin_kind_ulazek_tip_knock",
+        "if = {\n\tlimit = { has_country_flag = zin_ulazek_heron_posts }\n\tcustom_effect_tooltip = zin_kind_ulazek_tip_knock_heron\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_ulazek_healers_doors }\n\tcustom_effect_tooltip = zin_kind_ulazek_tip_knock_healers\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_ulazek_doorstep_toll }\n\tcustom_effect_tooltip = zin_kind_ulazek_tip_knock_toll\n}",
+        "set_country_flag = { flag = zin_ulazek_knocked days = 35 }"
+      ],
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tzin_shared_ulazek_cords_slack = yes\n}",
+        "modifier = {\n\tadd = 15\n\tNOT = { zin_shared_ulazek_cords_60 = yes }\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_ulazek_cords_strained = yes\n}",
+        "modifier = {\n\tfactor = 0.5\n\toriginal_tag = AUO\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_ulazek_forgive_a_household",
+      "icon": "GFX_idea_zin_olive_branch",
+      "name": "Forgive a Household",
+      "cost": 25,
+      "desc": "A mother takes one cord down from the rafters and burns it on the doorstep before the whole house. The household remembers it, and so, usefully, do its neighbours.",
+      "visible": [
+        "has_country_flag = zin_ulazek_decisions_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_cords_20\n\tcheck_variable = { var = zin_ulazek_cords value = 20 compare = greater_than_or_equals }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_not_forgave\n\tNOT = { has_country_flag = zin_ulazek_forgave }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_ulazek_forgive = yes",
+        "add_stability = 0.05",
+        "custom_effect_tooltip = zin_kind_ulazek_tip_forgive",
+        "if = {\n\tlimit = { has_country_flag = zin_ulazek_round_of_voices }\n\tadd_stability = 0.05\n\tcustom_effect_tooltip = zin_kind_ulazek_tip_forgive_voices\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_ulazek_slack_loop }\n\tadd_political_power = 25\n\tcustom_effect_tooltip = zin_kind_ulazek_tip_forgive_slack\n}",
+        "set_country_flag = { flag = zin_ulazek_forgave days = 70 }"
+      ],
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tzin_shared_ulazek_cords_strained = yes\n}",
+        "modifier = {\n\tadd = 15\n\tzin_shared_ulazek_cords_60 = yes\n}",
+        "modifier = {\n\tfactor = 0\n\tNOT = { zin_shared_ulazek_cords_30 = yes }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_ulazek_pay_the_bog_its_due",
+      "icon": "GFX_idea_zin_feast_table",
+      "name": "Pay the Bog its Due",
+      "cost": 50,
+      "desc": "The youngest of the ring carries the season's bowl to the water's edge and sets it down without looking up. The bog takes what is offered, and the mothers have found that it is polite about the amount only when it has been paid on time.",
+      "visible": [
+        "has_country_flag = zin_ulazek_bog_asked",
+        "NOT = { has_country_flag = zin_ulazek_bog_starved }"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_bog_unsated\n\tcheck_variable = { var = zin_ulazek_hunger value = 30 compare = greater_than_or_equals }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_not_paid\n\tNOT = { has_country_flag = zin_ulazek_bog_paid }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_ulazek_pay_bog = yes",
+        "custom_effect_tooltip = zin_kind_ulazek_tip_pay",
+        "if = {\n\tlimit = { has_country_flag = zin_ulazek_bog_fed }\n\tcustom_effect_tooltip = zin_kind_ulazek_tip_pay_fed\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_ulazek_stone_circuit }\n\tcustom_effect_tooltip = zin_kind_ulazek_tip_pay_circuit\n}",
+        "if = {\n\tlimit = { NOT = { has_country_flag = zin_ulazek_dues_roll } }\n\tadd_manpower = -1000\n\tcustom_effect_tooltip = zin_kind_ulazek_tip_pay_name\n}",
+        "set_country_flag = { flag = zin_ulazek_bog_paid days = 70 }"
+      ],
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tzin_shared_ulazek_bog_hungry = yes\n}",
+        "modifier = {\n\tadd = 40\n\tzin_shared_ulazek_bog_ravenous = yes\n}",
+        "modifier = {\n\tadd = 10\n\tNOT = { zin_shared_ulazek_bog_sated = yes }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_ulazek_work_the_hand",
+      "icon": "GFX_idea_zin_healer_herbs",
+      "name": "Work the Hand",
+      "cost": 50,
+      "desc": "The mothers lift the hand they have chosen: the left to heal, the right to cut. A household that has met the hand pays what it owes, and the cord is tied before the mother has left the doorstep.",
+      "visible": [
+        "has_country_flag = zin_ulazek_hand_chosen"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_cords_room\n\tcheck_variable = { zin_ulazek_cords < 100 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_not_worked\n\tNOT = { has_country_flag = zin_ulazek_hand_worked }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_ulazek_work_hand = yes",
+        "custom_effect_tooltip = zin_kind_ulazek_tip_hand",
+        "if = {\n\tlimit = { has_country_flag = zin_ulazek_healing_hand }\n\tadd_manpower = 600\n\tadd_stability = 0.05\n\tcustom_effect_tooltip = zin_kind_ulazek_tip_hand_heal\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_ulazek_cutting_hand }\n\tarmy_experience = 25\n\tadd_war_support = 0.05\n\tadd_stability = -0.05\n\tcustom_effect_tooltip = zin_kind_ulazek_tip_hand_cut\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_ulazek_cut_cord_rite }\n\tcustom_effect_tooltip = zin_kind_ulazek_tip_hand_rite\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_ulazek_hand_mastered }\n\tadd_political_power = 25\n\tcustom_effect_tooltip = zin_kind_ulazek_tip_hand_court\n}",
+        "set_country_flag = { flag = zin_ulazek_hand_worked days = 56 }"
+      ],
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 20\n\tNOT = { zin_shared_ulazek_cords_60 = yes }\n}",
+        "modifier = {\n\tadd = 10\n\thas_war = yes\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_ulazek_cords_strained = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_ulazek_call_a_cord_due",
+      "icon": "GFX_idea_zin_seal_wax",
+      "name": "Call a Cord Due",
+      "cost": 75,
+      "desc": "A cord is taken down and carried to the household that tied it, and the household is asked, politely, to pay. The levy comes in at once and a causeway is laid by the next market, and nobody on that doorstep forgets who held the cord.",
+      "visible": [
+        "has_country_flag = zin_ulazek_ledger_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_cords_30\n\tzin_shared_ulazek_cords_30 = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_not_called\n\tNOT = { has_country_flag = zin_ulazek_due_called }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_ulazek_call_due = yes",
+        "add_manpower = 1000",
+        "random_owned_state = {\n\tadd_building_construction = {\n\t\ttype = infrastructure\n\t\tlevel = 1\n\t\tinstant_build = yes\n\t}\n}",
+        "add_stability = -0.05",
+        "custom_effect_tooltip = zin_kind_ulazek_tip_due",
+        "if = {\n\tlimit = { has_country_flag = zin_ulazek_whole_ledger }\n\tadd_political_power = 25\n\tadd_manpower = 1000\n\tcustom_effect_tooltip = zin_kind_ulazek_tip_due_whole\n}",
+        "set_country_flag = { flag = zin_ulazek_due_called days = 105 }"
+      ],
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tzin_shared_ulazek_cords_strained = yes\n}",
+        "modifier = {\n\tadd = 10\n\thas_war = yes\n}",
+        "modifier = {\n\tfactor = 0\n\tNOT = { zin_shared_ulazek_cords_60 = yes }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_ulazek_sell_a_cord",
+      "icon": "GFX_idea_zin_coin_chest",
+      "name": "Sell a Cord",
+      "cost": 25,
+      "desc": "A cord is tied with a frightening name and carried to the shore fair, where a stranger pays good coin for a debt he will never collect. The household that owes it is told that the new holder is far away, which is true, and that the new holder is not patient, which is not.",
+      "visible": [
+        "has_country_flag = zin_ulazek_cord_fair"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_cords_30\n\tzin_shared_ulazek_cords_30 = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_not_sold\n\tNOT = { has_country_flag = zin_ulazek_cord_sold }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_ulazek_sell = yes",
+        "add_political_power = 75",
+        "custom_effect_tooltip = zin_kind_ulazek_tip_sell",
+        "if = {\n\tlimit = { has_country_flag = zin_ulazek_bought_debts }\n\tadd_political_power = 25\n\tcustom_effect_tooltip = zin_kind_ulazek_tip_sell_debts\n}",
+        "set_country_flag = { flag = zin_ulazek_cord_sold days = 70 }"
+      ],
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tzin_shared_ulazek_cords_strained = yes\n}",
+        "modifier = {\n\tadd = 10\n\tzin_shared_ulazek_cords_60 = yes\n}",
+        "modifier = {\n\tfactor = 0\n\tNOT = { zin_shared_ulazek_cords_60 = yes }\n}",
+        "modifier = {\n\tfactor = 0\n\toriginal_tag = AUO\n}"
+      ]
+    }
+  ]
+}

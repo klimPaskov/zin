@@ -1,0 +1,1502 @@
+{
+ "version": 1,
+ "note": "Errors accepted for now, each with its reason (tools/content/checks/assets.mjs, baselineOf). The build fails on an error that is not listed here with a reason. Warnings are in the report, not here.",
+ "phase": 1,
+ "counts": {
+  "shippedFiles": 23546,
+  "assetFiles": 18256,
+  "byFamily": {
+   "A1": 350,
+   "A3": 10,
+   "D7": 40,
+   "E1": 216,
+   "F1": 53,
+   "F2": 8,
+   "F3": 4,
+   "FN": 106,
+   "G2": 536,
+   "I1": 936,
+   "I3": 4,
+   "K": 165,
+   "M": 34,
+   "MU": 104,
+   "U": 15690
+  },
+  "sprites": 17522,
+  "spriteUses": 41289,
+  "spritesUnused": 1366,
+  "entities": 157,
+  "meshes": 19,
+  "animations": 93,
+  "references": 109268,
+  "unresolved": 225,
+  "orphans": 0,
+  "boundUnreferenced": 3563,
+  "replacesVanilla": 3236,
+  "filesWithoutFormatRule": 16302,
+  "provenanceLinked": 18017,
+  "tags": 387,
+  "locKeys": 64154,
+  "parseErrors": 0
+ },
+ "bySeverity": {
+  "error": 152,
+  "warning": 1534,
+  "info": 0
+ },
+ "byCode": {
+  "FALLBACK_HIT": 3,
+  "FONT_DUPLICATE": 21,
+  "PORTRAIT_DRAWING_REACH": 18,
+  "PROV_REF_OUTSIDE": 4,
+  "REPLACE_SHAPE": 1,
+  "SPRITE_DUPLICATE": 1,
+  "UNIQ_EVENT_PICTURE_CAP": 20,
+  "UNIQ_EXACT_DUP": 48,
+  "UNIQ_ICON_GAME_CAP": 2,
+  "UNIQ_ICON_PREREQUISITE": 11,
+  "UNIQ_ICON_TREE_CAP": 25,
+  "FALLBACK_KEY": 102,
+  "FLAG_MISSING": 225,
+  "FONT_NEW": 36,
+  "FORMAT_UNEXPECTED": 542,
+  "PORTRAIT_ANATOMY_CLAUSE": 291,
+  "SPRITE_SHADOWS_VANILLA": 121,
+  "UNIQ_NEAR_DUPLICATE": 212,
+  "VANILLA_TEXTURE": 3
+ },
+ "findings": [
+  {
+   "code": "FALLBACK_HIT",
+   "severity": "error",
+   "path": "interface/leadergroups.gui",
+   "message": "quadTextureSprite at line 465 names the engine fallback sprite GFX_leader_marshal_unknown; a fallback must never stand where a real picture should be.",
+   "key": "FALLBACK_HIT|interface/leadergroups.gui|GFX_leader_marshal_unknown",
+   "reason": "Accepted by the lead on 16 November 2026 with the ZIN copy of this base-game window (K185, the leader tray at 1.25): the line is the base game's own default, kept by the copy, as in the other copied windows this baseline lists (interface/eventwindow.gui, interface/countrydiplomacyview.gui); the engine replaces it at run time. The kit lane gives it a ZIN default or exempts base defaults in copied windows in the check (docs/plans/zin-lead/STATUS.md)."
+  },
+  {
+   "code": "FALLBACK_HIT",
+   "severity": "error",
+   "path": "interface/mapicons.gui",
+   "message": "spriteType at line 2204 names the engine fallback sprite GFX_mapicon_operative_unknown; a fallback must never stand where a real picture should be.",
+   "key": "FALLBACK_HIT|interface/mapicons.gui|GFX_mapicon_operative_unknown",
+   "reason": "Accepted by the lead on 18 November 2026 for the twenty-seventh build: ZIN ships its copy of this base-game file (the kit lane's override), and the line is the base game's own: the installed file carries the same form, which the engine reads without fault. The installed interface/mapicons.gui names GFX_mapicon_operative_unknown at line 2202 as the default the engine replaces with the operative's own picture."
+  },
+  {
+   "code": "FALLBACK_HIT",
+   "severity": "error",
+   "path": "interface/operativeleader.gui",
+   "message": "spriteType at line 179 names the engine fallback sprite GFX_operative_unknown; a fallback must never stand where a real picture should be.",
+   "key": "FALLBACK_HIT|interface/operativeleader.gui|GFX_operative_unknown",
+   "reason": "Accepted by the lead on 16 November 2026 with the ZIN copy of this base-game window (K185, the leader tray at 1.25): the line is the base game's own default, kept by the copy, as in the other copied windows this baseline lists (interface/eventwindow.gui, interface/countrydiplomacyview.gui); the engine replaces it at run time. The kit lane gives it a ZIN default or exempts base defaults in copied windows in the check (docs/plans/zin-lead/STATUS.md)."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_map_names.gfx",
+   "message": "Font tahoma_60 is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_map_names.gfx|tahoma_60",
+   "reason": "Accepted by the lead on 19 November 2026 for the twenty-eighth build: the map look (K201, modules/map_look.mjs) redefines the face of the realms' names on the map on purpose, pointing tahoma_60 at the mod's own title face (gfx/fonts/zin_title) in an additive file that loads after the base game's, the same form as the faces of zz_zin_textcolors.gfx. The Linux game drew the names in the title face in run b33 (docs/plans/zin-lead/captures/w4_c3_x10/d21.png)."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font Arial12 is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|Arial12",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font hoi4_typewriter16 is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|hoi4_typewriter16",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font hoi4_typewriter16_inverted is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|hoi4_typewriter16_inverted",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font hoi4_typewriter22 is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|hoi4_typewriter22",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font hoi4_typewriter22_inverted is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|hoi4_typewriter22_inverted",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font hoi_16mbs is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|hoi_16mbs",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font hoi_18 is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|hoi_18",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font hoi_18b is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|hoi_18b",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font hoi_18mbs is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|hoi_18mbs",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font hoi_20b is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|hoi_20b",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font hoi_20bs is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|hoi_20bs",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font hoi_24header is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|hoi_24header",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font hoi_30 is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|hoi_30",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font hoi_30header is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|hoi_30header",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font hoi_36header is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|hoi_36header",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font nsb_hoi_24header is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|nsb_hoi_24header",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font nsb_hoi_36header is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|nsb_hoi_36header",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font vic_18 is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|vic_18",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font vic_22 is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|vic_22",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "FONT_DUPLICATE",
+   "severity": "error",
+   "path": "interface/zz_zin_textcolors.gfx",
+   "message": "Font vic_36 is also defined by a vanilla file that stays loaded.",
+   "key": "FONT_DUPLICATE|interface/zz_zin_textcolors.gfx|vic_36",
+   "reason": "UI overhaul lane C2 (design system 1.6 and 2.1, spec 02 3.4 and 3.7): the face is redefined on purpose with its installed files and colour and new per-font text colours (or, for the typewriter faces, the Garamond glyphs), in the additive file instead of a patched core.gfx; the precedent is Old World Blues interface/z_fallout_font.gfx. Whether the later definition wins is checked on the Linux run (docs/plans/ui_overhaul/handoffs/C2.md); if it does not, textcolors.json drops the face."
+  },
+  {
+   "code": "PORTRAIT_DRAWING_REACH",
+   "severity": "error",
+   "path": "art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_1.png",
+   "message": "art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_1.png is informed by IMG_20261023_115056 (owner MUS) and serves 1 other countries (ORW); regenerate per country, see docs/plans/owner_review_20261105/portraits_plan.md.",
+   "key": "PORTRAIT_DRAWING_REACH|art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_1.png|art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_1.png",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, section \"Portraits that serve another country's owner drawing (K128)\", rows K128-LVF, K128-ELL and K128-ORW. The pool picture is informed by an owner drawing of another country (K118: one repaint per owner drawing and per country); Living Forest, Eldalaeth and Orewele each get a pool of their own (docs/plans/owner_review_20261105/portraits_k128_plan.md, rows P32 to P49), and the finding leaves the report when the pictures ship."
+  },
+  {
+   "code": "PORTRAIT_DRAWING_REACH",
+   "severity": "error",
+   "path": "art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_2.png",
+   "message": "art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_2.png is informed by IMG_20261023_115056 (owner MUS) and serves 1 other countries (ORW); regenerate per country, see docs/plans/owner_review_20261105/portraits_plan.md.",
+   "key": "PORTRAIT_DRAWING_REACH|art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_2.png|art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_2.png",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, section \"Portraits that serve another country's owner drawing (K128)\", rows K128-LVF, K128-ELL and K128-ORW. The pool picture is informed by an owner drawing of another country (K118: one repaint per owner drawing and per country); Living Forest, Eldalaeth and Orewele each get a pool of their own (docs/plans/owner_review_20261105/portraits_k128_plan.md, rows P32 to P49), and the finding leaves the report when the pictures ship."
+  },
+  {
+   "code": "PORTRAIT_DRAWING_REACH",
+   "severity": "error",
+   "path": "art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_3.png",
+   "message": "art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_3.png is informed by IMG_20261023_115056 (owner MUS) and serves 1 other countries (ORW); regenerate per country, see docs/plans/owner_review_20261105/portraits_plan.md.",
+   "key": "PORTRAIT_DRAWING_REACH|art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_3.png|art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_3.png",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, section \"Portraits that serve another country's owner drawing (K128)\", rows K128-LVF, K128-ELL and K128-ORW. The pool picture is informed by an owner drawing of another country (K118: one repaint per owner drawing and per country); Living Forest, Eldalaeth and Orewele each get a pool of their own (docs/plans/owner_review_20261105/portraits_k128_plan.md, rows P32 to P49), and the finding leaves the report when the pictures ship."
+  },
+  {
+   "code": "PORTRAIT_DRAWING_REACH",
+   "severity": "error",
+   "path": "art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_4.png",
+   "message": "art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_4.png is informed by IMG_20261023_115056 (owner MUS) and serves 1 other countries (ORW); regenerate per country, see docs/plans/owner_review_20261105/portraits_plan.md.",
+   "key": "PORTRAIT_DRAWING_REACH|art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_4.png|art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_4.png",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, section \"Portraits that serve another country's owner drawing (K128)\", rows K128-LVF, K128-ELL and K128-ORW. The pool picture is informed by an owner drawing of another country (K118: one repaint per owner drawing and per country); Living Forest, Eldalaeth and Orewele each get a pool of their own (docs/plans/owner_review_20261105/portraits_k128_plan.md, rows P32 to P49), and the finding leaves the report when the pictures ship."
+  },
+  {
+   "code": "PORTRAIT_DRAWING_REACH",
+   "severity": "error",
+   "path": "art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_5.png",
+   "message": "art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_5.png is informed by IMG_20261023_115056 (owner MUS) and serves 1 other countries (ORW); regenerate per country, see docs/plans/owner_review_20261105/portraits_plan.md.",
+   "key": "PORTRAIT_DRAWING_REACH|art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_5.png|art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_5.png",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, section \"Portraits that serve another country's owner drawing (K128)\", rows K128-LVF, K128-ELL and K128-ORW. The pool picture is informed by an owner drawing of another country (K118: one repaint per owner drawing and per country); Living Forest, Eldalaeth and Orewele each get a pool of their own (docs/plans/owner_review_20261105/portraits_k128_plan.md, rows P32 to P49), and the finding leaves the report when the pictures ship."
+  },
+  {
+   "code": "PORTRAIT_DRAWING_REACH",
+   "severity": "error",
+   "path": "art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_6.png",
+   "message": "art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_6.png is informed by IMG_20261023_115056 (owner MUS) and serves 1 other countries (ORW); regenerate per country, see docs/plans/owner_review_20261105/portraits_plan.md.",
+   "key": "PORTRAIT_DRAWING_REACH|art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_6.png|art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_6.png",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, section \"Portraits that serve another country's owner drawing (K128)\", rows K128-LVF, K128-ELL and K128-ORW. The pool picture is informed by an owner drawing of another country (K118: one repaint per owner drawing and per country); Living Forest, Eldalaeth and Orewele each get a pool of their own (docs/plans/owner_review_20261105/portraits_k128_plan.md, rows P32 to P49), and the finding leaves the report when the pictures ship."
+  },
+  {
+   "code": "PORTRAIT_DRAWING_REACH",
+   "severity": "error",
+   "path": "art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_7.png",
+   "message": "art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_7.png is informed by IMG_20261023_115056 (owner MUS) and serves 1 other countries (ORW); regenerate per country, see docs/plans/owner_review_20261105/portraits_plan.md.",
+   "key": "PORTRAIT_DRAWING_REACH|art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_7.png|art/source/portraits/v5/dwarf_goblins/dwarf_goblins_road_warrens_male_7.png",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, section \"Portraits that serve another country's owner drawing (K128)\", rows K128-LVF, K128-ELL and K128-ORW. The pool picture is informed by an owner drawing of another country (K118: one repaint per owner drawing and per country); Living Forest, Eldalaeth and Orewele each get a pool of their own (docs/plans/owner_review_20261105/portraits_k128_plan.md, rows P32 to P49), and the finding leaves the report when the pictures ship."
+  },
+  {
+   "code": "PORTRAIT_DRAWING_REACH",
+   "severity": "error",
+   "path": "art/source/portraits/v5/elves/elves_forest_council_elves_male_1.png",
+   "message": "art/source/portraits/v5/elves/elves_forest_council_elves_male_1.png is informed by IMG_20261023_112750 (owner MAG) and serves 2 other countries (ELL LVF); regenerate per country, see docs/plans/owner_review_20261105/portraits_plan.md.",
+   "key": "PORTRAIT_DRAWING_REACH|art/source/portraits/v5/elves/elves_forest_council_elves_male_1.png|art/source/portraits/v5/elves/elves_forest_council_elves_male_1.png",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, section \"Portraits that serve another country's owner drawing (K128)\", rows K128-LVF, K128-ELL and K128-ORW. The pool picture is informed by an owner drawing of another country (K118: one repaint per owner drawing and per country); Living Forest, Eldalaeth and Orewele each get a pool of their own (docs/plans/owner_review_20261105/portraits_k128_plan.md, rows P32 to P49), and the finding leaves the report when the pictures ship."
+  },
+  {
+   "code": "PORTRAIT_DRAWING_REACH",
+   "severity": "error",
+   "path": "art/source/portraits/v5/elves/elves_forest_council_elves_male_10.png",
+   "message": "art/source/portraits/v5/elves/elves_forest_council_elves_male_10.png is informed by IMG_20261023_112750 (owner MAG) and serves 2 other countries (ELL LVF); regenerate per country, see docs/plans/owner_review_20261105/portraits_plan.md.",
+   "key": "PORTRAIT_DRAWING_REACH|art/source/portraits/v5/elves/elves_forest_council_elves_male_10.png|art/source/portraits/v5/elves/elves_forest_council_elves_male_10.png",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, section \"Portraits that serve another country's owner drawing (K128)\", rows K128-LVF, K128-ELL and K128-ORW. The pool picture is informed by an owner drawing of another country (K118: one repaint per owner drawing and per country); Living Forest, Eldalaeth and Orewele each get a pool of their own (docs/plans/owner_review_20261105/portraits_k128_plan.md, rows P32 to P49), and the finding leaves the report when the pictures ship."
+  },
+  {
+   "code": "PORTRAIT_DRAWING_REACH",
+   "severity": "error",
+   "path": "art/source/portraits/v5/elves/elves_forest_council_elves_male_11.png",
+   "message": "art/source/portraits/v5/elves/elves_forest_council_elves_male_11.png is informed by IMG_20261023_112750 (owner MAG) and serves 2 other countries (ELL LVF); regenerate per country, see docs/plans/owner_review_20261105/portraits_plan.md.",
+   "key": "PORTRAIT_DRAWING_REACH|art/source/portraits/v5/elves/elves_forest_council_elves_male_11.png|art/source/portraits/v5/elves/elves_forest_council_elves_male_11.png",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, section \"Portraits that serve another country's owner drawing (K128)\", rows K128-LVF, K128-ELL and K128-ORW. The pool picture is informed by an owner drawing of another country (K118: one repaint per owner drawing and per country); Living Forest, Eldalaeth and Orewele each get a pool of their own (docs/plans/owner_review_20261105/portraits_k128_plan.md, rows P32 to P49), and the finding leaves the report when the pictures ship."
+  },
+  {
+   "code": "PORTRAIT_DRAWING_REACH",
+   "severity": "error",
+   "path": "art/source/portraits/v5/elves/elves_forest_council_elves_male_2.png",
+   "message": "art/source/portraits/v5/elves/elves_forest_council_elves_male_2.png is informed by IMG_20261023_112750 (owner MAG) and serves 2 other countries (ELL LVF); regenerate per country, see docs/plans/owner_review_20261105/portraits_plan.md.",
+   "key": "PORTRAIT_DRAWING_REACH|art/source/portraits/v5/elves/elves_forest_council_elves_male_2.png|art/source/portraits/v5/elves/elves_forest_council_elves_male_2.png",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, section \"Portraits that serve another country's owner drawing (K128)\", rows K128-LVF, K128-ELL and K128-ORW. The pool picture is informed by an owner drawing of another country (K118: one repaint per owner drawing and per country); Living Forest, Eldalaeth and Orewele each get a pool of their own (docs/plans/owner_review_20261105/portraits_k128_plan.md, rows P32 to P49), and the finding leaves the report when the pictures ship."
+  },
+  {
+   "code": "PORTRAIT_DRAWING_REACH",
+   "severity": "error",
+   "path": "art/source/portraits/v5/elves/elves_forest_council_elves_male_3.png",
+   "message": "art/source/portraits/v5/elves/elves_forest_council_elves_male_3.png is informed by IMG_20261023_112750 (owner MAG) and serves 2 other countries (ELL LVF); regenerate per country, see docs/plans/owner_review_20261105/portraits_plan.md.",
+   "key": "PORTRAIT_DRAWING_REACH|art/source/portraits/v5/elves/elves_forest_council_elves_male_3.png|art/source/portraits/v5/elves/elves_forest_council_elves_male_3.png",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, section \"Portraits that serve another country's owner drawing (K128)\", rows K128-LVF, K128-ELL and K128-ORW. The pool picture is informed by an owner drawing of another country (K118: one repaint per owner drawing and per country); Living Forest, Eldalaeth and Orewele each get a pool of their own (docs/plans/owner_review_20261105/portraits_k128_plan.md, rows P32 to P49), and the finding leaves the report when the pictures ship."
+  },
+  {
+   "code": "PORTRAIT_DRAWING_REACH",
+   "severity": "error",
+   "path": "art/source/portraits/v5/elves/elves_forest_council_elves_male_4.png",
+   "message": "art/source/portraits/v5/elves/elves_forest_council_elves_male_4.png is informed by IMG_20261023_112750 (owner MAG) and serves 2 other countries (ELL LVF); regenerate per country, see docs/plans/owner_review_20261105/portraits_plan.md.",
+   "key": "PORTRAIT_DRAWING_REACH|art/source/portraits/v5/elves/elves_forest_council_elves_male_4.png|art/source/portraits/v5/elves/elves_forest_council_elves_male_4.png",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, section \"Portraits that serve another country's owner drawing (K128)\", rows K128-LVF, K128-ELL and K128-ORW. The pool picture is informed by an owner drawing of another country (K118: one repaint per owner drawing and per country); Living Forest, Eldalaeth and Orewele each get a pool of their own (docs/plans/owner_review_20261105/portraits_k128_plan.md, rows P32 to P49), and the finding leaves the report when the pictures ship."
+  },
+  {
+   "code": "PORTRAIT_DRAWING_REACH",
+   "severity": "error",
+   "path": "art/source/portraits/v5/elves/elves_forest_council_elves_male_5.png",
+   "message": "art/source/portraits/v5/elves/elves_forest_council_elves_male_5.png is informed by IMG_20261023_112750 (owner MAG) and serves 2 other countries (ELL LVF); regenerate per country, see docs/plans/owner_review_20261105/portraits_plan.md.",
+   "key": "PORTRAIT_DRAWING_REACH|art/source/portraits/v5/elves/elves_forest_council_elves_male_5.png|art/source/portraits/v5/elves/elves_forest_council_elves_male_5.png",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, section \"Portraits that serve another country's owner drawing (K128)\", rows K128-LVF, K128-ELL and K128-ORW. The pool picture is informed by an owner drawing of another country (K118: one repaint per owner drawing and per country); Living Forest, Eldalaeth and Orewele each get a pool of their own (docs/plans/owner_review_20261105/portraits_k128_plan.md, rows P32 to P49), and the finding leaves the report when the pictures ship."
+  },
+  {
+   "code": "PORTRAIT_DRAWING_REACH",
+   "severity": "error",
+   "path": "art/source/portraits/v5/elves/elves_forest_council_elves_male_6.png",
+   "message": "art/source/portraits/v5/elves/elves_forest_council_elves_male_6.png is informed by IMG_20261023_112750 (owner MAG) and serves 2 other countries (ELL LVF); regenerate per country, see docs/plans/owner_review_20261105/portraits_plan.md.",
+   "key": "PORTRAIT_DRAWING_REACH|art/source/portraits/v5/elves/elves_forest_council_elves_male_6.png|art/source/portraits/v5/elves/elves_forest_council_elves_male_6.png",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, section \"Portraits that serve another country's owner drawing (K128)\", rows K128-LVF, K128-ELL and K128-ORW. The pool picture is informed by an owner drawing of another country (K118: one repaint per owner drawing and per country); Living Forest, Eldalaeth and Orewele each get a pool of their own (docs/plans/owner_review_20261105/portraits_k128_plan.md, rows P32 to P49), and the finding leaves the report when the pictures ship."
+  },
+  {
+   "code": "PORTRAIT_DRAWING_REACH",
+   "severity": "error",
+   "path": "art/source/portraits/v5/elves/elves_forest_council_elves_male_7.png",
+   "message": "art/source/portraits/v5/elves/elves_forest_council_elves_male_7.png is informed by IMG_20261023_112750 (owner MAG) and serves 2 other countries (ELL LVF); regenerate per country, see docs/plans/owner_review_20261105/portraits_plan.md.",
+   "key": "PORTRAIT_DRAWING_REACH|art/source/portraits/v5/elves/elves_forest_council_elves_male_7.png|art/source/portraits/v5/elves/elves_forest_council_elves_male_7.png",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, section \"Portraits that serve another country's owner drawing (K128)\", rows K128-LVF, K128-ELL and K128-ORW. The pool picture is informed by an owner drawing of another country (K118: one repaint per owner drawing and per country); Living Forest, Eldalaeth and Orewele each get a pool of their own (docs/plans/owner_review_20261105/portraits_k128_plan.md, rows P32 to P49), and the finding leaves the report when the pictures ship."
+  },
+  {
+   "code": "PORTRAIT_DRAWING_REACH",
+   "severity": "error",
+   "path": "art/source/portraits/v5/elves/elves_forest_council_elves_male_8.png",
+   "message": "art/source/portraits/v5/elves/elves_forest_council_elves_male_8.png is informed by IMG_20261023_112750 (owner MAG) and serves 2 other countries (ELL LVF); regenerate per country, see docs/plans/owner_review_20261105/portraits_plan.md.",
+   "key": "PORTRAIT_DRAWING_REACH|art/source/portraits/v5/elves/elves_forest_council_elves_male_8.png|art/source/portraits/v5/elves/elves_forest_council_elves_male_8.png",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, section \"Portraits that serve another country's owner drawing (K128)\", rows K128-LVF, K128-ELL and K128-ORW. The pool picture is informed by an owner drawing of another country (K118: one repaint per owner drawing and per country); Living Forest, Eldalaeth and Orewele each get a pool of their own (docs/plans/owner_review_20261105/portraits_k128_plan.md, rows P32 to P49), and the finding leaves the report when the pictures ship."
+  },
+  {
+   "code": "PORTRAIT_DRAWING_REACH",
+   "severity": "error",
+   "path": "art/source/portraits/v5/elves/elves_forest_council_elves_male_9.png",
+   "message": "art/source/portraits/v5/elves/elves_forest_council_elves_male_9.png is informed by IMG_20261023_112750 (owner MAG) and serves 2 other countries (ELL LVF); regenerate per country, see docs/plans/owner_review_20261105/portraits_plan.md.",
+   "key": "PORTRAIT_DRAWING_REACH|art/source/portraits/v5/elves/elves_forest_council_elves_male_9.png|art/source/portraits/v5/elves/elves_forest_council_elves_male_9.png",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, section \"Portraits that serve another country's owner drawing (K128)\", rows K128-LVF, K128-ELL and K128-ORW. The pool picture is informed by an owner drawing of another country (K118: one repaint per owner drawing and per country); Living Forest, Eldalaeth and Orewele each get a pool of their own (docs/plans/owner_review_20261105/portraits_k128_plan.md, rows P32 to P49), and the finding leaves the report when the pictures ship."
+  },
+  {
+   "code": "PROV_REF_OUTSIDE",
+   "severity": "error",
+   "path": "art/source/branding/branding_emblem_v1.png",
+   "message": "branding_emblem_v1 references C:/Users/klimp/Documents/ZIN/Themed/Logos/ColorfulZinLogo.PNG, outside art/source/ (affects 1 shipped file, for example gfx/interface/logo_game.dds).",
+   "key": "PROV_REF_OUTSIDE|art/source/branding/branding_emblem_v1.png|branding_emblem_v1 references C:/Users/klimp/Documents/ZIN/Themed/Logos/ColorfulZinLogo.PNG, outside art/source/",
+   "reason": "R-90 branding: the generation records name the owner's branding originals in C:/Users/klimp/Documents/ZIN/Themed (read-only inputs, hashes in art/source/branding/branding_manifest.json); the originals are not tracked. See docs/design/branding.md."
+  },
+  {
+   "code": "PROV_REF_OUTSIDE",
+   "severity": "error",
+   "path": "art/source/branding/branding_emblem_v1.png",
+   "message": "branding_emblem_v1 references C:/Users/klimp/Documents/ZIN/Themed/Logos/ZinLogoCut.png, outside art/source/ (affects 1 shipped file, for example gfx/interface/logo_game.dds).",
+   "key": "PROV_REF_OUTSIDE|art/source/branding/branding_emblem_v1.png|branding_emblem_v1 references C:/Users/klimp/Documents/ZIN/Themed/Logos/ZinLogoCut.png, outside art/source/",
+   "reason": "R-90 branding: the generation records name the owner's branding originals in C:/Users/klimp/Documents/ZIN/Themed (read-only inputs, hashes in art/source/branding/branding_manifest.json); the originals are not tracked. See docs/design/branding.md."
+  },
+  {
+   "code": "PROV_REF_OUTSIDE",
+   "severity": "error",
+   "path": "art/source/branding/branding_menu_backdrop_v1.png",
+   "message": "branding_menu_backdrop_v1 references C:/Users/klimp/Documents/ZIN/Themed/Backgrounds/ZIN.LOGO.BACKGROUND.png, outside art/source/ (affects 2 shipped files, for example gfx/interface/zin/loadingscreens/zin_menu_backdrop_small.dds).",
+   "key": "PROV_REF_OUTSIDE|art/source/branding/branding_menu_backdrop_v1.png|branding_menu_backdrop_v1 references C:/Users/klimp/Documents/ZIN/Themed/Backgrounds/ZIN.LOGO.BACKGROUND.png, outside ar",
+   "reason": "R-90 branding: the generation records name the owner's branding originals in C:/Users/klimp/Documents/ZIN/Themed (read-only inputs, hashes in art/source/branding/branding_manifest.json); the originals are not tracked. See docs/design/branding.md."
+  },
+  {
+   "code": "PROV_REF_OUTSIDE",
+   "severity": "error",
+   "path": "art/source/branding/branding_menu_backdrop_v1.png",
+   "message": "branding_menu_backdrop_v1 references C:/Users/klimp/Documents/ZIN/Themed/Logos/ColorfulZinLogo.PNG, outside art/source/ (affects 2 shipped files, for example gfx/interface/zin/loadingscreens/zin_menu_backdrop_small.dds).",
+   "key": "PROV_REF_OUTSIDE|art/source/branding/branding_menu_backdrop_v1.png|branding_menu_backdrop_v1 references C:/Users/klimp/Documents/ZIN/Themed/Logos/ColorfulZinLogo.PNG, outside art/source/",
+   "reason": "R-90 branding: the generation records name the owner's branding originals in C:/Users/klimp/Documents/ZIN/Themed (read-only inputs, hashes in art/source/branding/branding_manifest.json); the originals are not tracked. See docs/design/branding.md."
+  },
+  {
+   "code": "REPLACE_SHAPE",
+   "severity": "error",
+   "path": "gfx/interface/logo_game.dds",
+   "message": "gfx/interface/logo_game.dds replaces a vanilla file but differs from it: 1 mips vs 9.",
+   "key": "REPLACE_SHAPE|gfx/interface/logo_game.dds|shape",
+   "reason": "Accepted in the first baseline of 19 October 2026: a finding of another spec, recorded when the check landed (docs/specs/08_art_and_assets/05_asset_manifest.md, Implementation status, Baseline gate); not new in integration round 3."
+  },
+  {
+   "code": "SPRITE_DUPLICATE",
+   "severity": "error",
+   "path": "interface/countrydeploymentview.gfx",
+   "message": "Sprite GFX_operations_deploy_icon is defined 2 times in the shipped files (interface/countrydeploymentview.gfx:82, interface/countrydeploymentview.gfx:123).",
+   "key": "SPRITE_DUPLICATE|interface/countrydeploymentview.gfx|GFX_operations_deploy_icon",
+   "reason": "Accepted by the lead on 18 November 2026 for the twenty-seventh build: ZIN ships its copy of this base-game file (the kit lane's override), and the line is the base game's own: the installed file carries the same form, which the engine reads without fault. The installed interface/countrydeploymentview.gfx defines the sprite at lines 81 and 122."
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_evt_black_isles_lights is used by 20 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_evt_black_isles_lights",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0025."
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_evt_black_ships_tale is used by 10 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_evt_black_ships_tale",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0001."
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_evt_concord_council is used by 43 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_evt_concord_council",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0002."
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_evt_council_chamber is used by 14 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_evt_council_chamber",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0014. (Re-keyed 2 November 2026: lane I10 gave the Afrit and Last Crowns beats their own pictures, so fewer events share it.)"
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_evt_ember_lands_storm is used by 44 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_evt_ember_lands_storm",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0020."
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_evt_generic_court is used by 274 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_evt_generic_court",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0003."
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_evt_generic_peace is used by 88 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_evt_generic_peace",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0004."
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_evt_generic_sea is used by 76 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_evt_generic_sea",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0017."
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_evt_generic_war is used by 87 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_evt_generic_war",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0005."
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_evt_generic_wilds is used by 133 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_evt_generic_wilds",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0006."
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_evt_golden_court is used by 20 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_evt_golden_court",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0007."
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_evt_grave_muster is used by 13 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_evt_grave_muster",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0023. (Re-keyed 2 November 2026: lane I10 gave Einar beats their own pictures, so fewer events share it.)"
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_evt_hermitage is used by 28 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_evt_hermitage",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0015. (Re-keyed 2 November 2026: lane I10 gave the Afrit and Last Crowns beats their own pictures, so fewer events share it.)"
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_evt_houses is used by 42 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_evt_houses",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0008."
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_evt_leren_envoys is used by 21 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_evt_leren_envoys",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0019."
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_evt_lost_cause_triumph is used by 10 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_evt_lost_cause_triumph",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0009."
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_evt_mirolon_passes is used by 31 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_evt_mirolon_passes",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0010."
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_evt_southern_warning is used by 15 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_evt_southern_warning",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0011."
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_evt_strait_toll is used by 25 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_evt_strait_toll",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0024."
+  },
+  {
+   "code": "UNIQ_EVENT_PICTURE_CAP",
+   "severity": "error",
+   "path": "events",
+   "message": "Picture GFX_zin_news_generic_war is used by 16 events; the cap is 8.",
+   "key": "UNIQ_EVENT_PICTURE_CAP|events|GFX_zin_news_generic_war",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0013."
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/army_icons/army_group_icons.dds",
+   "message": "2 different assets share the same bytes (8a8cc8cd1e4c): gfx/army_icons/army_group_icons.dds, gfx/army_icons/army_group_selected_icons.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/army_icons/army_group_icons.dds|8a8cc8cd1e4cfc46f050f7dd6687407e7412c34e019bfce4ea6f7a0b27d7b1d2",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0027. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/army_icons/naval_equipment_role_icons.dds",
+   "message": "2 different assets share the same bytes (be3996ac3941): gfx/army_icons/naval_equipment_role_icons.dds, gfx/army_icons/naval_equipment_role_icons_selected.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/army_icons/naval_equipment_role_icons.dds|be3996ac39418cc4ee02e6cfe7d0e229c47d371d85e7271dacbfe03f0d2eccfd",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0028. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/game_rules/boosting_party_popularity.dds",
+   "message": "14 different assets share the same bytes (1e1f5086d2a3): gfx/game_rules/boosting_party_popularity.dds, gfx/game_rules/coups.dds, gfx/game_rules/kick_from_faction.dds, gfx/game_rules/leave_faction.dds, gfx/game_rules/lend_lease.dds, gfx/game_rules/maximum_fort_level.dds, ....",
+   "key": "UNIQ_EXACT_DUP|gfx/game_rules/boosting_party_popularity.dds|1e1f5086d2a38ded5836464dfeb503df17d97627b4967bd399a6a0d37523d765",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0029. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/autonomy/autonomy_associated_dominion_icon.dds",
+   "message": "2 different assets share the same bytes (69c898ee8b5b): gfx/interface/autonomy/autonomy_associated_dominion_icon.dds, gfx/interface/autonomy/autonomy_dominion_icon.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/autonomy/autonomy_associated_dominion_icon.dds|69c898ee8b5b55ae7958ae6077a23097cdad73bee5fdb513c3b15837473b96ff",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0047. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/autonomy/autonomy_collaboration_government.dds",
+   "message": "6 different assets share the same bytes (6abba3c804cc): gfx/interface/autonomy/autonomy_collaboration_government.dds, gfx/interface/autonomy/autonomy_colony_icon.dds, gfx/interface/autonomy/autonomy_personal_union_puppet.dds, gfx/interface/autonomy/autonomy_puppet_icon.dds, gfx/interface/autonomy/autonomy_satellite.dds, gfx/interface/autonomy/autonomy_supervised_state.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/autonomy/autonomy_collaboration_government.dds|6abba3c804cc5de2fe171128bd8cd1af97dda209042296e5e95571e6fcd29d54",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0049. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/cancel_import_button.dds",
+   "message": "2 different assets share the same bytes (d90d21206585): gfx/interface/cancel_import_button.dds, gfx/interface/cancel_transfer_button.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/cancel_import_button.dds|d90d212065855f7faa9ad62bd8c6341a2e60bdca962041b7c1a2a8b8176ab1d5",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0065."
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/checkbox_gold_32.dds",
+   "message": "2 different assets share the same bytes (caf7af920e81): gfx/interface/checkbox_gold_32.dds, gfx/interface/cont_focus_check_icon.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/checkbox_gold_32.dds|caf7af920e81c02502337c6ae96ab25243d8adbca672d7c4e78e41bda568e16b",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0071."
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/checkbox_small_green.dds",
+   "message": "3 different assets share the same bytes (e739528a81ef): gfx/interface/checkbox_small_green.dds, gfx/interface/checkbox_small_red.dds, gfx/interface/checkbox_small_red_green.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/checkbox_small_green.dds|e739528a81ef669e9819773aef4434f614105f3ef3712cb96eee501974a58527",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0072."
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/decisionview/checkbox_small5.dds",
+   "message": "2 different assets share the same bytes (040be5b1293d): gfx/interface/decisionview/checkbox_small5.dds, gfx/interface/decisionview/checkbox_small_red.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/decisionview/checkbox_small5.dds|040be5b1293d557c24c181b81656ca7c740592178dc879692ca03d78f3cc6911",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0083."
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/mapicons/naval_mission_dominance_anim_arrows_bad.dds",
+   "message": "2 different assets share the same bytes (0ccf25f62351): gfx/interface/mapicons/naval_mission_dominance_anim_arrows_bad.dds, gfx/interface/mapicons/naval_mission_dominance_anim_arrows_good.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/mapicons/naval_mission_dominance_anim_arrows_bad.dds|0ccf25f62351a9d207ea84300dbd0868b1cdec47310d2f356032b835cdf00e7b",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0172."
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/navalcombat/ships/battlecruiser.dds",
+   "message": "5 different assets share the same bytes (b18c33a95dac): gfx/interface/navalcombat/ships/battlecruiser.dds, gfx/interface/navalcombat/ships/battlecruiser_I.dds, gfx/interface/navalcombat/ships/battlecruiser_II.dds, gfx/interface/navalcombat/ships/battlecruiser_III.dds, gfx/interface/navalcombat/ships/battlecruiser_IV.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/navalcombat/ships/battlecruiser.dds|b18c33a95dac778eab5c7119df11a786ae55297603d08d600d3ea063bcd12e76",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0191. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/navalcombat/ships/battleship.dds",
+   "message": "5 different assets share the same bytes (3f56e20941c1): gfx/interface/navalcombat/ships/battleship.dds, gfx/interface/navalcombat/ships/battleship_I.dds, gfx/interface/navalcombat/ships/battleship_II.dds, gfx/interface/navalcombat/ships/battleship_III.dds, gfx/interface/navalcombat/ships/battleship_IV.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/navalcombat/ships/battleship.dds|3f56e20941c1145360be4212fafc98ad2da4694af8c31f3984c799c5438a4020",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0192. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/navalcombat/ships/carrier.dds",
+   "message": "7 different assets share the same bytes (524ce9b48142): gfx/interface/navalcombat/ships/carrier.dds, gfx/interface/navalcombat/ships/carrier_I.dds, gfx/interface/navalcombat/ships/carrier_II.dds, gfx/interface/navalcombat/ships/carrier_III.dds, gfx/interface/navalcombat/ships/carrier_IV.dds, gfx/interface/navalcombat/ships/modern_battleship.dds, ....",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/navalcombat/ships/carrier.dds|524ce9b48142e316e1a03b3b1160fde1968fc54850b322b411314d0f75d82ce9",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0193. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/navalcombat/ships/destroyer.dds",
+   "message": "5 different assets share the same bytes (fc8ff72a4f14): gfx/interface/navalcombat/ships/destroyer.dds, gfx/interface/navalcombat/ships/destroyer_I.dds, gfx/interface/navalcombat/ships/destroyer_II.dds, gfx/interface/navalcombat/ships/destroyer_III.dds, gfx/interface/navalcombat/ships/destroyer_IV.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/navalcombat/ships/destroyer.dds|fc8ff72a4f14977a444e202531973a21ff58a6d5e7536fa7fca9acc7ca8857df",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0194. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/navalcombat/ships/general_support_ship.dds",
+   "message": "6 different assets share the same bytes (e8d2924a3614): gfx/interface/navalcombat/ships/general_support_ship.dds, gfx/interface/navalcombat/ships/general_support_ship_I.dds, gfx/interface/navalcombat/ships/general_support_ship_II.dds, gfx/interface/navalcombat/ships/repair_support_ship.dds, gfx/interface/navalcombat/ships/repair_support_ship_I.dds, gfx/interface/navalcombat/ships/repair_support_ship_II.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/navalcombat/ships/general_support_ship.dds|e8d2924a36146686d25b0ce36478588c80f96a8e2425e222e9f883ff7a7c5417",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0195. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/navalcombat/ships/heavy_cruiser.dds",
+   "message": "5 different assets share the same bytes (3fbc8f5b0b7f): gfx/interface/navalcombat/ships/heavy_cruiser.dds, gfx/interface/navalcombat/ships/heavy_cruiser_I.dds, gfx/interface/navalcombat/ships/heavy_cruiser_II.dds, gfx/interface/navalcombat/ships/heavy_cruiser_III.dds, gfx/interface/navalcombat/ships/heavy_cruiser_IV.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/navalcombat/ships/heavy_cruiser.dds|3fbc8f5b0b7f10559f96f80cbc9c36d48b45558c6ad437b0d976a04bc3212d82",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0196. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/navalcombat/ships/light_cruiser.dds",
+   "message": "5 different assets share the same bytes (2c01dbecdec5): gfx/interface/navalcombat/ships/light_cruiser.dds, gfx/interface/navalcombat/ships/light_cruiser_I.dds, gfx/interface/navalcombat/ships/light_cruiser_II.dds, gfx/interface/navalcombat/ships/light_cruiser_III.dds, gfx/interface/navalcombat/ships/light_cruiser_IV.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/navalcombat/ships/light_cruiser.dds|2c01dbecdec504604790494f1865730db498556d955100e56c4edcb60354831f",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0197. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/navalcombat/ships/sh_battleship.dds",
+   "message": "3 different assets share the same bytes (7a4251f9149d): gfx/interface/navalcombat/ships/sh_battleship.dds, gfx/interface/navalcombat/ships/sh_battleship_I.dds, gfx/interface/navalcombat/ships/sh_battleship_II.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/navalcombat/ships/sh_battleship.dds|7a4251f9149da96eafab289765e4d99f04a5f69a3ee78ea9630e9e80341abab2",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0198. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/navalcombat/ships/sh_battleship_III.dds",
+   "message": "2 different assets share the same bytes (b0ce5e56fcd0): gfx/interface/navalcombat/ships/sh_battleship_III.dds, gfx/interface/navalcombat/ships/sh_battleship_IV.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/navalcombat/ships/sh_battleship_III.dds|b0ce5e56fcd01d804ae36540a4708eb1598cc49b68e0ab72f3d7deb0671244dd",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0199. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/navalcombat/ships/submarine.dds",
+   "message": "5 different assets share the same bytes (74b005ca8a63): gfx/interface/navalcombat/ships/submarine.dds, gfx/interface/navalcombat/ships/submarine_I.dds, gfx/interface/navalcombat/ships/submarine_II.dds, gfx/interface/navalcombat/ships/submarine_III.dds, gfx/interface/navalcombat/ships/submarine_IV.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/navalcombat/ships/submarine.dds|74b005ca8a63e90309ff056322914a07a6118ee77f6868480d2ea504bfe0a99b",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0200. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/onmap_unit_counter.dds",
+   "message": "2 different assets share the same bytes (bbc914f10a12): gfx/interface/onmap_unit_counter.dds, gfx/interface/onmap_unit_counter_empty.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/onmap_unit_counter.dds|bbc914f10a125359d5bcffd3aae319f63f45594d3fe359a7773568901c516790",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0228. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_air_base_access_initiator.dds",
+   "message": "2 different assets share the same bytes (9510f9fe2e86): gfx/interface/relations/relation_air_base_access_initiator.dds, gfx/interface/relations/relation_air_base_access_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_air_base_access_initiator.dds|9510f9fe2e868f1dbe3590ab47a80931893c2737b4042216778d25ebd89543ae",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0250. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_boost_party_popularity_initiator.dds",
+   "message": "2 different assets share the same bytes (d55f9743cfc4): gfx/interface/relations/relation_boost_party_popularity_initiator.dds, gfx/interface/relations/relation_boost_party_popularity_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_boost_party_popularity_initiator.dds|d55f9743cfc408aab55976a2ea1f1c460b9ddd129f5c9fca3f9c94f69c2c04ce",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0251. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_dmz_initiator.dds",
+   "message": "2 different assets share the same bytes (54793a23b3bb): gfx/interface/relations/relation_dmz_initiator.dds, gfx/interface/relations/relation_dmz_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_dmz_initiator.dds|54793a23b3bbb4fe89405d243d8541619f1aa7996aeaa752b7a59d3c300e555a",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0252. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_docking_rights_initiator.dds",
+   "message": "2 different assets share the same bytes (cc02f4a263dc): gfx/interface/relations/relation_docking_rights_initiator.dds, gfx/interface/relations/relation_docking_rights_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_docking_rights_initiator.dds|cc02f4a263dc5a62b8ba053fd2a9fba963eaea9a37c329bdf0cadf4a67768214",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0253. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_embargo_initiator.dds",
+   "message": "2 different assets share the same bytes (a84b788c97e2): gfx/interface/relations/relation_embargo_initiator.dds, gfx/interface/relations/relation_embargo_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_embargo_initiator.dds|a84b788c97e281167775da1330fb56ceebf969dac33985c4e869c22ac08d9b90",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0254. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_expeditionary_force_initiator.dds",
+   "message": "2 different assets share the same bytes (5d11effab264): gfx/interface/relations/relation_expeditionary_force_initiator.dds, gfx/interface/relations/relation_expeditionary_force_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_expeditionary_force_initiator.dds|5d11effab26419297bf539a360407044fe4bbed9a4cb4510ed295ebcab8306d3",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0255. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_foreign_manpower_initiator.dds",
+   "message": "2 different assets share the same bytes (52255a440463): gfx/interface/relations/relation_foreign_manpower_initiator.dds, gfx/interface/relations/relation_foreign_manpower_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_foreign_manpower_initiator.dds|52255a440463177587dfbcf62bb07fb92fcaf718fa2a3af374a74c67b70a5e7a",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0256. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_guarantee_initiator.dds",
+   "message": "2 different assets share the same bytes (28075f899b3a): gfx/interface/relations/relation_guarantee_initiator.dds, gfx/interface/relations/relation_guarantee_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_guarantee_initiator.dds|28075f899b3aa545671f03db5ae0b158bb9964f304e9aeaddab191e39bb44122",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0257. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_improve_relation_initiator.dds",
+   "message": "2 different assets share the same bytes (392c4ab34ae4): gfx/interface/relations/relation_improve_relation_initiator.dds, gfx/interface/relations/relation_improve_relation_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_improve_relation_initiator.dds|392c4ab34ae4bce14170082ec4f7d1ba21d4defe31d3cfe1a21b1025dc5fd695",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0258. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_lend_lease_initiator.dds",
+   "message": "2 different assets share the same bytes (fc90009c5ad7): gfx/interface/relations/relation_lend_lease_initiator.dds, gfx/interface/relations/relation_lend_lease_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_lend_lease_initiator.dds|fc90009c5ad79a2b51e69d30cb2324c8ce690c97616683b32e1739646434c34d",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0259. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_naval_blockade_initiator.dds",
+   "message": "2 different assets share the same bytes (12756f8bfa0b): gfx/interface/relations/relation_naval_blockade_initiator.dds, gfx/interface/relations/relation_naval_blockade_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_naval_blockade_initiator.dds|12756f8bfa0bb8c3aac68c41f91a0fcaa04dd54d2de64a21be6e0a66d95b5597",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0260. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_non_aggression_pact_initiator.dds",
+   "message": "2 different assets share the same bytes (6535fcde5fdd): gfx/interface/relations/relation_non_aggression_pact_initiator.dds, gfx/interface/relations/relation_non_aggression_pact_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_non_aggression_pact_initiator.dds|6535fcde5fdd3bf164000de49ccbf806f0c2af5b876694a9c8540b7fb1e47028",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0261. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_offer_military_access_initiator.dds",
+   "message": "2 different assets share the same bytes (6c6bb8981c10): gfx/interface/relations/relation_offer_military_access_initiator.dds, gfx/interface/relations/relation_offer_military_access_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_offer_military_access_initiator.dds|6c6bb8981c106161d9355c09adc6322aaf30997d1b797c67841a423e2513d5cb",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0262. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_puppet_initiator.dds",
+   "message": "2 different assets share the same bytes (a32edc0b2a75): gfx/interface/relations/relation_puppet_initiator.dds, gfx/interface/relations/relation_puppet_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_puppet_initiator.dds|a32edc0b2a75de32dd4aec1dbcce49e39e2ec90507ad6adb88728345d0de6611",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0263. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_resource_rights_initiator.dds",
+   "message": "2 different assets share the same bytes (eea5a8b36e64): gfx/interface/relations/relation_resource_rights_initiator.dds, gfx/interface/relations/relation_resource_rights_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_resource_rights_initiator.dds|eea5a8b36e649e0a8d652d1f208bb24402284ecc72bb7e75d2afcaa4d2e4eafa",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0264. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_send_attache_initiator.dds",
+   "message": "2 different assets share the same bytes (297561065124): gfx/interface/relations/relation_send_attache_initiator.dds, gfx/interface/relations/relation_send_attache_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_send_attache_initiator.dds|297561065124b85e6ef1e6ce3fc60eed2b42dcfbca69f8ef789d462d2b3af403",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0265. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_timed_stage_coup_initiator.dds",
+   "message": "2 different assets share the same bytes (91b06cdff2da): gfx/interface/relations/relation_timed_stage_coup_initiator.dds, gfx/interface/relations/relation_timed_stage_coup_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_timed_stage_coup_initiator.dds|91b06cdff2dab336dd12146d8632ef32011102b7e3f3f0c094693fa2aaf71042",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0266. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_timed_wargoal_initiator.dds",
+   "message": "2 different assets share the same bytes (a0ba5ea5abc1): gfx/interface/relations/relation_timed_wargoal_initiator.dds, gfx/interface/relations/relation_timed_wargoal_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_timed_wargoal_initiator.dds|a0ba5ea5abc1f225ca528f9cdfa0b0608e1340ed456ebbec898e12dc37ea5c42",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0267. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_volunteers_initiator.dds",
+   "message": "2 different assets share the same bytes (65c6f26c8879): gfx/interface/relations/relation_volunteers_initiator.dds, gfx/interface/relations/relation_volunteers_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_volunteers_initiator.dds|65c6f26c8879a6bbe1d22e7125259993d1fa85fef795b638e9067559c4a94f58",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0268. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_war_initiator.dds",
+   "message": "2 different assets share the same bytes (c624c30318ce): gfx/interface/relations/relation_war_initiator.dds, gfx/interface/relations/relation_war_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_war_initiator.dds|c624c30318cef68e48f10a2d40a1def1c8c78034b97ee6d75c855952e89c2ba9",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0269. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_war_reparations_initiator.dds",
+   "message": "2 different assets share the same bytes (21cb8f5e7638): gfx/interface/relations/relation_war_reparations_initiator.dds, gfx/interface/relations/relation_war_reparations_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_war_reparations_initiator.dds|21cb8f5e7638fba6248b66a5bc48eb507a9e584613b44bcba81b9490c4ef1420",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0270. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/interface/relations/relation_wargoal_initiator.dds",
+   "message": "2 different assets share the same bytes (85275e9e320a): gfx/interface/relations/relation_wargoal_initiator.dds, gfx/interface/relations/relation_wargoal_receiver.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/interface/relations/relation_wargoal_initiator.dds|85275e9e320a2a4df552e90d4249e302185303cecfebb24e13a5e8f1404280df",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0271. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/mapitems/movearrow_attack.dds",
+   "message": "2 different assets share the same bytes (86e5e7a38310): gfx/mapitems/movearrow_attack.dds, gfx/mapitems/movearrow_support_attack.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/mapitems/movearrow_attack.dds|86e5e7a3831097610d291ea6e151d57195e40214a7cc2e54325e3c0fedab5cf3",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0322. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/mapitems/movearrow_followorders.dds",
+   "message": "2 different assets share the same bytes (f8511cb91c3a): gfx/mapitems/movearrow_followorders.dds, gfx/mapitems/movearrow_move.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/mapitems/movearrow_followorders.dds|f8511cb91c3aedebeb0acc61ebd1f63002a40518dfdad5969ddeabc0130a0ac9",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0323. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/mapitems/movearrow_normals.dds",
+   "message": "2 different assets share the same bytes (515cb1b8f841): gfx/mapitems/movearrow_normals.dds, gfx/mapitems/movearrow_oldmove.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/mapitems/movearrow_normals.dds|515cb1b8f841046f87c229584219f4c93f303fa66364c9641b248d78fb732808",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0324. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/mapitems/movearrow_oldretreat.dds",
+   "message": "3 different assets share the same bytes (f487956a4a33): gfx/mapitems/movearrow_oldretreat.dds, gfx/mapitems/movearrow_retreat.dds, gfx/mapitems/movearrow_withdraw.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/mapitems/movearrow_oldretreat.dds|f487956a4a33b65d571de267ae3ff341d5f944f41a10f4d05ef439fa2dc4de0a",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0325. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_EXACT_DUP",
+   "severity": "error",
+   "path": "gfx/minimap/defensive_ping_btn.dds",
+   "message": "2 different assets share the same bytes (2c13a4b7e444): gfx/minimap/defensive_ping_btn.dds, gfx/minimap/offensive_ping_btn.dds.",
+   "key": "UNIQ_EXACT_DUP|gfx/minimap/defensive_ping_btn.dds|2c13a4b7e4446787c6468b52c44b58a9ccab634c67a40aced2b6119d1c517266",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0326. (Re-keyed 1 November 2026: the luna redraw of the reskin sheets changed the shared bytes; the same assets share them.)"
+  },
+  {
+   "code": "UNIQ_ICON_GAME_CAP",
+   "severity": "error",
+   "path": "common/national_focus",
+   "message": "Icon GFX_focus_zin_fort_wall is used by 46 focuses in the game; the cap is 40.",
+   "key": "UNIQ_ICON_GAME_CAP|common/national_focus|GFX_focus_zin_fort_wall",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0341."
+  },
+  {
+   "code": "UNIQ_ICON_GAME_CAP",
+   "severity": "error",
+   "path": "common/national_focus",
+   "message": "Icon GFX_focus_zin_olive_branch is used by 41 focuses in the game; the cap is 40.",
+   "key": "UNIQ_ICON_GAME_CAP|common/national_focus|GFX_focus_zin_olive_branch",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0351."
+  },
+  {
+   "code": "UNIQ_ICON_PREREQUISITE",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_elvana.txt",
+   "message": "Focus zin_regional_elvana_the_old_strength shares an icon with its prerequisite zin_regional_elvana_when_shadows_reach_the_sun.",
+   "key": "UNIQ_ICON_PREREQUISITE|common/national_focus/zin_regional_elvana.txt|zin_regional_elvana/zin_regional_elvana_the_old_strength",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0392."
+  },
+  {
+   "code": "UNIQ_ICON_PREREQUISITE",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_godland.txt",
+   "message": "Focus zin_regional_godland_the_old_strength shares an icon with its prerequisite zin_regional_godland_when_shadows_reach_the_sun.",
+   "key": "UNIQ_ICON_PREREQUISITE|common/national_focus/zin_regional_godland.txt|zin_regional_godland/zin_regional_godland_the_old_strength",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0396."
+  },
+  {
+   "code": "UNIQ_ICON_PREREQUISITE",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_goodin.txt",
+   "message": "Focus zin_regional_goodin_orchards_and_vines shares an icon with its prerequisite zin_regional_goodin_sun_terraces.",
+   "key": "UNIQ_ICON_PREREQUISITE|common/national_focus/zin_regional_goodin.txt|zin_regional_goodin/zin_regional_goodin_orchards_and_vines",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0398."
+  },
+  {
+   "code": "UNIQ_ICON_PREREQUISITE",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_goodin.txt",
+   "message": "Focus zin_regional_goodin_the_old_strength shares an icon with its prerequisite zin_regional_goodin_when_shadows_reach_the_sun.",
+   "key": "UNIQ_ICON_PREREQUISITE|common/national_focus/zin_regional_goodin.txt|zin_regional_goodin/zin_regional_goodin_the_old_strength",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0400."
+  },
+  {
+   "code": "UNIQ_ICON_PREREQUISITE",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_heaven.txt",
+   "message": "Focus zin_regional_heaven_the_old_strength shares an icon with its prerequisite zin_regional_heaven_when_shadows_reach_the_sun.",
+   "key": "UNIQ_ICON_PREREQUISITE|common/national_focus/zin_regional_heaven.txt|zin_regional_heaven/zin_regional_heaven_the_old_strength",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0401."
+  },
+  {
+   "code": "UNIQ_ICON_PREREQUISITE",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_hengyang.txt",
+   "message": "Focus zin_regional_hengyang_the_old_strength shares an icon with its prerequisite zin_regional_hengyang_when_shadows_reach_the_sun.",
+   "key": "UNIQ_ICON_PREREQUISITE|common/national_focus/zin_regional_hengyang.txt|zin_regional_hengyang/zin_regional_hengyang_the_old_strength",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0403."
+  },
+  {
+   "code": "UNIQ_ICON_PREREQUISITE",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_nara.txt",
+   "message": "Focus zin_regional_nara_island_feasts shares an icon with its prerequisite zin_regional_nara_the_guest_right.",
+   "key": "UNIQ_ICON_PREREQUISITE|common/national_focus/zin_regional_nara.txt|zin_regional_nara/zin_regional_nara_island_feasts",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0418."
+  },
+  {
+   "code": "UNIQ_ICON_PREREQUISITE",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_the_lands_of_light.txt",
+   "message": "Focus zin_regional_the_lands_of_light_orchards_and_vines shares an icon with its prerequisite zin_regional_the_lands_of_light_sun_terraces.",
+   "key": "UNIQ_ICON_PREREQUISITE|common/national_focus/zin_regional_the_lands_of_light.txt|zin_regional_the_lands_of_light/zin_regional_the_lands_of_light_orchards_and_vines",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0427."
+  },
+  {
+   "code": "UNIQ_ICON_PREREQUISITE",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_the_lands_of_light.txt",
+   "message": "Focus zin_regional_the_lands_of_light_the_old_strength shares an icon with its prerequisite zin_regional_the_lands_of_light_when_shadows_reach_the_sun.",
+   "key": "UNIQ_ICON_PREREQUISITE|common/national_focus/zin_regional_the_lands_of_light.txt|zin_regional_the_lands_of_light/zin_regional_the_lands_of_light_the_old_strength",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0428."
+  },
+  {
+   "code": "UNIQ_ICON_PREREQUISITE",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_verde.txt",
+   "message": "Focus zin_regional_verde_island_feasts shares an icon with its prerequisite zin_regional_verde_the_guest_right.",
+   "key": "UNIQ_ICON_PREREQUISITE|common/national_focus/zin_regional_verde.txt|zin_regional_verde/zin_regional_verde_island_feasts",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0435."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_aenor.txt",
+   "message": "Icon GFX_focus_zin_alliance_rings is used by 4 focuses of tree zin_aenor; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_aenor.txt|zin_aenor|GFX_focus_zin_alliance_rings",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0482."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_aenor.txt",
+   "message": "Icon GFX_focus_zin_banner_league is used by 4 focuses of tree zin_aenor; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_aenor.txt|zin_aenor|GFX_focus_zin_banner_league",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0483."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_aenor.txt",
+   "message": "Icon GFX_focus_zin_coin_chest is used by 11 focuses of tree zin_aenor; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_aenor.txt|zin_aenor|GFX_focus_zin_coin_chest",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0484."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_aenor.txt",
+   "message": "Icon GFX_focus_zin_council_table is used by 5 focuses of tree zin_aenor; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_aenor.txt|zin_aenor|GFX_focus_zin_council_table",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0485."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_aenor.txt",
+   "message": "Icon GFX_focus_zin_fort_wall is used by 4 focuses of tree zin_aenor; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_aenor.txt|zin_aenor|GFX_focus_zin_fort_wall",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0486."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_aenor.txt",
+   "message": "Icon GFX_focus_zin_handshake_oath is used by 4 focuses of tree zin_aenor; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_aenor.txt|zin_aenor|GFX_focus_zin_handshake_oath",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0487."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_aenor.txt",
+   "message": "Icon GFX_focus_zin_ledger_coins is used by 5 focuses of tree zin_aenor; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_aenor.txt|zin_aenor|GFX_focus_zin_ledger_coins",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0488."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_aenor.txt",
+   "message": "Icon GFX_focus_zin_scroll_sealed is used by 5 focuses of tree zin_aenor; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_aenor.txt|zin_aenor|GFX_focus_zin_scroll_sealed",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0491."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_aenor.txt",
+   "message": "Icon GFX_focus_zin_sword_shield is used by 4 focuses of tree zin_aenor; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_aenor.txt|zin_aenor|GFX_focus_zin_sword_shield",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0493."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_coldor.txt",
+   "message": "Icon GFX_focus_zin_fort_wall is used by 3 focuses of tree zin_coldor; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_coldor.txt|zin_coldor|GFX_focus_zin_fort_wall",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0497."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_coldor.txt",
+   "message": "Icon GFX_focus_zin_granary is used by 3 focuses of tree zin_coldor; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_coldor.txt|zin_coldor|GFX_focus_zin_granary",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0498."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_coldor.txt",
+   "message": "Icon GFX_focus_zin_handshake_oath is used by 3 focuses of tree zin_coldor; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_coldor.txt|zin_coldor|GFX_focus_zin_handshake_oath",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0499."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_coldor.txt",
+   "message": "Icon GFX_focus_zin_olive_branch is used by 3 focuses of tree zin_coldor; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_coldor.txt|zin_coldor|GFX_focus_zin_olive_branch",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0500."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_coldor.txt",
+   "message": "Icon GFX_focus_zin_sword_shield is used by 4 focuses of tree zin_coldor; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_coldor.txt|zin_coldor|GFX_focus_zin_sword_shield",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0503."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_mirolon.txt",
+   "message": "Icon GFX_focus_zin_beacon is used by 8 focuses of tree zin_mirolon; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_mirolon.txt|zin_mirolon|GFX_focus_zin_beacon",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0572."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_mirolon.txt",
+   "message": "Icon GFX_focus_zin_fort_wall is used by 3 focuses of tree zin_mirolon; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_mirolon.txt|zin_mirolon|GFX_focus_zin_fort_wall",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0573."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_mirolon.txt",
+   "message": "Icon GFX_focus_zin_pass_fort is used by 4 focuses of tree zin_mirolon; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_mirolon.txt|zin_mirolon|GFX_focus_zin_pass_fort",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0576."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_mirolon.txt",
+   "message": "Icon GFX_focus_zin_scout_lantern is used by 4 focuses of tree zin_mirolon; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_mirolon.txt|zin_mirolon|GFX_focus_zin_scout_lantern",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0577."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_mirolon.txt",
+   "message": "Icon GFX_focus_zin_warden_crown is used by 3 focuses of tree zin_mirolon; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_mirolon.txt|zin_mirolon|GFX_focus_zin_warden_crown",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0578."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_elvana.txt",
+   "message": "Icon GFX_focus_zin_sunhot_spear is used by 3 focuses of tree zin_regional_elvana; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_regional_elvana.txt|zin_regional_elvana|GFX_focus_zin_sunhot_spear",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0620."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_godland.txt",
+   "message": "Icon GFX_focus_zin_sunhot_spear is used by 3 focuses of tree zin_regional_godland; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_regional_godland.txt|zin_regional_godland|GFX_focus_zin_sunhot_spear",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0626."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_heaven.txt",
+   "message": "Icon GFX_focus_zin_sunhot_spear is used by 3 focuses of tree zin_regional_heaven; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_regional_heaven.txt|zin_regional_heaven|GFX_focus_zin_sunhot_spear",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0630."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_hengyang.txt",
+   "message": "Icon GFX_focus_zin_sunhot_spear is used by 3 focuses of tree zin_regional_hengyang; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_regional_hengyang.txt|zin_regional_hengyang|GFX_focus_zin_sunhot_spear",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0632."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_nara.txt",
+   "message": "Icon GFX_focus_zin_ship_voyage is used by 3 focuses of tree zin_regional_nara; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_regional_nara.txt|zin_regional_nara|GFX_focus_zin_ship_voyage",
+   "reason": "Needs new image-generated art: docs/plans/zin-art/pending_from_integration.md, row P0655."
+  },
+  {
+   "code": "PROV_NO_GENERATION",
+   "severity": "error",
+   "path": "art/source/ui/topbar/b232_seat_lit.png",
+   "message": "no generation record for art/source/ui/topbar/b232_seat_lit.png (affects 20 shipped files, for example gfx/interface/zin/topbar/air.dds).",
+   "key": "PROV_NO_GENERATION|art/source/ui/topbar/b232_seat_lit.png|no generation record for art/source/ui/topbar/b232_seat_lit.png",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (the picture is generated, ledger key topbar_b232_seat_lit-v1; its provenance line lacks the prompt)."
+  },
+  {
+   "code": "PROV_REF_OUTSIDE",
+   "severity": "error",
+   "path": "art/source/ui/map_chrome/chrome_e_sheet.png",
+   "message": "ui-map_chrome-chrome_e_sheet-v1 references docs/plans/interface_r3/lane_a/concept_map_chrome_c-v1.jpg (subject_anchor), outside art/source/ (affects 4 shipped files, for example gfx/interface/zin/kit/message_scroll.dds).",
+   "key": "PROV_REF_OUTSIDE|art/source/ui/map_chrome/chrome_e_sheet.png|ui-map_chrome-chrome_e_sheet-v1 references docs/plans/interface_r3/lane_a/concept_map_chrome_c-v1.jpg (subject_anchor), ",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: UI design lane (map chrome E provenance reference)."
+  },
+  {
+   "code": "PROV_REF_OUTSIDE",
+   "severity": "error",
+   "path": "art/source/ui/sea_panel/naval_access_rule_highlight.png",
+   "message": "sea_panel.naval_access_rule_highlight references gfx/interface/naval_invasion_progress_frame.dds (style_anchor), outside art/source/ (affects 1 shipped file, for example gfx/interface/strategicnavy/naval_access_rule_highlight.dds).",
+   "key": "PROV_REF_OUTSIDE|art/source/ui/sea_panel/naval_access_rule_highlight.png|sea_panel.naval_access_rule_highlight references gfx/interface/naval_invasion_progress_frame.dds (style_anchor), outside",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (sea panel provenance references)."
+  },
+  {
+   "code": "PROV_REF_OUTSIDE",
+   "severity": "error",
+   "path": "art/source/ui/sea_panel/naval_access_rule_highlight.png",
+   "message": "sea_panel.naval_access_rule_highlight references gfx/interface/production_progressbar_frame2.dds (style_anchor), outside art/source/ (affects 1 shipped file, for example gfx/interface/strategicnavy/naval_access_rule_highlight.dds).",
+   "key": "PROV_REF_OUTSIDE|art/source/ui/sea_panel/naval_access_rule_highlight.png|sea_panel.naval_access_rule_highlight references gfx/interface/production_progressbar_frame2.dds (style_anchor), outside",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (sea panel provenance references)."
+  },
+  {
+   "code": "PROV_REF_OUTSIDE",
+   "severity": "error",
+   "path": "art/source/ui/sea_panel/naval_access_rule_highlight.png",
+   "message": "sea_panel.naval_access_rule_highlight references gfx/interface/small_flag_frame_thin2.dds (style_anchor), outside art/source/ (affects 1 shipped file, for example gfx/interface/strategicnavy/naval_access_rule_highlight.dds).",
+   "key": "PROV_REF_OUTSIDE|art/source/ui/sea_panel/naval_access_rule_highlight.png|sea_panel.naval_access_rule_highlight references gfx/interface/small_flag_frame_thin2.dds (style_anchor), outside art/so",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (sea panel provenance references)."
+  },
+  {
+   "code": "PROV_REF_OUTSIDE",
+   "severity": "error",
+   "path": "art/source/ui/sea_panel/naval_access_rule_highlight.png",
+   "message": "sea_panel.naval_access_rule_highlight references gfx/interface/small_pol_piechart_frame.dds (style_anchor), outside art/source/ (affects 1 shipped file, for example gfx/interface/strategicnavy/naval_access_rule_highlight.dds).",
+   "key": "PROV_REF_OUTSIDE|art/source/ui/sea_panel/naval_access_rule_highlight.png|sea_panel.naval_access_rule_highlight references gfx/interface/small_pol_piechart_frame.dds (style_anchor), outside art/",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (sea panel provenance references)."
+  },
+  {
+   "code": "PROV_REF_OUTSIDE",
+   "severity": "error",
+   "path": "art/source/ui/sea_panel/sunk_ships_button.png",
+   "message": "sea_panel.sunk_ships_button references gfx/interface/button_123x34.dds (style_anchor), outside art/source/ (affects 1 shipped file, for example gfx/interface/sunk_ships_button.dds).",
+   "key": "PROV_REF_OUTSIDE|art/source/ui/sea_panel/sunk_ships_button.png|sea_panel.sunk_ships_button references gfx/interface/button_123x34.dds (style_anchor), outside art/source/",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (sea panel provenance references)."
+  },
+  {
+   "code": "PROV_REF_OUTSIDE",
+   "severity": "error",
+   "path": "art/source/ui/sea_panel/sunk_ships_button.png",
+   "message": "sea_panel.sunk_ships_button references gfx/interface/button_strategic_air_sort.dds (style_anchor), outside art/source/ (affects 1 shipped file, for example gfx/interface/sunk_ships_button.dds).",
+   "key": "PROV_REF_OUTSIDE|art/source/ui/sea_panel/sunk_ships_button.png|sea_panel.sunk_ships_button references gfx/interface/button_strategic_air_sort.dds (style_anchor), outside art/source/",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (sea panel provenance references)."
+  },
+  {
+   "code": "PROV_REF_OUTSIDE",
+   "severity": "error",
+   "path": "art/source/ui/sea_panel/sunk_ships_button.png",
+   "message": "sea_panel.sunk_ships_button references gfx/interface/button_type_9.dds (style_anchor), outside art/source/ (affects 1 shipped file, for example gfx/interface/sunk_ships_button.dds).",
+   "key": "PROV_REF_OUTSIDE|art/source/ui/sea_panel/sunk_ships_button.png|sea_panel.sunk_ships_button references gfx/interface/button_type_9.dds (style_anchor), outside art/source/",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (sea panel provenance references)."
+  },
+  {
+   "code": "PROV_REF_OUTSIDE",
+   "severity": "error",
+   "path": "art/source/ui/sea_panel/sunk_ships_button.png",
+   "message": "sea_panel.sunk_ships_button references gfx/interface/buttons/placeholder_plus.dds (style_anchor), outside art/source/ (affects 1 shipped file, for example gfx/interface/sunk_ships_button.dds).",
+   "key": "PROV_REF_OUTSIDE|art/source/ui/sea_panel/sunk_ships_button.png|sea_panel.sunk_ships_button references gfx/interface/buttons/placeholder_plus.dds (style_anchor), outside art/source/",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (sea panel provenance references)."
+  },
+  {
+   "code": "UNIQ_ICON_GAME_CAP",
+   "severity": "error",
+   "path": "common/national_focus",
+   "message": "Icon GFX_focus_zin_council_table is used by 44 focuses in the game; the cap is 40.",
+   "key": "UNIQ_ICON_GAME_CAP|common/national_focus|GFX_focus_zin_council_table",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (split council_table)."
+  },
+  {
+   "code": "UNIQ_ICON_PREREQUISITE",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_mora.txt",
+   "message": "Focus zin_regional_mora_the_drak_letter shares an icon with its prerequisite zin_regional_mora_the_furnace_protested.",
+   "key": "UNIQ_ICON_PREREQUISITE|common/national_focus/zin_regional_mora.txt|zin_regional_mora/zin_regional_mora_the_drak_letter",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (the badges of the Drak, Mora and Ostoroth trees)."
+  },
+  {
+   "code": "UNIQ_ICON_PREREQUISITE",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_mora.txt",
+   "message": "Focus zin_regional_mora_the_memory_of_the_breaking shares an icon with its prerequisite zin_regional_mora_the_year_of_steam_remembered.",
+   "key": "UNIQ_ICON_PREREQUISITE|common/national_focus/zin_regional_mora.txt|zin_regional_mora/zin_regional_mora_the_memory_of_the_breaking",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (the badges of the Drak, Mora and Ostoroth trees)."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_drak.txt",
+   "message": "Icon GFX_focus_zin_forge_anvil is used by 3 focuses of tree zin_regional_drak; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_regional_drak.txt|zin_regional_drak|GFX_focus_zin_forge_anvil",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (the badges of the Drak, Mora and Ostoroth trees)."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_drak.txt",
+   "message": "Icon GFX_focus_zin_mine_cart is used by 3 focuses of tree zin_regional_drak; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_regional_drak.txt|zin_regional_drak|GFX_focus_zin_mine_cart",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (the badges of the Drak, Mora and Ostoroth trees)."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_mora.txt",
+   "message": "Icon GFX_focus_zin_book_lore is used by 3 focuses of tree zin_regional_mora; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_regional_mora.txt|zin_regional_mora|GFX_focus_zin_book_lore",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (the badges of the Drak, Mora and Ostoroth trees)."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_mora.txt",
+   "message": "Icon GFX_focus_zin_censer is used by 3 focuses of tree zin_regional_mora; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_regional_mora.txt|zin_regional_mora|GFX_focus_zin_censer",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (the badges of the Drak, Mora and Ostoroth trees)."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_mora.txt",
+   "message": "Icon GFX_focus_zin_fishing_boats is used by 5 focuses of tree zin_regional_mora; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_regional_mora.txt|zin_regional_mora|GFX_focus_zin_fishing_boats",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (the badges of the Drak, Mora and Ostoroth trees)."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_mora.txt",
+   "message": "Icon GFX_focus_zin_guild_hall is used by 3 focuses of tree zin_regional_mora; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_regional_mora.txt|zin_regional_mora|GFX_focus_zin_guild_hall",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (the badges of the Drak, Mora and Ostoroth trees)."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_mora.txt",
+   "message": "Icon GFX_focus_zin_handshake_oath is used by 3 focuses of tree zin_regional_mora; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_regional_mora.txt|zin_regional_mora|GFX_focus_zin_handshake_oath",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (the badges of the Drak, Mora and Ostoroth trees)."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_ostoroth.txt",
+   "message": "Icon GFX_focus_zin_censer is used by 4 focuses of tree zin_regional_ostoroth; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_regional_ostoroth.txt|zin_regional_ostoroth|GFX_focus_zin_censer",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (the badges of the Drak, Mora and Ostoroth trees)."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_ostoroth.txt",
+   "message": "Icon GFX_focus_zin_granary is used by 3 focuses of tree zin_regional_ostoroth; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_regional_ostoroth.txt|zin_regional_ostoroth|GFX_focus_zin_granary",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (the badges of the Drak, Mora and Ostoroth trees)."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_ostoroth.txt",
+   "message": "Icon GFX_focus_zin_handshake_oath is used by 3 focuses of tree zin_regional_ostoroth; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_regional_ostoroth.txt|zin_regional_ostoroth|GFX_focus_zin_handshake_oath",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (the badges of the Drak, Mora and Ostoroth trees)."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_ostoroth.txt",
+   "message": "Icon GFX_focus_zin_ledger_coins is used by 3 focuses of tree zin_regional_ostoroth; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_regional_ostoroth.txt|zin_regional_ostoroth|GFX_focus_zin_ledger_coins",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (the badges of the Drak, Mora and Ostoroth trees)."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_ostoroth.txt",
+   "message": "Icon GFX_focus_zin_miracle_light is used by 3 focuses of tree zin_regional_ostoroth; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_regional_ostoroth.txt|zin_regional_ostoroth|GFX_focus_zin_miracle_light",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (the badges of the Drak, Mora and Ostoroth trees)."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_ostoroth.txt",
+   "message": "Icon GFX_focus_zin_two_crowns is used by 3 focuses of tree zin_regional_ostoroth; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_regional_ostoroth.txt|zin_regional_ostoroth|GFX_focus_zin_two_crowns",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (the badges of the Drak, Mora and Ostoroth trees)."
+  },
+  {
+   "code": "UNIQ_ICON_TREE_CAP",
+   "severity": "error",
+   "path": "common/national_focus/zin_regional_ostoroth.txt",
+   "message": "Icon GFX_focus_zin_university_hall is used by 3 focuses of tree zin_regional_ostoroth; the cap is 2.",
+   "key": "UNIQ_ICON_TREE_CAP|common/national_focus/zin_regional_ostoroth.txt|zin_regional_ostoroth|GFX_focus_zin_university_hall",
+   "reason": "Accepted by the ZIN lead on 4 December 2026 for that day's build; clears by the next build. Owner: assets lead (the badges of the Drak, Mora and Ostoroth trees)."
+  }
+ ]
+}

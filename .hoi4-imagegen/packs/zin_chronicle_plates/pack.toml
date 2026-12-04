@@ -1,0 +1,48 @@
+schema = 1
+name = "zin_chronicle_plates"
+description = "Opaque painted plates of the Chronicle of Aoaz (864 x 324 band, shown at 432 x 144 on the page), in the style of the accepted Chronicle plates."
+
+[families.gui_texture]
+look = "painted dark-fantasy strategy-game illustration matching the attached Chronicle plates: rich oil-paint texture, soft dramatic light, muted earthy palette, fine detail, calm wide panoramic composition filling the whole picture edge to edge"
+form = [
+    "A very wide panoramic painted illustration for a chronicle, a history book of the world, {w}x{h} pixels, filling the whole picture edge to edge with no border.",
+    "One clear main subject in the middle of the picture, readable when the picture is shown at half size; nothing important near the top and bottom edges.",
+    "Any people are small, seen from a distance or from behind, with no face in close view.",
+]
+negative = [
+    "text",
+    "letters, numbers or runes",
+    "a frame or border",
+    "labels or a signature",
+    "a user-interface element",
+    "a modern object",
+    "a god in human form, a figure standing for a god, or a halo",
+    "a drawn checkerboard pattern",
+]
+canvas = [
+    864,
+    324,
+]
+
+[families.gui_texture.processing]
+fill_canvas = true
+
+[[families.gui_texture.references]]
+path = "art/source/chronicle/plates/cat_order.png"
+sha256 = "3b83609506e0c741e385270ad8085bb783cf32c27b836d1e4ad31912c4e57bc7"
+note = "accepted Chronicle plate, gpt-6-luna, ZIN's own art"
+
+[[families.gui_texture.references]]
+path = "art/source/chronicle/plates/glernaen.png"
+sha256 = "6df945d0eb475093fa7e7ec9d36091bb74caa8feac42d8e5ae7688d23537e3c9"
+note = "accepted Chronicle plate, gpt-6-luna, ZIN's own art"
+
+[[families.gui_texture.references]]
+path = "art/source/chronicle/plates/cat_lands.png"
+sha256 = "0a9fc343cee2c2f65ff6acfa782825ecc1c654cf2a7ee4fb1c762b71c3630e4e"
+note = "accepted Chronicle plate, gpt-6-luna, ZIN's own art"
+
+[[families.gui_texture.references]]
+path = "art/source/chronicle/plates/cat_realms.png"
+sha256 = "6387dafba6455c9f9a4b6ce94b41984b8ce67ab1d4eb1f4a11849700ede88ed9"
+note = "accepted Chronicle plate, gpt-6-luna, ZIN's own art"

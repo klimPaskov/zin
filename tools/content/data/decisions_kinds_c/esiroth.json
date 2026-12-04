@@ -1,0 +1,129 @@
+{
+ "schema": 1,
+ "groups": [
+  {
+   "tree": "shared_esiroth",
+   "category": {
+    "id": "zin_kind_esiroth_herds",
+    "icon": "GFX_idea_zin_herds",
+    "priority": 5,
+    "name": "The Herds and the Grass",
+    "desc": "The riders keep their year by the herds: the count of the mares in spring, the long circuit of the plains, the hiring fires on the border and the grazing round. Each deed is open once its focus is taken, and each one adds to the wealth of the herds.",
+    "visible": [
+     "has_country_flag = zin_shared_esiroth_herded"
+    ]
+   },
+   "loc": {
+    "zin_kind_esiroth_count_rested_tt": "The herds have not been counted in the last six months.",
+    "zin_kind_esiroth_circuit_rested_tt": "No circuit has been ridden in the last six months.",
+    "zin_kind_esiroth_hire_rested_tt": "No band has been hired out in the last six months.",
+    "zin_kind_esiroth_round_rested_tt": "No grazing round has been ridden in the last six months.",
+    "zin_kind_esiroth_mares_tt": "The herds number more than twenty mares."
+   },
+   "decisions": [
+    {
+     "id": "zin_kind_esiroth_count_the_herds",
+     "icon": "GFX_idea_zin_heir_rolls",
+     "name": "Count the Herds",
+     "desc": "At the spring the herds are driven past the standing stone and counted by the old mares, and every foal gets a braid and a name. The count is argued over for a week and then written down.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_esiroth_kin_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_esiroth_count_rested_tt\n\tNOT = { has_country_flag = zin_kind_esiroth_herds_counted }\n}"
+     ],
+     "complete_effect": [
+      "add_manpower = 200",
+      "add_to_variable = { zin_esiroth_mares = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_esiroth_mare_line }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_esiroth_stallion_line }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_esiroth_herd_kin }\n\tadd_to_variable = { zin_esiroth_mares = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_esiroth_herds_counted\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8"
+     ]
+    },
+    {
+     "id": "zin_kind_esiroth_ride_the_long_circuit",
+     "icon": "GFX_idea_zin_horse_cavalry",
+     "name": "Ride the Long Circuit",
+     "desc": "The swift herd rides the whole grassland from the northern ford to the southern spring and back, in a week, and the border posts it passes on the way are very polite.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_esiroth_speed_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_esiroth_circuit_rested_tt\n\tNOT = { has_country_flag = zin_kind_esiroth_circuit_ridden }\n}"
+     ],
+     "complete_effect": [
+      "army_experience = 10",
+      "add_war_support = 0.05",
+      "add_to_variable = { zin_esiroth_mares = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_esiroth_light_riders }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_esiroth_lancer_herds }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_esiroth_steppe_speed }\n\tadd_to_variable = { zin_esiroth_mares = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_esiroth_circuit_ridden\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8",
+      "modifier = {\n\tadd = 10\n\thas_war = yes\n}"
+     ]
+    },
+    {
+     "id": "zin_kind_esiroth_hire_out_a_band",
+     "icon": "GFX_idea_zin_war_drums",
+     "name": "Hire Out a Band",
+     "desc": "A band rides to a paymaster with a notched stick and a fair price, and rides home at the first frost with the coin in the saddlebags and the stories in the head.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_esiroth_spears_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_esiroth_hire_rested_tt\n\tNOT = { has_country_flag = zin_kind_esiroth_band_hired }\n}",
+      "has_manpower > 400"
+     ],
+     "complete_effect": [
+      "army_experience = 10",
+      "add_manpower = -200",
+      "add_to_variable = { zin_esiroth_mares = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_esiroth_sworn_for_a_season }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_esiroth_sworn_for_a_cause }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_esiroth_hired_host }\n\tadd_to_variable = { zin_esiroth_mares = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_esiroth_band_hired\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 6",
+      "modifier = {\n\tadd = 10\n\tNOT = { has_war = yes }\n}"
+     ]
+    },
+    {
+     "id": "zin_kind_esiroth_ride_the_grazing_round",
+     "icon": "GFX_idea_zin_farm_sowing",
+     "name": "Ride the Grazing Round",
+     "desc": "The herds ride the whole border grass in the old order, from the first spring to the last pasture, and for a month the people who live along it keep their children indoors.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_esiroth_grazing_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_esiroth_round_rested_tt\n\tNOT = { has_country_flag = zin_kind_esiroth_round_ridden }\n}",
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_esiroth_mares_tt\n\tcheck_variable = { zin_esiroth_mares > 20 }\n}"
+     ],
+     "complete_effect": [
+      "add_war_support = 0.05",
+      "army_experience = 15",
+      "add_stability = -0.05",
+      "add_to_variable = { zin_esiroth_mares = 5 }",
+      "set_country_flag = {\n\tflag = zin_kind_esiroth_round_ridden\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 5",
+      "modifier = {\n\tadd = 10\n\thas_stability > 0.6\n}"
+     ]
+    }
+   ]
+  }
+ ]
+}

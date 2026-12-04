@@ -1,0 +1,105 @@
+{
+ "schema": "zin-holdings/1",
+ "decision": "K101 (owner, 9 November 2026): colonies. Aenor holds a crown port on the West Lands shore and Corogon as its chartered dominion; Lerendor, the western merchant leagues (Saopon, Corogon), the Tritons Islands sailors (Benan, Fineger, Santon) and the Streimai tide-folk (Vatolt, Tamoyyan) hold overseas ports or settlements.",
+ "note": "modules/holdings.mjs reads the map lane's record tools/politics/data/realm_holdings.json (the holding states of the map in the mod; ids renumber with every map write) and this file (everything else). Who holds a colony is the owner's decision; the coasts are the map lane's proposal; every root, claim, sea-road and number here is proposed until the owner accepts it. One state per holder is its port: the holding state with the most coastal provinces (then the lowest id). The port gets the naval base and the supply hub at the start, and the claimant's claim; every holding state answers zin_is_overseas_holding.",
+ "port": {
+  "navalBase": 2,
+  "supplyNode": 1
+ },
+ "reinforce": {
+  "navalBase": 1,
+  "infrastructure": 1
+ },
+ "holders": [
+  {
+   "tag": "AEN",
+   "holding": "the crown port in the West",
+   "claimant": "WEN",
+   "claimWhy": "The port stands on Wennarith's shore at the east end of the Varnondor crescent; the clans call it the stolen quay.",
+   "seaRoad": "the crossing of the central sea from Aenor Isle to the western shore",
+   "root": "The last of Aenor's First Age trade stations in the West. Aenoran ships watered here on the crossing to the western shore; when the colonies frayed after 1A 800 the crown kept this one quay because its fleet could always reach it and its harbour-reeves swore to the crown and not to a governor.",
+   "names": { "state": "a plain Aenoran English name (K102): the crown's quay", "port": "a plain Aenoran English name (K102): the king's harbour, the last station" },
+   "touch": { "tree": "aenor", "focus": "sea_trade", "text": "The crown port in the West is given a larger harbour and a better road." }
+  },
+  {
+   "tag": "LER",
+   "holding": "the pilots' quay on the Middle Lands shore",
+   "claimant": "FOT",
+   "claimWhy": "The quay was Fotan's shore before the Leren captains kept it, and Fotan pays its toll to this day.",
+   "seaRoad": "the Narrow Strait",
+   "root": "Under the Ship-Bond the Leren captains led Aenor's hulls through the shoaled strait behind a sounding whale. Lerendor kept the pilots' quay on the Middle Lands shore where the whales are watched, and its strait fleet still puts in there.",
+   "names": { "state": "Leren speech: the watchers' shore", "port": "Leren speech: the whale quay" },
+   "touch": { "tree": "lerendor", "focus": "fleets_of_the_strait", "text": "The strait quay on the Middle Lands shore is given a larger harbour and a better road." }
+  },
+  {
+   "tag": "SAO",
+   "holding": "the guild counting-house on the Great Isle",
+   "claimant": "VER",
+   "claimWhy": "The counting-house stands on the Great Isle shore that Verde holds for its own.",
+   "seaRoad": "the southern road of spice and dye from the Kulolo mouth to the isles of the south",
+   "root": "The guilds of the Kulolo mouth buy dye-wood and spice in the isles of the south. Their counting-house on the Great Isle is a walled yard of warehouses and a quay, kept by a guild factor who answers to the Saopon league and not to any island lord.",
+   "names": { "state": "western guild speech: the counting-house shore", "port": "western guild speech: the dye quay" },
+   "touch": { "tree": "shared_west_lands", "focus": "the_harbour", "text": "Our counting-house beyond the sea is given a larger harbour and a better road." }
+  },
+  {
+   "tag": "CRG",
+   "holding": "the consuls' counting-house in the isles of the south",
+   "claimant": "NGI",
+   "claimWhy": "The counting-house stands on Ngiruwa's shore, below the Light Forests where the moth-folk spin.",
+   "seaRoad": "Corogon's southern trade in spice, silk and sugar",
+   "root": "Corogon's consuls buy the red silk of the Ngiruwa spinners, which does not fade, and sell it in every western market. Their counting-house below the Light Forests is a quay and a warehouse with a consul of its own, and its ships sail under Corogon's flag and the crown's charter.",
+   "names": { "state": "western guild speech: the silk shore", "port": "western guild speech: the consuls' quay" },
+   "touch": { "tree": "regional_corogon", "focus": "southern_trade", "text": "The consuls' counting-house in the isles of the south is given a larger harbour and a better road." }
+  },
+  {
+   "tag": "BEN",
+   "holding": "the corsair haven on the western coast",
+   "claimant": "TUM",
+   "claimWhy": "The haven stands on the coast that Tumm-Melk holds, and its folk have never been paid for it.",
+   "seaRoad": "the corsair road between the arcs and the western coast",
+   "root": "The Sea-Roads league leased harbours on the coasts of the West Lands (established). When the Grey Breath emptied the outer isles the corsairs took the league's harbours, and Benan's captains kept this one on the western coast, where the Ransom Tide is the law of the quay.",
+   "names": { "state": "corsair speech: the black-sail shore", "port": "corsair speech: the ransom quay" },
+   "touch": { "tree": "shared_tritons_islands", "focus": "the_sea_watch", "text": "Our haven beyond the sea is given a larger harbour and a better road." }
+  },
+  {
+   "tag": "FNG",
+   "holding": "the pilots' stations on the Cold Lands shore",
+   "claimant": null,
+   "claimWhy": "The stations are Fineger's own shore land, held since the Sea-Roads league; no realm holds a claim on them at the start.",
+   "seaRoad": "the old sea-road from the Cold Lands ports to the isles of the south",
+   "root": "The Sea-Roads league leased harbours on the coasts of the Cold Lands (established). When the league ended in 2A 904 the chart-islanders of Fineger kept the pilots' stations there, and their pilots still bring ships down the old road to the isles.",
+   "names": { "state": "chart-islander speech: the pilots' shore", "port": "chart-islander speech: the station quay" },
+   "touch": { "tree": "shared_tritons_islands", "focus": "the_sea_watch", "text": "Our stations beyond the sea are given a larger harbour and a better road." }
+  },
+  {
+   "tag": "SNT",
+   "holding": "the wintering harbour on the Sun coast",
+   "claimant": "SOY",
+   "claimWhy": "The harbour stands on Soyano's coast, which tolerates the corsairs for their trade and has never given them the land.",
+   "seaRoad": "the corsairs' long run south to the Lands of the Sun",
+   "root": "Santon's captains winter on the Sun coast, far from the fleets they rob, and sell their prizes there. The settlement is a quay, a market and a burying ground, and Soyano's harbour-lords take their due and ask nothing about the cargo.",
+   "names": { "state": "corsair speech: the winter shore", "port": "corsair speech: the prize market" },
+   "touch": { "tree": "shared_tritons_islands", "focus": "the_sea_watch", "text": "Our harbour beyond the sea is given a larger harbour and a better road." }
+  },
+  {
+   "tag": "VAT",
+   "holding": "the tide halls on the Cold Lands shore",
+   "claimant": null,
+   "claimWhy": "The halls are Vatolt's own shore land across from Lochvait; no realm holds a claim on them at the start.",
+   "seaRoad": "the straits of the Cold Lands coast that the tide-folk pilot",
+   "root": "The tide-folk of Lochvait keep halls half under the sea on the shore across from their isle. They claim every wreck the tide gives up there and pilot every strait of that coast, and the shore folk pay them for the pilotage.",
+   "names": { "state": "Tide Speech: the hall shore", "port": "Tide Speech: the pilots' hall" },
+   "touch": { "tree": "shared_streimai", "focus": "harbour_chain", "text": "Our tide halls beyond the sea are given a larger harbour and a better road." }
+  },
+  {
+   "tag": "TAM",
+   "holding": "the tide hall on the Sun coast",
+   "claimant": "ELV",
+   "claimWhy": "The hall stands on Elvana's coast, whose sun elves count the reef their own.",
+   "seaRoad": "the reef passages into the harbours of the Sun coast",
+   "root": "The pilots of Tamoyyan's reef ring guide ships through the reefs into the harbours of the Sun coast, and they keep a tide hall on that coast where the reef meets the land. Elvana's harbours need the pilots and do not like them.",
+   "names": { "state": "Tide Speech: the reef shore", "port": "Tide Speech: the steering hall" },
+   "touch": { "tree": "shared_streimai", "focus": "harbour_chain", "text": "Our tide hall beyond the sea is given a larger harbour and a better road." }
+  }
+ ]
+}

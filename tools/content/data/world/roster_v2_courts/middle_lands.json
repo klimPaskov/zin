@@ -1,0 +1,2330 @@
+{
+ "land": "middle_lands",
+ "source": "worker 3 (Middle Lands lane), 22 November 2026; middle_lands.md section 12.2 for the realms",
+ "realms": {
+  "vothrim": {
+   "advisors": [
+    {
+     "id": "zin_vothrim_ansel",
+     "name": "Ansel, Keeper of the Slate Charter",
+     "given": "Ansel",
+     "office": "Keeper of the Slate Charter",
+     "gender": "male",
+     "people": "men",
+     "born": 6748,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_trait_keeper_of_rolls"
+     ],
+     "role": "Keeps the slope's copy of the Slate Charter in a lead case and the tally of every cartload of slate that has roofed Parim since Aen; he reads both aloud to any lawyer who comes up the valley.",
+     "portrait": "A stooped man of sixty with slate dust worked into the creases of his knuckles, a battered lead charter-case on a strap across his chest; he looks past the viewer at a document he is not holding.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_vothrim_matten",
+     "name": "Matten of the Galleries",
+     "given": "Matten",
+     "office": "Keeper of the Cold Galleries",
+     "gender": "male",
+     "people": "men",
+     "born": 6757,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_sage"
+     ],
+     "role": "Keeps the quarry galleries where the apples winter and where the hunted scholars hid in the Great Hunt; what the scholars left behind in the rock he copies by lamplight and shows to no one from Parim.",
+     "portrait": "A pale, short-sighted man in a quarryman's leather apron over a scholar's faded gown, a horn lantern in one hand and a wax tablet in the other, lit from below in a dark gallery.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_vothrim_ostan",
+     "name": "Ostan, Warden of the Quarry Roads",
+     "given": "Ostan",
+     "office": "Warden of the Quarry Roads",
+     "gender": "male",
+     "people": "men",
+     "born": 6752,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_road_warden"
+     ],
+     "role": "Keeps the slate roads down the valleys open in every season; the same carts that carry slate carry the slope's levy when the beacons are lit.",
+     "portrait": "A broad, weathered carter-lord with a split lip long healed, a slate-grey cloak with a sheepskin collar, reins knotted round one wrist.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_vothrim_rennel",
+     "name": "Rennel, Captain of the Slate Companies",
+     "given": "Rennel",
+     "office": "Captain of the Slate Companies",
+     "gender": "male",
+     "people": "men",
+     "born": 6764,
+     "type": "corps_commander",
+     "skill": {
+      "level": 3,
+      "attack": 2,
+      "defense": 3,
+      "planning": 3,
+      "logistics": 2
+     },
+     "traits": [
+      "hill_fighter",
+      "trait_mountaineer"
+     ],
+     "role": "Leads the quarry gangs when they put down the wedges and take up spears; he knows every ledge of the slope and fights from above.",
+     "portrait": "A wiry, sun-dark quarryman of forty in a plain mail shirt under a slate-dusted tabard, a short spear on his shoulder, squinting up a hillside.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_vothrim_hamel",
+     "name": "Hamel of Orvalen, Captain of the Orchard Levy",
+     "given": "Hamel",
+     "office": "Captain of the Orchard Levy",
+     "gender": "male",
+     "people": "men",
+     "born": 6770,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 2
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "An orchard-holder of the deepest valley who drills the farmers' levy between the harvests and sends it home again before the apples fall.",
+     "portrait": "A heavy-handed farmer in a padded jack with apple-wood buttons, a billhook through his belt, a cut on his cheek from a branch.",
+     "canon": "P"
+    }
+   ]
+  },
+  "sarenor": {
+   "advisors": [
+    {
+     "id": "zin_sarenor_ulmen",
+     "name": "Ulmen, Master of the Oil Ledger",
+     "given": "Ulmen",
+     "office": "Master of the Oil Ledger",
+     "gender": "male",
+     "people": "men",
+     "born": 6750,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Sells the guild's beast-oil, bone and leather to Parim's lamp-makers and keeps the ledger of who owes the guild for what; the guild's charter rests on his columns adding up.",
+     "portrait": "A heavy man with oil-darkened hands and a fur-lined coat, a fat ledger bound in sea-beast leather under his arm, eyes on a figure only he can see.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_sarenor_osmon",
+     "name": "Osmon, Master of the Boats",
+     "given": "Osmon",
+     "office": "Master of the Boats",
+     "gender": "male",
+     "people": "men",
+     "born": 6744,
+     "slot": "navy_chief",
+     "traits": [
+      "zin_adv_master_of_ships"
+     ],
+     "role": "Chooses the boats that go out on the Sea of Monsters and the crews that sail them, and has buried more harpooners than any man living.",
+     "portrait": "An old boat-master missing two fingers of his left hand, grey beard salt-stiff, a sealskin hood thrown back, looking out to sea through rain.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_sarenor_sirel",
+     "name": "Sirel the Beast-Reader",
+     "given": "Sirel",
+     "office": "Reader of the Waters",
+     "gender": "male",
+     "people": "men",
+     "born": 6749,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_weather_reader"
+     ],
+     "role": "Reads the water for the passage of the great beasts and tells the guild which months the harbours are safe; in forty years he has been wrong twice.",
+     "portrait": "A gaunt, hollow-cheeked man in a stained oilskin with strings of carved bone at his neck, kneeling on a wet jetty with his palm flat on the water.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_sarenor_bertel",
+     "name": "Bertel, First Harpooner",
+     "given": "Bertel",
+     "office": "First Harpooner",
+     "gender": "male",
+     "people": "men",
+     "born": 6765,
+     "type": "navy_leader",
+     "skill": {
+      "level": 3,
+      "attack": 4,
+      "defense": 2,
+      "maneuvering": 3,
+      "coordination": 2
+     },
+     "traits": [
+      "bold",
+      "blue_water_expert"
+     ],
+     "role": "Leads the boats out when the guild hunts and when it must fight; he has struck a beast longer than his own boat and towed it home.",
+     "portrait": "A rope-scarred harpooner in a sealskin jerkin, a coil of line over his shoulder and a harpoon taller than he is, rain running off his brow.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_sarenor_hendel",
+     "name": "Hendel of Edirel, Captain of the Reef Gate",
+     "given": "Hendel",
+     "office": "Captain of the Reef Gate",
+     "gender": "male",
+     "people": "men",
+     "born": 6771,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Keeps the reef gate of the island harbour and the guild-men who hold its walls; he has never had to hold them against men.",
+     "portrait": "A stocky harbour guard in a salt-crusted leather coat and an old iron helm, a boat-hook in place of a spear.",
+     "canon": "P"
+    }
+   ]
+  },
+  "ardelon": {
+   "advisors": [
+    {
+     "id": "zin_ardelon_lomen",
+     "name": "Lomen, Keeper of the Bond",
+     "given": "Lomen",
+     "office": "Keeper of the Ardelon Bond",
+     "gender": "male",
+     "people": "men",
+     "born": 6746,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Keeps the Ardelon Bond and the account of what the crown still owes on it, and reminds every new king's envoy of the sum before he asks for anything.",
+     "portrait": "A lean, grey merchant-councillor in a dark felt gown of Konori make, a sealed bond-scroll in a silver tube at his belt, mouth set in a patient line.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_ardelon_edmon",
+     "name": "Edmon, Master of the Strait Yards",
+     "given": "Edmon",
+     "office": "Master of the Strait Yards",
+     "gender": "male",
+     "people": "men",
+     "born": 6754,
+     "slot": "navy_chief",
+     "traits": [
+      "zin_adv_master_of_ships"
+     ],
+     "role": "Runs the shipyards at the Konorar's mouth and the coopers who barrel the grain for the Leren ports; he builds cogs for Ardelon and for anyone else who pays in silver.",
+     "portrait": "A shipwright of fifty with sawdust in his beard and tar on his forearms, a carpenter's square through his belt, standing under the ribs of a hull.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_ardelon_renvel",
+     "name": "Renvel, Captain of the Landward Wall",
+     "given": "Renvel",
+     "office": "Captain of the Landward Wall",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_warden_of_beacons"
+     ],
+     "role": "Keeps the watch on the landward wall that faces the Bloody Forest, and the bells that ring the farmers in when something moves among the trees at dusk.",
+     "portrait": "A tired, thick-necked soldier in a city surcoat of white and blue over old mail, a bell-rope wound round his fist, eyes on a treeline.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_ardelon_bastel",
+     "name": "Bastel, Captain of the Wall Companies",
+     "given": "Bastel",
+     "office": "Captain of the Wall Companies",
+     "gender": "male",
+     "people": "men",
+     "born": 6751,
+     "type": "corps_commander",
+     "skill": {
+      "level": 3,
+      "attack": 2,
+      "defense": 4,
+      "planning": 3,
+      "logistics": 3
+     },
+     "traits": [
+      "defensive_doctrine",
+      "unyielding_defender"
+     ],
+     "role": "Commands the hired companies that man the landward wall; he has held it through three night raids out of the forest and lost a son on the third.",
+     "portrait": "A grim, grey-bearded captain in a battered breastplate with the city's black battlement painted on it, a burn scar down one hand.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_ardelon_olvan",
+     "name": "Olvan, Captain of the Bond Galleys",
+     "given": "Olvan",
+     "office": "Captain of the Bond Galleys",
+     "gender": "male",
+     "people": "men",
+     "born": 6766,
+     "type": "navy_leader",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "maneuvering": 3,
+      "coordination": 2
+     },
+     "traits": [
+      "inshore_fighter",
+      "green_water_expert"
+     ],
+     "role": "Takes the city's galleys up and down the Narrow Strait and knows Fotan's toll-boats by the sound of their oars.",
+     "portrait": "A compact sea-captain in a short felt coat and a leather cap, a speaking-trumpet hung at his side, weather-reddened face turned to the wind.",
+     "canon": "P"
+    }
+   ]
+  },
+  "valdaren": {
+   "advisors": [
+    {
+     "id": "zin_valdaren_garvel",
+     "name": "Garvel of House Senmar, Master of the Beacons",
+     "given": "Garvel",
+     "office": "Master of the Beacons",
+     "gender": "male",
+     "people": "men",
+     "born": 6741,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_warden_of_beacons"
+     ],
+     "role": "The Lord's uncle, who keeps the roll of the beacon towers and rides the line twice a year to see that every fire is laid and every keeper sober.",
+     "portrait": "A tall, weathered old march-lord in a heavy wool cloak smelling of smoke, a beacon-iron in a gloved hand, eyes narrowed against wind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_valdaren_askel",
+     "name": "Askel, Reeve of the Watch-Pay",
+     "given": "Askel",
+     "office": "Reeve of the Watch-Pay",
+     "gender": "male",
+     "people": "men",
+     "born": 6755,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_tally_keeper"
+     ],
+     "role": "Keeps the tally of what the Oath has promised the march for its watch and what it has paid, and carries the difference to Parim every year.",
+     "portrait": "A careful, grey-faced reeve in a plain brown coat with a leather tally-bag, frost on his eyebrows from the ride.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_valdaren_remmon",
+     "name": "Remmon the Fire-Reader",
+     "given": "Remmon",
+     "office": "Reader of the Smoke",
+     "gender": "male",
+     "people": "men",
+     "born": 6745,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_fire_speaker"
+     ],
+     "role": "Reads the smoke of the beacons and the colour of the fires on the far hills, and knows from a fire's colour which tower lit it and why.",
+     "portrait": "A soot-streaked old keeper with burn-pocked hands and a sheepskin cap, crouched by a stone hearth with his face lit orange.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_valdaren_tolver",
+     "name": "Tolver of Karrel, Marshal of the Low North",
+     "given": "Tolver",
+     "office": "Marshal of the Low North",
+     "gender": "male",
+     "people": "men",
+     "born": 6753,
+     "type": "field_marshal",
+     "skill": {
+      "level": 3,
+      "attack": 2,
+      "defense": 4,
+      "planning": 3,
+      "logistics": 3
+     },
+     "traits": [
+      "defensive_doctrine",
+      "winter_specialist"
+     ],
+     "role": "Commands the march's towers and the levies that come to them when the fires are lit; he has never seen what lies north and plans every year for it.",
+     "portrait": "A broad, quiet marshal of fifty in a fur-trimmed coat of mail and a slate-grey surcoat with the five fires, an old frostbite scar on one ear.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_valdaren_pandel",
+     "name": "Pandel of the Towers, Captain of the Riders",
+     "given": "Pandel",
+     "office": "Captain of the Beacon Riders",
+     "gender": "male",
+     "people": "men",
+     "born": 6768,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "planning": 3,
+      "logistics": 2
+     },
+     "traits": [
+      "ranger",
+      "hill_fighter"
+     ],
+     "role": "Leads the riders who carry word between the towers when snow hides the fires.",
+     "portrait": "A lean rider in a hooded cloak caked with snow, a horn at his belt and a short lance, his pony's breath steaming beside him.",
+     "canon": "P"
+    }
+   ]
+  },
+  "gerimon": {
+   "advisors": [
+    {
+     "id": "zin_gerimon_orven",
+     "name": "Orven of House Gerim, Steward of the Old Hall",
+     "given": "Orven",
+     "office": "Steward of the Old Hall",
+     "gender": "male",
+     "people": "men",
+     "born": 6730,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "The King's great-uncle, who keeps the hall where the kings are crowned under the oldest beam and remembers every clearing's quarrel for sixty years.",
+     "portrait": "A very old man in a hooded robe of undyed wool, leaning on a staff of black oak, firelight on a deeply lined face.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_gerimon_teral",
+     "name": "Teral the Guide, Keeper of the Right of the Guide",
+     "given": "Teral",
+     "office": "Keeper of the Right of the Guide",
+     "gender": "male",
+     "people": "men",
+     "born": 6761,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Keeps the woodsmen's paths that the forest king showed Aen's son, and the right to guide every company that goes up the Gate road.",
+     "portrait": "A small, quick woodsman in a green hood and leather leggings, a torch unlit in one hand and a hatchet in the other, listening.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_gerimon_daven",
+     "name": "Daven of the Charcoal",
+     "given": "Daven",
+     "office": "Master of the Charcoal Clearings",
+     "gender": "male",
+     "people": "men",
+     "born": 6750,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_hedge_wise"
+     ],
+     "role": "Keeps the charcoal clearings and the old woodcraft, and refuses the Torenor iron-masters' silver every spring.",
+     "portrait": "A blackened charcoal-burner with white eyes in a sooty face, a leather apron and a clay pipe, smoke curling behind him.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_gerimon_darel",
+     "name": "Darel, Captain of the Woodsmen",
+     "given": "Darel",
+     "office": "Captain of the Woodsmen",
+     "gender": "male",
+     "people": "men",
+     "born": 6759,
+     "type": "corps_commander",
+     "skill": {
+      "level": 3,
+      "attack": 3,
+      "defense": 3,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "ranger",
+      "ambusher"
+     ],
+     "role": "Leads the woodsmen with axe and bow; no army has come through the Kingdom Forests without his leave since he was a boy.",
+     "portrait": "A big, bearded woodsman in a mossy leather coat with an axe on his back, half in shadow under the trees.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_gerimon_tevin",
+     "name": "Tevin of the Clearings",
+     "given": "Tevin",
+     "office": "Warden of the Clearings",
+     "gender": "male",
+     "people": "men",
+     "born": 6769,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "ambusher",
+      "trickster"
+     ],
+     "role": "Keeps the clearings' watch against the goblins under the range, and has a trap for every path they use.",
+     "portrait": "A wiry man with a snare-wire coiled on his shoulder and a hunting knife, crouched behind a fallen log.",
+     "canon": "P"
+    }
+   ]
+  },
+  "dreniel": {
+   "advisors": [
+    {
+     "id": "zin_dreniel_faelan",
+     "name": "Faelan, Keeper of the Closed Gate",
+     "given": "Faelan",
+     "office": "Keeper of the Closed Gate",
+     "gender": "male",
+     "people": "elves",
+     "born": 6020,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_lantern_warden"
+     ],
+     "role": "Keeps the old elven gate in the Wall and the lamp that has burned before it since the Company closed it; he was there when it was closed.",
+     "portrait": "An elf of great age with a long, gaunt face and grey eyes, dressed in grey-green and holding a small silver lamp, the light catching the lines of his face.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dreniel_faereth",
+     "name": "Faereth, Speaker to Gerimon",
+     "given": "Faereth",
+     "office": "Speaker to Gerimon",
+     "gender": "male",
+     "people": "elves",
+     "born": 6310,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Speaks for the Company at the court of Gerimon, whose guests they are and whose king they have never once called their lord.",
+     "portrait": "An elf-man with a narrow, unsmiling face, a plain green cloak and a long-handled hunting spear, standing at a hall door.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dreniel_ilmaer",
+     "name": "Ilmaer, Watcher of the Wall",
+     "given": "Ilmaer",
+     "office": "Watcher of the Wall",
+     "gender": "male",
+     "people": "elves",
+     "born": 6420,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Keeps the Company's watchers on the Wall's face above the gate, and knows every dwarf patrol and goblin road on the slopes below.",
+     "portrait": "A thin elf in a weathered grey cloak, wind-burned, kneeling on bare rock with a bow across his knees.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_dreniel_ilvean",
+     "name": "Ilvean of the Deep Wood",
+     "given": "Ilvean",
+     "office": "Captain of the Company",
+     "gender": "male",
+     "people": "elves",
+     "born": 6380,
+     "type": "corps_commander",
+     "skill": {
+      "level": 3,
+      "attack": 3,
+      "defense": 3,
+      "planning": 3,
+      "logistics": 2
+     },
+     "traits": [
+      "ranger",
+      "ambusher"
+     ],
+     "role": "Captain of the Company's bowmen, a few hundred elves who have not drawn a bow in anger for a hundred years and practise every morning.",
+     "portrait": "An elf archer in faded green leather, a longbow taller than he is, a scar across his brow, watching the trees.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dreniel_maeleth",
+     "name": "Maeleth of the Gate",
+     "given": "Maeleth",
+     "office": "Warden of the Gate",
+     "gender": "male",
+     "people": "elves",
+     "born": 6260,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 1,
+      "defense": 4,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "defensive_doctrine",
+      "unyielding_defender"
+     ],
+     "role": "Holds the narrow ground before the gate; the Company's spearmen have sworn to die there before anyone opens it, from either side.",
+     "portrait": "A tall elf-man in old scaled armour of grey steel, a long spear held upright, standing before a shut stone door.",
+     "canon": "P"
+    }
+   ]
+  },
+  "dolmahrim": {
+   "advisors": [
+    {
+     "id": "zin_dolmahrim_bardin",
+     "name": "Bardin, Keeper of the Guard-Wages",
+     "given": "Bardin",
+     "office": "Keeper of the Guard-Wages",
+     "gender": "male",
+     "people": "dwarves",
+     "born": 6612,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Pays the sworn men in the outer halls and collects from Valdaren what the beacons' warning is worth; he trusts men with spears and not with numbers.",
+     "portrait": "A broad, bald dwarf with a braided grey beard tucked into his belt, an iron strongbox key on a chain and ink on his thick fingers.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dolmahrim_hrunn",
+     "name": "Hrunn, Warden of the Sealed Doors",
+     "given": "Hrunn",
+     "office": "Warden of the Sealed Doors",
+     "gender": "male",
+     "people": "dwarves",
+     "born": 6590,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_warden_of_beacons"
+     ],
+     "role": "Keeps the sealed northern doors of the deep roads and the bars across them; he sleeps in the gate-hall and listens to the doors at night.",
+     "portrait": "An old dwarf in heavy, dented plate with a lantern hung from his belt, one hand flat on a great iron-bound door, listening.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dolmahrim_dvalk",
+     "name": "Dvalk the Deep-Listener",
+     "given": "Dvalk",
+     "office": "Keeper of the Old Rolls",
+     "gender": "male",
+     "people": "dwarves",
+     "born": 6560,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_sage"
+     ],
+     "role": "Keeps the clan's rolls from the Third Age and the oldest songs of what the dwarves fled, and never sings the last verse.",
+     "portrait": "A hunched dwarf with a white beard to his knees, a stone tablet in his arms and deep-set eyes that do not meet the viewer's.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_dolmahrim_kurm",
+     "name": "Kurm, Marshal of the Wall Hall",
+     "given": "Kurm",
+     "office": "Marshal of the Wall Hall",
+     "gender": "male",
+     "people": "dwarves",
+     "born": 6630,
+     "type": "field_marshal",
+     "skill": {
+      "level": 3,
+      "attack": 2,
+      "defense": 4,
+      "planning": 3,
+      "logistics": 3
+     },
+     "traits": [
+      "unyielding_defender",
+      "trait_mountaineer"
+     ],
+     "role": "Commands the hold's axes and the halls that face the Wall; he has built every gate-bar in the hold twice.",
+     "portrait": "A dwarf of iron build in black mail and a high-crested helm, a war-axe on his shoulder, beard braided with iron rings.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dolmahrim_stulk",
+     "name": "Stulk, Captain of the Sworn Men",
+     "given": "Stulk",
+     "office": "Captain of the Sworn Men",
+     "gender": "male",
+     "people": "dwarves",
+     "born": 6655,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 3,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Captains the men who have sworn to guard the outer halls, the only men a dwarf hold of the West admits; he speaks their tongue badly and their oaths perfectly.",
+     "portrait": "A dwarf captain with a scarred cheek and a plain steel cap, a man-sized spear in his fist, standing among taller guards.",
+     "canon": "P"
+    }
+   ]
+  },
+  "sevaron": {
+   "advisors": [
+    {
+     "id": "zin_sevaron_osbel",
+     "name": "Osbel, Keeper of the Twelve Shrines",
+     "given": "Osbel",
+     "office": "Keeper of the Twelve Shrines",
+     "gender": "male",
+     "people": "men",
+     "born": 6743,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_high_priest"
+     ],
+     "role": "Keeps the twelve shrines of the Twelvefold Hill and their wardens, and the Old Ainic of the rites; the Lamp's preachers have tried to buy him twice.",
+     "portrait": "A spare old priest in white with a blue stole, his face lined and calm, holding a bronze bell by its clapper so it cannot ring.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_sevaron_sandel",
+     "name": "Sandel, Master of the Pilgrim Inns",
+     "given": "Sandel",
+     "office": "Master of the Pilgrim Inns",
+     "gender": "male",
+     "people": "men",
+     "born": 6756,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_trait_pilgrim_steward"
+     ],
+     "role": "Keeps the inns, roads and alms of the pilgrims who climb the hill, and the money they leave, which pays for the temple guard.",
+     "portrait": "A stout, cheerful innkeeper-priest with flour on his sleeves and a ring of keys, standing in an inn doorway with a lantern.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_sevaron_rodan",
+     "name": "Rodan, Herald of the Temple Peace",
+     "given": "Rodan",
+     "office": "Herald of the Temple Peace",
+     "gender": "male",
+     "people": "men",
+     "born": 6762,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Carries the Temple Peace to every court that swore it and reminds them, politely and in writing, when they break it.",
+     "portrait": "A grave, middle-aged herald in a white tabard with the ring of twelve points, a sealed letter in his gloved hand.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_sevaron_dismel",
+     "name": "Dismel, Captain of the Temple Guard",
+     "given": "Dismel",
+     "office": "Captain of the Temple Guard",
+     "gender": "male",
+     "people": "men",
+     "born": 6754,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 1,
+      "defense": 3,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "defensive_doctrine",
+      "unyielding_defender"
+     ],
+     "role": "Commands the temple guard on the hill's walls; by the Temple Peace it may only defend, and he has made it very good at that.",
+     "portrait": "A grey-haired soldier in plain white-enamelled mail, a halberd and a closed face, standing at a temple gate in rain.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_sevaron_imel",
+     "name": "Imel of the Hill, Warden of the Pilgrim Roads",
+     "given": "Imel",
+     "office": "Warden of the Pilgrim Roads",
+     "gender": "male",
+     "people": "men",
+     "born": 6775,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "organizer"
+     ],
+     "role": "Keeps the pilgrim roads clear of robbers with a few dozen mounted wardens and a great deal of patience.",
+     "portrait": "A young rider in a dusty white cloak, a short sword and a pilgrim's staff, sitting a tired horse on a hill road.",
+     "canon": "P"
+    }
+   ]
+  },
+  "doravel": {
+   "advisors": [
+    {
+     "id": "zin_doravel_vazen",
+     "name": "Vazen of House Ambren, Bearer of the Bread",
+     "given": "Vazen",
+     "office": "Bearer of the Bread",
+     "gender": "male",
+     "people": "men",
+     "born": 6750,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Carries the valleys' midwinter bread and salt to the barrow of Rhavoth and comes back alive, as his father did and his grandfather.",
+     "portrait": "A quiet shepherd of fifty in a heavy fleece cloak, a covered basket on his arm, snow on his hood, face set and pale.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_doravel_lizan",
+     "name": "Lizan, Master of the Shearing",
+     "given": "Lizan",
+     "office": "Master of the Shearing",
+     "gender": "male",
+     "people": "men",
+     "born": 6759,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Keeps the shearing fair at Telven and sells the nine valleys' wool to Pazoma's weavers and Herez's merchants.",
+     "portrait": "A sharp-eyed wool-dealer in a fine grey coat over shepherd's boots, a fleece over his arm, rubbing the wool between finger and thumb.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_doravel_telez",
+     "name": "Telez of the Passes",
+     "given": "Telez",
+     "office": "Keeper of the Pasture Roads",
+     "gender": "male",
+     "people": "men",
+     "born": 6765,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Knows every drove road through the Grey Hills and the places a flock, or a company, can hide.",
+     "portrait": "A lean hillman with a crook and a sling, a sheepdog at his heel, looking down from a grey ridge.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_doravel_dezan",
+     "name": "Dezan, Captain of the Valley Watch",
+     "given": "Dezan",
+     "office": "Captain of the Valley Watch",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "hill_fighter",
+      "ambusher"
+     ],
+     "role": "Leads the shepherds' watch that turns out with slings and spears when raiders come over the hills.",
+     "portrait": "A broad shepherd in a leather jerkin with a long spear and a sling, wind-reddened face, stone walls behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_doravel_vanez",
+     "name": "Vanez of the Flocks",
+     "given": "Vanez",
+     "office": "Warden of the Flocks",
+     "gender": "male",
+     "people": "men",
+     "born": 6776,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 2
+     },
+     "traits": [
+      "ranger"
+     ],
+     "role": "Keeps the flocks on the high summer pastures and the boys who guard them.",
+     "portrait": "A young herdsman in a shaggy fleece with a crook and a horn, a lamb under one arm.",
+     "canon": "P"
+    }
+   ]
+  },
+  "lirena": {
+   "advisors": [
+    {
+     "id": "zin_lirena_navren",
+     "name": "Navren of House Ivoren, Keeper of the Crown-Roll",
+     "given": "Navren",
+     "office": "Keeper of the Crown-Roll",
+     "gender": "male",
+     "people": "men",
+     "born": 6741,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_trait_keeper_of_rolls"
+     ],
+     "role": "Keeps Estaron's crown-roll, the list of its lost cities and their rightful lords, and reads it aloud on the day of the loss every year.",
+     "portrait": "An elegant, worn old nobleman in a faded sea-blue coat once very fine, a long roll of parchment in both hands, eyes wet.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_lirena_ormen",
+     "name": "Ormen, Envoy to the Eastern Courts",
+     "given": "Ormen",
+     "office": "Envoy to the Eastern Courts",
+     "gender": "male",
+     "people": "men",
+     "born": 6753,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Crosses the Rift every few years to remind the eastern courts that Estaron has heirs, and comes back with promises nobody keeps.",
+     "portrait": "A travel-worn diplomat in a salt-stained cloak with a broken-crown badge, a sealed letter-case, tired eyes.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_lirena_pemvel",
+     "name": "Pemvel, Master of the Two Harbours",
+     "given": "Pemvel",
+     "office": "Master of the Two Harbours",
+     "gender": "male",
+     "people": "men",
+     "born": 6748,
+     "slot": "navy_chief",
+     "traits": [
+      "zin_adv_master_of_ships"
+     ],
+     "role": "Keeps the two harbours of the coast and the few ships the court can afford, and dreams of the fleet it would need.",
+     "portrait": "A grizzled harbour-master in a sea-blue coat and a tarred hat, a chart under his arm, standing on a stone quay.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_lirena_estrel",
+     "name": "Estrel of Naiseron, Captain of the Exile Ships",
+     "given": "Estrel",
+     "office": "Captain of the Exile Ships",
+     "gender": "male",
+     "people": "men",
+     "born": 6761,
+     "type": "navy_leader",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "maneuvering": 2,
+      "coordination": 2
+     },
+     "traits": [
+      "blue_water_expert"
+     ],
+     "role": "Commands the court's ships and knows the sea roads to the Rift as well as any captain living; he has sailed them all and landed nowhere.",
+     "portrait": "A lean captain with a sun-dark face and a silver earring, a sword at his side and a spyglass, the sea behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_lirena_pemmel",
+     "name": "Pemmel, Captain of the Exile Guard",
+     "given": "Pemmel",
+     "office": "Captain of the Exile Guard",
+     "gender": "male",
+     "people": "men",
+     "born": 6770,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 3,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Captains the guard of the exile court, the sons of Estaron's old houses drilled in a sea-town square.",
+     "portrait": "A young, serious officer in old-fashioned parade armour of Estaron's style, a broken crown on his shield, sand on his boots.",
+     "canon": "P"
+    }
+   ]
+  },
+  "krokkum": {
+   "advisors": [
+    {
+     "id": "zin_krokkum_gurk",
+     "name": "Gurk the Counter, Keeper of the Hoard",
+     "given": "Gurk",
+     "office": "Keeper of the Hoard",
+     "gender": "male",
+     "people": "trolls",
+     "born": 6480,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Counts King Smash's hoard of bright stones and dented helms every night, to ten and then again, and has never lost one.",
+     "portrait": "A squat, grey-green troll with a pile of pebbles between his huge knees and a wooden bowl of coins, lit by a cave fire.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_krokkum_umm",
+     "name": "Umm, the Old Stone",
+     "given": "Umm",
+     "office": "The Old Stone",
+     "gender": "male",
+     "people": "trolls",
+     "born": 6100,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_hedge_wise"
+     ],
+     "role": "The oldest troll of the Ugrum caves, half stone already, who sits at the cave mouth and remembers the Troll Forest and why the King walked out of it.",
+     "portrait": "A huge old troll overgrown with moss and lichen, his skin cracked like rock, only his eyes moving in the grey light.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_krokkum_rummok",
+     "name": "Rummok the Watcher",
+     "given": "Rummok",
+     "office": "Watcher of the Ring",
+     "gender": "male",
+     "people": "trolls",
+     "born": 6530,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_warden_of_beacons"
+     ],
+     "role": "Sits on the ring of mountains above Ugrum and roars when anything comes, which the giants of Hirolon find tiresome.",
+     "portrait": "A rangy troll with long arms and a boulder for a seat, one hand cupped behind a ragged ear, mountains behind him.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_krokkum_boggum",
+     "name": "Boggum the Breaker",
+     "given": "Boggum",
+     "office": "Breaker of Walls",
+     "gender": "male",
+     "people": "trolls",
+     "born": 6510,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 4,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "trait_reckless",
+      "hill_fighter"
+     ],
+     "role": "Leads the trolls when King Smash goes to war, which means running at things and breaking them.",
+     "portrait": "A massive troll with a tree-trunk club bound with iron, scarred knuckles, his mouth open in a roar.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_krokkum_ottum",
+     "name": "Ottum the Wall",
+     "given": "Ottum",
+     "office": "The Wall",
+     "gender": "male",
+     "people": "trolls",
+     "born": 6495,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 3,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "unyielding_defender"
+     ],
+     "role": "Stands in the cave mouth when anything comes in, and nothing has yet come past him.",
+     "portrait": "A broad, slow troll standing in a cave mouth with his arms spread, his hide like weathered granite.",
+     "canon": "P"
+    }
+   ]
+  },
+  "wardon": {
+   "advisors": [],
+   "commanders": [
+    {
+     "id": "zin_wardon_greywing",
+     "name": "Greywing, the Watcher on the Stair",
+     "given": "Greywing",
+     "office": "The Watcher on the Stair",
+     "gender": "none",
+     "people": "stone watchers",
+     "born": 3200,
+     "type": "corps_commander",
+     "skill": {
+      "level": 3,
+      "attack": 3,
+      "defense": 4,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "unyielding_defender",
+      "defensive_doctrine"
+     ],
+     "role": "Stands at the head of the temple stair with one stone wing broken; anyone who climbs to dig is found at the stair's foot in the morning.",
+     "portrait": "A winged watcher of black weathered stone, one wing snapped off at the joint, crouched on a ruined stair at dusk, its carved eyes catching the last light.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_wardon_brokenhand",
+     "name": "Brokenhand, the Watcher of the Mouth",
+     "given": "Brokenhand",
+     "office": "The Watcher of the Mouth",
+     "gender": "none",
+     "people": "stone watchers",
+     "born": 3200,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 3,
+      "defense": 3,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "ambusher"
+     ],
+     "role": "Stands over the sunken harbour of the river mouth with its stone hand broken at the wrist, and comes down to the water only after dark.",
+     "portrait": "A tall stone watcher with a lion's face worn smooth by rain, its right hand broken off, standing on a black rock above water at twilight.",
+     "canon": "P"
+    }
+   ],
+   "note": "The stone watchers do not speak and keep no counsel, so Wardon has no advisors; the scavengers and the fishers of the river mouth name two of the forty watchers by their broken stone, and those two stand first on the ruin at dusk. They were carved on the temple roof of Dardan and woke when the Great Spirits worked the binding, so their birth is the temple's building."
+  },
+  "dolsul": {
+   "advisors": [
+    {
+     "id": "zin_dolsul_marald",
+     "name": "Marald Horl, Keeper of the Foothill Temple's Rolls",
+     "given": "Marald",
+     "office": "Keeper of the Foothill Temple's Rolls",
+     "gender": "male",
+     "people": "men",
+     "born": 6776,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_sage"
+     ],
+     "role": "Keeps the old temple's rolls of every warden chosen since the Cairn Accord, and the giants' words they were given.",
+     "portrait": "A grey warden with a spear-staff and a roll-case.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dolsul_lismor",
+     "name": "Lismor Daldar, Envoy to the Cairn-Keepers",
+     "given": "Lismor",
+     "office": "Envoy to the Cairn-Keepers",
+     "gender": "male",
+     "people": "men",
+     "born": 6765,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Carries the temple's word up into Hirolon's ring and the giants' word down.",
+     "portrait": "A tall man in a giant-hide cloak, his hands scarred from the climb.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dolsul_nalvec",
+     "name": "Nalvec Aurmar, Watcher of the Gap",
+     "given": "Nalvec",
+     "office": "Watcher of the Gap",
+     "gender": "male",
+     "people": "men",
+     "born": 6754,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_warden_of_beacons"
+     ],
+     "role": "Keeps the fires along the ring's eastern gap that tell the temple when King Smash's trolls or Grant's robbers move.",
+     "portrait": "A lean watcher with soot on his hood.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_dolsul_selvic",
+     "name": "Selvic Varran, First Spear of the Wardens",
+     "given": "Selvic",
+     "office": "First Spear of the Wardens",
+     "gender": "male",
+     "people": "men",
+     "born": 6773,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 1,
+      "defense": 3,
+      "planning": 2,
+      "logistics": 1
+     },
+     "traits": [
+      "hill_fighter",
+      "defensive_doctrine"
+     ],
+     "role": "Drills the spear-wardens in the temple yard each dawn and holds the gap with them.",
+     "portrait": "A broad spearman in grey with the twelve-pointed badge.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dolsul_corwen",
+     "name": "Corwen Monar, Captain of the Gap Road",
+     "given": "Corwen",
+     "office": "Captain of the Gap Road",
+     "gender": "male",
+     "people": "men",
+     "born": 6762,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 2,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "ambusher"
+     ],
+     "role": "Hunts Grant's robbers on the foothill road in the narrows they choose.",
+     "portrait": "A wiry hillman with a short spear.",
+     "canon": "P"
+    }
+   ]
+  },
+  "ildanor": {
+   "advisors": [
+    {
+     "id": "zin_ildanor_selvin",
+     "name": "Selvin of House Dovel, Keeper of the Amber Tally",
+     "given": "Selvin",
+     "office": "Keeper of the Amber Tally",
+     "gender": "male",
+     "people": "men",
+     "born": 6758,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "A cousin of the Lord's house who weighs and tallies the amber gathered on the strand and sells it to the Leren ships at the Malen quay.",
+     "portrait": "A thin man in a driftwood-grey coat with a pocket balance on a cord and a pouch of raw amber, the cold sea light on his face.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_ildanor_wendel",
+     "name": "Wendel, Speaker to the Stands",
+     "given": "Wendel",
+     "office": "Speaker to the Stands",
+     "gender": "male",
+     "people": "men",
+     "born": 6742,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Walks into the Aenor Forest each spring with salt and seal-oil for the Baelim, and stands for days until a stand answers; the strand's peace with the forest is his to keep.",
+     "portrait": "An old, patient man in a moss-stained cloak with nothing in his hands, standing very still among tall dark trunks.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_ildanor_ormel",
+     "name": "Ormel the Kelp-Seer",
+     "given": "Ormel",
+     "office": "Reader of the Banks",
+     "gender": "male",
+     "people": "men",
+     "born": 6747,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_weather_reader"
+     ],
+     "role": "Reads the kelp, the seals and the colour of the cold banks for the fishing and the weather, and tells the Lord when the ice will come down early.",
+     "portrait": "A wind-burned old fisherman with a knitted cap and a necklace of shells, kneeling on wet stones over a strand of kelp.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_ildanor_sanmel",
+     "name": "Sanmel of Malen, Captain of the Strand",
+     "given": "Sanmel",
+     "office": "Captain of the Strand",
+     "gender": "male",
+     "people": "men",
+     "born": 6767,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 3,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "ranger",
+      "winter_specialist"
+     ],
+     "role": "Leads the strand's hunters along the dunes and the forest's edge, and watches the east where the beasts come out of the trees.",
+     "portrait": "A rangy hunter in sealskin boots and a hooded coat of grey fur, a short bow and a seal-spear, snow on his shoulders.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_ildanor_tirel",
+     "name": "Tirel of the Seal-Boats",
+     "given": "Tirel",
+     "office": "Master of the Seal-Boats",
+     "gender": "male",
+     "people": "men",
+     "born": 6773,
+     "type": "navy_leader",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "maneuvering": 2,
+      "coordination": 1
+     },
+     "traits": [
+      "green_water_expert"
+     ],
+     "role": "Takes the seal-boats out on the cold banks and, when the Lord needs it, a dozen of them full of spearmen.",
+     "portrait": "A short, square boatman with frost in his beard and a tarred leather jacket, an oar across his knees.",
+     "canon": "P"
+    }
+   ]
+  },
+  "nereras": {
+   "advisors": [
+    {
+     "id": "zin_nereras_merard",
+     "name": "Merard Hifar, Keeper of the Giants' Road Charter",
+     "given": "Merard",
+     "office": "Keeper of the Giants' Road Charter",
+     "gender": "male",
+     "people": "men",
+     "born": 6775,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_road_warden"
+     ],
+     "role": "Keeps the charter of the only road into Hirolon's ring and the list of whom the giants allow.",
+     "portrait": "A careful man with the charter in a sealed tube.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_nereras_ednel",
+     "name": "Ednel Daldar, Envoy to Parim",
+     "given": "Ednel",
+     "office": "Envoy to Parim",
+     "gender": "male",
+     "people": "men",
+     "born": 6764,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Pleads the march's charter at Aenor's court each time the crown wants the road in its own hands.",
+     "portrait": "A courtier in Eronolan grey with a road-stone badge.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_nereras_aldemor",
+     "name": "Aldemor Daldar, Master of the Road Forts",
+     "given": "Aldemor",
+     "office": "Master of the Road Forts",
+     "gender": "male",
+     "people": "men",
+     "born": 6753,
+     "slot": "army_chief",
+     "traits": [
+      "zin_adv_quartermaster"
+     ],
+     "role": "Supplies the forts along the foothill road through the winters.",
+     "portrait": "A thick-set steward with a ring of fort keys.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_nereras_hallard",
+     "name": "Hallard Monar, Captain of the Road-Wardens",
+     "given": "Hallard",
+     "office": "Captain of the Road-Wardens",
+     "gender": "male",
+     "people": "men",
+     "born": 6772,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 1,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 1
+     },
+     "traits": [
+      "hill_fighter"
+     ],
+     "role": "Rides the giants' road and keeps it shut to anyone the giants have not let through.",
+     "portrait": "A rider in a road-warden's cloak.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_nereras_gardec",
+     "name": "Gardec Lotaren, Warden of the Upper Fort",
+     "given": "Gardec",
+     "office": "Warden of the Upper Fort",
+     "gender": "male",
+     "people": "men",
+     "born": 6761,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 2
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the last fort below the ring, where the giants come down to trade.",
+     "portrait": "An old warden with a giant's gift-knife at his belt.",
+     "canon": "P"
+    }
+   ]
+  },
+  "tazon": {
+   "advisors": [
+    {
+     "id": "zin_tazon_marald",
+     "name": "Marald Hifar, Master of the Fen Trade",
+     "given": "Marald",
+     "office": "Master of the Fen Trade",
+     "gender": "male",
+     "people": "men",
+     "born": 6777,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Carries the fens' salt and eggs out to the sea and the witch-queen's wants back in, and asks no questions of either.",
+     "portrait": "A quick-eyed quay-man in a reed hat.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_tazon_aldan",
+     "name": "Aldan Aurmar, Keeper of the Quay Tolls",
+     "given": "Aldan",
+     "office": "Keeper of the Quay Tolls",
+     "gender": "male",
+     "people": "men",
+     "born": 6766,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Counts the quay's dues and keeps Safeton's collectors waiting.",
+     "portrait": "A heavy clerk with a toll-board.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_tazon_edwen",
+     "name": "Edwen Kordalis, Weather-Reader of the Fen Edge",
+     "given": "Edwen",
+     "office": "Weather-Reader of the Fen Edge",
+     "gender": "male",
+     "people": "men",
+     "born": 6755,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_weather_reader"
+     ],
+     "role": "Reads the fen weather the coven sends back for the tithe, and knows when the court is angry.",
+     "portrait": "A thin old man who smells of the marsh.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_tazon_ednel",
+     "name": "Ednel Horl, Captain of the Quay Watch",
+     "given": "Ednel",
+     "office": "Captain of the Quay Watch",
+     "gender": "male",
+     "people": "men",
+     "born": 6774,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 1,
+      "planning": 2,
+      "logistics": 1
+     },
+     "traits": [
+      "organizer"
+     ],
+     "role": "Keeps the quay and its stores, and the fen paths when raiders try them.",
+     "portrait": "A watchman with a boat-hook and a lamp.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_tazon_corard",
+     "name": "Corard Monar, Master of the Salt Barges",
+     "given": "Corard",
+     "office": "Master of the Salt Barges",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "type": "navy_leader",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 1,
+      "maneuvering": 2,
+      "coordination": 1
+     },
+     "traits": [
+      "inshore_fighter"
+     ],
+     "role": "Runs the barges between the fen and the sea.",
+     "portrait": "A bargeman burned brown by the salt.",
+     "canon": "P"
+    }
+   ]
+  },
+  "zelona": {
+   "advisors": [
+    {
+     "id": "zin_zelona_aldian",
+     "name": "Aldian Aurmar, Master of the Vine Rolls",
+     "given": "Aldian",
+     "office": "Master of the Vine Rolls",
+     "gender": "male",
+     "people": "men",
+     "born": 6776,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Sells the west bank's wine to both shores and keeps the price a little higher for whichever is winning.",
+     "portrait": "A plump vintner in Novezan red.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_zelona_gardec",
+     "name": "Gardec Monar, Envoy to Both Shores",
+     "given": "Gardec",
+     "office": "Envoy to Both Shores",
+     "gender": "male",
+     "people": "men",
+     "born": 6765,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Goes between Safeton and Avenora and keeps each afraid of the other.",
+     "portrait": "A smooth man in a traveller's cloak.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_zelona_sefan",
+     "name": "Sefan Lotaren, Keeper of the Vine Feasts",
+     "given": "Sefan",
+     "office": "Keeper of the Vine Feasts",
+     "gender": "male",
+     "people": "men",
+     "born": 6754,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_sage"
+     ],
+     "role": "Keeps the towns' harvest rites and the old charters of the vine towns.",
+     "portrait": "An old priest of the Twelve with vine-leaves in his cord.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_zelona_aldenel",
+     "name": "Aldenel Daldar, Captain of the Vine Towns",
+     "given": "Aldenel",
+     "office": "Captain of the Vine Towns",
+     "gender": "male",
+     "people": "men",
+     "born": 6773,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the walled vine towns, never the open fields.",
+     "portrait": "A soldier in a vintner's colours over mail.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_zelona_ronvel",
+     "name": "Ronvel Daldar, Captain of the West Bank Riders",
+     "given": "Ronvel",
+     "office": "Captain of the West Bank Riders",
+     "gender": "male",
+     "people": "men",
+     "born": 6762,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 2,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "cavalry_leader"
+     ],
+     "role": "Rides the bank road between the towns.",
+     "portrait": "A young rider in red.",
+     "canon": "P"
+    }
+   ]
+  },
+  "kaurnolk": {
+   "people": "men",
+   "ruler": {
+    "name": "Oath-Lord Corvenn",
+    "given": "Corvenn",
+    "gender": "male",
+    "bio": "Corvenn holds Kaurnolk by the Semi Sea for the blood-oath houses, whose lords swear on their own blood to keep the lordship whole.",
+    "canon": "P",
+    "house": "the blood-oath houses"
+   },
+   "advisors": [
+    {
+     "id": "zin_kaurnolk_ormen",
+     "name": "Ormen, Keeper of the Oaths",
+     "given": "Ormen",
+     "office": "Keeper of the Oaths",
+     "gender": "male",
+     "people": "men",
+     "born": 6774,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_reader_of_names"
+     ],
+     "role": "Keeps the roll of every blood-oath sworn in the lordship.",
+     "portrait": "A grave man with a scarred palm.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_kaurnolk_bertel",
+     "name": "Bertel, Master of the Shore Trade",
+     "given": "Bertel",
+     "office": "Master of the Shore Trade",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Trades the lordship's grain and fish on the Semi Sea.",
+     "portrait": "A trader in a sea-cloak.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_kaurnolk_sirel",
+     "name": "Sirel, Watcher of the Foothills",
+     "given": "Sirel",
+     "office": "Watcher of the Foothills",
+     "gender": "male",
+     "people": "men",
+     "born": 6782,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Watches the Organ foothills for raiders.",
+     "portrait": "A lean hunter in leather.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_kaurnolk_wendel",
+     "name": "Wendel, Captain of the Sworn",
+     "given": "Wendel",
+     "office": "Captain of the Sworn",
+     "gender": "male",
+     "people": "men",
+     "born": 6771,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "bold"
+     ],
+     "role": "Leads the oath-sworn men, who do not yield while their lord lives.",
+     "portrait": "A heavy-shouldered captain with a blood-mark on his brow.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_kaurnolk_darel",
+     "name": "Darel, Warden of the Shore",
+     "given": "Darel",
+     "office": "Warden of the Shore",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the lordship's shore towns.",
+     "portrait": "An older warden in mail.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred a vampire house (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "korrazek": {
+   "people": "men",
+   "ruler": {
+    "name": "Pass-Chief Durrel",
+    "given": "Durrel",
+    "gender": "male",
+    "bio": "Durrel is the Pass-Chief of the hill-pass clans of the Cursed Lands' gullies by the South Pass, chosen by the clans for keeping the gullies' roads.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_korrazek_hesvel",
+     "name": "Hesvel, Keeper of the Gully Roads",
+     "given": "Hesvel",
+     "office": "Keeper of the Gully Roads",
+     "gender": "male",
+     "people": "men",
+     "born": 6774,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_road_warden"
+     ],
+     "role": "Knows the gullies' roads and takes the passage money.",
+     "portrait": "A lean clansman with a road-staff.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_korrazek_lomen",
+     "name": "Lomen, Elder of the Clans",
+     "given": "Lomen",
+     "office": "Elder of the Clans",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Settles the feuds of the gully clans.",
+     "portrait": "An old clansman with a grey beard.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_korrazek_olvan",
+     "name": "Olvan, Watcher of the South Pass",
+     "given": "Olvan",
+     "office": "Watcher of the South Pass",
+     "gender": "male",
+     "people": "men",
+     "born": 6782,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Watches the South Pass for anything coming up from the Cursed Lands.",
+     "portrait": "A sharp-eyed hillman.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_korrazek_belcor",
+     "name": "Belcor, Captain of the Gullies",
+     "given": "Belcor",
+     "office": "Captain of the Gullies",
+     "gender": "male",
+     "people": "men",
+     "born": 6771,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 2,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "ambusher"
+     ],
+     "role": "Fights in the gullies, where an army cannot spread out.",
+     "portrait": "A wiry clansman with a short spear.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_korrazek_matten",
+     "name": "Matten, Warden of the Pass Road",
+     "given": "Matten",
+     "office": "Warden of the Pass Road",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "hill_fighter"
+     ],
+     "role": "Holds the road over the pass.",
+     "portrait": "A heavy hillman with a shield.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred minotaurs (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "noloreh": {
+   "people": "men",
+   "ruler": {
+    "name": "Herd-Lord Ardric",
+    "given": "Ardric",
+    "gender": "male",
+    "bio": "Ardric is the Herd-Lord of the horse-riders of the lake plain south-east of the Hunhun downs, chosen at the spring gathering by the riders of the six camps.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_noloreh_osbel",
+     "name": "Osbel, Master of the Herds",
+     "given": "Osbel",
+     "office": "Master of the Herds",
+     "gender": "male",
+     "people": "men",
+     "born": 6775,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_master_of_horse"
+     ],
+     "role": "Counts the herds of the six camps and settles the grazing.",
+     "portrait": "An old rider with a horse-hair cord.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_noloreh_edmon",
+     "name": "Edmon, Master of the Horse Fair",
+     "given": "Edmon",
+     "office": "Master of the Horse Fair",
+     "gender": "male",
+     "people": "men",
+     "born": 6764,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Sells the plain's horses at the lake towns' fairs.",
+     "portrait": "A trader in a riding coat.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_noloreh_vanez",
+     "name": "Vanez, Watcher of the Downs",
+     "given": "Vanez",
+     "office": "Watcher of the Downs",
+     "gender": "male",
+     "people": "men",
+     "born": 6753,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Rides the edge of the Hunhun downs for raiders.",
+     "portrait": "A lean rider with a horn.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_noloreh_darvel",
+     "name": "Darvel, First Rider of the Plain",
+     "given": "Darvel",
+     "office": "First Rider of the Plain",
+     "gender": "male",
+     "people": "men",
+     "born": 6772,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 1,
+      "planning": 2,
+      "logistics": 1
+     },
+     "traits": [
+      "cavalry_leader"
+     ],
+     "role": "Leads the riders of the six camps.",
+     "portrait": "A tall rider with a long lance.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_noloreh_belcor",
+     "name": "Belcor, Captain of the Remounts",
+     "given": "Belcor",
+     "office": "Captain of the Remounts",
+     "gender": "male",
+     "people": "men",
+     "born": 6761,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 1,
+      "planning": 2,
+      "logistics": 1
+     },
+     "traits": [
+      "organizer"
+     ],
+     "role": "Keeps the remounts and the camp moving.",
+     "portrait": "A broad horseman with a whip.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred centaurs (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "otkrag": {
+   "people": "men",
+   "ruler": {
+    "name": "Crag-Elder Halvard",
+    "given": "Halvard",
+    "gender": "male",
+    "bio": "Halvard is the Crag-Elder of the men of the outer Hiloff Rim cliffs, chosen by the crag families who keep the rim's eyries and paths.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_otkrag_bramec",
+     "name": "Bramec, Keeper of the Rim Paths",
+     "given": "Bramec",
+     "office": "Keeper of the Rim Paths",
+     "gender": "male",
+     "people": "men",
+     "born": 6776,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_road_warden"
+     ],
+     "role": "Knows the paths along the rim cliffs and who may pass.",
+     "portrait": "A lean climber with a rope.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_otkrag_belzar",
+     "name": "Belzar, Watcher of the Rim",
+     "given": "Belzar",
+     "office": "Watcher of the Rim",
+     "gender": "male",
+     "people": "men",
+     "born": 6765,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Watches the plains below the rim.",
+     "portrait": "A sharp-eyed man in a wind-cloak.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_otkrag_vandric",
+     "name": "Vandric, Elder of the Crag Families",
+     "given": "Vandric",
+     "office": "Elder of the Crag Families",
+     "gender": "male",
+     "people": "men",
+     "born": 6754,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Settles the quarrels of the crag families.",
+     "portrait": "An old man with a grey beard.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_otkrag_kalmer",
+     "name": "Kalmer, Captain of the Crags",
+     "given": "Kalmer",
+     "office": "Captain of the Crags",
+     "gender": "male",
+     "people": "men",
+     "born": 6773,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 2,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "trait_mountaineer"
+     ],
+     "role": "Fights on the cliffs, where the crag-men have the high ground.",
+     "portrait": "A hardy climber with a short spear.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_otkrag_olvan",
+     "name": "Olvan, Warden of the Rim Road",
+     "given": "Olvan",
+     "office": "Warden of the Rim Road",
+     "gender": "male",
+     "people": "men",
+     "born": 6762,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the road along the rim.",
+     "portrait": "An older warden with a shield.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred harpies (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "vaemur": {
+   "people": "men",
+   "ruler": {
+    "name": "Isle-Reeve Bennick",
+    "given": "Bennick",
+    "gender": "male",
+    "bio": "Bennick is the Isle-Reeve of the coast fishers of Dumgil isle, chosen by the boat-holders of the isle's three harbours.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_vaemur_selvin",
+     "name": "Selvin, Master of the Catch",
+     "given": "Selvin",
+     "office": "Master of the Catch",
+     "gender": "male",
+     "people": "men",
+     "born": 6776,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Sells the isle's fish to the lake towns.",
+     "portrait": "A trader with fish-scale on his sleeves.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_vaemur_eromor",
+     "name": "Eromor, Keeper of the Harbours",
+     "given": "Eromor",
+     "office": "Keeper of the Harbours",
+     "gender": "male",
+     "people": "men",
+     "born": 6765,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_tally_keeper"
+     ],
+     "role": "Keeps the three harbours' dues.",
+     "portrait": "A careful man with a tally board.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_vaemur_tanvel",
+     "name": "Tanvel, Reader of the Shoals",
+     "given": "Tanvel",
+     "office": "Reader of the Shoals",
+     "gender": "male",
+     "people": "men",
+     "born": 6754,
+     "slot": "navy_chief",
+     "traits": [
+      "zin_adv_weather_reader"
+     ],
+     "role": "Knows the shoals round Dumgil.",
+     "portrait": "A lean fisher who reads the water.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_vaemur_hesdan",
+     "name": "Hesdan, Master of the Isle Boats",
+     "given": "Hesdan",
+     "office": "Master of the Isle Boats",
+     "gender": "male",
+     "people": "men",
+     "born": 6773,
+     "type": "navy_leader",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 1,
+      "maneuvering": 2,
+      "coordination": 1
+     },
+     "traits": [
+      "inshore_fighter"
+     ],
+     "role": "Leads the isle's boats.",
+     "portrait": "A fisher at a boat's stern.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_vaemur_corlec",
+     "name": "Corlec, Captain of the Harbours",
+     "given": "Corlec",
+     "office": "Captain of the Harbours",
+     "gender": "male",
+     "people": "men",
+     "born": 6762,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the isle's harbours.",
+     "portrait": "A broad fisher with a boat-hook.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred sea folk (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "verdahil": {
+   "people": "men",
+   "ruler": {
+    "name": "Vine-Lord Aldren",
+    "given": "Aldren",
+    "gender": "male",
+    "bio": "Aldren is the Vine-Lord of the vine-herders of the Konori Heights under the Purple Mountain, chosen at the harvest moot by the vine families.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_verdahil_remmon",
+     "name": "Remmon, Master of the Vine Rolls",
+     "given": "Remmon",
+     "office": "Master of the Vine Rolls",
+     "gender": "male",
+     "people": "men",
+     "born": 6774,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Sells the heights' wine to Konori and the lake towns.",
+     "portrait": "A vintner in purple-dyed wool.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_verdahil_tolric",
+     "name": "Tolric, Keeper of the Harvest Moot",
+     "given": "Tolric",
+     "office": "Keeper of the Harvest Moot",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Keeps the moot's laws and the vine-rights.",
+     "portrait": "An old vine-herder.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_verdahil_askel",
+     "name": "Askel, Watcher of the Heights",
+     "given": "Askel",
+     "office": "Watcher of the Heights",
+     "gender": "male",
+     "people": "men",
+     "born": 6782,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Watches the heights' roads.",
+     "portrait": "A lean watcher with a horn.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_verdahil_ednel",
+     "name": "Ednel, Captain of the Vine Terraces",
+     "given": "Ednel",
+     "office": "Captain of the Vine Terraces",
+     "gender": "male",
+     "people": "men",
+     "born": 6771,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "hill_fighter"
+     ],
+     "role": "Holds the terraces on the mountain's flank.",
+     "portrait": "A broad vine-herder with a pruning-bill.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_verdahil_velmor",
+     "name": "Velmor, Warden of the Heights Road",
+     "given": "Velmor",
+     "office": "Warden of the Heights Road",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the road up to the vines.",
+     "portrait": "An older warden with a spear.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred satyrs (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  }
+ }
+}

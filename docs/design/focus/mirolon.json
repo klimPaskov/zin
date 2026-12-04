@@ -1,0 +1,1794 @@
+{
+  "id": "mirolon",
+  "tier": "major",
+  "countries": ["Mirolon"],
+  "summary": "Mirolon watches the Ember Lands, proves what it sees, builds the passes and finds friends; in the storm it chooses a last stand or an exile court, and after the body breaks it rises again.",
+  "spirits": {
+    "long_watch": {"name":"The Long Watch","desc":"For four generations the passes have never been left unmanned, and the habit shows in how Mirolon sees and how it fights.","icon":"pass_fort","modifier":{"recon_factor":0.1,"army_defence_factor":0.05}},
+    "unheeded_warnings": {"name":"Unheeded Warnings","desc":"Every report Mirolon has sent north has been filed and forgotten. A realm that cannot make itself believed pays in patience and in weight at the council table.","icon":"seal_royal","modifier":{"political_power_gain":-0.1}},
+    "own_coin_spirit": {"name":"Mirolon's Own Coin","desc":"The tower-and-lake penny is accepted in every market on the lakes, and nobody abroad can call it in.","modifier":{"political_power_gain":0.05,"production_speed_buildings_factor":0.05}},
+    "watch_never_sleeps_spirit": {"name":"The Watch Never Sleeps","desc":"In Mirolon there is always a lamp lit on the wall and always someone to see by it.","modifier":{"recon_factor":0.15,"land_night_attack":0.1}},
+    "warden_kingship": {"name":"The Elective Crown","desc":"The High Warden holds a crown for life and speaks for the whole realm. The hall chose him, and the hall can say he is wrong.","modifier":{"political_power_gain":0.15,"war_support_factor":0.05}},
+    "warden_assembly_spirit": {"name":"The Assembly of Wardens","desc":"No law is passed that the pass-lords and the towns have not both argued over. It is slow, and it holds.","modifier":{"stability_factor":0.1,"political_power_gain":0.05}},
+    "passes_shut": {"name":"The Passes Are Shut","desc":"Every gate is barred, every ford watched. An enemy must learn what the stone is worth.","modifier":{"army_defence_factor":0.1,"max_dig_in":5}},
+    "concord_backing": {"icon":"concord_circle","name":"The Oath's Backing","desc":"Spears and promises from the middle lands have reached the passes, and the garrisons are steadier for knowing they are not forgotten.","modifier":{"war_support_factor":0.05,"army_defence_factor":0.05}},
+    "last_stand": {"name":"The Last Stand","desc":"There is no retreat and no plan for one. The garrisons fight with their backs to the gates they have sworn to hold.","modifier":{"army_defence_factor":0.15,"army_core_defence_factor":0.1}},
+    "pride_of_the_passes": {"name":"The Pride of the Passes","desc":"The realm that nobody believed has held the gates for a year. The soldiers walk differently now.","modifier":{"war_support_factor":0.1,"army_org_factor":0.05}},
+    "southern_war": {"name":"The War Carried South","desc":"Mirolon's host marches over the passes to the lands of the old enemy, remembering Edran's host and trying not to repeat it.","icon":"banner_plain","modifier":{"army_attack_factor":0.1,"war_support_factor":0.05}},
+    "watch_for_ages": {"name":"A Watch for the Ages","desc":"The towers are manned in every season, and the oath to keep them is older than anyone in the hall.","modifier":{"army_defence_factor":0.1,"stability_factor":0.05}},
+    "unbending_oath": {"icon":"banner_black","name":"The Unbending","desc":"Mirolon has sworn again never to kneel. Its people fight on in every occupied town.","modifier":{"resistance_growth_on_our_occupied_states":0.2}},
+    "bent_tolls": {"icon":"toll_house","name":"The Toll-Gate","desc":"Mirolon collects the Dominion's tolls on the passes and keeps a share.","modifier":{"political_power_gain":0.3}},
+    "outer_watch": {"name":"The Outer Watch","desc":"From the passes to the sea the outer march keeps the watch with the Hall.","modifier":{"stability_factor":0.03,"army_core_defence_factor":0.05}},
+    "granary_march": {"name":"The Granary March","desc":"The neighbours who sell bread and those who want the crown are settled, and the watch eats.","modifier":{"stability_factor":0.03,"political_power_gain":0.05}},
+    "bargain_kept": {"name":"The Bargain Kept","desc":"The old price is paid and the swamp's refuge stands. Mirolon will not vanish.","modifier":{"stability_factor":0.05,"war_support_factor":0.05}},
+    "no_refuge": {"name":"No Refuge","desc":"There is no swamp to run to. The passes hold, or Mirolon does not.","modifier":{"army_core_defence_factor":0.1,"war_support_factor":0.05,"stability_factor":-0.02}},
+    "friends_in_the_north": {"name":"Friends in the North","desc":"When Mirolon's lamp is lit, the north will come.","modifier":{"political_power_gain":0.1,"stability_factor":0.02}},
+    "paid_watch": {"name":"The Watch Paid For","desc":"The lamps, the forts and the Herons are paid from Mirolon's own silver.","modifier":{"consumer_goods_factor":-0.03,"stability_factor":0.02}},
+    "twice_unbent": {"name":"Twice Unbent","desc":"Mirolon has bent and straightened twice. The south takes it as a sign.","modifier":{"stability_factor":0.05,"war_support_factor":0.05}},
+    "new_age_watch": {"name":"A Watch for the New Age","desc":"Fewer towers, better kept, and a Hall that remembers why.","modifier":{"stability_factor":0.03,"political_power_gain":0.05}},
+    "lake_kingdom": {"name":"The Lake-Kingdom","desc":"The hung crown is worn again. Mirolon is a kingdom of the lake.","modifier":{"political_power_gain":0.1,"stability_factor":0.03}},
+    "lake_march": {"name":"The Lake-March","desc":"The lake towns, the passes and the march are one realm again.","modifier":{"stability_factor":0.05,"monthly_population":0.05}},
+    "watch_kept_on": {"name":"The Watch Kept On","desc":"The Gate is broken, and the watch is kept on anyway.","modifier":{"army_core_defence_factor":0.05,"stability_factor":0.02}},
+    "unbroken_pride": {"name":"The Pride of the Unbroken","desc":"Mirolon held its passes through the storm.","modifier":{"war_support_factor":0.05,"stability_factor":0.05}},
+    "lamp_in_dark": {"name":"A Lamp in the Dark","desc":"One lamp still burns south of the north.","modifier":{"war_support_factor":0.1,"army_core_defence_factor":0.05}}
+  },
+  "events": {
+    "wardens_council": {
+      "n": 1,
+      "title": "The High Warden's Council",
+      "desc": "The Hall sits for the first time this year. The pass-lords want the gates shut and the Fire ready; the lake towns want their markets open and the Fire left alone until it is needed. The High Warden must hear one of them first.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Hear the pass-lords.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_warden_council_pass_focus_small"
+            },
+            {
+              "call": "zin_mirolon_add_passes",
+              "args": {
+                "value": 5
+              }
+            }
+          ]
+        },
+        {
+          "name": "Hear the lake towns.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_warden_council_lake_focus_small"
+            },
+            {
+              "building": {
+                "type": "industrial_complex",
+                "level": 1,
+                "where": "capital"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "grave_signs": {
+      "n": 2,
+      "title": "Signs at the Grave-Fields",
+      "desc": "The scouts come back from the grave-fields in the south with the same story: the old barrows have been opened from the inside. Nobody in the Hall wants to say what that means.",
+      "picture": "grave_muster",
+      "options": [
+        {
+          "name": "Send more scouts.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_mirolon_add_proof",
+              "args": {
+                "value": 5
+              }
+            },
+            {
+              "for_country": {
+                "country": "Puvulan",
+                "effects": [
+                  {
+                    "call": "zin_volgan_add_veil",
+                    "args": {
+                      "value": -3
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "call": "zin_mirolon_scouts_risk"
+            }
+          ]
+        },
+        {
+          "name": "Show Herez what we found.",
+          "ai_chance": {
+            "base": 30
+          },
+          "effects": [
+            {
+              "call": "zin_mirolon_tower_set",
+              "args": {
+                "tower": 4,
+                "level": 2
+              }
+            },
+            {
+              "for_country": {
+                "country": "Herez",
+                "effects": [
+                  {
+                    "opinion": {
+                      "target": "Mirolon",
+                      "modifier": "opinion_shown_the_graves"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Write it down and wait.",
+          "ai_chance": {
+            "base": 30
+          },
+          "effects": [
+            {
+              "call": "zin_mirolon_add_proof",
+              "args": {
+                "value": 3
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "herez_friendship": {
+      "n": 3,
+      "title": "Friendship with Mirolon",
+      "desc": "An envoy from Mirolon has arrived with a gift of lake fish, a letter in a plain hand and a polite request. The lords of Herez are asked whether they would call the people of the passes friends, and what they would do if those passes were threatened.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Herez stands with Mirolon.",
+          "ai_chance": {
+            "base": 60,
+            "modifiers": [
+              {
+                "factor": 0.5,
+                "if": [
+                  {
+                    "check": "zin_mirolon_court_corrupt"
+                  }
+                ]
+              }
+            ]
+          },
+          "effects": [
+            {
+              "opinion": {
+                "target": "Mirolon",
+                "modifier": "zin_dominion_mirolon_friendship",
+                "both_ways": true
+              }
+            },
+            {
+              "for_country": {
+                "country": "Mirolon",
+                "effects": [
+                  {
+                    "flag": "zin_mirolon_herez_friend"
+                  }
+                ]
+              }
+            },
+            {
+              "flag": "zin_herez_heard_mirolon"
+            }
+          ]
+        },
+        {
+          "name": "Herez answers to Parim.",
+          "ai_chance": {
+            "base": 40
+          }
+        }
+      ]
+    },
+    "league_invite": {
+      "n": 4,
+      "title": "An Invitation from Mirolon",
+      "desc": "A rider in a green cloak has ridden to the gate of a free hold with a letter from the High Warden of Mirolon. It proposes a league of the free south, in which no member would stand alone when the dark came to its door.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Stand with the wardens.",
+          "ai_chance": {
+            "base": 40,
+            "modifiers": [
+              {
+                "factor": 2,
+                "if": [
+                  {
+                    "or": [
+                      {
+                        "ideology": "consent"
+                      },
+                      {
+                        "ideology": "wild"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "factor": 0,
+                "if": [
+                  {
+                    "ideology": "dark"
+                  }
+                ]
+              },
+              {
+                "factor": 0,
+                "if": [
+                  {
+                    "subject_of": "Puvulan"
+                  }
+                ]
+              },
+              {
+                "factor": 0,
+                "if": [
+                  {
+                    "flag": "zin_dominion_tributary_friend"
+                  }
+                ]
+              }
+            ]
+          },
+          "effects": [
+            {
+              "flag": "zin_mirolon_league_friend"
+            }
+          ]
+        },
+        {
+          "name": "We keep our own counsel.",
+          "ai_chance": {
+            "base": 60
+          }
+        }
+      ]
+    },
+    "marches_pact": {
+      "n": 5,
+      "title": "The Southern Marches Pact",
+      "desc": "Mirolon proposes a compact of the southern marches: if either is attacked, the other will send men and wagons without waiting to be asked. The lords of Herez have fought their own border wars and read the text carefully.",
+      "picture": "generic_peace",
+      "options": [
+        {
+          "name": "If the storm comes, Herez will send men.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "flag": "zin_herez_marches_pact"
+            }
+          ]
+        },
+        {
+          "name": "Herez cannot promise.",
+          "ai_chance": {
+            "base": 50
+          }
+        }
+      ]
+    },
+    "lost_cause_request": {
+      "n": 6,
+      "title": "Mirolon Asks the Golden Cause",
+      "desc": "Mirolon's envoy asks the Golden Cause to name it an honorary member, and to send arms to the passes before the storm comes, not after.",
+      "picture": "concord_council",
+      "options": [
+        {
+          "name": "Admit Mirolon.",
+          "ai_chance": {
+            "base": 40,
+            "modifiers": [
+              {
+                "factor": 2,
+                "if": [
+                  {
+                    "check": "zin_mirolon_believed"
+                  }
+                ]
+              }
+            ]
+          },
+          "effects": [
+            {
+              "for_country": {
+                "country": "Mirolon",
+                "effects": [
+                  {
+                    "flag": "zin_lost_cause_member"
+                  },
+                  {
+                    "flag": "zin_mirolon_lost_cause_friend"
+                  },
+                  {
+                    "add_spirit": "concord_backing"
+                  },
+                  {
+                    "equipment": {
+                      "type": "zin_arms_equipment",
+                      "amount": 1000
+                    }
+                  },
+                  {
+                    "call": "zin_mirolon_add_belief",
+                    "args": {
+                      "value": 10
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "A frontier realm's fears are not ours.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "for_country": {
+                "country": "Mirolon",
+                "effects": [
+                  {
+                    "call": "zin_mirolon_add_belief",
+                    "args": {
+                      "value": -5
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "appeal_to_gala": {
+      "n": 7,
+      "title": "Mirolon Remembers",
+      "desc": "A letter from the far south reminds the court of Gala that elves and men once stood together, and that the fields where the First Age died still hold their dead. It asks nothing of the court as a whole; it asks only whether any of its rangers might wish to come.",
+      "picture": "gala_court",
+      "options": [
+        {
+          "name": "Send rangers north.",
+          "ai_chance": {
+            "base": 15,
+            "modifiers": [
+              {
+                "factor": 2,
+                "if": [
+                  {
+                    "flag": "zin_mirolon_elves_remember"
+                  }
+                ]
+              }
+            ]
+          },
+          "effects": [
+            {
+              "for_country": {
+                "country": "Mirolon",
+                "effects": [
+                  {
+                    "equipment": {
+                      "type": "zin_arms_equipment",
+                      "amount": 500
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "for_country": {
+                "country": "Mirolon",
+                "effects": [
+                  {
+                    "flag": "zin_gala_rangers_mirolon"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "The elves made their choice long ago.",
+          "ai_chance": {
+            "base": 85
+          }
+        }
+      ]
+    },
+    "archives": {
+      "n": 8,
+      "title": "The Archives of the First Conquest",
+      "desc": "The archivists of the Watch read to the Hall from the oldest rolls: Volgan's first conquest, the five centuries in the Great Swamp, the Bent Years under Elzon, and the night Fernal burned the tithe-rolls. The young lords listen in silence. Then they argue.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Read it to the young.",
+          "effects": [
+            {
+              "war_support": 0.05
+            },
+            {
+              "call": "zin_mirolon_add_proof",
+              "args": {
+                "value": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "passes_held": {
+      "n": 9,
+      "title": "The Passes Held",
+      "desc": "A year after the storm broke, the gates of Mirolon still stand. The realm that no court would believe has held the Dark King's hosts on the mountain roads, and the whole of Aoaz now asks how.",
+      "picture": "generic_war",
+      "news": true,
+      "options": [
+        {
+          "name": "Mirolon stands."
+        }
+      ]
+    },
+    "storm_comes": {
+      "n": 10,
+      "title": "The Storm Comes",
+      "desc": "The beacons are lit on every tower, from the Lake Gate to the sea. Scouts report banners on the southern road and a darkness behind them that does not move with the clouds. The High Warden stands on the wall and says only that the long watch is over.",
+      "picture": "ember_lands_storm",
+      "options": [
+        {
+          "name": "To the passes!"
+        }
+      ]
+    },
+    "mirolon_rises": {
+      "n": 11,
+      "title": "Mirolon Rises Again",
+      "desc": "The master of Nafeher has fallen. What remains of him, no one in Mirolon can say. The warden orders the banners hoisted and the gates opened, and the people, who have waited so long, go slowly home along the roads.",
+      "picture": "generic_peace",
+      "options": [
+        {
+          "name": "Home.",
+          "effects": [
+            {
+              "stability": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    "carry_war_south": {
+      "n": 12,
+      "title": "Into the Ember Lands?",
+      "desc": "The Dark King's host is gone from the passes and some in the hall say it should be hunted into the south before it can gather again. Old men remind them that King Edran's host once went south to settle accounts, and did not come back.",
+      "picture": "ember_lands_storm",
+      "options": [
+        {
+          "name": "Carry it south.",
+          "ai_chance": {
+            "base": 20
+          },
+          "effects": [
+            {
+              "if": {
+                "limit": [
+                  {
+                    "not": [
+                      {
+                        "at_war_with": "Puvulan"
+                      }
+                    ]
+                  }
+                ],
+                "then": [
+                  {
+                    "wargoal": {
+                      "target": "Puvulan",
+                      "type": "annex_everything"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "timed_spirit": {
+                "key": "southern_war",
+                "days": 180
+              }
+            }
+          ]
+        },
+        {
+          "name": "Remember Edran's host.",
+          "ai_chance": {
+            "base": 80
+          },
+          "effects": [
+            {
+              "political_power": 100
+            },
+            {
+              "flag": "zin_mirolon_declined_south"
+            }
+          ]
+        }
+      ]
+    },
+    "candidates": {
+      "n": 13,
+      "title": "The Candidates",
+      "desc": "The lake towns name Maeric of Miherta, a merchant's son who has kept the Watch's books for twenty years. The pass-lords name Taveric of the Ash Stair, who has never once left the mountains. When the High Warden dies, the side that leads the Hall will put its candidate in his chair.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Write both names in the roll.",
+          "effects": [
+            {
+              "call": "zin_mirolon_name_candidates"
+            },
+            {
+              "tooltip": "When the High Warden dies, the leading side of the Warden's Council chooses the next one."
+            }
+          ]
+        }
+      ]
+    },
+    "iron_gate": {
+      "n": 19,
+      "title": "The Iron Gate Closed",
+      "desc": "Our scouts on the Ash Stair report a gate of iron where there was only stone. Mirolon has shut the pass the host was meant to take. The captains ask where it should go instead.",
+      "picture": "mirolon_passes",
+      "options": [
+        {
+          "name": "There are other roads.",
+          "effects": [
+            {
+              "flag": "zin_volgan_seeks_another_road"
+            }
+          ]
+        }
+      ]
+    },
+    "warrens_found": {
+      "n": 20,
+      "title": "Warrens Under the Passes",
+      "desc": "The masons break into a tunnel under the Ash Stair and find goblin lamps still warm. Krittik's warrens run under every pass Mirolon holds. They could be flooded, or they could be paid.",
+      "picture": "mirolon_passes",
+      "options": [
+        {
+          "name": "The Hall will decide.",
+          "effects": [
+            {
+              "flag": "zin_mirolon_warrens_found"
+            },
+            {
+              "call": "zin_mirolon_add_proof",
+              "args": {
+                "value": 3
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "warren_charter": {
+      "n": 21,
+      "title": "The Warren Charter",
+      "desc": "Mirolon's envoy comes down the tunnel with a charter and a sack of silver. Our warrens stay ours, if every tunnel under the passes is dug for Mirolon. The Dominion's envoys have made a better offer, but they have not come in person.",
+      "picture": "mirolon_passes",
+      "options": [
+        {
+          "name": "Take the charter.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_mirolon_krittik_chartered"
+            }
+          ]
+        },
+        {
+          "name": "Our tunnels are our own.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "for_country": {
+                "country": "Mirolon",
+                "effects": [
+                  {
+                    "call": "zin_mirolon_claim_krittik"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "march_luminor": {
+      "n": 22,
+      "needs": [
+        "realm:luminor"
+      ],
+      "title": "Luminor's Pay",
+      "desc": "Luminor's lords keep the first lamps of the line and have not been paid in a generation. They ask the Hall whether the Watch still wants its lamps.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Pay them out of Mirolon's own coin.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "political_power": -50
+            },
+            {
+              "for_country": {
+                "country": "realm:luminor",
+                "effects": [
+                  {
+                    "opinion": {
+                      "target": "Mirolon",
+                      "modifier": "opinion_lamps_paid"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "The Watch serves without pay.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_mirolon_tower_set",
+              "args": {
+                "tower": 1,
+                "level": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "outer_watch": {
+      "n": 23,
+      "needs": [
+        "realm:fornoro"
+      ],
+      "title": "The Outer Watch",
+      "desc": "Mirolon's Hall offers our isle a place among its march lordships. Our lords would answer the High Warden's call, and the isle would be the Watch's forever.",
+      "picture": "generic_sea",
+      "options": [
+        {
+          "name": "Swear to the Hall.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_mirolon_march_swears"
+            }
+          ]
+        },
+        {
+          "name": "Stay free, and share the garrison.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_mirolon_share_garrison"
+            }
+          ]
+        }
+      ]
+    },
+    "bread_treaty": {
+      "n": 24,
+      "needs": [
+        "realm:gelon"
+      ],
+      "title": "Bread for the Watch",
+      "desc": "Mirolon offers to buy our grain at the Watch's market for three years, in silver, if none of it is sold to Dumoro.",
+      "picture": "traders_road_south",
+      "options": [
+        {
+          "name": "Sell to the Watch.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_mirolon_bread_treaty"
+            }
+          ]
+        },
+        {
+          "name": "Dumoro pays better.",
+          "ai_chance": {
+            "base": 40
+          }
+        }
+      ]
+    },
+    "mirodor_claim": {
+      "n": 25,
+      "needs": [
+        "realm:mirodor"
+      ],
+      "title": "Mirodor's Claim",
+      "desc": "Mirodor's lords come to the Hall with their rolls and their claim: the hung crown in the beacon tower is theirs by blood. The High Warden can demand their homage, or bind their line to his own.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Demand homage.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_mirolon_mirodor_homage"
+            }
+          ]
+        },
+        {
+          "name": "Bind the lines in marriage.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "flag": "zin_mirolon_mirodor_match"
+            },
+            {
+              "tooltip": "The dispute over the hung crown starts in Mirolon's favour when the storm has passed."
+            }
+          ]
+        }
+      ]
+    },
+    "silent_tolls": {
+      "n": 26,
+      "title": "The Silent Tolls",
+      "desc": "Mirolon asks us to stop paying the Dominion's galleys. If we stop, the galleys will come for our coast. If we pay, Mirolon will know us for what we are.",
+      "picture": "strait_toll",
+      "options": [
+        {
+          "name": "Defy Nazerun.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_mirolon_halia_defies"
+            }
+          ]
+        },
+        {
+          "name": "Keep paying.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "for_country": {
+                "country": "Mirolon",
+                "effects": [
+                  {
+                    "call": "zin_mirolon_add_belief",
+                    "args": {
+                      "value": -5
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "old_bargain": {
+      "n": 27,
+      "title": "The Old Bargain",
+      "desc": "Mirolon's envoy asks the serpent-elders whether the old bargain still stands: shelter in the Great Swamp if the passes fall, for a price to be named when it is paid.",
+      "picture": "generic_wilds",
+      "options": [
+        {
+          "name": "The bargain stands.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "for_country": {
+                "country": "Mirolon",
+                "effects": [
+                  {
+                    "flag": "zin_mirolon_old_bargain"
+                  },
+                  {
+                    "tooltip": "If the passes fall, Mirolon may go into the Great Swamp under Mohelin."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "The swamp is closed.",
+          "ai_chance": {
+            "base": 40
+          }
+        }
+      ]
+    },
+    "terms_from_nafeher": {
+      "n": 29,
+      "title": "Terms from Nafeher",
+      "desc": "The envoys read their terms in the Hall: Mirolon kneels as a client crown, leaves every league of the north, and is not invaded. The pass-lords stand up and walk out before the reading is done.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Kneel.",
+          "ai_chance": {
+            "base": 30,
+            "modifiers": [
+              {
+                "factor": 0,
+                "if": [
+                  {
+                    "rule": {
+                      "name": "zin_rule_historical_path",
+                      "option": "HISTORICAL"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "effects": [
+            {
+              "flag": "zin_mirolon_kneeled"
+            },
+            {
+              "call": "zin_mirolon_kneel"
+            }
+          ]
+        },
+        {
+          "name": "Burn the terms.",
+          "ai_chance": {
+            "base": 70
+          },
+          "effects": [
+            {
+              "global_flag": "zin_mirolon_never_bent"
+            },
+            {
+              "call": "zin_warden_council_pass_focus_jump"
+            }
+          ]
+        }
+      ]
+    },
+    "mencnon_charts": {
+      "n": 28,
+      "needs": [
+        "realm:mencnon"
+      ],
+      "title": "The Charts of the Sea of Deaths",
+      "desc": "Mirolon's envoy asks to buy our charts of the safe course along the Sea of Deaths. No other realm has ever been sold them.",
+      "picture": "generic_sea",
+      "options": [
+        {
+          "name": "Sell them, once.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "for_country": {
+                "country": "Mirolon",
+                "effects": [
+                  {
+                    "political_power": -100
+                  },
+                  {
+                    "flag": "zin_mirolon_mencnon_charts"
+                  },
+                  {
+                    "tooltip": "Mirolon's fleets cross the Sea of Deaths without loss."
+                  }
+                ]
+              }
+            },
+            {
+              "political_power": 100
+            }
+          ]
+        },
+        {
+          "name": "The course is ours.",
+          "ai_chance": {
+            "base": 40
+          }
+        }
+      ]
+    },
+    "count_of_lamps": {
+      "n": 14,
+      "title": "The Count of Lamps",
+      "desc": "The ledger of the four false lamps lies open in the Hall: the year of each lighting, the realms that sent men, the realms that did not, and what each of them said afterwards. Published, it shames the Oath. Kept, it is Mirolon's own lesson.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Send it to every court of the Oath.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_mirolon_add_belief",
+              "args": {
+                "value": 10
+              }
+            },
+            {
+              "global_flag": "zin_mirolon_lamps_published"
+            },
+            {
+              "tooltip": "Parim's court laughs louder at the next warning."
+            }
+          ]
+        },
+        {
+          "name": "Keep it in the Hall.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "flag": "zin_mirolon_lamps_kept"
+            },
+            {
+              "tooltip": "The next false lamp costs Mirolon half the belief."
+            }
+          ]
+        }
+      ]
+    },
+    "stranger_at_beacons": {
+      "n": 15,
+      "title": "A Stranger at the Beacons",
+      "desc": "The traveller stands at the foot of the first beacon and tells the keepers what is coming up from the south. He has no seal and no lord, and he speaks of Volgan's host as of a thing he has walked beside.",
+      "picture": "hermitage",
+      "options": [
+        {
+          "name": "Bring him to the Hall.",
+          "ai_chance": {
+            "base": 70
+          },
+          "effects": [
+            {
+              "call": "zin_mirolon_add_proof",
+              "args": {
+                "value": 10
+              }
+            },
+            {
+              "call": "zin_mirolon_add_belief",
+              "args": {
+                "value": 10
+              }
+            },
+            {
+              "global_flag": "zin_mirolon_heeded_stranger"
+            }
+          ]
+        },
+        {
+          "name": "Send him on his road.",
+          "ai_chance": {
+            "base": 30
+          },
+          "effects": [
+            {
+              "call": "zin_warden_council_pass_tool"
+            }
+          ]
+        }
+      ]
+    },
+    "beacon_line": {
+      "n": 16,
+      "title": "The Beacon Line",
+      "desc": "The masons ride the length of the line and come back with their report. Miherta's tower is sound. The East Pass tower stands, if Nolorim keeps it. Herez keeps its lamp half-lit for want of pitch. Parim's tower is lit by a man who has never seen a lighting.",
+      "picture": "generic_wilds",
+      "options": [
+        {
+          "name": "Send pitch and masons to Herez.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_mirolon_tower_set",
+              "args": {
+                "tower": 4,
+                "level": 2
+              }
+            },
+            {
+              "political_power": -25
+            }
+          ]
+        },
+        {
+          "name": "Send our own keeper to Parim.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_mirolon_tower_set",
+              "args": {
+                "tower": 5,
+                "level": 2
+              }
+            },
+            {
+              "call": "zin_mirolon_add_belief",
+              "args": {
+                "value": 5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "east_pass_tower": {
+      "n": 17,
+      "title": "The East Pass Tower",
+      "desc": "Mirolon's envoy asks our pass-wardens to keep the old beacon above the East Pass, and to let Mirolon's riders through if the Fire is ever lit for true.",
+      "picture": "mirolon_passes",
+      "options": [
+        {
+          "name": "Keep the tower, and open the pass to them.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "for_country": {
+                "country": "Mirolon",
+                "effects": [
+                  {
+                    "call": "zin_mirolon_tower_set",
+                    "args": {
+                      "tower": 3,
+                      "level": 2
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "call": "zin_mirolon_open_pass_to_mirolon"
+            }
+          ]
+        },
+        {
+          "name": "Keep the tower, for silver.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "for_country": {
+                "country": "Mirolon",
+                "effects": [
+                  {
+                    "call": "zin_mirolon_tower_set",
+                    "args": {
+                      "tower": 3,
+                      "level": 1
+                    }
+                  },
+                  {
+                    "political_power": -25
+                  }
+                ]
+              }
+            },
+            {
+              "political_power": 25
+            }
+          ]
+        }
+      ]
+    },
+    "knights_families": {
+      "n": 18,
+      "title": "The Families of the Knights",
+      "desc": "The Herons bring the Hall a list: the swamp-town families whose sons ride with the Dark Knights of Gornlur. A letter from a mother can turn a knight. A family sent inland cannot be used against us.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Use the families.",
+          "needs": [
+            "realm:gornlur"
+          ],
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "flag": "zin_mirolon_turn_knight_open"
+            },
+            {
+              "tooltip": "The Herons may run Turn a Knight against Gornlur."
+            }
+          ]
+        },
+        {
+          "name": "Send the families inland.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "flag": "zin_mirolon_families_inland"
+            },
+            {
+              "tooltip": "Nafeher's friends in the swamp towns lose their lever: fewer plots take hold."
+            }
+          ]
+        }
+      ]
+    },
+    "veil_pierced": {
+      "n": 40,
+      "title": "Behind the Veil",
+      "desc": "Three Herons went behind the Veil. One came back, burned by the heat and half-blind, with a count of Volgan's hosts no scout has ever brought.",
+      "picture": "generic_wilds",
+      "options": [
+        {
+          "name": "Send the count north at once.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_mirolon_add_belief",
+              "args": {
+                "value": 10
+              }
+            },
+            {
+              "call": "zin_mirolon_tree_warn_parim"
+            }
+          ]
+        },
+        {
+          "name": "Send more Herons for the rest of it.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_mirolon_add_belief",
+              "args": {
+                "value": 5
+              }
+            },
+            {
+              "army_experience": 5
+            }
+          ]
+        }
+      ]
+    },
+    "knight_turned": {
+      "n": 41,
+      "title": "Letters from a Lake Town",
+      "desc": "One of our knights has been receiving letters from his mother in Mirolon. The commandery has found them, and the knight asks what he should be.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "He stays the commandery's.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "stability": 0.02
+            }
+          ]
+        },
+        {
+          "name": "He goes over to the wardens.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "stability": -0.03
+            }
+          ]
+        }
+      ]
+    },
+    "beacon_quarrel": {
+      "n": 42,
+      "title": "The Beacon-Silver",
+      "desc": "Our lamps are the first tower of Mirolon's Long Fire. The Hall asks whether we keep them for its silver, or for our own.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "For the Hall's silver.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "political_power": 25
+            }
+          ]
+        },
+        {
+          "name": "For our own. The lamps are Luminor's.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "stability": 0.03
+            }
+          ]
+        }
+      ]
+    },
+    "mirodor_homage": {
+      "n": 43,
+      "title": "Homage to the Hall",
+      "desc": "The Wardens' Hall asks our lords to do homage for their lands and put away the claim to the hung crown.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Do homage.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "stability": 0.03
+            }
+          ]
+        },
+        {
+          "name": "The claim stays ours.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "war_support": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    "price_asked": {
+      "n": 44,
+      "title": "Into the Great Swamp",
+      "desc": "The Hall's envoy went into the swamp with a lamp and a gift. He came back after a month with a serpent guide and a message: the price will be named in Miherta, before the whole Hall.",
+      "picture": "generic_wilds",
+      "options": [
+        {
+          "name": "Let them name it.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_mirolon_add_belief",
+              "args": {
+                "value": 2
+              }
+            }
+          ]
+        },
+        {
+          "name": "Hear it alone first.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_warden_council_hall_focus_small"
+            }
+          ]
+        }
+      ]
+    },
+    "price_named": {
+      "n": 45,
+      "title": "The Old Price",
+      "desc": "The serpents' envoy names the price of the old refuge: a child of the High Warden's line raised in the swamp in every generation, and the Hall's silence about where it went. The Hall is quiet for a long time.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "The price will be paid.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "stability": -0.03
+            }
+          ]
+        },
+        {
+          "name": "Ask for another price.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "political_power": -25
+            }
+          ]
+        }
+      ]
+    },
+    "old_chronicle": {
+      "n": 46,
+      "title": "The Missing Leaf",
+      "desc": "The archivists found the leaf cut from the chronicle, bound into a prayer-book in a lake-town shrine. It says only that the price was paid, and that it was paid in the Hall's own blood.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Read it to the Hall.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "call": "zin_mirolon_add_belief",
+              "args": {
+                "value": 3
+              }
+            },
+            {
+              "call": "zin_warden_council_lake_focus_small"
+            }
+          ]
+        },
+        {
+          "name": "Put it back where it was found.",
+          "ai_chance": {
+            "base": 50
+          },
+          "effects": [
+            {
+              "stability": 0.02
+            }
+          ]
+        }
+      ]
+    },
+    "watch_after": {
+      "n": 50,
+      "title": "The Watch After the Storm",
+      "desc": "The pass-lords ask whether the watch is still needed. The lake towns ask for their sons. The Herons say embers are still burning in the south.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "The watch is kept.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_warden_council_pass_focus_small"
+            }
+          ]
+        },
+        {
+          "name": "The watch is eased.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_warden_council_lake_focus_small"
+            },
+            {
+              "manpower": 3000
+            }
+          ]
+        }
+      ]
+    },
+    "crown_question": {
+      "n": 51,
+      "title": "The Hung Crown",
+      "desc": "The Hall is full. Half of it wants the hung crown taken down and worn; the other half wants it left where it has hung for two ages.",
+      "picture": "generic_court",
+      "options": [
+        {
+          "name": "Let the Hall decide in a year.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "call": "zin_warden_council_hall_focus_small"
+            }
+          ]
+        },
+        {
+          "name": "The High Warden will decide.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "call": "zin_warden_council_pass_focus_small"
+            }
+          ]
+        }
+      ]
+    },
+    "ember_hunt": {
+      "n": 52,
+      "title": "The Ember Hunt",
+      "desc": "Volgan's body is broken. The Herons report its embers: Gornlur's knights, Oxur's tower and the Gate under Nafeher. The Hall votes to hunt them.",
+      "picture": "generic_war",
+      "options": [
+        {
+          "name": "The Hunt rides.",
+          "ai_chance": {
+            "base": 60
+          },
+          "effects": [
+            {
+              "war_support": 0.1
+            }
+          ]
+        },
+        {
+          "name": "The Hunt waits for the north.",
+          "ai_chance": {
+            "base": 40
+          },
+          "effects": [
+            {
+              "opinion": {
+                "target": "Aenor",
+                "modifier": "opinion_lamps_paid",
+                "both_ways": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "scripted_effects": {
+    "zin_mirolon_tree_warn_parim": {
+      "effects": [
+        {
+          "call": "zin_aenor_event_for_parim",
+          "args": {
+            "event": "zin_dominion.5",
+            "days": 0
+          }
+        }
+      ]
+    },
+    "zin_mirolon_tree_invite_league": {
+      "effects": [
+        {
+          "raw": "every_country = {\n\tlimit = {\n\t\thas_country_flag = zin_mirolon_league_friend\n\t\tNOT = { is_in_faction = yes }\n\t}\n\tROOT = { add_to_faction = PREV }\n}"
+        }
+      ]
+    }
+  },
+  "scripted_triggers": {
+    "zin_mirolon_court_corrupt": {
+      "conditions": [
+        {
+          "raw": "any_country = {\n\tzin_aenor_is_realm = yes\n\tcheck_variable = { zin_court_corruption > 60 }\n}"
+        }
+      ]
+    }
+  },
+  "focuses": [
+    {"key":"wardens_hall","name":"The Wardens' Hall","desc":"The pass-lords and the lake towns gather in a plain stone hall under the High Warden's chair. They elect their warden for life, and he answers to them every season.","icon":"warden_crown","x":29,"y":0,"days":35,"filters":["political","stability"],"effects":[{"call":"zin_warden_council_open"},{"flag":"zin_mirolon_open_council"},{"event":"wardens_council"}]},
+    {"key":"high_wardens_council","name":"The Candidates of the Hall","desc":"A High Warden is chosen for life by the pass-lords and the lake towns together. Each side names the one it would follow, and the Hall writes both names in the roll of the Watch.","icon":"council_table","x":26,"y":1,"days":35,"prerequisite":[["wardens_hall"]],"filters":["political"],"effects":[{"event":"candidates"}]},
+    {"key":"seats_for_pass_lords","name":"Seats for the Pass-Lords","desc":"The pass-lords hold the mountains the Watch is built on, and sit at the foot of the Hall's table. The High Warden may give them seats beside him, one lord at a time.","icon":"mountain_pass","x":28,"y":1,"days":35,"prerequisite":[["wardens_hall"]],"filters":["war_support"],"effects":[{"flag":"zin_mirolon_open_pass_seat"},{"tooltip":"Opens the decision Give a Pass-Lord a Seat."},{"call":"zin_warden_council_pass_tool"}]},
+    {"key":"charter_of_the_lake_towns","name":"Charter of the Lake Towns","desc":"The lake towns pay for the Watch and remember that the Bent Years were quiet. A charter from the Hall would give them their own markets and their own say.","icon":"charter_old","x":40,"y":1,"days":35,"prerequisite":[["wardens_hall"]],"filters":["political"],"effects":[{"flag":"zin_mirolon_open_lake_charter"},{"tooltip":"Opens the decision Charter a Lake Town."},{"call":"zin_warden_council_lake_tool"}]},
+    {"key":"the_watch_year","name":"The Watch-Year","desc":"Every free man and woman of Mirolon serves a year on the beacons. The Hall writes the custom down as law, and the law can be kept, shortened in a quiet season or doubled when the storm comes.","icon":"beacon","x":34,"y":1,"days":70,"prerequisite":[["wardens_hall"]],"filters":["manpower","political"],"effects":[{"call":"zin_mirolon_watch_year_law"},{"flag":"zin_mirolon_open_watch_year"},{"tooltip":"The Watch-Year becomes a law with three levels, changed by decision."}],"available":[{"or":[{"focus_done":"seats_for_pass_lords"},{"focus_done":"charter_of_the_lake_towns"}]}]},
+    {"key":"elective_crown","name":"The High Warden's Seal","desc":"The High Warden takes the old seal of the Watch and the right to light the Fire without waiting on the Hall. The pass-lords will choose who carries it next.","icon":"warden_crown","x":36,"y":2,"days":70,"prerequisite":[["the_watch_year"]],"available":[{"focus_done":"seats_for_pass_lords"}],"mutually_exclusive":["warden_assembly"],"filters":["political"],"effects":[{"flag":"zin_mirolon_warden_seal"},{"tooltip":"The High Warden may light the Long Fire without the Hall, at less cost, and call the pass companies at war; the pass-lords choose his successor when the Hall agrees."},{"call":"zin_warden_council_pass_focus_small"},{"add_spirit":"warden_kingship"}]},
+    {"key":"warden_assembly","name":"The Assembly of Wardens","desc":"The Fire is lit only when the whole Hall agrees, and the whole Hall chooses the next High Warden. The lake towns sit as equals with the pass-lords for the first time since the Unbending.","icon":"council_table","x":38,"y":2,"days":70,"prerequisite":[["the_watch_year"]],"available":[{"focus_done":"charter_of_the_lake_towns"}],"mutually_exclusive":["elective_crown"],"filters":["army"],"effects":[{"flag":"zin_mirolon_assembly"},{"tooltip":"A lighting of the Long Fire needs the Hall: it draws the Council toward the centre and is paid in the realm’s calm, not in £pol_power; the lake charters give twice as much; the whole Hall chooses the successor."},{"call":"zin_warden_council_lake_focus_small"},{"add_spirit":"warden_assembly_spirit"}]},
+    {"key":"one_realm_one_watch","name":"One Realm, One Watch","desc":"Luminor and Gialven have kept the Watch's outer lamps for six hundred years. They come into the Hall as march lordships, their lords sworn and their armies at the High Warden's call.","icon":"banner_plain","x":10,"y":2,"days":35,"prerequisite":[["the_march_of_the_watch"]],"mutually_exclusive":["the_free_march"],"filters":["political"],"effects":[{"call":"zin_mirolon_swear_march"},{"flag":"zin_mirolon_open_call_march"},{"tooltip":"Opens the decision Call the March."}]},
+    {"key":"memory_of_the_first_conquest","name":"The Memory of the First Conquest","desc":"The archives of the lake towns keep a long list: the first realm the Dark King took, the burned granaries, the names of those carried south. Mirolon reads it aloud once a year, and has never stopped.","icon":"book_lore","x":23,"y":1,"days":35,"filters":["war_support"],"effects":[{"event":"archives"}],"prerequisite":[["wardens_hall"]]},
+    {"key":"the_unbending","name":"The Unbending","desc":"In 3A 1260 Fernal burned the tithe-rolls of the Bent Years in the square at Miherta, and Mirolon swore never to kneel again. The Hall takes that oath as its own.","icon":"banner_black","x":22,"y":2,"days":35,"prerequisite":[["memory_of_the_first_conquest"]],"mutually_exclusive":["the_bent_years_remembered"],"ai":{"base":60,"modifiers":[{"add":40,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","war_support"],"effects":[{"global_flag":"zin_mirolon_never_bent"},{"tooltip":"Mirolon will never take the Bent Crown: terms from Nafeher are refused without a choice."},{"call":"zin_warden_council_pass_focus_large"},{"add_spirit":"unbending_oath"}]},
+    {"key":"the_bent_years_remembered","name":"The Quiet of the Bent Years","desc":"The lake towns remember that the Bent Years were quiet. The Hall need not love Nafeher to see that Halia pays a silent toll and is left alone.","icon":"chain_broken","x":24,"y":2,"days":35,"prerequisite":[["memory_of_the_first_conquest"]],"mutually_exclusive":["the_unbending"],"ai":{"base":40,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"call":"zin_warden_council_lake_focus_large"},{"flag":"zin_mirolon_open_silent_toll"},{"tooltip":"Opens the decision Pay the Silent Toll; the Bent Crown may come to Mirolon."},{"flag":"zin_mirolon_bent_remembered"}]},
+    {"key":"stone_on_the_passes","name":"Stone on the Passes","desc":"The quarries of the high valleys are opened again and the old gate-towers are measured for repair. The stone is already lying where the forts will stand.","icon":"quarry_stone","x":59,"y":1,"days":70,"filters":["industry"],"effects":[{"flag":"zin_mirolon_open_pass_forts"},{"tooltip":"Opens the decision Raise the Pass Forts."},{"call":"zin_mirolon_add_passes","args":{"value":10}}],"prerequisite":[["watch_on_the_passes"]]},
+    {"key":"the_second_gate","name":"The Gates of the Ash Stair","desc":"Quarry roads, a masons' guild and two gates of dressed stone across the Ash Stair. If the gates are finished before the storm, Mirolon will not be caught unready.","icon":"fort_wall","x":56,"y":2,"days":70,"prerequisite":[["stone_on_the_passes"]],"filters":["industry"],"effects":[{"flag":"zin_mirolon_open_ready_storm"},{"call":"zin_mirolon_start_ready_storm"},{"tooltip":"Starts the mission Ready Before the Storm."},{"call":"zin_mirolon_add_passes","args":{"value":20}}]},
+    {"key":"the_iron_gate","name":"The Iron Gate","desc":"The great gate is hung with iron beams, the work of the lake-town smiths and the masons together. It takes a week to open or shut, and Mirolon intends to shut it.","icon":"pass_fort","x":53,"y":3,"days":70,"prerequisite":[["the_second_gate"]],"available":[{"variable":{"name":"zin_mirolon_passes","above":49}}],"filters":["industry"],"effects":[{"event_for":{"country":"Puvulan","key":"iron_gate"}},{"call":"zin_mirolon_add_passes","args":{"value":15}}]},
+    {"key":"fallback_lines","name":"Sunken Roads and Fallback Lines","desc":"Every bridge on the pass roads is cut ready to fall and every road has a second line behind it. If a pass is lost, Volgan finds only rubble.","icon":"fort_wall","x":55,"y":3,"days":35,"prerequisite":[["the_second_gate"]],"filters":["army"],"effects":[{"flag":"zin_mirolon_open_prepare_bridges"},{"tooltip":"Opens the decision Prepare the Bridges."}]},
+    {"key":"passes_are_shut","name":"The Passes Are Shut","desc":"Every gate is barred, every ford is watched and the roads between the forts have been dug out and stoned over. A traveller may still come in from the north, but nothing will go through from the south without a fight.","icon":"mountain_pass","x":51,"y":4,"days":35,"prerequisite":[["the_iron_gate"],["fallback_lines"]],"available":[{"variable":{"name":"zin_mirolon_passes","above":69}}],"filters":["army"],"effects":[{"flag":"zin_mirolon_passes_shut"},{"tooltip":"The passes can be held at 70 instead of 80."},{"add_spirit":"passes_shut"},{"call":"zin_warden_council_pass_focus_small"}]},
+    {"key":"captain_of_the_passes","name":"The Captain of the Passes","desc":"Ranic Varrow has held the Lake Gate for twenty years against bandits, floods and the occasional foolish lord. The High Warden gives him a captain's baton and the right to ask for anything the passes need.","icon":"pass_fort","x":57,"y":3,"days":35,"prerequisite":[["the_second_gate"]],"filters":["army"],"effects":[{"raw":"recruit_character = zin_mirolon_almon"},{"flag":"zin_mirolon_open_pass_companies"},{"tooltip":"Opens the decision Raise the Pass Companies."}]},
+    {"key":"under_the_passes","name":"Under the Passes","desc":"The masons hear digging under the Ash Stair where no Mirolonite digs. Krittik's goblins have been tunnelling under the pass-lords' mountains for longer than anyone knew.","icon":"mine_cart","x":62,"y":2,"days":35,"prerequisite":[["stone_on_the_passes"]],"available":[{"exists":"Krittik"}],"filters":["army"],"effects":[{"event":"warrens_found"}]},
+    {"key":"the_warren_charter","name":"The Warren Charter","desc":"Offer Krittik a charter: its warrens kept, its goblins paid, and every tunnel under the passes dug for Mirolon instead of against it.","icon":"charter_free","x":61,"y":3,"days":35,"prerequisite":[["under_the_passes"]],"mutually_exclusive":["the_pass_lords_hunt"],"filters":["annexation","political"],"effects":[{"event_for":{"country":"Krittik","key":"warren_charter"}},{"call":"zin_warden_council_lake_tool"}]},
+    {"key":"the_pass_lords_hunt","name":"The Pass-Lords' Hunt","desc":"The pass-lords want the warrens flooded and the goblins gone. If Mirolon does not take the warrens, Volgan will buy them.","icon":"wild_hunt","x":63,"y":3,"days":35,"prerequisite":[["under_the_passes"]],"mutually_exclusive":["the_warren_charter"],"ai":{"base":20,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["annexation"],"effects":[{"call":"zin_mirolon_claim_krittik"},{"flag":"zin_mirolon_open_hunt_warrens"},{"tooltip":"Opens the border war Hunt the Warrens."},{"call":"zin_warden_council_pass_focus_small"}]},
+    {"key":"the_march_of_the_watch","name":"The March of the Watch","desc":"Around Mirolon lie the lords of the march: Luminor and Gialven who keep the lamps, Fornoro's outer watch, Gelon's granaries, Mirodor's crown-lords, Halia's silent tolls, and the reed-serpents of Mohelin. Each must be won, bought or made to kneel.","icon":"war_council_map","x":12,"y":1,"days":35,"filters":["political","annexation"],"effects":[{"flag":"zin_mirolon_open_march"},{"event":"march_luminor","needs":["realm:luminor"]},{"tooltip":"Opens the decisions of the March of the Watch."}],"prerequisite":[["wardens_hall"]],"available":[{"focus_done":"memory_of_the_first_conquest"}]},
+    {"key":"the_outer_watch_sworn","name":"The Outer Watch Sworn","desc":"Fornoro keeps the outer watch on its beacon isle and is free. It can swear to the Hall as a march lordship, or stay free and share its garrison.","icon":"lighthouse","x":5,"y":2,"days":35,"prerequisite":[["the_march_of_the_watch"]],"needs":["realm:fornoro"],"filters":["annexation","political"],"effects":[{"event_for":{"country":"realm:fornoro","key":"outer_watch"}}]},
+    {"key":"valimons_wall","name":"Valimon's Wall","desc":"The wall at Valimon watches the Sound and the black tower of Gornlur across it. Manned, it sees every ship that leaves Dumoro.","icon":"fort_wall","x":4,"y":3,"days":35,"prerequisite":[["the_outer_watch_sworn"]],"needs":["realm:fornoro","place:valimon"],"filters":["army"],"effects":[{"flag":"zin_mirolon_open_valimon"},{"tooltip":"Opens the decision Man Valimon's Wall."}]},
+    {"key":"the_watch_levies","name":"The Watch's Levies","desc":"Gelon never swore the Watch and sells its bread to Dumoro. The Hall can levy the Green Coast for the Watch's market, or take the granaries.","icon":"levy_muster","x":1,"y":2,"days":35,"prerequisite":[["the_march_of_the_watch"]],"needs":["realm:gelon"],"filters":["political"],"effects":[{"flag":"zin_mirolon_open_levy_green"},{"flag":"zin_mirolon_open_gelon_sworn"},{"tooltip":"Opens the decision Levy the Green Coast and the mission Gelon Sworn."}]},
+    {"key":"the_grain_seized","name":"Gelon's Granaries","desc":"Gelon's granaries feed the Dominion while Mirolon's watchers go hungry. The pass-lords say the grain belongs to the Watch.","icon":"granary","x":0,"y":3,"days":35,"prerequisite":[["the_watch_levies"]],"mutually_exclusive":["bread_for_the_watch"],"needs":["realm:gelon","place:gelon_granaries"],"ai":{"base":20,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["annexation"],"effects":[{"call":"zin_mirolon_claim_granaries"},{"flag":"zin_mirolon_open_seize_granaries"},{"call":"zin_warden_council_pass_focus_small"}]},
+    {"key":"bread_for_the_watch","name":"Bread for the Watch","desc":"Offer Gelon the Watch's own market for its grain, paid in Mirolon's silver, so that none of it goes to Dumoro.","icon":"alms_bread","x":2,"y":3,"days":35,"prerequisite":[["the_watch_levies"]],"mutually_exclusive":["the_grain_seized"],"needs":["realm:gelon"],"filters":["political"],"effects":[{"event_for":{"country":"realm:gelon","key":"bread_treaty"}},{"call":"zin_warden_council_lake_focus_small"}]},
+    {"key":"the_crown_lords","name":"The Crown-Lords","desc":"Mirodor's lords say that the crown hung in the beacon tower is theirs to wear. The Hall can demand their homage, or bind their line to its own.","icon":"crown_hailed","x":19,"y":2,"days":35,"prerequisite":[["the_march_of_the_watch"]],"needs":["realm:mirodor"],"filters":["political","annexation"],"effects":[{"event":"mirodor_claim"}]},
+    {"key":"the_silent_tolls_broken","name":"The Silent Tolls","desc":"Halia pays Volgan's galleys a toll that nobody names, and its coast is left alone. Mirolon can ask Halia to stop paying.","icon":"toll_house","x":15,"y":2,"days":70,"prerequisite":[["the_march_of_the_watch"]],"available":[{"exists":"Halia"}],"filters":["political","navy"],"effects":[{"event_for":{"country":"Halia","key":"silent_tolls"}}]},
+    {"key":"the_petrel_routes","name":"The Petrel Routes","desc":"Gialven's wayfinders know the only safe courses through the storm belt. They will guide Mirolon's ships, and they will remember the price.","icon":"sea_charts","x":8,"y":2,"days":35,"prerequisite":[["the_march_of_the_watch"]],"filters":["navy"],"effects":[{"flag":"zin_mirolon_open_petrel_fleet"},{"flag":"zin_mirolon_gialven_price"},{"tooltip":"Opens the decision Guide a Fleet Through the Belt. Gialven records its price for the Old Coast."}]},
+    {"key":"the_old_bargain","name":"The Old Bargain","desc":"The reed-serpents of Mohelin hid Mirolon in the Great Swamp once, at a price no chronicle names. They are ready to strike the same bargain again.","icon":"seal_wax","x":46,"y":1,"days":35,"available":[{"focus_done":"the_march_of_the_watch"},{"exists":"Mohelin"}],"filters":["political"],"effects":[{"event_for":{"country":"Mohelin","key":"old_bargain"}}],"prerequisite":[["wardens_hall"]]},
+    {"key":"the_storm_comes","name":"The Storm Comes","desc":"The southern sky is red and the signal fires run from tower to tower. The long wait is over, and the first hosts of the Dark King are on the roads.","icon":"ember_desert","x":29,"y":9,"days":14,"available":[{"at_war_with":"Puvulan"}],"filters":["war_support"],"effects":[{"call":"zin_mirolon_fire_true"},{"tooltip":"The Long Fire is lit for true at once: every realm it reaches answers by its belief."},{"event":"storm_comes"},{"war_support":0.1}]},
+    {"key":"last_stand_at_the_passes","name":"The Last Stand at the Passes","desc":"The warden swears that no gate will be given up while a man can stand at it. There is no plan for retreat, no ship waiting and no road home beyond the one the enemy will march up.","icon":"pass_fort","x":25,"y":10,"days":14,"prerequisite":[["the_storm_comes"]],"mutually_exclusive":["into_the_swamp","the_exile_court"],"filters":["army"],"effects":[{"flag":"zin_mirolon_last_stand"},{"tooltip":"There will be no exile. The passes can be held at 10 less, and if Mirolon falls, Nafeher sends its terms at once."},{"add_spirit":"last_stand"},{"call":"zin_warden_council_pass_focus_small"}]},
+    {"key":"into_the_swamp","name":"Into the Swamp","desc":"If the passes fall, the Hall of the Watch goes into the Great Swamp under Mohelin's old bargain, as its ancestors did for five centuries.","icon":"mushroom_grove","x":28,"y":10,"days":14,"prerequisite":[["the_storm_comes"]],"mutually_exclusive":["last_stand_at_the_passes","the_exile_court"],"available":[{"flag":"zin_mirolon_old_bargain"}],"filters":["political"],"effects":[{"flag":"zin_mirolon_swamp_exile"},{"flag":"zin_mirolon_exile_ready"},{"tooltip":"When Mirolon falls, its Hall goes into exile in Mohelin and rules from the swamp's edge."}]},
+    {"key":"the_exile_court","name":"The Exile Court","desc":"In the strongest hall of the realm the warden's household packs the seals, the charters and the registers of every town. If the passes fall, a court will leave with them, and Mirolon will go on elsewhere.","icon":"exile_court","x":31,"y":10,"days":14,"prerequisite":[["the_storm_comes"]],"mutually_exclusive":["last_stand_at_the_passes","into_the_swamp"],"filters":["manpower"],"effects":[{"flag":"zin_mirolon_exile_ready"},{"tooltip":"When Mirolon falls, its court goes into exile in Herez, Aenor or among the Gala Elves."},{"manpower":5000}]},
+    {"key":"burn_the_bridges","name":"Burn the Bridges","desc":"The great bridges and the ferries are broken, and the fords are staked with sharpened logs. It will cost years to rebuild them, and Mirolon would rather pay that than have the road kept open.","icon":"river_ford","x":18,"y":11,"days":14,"prerequisite":[["last_stand_at_the_passes","into_the_swamp"]],"filters":["industry"],"effects":[{"call":"zin_mirolon_scorch"},{"flag":"zin_mirolon_bridges_ready"},{"tooltip":"Every pass state the Dominion takes from Mirolon from now on loses its roads."}]},
+    {"key":"hold_every_stone","name":"Hold Every Stone","desc":"The order goes down every wall: nothing is to be abandoned that can be defended and nothing defended that cannot be reinforced. For half a year the garrisons will be asked for more than anyone can give.","icon":"fort_wall","x":22,"y":10,"days":21,"prerequisite":[["the_storm_comes"]],"filters":["army"],"effects":[{"call":"zin_mirolon_start_hold_stone"},{"tooltip":"Starts the mission Hold Every Stone: a year without losing a pass state stalls the Dominion's march."}]},
+    {"key":"evacuate_the_lake_towns","name":"Evacuate the Lake Towns","desc":"The towns are emptied in good order, carts and boats loaded, the elders in front and the strong-rooms behind. Those who go will be missed, and those who stay will fight on cleared ground.","icon":"lake_town","x":33,"y":10,"days":21,"prerequisite":[["the_storm_comes"]],"filters":["manpower"],"effects":[{"flag":"zin_mirolon_evacuated"},{"tooltip":"The lake towns' people go north: the Dominion gains half the strength from taking Miherta."},{"manpower":10000},{"call":"zin_warden_council_lake_focus_small"}],"available":[{"or":[{"focus_done":"into_the_swamp"},{"focus_done":"the_exile_court"}]}]},
+    {"key":"the_passes_held","name":"The Passes Held","desc":"A full year has passed and the gates still stand. The Dark King's hosts have bled on the stone, and the realm that no one believed has become the wall that held.","icon":"mountain_pass","x":18,"y":12,"days":35,"prerequisite":[["burn_the_bridges"]],"available":[{"focus_done":"hold_every_stone"},{"flag":"zin_mirolon_holds"}],"filters":["war_support"],"effects":[{"event":{"key":"passes_held"}},{"for_country":{"country":"Puvulan","effects":[{"flag":"zin_volgan_seeks_another_road"}]}},{"call":"zin_mirolon_belief_all","args":{"value":30}},{"add_spirit":"pride_of_the_passes"}]},
+    {"key":"hope_from_the_north","name":"Hope from the North","desc":"News from the north is on every lip, though few agree on what it means. Something has changed in the world, and for the first time in years the wardens of Mirolon dare to lift their heads.","icon":"beacon","x":20,"y":10,"days":35,"available":[{"or":[{"focus_done":"the_passes_held"},{"focus_done":"the_hidden_mirolon"},{"focus_done":"the_rising_ready"}]},{"or":[{"global_flag":"zin_einar_returned"},{"global_flag":"zin_volgan_body_destroyed"}]}],"filters":["war_support","army"],"effects":[{"call":"zin_mirolon_call_answerers"},{"tooltip":"Every realm that answered the Long Fire is asked to come again."},{"war_support":0.1}],"prerequisite":[["the_storm_comes"]]},
+    {"key":"the_hidden_mirolon","name":"The Hidden Mirolon","desc":"In the occupied towns the lamps are shaded and the messages are written on bread-wrappers and boot-soles. The people greet the invader politely, count his patrols and wait for the warden's word.","icon":"scout_lantern","x":38,"y":10,"days":35,"available":[{"or":[{"focus_done":"hold_every_stone"},{"focus_done":"the_court_abroad"},{"focus_done":"the_swamp_government"}]},{"check":"zin_mirolon_occupied"}],"filters":["army"],"effects":[{"flag":"zin_mirolon_open_hidden"},{"tooltip":"Opens the decisions of the Hidden Mirolon."},{"call":"zin_mirolon_raise_resistance"}],"prerequisite":[["the_storm_comes"]]},
+    {"key":"the_court_abroad","name":"The Court Abroad","desc":"The High Warden sits in a borrowed hall in a friendly land, with the seals on the table and the registers in chests. Mirolon is not a place now; it is a promise that the people keep.","icon":"exile_court","x":33,"y":11,"days":35,"prerequisite":[["evacuate_the_lake_towns"]],"available":[{"raw":"is_government_in_exile = yes"}],"filters":["political","manpower"],"effects":[{"flag":"zin_mirolon_open_petition_host"},{"tooltip":"Opens the decision Petition the Host."},{"raw":"add_legitimacy = 10"}]},
+    {"key":"the_swamp_government","name":"The Reed Hall","desc":"The Hall sits again on a reed island at the swamp's edge. The herons fly out at dusk, and every tower they pass is still Mirolon's.","icon":"elven_council","x":27,"y":11,"days":35,"prerequisite":[["into_the_swamp"]],"available":[{"check":"zin_mirolon_in_the_swamp"}],"filters":["political"],"effects":[{"flag":"zin_mirolon_open_herons_night"},{"flag":"zin_mirolon_open_keep_beacon"},{"flag":"zin_mirolon_mohelin_tie"},{"tooltip":"Opens the decisions The Herons' Night and Keep a Beacon Lit. Mohelin's price grows."}]},
+    {"key":"the_salt_graves","name":"The Salt Graves","desc":"Mirolon's dead are salted as Halia salts its own, so that nothing the Dominion raises from them will walk.","icon":"grave_field","x":35,"y":11,"days":35,"prerequisite":[["the_hidden_mirolon"]],"available":[{"global_flag":"zin_mirolon_halia_defied"}],"filters":["army"],"effects":[{"flag":"zin_mirolon_salt_graves"},{"tooltip":"The Dominion's grave musters in Mirolon's states give half."},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"envoys_from_nafeher","name":"Envoys from Nafeher","desc":"Envoys in black and gold come up the coast road under a flag of truce. Nafeher offers what it offered once before: a crown bent, and a realm left standing.","icon":"black_compact","x":51,"y":9,"days":14,"available":[{"check":"zin_mirolon_bent_crown_open"}],"ai":{"base":50},"filters":["political"],"effects":[{"event":"terms_from_nafeher"}]},
+    {"key":"the_bent_crown","name":"The Bent Crown","desc":"Mirolon keeps the toll-gate on the passes for its new master, and pays the grave-tithe in its young.","icon":"crown_broken","x":49,"y":10,"days":35,"prerequisite":[["envoys_from_nafeher"]],"available":[{"flag":"zin_mirolon_kneeled"}],"filters":["political"],"effects":[{"call":"zin_mirolon_bent_crown"},{"add_spirit":"bent_tolls"}]},
+    {"key":"the_second_unbending","name":"The Second Unbending","desc":"The tithe-rolls burn again in the square at Miherta. Mirolon is nobody's client crown.","icon":"banner_black","x":46,"y":15,"days":35,"prerequisite":[["the_unbending_prepared","the_bent_lords_counted"]],"available":[{"or":[{"global_flag":"zin_volgan_body_destroyed"},{"check":"zin_mirolon_volgan_beset"}]}],"filters":["political","annexation"],"effects":[{"call":"zin_mirolon_unbend"},{"global_flag":"zin_mirolon_never_bent"},{"remove_spirit":"bent_tolls"}]},
+    {"key":"mirolon_rises_again","name":"Mirolon Rises Again","desc":"The master of Nafeher has fallen, and the south is quiet for the first time in an age. The warden orders the banners unfurled and the gates opened: it is time to go home.","icon":"warden_crown","x":20,"y":11,"days":35,"prerequisite":[["hope_from_the_north"]],"available":[{"global_flag":"zin_volgan_body_destroyed"}],"filters":["army"],"effects":[{"call":"zin_mirolon_restore"},{"event":"mirolon_rises"}]},
+    {"key":"bury_the_dead_of_two_ages","name":"Bury the Dead of Two Ages","desc":"The fallen of the occupation and the fallen of the first conquest are laid in the same long barrows, with the names cut in the stone. The realm weeps, and then, quietly, begins to heal.","icon":"grave_field","x":16,"y":12,"days":35,"prerequisite":[["mirolon_rises_again"]],"ai":{"base":50},"filters":["stability"],"effects":[{"stability":0.1},{"call":"zin_mirolon_bury_the_dead"},{"call":"zin_mirolon_add_belief","args":{"value":10}}]},
+    {"key":"the_free_south","name":"The Free South","desc":"The realm that was the first to be conquered is the first to be free. It has its warden, its hall, its gates and its friends, and it is in no hurry to ask anyone's leave to keep them.","icon":"chain_broken","x":17,"y":14,"days":70,"prerequisite":[["carry_the_war_south","a_watch_for_the_ages"]],"ai":{"base":50},"filters":["political","stability"],"effects":[{"political_power":100},{"flag":"zin_mirolon_free_south"},{"call":"zin_mirolon_free_south"}]},
+    {"key":"a_watch_for_the_ages","name":"A Watch for the Ages","desc":"The towers will be manned in every season of every year, by sons and daughters not yet born. If the south ever stirs again, Mirolon will not be the last to know.","icon":"eye_watchful","x":15,"y":13,"days":35,"prerequisite":[["bury_the_dead_of_two_ages"]],"mutually_exclusive":["carry_the_war_south"],"ai":{"base":90},"filters":["army"],"effects":[{"add_spirit":"watch_for_ages"},{"call":"zin_mirolon_belief_floor","args":{"value":60}}]},
+    {"key":"voices_to_the_north","name":"Voices to the North","desc":"Mirolon cannot hold the passes alone for ever, and the realm is known for wearing out its welcome with the truth. Envoys are chosen for patience and told to say little and be believed.","icon":"envoy","x":85,"y":3,"days":35,"filters":["political"],"effects":[{"flag":"zin_mirolon_open_send_envoy"},{"tooltip":"Opens the decision Send an Envoy."},{"political_power":25}],"prerequisite":[["counting_the_fires"]]},
+    {"key":"envoy_to_parim","name":"An Envoy to Parim","desc":"The finest of the High Warden's speakers rides to the Golden Court with the first sealed report of what the watchers have seen. Whether the court listens is for the court; Mirolon has done its part in writing.","icon":"palace_parim","x":81,"y":4,"days":35,"prerequisite":[["voices_to_the_north"]],"filters":["political"],"effects":[{"call":"zin_mirolon_tree_warn_parim"},{"flag":"zin_mirolon_offers_silver"},{"tooltip":"Mirolon's warning reaches Parim with a new offer: that Parim pay the beacon-silver again."}]},
+    {"key":"friendship_with_herez","name":"Friendship with Herez","desc":"Herez is a neighbour on the northern road, a ranger land that knows the cost of a long border. A gift of salted fish and a formal letter ask whether Herez would call Mirolon a friend.","icon":"handshake_oath","x":88,"y":4,"days":35,"prerequisite":[["voices_to_the_north"]],"filters":["political"],"effects":[{"event_for":{"country":"Herez","key":"herez_friendship"}}]},
+    {"key":"southern_marches_pact","name":"The Southern Marches Pact","desc":"Friendship in a letter is one thing, and men on the road are another. Mirolon proposes a pact for the marches: if the storm comes, each will send what it can spare.","icon":"scroll_treaty","x":87,"y":5,"days":35,"prerequisite":[["friendship_with_herez"]],"available":[{"flag":"zin_mirolon_herez_friend"}],"filters":["political"],"effects":[{"event_for":{"country":"Herez","key":"marches_pact"}}]},
+    {"key":"free_realms_of_the_ember_lands","name":"The Free Realms of the South","desc":"Scattered through the south are towns and holds that still keep their own gates. A rider goes to each of them with the same question: when the storm comes, will you stand beside us or be broken one by one?","icon":"banner_league","x":83,"y":4,"days":35,"prerequisite":[["voices_to_the_north"]],"filters":["political"],"effects":[{"call":"zin_mirolon_invite_south"}]},
+    {"key":"ask_the_lost_cause","name":"Ask the Golden Cause","desc":"The Golden Cause is the league of Aenor's loyal frontier, and it is old enough to know what a southern border is worth. Mirolon asks to be counted among its companions, if Parim will have it.","icon":"concord_circle","x":81,"y":5,"days":35,"prerequisite":[["envoy_to_parim"]],"mutually_exclusive":["warden_league"],"filters":["political"],"effects":[{"event_for":{"country":"Aenor","key":"lost_cause_request"}}]},
+    {"key":"warden_league","name":"The Heron Watch","desc":"Mirolon leaves the Oath of Parim that never listened and founds a league of the free south, sworn to answer the Long Fire whatever the chain.","icon":"alliance_rings","x":83,"y":5,"days":35,"prerequisite":[["free_realms_of_the_ember_lands"]],"mutually_exclusive":["ask_the_lost_cause"],"filters":["political"],"effects":[{"call":"zin_mirolon_leave_oath"},{"faction":"warden_league"},{"call":"zin_mirolon_tree_invite_league"},{"tooltip":"League members always receive the Long Fire from Miherta."}]},
+    {"key":"a_wall_of_realms","name":"A Wall of Realms","desc":"Friends in the north and kin in the south: a line of allies runs the length of the border, thin in places but unbroken. The Dark King, if he is watching, will see it too.","icon":"fort_wall","x":85,"y":6,"days":35,"prerequisite":[["ask_the_lost_cause","warden_league"]],"filters":["war_support"],"effects":[{"call":"zin_mirolon_wall_of_realms"}]},
+    {"key":"appeal_to_gala","name":"An Appeal to Gala","desc":"A letter goes to the court of the Gala elves, far in the south-west, reminding them whose graves lie in the old fields. It asks for no army, only for rangers who choose to come.","icon":"gala_sun","x":87,"y":6,"days":35,"prerequisite":[["southern_marches_pact"]],"filters":["political"],"effects":[{"for_country":{"country":"Gala","effects":[{"flag":"zin_mirolon_elves_remember"}]}},{"event_for":{"country":"Gala","key":"appeal_to_gala"}}]},
+    {"key":"the_north_listens","name":"The North Listens","desc":"With so much laid out, even the proudest ear in the north must turn. The warning is no longer a rumour from a frontier, and some courts will begin to count the days the way Mirolon does.","icon":"beacon","x":85,"y":7,"days":35,"prerequisite":[["a_wall_of_realms"]],"available":[{"variable":{"name":"zin_mirolon_proof","above":74}}],"filters":["political"],"effects":[{"flag":"zin_mirolon_north_listens"},{"tooltip":"Parim weighs guaranteeing Mirolon three times more."},{"call":"zin_world_add_gathering_dark","args":{"value":3}},{"call":"zin_mirolon_tree_warn_parim"}]},
+    {"key":"lake_and_coast","name":"Lake and Coast","desc":"Mirolon lives between the lakes and the sea: nets, timber, grain and the harbour towns that sell them. Before the passes can be fortified the realm must be able to pay for them.","icon":"harbour_lake","x":94,"y":3,"days":35,"prerequisite":[["counting_the_fires"]],"filters":["industry","political"],"effects":[{"flag":"zin_mirolon_open_lake_forges"},{"tooltip":"The workshop The Lake Forges of Miherta may be founded."},{"building":{"type":"industrial_complex","level":1,"where":"capital"}},{"call":"zin_warden_council_lake_focus_small"}]},
+    {"key":"parim_bankers","name":"Loans from Parim's Bankers","desc":"The money-changers of Parim lend freely to a frontier that might need them, and take their interest in wares and favours. Workshops rise at once, and so does a debt that will be felt long after.","icon":"ledger_coins","x":91,"y":4,"days":35,"prerequisite":[["lake_and_coast"]],"mutually_exclusive":["own_coin"],"filters":["industry"],"effects":[{"building":{"type":"industrial_complex","level":1,"where":"random_owned"}},{"building":{"type":"industrial_complex","level":1,"where":"random_owned"}},{"call":"zin_mirolon_borrow_parim"},{"tooltip":"Starts the mission Repay the Houses."}]},
+    {"key":"own_coin","name":"Mirolon's Own Coin","desc":"The pass-lords strike a coin of their own, stamped with the tower and the lake, and levy a plain toll to back it. It buys slowly, but nobody in Parim holds its ledger.","icon":"coin_chest","x":93,"y":4,"days":35,"prerequisite":[["lake_and_coast"]],"mutually_exclusive":["parim_bankers"],"filters":["industry"],"effects":[{"flag":"zin_mirolon_open_strike_silver"},{"tooltip":"Opens the decision Strike the Beacon-Silver."},{"add_spirit":"own_coin_spirit"}]},
+    {"key":"siege_granaries","name":"Granaries Against the Siege","desc":"Stone barns, dry and deep, are filled each autumn against a winter in which the roads may be closed. Mirolon remembers the occupied years, and what an empty granary cost.","icon":"granary","x":95,"y":5,"days":35,"prerequisite":[["parim_bankers","own_coin"]],"filters":["stability"],"effects":[{"flag":"zin_mirolon_open_fill_granaries"},{"call":"zin_mirolon_start_granaries"},{"tooltip":"Starts the mission Fill the Granaries."}]},
+    {"key":"mencnons_charts","name":"Mencnon's Charts","desc":"Mencnon's pilots alone know a safe course along the Sea of Deaths. They will sell their charts for a fair price, once.","icon":"sea_charts","x":99,"y":4,"days":35,"prerequisite":[["lake_and_coast"]],"needs":["realm:mencnon"],"filters":["navy"],"effects":[{"event_for":{"country":"realm:mencnon","key":"mencnon_charts"}}]},
+    {"key":"watch_on_the_passes","name":"The Watch on the Passes","desc":"The pass-lords set a standing watch on the mountain roads south, relieved every ten days, with a lamp-keeper at every bend. It is a modest order, and it is the reason Mirolon knows anything at all.","icon":"pass_fort","x":72,"y":0,"days":35,"filters":["army"],"effects":[{"flag":"zin_mirolon_watch_open"},{"call":"zin_mirolon_fire_open"},{"tooltip":"Opens the decisions of the Watch on the Passes and the Long Fire."},{"call":"zin_mirolon_add_proof","args":{"value":3}}],"available":[{"focus_done":"wardens_hall"}]},
+    {"key":"counting_the_fires","name":"The Count of Lamps","desc":"Four times in two hundred years the Long Fire has been lit and no host came. The ledger of those four false lamps is read aloud in the Hall, and the Hall must decide who else should hear it.","icon":"beacon","x":91,"y":2,"days":35,"filters":["army"],"effects":[{"event":"count_of_lamps"}],"available":[{"focus_done":"wardens_hall"}],"prerequisite":[["the_long_fire"]]},
+    {"key":"scouts_beyond_the_heat","name":"Scouts Beyond the Heat","desc":"Volunteers go over the passes in pairs, wearing the dust of the Ember Lands, and come back thin and burnt. What they bring is not much, but the heat has begun to hide less than it did.","icon":"scout_lantern","x":71,"y":1,"days":35,"prerequisite":[["watch_on_the_passes"]],"filters":["army"],"effects":[{"flag":"zin_mirolon_open_season_veil"},{"tooltip":"Opens the mission A Season Behind the Veil."},{"call":"zin_mirolon_add_proof","args":{"value":5}},{"for_country":{"country":"Puvulan","effects":[{"call":"zin_volgan_add_veil","args":{"value":-3}}]}}]},
+    {"key":"scout_masters_school","name":"The Herons","desc":"The swamp-scouts who read Volgan's patrols by the flight of the herons are given a hall of their own and a master. They are Mirolon's eyes, and from now on they answer to the Hall alone.","icon":"scout_lantern","x":71,"y":2,"days":70,"prerequisite":[["scouts_beyond_the_heat"]],"filters":["research"],"effects":[{"call":"zin_mirolon_found_herons"},{"tooltip":"Founds the intelligence agency The Herons, led by Scout-Master Hadric Thorne."},{"call":"zin_mirolon_add_proof","args":{"value":3}}]},
+    {"key":"signs_at_the_grave_fields","name":"Signs at the Grave-Fields","desc":"The watchers report that the old battlefields of the south are no longer still. The fields where the First Age died have been turned, and not by ploughs.","icon":"grave_field","x":96,"y":3,"days":35,"prerequisite":[["counting_the_fires"]],"filters":["industry"],"effects":[{"event":"grave_signs"}]},
+    {"key":"ledger_of_warnings","name":"The Ledger of Warnings","desc":"Every sighting, every count and every witness is written in a single sealed book, signed and dated, and a fair copy goes north. Whatever Parim does with it, no one can say Mirolon did not write it down.","icon":"scroll_sealed","x":67,"y":3,"days":70,"prerequisite":[["scout_masters_school"]],"available":[{"focus_done":"signs_at_the_grave_fields"}],"filters":["industry"],"effects":[{"call":"zin_mirolon_tree_warn_parim"},{"flag":"zin_mirolon_open_send_ledger"},{"tooltip":"Opens the decision Send the Ledger."},{"call":"zin_mirolon_add_proof","args":{"value":10}}]},
+    {"key":"deep_patrols","name":"Deep Patrols","desc":"Rangers go further south than any scout has gone, living off the land for a month at a time. They are not meant to fight; they are meant to see.","icon":"ranger_cloak","x":65,"y":4,"days":35,"prerequisite":[["ledger_of_warnings"]],"filters":["army"],"effects":[{"flag":"zin_mirolon_herons_ops"},{"tooltip":"The Herons may run Pierce the Veil and Count the Musters against Volgan."},{"for_country":{"country":"Puvulan","effects":[{"call":"zin_volgan_add_veil","args":{"value":-5}}]}}]},
+    {"key":"proof_no_court_can_laugh_at","name":"Proof No Court Can Laugh At","desc":"Maps, tallies, sworn testimony and a handful of things the scouts should not have been able to carry home are laid together before the Golden Court. A court may mock an envoy; it will find it harder to mock a heap of evidence.","icon":"seal_royal","x":68,"y":4,"days":70,"prerequisite":[["ledger_of_warnings"]],"available":[{"variable":{"name":"zin_mirolon_proof","above":59}}],"filters":["political"],"effects":[{"call":"zin_mirolon_belief_floor","args":{"value":60}},{"global_flag":"zin_mirolon_proof_shown"},{"tooltip":"Parim's court can no longer laugh away Mirolon's warning."},{"remove_spirit":"unheeded_warnings"},{"call":"zin_mirolon_tree_warn_parim"}]},
+    {"key":"watch_never_sleeps","name":"The Watch Never Sleeps","desc":"The watch becomes a calling: sons take their fathers' towers and daughters learn the signal horns before they learn their letters. Mirolon has decided that it will not be surprised twice.","icon":"eye_watchful","x":70,"y":5,"days":35,"prerequisite":[["deep_patrols","proof_no_court_can_laugh_at"]],"filters":["army"],"effects":[{"flag":"zin_mirolon_never_sleeps"},{"tooltip":"When Volgan declares war, every lit tower carries the Fire the same day, the Oath's belief rises, and Mirolon is never caught unready."},{"add_spirit":"watch_never_sleeps_spirit"},{"call":"zin_mirolon_add_belief","args":{"value":5}}]},
+    {"key":"a_stranger_at_the_beacons","name":"A Stranger at the Beacons","desc":"A traveller has come up the coast road and asked to see the beacons. He speaks of Volgan as though he had seen the host himself, and the keepers do not know whether to believe him or bar the door.","icon":"courier_pilgrim","x":73,"y":1,"days":35,"prerequisite":[["watch_on_the_passes"]],"available":[{"global_flag":"zin_einar_s8_mirolon_fired"}],"filters":["political"],"effects":[{"event":"stranger_at_beacons"}]},
+    {"key":"the_long_fire","name":"The Long Fire","desc":"The beacon line runs north from Luminor's lamps over Miherta, the East Pass and Herez to Parim. Lit, it calls the Oath. The Hall sends masons along its length to see which towers still stand and which keepers still answer.","icon":"beacon","x":84,"y":1,"days":35,"filters":["political"],"effects":[{"event":"beacon_line"},{"flag":"zin_mirolon_open_light_fire"},{"flag":"zin_mirolon_open_relight"},{"tooltip":"Opens the decisions Light the Long Fire and Relight a Tower."}],"prerequisite":[["watch_on_the_passes"]]},
+    {"key":"signal_towers","name":"Two Lamps to Every Tower","desc":"Every tower keeps two lamps and a second keeper, so the Fire runs the whole line in a single night. Where one tower is dark, the next can be reached by a rider with a torch.","icon":"beacon","x":77,"y":2,"days":35,"prerequisite":[["the_long_fire"]],"filters":["industry"],"effects":[{"flag":"zin_mirolon_fire_fast"},{"tooltip":"The Long Fire runs the line in a day, and each lighting may bridge one dark tower for 25 £pol_power."}]},
+    {"key":"two_lamps","name":"The Beacon-Silver","desc":"Luminor's lords keep the first lamps of the line and have not been paid for it since Parim stopped sending the beacon-silver. Mirolon can pay them itself, every year, or watch the first tower go dark.","icon":"coin_chest","x":93,"y":2,"days":35,"prerequisite":[["the_long_fire"]],"needs":["realm:luminor"],"filters":["political"],"effects":[{"flag":"zin_mirolon_open_beacon_silver"},{"tooltip":"Opens the yearly mission The Beacon-Silver of Luminor."}]},
+    {"key":"the_east_pass_tower","name":"The East Pass Tower","desc":"The tower above the Nolorim East Pass is kept by Nolorim's own pass-wardens. Without them the Fire stops in the mountains and Herez never sees it.","icon":"pass_fort","x":79,"y":2,"days":35,"prerequisite":[["the_long_fire"]],"available":[{"exists":"Nolorim"}],"filters":["political"],"effects":[{"event_for":{"country":"Nolorim","key":"east_pass_tower"}}]},
+    {"key":"kin_across_the_sound","name":"Kin Across the Sound","desc":"The Dark Knights of Gornlur were lords of Mirolon once, and their families still live in the swamp towns. The Herons know every house.","icon":"black_hulls","x":72,"y":3,"days":35,"prerequisite":[["scout_masters_school"]],"filters":["political"],"effects":[{"event":"knights_families"}]},
+    {"key":"plots_in_the_swamp_towns","name":"Plots in the Swamp Towns","desc":"Nafeher's friends meet in the back rooms of the swamp towns and pay in southern gold. The Herons can name them, one town at a time.","icon":"mask_veiled","x":72,"y":4,"days":35,"prerequisite":[["kin_across_the_sound"]],"filters":["stability"],"effects":[{"flag":"zin_mirolon_open_root_out"},{"tooltip":"Opens the decision Root Out Nafeher's Friends."}]},
+    {"key":"the_fire_on_the_horn","name":"Fire on the Horn","desc":"The wreckers of the Horn burn false lights to draw ships onto the rocks. In war Mirolon's raiders can put them out.","icon":"lighthouse","x":74,"y":4,"days":70,"prerequisite":[["kin_across_the_sound"]],"needs":["place:the_horn"],"filters":["navy"],"effects":[{"flag":"zin_mirolon_open_horn_raid"},{"tooltip":"Opens the raid Put Out the Wreckers' Lights."}]},
+    {"key":"rebuild_the_gates","name":"Rebuild the Gates","desc":"The masons come back to the passes, and so do the quarrymen, the carters and the old pass-lords who were carried out in litters. Gates that were broken in the storm are raised again in stone that will be harder to move.","icon":"quarry_stone","x":20,"y":12,"days":35,"prerequisite":[["mirolon_rises_again"]],"ai":{"base":50},"filters":["army"],"effects":[{"call":"zin_mirolon_add_passes","args":{"value":20}},{"building":{"type":"bunker","level":2,"where":"mirolon_passes"}}]},
+    {"key":"carry_the_war_south","name":"Carry the War South","desc":"Some in the hall say that Mirolon has a right to the Dark King's lands, and that a broken enemy does not come back. Others remember who last crossed the passes with a banner and an answer.","icon":"banner_plain","x":19,"y":13,"days":35,"prerequisite":[["rebuild_the_gates"]],"mutually_exclusive":["a_watch_for_the_ages"],"ai":{"base":10},"filters":["army"],"effects":[{"event":"carry_war_south"}]},
+    {"key":"light_it_early","name":"Light It Early","desc":"Better a lamp too soon than a host too late. The towers will be lit at the first sure sign, and the Oath will be roused before Volgan's host is on the road.","icon":"new_gods_light","x":81,"y":2,"days":70,"prerequisite":[["the_long_fire"]],"mutually_exclusive":["keep_the_fire_dark"],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"flag":"zin_mirolon_light_early"},{"call":"zin_mirolon_add_belief","args":{"value":-5}},{"call":"zin_mirolon_tower_set","args":{"tower":2,"level":2}},{"tooltip":"The towers stand ready to be lit at the first sign."}]},
+    {"key":"keep_the_fire_dark","name":"Keep the Fire Dark","desc":"Four false lamps have cost Mirolon its name in the north. The next lamp will be lit only when the proof is in the Hall's hand.","icon":"lantern_chain","x":83,"y":2,"days":70,"prerequisite":[["the_long_fire"]],"mutually_exclusive":["light_it_early"],"ai":{"base":40,"modifiers":[{"add":20,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"flag":"zin_mirolon_fire_dark"},{"call":"zin_mirolon_add_belief","args":{"value":5}},{"call":"zin_warden_council_hall_focus_small"}]},
+    {"key":"the_early_lamp","name":"The Early Lamp","desc":"The towers are lit on the scouts' word alone. If Volgan's host is on the road, the north is roused in time. If not, the fifth false lamp burns.","icon":"beacon","x":81,"y":3,"days":70,"prerequisite":[["light_it_early"]],"ai":{"base":10},"filters":["political"],"effects":[{"call":"zin_mirolon_fire_light"}]},
+    {"key":"the_dark_ledger","name":"The Ledger in the Dark","desc":"Every sign is written down and sealed, and the seal is broken only before the Hall. When the lamp is lit, the ledger goes north with it.","icon":"scroll_sealed","x":83,"y":3,"days":70,"prerequisite":[["keep_the_fire_dark"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":5}},{"call":"zin_mirolon_tree_warn_parim"}]},
+    {"key":"the_keepers_paid","name":"The Keepers Paid","desc":"The tower-keepers have worked for bread and honour for a generation. The Hall pays them in silver, and the towers are kept full.","icon":"coin_chest","x":85,"y":2,"days":70,"prerequisite":[["the_long_fire"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_fire_refresh"},{"call":"zin_mirolon_tower_set","args":{"tower":3,"level":2}},{"political_power":-25},{"flag":"zin_mirolon_open_pay_keepers"},{"tooltip":"Opens the decision Pay the Tower-Keepers."}]},
+    {"key":"the_hill_towers","name":"The Hill Towers Relit","desc":"The hill towers between Miherta and the passes have been half-dark since the Bent Years. Their fire-baskets are rebuilt.","icon":"lighthouse","x":76,"y":3,"days":70,"prerequisite":[["signal_towers"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_tower_set","args":{"tower":2,"level":2}},{"call":"zin_mirolon_tower_set","args":{"tower":5,"level":2}},{"flag":"zin_mirolon_open_keep_hill_towers"},{"tooltip":"Opens the decision Keep the Hill Towers Full."}]},
+    {"key":"the_herez_tower","name":"Herez's Tower Relit","desc":"Herez's tower on the southern march has burned at half for forty years. The heron-watchers rebuild it with Mirolon's silver.","icon":"beacon","x":78,"y":3,"days":70,"prerequisite":[["signal_towers"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_tower_set","args":{"tower":4,"level":2}},{"opinion":{"target":"Herez","modifier":"opinion_lamps_paid","both_ways":true}}]},
+    {"key":"the_count_made_true","name":"The Count Made True","desc":"The Count of Lamps is read again, with the proof beside each false lamp of what the scouts saw. Four false lamps become four warnings nobody heeded.","icon":"heir_rolls","x":68,"y":5,"days":70,"prerequisite":[["proof_no_court_can_laugh_at"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":10}},{"call":"zin_warden_council_hall_focus_small"},{"flag":"zin_mirolon_open_drill_lighting"},{"tooltip":"Opens the decision Drill the Lighting."}]},
+    {"key":"the_fire_believed","name":"The Fire Believed","desc":"When Mirolon's lamp is lit now, the north does not laugh. Aenor, Herez and Nolorim send word that they will come.","icon":"crown_radiant","x":68,"y":6,"days":105,"prerequisite":[["the_count_made_true"]],"available":[{"or":[{"focus_done":"watch_never_sleeps"},{"focus_done":"the_herez_tower"}]}],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_belief_floor","args":{"value":50}},{"opinion":{"target":"Aenor","modifier":"opinion_lamps_paid","both_ways":true}},{"opinion":{"target":"Herez","modifier":"opinion_lamps_paid","both_ways":true}},{"opinion":{"target":"Nolorim","modifier":"opinion_lamps_paid","both_ways":true}}]},
+    {"key":"the_heron_masters","name":"The Heron-Masters","desc":"The best of the scouts teach the rest: how to cross the grave-fields unseen, how to count a host by its fires, how to come back.","icon":"eye_watchful","x":74,"y":3,"days":70,"prerequisite":[["scout_masters_school"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"army_experience":5},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"pierce_the_veil","name":"Pierce the Veil","desc":"The Herons go into the heat behind Volgan's Veil to see what no scout has seen. Some will not come back.","icon":"storm_veil","x":64,"y":5,"days":70,"prerequisite":[["deep_patrols"]],"mutually_exclusive":["count_the_musters"],"ai":{"base":40},"filters":["political"],"effects":[{"event":"veil_pierced"}]},
+    {"key":"count_the_musters","name":"Count the Musters","desc":"The Herons stay on the near side of the Veil and count every muster Gornlur raises. A count is proof a court cannot laugh at.","icon":"scout_lantern","x":66,"y":5,"days":70,"prerequisite":[["deep_patrols"]],"mutually_exclusive":["pierce_the_veil"],"ai":{"base":40,"modifiers":[{"add":20,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":5}},{"call":"zin_mirolon_tree_warn_parim"}]},
+    {"key":"the_veil_thinned","name":"The Veil Thinned","desc":"What the Herons brought back from behind the Veil is told in every court of the north. Volgan's secrets are thinner for it.","icon":"miracle_light","x":64,"y":6,"days":105,"prerequisite":[["pierce_the_veil"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":10}},{"opinion":{"target":"Aenor","modifier":"opinion_lamps_paid","both_ways":true}}]},
+    {"key":"the_swamp_eyes","name":"Eyes in the Swamp Towns","desc":"Every swamp town has a Heron in its tavern and another at its well. Nafeher's friends there are known by name.","icon":"mirror_rain","x":72,"y":5,"days":70,"prerequisite":[["plots_in_the_swamp_towns"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_warden_council_lake_focus_small"},{"call":"zin_mirolon_add_belief","args":{"value":2}}]},
+    {"key":"the_knight_turned","name":"A Knight of Gornlur Turned","desc":"One of Gornlur's Dark Knights has a mother in a lake town. The Herons bring her letters to him, and he begins to answer them.","icon":"knight_lance","x":76,"y":4,"days":70,"prerequisite":[["kin_across_the_sound"]],"needs":["realm:gornlur"],"ai":{"base":40},"filters":["political"],"effects":[{"event_for":{"country":"realm:gornlur","key":"knight_turned"}},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"gornlur_divided","name":"Gornlur Divided","desc":"Gornlur's commandery quarrels over who sold its musters to Mirolon. Its knights watch each other instead of the passes.","icon":"chain_broken","x":70,"y":6,"days":105,"prerequisite":[["count_the_musters"],["the_knight_turned","the_swamp_eyes"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"call":"zin_mirolon_add_passes","args":{"value":10}},{"call":"zin_mirolon_add_belief","args":{"value":5}}]},
+    {"key":"the_horn_watched","name":"The Horn Watched","desc":"A Heron lives on the Horn now, and the wreckers' false lights go dark one by one.","icon":"lighthouse","x":74,"y":5,"days":70,"prerequisite":[["the_fire_on_the_horn"]],"ai":{"base":40},"filters":["political","navy"],"effects":[{"building":{"type":"coastal_bunker","level":1,"where":"random_coastal"}},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"the_candidates_named","name":"The Candidates Named","desc":"The High Warden is old. The Council names who may follow him, so that the Hall is never empty when Volgan comes.","icon":"heir_rolls","x":26,"y":2,"days":70,"prerequisite":[["high_wardens_council"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_name_candidates"},{"call":"zin_warden_council_hall_focus_small"}]},
+    {"key":"the_watch_kept","name":"The Watch-Year Kept","desc":"Every household sends a son to the passes for a year, as it always has. The law stays as the founders wrote it.","icon":"lone_sword","x":30,"y":2,"days":70,"prerequisite":[["the_watch_year"]],"mutually_exclusive":["the_watch_shortened","the_watch_doubled"],"ai":{"base":40,"modifiers":[{"add":20,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"call":"zin_mirolon_watch_set_kept"},{"call":"zin_warden_council_hall_focus_small"}]},
+    {"key":"the_watch_shortened","name":"The Watch-Year Shortened","desc":"The lake towns ask for their sons back by the harvest. The watch is shortened to half a year.","icon":"farm_sowing","x":32,"y":2,"days":70,"prerequisite":[["the_watch_year"]],"mutually_exclusive":["the_watch_kept","the_watch_doubled"],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_watch_set_shortened"},{"call":"zin_warden_council_lake_focus_small"}]},
+    {"key":"the_watch_doubled","name":"The Watch-Year Doubled","desc":"The pass-lords ask for two years from every household. The passes will never be short of men again.","icon":"sword_shield","x":34,"y":2,"days":70,"prerequisite":[["the_watch_year"]],"mutually_exclusive":["the_watch_kept","the_watch_shortened"],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_watch_set_doubled"},{"call":"zin_warden_council_pass_focus_small"}]},
+    {"key":"the_march_lords_seated","name":"The March Lords Seated","desc":"The lords of the outer march sit in the Wardens' Hall beside the pass-lords, and vote with them.","icon":"council_table","x":28,"y":2,"days":70,"prerequisite":[["seats_for_pass_lords"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_warden_council_pass_focus_small"},{"stability":0.03}]},
+    {"key":"the_lake_towns_heard","name":"The Lake Towns Heard","desc":"The lake towns' speakers are given the Hall's floor for a whole day each season.","icon":"lake_town","x":40,"y":2,"days":70,"prerequisite":[["charter_of_the_lake_towns"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_warden_council_lake_focus_small"},{"stability":0.03}]},
+    {"key":"the_hall_agreed","name":"The Hall Agreed","desc":"For once the pass-lords and the lake towns vote as one. The High Warden has the whole Hall behind him.","icon":"concord_circle","x":37,"y":3,"days":70,"prerequisite":[["elective_crown","warden_assembly"]],"available":[{"or":[{"focus_done":"the_march_lords_seated"},{"focus_done":"the_lake_towns_heard"}]}],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_warden_council_hall_focus_large"}]},
+    {"key":"the_successor_sworn","name":"The Successor Sworn","desc":"The Hall swears to the High Warden's successor before he is needed. When the chair is empty, it will not stay empty a day.","icon":"crown_witnesses","x":37,"y":4,"days":105,"prerequisite":[["the_hall_agreed"]],"available":[{"focus_done":"the_candidates_named"}],"ai":{"base":40},"filters":["political","stability"],"effects":[{"stability":0.05},{"call":"zin_warden_council_hall_focus_small"}]},
+    {"key":"the_unbent_law","name":"The Unbent Law","desc":"The Hall writes it into its law: no warden may sign a client's oath, and any who does is no warden.","icon":"charter_wall","x":22,"y":3,"days":70,"prerequisite":[["the_unbending"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_warden_council_pass_focus_large"},{"call":"zin_mirolon_belief_floor","args":{"value":30}}]},
+    {"key":"the_bent_years_taught","name":"The Bent Years Taught","desc":"The children of the lake towns are taught what the Bent Years cost: the tithe of sons, the toll-gate, the silence.","icon":"book_lore","x":24,"y":3,"days":70,"prerequisite":[["the_bent_years_remembered"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_warden_council_lake_focus_small"},{"stability":0.03}]},
+    {"key":"the_ash_stair_gates","name":"The Gates of the Ash Stair","desc":"The Ash Stair climbs from the grave-fields to the first pass. Its gates are rebuilt in stone, one above the other, so that a host must break each in turn.","icon":"frozen_gate","x":59,"y":3,"days":70,"prerequisite":[["the_second_gate"]],"ai":{"base":40},"filters":["army"],"effects":[{"call":"zin_mirolon_add_passes","args":{"value":10}},{"building":{"type":"bunker","level":1,"where":"mirolon_passes"}}]},
+    {"key":"the_sunken_roads","name":"The Sunken Roads","desc":"Roads cut deep into the hillsides let the pass companies move between the forts unseen, and fall back without being caught on the slopes.","icon":"roads_paved","x":55,"y":4,"days":70,"prerequisite":[["fallback_lines"]],"ai":{"base":40},"filters":["army"],"effects":[{"call":"zin_mirolon_add_passes","args":{"value":5}},{"army_experience":5}]},
+    {"key":"the_gate_wardens","name":"The Gate-Wardens","desc":"Each gate has a warden sworn to die before it opens. The pass-lords choose them from their own sons.","icon":"sword_shield","x":53,"y":4,"days":70,"prerequisite":[["the_iron_gate"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"call":"zin_mirolon_add_passes","args":{"value":5}},{"call":"zin_warden_council_pass_focus_small"}]},
+    {"key":"the_pass_companies","name":"The Pass Companies Raised","desc":"The captain of the passes raises two companies of pass-wardens from the hill steadings, men who know every goat-track.","icon":"levy_muster","x":57,"y":4,"days":70,"prerequisite":[["captain_of_the_passes"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"call":"zin_mirolon_raise_pass_companies"},{"army_experience":5},{"call":"zin_warden_council_pass_focus_small"}]},
+    {"key":"the_warren_diggers","name":"The Warren-Diggers","desc":"Krittik's goblins dig under the passes for the Hall: tunnels behind the gates, cellars for the siege, a way out if the forts fall.","icon":"mine_cart","x":61,"y":4,"days":70,"prerequisite":[["the_warren_charter"]],"ai":{"base":40},"filters":["army"],"effects":[{"building":{"type":"bunker","level":1,"where":"mirolon_passes"}},{"call":"zin_mirolon_add_passes","args":{"value":5}}]},
+    {"key":"the_warrens_cleared","name":"The Warrens Cleared","desc":"The pass-lords hunt the warrens out of the mountains, tunnel by tunnel. The passes have no back doors left.","icon":"siege_trebuchet","x":63,"y":4,"days":70,"prerequisite":[["the_pass_lords_hunt"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","army"],"effects":[{"call":"zin_mirolon_add_passes","args":{"value":5}},{"army_experience":5},{"call":"zin_warden_council_pass_focus_small"}]},
+    {"key":"the_passes_proven","name":"The Passes Proven","desc":"The pass companies march against their own gates in a winter exercise and fail to break them. The pass-lords are satisfied.","icon":"pass_fort","x":59,"y":5,"days":70,"prerequisite":[["the_ash_stair_gates","the_sunken_roads"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"call":"zin_mirolon_add_passes","args":{"value":10}},{"call":"zin_warden_council_pass_focus_small"}],"available":[{"or":[{"focus_done":"the_gate_wardens"},{"focus_done":"the_pass_companies"}]}]},
+    {"key":"another_road_sought","name":"Volgan Seeks Another Road","desc":"The Herons report Volgan's engineers on the swamp roads and the coast. The passes are shut, and Volgan knows it.","icon":"map_unrolled","x":51,"y":5,"days":105,"prerequisite":[["passes_are_shut"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":5}},{"call":"zin_mirolon_tree_warn_parim"}]},
+    {"key":"the_free_march","name":"The Free March","desc":"Luminor and Gialven keep their own lords and their own law. They stand beside the Hall as allies, not as lordships of it.","icon":"bridge_oaths","x":12,"y":2,"days":70,"prerequisite":[["the_march_of_the_watch"]],"mutually_exclusive":["one_realm_one_watch"],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"flag":"zin_mirolon_free_march"},{"call":"zin_warden_council_lake_focus_small"},{"guarantee":"realm:luminor","needs":["realm:luminor"]},{"tooltip":"Luminor and Gialven stand beside the Hall as allies."},{"tooltip":"Opens the decisions Renew the Free March's Compact and Sit the Council of the March."}]},
+    {"key":"the_march_bound","name":"The March Bound to the Hall","desc":"The march lordships send their levies to the Hall's muster and their silver to the Hall's towers.","icon":"charter_wall","x":10,"y":3,"days":70,"prerequisite":[["one_realm_one_watch"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"call":"zin_mirolon_add_passes","args":{"value":5}},{"call":"zin_warden_council_pass_focus_small"},{"flag":"zin_mirolon_open_march_levies"},{"tooltip":"Opens the decision Muster the March Levies."}]},
+    {"key":"the_marchs_own_law","name":"The March's Own Law","desc":"The free march writes its own watch law, shorter than the Hall's and kept as well.","icon":"charter_free","x":12,"y":3,"days":70,"prerequisite":[["the_free_march"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","stability"],"effects":[{"call":"zin_warden_council_lake_focus_small"},{"stability":0.03}]},
+    {"key":"luminors_quarrel","name":"Luminor's Beacon-Silver","desc":"Luminor keeps the first tower of the Long Fire and wants the beacon-silver for it. The Hall must settle who pays the lamps.","icon":"coin_chest","x":11,"y":4,"days":70,"prerequisite":[["the_march_bound","the_marchs_own_law"]],"needs":["realm:luminor"],"ai":{"base":40},"filters":["political"],"effects":[{"event_for":{"country":"realm:luminor","key":"beacon_quarrel"}},{"call":"zin_mirolon_tower_set","args":{"tower":1,"level":2}}]},
+    {"key":"gialvens_wayfinders","name":"Gialven's Wayfinders","desc":"Gialven's wayfinders know the petrels' routes over the Sea of Deaths. They teach the Hall's captains.","icon":"compass_rose","x":8,"y":3,"days":70,"prerequisite":[["the_petrel_routes"]],"ai":{"base":40},"filters":["political","navy"],"effects":[{"navy_experience":10},{"building":{"type":"naval_base","level":1,"where":"random_coastal"}},{"call":"zin_mirolon_add_belief","args":{"value":2}}]},
+    {"key":"the_petrel_fleet","name":"The Petrel Fleet","desc":"Light galleys sail the petrel routes with the Herons' letters and the beacon-silver.","icon":"galley_oars","x":8,"y":4,"days":70,"prerequisite":[["gialvens_wayfinders"]],"ai":{"base":40},"filters":["political","navy"],"effects":[{"building":{"type":"dockyard","level":1,"where":"random_coastal"}},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"fornoro_by_consent","name":"Fornoro Sworn by Consent","desc":"Fornoro swears to the outer watch because its own lords voted to, not because the Hall asked twice.","icon":"handshake_oath","x":6,"y":3,"days":70,"prerequisite":[["the_outer_watch_sworn"]],"needs":["realm:fornoro"],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_warden_council_hall_focus_small"},{"stability":0.03}]},
+    {"key":"the_valimon_garrison","name":"Valimon's Garrison","desc":"Valimon's Wall is manned all year by the outer watch's companies.","icon":"fort_wall","x":4,"y":4,"days":70,"prerequisite":[["valimons_wall"]],"needs":["realm:fornoro"],"ai":{"base":40},"filters":["army"],"effects":[{"call":"zin_mirolon_add_passes","args":{"value":5}},{"building":{"type":"bunker","level":1,"where":"random_owned"}}]},
+    {"key":"the_outer_lamps","name":"The Outer Lamps Lit","desc":"The outer march keeps its own lamps, and they answer Miherta's within the hour.","icon":"beacon","x":8,"y":5,"days":70,"prerequisite":[["fornoro_by_consent","the_valimon_garrison","the_petrel_fleet"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_tower_set","args":{"tower":1,"level":2}},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"the_outer_watch_complete","name":"The Outer Watch Sworn","desc":"From the passes to the sea the outer march keeps the watch with the Hall. No road to Mirolon is unwatched.","icon":"banner_plain","x":8,"y":6,"days":105,"prerequisite":[["the_outer_lamps"]],"available":[{"or":[{"focus_done":"the_march_bound"},{"focus_done":"the_marchs_own_law"}]}],"ai":{"base":40},"filters":["political","stability","army"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":5}},{"add_spirit":"outer_watch"}]},
+    {"key":"mirodors_homage","name":"Mirodor's Homage","desc":"Mirodor's crown-lords claim the hung crown. The Hall asks them to do homage for their lands instead, and keep the claim in a chest.","icon":"crown_witnesses","x":18,"y":3,"days":70,"prerequisite":[["the_crown_lords"]],"mutually_exclusive":["a_mirodor_match"],"ai":{"base":40},"filters":["political"],"effects":[{"event_for":{"country":"realm:mirodor","key":"mirodor_homage"},"needs":["realm:mirodor"]},{"call":"zin_warden_council_pass_focus_small"}]},
+    {"key":"a_mirodor_match","name":"A Match with Mirodor","desc":"A daughter of the crown-lords marries the High Warden's heir. The hung crown's claim comes into the Hall with her.","icon":"bracelet_seal","x":20,"y":3,"days":70,"prerequisite":[["the_crown_lords"]],"mutually_exclusive":["mirodors_homage"],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_warden_council_lake_focus_small"},{"stability":0.03}]},
+    {"key":"the_hung_crown_settled","name":"The Hung Crown Settled","desc":"The hung crown stays on its hook in the Hall. Nobody claims it, and nobody quarrels over it.","icon":"crown_broken","x":19,"y":4,"days":70,"prerequisite":[["mirodors_homage","a_mirodor_match"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_warden_council_hall_focus_large"}]},
+    {"key":"halias_tolls_ended","name":"Halia's Tolls Ended","desc":"Halia stops paying Volgan's tolls in silence. Its salt comes north again.","icon":"caravan","x":14,"y":3,"days":70,"prerequisite":[["the_silent_tolls_broken"]],"ai":{"base":40},"filters":["political","industry"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":3}},{"building":{"type":"infrastructure","level":1,"where":"random_owned"}}]},
+    {"key":"the_galleys_answered","name":"The Galleys Answered","desc":"Volgan's galleys come to punish Halia. The Hall's ships meet them off the salt coast.","icon":"warship_sail","x":16,"y":3,"days":70,"prerequisite":[["the_silent_tolls_broken"]],"ai":{"base":40},"filters":["political","navy"],"effects":[{"navy_experience":10},{"building":{"type":"coastal_bunker","level":1,"where":"random_coastal"}},{"call":"zin_mirolon_add_belief","args":{"value":2}}]},
+    {"key":"gelons_granaries_filled","name":"Gelon's Granaries Filled","desc":"Whatever Gelon chose, its granaries feed the watch this winter.","icon":"granary","x":1,"y":4,"days":70,"prerequisite":[["the_grain_seized","bread_for_the_watch"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_warden_council_hall_focus_small"},{"stability":0.03}]},
+    {"key":"the_grain_and_crown","name":"The Grain and the Crown Settled","desc":"The neighbours who sell bread and those who want the crown are settled, one way or another. The Hall can look south.","icon":"farm_sowing","x":15,"y":5,"days":105,"prerequisite":[["gelons_granaries_filled","halias_tolls_ended"],["the_hung_crown_settled","the_galleys_answered"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"add_spirit":"granary_march"},{"call":"zin_warden_council_hall_focus_small"}]},
+    {"key":"ask_the_price","name":"Ask the Price","desc":"The reed-serpents hid Mirolon once and named a price no chronicle wrote down. The Hall sends an envoy into the Great Swamp to ask what it was.","icon":"envoy","x":43,"y":2,"days":70,"prerequisite":[["the_old_bargain"]],"mutually_exclusive":["never_again"],"ai":{"base":40},"filters":["political"],"effects":[{"event":"price_asked"}]},
+    {"key":"never_again","name":"Never Again","desc":"Whatever Mirolon paid the serpents once, it will not pay again. The swamp is not a refuge; the passes are.","icon":"banner_laid_down","x":47,"y":3,"days":70,"prerequisite":[["the_old_bargain"]],"mutually_exclusive":["ask_the_price"],"ai":{"base":30},"filters":["political","army"],"effects":[{"flag":"zin_mirolon_never_swamp"},{"call":"zin_warden_council_pass_focus_small"},{"call":"zin_mirolon_add_passes","args":{"value":5}},{"tooltip":"Opens the decision Watch the Swamp's Edge."}]},
+    {"key":"the_old_chronicle","name":"The Chronicle That Names Nothing","desc":"The chronicle of the First Conquest has a page cut out where the price should be. The archivists search for the missing leaf.","icon":"confessional","x":49,"y":2,"days":70,"prerequisite":[["the_old_bargain"]],"ai":{"base":40},"filters":["political"],"effects":[{"event":"old_chronicle"}]},
+    {"key":"the_price_named","name":"The Price Named","desc":"The serpents name their price at last, and the envoy will not repeat it outside the Hall.","icon":"necklace_deep","x":41,"y":3,"days":70,"prerequisite":[["ask_the_price"]],"ai":{"base":40},"filters":["political"],"effects":[{"event":"price_named"}]},
+    {"key":"the_reed_paths","name":"The Reed Paths Learned","desc":"Serpent guides teach the Herons the swamp's paths: which reeds bear a man, which water hides a channel, which islands stand above the floods.","icon":"footprints_snow","x":45,"y":3,"days":70,"prerequisite":[["ask_the_price"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"army_experience":5},{"call":"zin_warden_council_lake_focus_small"},{"flag":"zin_mirolon_open_walk_reed_paths"},{"tooltip":"Opens the decision Walk the Reed Paths."}]},
+    {"key":"the_serpent_envoys","name":"The Serpent-Envoys","desc":"Mohelin sends envoys to Miherta for the first time in an age. They sit in the Hall and say nothing, and the Hall learns to wait for them.","icon":"handshake_oath","x":39,"y":4,"days":70,"prerequisite":[["the_price_named"]],"ai":{"base":40},"filters":["political"],"effects":[{"opinion":{"target":"Mohelin","modifier":"opinion_lamps_paid","both_ways":true}},{"non_aggression":"Mohelin"},{"flag":"zin_mirolon_open_swamp_gifts"},{"tooltip":"Opens the decision Send Gifts into the Swamp."}]},
+    {"key":"the_price_paid","name":"The Price Paid","desc":"The Hall pays what the serpents asked. Nobody outside it is told what that was.","icon":"tribute_chest","x":41,"y":4,"days":70,"prerequisite":[["the_price_named"]],"mutually_exclusive":["the_price_withheld"],"ai":{"base":40},"filters":["political"],"effects":[{"political_power":-75},{"flag":"zin_mirolon_old_bargain"},{"opinion":{"target":"Mohelin","modifier":"opinion_lamps_paid","both_ways":true}},{"call":"zin_warden_council_hall_focus_small"},{"tooltip":"Opens the decision Pay the Serpents' Tithe."}]},
+    {"key":"the_price_withheld","name":"The Price Withheld","desc":"The price is too high. The envoy comes home with the serpents' answer, and the swamp is closed to Mirolon.","icon":"reliquary","x":43,"y":4,"days":70,"prerequisite":[["the_price_named"]],"mutually_exclusive":["the_price_paid"],"ai":{"base":40},"filters":["political","war_support"],"effects":[{"war_support":0.05},{"call":"zin_warden_council_pass_focus_small"}]},
+    {"key":"the_serpents_tithe","name":"The Serpents' Tithe","desc":"Part of the price is paid every year, at the first flood. The Hall keeps the tithe-roll locked in the High Warden's chest.","icon":"censer","x":40,"y":5,"days":70,"prerequisite":[["the_price_paid"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"stability":-0.03},{"opinion":{"target":"Mohelin","modifier":"opinion_lamps_paid","both_ways":true}},{"call":"zin_warden_council_hall_focus_small"}]},
+    {"key":"the_swamp_refuge","name":"The Swamp Refuge Promised","desc":"If Mirolon falls, the Great Swamp takes its court and its people again, as it did once. Mohelin swears it before the Hall.","icon":"island_shrine","x":42,"y":5,"days":70,"prerequisite":[["the_price_paid"]],"ai":{"base":40},"filters":["political"],"effects":[{"for_country":{"country":"Mohelin","effects":[{"guarantee":"Mirolon"}]}},{"flag":"zin_mirolon_refuge_promised"},{"tooltip":"Mohelin guarantees Mirolon."}]},
+    {"key":"the_swamp_maps","name":"The Swamp Maps","desc":"The Herons draw what the serpents taught them. Mirolon has maps of the Great Swamp for the first time.","icon":"map_unrolled","x":45,"y":4,"days":70,"prerequisite":[["the_reed_paths"]],"ai":{"base":40},"filters":["political","industry"],"effects":[{"building":{"type":"infrastructure","level":1,"where":"random_owned"}},{"call":"zin_mirolon_add_belief","args":{"value":2}}]},
+    {"key":"the_hidden_roads_south","name":"The Hidden Roads South","desc":"Paths through the swamp run south of the passes, where no host could follow. The Herons use them already.","icon":"traders_road","x":45,"y":5,"days":70,"prerequisite":[["the_swamp_maps"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"army_experience":5},{"call":"zin_warden_council_lake_focus_small"}]},
+    {"key":"the_refuge_stores","name":"Stores in the Swamp","desc":"Grain, arms and the archives are carried into the swamp in small boats, a little each season, against the day they are needed.","icon":"granary","x":44,"y":6,"days":70,"prerequisite":[["the_swamp_refuge","the_hidden_roads_south"]],"ai":{"base":40},"filters":["political","industry"],"effects":[{"building":{"type":"infrastructure","level":1,"where":"random_owned"}},{"call":"zin_warden_council_lake_focus_small"}]},
+    {"key":"the_bargain_kept","name":"The Bargain Kept","desc":"The old price is paid and the old refuge stands. Whatever comes up the passes, Mirolon will not vanish.","icon":"two_crowns","x":41,"y":7,"days":105,"prerequisite":[["the_swamp_refuge"],["the_refuge_stores","the_serpents_tithe"]],"ai":{"base":40},"filters":["political","stability","war_support"],"effects":[{"add_spirit":"bargain_kept"},{"call":"zin_mirolon_add_belief","args":{"value":5}}]},
+    {"key":"the_swamp_closed","name":"The Swamp Closed","desc":"The swamp's edge is watched like the passes. No serpent comes north, and no Mirolander goes south.","icon":"fort_wall","x":47,"y":5,"days":70,"prerequisite":[["never_again","the_price_withheld"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"building":{"type":"bunker","level":1,"where":"random_owned"}},{"call":"zin_mirolon_add_passes","args":{"value":5}},{"call":"zin_warden_council_pass_focus_small"}]},
+    {"key":"the_reed_watch","name":"The Reed Watch","desc":"Watch-posts on stilts stand along the swamp's edge, lamps lit, in sight of each other.","icon":"scout_lantern","x":47,"y":6,"days":70,"prerequisite":[["the_swamp_closed"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"building":{"type":"bunker","level":1,"where":"random_owned"}},{"call":"zin_mirolon_add_belief","args":{"value":2}}]},
+    {"key":"mirolon_stands_alone","name":"Mirolon Stands Alone","desc":"There is no refuge and no bargain. The passes hold, or Mirolon does not.","icon":"pass_fort","x":47,"y":7,"days":105,"prerequisite":[["the_reed_watch"]],"ai":{"base":40},"filters":["stability","war_support","army"],"effects":[{"add_spirit":"no_refuge"},{"call":"zin_mirolon_add_passes","args":{"value":10}}]},
+    {"key":"herezs_heron_watch","name":"Herez's Heron Watch","desc":"Herez's heron-watchers read Volgan's patrols in the swamps and send their reading to Miherta.","icon":"eye_watchful","x":89,"y":5,"days":70,"prerequisite":[["friendship_with_herez"]],"ai":{"base":40},"filters":["political"],"effects":[{"opinion":{"target":"Herez","modifier":"opinion_lamps_paid","both_ways":true}},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"galas_rangers","name":"Gala's Rangers","desc":"A company of Gala's rangers comes south to walk the passes with the pass companies.","icon":"ranger_cloak","x":87,"y":7,"days":70,"prerequisite":[["appeal_to_gala"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"opinion":{"target":"Gala","modifier":"opinion_lamps_paid","both_ways":true}},{"army_experience":5},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"the_oath_renewed_at_parim","name":"The Oath Renewed at Parim","desc":"The High Warden goes to Parim himself and swears the Oath again before the King. He comes home with promises.","icon":"concord_circle","x":81,"y":6,"days":70,"prerequisite":[["ask_the_lost_cause"]],"ai":{"base":40},"filters":["political"],"effects":[{"opinion":{"target":"Aenor","modifier":"opinion_lamps_paid","both_ways":true}},{"call":"zin_mirolon_add_belief","args":{"value":5}}]},
+    {"key":"the_league_banners","name":"The League's Banners","desc":"The Wardens' League raises its banner. Herez is the first to raise it beside its own.","icon":"banner_league","x":83,"y":6,"days":70,"prerequisite":[["warden_league"]],"ai":{"base":40},"filters":["political"],"effects":[{"invite":"Herez"},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"bennen_invited","name":"Bennen Invited","desc":"Bennen, a free realm of the south, hears the wardens' envoy and asks what the watch would ask of it.","icon":"courier_pilgrim","x":85,"y":5,"days":70,"prerequisite":[["free_realms_of_the_ember_lands"]],"needs":["realm:bennen"],"ai":{"base":40},"filters":["political"],"effects":[{"opinion":{"target":"realm:bennen","modifier":"opinion_lamps_paid","both_ways":true}},{"call":"zin_mirolon_add_belief","args":{"value":2}}]},
+    {"key":"the_south_answers_the_watch","name":"The South Answers the Watch","desc":"The free south stands with the passes. Mirolon guarantees Herez as Herez guarantees Mirolon.","icon":"alliance_rings","x":89,"y":7,"days":70,"prerequisite":[["southern_marches_pact","the_league_banners"]],"ai":{"base":40},"filters":["political"],"effects":[{"guarantee":"Herez"},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"the_north_will_come","name":"The North Will Come","desc":"When the lamp is lit, the north will come. The Hall believes it, and so, for once, does the north.","icon":"crown_hailed","x":85,"y":8,"days":105,"prerequisite":[["the_north_listens"]],"available":[{"or":[{"focus_done":"the_oath_renewed_at_parim"},{"focus_done":"the_south_answers_the_watch"}]}],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_mirolon_belief_floor","args":{"value":40}},{"add_spirit":"friends_in_the_north"}]},
+    {"key":"the_lake_forges_lit","name":"The Lake Forges Lit","desc":"The forges of Miherta's lake shore burn through the winter, and the pass companies are armed from them.","icon":"foundry_fire","x":95,"y":4,"days":70,"prerequisite":[["lake_and_coast"]],"ai":{"base":40},"filters":["political","industry"],"effects":[{"building":{"type":"arms_factory","level":1,"where":"capital"}},{"call":"zin_warden_council_lake_focus_small"}]},
+    {"key":"the_salt_bargain","name":"The Salt Coast's Bargain","desc":"Halia sells its salt to Mirolon at a fair price, and Mirolon buys no salt from anyone who pays Volgan's tolls.","icon":"market_stalls","x":97,"y":4,"days":70,"prerequisite":[["lake_and_coast"]],"ai":{"base":40},"filters":["political","industry"],"effects":[{"opinion":{"target":"Halia","modifier":"opinion_lamps_paid","both_ways":true}},{"building":{"type":"infrastructure","level":1,"where":"random_owned"}},{"call":"zin_warden_council_lake_focus_small"}]},
+    {"key":"the_lake_fleets","name":"The Lake Fleets","desc":"The lake towns' fishing boats are given oars and bows for the war. Their crews know every shoal.","icon":"fishing_boats","x":97,"y":5,"days":70,"prerequisite":[["the_salt_bargain"]],"ai":{"base":40},"filters":["political","navy"],"effects":[{"building":{"type":"naval_base","level":1,"where":"random_coastal"}},{"call":"zin_warden_council_lake_focus_small"}]},
+    {"key":"the_beacon_silver_struck","name":"The Beacon-Silver Struck","desc":"The Hall strikes its own beacon-silver, and the towers are paid without a note from Parim.","icon":"coin_chest","x":93,"y":5,"days":70,"prerequisite":[["own_coin"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_tower_set","args":{"tower":5,"level":2}},{"political_power":40}]},
+    {"key":"the_houses_repaid","name":"The Houses Repaid","desc":"The last note of Parim's houses is paid. The Hall owes nobody for its lamps.","icon":"ledger_coins","x":91,"y":5,"days":70,"prerequisite":[["parim_bankers"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"political_power":-50},{"stability":0.05},{"call":"zin_warden_council_hall_focus_small"}]},
+    {"key":"the_sea_of_deaths_charted","name":"The Sea of Deaths Charted","desc":"Mencnon's charts show the Sea of Deaths' reefs and the channels between them. Mirolon's ships can sail where Volgan's cannot.","icon":"sea_charts","x":99,"y":5,"days":70,"prerequisite":[["mencnons_charts"]],"needs":["realm:mencnon"],"ai":{"base":40},"filters":["political","navy"],"effects":[{"navy_experience":10},{"call":"zin_mirolon_add_belief","args":{"value":2}}]},
+    {"key":"the_watch_paid_for","name":"The Watch Paid For","desc":"A small realm pays for its own watch. The lamps, the forts and the Herons are Mirolon's, and nobody else's.","icon":"charter_golden","x":92,"y":6,"days":105,"prerequisite":[["the_beacon_silver_struck","the_houses_repaid"]],"available":[{"or":[{"focus_done":"the_lake_forges_lit"},{"focus_done":"the_lake_fleets"}]}],"ai":{"base":40},"filters":["political","industry","stability"],"effects":[{"add_spirit":"paid_watch"},{"call":"zin_mirolon_fire_refresh"}]},
+    {"key":"the_last_lines","name":"The Last Lines","desc":"Behind every pass fort a second line is dug, and behind it a third. There will be no exile, so there must be no gap.","icon":"fort_wall","x":25,"y":11,"days":70,"prerequisite":[["last_stand_at_the_passes"]],"ai":{"base":40,"modifiers":[{"add":20,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["army"],"effects":[{"call":"zin_mirolon_add_passes","args":{"value":10}},{"building":{"type":"bunker","level":1,"where":"mirolon_passes"}}]},
+    {"key":"every_company_stands","name":"Every Pass Company Stands","desc":"Every hill steading sends what men it has left. The pass companies are doubled for the last stand.","icon":"levy_muster","x":25,"y":12,"days":70,"prerequisite":[["the_last_lines"]],"ai":{"base":40},"filters":["political","war_support","army"],"effects":[{"call":"zin_mirolon_raise_pass_companies"},{"war_support":0.05},{"call":"zin_warden_council_pass_focus_small"}]},
+    {"key":"the_swamp_roads","name":"The Swamp Roads","desc":"Plank roads are laid through the reeds to the islands where the court will sit. The serpents watch them laid.","icon":"traders_road","x":29,"y":11,"days":70,"prerequisite":[["into_the_swamp"]],"ai":{"base":40},"filters":["political","industry"],"effects":[{"building":{"type":"infrastructure","level":1,"where":"random_owned"}},{"call":"zin_warden_council_lake_focus_small"}]},
+    {"key":"the_reed_hall","name":"The Reed Hall","desc":"The Wardens' Hall sits in a hall of reeds on stilts. It is smaller than the stone one, and it cannot be burned from the passes.","icon":"island_shrine","x":27,"y":12,"days":70,"prerequisite":[["the_swamp_government"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"stability":0.05},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"the_hosts_abroad","name":"The Court's Hosts Abroad","desc":"The court in exile raises hosts from the exiles in every realm that took them in.","icon":"banner_plain","x":31,"y":11,"days":70,"prerequisite":[["the_exile_court"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"army_experience":10},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"the_court_petitions","name":"Petitions in Every Court","desc":"The exiled court's envoys go to every hall of the north with the Count of Lamps and the news of the fall.","icon":"courier_pilgrim","x":33,"y":12,"days":70,"prerequisite":[["the_court_abroad"]],"ai":{"base":40},"filters":["political"],"effects":[{"opinion":{"target":"Aenor","modifier":"opinion_lamps_paid","both_ways":true}},{"opinion":{"target":"Gala","modifier":"opinion_lamps_paid","both_ways":true}},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"the_herons_raids","name":"The Herons' Raids","desc":"The Herons raid the occupiers' roads at night and are back in the lake towns by morning.","icon":"bow_archers","x":37,"y":11,"days":70,"prerequisite":[["the_hidden_mirolon"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"army_experience":5},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"the_lake_towns_resist","name":"The Lake Towns Resist","desc":"The lake towns greet the occupier politely, sell him bad bread, and count his men.","icon":"lake_town","x":39,"y":11,"days":70,"prerequisite":[["the_hidden_mirolon"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_warden_council_lake_focus_small"},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"the_shaded_lamps","name":"The Shaded Lamps","desc":"The towers burn shaded, seen only from the north. The Long Fire is not out.","icon":"lantern_chain","x":41,"y":11,"days":70,"prerequisite":[["the_hidden_mirolon"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_tower_set","args":{"tower":2,"level":1}},{"call":"zin_mirolon_add_belief","args":{"value":2}}]},
+    {"key":"the_bread_wrappers","name":"Letters on Bread-Wrappers","desc":"Messages pass from town to town written on bread-wrappers and boot-soles. The occupier eats the messages with his breakfast.","icon":"alms_bread","x":39,"y":12,"days":70,"prerequisite":[["the_lake_towns_resist"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":3}},{"stability":0.03}]},
+    {"key":"the_supply_barges_burned","name":"The Supply Barges Burned","desc":"The occupier's grain comes up the lake in barges. The Herons burn three in one night.","icon":"galley_oars","x":37,"y":12,"days":70,"prerequisite":[["the_herons_raids"]],"ai":{"base":40},"filters":["political","war_support","army"],"effects":[{"army_experience":5},{"war_support":0.05},{"call":"zin_mirolon_add_belief","args":{"value":2}}]},
+    {"key":"the_quiet_count","name":"The Quiet Count","desc":"Every occupying soldier is counted by name, by the women who wash his shirts and the boys who water his horses.","icon":"dead_ranks_far","x":39,"y":13,"days":70,"prerequisite":[["the_bread_wrappers"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":5}}]},
+    {"key":"the_dead_not_raised","name":"The Dead Not Raised","desc":"The salted dead stay in their graves. The Dominion's grave musters find nothing to raise in Mirolon.","icon":"grave_host","x":35,"y":12,"days":70,"prerequisite":[["the_salt_graves"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":5}},{"stability":0.03}]},
+    {"key":"the_hidden_muster","name":"The Hidden Muster","desc":"The pass companies are raised again in the swamp and the hill steadings, under the occupier's nose.","icon":"spear_levy","x":37,"y":14,"days":70,"prerequisite":[["the_supply_barges_burned","the_quiet_count"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"call":"zin_mirolon_raise_pass_companies"},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"the_rising_ready","name":"The Rising Ready","desc":"Every town knows the signal. When the lamps burn unshaded, Mirolon rises.","icon":"war_drums","x":37,"y":15,"days":70,"prerequisite":[["the_hidden_muster"]],"available":[{"or":[{"focus_done":"the_dead_not_raised"},{"focus_done":"the_shaded_lamps"}]}],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":5}},{"call":"zin_warden_council_hall_focus_small"}]},
+    {"key":"refuse_the_envoys","name":"Refuse the Envoys","desc":"The envoys in black and gold are given bread and water and an escort to the border. The Hall's answer is the same as in the Unbending.","icon":"envoy","x":52,"y":10,"days":70,"prerequisite":[["envoys_from_nafeher"]],"available":[{"not":[{"flag":"zin_mirolon_kneeled"}]}],"ai":{"base":40},"filters":["political","war_support"],"effects":[{"war_support":0.05},{"call":"zin_warden_council_pass_focus_small"}]},
+    {"key":"the_envoys_sent_home","name":"The Envoys Sent Home","desc":"The envoys go home with nothing. The pass companies stand to their gates.","icon":"banner_laid_down","x":52,"y":11,"days":70,"prerequisite":[["refuse_the_envoys"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"call":"zin_mirolon_add_passes","args":{"value":5}},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"the_refusal_remembered","name":"The Refusal Remembered","desc":"The refusal is written in the chronicle beside the Unbending. Mirolon has said no twice.","icon":"rune_stone","x":52,"y":12,"days":105,"prerequisite":[["the_envoys_sent_home"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":5}},{"stability":0.03}]},
+    {"key":"the_toll_gate_kept","name":"The Toll-Gate Kept","desc":"Mirolon keeps the toll-gate on the passes for its master and takes a share of every toll.","icon":"strait_chain","x":47,"y":11,"days":70,"prerequisite":[["the_bent_crown"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_warden_council_lake_focus_small"},{"political_power":25}]},
+    {"key":"the_grave_tithe","name":"The Grave-Tithe Paid","desc":"Every year the master's collectors come for the tithe of young men. Every year fewer come back.","icon":"grave_host","x":50,"y":11,"days":70,"prerequisite":[["the_bent_crown"]],"ai":{"base":40},"filters":["political","stability","manpower"],"effects":[{"manpower":-2000},{"stability":-0.03},{"call":"zin_warden_council_lake_focus_small"}]},
+    {"key":"the_quiet_years","name":"The Quiet Years Kept","desc":"The Hall keeps quiet and keeps counting. The quiet years are a siege of their own.","icon":"silent_throne","x":47,"y":12,"days":70,"prerequisite":[["the_toll_gate_kept"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"stability":0.05},{"call":"zin_warden_council_hall_focus_small"}]},
+    {"key":"the_tithe_rolls_hidden","name":"The Tithe-Rolls Hidden","desc":"The tithe-rolls are copied, and the copies are short a name in every ten.","icon":"scroll_sealed","x":50,"y":12,"days":70,"prerequisite":[["the_grave_tithe"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"the_young_hidden","name":"The Young Hidden","desc":"The young men missing from the rolls are in the hill steadings and the swamp, waiting.","icon":"footprints_snow","x":50,"y":13,"days":70,"prerequisite":[["the_tithe_rolls_hidden"]],"ai":{"base":40},"filters":["political","manpower"],"effects":[{"manpower":2000},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"a_heron_in_nafeher","name":"A Heron in Nafeher","desc":"A Heron serves in the master's own household at Nafeher, and writes home in a cook's accounts.","icon":"feast_table","x":48,"y":13,"days":70,"prerequisite":[["the_quiet_years"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":3}},{"army_experience":5},{"flag":"zin_mirolon_open_heron_to_nafeher"},{"tooltip":"Opens the decision Send a Heron to Nafeher."}]},
+    {"key":"the_bent_lords_counted","name":"The Bent Lords Counted","desc":"The Hall counts the lords who bent willingly and those who bent because they had to.","icon":"council_table","x":46,"y":13,"days":70,"prerequisite":[["the_quiet_years"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_warden_council_pass_focus_small"},{"flag":"zin_mirolon_open_count_bent_lords"},{"tooltip":"Opens the decision Count the Bent Lords."}]},
+    {"key":"the_unbending_prepared","name":"The Unbending Prepared","desc":"The hidden young, the Heron's letters and the counted lords: everything the second Unbending needs is ready but the day.","icon":"potent_blade","x":49,"y":14,"days":70,"prerequisite":[["a_heron_in_nafeher","the_young_hidden"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":5}},{"call":"zin_mirolon_add_passes","args":{"value":5}}]},
+    {"key":"the_tithe_rolls_burned","name":"The Tithe-Rolls Burned","desc":"The tithe-rolls burn in the square at Miherta, both copies. The young men come home from the hills.","icon":"seal_royal","x":45,"y":16,"days":70,"prerequisite":[["the_second_unbending"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":10}},{"stability":0.05}]},
+    {"key":"the_toll_gate_broken","name":"The Toll-Gate Broken","desc":"The toll-gate on the passes is pulled down and its stones built into the pass forts.","icon":"frozen_gate","x":47,"y":16,"days":70,"prerequisite":[["the_second_unbending"]],"ai":{"base":40},"filters":["war_support","army"],"effects":[{"call":"zin_mirolon_add_passes","args":{"value":10}},{"war_support":0.05}]},
+    {"key":"the_unbent_south","name":"The Unbent South","desc":"Mirolon has bent and straightened again. Herez and the free south take it as a sign.","icon":"crown_hailed","x":46,"y":17,"days":105,"prerequisite":[["the_tithe_rolls_burned","the_toll_gate_broken"]],"ai":{"base":40},"filters":["political","stability","war_support"],"effects":[{"add_spirit":"twice_unbent"},{"opinion":{"target":"Herez","modifier":"opinion_lamps_paid","both_ways":true}},{"call":"zin_mirolon_add_belief","args":{"value":5}}]},
+    {"key":"the_exiles_return","name":"The Exiles Return","desc":"From the swamp, from the north and from every hall that took them in, the exiles come home.","icon":"ship_voyage","x":23,"y":12,"days":70,"prerequisite":[["mirolon_rises_again"]],"ai":{"base":40},"filters":["political","manpower"],"effects":[{"manpower":10000},{"call":"zin_warden_council_lake_focus_small"}]},
+    {"key":"the_lake_towns_rebuilt","name":"The Lake Towns Rebuilt","desc":"The lake towns are rebuilt in stone where they were timber, and their wharves are lengthened.","icon":"workshop_tools","x":23,"y":13,"days":70,"prerequisite":[["the_exiles_return"]],"ai":{"base":40},"filters":["political","industry","stability"],"effects":[{"building":{"type":"industrial_complex","level":1,"where":"random_owned"}},{"stability":0.05},{"call":"zin_warden_council_lake_focus_small"}]},
+    {"key":"every_lamp_relit","name":"Every Lamp Relit","desc":"Every tower of the Long Fire burns full for the first time in two ages.","icon":"beacon","x":21,"y":13,"days":70,"prerequisite":[["rebuild_the_gates"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_tower_set","args":{"tower":1,"level":2}},{"call":"zin_mirolon_tower_set","args":{"tower":2,"level":2}},{"call":"zin_mirolon_tower_set","args":{"tower":3,"level":2}},{"call":"zin_mirolon_tower_set","args":{"tower":4,"level":2}},{"call":"zin_mirolon_tower_set","args":{"tower":5,"level":2}}]},
+    {"key":"the_swamp_thanked","name":"The Swamp Thanked","desc":"The Hall sends gifts into the Great Swamp, whatever was paid or withheld there.","icon":"reliquary","x":17,"y":13,"days":70,"prerequisite":[["bury_the_dead_of_two_ages"]],"ai":{"base":40},"filters":["political"],"effects":[{"opinion":{"target":"Mohelin","modifier":"opinion_lamps_paid","both_ways":true}},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"the_south_marches_with_us","name":"The South Marches with Us","desc":"Herez's heron-watchers march beside the pass companies into the grave-fields.","icon":"spear_levy","x":19,"y":14,"days":70,"prerequisite":[["carry_the_war_south"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"opinion":{"target":"Herez","modifier":"opinion_lamps_paid","both_ways":true}},{"army_experience":10},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"the_hall_restored","name":"The Hall Restored","desc":"The Wardens' Hall sits in its own stone hall again, under the High Warden's chair.","icon":"palace_wards","x":22,"y":14,"days":105,"prerequisite":[["the_lake_towns_rebuilt","every_lamp_relit"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_warden_council_hall_focus_large"},{"stability":0.05}]},
+    {"key":"the_watch_after_the_storm","name":"The Watch After the Storm","desc":"The storm has passed, one way or another. The watch on the passes is still kept, and the Hall must decide what it is kept for now.","icon":"scout_lantern","x":70,"y":9,"days":35,"available":[{"check":"zin_mirolon_fifth_age_open"}],"allow_branch":[{"check":"zin_mirolon_fifth_age_open"}],"ai":{"base":40},"filters":["political"],"effects":[{"event":"watch_after"}]},
+    {"key":"the_beacon_silver_question","name":"The Beacon-Silver Question","desc":"Luminor kept the first tower for the beacon-silver. With the storm past, it asks whether it is still owed.","icon":"seal_chancellor","x":56,"y":10,"days":70,"prerequisite":[["the_watch_after_the_storm"]],"ai":{"base":40},"filters":["political"],"effects":[{"event_for":{"country":"realm:luminor","key":"beacon_quarrel"},"needs":["realm:luminor"]},{"call":"zin_warden_council_hall_focus_small"}]},
+    {"key":"the_salt_coast","name":"The Salt Coast","desc":"Halia's salt coast is free of Volgan's tolls. Its salt and Mirolon's silver trade without a third hand.","icon":"fishing_boats","x":58,"y":10,"days":70,"prerequisite":[["the_watch_after_the_storm"]],"ai":{"base":40},"filters":["political","industry"],"effects":[{"opinion":{"target":"Halia","modifier":"opinion_lamps_paid","both_ways":true}},{"building":{"type":"infrastructure","level":1,"where":"random_owned"}},{"call":"zin_warden_council_lake_focus_small"}]},
+    {"key":"the_thunder_salt","name":"The Thunder Salt","desc":"Halia's salt-burners find a salt that burns like thunder. The forges of the lake shore want it.","icon":"foundry_fire","x":58,"y":11,"days":70,"prerequisite":[["the_salt_coast"]],"available":[{"after":"1776.1.1"}],"ai":{"base":40},"filters":["political","industry"],"effects":[{"building":{"type":"arms_factory","level":1,"where":"capital"}},{"call":"zin_warden_council_lake_focus_small"}]},
+    {"key":"the_watch_laws_renewed","name":"The Watch Laws Renewed","desc":"The Watch-Year is written anew for a realm that has seen the storm: who keeps the passes in peace, and who in war.","icon":"charter_old","x":60,"y":10,"days":70,"prerequisite":[["the_watch_after_the_storm"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_watch_set_kept"},{"call":"zin_warden_council_hall_focus_small"}]},
+    {"key":"the_last_lighting","name":"The Last Lighting","desc":"Every tower is lit at once on the anniversary of the storm, not as a warning but as a memory.","icon":"beacon","x":56,"y":12,"days":70,"prerequisite":[["the_watch_laws_renewed","the_thunder_salt"]],"available":[{"after":"1780.1.1"}],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_mirolon_tower_set","args":{"tower":2,"level":2}},{"call":"zin_mirolon_tower_set","args":{"tower":3,"level":2}},{"call":"zin_mirolon_add_belief","args":{"value":10}}]},
+    {"key":"the_watch_remembered","name":"The Watch Remembered","desc":"The chroniclers of Miherta write down the watch of two ages, from the First Conquest to the last lighting.","icon":"birth_rolls","x":56,"y":13,"days":70,"prerequisite":[["the_last_lighting"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"stability":0.05},{"call":"zin_mirolon_belief_floor","args":{"value":50}}]},
+    {"key":"the_watch_for_the_new_age","name":"A Watch for the New Age","desc":"The watch is kept for the new age: fewer towers, better kept, and a Hall that remembers why.","icon":"warden_crown","x":56,"y":14,"days":105,"prerequisite":[["the_watch_remembered"]],"available":[{"or":[{"focus_done":"the_beacon_silver_question"},{"focus_done":"the_salt_coast"}]}],"ai":{"base":40},"filters":["political","stability"],"effects":[{"add_spirit":"new_age_watch"},{"call":"zin_warden_council_hall_focus_small"}]},
+    {"key":"the_road_to_miherta","name":"The Road to Miherta","desc":"The Hall in the swamp comes north along the plank roads. Miherta is in sight for the first time since the fall.","icon":"roads_paved","x":62,"y":10,"days":35,"available":[{"check":"zin_mirolon_fifth_age_open"},{"flag":"zin_mirolon_swamp_exile"}],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_warden_council_lake_focus_small"},{"call":"zin_mirolon_add_belief","args":{"value":5}}],"prerequisite":[["the_watch_after_the_storm"]]},
+    {"key":"mohelins_price_paid","name":"Mohelin's Price Paid","desc":"Whatever the serpents asked for the second refuge, the Hall pays it before it leaves the swamp.","icon":"tribute_chest","x":61,"y":11,"days":70,"prerequisite":[["the_road_to_miherta"]],"ai":{"base":40},"filters":["political"],"effects":[{"political_power":-50},{"opinion":{"target":"Mohelin","modifier":"opinion_lamps_paid","both_ways":true}},{"call":"zin_warden_council_hall_focus_small"}]},
+    {"key":"miherta_retaken","name":"Miherta Retaken","desc":"The banners of the Hall fly over Miherta again. The occupier's garrison is marched to the passes and let go.","icon":"banner_league","x":63,"y":11,"days":70,"prerequisite":[["the_road_to_miherta"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"stability":0.1},{"call":"zin_mirolon_add_belief","args":{"value":10}},{"call":"zin_warden_council_hall_focus_small"}]},
+    {"key":"the_crown_question","name":"The Crown Question","desc":"The hung crown is still on its hook in the Hall. Some say a realm that came home from the swamp should wear it.","icon":"crown_broken","x":63,"y":12,"days":70,"prerequisite":[["miherta_retaken"]],"ai":{"base":40},"filters":["political"],"effects":[{"event":"crown_question"}]},
+    {"key":"mirodors_dispute","name":"Mirodor's Crown Dispute","desc":"Mirodor's crown-lords say the hung crown is theirs by blood. The Hall must answer them.","icon":"two_crowns","x":61,"y":13,"days":70,"prerequisite":[["the_crown_question"]],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_warden_council_pass_focus_small"},{"political_power":25}]},
+    {"key":"the_lake_kingdom","name":"The Lake-Kingdom","desc":"The High Warden takes down the hung crown and is crowned with it. Mirolon is a kingdom of the lake.","icon":"crown_gold","x":63,"y":13,"days":70,"prerequisite":[["the_crown_question"]],"mutually_exclusive":["the_crown_stays_hung"],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","stability"],"effects":[{"add_spirit":"lake_kingdom"},{"call":"zin_warden_council_lake_focus_large"}]},
+    {"key":"the_crown_stays_hung","name":"The Crown Stays Hung","desc":"The crown stays on its hook. Mirolon came home a hall of wardens, and stays one.","icon":"warden_crown","x":65,"y":13,"days":70,"prerequisite":[["the_crown_question"]],"mutually_exclusive":["the_lake_kingdom"],"ai":{"base":40,"modifiers":[{"add":20,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","stability"],"effects":[{"call":"zin_warden_council_pass_focus_large"},{"stability":0.05}]},
+    {"key":"the_lake_march","name":"The Lake-March","desc":"The lake towns, the passes and the march are one realm again, whatever crown it wears.","icon":"order_lesser","x":64,"y":14,"days":105,"prerequisite":[["the_lake_kingdom","the_crown_stays_hung"]],"available":[{"or":[{"focus_done":"mirodors_dispute"},{"focus_done":"mohelins_price_paid"}]}],"ai":{"base":40},"filters":["political","stability"],"effects":[{"add_spirit":"lake_march"},{"call":"zin_mirolon_add_belief","args":{"value":5}}]},
+    {"key":"the_ember_hunt","name":"The Ember Hunt","desc":"Volgan's body is broken, but its embers still burn: Gornlur's knights, Oxur's tower, the Gate. The Hunt goes after them.","icon":"wild_hunt","x":68,"y":10,"days":35,"available":[{"check":"zin_mirolon_fifth_age_open"},{"global_flag":"zin_volgan_body_destroyed"}],"ai":{"base":40},"filters":["political"],"effects":[{"event":"ember_hunt"}],"prerequisite":[["the_watch_after_the_storm"]]},
+    {"key":"valimon_relieved","name":"Valimon Relieved","desc":"Valimon's Wall is relieved and its garrison sent south with the Hunt.","icon":"fort_wall","x":65,"y":11,"days":70,"prerequisite":[["the_ember_hunt"]],"ai":{"base":40},"filters":["army"],"effects":[{"call":"zin_mirolon_add_passes","args":{"value":5}},{"army_experience":5}]},
+    {"key":"the_horn_cleared","name":"The Horn Cleared","desc":"The wreckers' lights on the Horn are put out for good, and a true light is built there.","icon":"lighthouse","x":67,"y":11,"days":70,"prerequisite":[["the_ember_hunt"]],"ai":{"base":40},"filters":["political","navy"],"effects":[{"building":{"type":"coastal_bunker","level":1,"where":"random_coastal"}},{"navy_experience":10},{"call":"zin_mirolon_tower_set","args":{"tower":3,"level":2}}]},
+    {"key":"gornlur_falls","name":"The Fall of Gornlur","desc":"Gornlur's commandery is besieged by the Hunt. Its knights are offered their lives for their swords.","icon":"siege_trebuchet","x":65,"y":12,"days":105,"prerequisite":[["valimon_relieved"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political","war_support","annexation"],"effects":[{"wargoal":{"target":"realm:gornlur","type":"take_state_focus"},"needs":["realm:gornlur"]},{"war_support":0.05},{"call":"zin_mirolon_add_belief","args":{"value":5}}]},
+    {"key":"oxurs_tower","name":"Oxur's Tower","desc":"Oxur's tower stands on the edge of the grave-fields, and nobody has come out of it since the storm.","icon":"wizard_tower","x":69,"y":11,"days":105,"prerequisite":[["the_ember_hunt"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["annexation"],"effects":[{"wargoal":{"target":"Oxur","type":"take_state_focus"}}]},
+    {"key":"the_book_of_names","name":"The Book of Names","desc":"In Oxur's tower the Hunt finds a book of names: every man the grave-musters raised, and where he lies.","icon":"book_lore","x":69,"y":12,"days":70,"prerequisite":[["oxurs_tower"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":10}},{"stability":0.03}]},
+    {"key":"the_siege_of_nafeher","name":"The Siege of Nafeher","desc":"Nafeher, the master's own city, is besieged by the Hunt and its allies.","icon":"war_drums","x":67,"y":13,"days":105,"prerequisite":[["gornlur_falls","the_book_of_names"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["annexation","army"],"effects":[{"wargoal":{"target":"Puvulan","type":"take_state_focus"}},{"army_experience":10}]},
+    {"key":"the_gate_broken","name":"The Gate Broken","desc":"The Gate under Nafeher is broken and sealed. Nothing will come up from it again.","icon":"nether_gate","x":67,"y":14,"days":105,"prerequisite":[["the_siege_of_nafeher"]],"ai":{"base":30,"modifiers":[{"factor":0,"if":[{"rule":{"name":"zin_rule_historical_path","option":"HISTORICAL"}}]}]},"filters":["political"],"effects":[{"global_flag":"zin_mirolon_gate_broken"},{"call":"zin_mirolon_add_belief","args":{"value":15}}]},
+    {"key":"the_hunt_supplied","name":"The Hunt Supplied","desc":"The lake towns feed the Hunt from their granaries, and the forges arm it.","icon":"granary","x":71,"y":11,"days":70,"prerequisite":[["the_ember_hunt"]],"ai":{"base":40},"filters":["political","industry"],"effects":[{"building":{"type":"arms_factory","level":1,"where":"random_owned"}},{"call":"zin_warden_council_lake_focus_small"}]},
+    {"key":"the_hunts_allies","name":"The Hunt's Sworn Friends","desc":"Herez, Nolorim and the north's hosts march with the Hunt.","icon":"alliance_rings","x":71,"y":12,"days":70,"prerequisite":[["the_hunt_supplied"]],"ai":{"base":40},"filters":["political"],"effects":[{"opinion":{"target":"Herez","modifier":"opinion_lamps_paid","both_ways":true}},{"opinion":{"target":"Nolorim","modifier":"opinion_lamps_paid","both_ways":true}},{"opinion":{"target":"Aenor","modifier":"opinion_lamps_paid","both_ways":true}},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"the_watch_kept_on","name":"The Watch Kept On","desc":"The Gate is broken, and the watch is kept on anyway. The Hall has learned that embers wake.","icon":"scout_lantern","x":66,"y":15,"days":70,"prerequisite":[["the_gate_broken"]],"mutually_exclusive":["the_watch_laid_down"],"ai":{"base":50},"filters":["political","stability","army"],"effects":[{"add_spirit":"watch_kept_on"},{"call":"zin_warden_council_pass_focus_small"}]},
+    {"key":"the_watch_laid_down","name":"The Watch Laid Down","desc":"The Gate is broken. The watch on the passes is laid down after two ages, and the pass-lords go home to their steadings.","icon":"banner_laid_down","x":68,"y":15,"days":70,"prerequisite":[["the_gate_broken"]],"mutually_exclusive":["the_watch_kept_on"],"ai":{"base":30},"filters":["political","stability","manpower"],"effects":[{"manpower":10000},{"stability":0.05},{"call":"zin_warden_council_lake_focus_large"}]},
+    {"key":"the_unbroken_watch","name":"The Unbroken Watch","desc":"The passes held through the storm. Mirolon never fell, and owes nobody for its survival.","icon":"pass_fort","x":74,"y":10,"days":35,"available":[{"check":"zin_mirolon_fifth_age_open"},{"flag":"zin_mirolon_passes_shut"},{"not":[{"flag":"zin_mirolon_swamp_exile"}]}],"ai":{"base":40},"filters":["political","army"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":10}},{"call":"zin_mirolon_add_passes","args":{"value":10}}],"prerequisite":[["the_watch_after_the_storm"]]},
+    {"key":"the_hunt_sails_early","name":"The Hunt Sails Early","desc":"With no realm to rebuild, the Hunt is ready the year after the storm.","icon":"warship_sail","x":73,"y":11,"days":70,"prerequisite":[["the_unbroken_watch"]],"ai":{"base":40},"filters":["political","war_support","army"],"effects":[{"army_experience":10},{"war_support":0.05},{"call":"zin_mirolon_add_belief","args":{"value":3}}]},
+    {"key":"no_debt_to_mohelin","name":"No Debt to Mohelin","desc":"The swamp refuge was never needed. Whatever the serpents were promised, they are owed nothing.","icon":"ledger_coins","x":75,"y":11,"days":70,"prerequisite":[["the_unbroken_watch"]],"ai":{"base":40},"filters":["political"],"effects":[{"political_power":50},{"call":"zin_warden_council_pass_focus_small"}]},
+    {"key":"pride_unbroken","name":"The Pride of the Unbroken","desc":"Mirolon held its passes through the storm. The north will not laugh at its lamps again.","icon":"warden_crown","x":74,"y":12,"days":105,"prerequisite":[["the_hunt_sails_early","no_debt_to_mohelin"]],"ai":{"base":40},"filters":["political","stability","war_support"],"effects":[{"add_spirit":"unbroken_pride"},{"call":"zin_mirolon_belief_floor","args":{"value":70}}]},
+    {"key":"the_long_night","name":"The Long Night","desc":"The Children of Volgan rule the south. Mirolon is a lamp in the dark, or it is nothing.","icon":"black_compact","x":79,"y":10,"days":35,"available":[{"check":"zin_mirolon_fifth_age_open"},{"or":[{"global_flag":"zin_ending_children_of_volgan"},{"global_flag":"zin_ending_ashen_throne"}]}],"ai":{"base":40},"filters":["political","war_support"],"effects":[{"war_support":0.1},{"call":"zin_mirolon_add_belief","args":{"value":5}}],"prerequisite":[["the_watch_after_the_storm"]]},
+    {"key":"the_swamp_holds","name":"The Swamp Holds","desc":"The Great Swamp shelters what the dark has not taken. The serpents keep their word.","icon":"mirror_rain","x":77,"y":11,"days":70,"prerequisite":[["the_long_night"]],"ai":{"base":40},"filters":["political","stability"],"effects":[{"opinion":{"target":"Mohelin","modifier":"opinion_lamps_paid","both_ways":true}},{"stability":0.03},{"call":"zin_warden_council_lake_focus_small"}]},
+    {"key":"the_unbowed","name":"The Unbowed","desc":"The pass-lords swear never to bow, whatever comes up the Ash Stair.","icon":"abyss_stair","x":79,"y":11,"days":70,"prerequisite":[["the_long_night"]],"ai":{"base":40},"filters":["political","army"],"effects":[{"call":"zin_mirolon_add_passes","args":{"value":15}},{"call":"zin_warden_council_pass_focus_large"}]},
+    {"key":"a_lamp_in_the_dark","name":"A Lamp in the Dark","desc":"One lamp still burns south of the north. Every free realm knows where it is.","icon":"wizard_tower","x":78,"y":12,"days":105,"prerequisite":[["the_swamp_holds","the_unbowed"]],"ai":{"base":40},"filters":["political","war_support","army"],"effects":[{"add_spirit":"lamp_in_dark"},{"call":"zin_mirolon_belief_floor","args":{"value":60}}]},
+    {"key":"the_tithe_rolls_question","name":"The Tithe-Rolls Question","desc":"Mirolon still keeps the Bent Crown's tithe-rolls and its toll-gate. The new age asks whether it will keep them.","icon":"scroll_treaty","x":84,"y":10,"days":35,"available":[{"check":"zin_mirolon_fifth_age_open"},{"flag":"zin_mirolon_kneeled"}],"ai":{"base":40},"filters":["political"],"effects":[{"call":"zin_warden_council_hall_focus_small"}],"prerequisite":[["the_watch_after_the_storm"]]},
+    {"key":"the_rolls_burned_at_last","name":"The Rolls Burned at Last","desc":"The tithe-rolls burn in the square at Miherta, and the toll-gate is pulled down.","icon":"canal_lock","x":83,"y":11,"days":70,"prerequisite":[["the_tithe_rolls_question"]],"mutually_exclusive":["the_toll_gate_kept_on"],"ai":{"base":40},"filters":["political","stability"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":10}},{"stability":0.05}]},
+    {"key":"the_toll_gate_kept_on","name":"The Toll-Gate Kept On","desc":"The toll-gate pays well. Mirolon keeps it, for itself now.","icon":"caravan","x":85,"y":11,"days":70,"prerequisite":[["the_tithe_rolls_question"]],"mutually_exclusive":["the_rolls_burned_at_last"],"ai":{"base":20},"filters":["political"],"effects":[{"political_power":75},{"call":"zin_warden_council_lake_focus_small"}]},
+    {"key":"the_fire_kept_mirolons","name":"The Fire Kept Mirolon's Own","desc":"The Ashen Throne asks for the Long Fire's towers as its own lamps. The Hall keeps them Mirolon's, and lit.","icon":"beacon","x":81,"y":11,"days":35,"available":[{"check":"zin_mirolon_fifth_age_open"},{"global_flag":"zin_ending_ashen_throne"}],"ai":{"base":40},"filters":["political","war_support"],"effects":[{"call":"zin_mirolon_add_belief","args":{"value":10}},{"call":"zin_mirolon_tower_set","args":{"tower":2,"level":2}},{"war_support":0.05}],"prerequisite":[["the_long_night"]]}
+  ],
+  "opinion_modifiers": {"opinion_lamps_paid":{"name":"The Lamps Paid","value":20},"opinion_shown_the_graves":{"name":"Shown the Grave-Fields","value":15}},
+  "pending": "mirolon_places.json"
+}

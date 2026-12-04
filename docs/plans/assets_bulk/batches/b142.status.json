@@ -1,0 +1,59 @@
+{
+ "batch": "b142",
+ "sheets": {
+  "medal-tiers-03": {
+   "raw": "docs/assets/assets_bulk/source_png/medal_tiers_03-v1.png",
+   "dir": "docs/assets/assets_bulk/batches/b142/medal-tiers-03",
+   "gate": "fail",
+   "fails": [
+    "zin_medal_first_light_silver: style: colourfulness 29 is under the first ten's 42",
+    "zin_medal_first_light_silver: style: saturation 0.29 is under the first ten's 0.39",
+    "zin_medal_first_light_silver: style: near-white sheen 0.16 is over the first ten's 0.08",
+    "zin_medal_lawspeakers_ring_silver: style: saturation 0.39 is under the first ten's 0.39",
+    "zin_medal_grave_seal_silver: style: colourfulness 34 is under the first ten's 42",
+    "zin_medal_grave_seal_silver: style: saturation 0.39 is under the first ten's 0.39",
+    "zin_medal_first_light_gold: style: near-white sheen 0.15 is over the first ten's 0.08",
+    "style: the sheet's mean near-white sheen 0.06 has drifted from the first ten's 0.03 (by more than 1.5 standard deviations)"
+   ],
+   "reviewed": {
+    "by": "assets-lead",
+    "form": "medal tiers (the lead, 24 November 2026)",
+    "result": "pass",
+    "note": "each column keeps its medal design across bronze, silver and gold; the gate fails are the silver and white-metal tiers being greyer and brighter than the single-tier first ten, read and accepted"
+   },
+   "hold": []
+  },
+  "medal-tiers-01": {
+   "raw": "docs/assets/assets_bulk/source_png/medal_tiers_01-v1.png",
+   "dir": "docs/assets/assets_bulk/batches/b142/medal-tiers-01",
+   "gate": "fail",
+   "fails": [
+    "zin_medal_whale_tooth_silver: style: near-white sheen 0.10 is over the first ten's 0.08",
+    "zin_medal_whale_tooth_gold: style: near-white sheen 0.10 is over the first ten's 0.08",
+    "style: the sheet's mean near-white sheen 0.05 has drifted from the first ten's 0.03 (by more than 1.5 standard deviations)"
+   ],
+   "reviewed": {
+    "by": "assets-lead",
+    "form": "medal tiers (the lead, 24 November 2026)",
+    "result": "pass",
+    "note": "each column keeps its medal design across bronze, silver and gold; the gate fails are the silver and white-metal tiers being greyer and brighter than the single-tier first ten, read and accepted"
+   },
+   "hold": []
+  },
+  "medal-tiers-02": {
+   "raw": "docs/assets/assets_bulk/source_png/medal_tiers_02-v1.png",
+   "dir": "docs/assets/assets_bulk/batches/b142/medal-tiers-02",
+   "gate": "fail",
+   "fails": [
+    "zin_medal_rain_pearl_silver: style: saturation 0.39 is under the first ten's 0.39"
+   ],
+   "reviewed": {
+    "by": "assets-lead",
+    "form": "medal tiers (the lead, 24 November 2026)",
+    "result": "pass",
+    "note": "each column keeps its medal design across bronze, silver and gold; the gate fails are the silver and white-metal tiers being greyer and brighter than the single-tier first ten, read and accepted"
+   },
+   "hold": []
+  }
+ }
+}

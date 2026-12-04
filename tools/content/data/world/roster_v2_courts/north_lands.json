@@ -1,0 +1,958 @@
+{
+ "land": "north_lands",
+ "source": "worker 3 for the North Lands lane (worker 4), 22 November 2026; north_lands.md sections 3.1 and 4 for the realms",
+ "realms": {
+  "belg": {
+   "advisors": [
+    {
+     "id": "zin_belg_hakin",
+     "name": "Hakin, Keeper of the Salt Road",
+     "given": "Hakin",
+     "office": "Keeper of the Salt Road",
+     "gender": "male",
+     "people": "men",
+     "born": 6747,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_road_warden"
+     ],
+     "role": "Keeps the salt road over the Loron pass and the tolls the double crown lets Belg keep.",
+     "portrait": "A wind-burned toll-keeper in a heavy wool cloak with a salt-block and a tally, a mountain pass behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_belg_gerek",
+     "name": "Gerek, Bearer of the Cushion",
+     "given": "Gerek",
+     "office": "Bearer of the Cushion",
+     "gender": "male",
+     "people": "men",
+     "born": 6755,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Goes down to Nuadoso at every crowning to stand beside the King of Belg with the gold half's cushion, and to argue for a third crowning.",
+     "portrait": "A stiff, proud courtier in a faded crown livery, a velvet cushion carried before him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_belg_skarin",
+     "name": "Skarin of Belgpeel",
+     "given": "Skarin",
+     "office": "Reeve of the Pass",
+     "gender": "male",
+     "people": "men",
+     "born": 6758,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Counts the pass tolls and the salt.",
+     "portrait": "A thin, careful reeve with a counting-board in a stone toll-house.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_belg_rodar",
+     "name": "Rodar of the Loron Road",
+     "given": "Rodar",
+     "office": "Captain of the Pass",
+     "gender": "male",
+     "people": "men",
+     "born": 6750,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 3,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "trait_mountaineer",
+      "defensive_doctrine"
+     ],
+     "role": "Holds the pass for Belg and, when told, for the double crown.",
+     "portrait": "A grizzled soldier in mail and a fur cloak with a spear on a snowy pass.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_belg_kolbar",
+     "name": "Kolbar of Belg",
+     "given": "Kolbar",
+     "office": "Warden of the Toll-Forts",
+     "gender": "male",
+     "people": "men",
+     "born": 6769,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Keeps the toll-forts along the road.",
+     "portrait": "A young soldier at a timber toll-gate with a crossbow.",
+     "canon": "P"
+    }
+   ]
+  },
+  "floodskar": {
+   "advisors": [
+    {
+     "id": "zin_floodskar_lofek",
+     "name": "Lofek, Master of the Pilot-Law",
+     "given": "Lofek",
+     "office": "Master of the Pilot-Law",
+     "gender": "male",
+     "people": "men",
+     "born": 6741,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_trait_lawspeaker"
+     ],
+     "role": "Keeps the pilots' own law, which Lorvik leaves them because no Lorvik captain will run the shoals without them.",
+     "portrait": "An old pilot with a sounding-line and a book of channel marks, the low skerries behind him in mist.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_floodskar_tovek",
+     "name": "Tovek the Shoal-Reader",
+     "given": "Tovek",
+     "office": "Reader of the Shoals",
+     "gender": "male",
+     "people": "men",
+     "born": 6749,
+     "slot": "navy_chief",
+     "traits": [
+      "zin_adv_weather_reader"
+     ],
+     "role": "Reads the shifting channels after every storm and moves the marks.",
+     "portrait": "A lean pilot kneeling in a small boat with a lead-line, grey water and sandbanks around him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_floodskar_havin",
+     "name": "Havin of Skarhav",
+     "given": "Havin",
+     "office": "Keeper of the Pilot-Tithe",
+     "gender": "male",
+     "people": "men",
+     "born": 6757,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Collects the pilot fees and pays the tithe to Lorvik.",
+     "portrait": "A weathered tithe-keeper with a chest of coins on a skerry quay.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_floodskar_gilmund",
+     "name": "Gilmund of the Low Skerries",
+     "given": "Gilmund",
+     "office": "Captain of the Pilot Boats",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "type": "navy_leader",
+     "skill": {
+      "level": 2,
+      "attack": 1,
+      "defense": 2,
+      "maneuvering": 3,
+      "coordination": 2
+     },
+     "traits": [
+      "inshore_fighter"
+     ],
+     "role": "Leads the pilot boats in war, when the shoals are the skerries' only wall.",
+     "portrait": "A tough boatman at the steering oar of a pilot boat among shoals.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_floodskar_fennar",
+     "name": "Fennar of the Channels",
+     "given": "Fennar",
+     "office": "Warden of the Channels",
+     "gender": "male",
+     "people": "men",
+     "born": 6770,
+     "type": "navy_leader",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "maneuvering": 2,
+      "coordination": 1
+     },
+     "traits": [
+      "spotter"
+     ],
+     "role": "Watches the channels into Lorvik's western roads.",
+     "portrait": "A sharp-eyed young pilot with a spyglass on a skerry beacon.",
+     "canon": "P"
+    }
+   ]
+  },
+  "neelskar": {
+   "advisors": [
+    {
+     "id": "zin_neelskar_holin",
+     "name": "Holin of the Outer Isles",
+     "given": "Holin",
+     "office": "Keeper of the Open Rings",
+     "gender": "male",
+     "people": "men",
+     "born": 6739,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_grave_binder"
+     ],
+     "role": "Keeps the rings of black stones open to the north on the outer isles where the fishers winter.",
+     "portrait": "An old fisher kneeling among black stones on a bleak isle, a ring of stones open toward a dark sea.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_neelskar_brekin",
+     "name": "Brekin, Speaker of the Isle-Moot",
+     "given": "Brekin",
+     "office": "Speaker of the Isle-Moot",
+     "gender": "male",
+     "people": "men",
+     "born": 6743,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Speaks for the isle-moot, older than the Leren Crowns, which no crown has made to swear.",
+     "portrait": "A stubborn, grey-bearded fisherman in a sealskin coat with a staff in a stone moot-ring.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_neelskar_torulf",
+     "name": "Torulf of Neelhav",
+     "given": "Torulf",
+     "office": "Keeper of the Mast-Tithe",
+     "gender": "male",
+     "people": "men",
+     "born": 6754,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Pays Eilaar its mast-tithe and nothing else.",
+     "portrait": "A broad shipwright with a pine mast on his shoulder at a cold harbour.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_neelskar_hekin",
+     "name": "Hekin of the Black Isles",
+     "given": "Hekin",
+     "office": "Captain of the Fishing Boats",
+     "gender": "male",
+     "people": "men",
+     "born": 6762,
+     "type": "navy_leader",
+     "skill": {
+      "level": 1,
+      "attack": 2,
+      "defense": 1,
+      "maneuvering": 2,
+      "coordination": 1
+     },
+     "traits": [
+      "inshore_fighter"
+     ],
+     "role": "Takes the fishing boats where no crown's captains will sail.",
+     "portrait": "A hard-faced fisherman at the oar of a boat among black isles in snow.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_neelskar_grimek",
+     "name": "Grimek of the Skerries",
+     "given": "Grimek",
+     "office": "Warden of the Skerries",
+     "gender": "male",
+     "people": "men",
+     "born": 6768,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "winter_specialist"
+     ],
+     "role": "Keeps watch on the skerries in the Long Dark.",
+     "portrait": "A hooded man with a spear and a lantern on a skerry at night.",
+     "canon": "P"
+    }
+   ]
+  },
+  "pertawn": {
+   "advisors": [
+    {
+     "id": "zin_pertawn_sverek",
+     "name": "Sverek, Keeper of the Charter",
+     "given": "Sverek",
+     "office": "Keeper of the Charter",
+     "gender": "male",
+     "people": "men",
+     "born": 6740,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_trait_keeper_of_rolls"
+     ],
+     "role": "Keeps the charter the town bought in 4A 1402 and the receipts of every payment since, which is why Vaagvik cannot buy it twice.",
+     "portrait": "A precise old clerk with a sealed charter in a tin case and a stack of receipts.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_pertawn_bodmund",
+     "name": "Bodmund of the Barges",
+     "given": "Bodmund",
+     "office": "Master of the Barges",
+     "gender": "male",
+     "people": "men",
+     "born": 6752,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Meets the salt barges of Oirt and the grain barges of the vale, and takes his share of both.",
+     "portrait": "A heavy river-trader with a barge-pole and a purse on a busy wharf.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_pertawn_hakin",
+     "name": "Hakin of the River",
+     "given": "Hakin",
+     "office": "Keeper of the River Locks",
+     "gender": "male",
+     "people": "men",
+     "born": 6758,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_road_warden"
+     ],
+     "role": "Keeps the upper river open for the barges.",
+     "portrait": "A wet-booted lock-keeper with a windlass on a river lock.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_pertawn_rodar",
+     "name": "Rodar of Pertawn",
+     "given": "Rodar",
+     "office": "Captain of the Town Guard",
+     "gender": "male",
+     "people": "men",
+     "born": 6761,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the town's walls.",
+     "portrait": "A stout guard captain in a town tabard with a halberd on a wall.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_pertawn_skarin",
+     "name": "Skarin of the Upper River",
+     "given": "Skarin",
+     "office": "Captain of the River Boats",
+     "gender": "male",
+     "people": "men",
+     "born": 6767,
+     "type": "navy_leader",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 1,
+      "maneuvering": 2,
+      "coordination": 1
+     },
+     "traits": [
+      "inshore_fighter"
+     ],
+     "role": "Keeps a few armed barges on the river.",
+     "portrait": "A bargeman with a crossbow on a river barge.",
+     "canon": "P"
+    }
+   ]
+  },
+  "raggar": {
+   "advisors": [
+    {
+     "id": "zin_raggar_gilmund",
+     "name": "Gilmund of the Heskdal",
+     "given": "Gilmund",
+     "office": "Steward of the March",
+     "gender": "male",
+     "people": "men",
+     "born": 6738,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Keeps the march for the Heskdal lords and the claim to their seat at Eilpeel.",
+     "portrait": "A grey, bitter lord of the snow-country in a heavy fur mantle, an old seal ring on his finger.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_raggar_lofek",
+     "name": "Lofek, Speaker to Lorvik",
+     "given": "Lofek",
+     "office": "Speaker to Lorvik",
+     "gender": "male",
+     "people": "men",
+     "born": 6753,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Reminds Lorvik every year that the Heskdal kept faith, and listens for any talk of trading the march away.",
+     "portrait": "A careful envoy in a dark cloak with a sealed letter, a hall of the coast crown behind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_raggar_fennar",
+     "name": "Fennar of the Loron Road",
+     "given": "Fennar",
+     "office": "Watcher of the Road",
+     "gender": "male",
+     "people": "men",
+     "born": 6761,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Watches the Loron road for Eilaar's riders.",
+     "portrait": "A lean scout in a white cloak on a snowy ridge above a road.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_raggar_hekin",
+     "name": "Hekin of Raggar",
+     "given": "Hekin",
+     "office": "Marshal of the March",
+     "gender": "male",
+     "people": "men",
+     "born": 6748,
+     "type": "field_marshal",
+     "skill": {
+      "level": 3,
+      "attack": 3,
+      "defense": 3,
+      "planning": 3,
+      "logistics": 2
+     },
+     "traits": [
+      "winter_specialist",
+      "defensive_doctrine"
+     ],
+     "role": "Commands the march against the Heskdal lords' own kin, who call him oath-breaker.",
+     "portrait": "A hard, scarred march-lord in mail and furs with a long sword, snow in his beard.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_raggar_grimek",
+     "name": "Grimek of the Marches",
+     "given": "Grimek",
+     "office": "Captain of the March Riders",
+     "gender": "male",
+     "people": "men",
+     "born": 6764,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 3,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "cavalry_leader"
+     ],
+     "role": "Leads the march's riders on the road.",
+     "portrait": "A rider in a fur-trimmed coat with a lance on a snowy road.",
+     "canon": "P"
+    }
+   ]
+  },
+  "silkarun": {
+   "advisors": [
+    {
+     "id": "zin_silkarun_silmek",
+     "name": "Silmek, Keeper of the Silver Weight",
+     "given": "Silmek",
+     "office": "Keeper of the Silver Weight",
+     "gender": "male",
+     "people": "dwarves",
+     "born": 6600,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Weighs the hold's silver for Lorvik's mint and watches every new coin for debasing.",
+     "portrait": "A broad dwarf with a silver-braided beard and a balance in his hands, ingots stacked behind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_silkarun_brundek",
+     "name": "Brundek of the Stone Road",
+     "given": "Brundek",
+     "office": "Keeper of the Sealed Road",
+     "gender": "male",
+     "people": "dwarves",
+     "born": 6560,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_warden_of_beacons"
+     ],
+     "role": "Keeps the sealed end of the Stone Road and dreams of it reopened.",
+     "portrait": "An old dwarf with a lantern before a great sealed stone door.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_silkarun_stavrek",
+     "name": "Stavrek the Assayer",
+     "given": "Stavrek",
+     "office": "Assayer of the Hold",
+     "gender": "male",
+     "people": "dwarves",
+     "born": 6590,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_sage"
+     ],
+     "role": "Assays the ore and keeps the old knowledge of the silver veins.",
+     "portrait": "A dwarf with a magnifying lens and an ore sample by a forge.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_silkarun_trakin",
+     "name": "Trakin of Kerdun",
+     "given": "Trakin",
+     "office": "Captain of the Hold",
+     "gender": "male",
+     "people": "dwarves",
+     "born": 6620,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 3,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "trait_mountaineer",
+      "defensive_doctrine"
+     ],
+     "role": "Leads the hold's axes.",
+     "portrait": "A thick-set dwarf in mail with a broad axe in a torchlit hall.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_silkarun_kurm",
+     "name": "Kurm of the Silver Halls",
+     "given": "Kurm",
+     "office": "Warden of the Silver Halls",
+     "gender": "male",
+     "people": "dwarves",
+     "born": 6640,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 3,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "unyielding_defender"
+     ],
+     "role": "Holds the silver halls.",
+     "portrait": "A grey dwarf with a shield and a hammer in a narrow hall.",
+     "canon": "P"
+    }
+   ]
+  },
+  "kravskar": {
+   "advisors": [
+    {
+     "id": "zin_kravskar_havin",
+     "name": "Havin of the Landing",
+     "given": "Havin",
+     "office": "Keeper of the Landing",
+     "gender": "male",
+     "people": "men",
+     "born": 6745,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Meets each crown's asker at the landing below the rock and leads him up in silence; he is mute, as all her keepers are, and speaks with his hands.",
+     "portrait": "A gaunt, silent man in a black cloak with a raven on his shoulder, standing on a black rock above the Kusmeel.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [],
+   "note": "The Seer keeps no court: her keepers are mute men who serve her on the rock, and the one who meets the crowns' askers at the landing is the only voice the rock has. She makes no war, so there is no commander."
+  },
+  "knorskar": {
+   "people": "men",
+   "ruler": {
+    "name": "Barrow-Warden Haldric",
+    "given": "Haldric",
+    "gender": "male",
+    "bio": "Haldric is the Barrow-Warden of Deelor and the Onp isles, chosen by the warden families who keep the old barrows shut.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_knorskar_sverek",
+     "name": "Sverek, Keeper of the Barrow Rolls",
+     "given": "Sverek",
+     "office": "Keeper of the Barrow Rolls",
+     "gender": "male",
+     "people": "men",
+     "born": 6774,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_reader_of_names"
+     ],
+     "role": "Keeps the names of the dead in every barrow, so none is opened by mistake.",
+     "portrait": "A grey man with a roll-case at his hip.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_knorskar_gunnolf",
+     "name": "Gunnolf, Master of the Isle Boats",
+     "given": "Gunnolf",
+     "office": "Master of the Isle Boats",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Trades between Deelor and the Onp isles.",
+     "portrait": "A boatman in oiled wool.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_knorskar_haldur",
+     "name": "Haldur, Watcher of the Mounds",
+     "given": "Haldur",
+     "office": "Watcher of the Mounds",
+     "gender": "male",
+     "people": "men",
+     "born": 6782,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_warden_of_beacons"
+     ],
+     "role": "Keeps the fires on the mounds at the dark of the year.",
+     "portrait": "A watcher with soot on his hood.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_knorskar_ragmar",
+     "name": "Ragmar, Captain of the Wardens",
+     "given": "Ragmar",
+     "office": "Captain of the Wardens",
+     "gender": "male",
+     "people": "men",
+     "born": 6771,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Leads the barrow-wardens who guard the mounds.",
+     "portrait": "A broad warden with a bronze-bound spear.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_knorskar_torgur",
+     "name": "Torgur, Master of the Onp Boats",
+     "given": "Torgur",
+     "office": "Master of the Onp Boats",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "type": "navy_leader",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 1,
+      "maneuvering": 2,
+      "coordination": 1
+     },
+     "traits": [
+      "inshore_fighter"
+     ],
+     "role": "Keeps the boats among the Onp isles.",
+     "portrait": "A sailor with a salt-white beard.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred a barrow-king (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "nimdol": {
+   "people": "gnomes",
+   "ruler": {
+    "name": "Delve-Elder Brannock",
+    "given": "Brannock",
+    "gender": "male",
+    "bio": "Brannock is the Delve-Elder of the gnomes who dig under the Etonia ore hills, chosen because he has gone deepest and come back.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_nimdol_tammet",
+     "name": "Tammet, Keeper of the Delvings",
+     "given": "Tammet",
+     "office": "Keeper of the Delvings",
+     "gender": "male",
+     "people": "gnomes",
+     "born": 6776,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_tally_keeper"
+     ],
+     "role": "Keeps the chart of every delving under the ore hills.",
+     "portrait": "A small gnome with a chart-roll and a lamp.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_nimdol_nebbolo",
+     "name": "Nebbolo, Master of the Deep Ore",
+     "given": "Nebbolo",
+     "office": "Master of the Deep Ore",
+     "gender": "male",
+     "people": "gnomes",
+     "born": 6765,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_sage"
+     ],
+     "role": "Knows the ores of the deep and which can be sold.",
+     "portrait": "A grey-bearded gnome with ore dust on his cap.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_nimdol_tellip",
+     "name": "Tellip, Master of the Props",
+     "given": "Tellip",
+     "office": "Master of the Props",
+     "gender": "male",
+     "people": "gnomes",
+     "born": 6754,
+     "slot": "army_chief",
+     "traits": [
+      "zin_adv_quartermaster"
+     ],
+     "role": "Keeps the delvings propped and the diggers fed.",
+     "portrait": "A sturdy gnome with a coil of rope.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_nimdol_sippet",
+     "name": "Sippet, Captain of the Deep Ways",
+     "given": "Sippet",
+     "office": "Captain of the Deep Ways",
+     "gender": "male",
+     "people": "gnomes",
+     "born": 6773,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 2
+     },
+     "traits": [
+      "trait_engineer"
+     ],
+     "role": "Fights in the delvings, where only gnomes see.",
+     "portrait": "A small gnome in a leather cap with a pick.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_nimdol_bimmet",
+     "name": "Bimmet, Warden of the Hill Mouths",
+     "given": "Bimmet",
+     "office": "Warden of the Hill Mouths",
+     "gender": "male",
+     "people": "gnomes",
+     "born": 6762,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the delvings' mouths in the ore hills.",
+     "portrait": "An old gnome with a lantern and a hammer.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with gnomes in place of the barred deep-moles (animal-shaped) (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "sessur": {
+   "people": "men",
+   "ruler": {
+    "name": "Marsh-Reeve Oskel",
+    "given": "Oskel",
+    "gender": "male",
+    "bio": "Oskel is the Marsh-Reeve of the men of the cold marsh, eel-fishers and reed-cutters of the lower vale, chosen at the reed-moot each autumn.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_sessur_ulvmund",
+     "name": "Ulvmund, Master of the Eel Weirs",
+     "given": "Ulvmund",
+     "office": "Master of the Eel Weirs",
+     "gender": "male",
+     "people": "men",
+     "born": 6776,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Keeps the weirs and sells the eels to the vale towns.",
+     "portrait": "A fisher with eel-skin gloves.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_sessur_hekin",
+     "name": "Hekin, Keeper of the Reed-Moot",
+     "given": "Hekin",
+     "office": "Keeper of the Reed-Moot",
+     "gender": "male",
+     "people": "men",
+     "born": 6765,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Keeps the moot's rolls and its old rights.",
+     "portrait": "An old reed-cutter.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_sessur_eirmar",
+     "name": "Eirmar, Watcher of the Marsh",
+     "given": "Eirmar",
+     "office": "Watcher of the Marsh",
+     "gender": "male",
+     "people": "men",
+     "born": 6754,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Knows who moves in the marsh by night.",
+     "portrait": "A lean man with a punt-pole.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_sessur_gunnulf",
+     "name": "Gunnulf, Captain of the Reeds",
+     "given": "Gunnulf",
+     "office": "Captain of the Reeds",
+     "gender": "male",
+     "people": "men",
+     "born": 6773,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 2,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "ambusher"
+     ],
+     "role": "Fights from the reed beds.",
+     "portrait": "A wiry man in mud-grey.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_sessur_eirolf",
+     "name": "Eirolf, Warden of the Causeways",
+     "given": "Eirolf",
+     "office": "Warden of the Causeways",
+     "gender": "male",
+     "people": "men",
+     "born": 6762,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the marsh causeways.",
+     "portrait": "An older warden with a long spear.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred serpent-folk (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  }
+ }
+}

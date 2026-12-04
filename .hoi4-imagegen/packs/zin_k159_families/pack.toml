@@ -1,0 +1,28 @@
+schema = 1
+name = "zin_k159_families"
+description = "ZIN K159 test: one sheet of eight framed focus badges, one per proposed frame family and two for the peoples' materials, on a flat magenta key, cut into single badges along their own outline. Only the k159_family_test_sheet asset uses this pack."
+
+[families.gui_texture]
+look = "painted dark-fantasy grand-strategy national focus badges, hand-painted in oils and a little worn: deep bevelled frames of aged metal, stone, wood or horn with real depth and shadow, matte rather than polished, rich but not glossy colour, warm light from the upper left"
+form = [
+    "An asset sheet of eight separate badges seen straight on, in an exact grid of 4 columns and 2 rows on a perfectly flat, uniform pure magenta (#FF00FF) background that fills the whole {w}x{h} canvas, with wide magenta gutters and a magenta margin at every edge.",
+    "Each badge is slightly wider than tall, fills most of its own grid cell, and stands alone with its own irregular outline; nothing touches another badge or the edge of the canvas.",
+    "The magenta is a flat key colour only: no shadow, glow, gradient, texture or reflection on it, and no magenta, pink or purple inside any badge.",
+]
+negative = [
+    "text",
+    "letters or numbers",
+    "words or writing on ribbons, banners, pages or scrolls",
+    "runes or glyphs",
+    "watermark or signature",
+    "a plain thin border or a plain rectangular plate",
+    "the same frame repeated",
+    "a fleur-de-lis, a cross of any form, a crescent, a star of David, a pentagram, or any real nation's star or eagle",
+    "a skull emblem",
+    "a polished, glossy, game-store sheen",
+    "magenta, pink or purple inside a badge",
+    "a drawn checkerboard pattern",
+]
+
+[families.gui_texture.processing]
+fill_canvas = true

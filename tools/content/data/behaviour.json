@@ -1,0 +1,159 @@
+{
+  "schema": "zin-behaviour-1",
+  "spec": "docs/zin_creature_behaviour.md",
+  "note": "The behaviour of the creature realms (wave W5, docs/plans/owner_review_20261105/creature_realms.md). The builder reads a realm's roster row (behaviour code, kind, overlord, subject type, region) and sets country flags at start; plans and strategies select on those flags and never name a tag in a trigger. Every number below is a proposal tuned through the probability audit and the Linux probes (docs/zin_creature_behaviour.md, 'Probes'). Diplomacy values stay at 100 or below (docs/specs/09_validation/02_ai_defaults.md 2.1); avoid_starting_wars is the brake the realm's own focuses and decisions climb over with a conquer or declare_war of 150 or more.",
+  "codes": {
+    "H": {
+      "name": "Isolated and hostile",
+      "desc": "No alliances or guarantees, defends home, wars only for its claimed states.",
+      "idea": { "ai_get_ally_desire_factor": -100, "ai_join_ally_desire_factor": -100, "ai_call_ally_desire_factor": -100, "ai_focus_defense_factor": 0.5, "ai_focus_aggressive_factor": -0.5 },
+      "strategies": [ { "type": "avoid_starting_wars", "value": -120 }, { "type": "force_concentration_factor", "value": -15 } ],
+      "research": { "zin_cat_walls": 1.4, "zin_cat_wards": 1.3, "zin_cat_arms": 1.1 }
+    },
+    "R": {
+      "name": "Raider",
+      "desc": "Seasonal raids, never annexes: the brake is lifted only while the realm's season or timing window is open.",
+      "idea": { "ai_get_ally_desire_factor": -100, "ai_join_ally_desire_factor": -50, "ai_call_ally_desire_factor": -50, "ai_focus_aggressive_factor": 0.3, "ai_desired_divisions_factor": 0.1 },
+      "strategies": [ { "type": "force_concentration_factor", "value": 15 } ],
+      "research": { "zin_cat_mounts": 1.3, "zin_cat_arms": 1.2, "zin_cat_walls": 0.8 }
+    },
+    "T": {
+      "name": "Trader or guide",
+      "desc": "Courts the nearest great realm, sells access and goods, never starts a war.",
+      "idea": { "ai_get_ally_desire_factor": -50, "ai_join_ally_desire_factor": -25, "ai_call_ally_desire_factor": -25, "ai_focus_peaceful_factor": 0.3, "ai_focus_defense_factor": 0.2, "ai_badass_factor": 0.5 },
+      "strategies": [ { "type": "avoid_starting_wars", "value": -150 }, { "type": "force_concentration_factor", "value": -10 } ],
+      "research": { "zin_cat_scholarship": 1.3, "zin_cat_granaries": 1.2, "zin_cat_yards": 1.2 }
+    },
+    "V": {
+      "name": "Vassal of a great realm",
+      "desc": "Joins its overlord's wars only in its own region: it does not man the overlord's border with the overlord's enemies.",
+      "idea": { "ai_focus_defense_factor": 0.2, "ai_badass_factor": 0.5 },
+      "strategies": [ { "type": "avoid_starting_wars", "value": -100 } ],
+      "research": { "zin_cat_camp": 1.2, "zin_cat_arms": 1.1 }
+    },
+    "X": {
+      "name": "Grows through the story",
+      "desc": "Held to its base code (H, or V when it has an overlord) until the story flag, then expands along its kind's chain of realms to a cap.",
+      "idea": { "ai_get_ally_desire_factor": -50, "ai_focus_aggressive_factor": 0.4, "ai_desired_divisions_factor": 0.2, "ai_badass_factor": 1.5 },
+      "strategies": [ { "type": "force_concentration_factor", "value": 20 } ],
+      "research": { "zin_cat_siege": 1.2, "zin_cat_arms": 1.2 }
+    }
+  },
+  "brakes": {
+    "raidClosed": { "type": "avoid_starting_wars", "value": -200, "note": "A raider outside its season or timing window." },
+    "covert": { "type": "avoid_starting_wars", "value": -400, "note": "Blood nobles never declare a war; they work through the court (Masks among Men)." },
+    "homebound": [ { "type": "avoid_starting_wars", "value": -1000 }, { "type": "force_concentration_factor", "value": -100 } ],
+    "xCap": { "type": "avoid_starting_wars", "value": -300, "note": "An awake X realm that holds its cap of states." }
+  },
+  "covertIdea": { "ai_badass_factor": 0.01 },
+  "diplomacy": {
+    "court": [
+      { "type": "befriend", "value": 100 },
+      { "type": "diplo_action_desire", "target": "improve_relation", "value": 100 },
+      { "type": "diplo_action_acceptance", "target": "military_access", "value": 100 },
+      { "type": "diplo_action_acceptance", "target": "docking_rights", "value": 100 }
+    ],
+    "bond": [
+      { "type": "befriend", "value": 100 },
+      { "type": "dont_defend_ally_borders", "value": 100 }
+    ],
+    "chain": { "next": 60, "later": 30 }
+  },
+  "timings": {
+    "night": { "label": "night", "window": "the dark of the moon", "moon": "dark" },
+    "winter": { "label": "winter", "window": "the deep winter season", "season": "winter" },
+    "full_moon": { "label": "full moon", "window": "the full moon", "moon": "full" },
+    "covert": { "label": "covert", "window": "always hidden" }
+  },
+  "moon": { "dark": 0, "full": 2, "note": "global.zin_world_magic_week of the weekly magic tick counts 1, 2, 3, 0 over a four-week month; 0 is the dark of the moon and 2 the full moon." },
+  "season": { "winterFlag": "zin_cold_winter_season", "note": "The Cold Lands season clock (modules/mech_cold.mjs) opens and closes the deep winter on this global flag." },
+  "xCapExtraStates": 3,
+  "habitat": {
+    "default": { "outAttr": 0.1, "speed": 0.1, "supply": 10, "enemy": 0.1 },
+    "note": "Home bonus on the states of the habitat while the kind's own realm controls them; the attrition penalty outside is a country modifier that the relief on those states cancels. Magnitudes are proposals: the Linux probes check how attrition and attrition_for_controller add."
+  },
+  "subjectTypes": {
+    "chartered dominion": { "auto": true },
+    "tributary": { "auto": true },
+    "protectorate": { "auto": true },
+    "vassal": { "auto": true },
+    "sworn realm": { "auto": false, "note": "The Southern Dominion's own mechanic (zin_dominion.txt) owns the sworn realms' wars; only an explicit V code gives them the rule." }
+  },
+  "kinds": {
+    "kuthar": { "name": "Kuthar", "code": "H", "homebound": true, "habitat": { "outAttr": 0.4, "supply": 20 } },
+    "nyelith": { "name": "Nyelith", "code": "H", "habitat": { "outAttr": 0.4 } },
+    "taxum": { "name": "Taxum", "code": "X", "chain": "taxum" },
+    "chalgwyn": { "name": "Chalgwyn", "code": "T" },
+    "trolls": { "name": "Trolls", "code": "R", "timing": ["night"], "habitat": { "outAttr": 0.15 } },
+    "koldrok": { "name": "Koldrok", "code": "R", "timing": ["winter"], "habitat": { "outAttr": 0.15 } },
+    "yeti": { "name": "Yeti", "code": "H" },
+    "tiruun": { "name": "Tiruun", "code": "T" },
+    "groonar": { "name": "Groonar", "code": "H" },
+    "goblins": { "name": "Goblins", "code": "R" },
+    "dwarves": { "name": "Dwarves", "code": "T" },
+    "gnomes": { "name": "Gnomes", "code": "T" },
+    "dwarf_goblins": { "name": "Dwarf goblins", "code": "T" },
+    "orcs": { "name": "Orcs", "code": "R" },
+    "lone_powers": { "name": "Lone powers", "code": "H" },
+    "arcanists": { "name": "Arcanists", "code": "T" },
+    "gwyrrith": { "name": "Gwyrrith", "code": "T" },
+    "streimai": { "name": "Streimai", "code": "T" },
+    "ulazek": { "name": "Ulazek", "code": "T" },
+    "meqqar": { "name": "Meqqar", "code": "T" },
+    "venkir": { "name": "Venkir", "code": "R" },
+    "iselwen": { "name": "Orveil", "code": "T" },
+    "nuurlen": { "name": "Nuurlen", "code": "T" },
+    "baazir": { "name": "Baazir", "code": "R" },
+    "nurioth": { "name": "Nurioth", "code": "X", "chain": "nurioth", "habitat": { "outAttr": 0.2 } },
+    "suunaq": { "name": "Suunaq", "code": "R" },
+    "zhavesh": { "name": "Zhavesh", "code": "H", "habitat": { "outAttr": 0.2 } },
+    "hoolshiin": { "name": "Hoolshiin", "code": "H", "habitat": { "outAttr": 0.2 } },
+    "selaar": { "name": "Selaar", "code": "H" },
+    "ushkaal": { "name": "Ushkaal", "code": "H" },
+    "rundhrem": { "name": "Rundhrem", "code": "T" },
+    "lumwen": { "name": "Lumwen", "code": "T" },
+    "tzurkan": { "name": "Tzurkan", "code": "H" },
+    "esiroth": { "name": "Esiroth", "code": "R" },
+    "dunorar": { "name": "Dunorar", "code": "T" },
+    "chorwyn": { "name": "Chorwyn", "code": "R" },
+    "ulvkarn": { "name": "Ulvkarn", "code": "R", "timing": ["full_moon"] },
+    "rudthel": { "name": "Rudthel", "code": "H", "timing": ["covert"] },
+    "tzorrin": { "name": "Tzorrin", "code": "H" },
+    "kaar": { "name": "Kaar", "code": "H", "habitat": { "outAttr": 0.3 } },
+    "shemaar": { "name": "Shemaar", "code": "H" }
+  },
+  "kindAlias": {
+    "kaar_iron": "kaar",
+    "kaar_sand": "kaar",
+    "orcs_with_hired_ogres": "orcs",
+    "devil": "lone_powers",
+    "demon_march": "lone_powers",
+    "roka_s_people": "lone_powers",
+    "gektor": "lone_powers"
+  },
+  "chains": {
+    "nurioth": ["nurathis", "nuurkhaar", "ashnuur", "hailasang", "rongayaso"],
+    "taxum": ["talsel", "noquis"]
+  },
+  "court": {
+    "note": "The nearest great realm of a T realm: its region's great realm, unless the realm is listed in override (answer 133: the Oath of Parim's members keep Aenor wherever their land lies). The capital distance replaces this table when the seated map is the source (docs/zin_creature_behaviour.md, future plans).",
+    "regionPatron": {
+      "middle_lands": "aenor",
+      "north_lands": "lerendor",
+      "cold_lands": "coldor",
+      "west_lands": "gunwyn",
+      "dark_lands": "goldoroth",
+      "ember_lands": "puvulan",
+      "magical_lands": "magical_forest",
+      "east_lands": "noris",
+      "south_lands": "noris",
+      "lands_of_the_sun": "gala",
+      "islands_of_the_south": "gala",
+      "tritons_islands": "lerendor"
+    },
+    "override": {
+      "kingson": "aenor",
+      "mirolon": "aenor"
+    }
+  }
+}

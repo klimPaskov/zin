@@ -1,0 +1,755 @@
+{
+  "asset_id": "flags_v3.KAU_wild",
+  "family": "flag",
+  "generated_at": "2026-11-29T09:26:41Z",
+  "last_install": {
+    "approval_id": "apr-395cda41aa7badc6",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/KAU_wild.tga",
+        "pixels_sha256": "d1fab9da965bb575ab05c2fd8b6165ce50106a521e6dd5ad4f6deabeaa0105db",
+        "sha256": "45cef859133cf788c329c6ce296cc692a4b0b1c1c6ee25be6a2e23e028a99399"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/KAU_wild.tga",
+        "pixels_sha256": "aec78841ab6cae6dee3ded5afdfe192141eb8ccfbe9f0e50b8cc374e10ed17ed",
+        "sha256": "050c10ce4c0b1959bfcda8e0fe75b3c096cb653149ec3df8cd1bbdc013cdb909"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/KAU_wild.tga",
+        "pixels_sha256": "33b7421b4ce1e0e6c7ceaa79b1e8f4e5a6091f81b60071b975639479d8a4cf2e",
+        "sha256": "1acf3fe06f5d2f223ef65eed5d1499d8344711a23a197929fdd571702746ca2f"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.KAU_neutrality-v1-p2"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.KAU_wild",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "3f091a0beb5d1a21e0c0c909b79c822cf4dde5c6b769759874d14d8d912ea5c6",
+        "plan_id": "plan-3f091a0beb5d1a21",
+        "provider": "chatgpt_login"
+      },
+      "hash": "0e30c8bb7be2b6196b30a7f9f8a72a541504c6fed5ea73da78c160d3fe05b964",
+      "kind": "plan_created",
+      "prev": "87c74af825013679c019ae5d23575230172a9f48b2bbf93447275dd4bf868bb1",
+      "seq": 41230,
+      "ts": "2026-11-27T21:24:30Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.KAU_wild",
+      "data": {
+        "asset_id": "flags_v3.KAU_wild",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-KAU_neutrality-v1",
+        "job_id": "job-5f1f61248f41",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Wild flag of Kaurnolk, a realm of rudthel, painted in the manner of Burgundian and Venetian court heraldry of the 15th century, gold on dark velvet; no entry in banner_language_188, chosen for the blood houses' old finery and shuttered manors. Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. Paint flat, even colours exactly as named, edge to edge: no glow, halo, light rays or vignette, no darkening toward the edges, and no black where the flag names another colour. The flag: A night-violet field with a broad gold border of linked rings; two large gold keys crossed, their bows above, and over their crossing one large wine-red chalice stamped flat. Its field is exactly as named, flat and even out to every edge: A night-violet field with a broad gold border of linked rings.\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "9c58564bc5147cc51c889a0d4c308d00ac01fd29c332f4875bbeaa7784044c0c",
+        "template": {
+          "asset": "KAU_wild",
+          "asset_id": "flags_v3.KAU_wild",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-KAU_neutrality-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "3f091a0beb5d1a21e0c0c909b79c822cf4dde5c6b769759874d14d8d912ea5c6",
+          "plan_id": "plan-3f091a0beb5d1a21",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "c41ae52a66ce459d5a0ec3b5ebbc16414a7d9bd8ae52a5f6f8e6811df6a7b480",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dondor/bayeux_harold_death_scene57.jpg",
+              "role": "style_anchor",
+              "sha256": "2c9efa1aca3244bad1a74eab763ac7abd465abd28a269434edb7cc775abaf9e6"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dondor/kells_cat_and_mouse_48r.jpg",
+              "role": "style_anchor",
+              "sha256": "df634811da12ce88e2eb0103d53feb301f5179b8b11d26a32ef4e07c6e435d06"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dondor/lindisfarne_st_mark_f93v.jpg",
+              "role": "style_anchor",
+              "sha256": "11cc73aa628a9ea09a2b5792d423fc83c331b54fbf155983a6f857648a304796"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/_flat/dondor__sutton_hoo_helmet_reconstruction.png",
+              "role": "style_anchor",
+              "sha256": "b2f5134c205bb916bff645889a235c37bcd85b3471204bd5bd6c87d710bd423e"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dondor/sutton_hoo_shield_display.jpg",
+              "role": "style_anchor",
+              "sha256": "3d3666f4a24ff3dce4f2ef01c5a52fd65578cf00b10840485f3f5c4401f43903"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dondor/pictish_rider_with_horn.jpg",
+              "role": "style_anchor",
+              "sha256": "20fe2589e2239808f92e274f0d30afb66ea2199cf9009f0b623791f015486b3a"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dondor/bayeux_harold_ship_beast_prow.png",
+              "role": "style_anchor",
+              "sha256": "ead4369ef83e375a2f9495c60f0abe4673143861813d6c938062802dd8b411d3"
+            }
+          ],
+          "request_hash": "9c58564bc5147cc51c889a0d4c308d00ac01fd29c332f4875bbeaa7784044c0c",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "b7f656abf8202b66577e954f6a61818d7feb91bbaeb06628baa64107a4f112fd",
+      "kind": "job_intent",
+      "prev": "57314065c82785a231460bb16817c3191c68f9d096b5e3c2c202e876eb4af43d",
+      "seq": 41232,
+      "ts": "2026-11-27T21:24:34Z"
+    },
+    {
+      "artifact_id": "flags_v3.KAU_neutrality-v1",
+      "asset_id": "flags_v3.KAU_wild",
+      "data": {
+        "asset": "KAU_wild",
+        "asset_id": "flags_v3.KAU_wild",
+        "candidate_id": "flags_v3.KAU_neutrality-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-KAU_neutrality-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: low; image background: opaque; image output_format: png; revised prompt: Create exactly one isolated national flag image, wide 3:2 landscape rectangle, flat and straight-on, filling canvas completely edge-to-edge. No surrounding ground, no margin, no frame, no pole, no folds, no perspective, no shadow. Medieval-fantasy heraldic banner painted in the lively hand-drawn manner of 15th-century Burgundian and Venetian court heraldry and manuscript roll-of-arms: refined lively outlines of varying weight, stylised ornamental forms, rich flat colours, subtle restrained hand-painted modelling only. Flag field is a perfectly even solid night-violet all the way to every edge. Around all four sides is a broad gold border formed from a continuous chain of clearly linked rings, ornamental repeated circular links, cohesive and bold. Centered prominently within the field: two large gold medieval keys crossed diagonally in an X, key bows at the top and their ornate bit ends toward the lower corners; elegant heraldic stems with tasteful engraved decorative motifs. Over the exact crossing, place one large wine-red chalice, upright and clearly legible, with broad cup, stem, and foot, flat heraldic silhouette, the chalice visibly in front of the keys. Ensure the crossed keys and chalice are large, high-contrast and instantly readable as silhouettes when reduced. Composition balanced with comfortable violet breathing room inside the border. Only night-violet, rich gold, and wine-red plus fine dark-violet/brown drawn contours; no black or grey areas. Flat, even color, no glow, halo, rays, vignette or edge darkening. No text, letters, numbers, extra symbols, figures, animals, birds, fish, crescents, landscape, parchment, aged color, texture, damage, weave, stitches, glossy sheen, 3D rendering, clip-art, or uniform heavy vector outline.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/KAU_neutrality-v1.png",
+        "pixels_sha256": "ea06e146b9f283bdd55bdb712b8341fe9a0ce01219b0311888294e20ec859270",
+        "plan_hash": "3f091a0beb5d1a21e0c0c909b79c822cf4dde5c6b769759874d14d8d912ea5c6",
+        "plan_id": "plan-3f091a0beb5d1a21",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "c41ae52a66ce459d5a0ec3b5ebbc16414a7d9bd8ae52a5f6f8e6811df6a7b480",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_0077ed083878e2cb016b09f5145b3087d29ad3a7692624f330",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dondor/bayeux_harold_death_scene57.jpg",
+            "role": "style_anchor",
+            "sha256": "2c9efa1aca3244bad1a74eab763ac7abd465abd28a269434edb7cc775abaf9e6"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dondor/kells_cat_and_mouse_48r.jpg",
+            "role": "style_anchor",
+            "sha256": "df634811da12ce88e2eb0103d53feb301f5179b8b11d26a32ef4e07c6e435d06"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dondor/lindisfarne_st_mark_f93v.jpg",
+            "role": "style_anchor",
+            "sha256": "11cc73aa628a9ea09a2b5792d423fc83c331b54fbf155983a6f857648a304796"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/_flat/dondor__sutton_hoo_helmet_reconstruction.png",
+            "role": "style_anchor",
+            "sha256": "b2f5134c205bb916bff645889a235c37bcd85b3471204bd5bd6c87d710bd423e"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dondor/sutton_hoo_shield_display.jpg",
+            "role": "style_anchor",
+            "sha256": "3d3666f4a24ff3dce4f2ef01c5a52fd65578cf00b10840485f3f5c4401f43903"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dondor/pictish_rider_with_horn.jpg",
+            "role": "style_anchor",
+            "sha256": "20fe2589e2239808f92e274f0d30afb66ea2199cf9009f0b623791f015486b3a"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dondor/bayeux_harold_ship_beast_prow.png",
+            "role": "style_anchor",
+            "sha256": "ead4369ef83e375a2f9495c60f0abe4673143861813d6c938062802dd8b411d3"
+          }
+        ],
+        "request_hash": "9c58564bc5147cc51c889a0d4c308d00ac01fd29c332f4875bbeaa7784044c0c",
+        "sha256": "caf9c4f2de0069863ddcaab60c12e37ea52d72bb211f57e546d9fb340ab886c6",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 11903,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 390,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 12293
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "7340f3118a864ff6740f0ce59fce3389206546b30c05f87240e9e21548cb3bc5",
+      "kind": "generated",
+      "prev": "76fa2123644021a81fb8b33e1a9e9a4f13a314de1370f995a88edf236ab83a5b",
+      "seq": 41325,
+      "ts": "2026-11-27T21:26:59Z"
+    },
+    {
+      "artifact_id": "flags_v3.KAU_neutrality-v1",
+      "asset_id": "flags_v3.KAU_wild",
+      "data": {
+        "candidate_id": "flags_v3.KAU_neutrality-v1",
+        "job_id": "job-5f1f61248f41",
+        "outcome": "completed"
+      },
+      "hash": "2118f3d853c1bd45c5fb138f8d23fc0b7267558bff8009b7afb93b820077f3ac",
+      "kind": "job_ended",
+      "prev": "7340f3118a864ff6740f0ce59fce3389206546b30c05f87240e9e21548cb3bc5",
+      "seq": 41326,
+      "ts": "2026-11-27T21:26:59Z"
+    },
+    {
+      "artifact_id": "flags_v3.KAU_neutrality-v1-p1",
+      "asset_id": "flags_v3.KAU_wild",
+      "data": {
+        "artifact_id": "flags_v3.KAU_neutrality-v1-p1",
+        "asset_id": "flags_v3.KAU_wild",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/KAU_neutrality-v1-p1_medium.png",
+            "pixels_sha256": "aec78841ab6cae6dee3ded5afdfe192141eb8ccfbe9f0e50b8cc374e10ed17ed",
+            "sha256": "cef580308a6895cf2f8c0fc804214f1f3a65903da2e5883d779ca3e78cc6952a",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/KAU_neutrality-v1-p1_small.png",
+            "pixels_sha256": "33b7421b4ce1e0e6c7ceaa79b1e8f4e5a6091f81b60071b975639479d8a4cf2e",
+            "sha256": "a29344b4a30f99b472a505ff0a65a9766a89df4f593cd074fb4ab6d133188ba4",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/KAU_neutrality-v1-p1.png",
+        "pixels_sha256": "d1fab9da965bb575ab05c2fd8b6165ce50106a521e6dd5ad4f6deabeaa0105db",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "ea06e146b9f283bdd55bdb712b8341fe9a0ce01219b0311888294e20ec859270",
+              "name": "flag_ladder",
+              "output_sha256": "d1fab9da965bb575ab05c2fd8b6165ce50106a521e6dd5ad4f6deabeaa0105db"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "6a939f654dfb7788279adedece0842bacabbad51ec2951ab41a11684b799ba83",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.KAU_neutrality-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "ea06e146b9f283bdd55bdb712b8341fe9a0ce01219b0311888294e20ec859270",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "ea06e146b9f283bdd55bdb712b8341fe9a0ce01219b0311888294e20ec859270",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "ad18b4d293b39d2e576226c6bd7ecd34f3c5f094d5d89524fc47c04fe7cdb0b9",
+      "kind": "processed",
+      "prev": "550bc459d698cb2950f5ca0bb3b96e27f86da10115cb7c0522c05dd72dab7766",
+      "seq": 41329,
+      "ts": "2026-11-27T21:27:01Z"
+    },
+    {
+      "artifact_id": "flags_v3.KAU_neutrality-v1-p1",
+      "asset_id": "flags_v3.KAU_wild",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-DRIFT",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "hue_magenta",
+                  "z": 25.609
+                },
+                {
+                  "dimension": "edge_density",
+                  "z": 3.36
+                },
+                {
+                  "dimension": "lab_l_mean",
+                  "z": -1.292
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 6.495
+            },
+            "frame": null,
+            "level": "warning",
+            "message": "the image is far from the mod's own reference shelf for country flag art: RMS z-score 6.49 against a threshold of 2.05 (furthest: hue_magenta +25.6, edge_density +3.4, lab_l_mean -1.3). Review it against the references; this never blocks an install"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "52197b3f0109e2b6a368a4c4552d94ccae49c48ad21b911781e23e48aca8b2a4",
+        "status": "pass",
+        "target": "flags_v3.KAU_neutrality-v1-p1",
+        "warnings": 1
+      },
+      "hash": "6f51a1b6c243a87661b5155f897d55f59df69a7031c4cc2bf6a429f0c9a52b6e",
+      "kind": "validated",
+      "prev": "5bda7636ab6110d5110095bf49cd9e41453a8879cdada4794682b9c6e16cda15",
+      "seq": 41336,
+      "ts": "2026-11-27T21:27:12Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.KAU_wild",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "fdddd67c58b5cb95d783a9d800d35ec1b4b8773f9ecdee5eed156965260776be",
+        "plan_id": "plan-fdddd67c58b5cb95",
+        "provider": "chatgpt_login"
+      },
+      "hash": "22b82ec8b95eaaa34cb9d38d62ebc3faedd5857adb8effb61cfa1c1333eda437",
+      "kind": "plan_created",
+      "prev": "b549ff4b2b1c136d4eb8ba77e1a9b9e715cb45352ea3f3370859d2dd9e6047db",
+      "seq": 44561,
+      "ts": "2026-11-27T22:39:01Z"
+    },
+    {
+      "artifact_id": "flags_v3.KAU_neutrality-v1-p2",
+      "asset_id": "flags_v3.KAU_wild",
+      "data": {
+        "artifact_id": "flags_v3.KAU_neutrality-v1-p2",
+        "asset_id": "flags_v3.KAU_wild",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/KAU_neutrality-v1-p2_medium.png",
+            "pixels_sha256": "aec78841ab6cae6dee3ded5afdfe192141eb8ccfbe9f0e50b8cc374e10ed17ed",
+            "sha256": "cef580308a6895cf2f8c0fc804214f1f3a65903da2e5883d779ca3e78cc6952a",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/KAU_neutrality-v1-p2_small.png",
+            "pixels_sha256": "33b7421b4ce1e0e6c7ceaa79b1e8f4e5a6091f81b60071b975639479d8a4cf2e",
+            "sha256": "a29344b4a30f99b472a505ff0a65a9766a89df4f593cd074fb4ab6d133188ba4",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/KAU_neutrality-v1-p2.png",
+        "pixels_sha256": "d1fab9da965bb575ab05c2fd8b6165ce50106a521e6dd5ad4f6deabeaa0105db",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "ea06e146b9f283bdd55bdb712b8341fe9a0ce01219b0311888294e20ec859270",
+              "name": "flag_ladder",
+              "output_sha256": "d1fab9da965bb575ab05c2fd8b6165ce50106a521e6dd5ad4f6deabeaa0105db"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 2,
+        "sha256": "6a939f654dfb7788279adedece0842bacabbad51ec2951ab41a11684b799ba83",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.KAU_neutrality-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "ea06e146b9f283bdd55bdb712b8341fe9a0ce01219b0311888294e20ec859270",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "ea06e146b9f283bdd55bdb712b8341fe9a0ce01219b0311888294e20ec859270",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "bb3b3e7043dd37e653c7dd7c8d1eeff0c28d90fea04827746a4c1f7b8f76fb6e",
+      "kind": "processed",
+      "prev": "2ec4ca7df1fcffa94e0f65c91a073a6b2a15f595488ecbc77af7ef9491c53892",
+      "seq": 44568,
+      "ts": "2026-11-27T22:39:07Z"
+    },
+    {
+      "artifact_id": "flags_v3.KAU_neutrality-v1-p2",
+      "asset_id": "flags_v3.KAU_wild",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-DRIFT",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "hue_magenta",
+                  "z": 25.609
+                },
+                {
+                  "dimension": "edge_density",
+                  "z": 3.36
+                },
+                {
+                  "dimension": "lab_l_mean",
+                  "z": -1.292
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 6.495
+            },
+            "frame": null,
+            "level": "warning",
+            "message": "the image is far from the mod's own reference shelf for country flag art: RMS z-score 6.49 against a threshold of 2.05 (furthest: hue_magenta +25.6, edge_density +3.4, lab_l_mean -1.3). Review it against the references; this never blocks an install"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "52197b3f0109e2b6a368a4c4552d94ccae49c48ad21b911781e23e48aca8b2a4",
+        "status": "pass",
+        "target": "flags_v3.KAU_neutrality-v1-p2",
+        "warnings": 1
+      },
+      "hash": "006052d10dad80b969d56f913ddb7cf8001dc34aa3c2661e27826997b4163714",
+      "kind": "validated",
+      "prev": "3c5918f6893bcc233451e6ee380dafdbbdc5b5b4e8b3a0ebab2e8b468f79004c",
+      "seq": 44575,
+      "ts": "2026-11-27T22:39:15Z"
+    },
+    {
+      "artifact_id": "flags_v3.KAU_neutrality-v1-p2",
+      "asset_id": "flags_v3.KAU_wild",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "52197b3f0109e2b6a368a4c4552d94ccae49c48ad21b911781e23e48aca8b2a4",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_KAU_neutrality-v1-p2-preview-v1.png",
+        "sheet_sha256": "809dc162d9b89bb8c768608f0691808af720d493ce5cf56251fe3dd73f1a0443",
+        "target": "flags_v3.KAU_neutrality-v1-p2",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "b7dad90edacd43f4feebd69a940ab0885279d73d19d56b5ac4fa73e6142745e9",
+      "kind": "previewed",
+      "prev": "8df1514409865aa174537d997fb1cce1849c37ec008a4e30eccbcf08698cd5bc",
+      "seq": 56350,
+      "ts": "2026-11-29T09:25:21Z"
+    },
+    {
+      "artifact_id": "flags_v3.KAU_neutrality-v1-p2",
+      "asset_id": "flags_v3.KAU_wild",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-395cda41aa7badc6",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "52197b3f0109e2b6a368a4c4552d94ccae49c48ad21b911781e23e48aca8b2a4",
+        "target": "flags_v3.KAU_neutrality-v1-p2",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "483c69189b6c0d4f3f6a0b38ecfc98e7f1b6ab8b21c027ccf5126b5f3ee83a2e",
+      "kind": "reviewed",
+      "prev": "b7dad90edacd43f4feebd69a940ab0885279d73d19d56b5ac4fa73e6142745e9",
+      "seq": 56351,
+      "ts": "2026-11-29T09:25:23Z"
+    },
+    {
+      "artifact_id": "flags_v3.KAU_neutrality-v1-p2",
+      "asset_id": "flags_v3.KAU_wild",
+      "data": {
+        "approval_id": "apr-395cda41aa7badc6",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/KAU_wild.tga",
+            "pixels_sha256": "d1fab9da965bb575ab05c2fd8b6165ce50106a521e6dd5ad4f6deabeaa0105db",
+            "sha256": "45cef859133cf788c329c6ce296cc692a4b0b1c1c6ee25be6a2e23e028a99399"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/KAU_wild.tga",
+            "pixels_sha256": "aec78841ab6cae6dee3ded5afdfe192141eb8ccfbe9f0e50b8cc374e10ed17ed",
+            "sha256": "050c10ce4c0b1959bfcda8e0fe75b3c096cb653149ec3df8cd1bbdc013cdb909"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/KAU_wild.tga",
+            "pixels_sha256": "33b7421b4ce1e0e6c7ceaa79b1e8f4e5a6091f81b60071b975639479d8a4cf2e",
+            "sha256": "1acf3fe06f5d2f223ef65eed5d1499d8344711a23a197929fdd571702746ca2f"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.KAU_neutrality-v1-p2"
+      },
+      "hash": "e8e696af8c744e621e1cd873064b341309c4e5f188760a2ca786aeb312e8e3c0",
+      "kind": "installed",
+      "prev": "fcf1c9125ff9ee46069b695be90b8f35a1367dbf6a618c3967cb108a05742c87",
+      "seq": 56367,
+      "ts": "2026-11-29T09:26:40Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

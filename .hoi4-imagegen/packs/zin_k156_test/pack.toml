@@ -1,0 +1,25 @@
+schema = 1
+name = "zin_k156_test"
+description = "ZIN K156 test: one sheet of six framed focus badges and six frameless idea pictures on a flat magenta key, cut into single icons by chroma key. Only the k156_icon_test_sheet asset uses this pack."
+
+[families.gui_texture]
+look = "painted dark-fantasy grand-strategy icon art in the manner of richly ornamented national focus badges: rich oil-paint texture, bevelled metal with bright highlights and deep shadows, strong saturated colour, warm light from the upper left"
+form = [
+    "An asset sheet of twelve separate icons seen straight on, in an exact grid of 4 columns and 3 rows on a perfectly flat, uniform pure magenta (#FF00FF) background that fills the whole {w}x{h} canvas, with wide magenta gutters and a magenta margin at every edge.",
+    "Each icon stands alone with its own irregular outline, fully inside its own grid cell; nothing touches another icon or the edge of the canvas.",
+    "The magenta is a flat key colour only: no shadow, glow, gradient, texture or reflection on it, and no magenta, pink or purple inside any icon.",
+]
+negative = [
+    "text",
+    "letters or numbers",
+    "words on ribbons or banners",
+    "runes",
+    "watermark or signature",
+    "a plain thin border or a plain rectangular plate",
+    "a square or round plate behind the idea pictures",
+    "magenta, pink or purple inside an icon",
+    "a drawn checkerboard pattern",
+]
+
+[families.gui_texture.processing]
+fill_canvas = true

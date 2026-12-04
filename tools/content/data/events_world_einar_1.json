@@ -1,0 +1,1029 @@
+{
+ "kind": "events",
+ "namespace": "zin_einar",
+ "note": "docs/specs/06_events/02_einar_journey.md: the setup and pulse (1, 2), stage 1 to stage 3 (10 to 35, 150 to 157). Effects use the notation of lib/ew_script.mjs.",
+ "events": [
+  {
+   "id": 10,
+   "title": "The Man in the Ice",
+   "picture": "beat_man_ice",
+   "requires": [
+    "zin_einar_awake"
+   ],
+   "to": "owner of zin_is_site_einar_ice",
+   "hist": "Ironfrost 1749",
+   "fired_by": "zin_einar_advance_stage (stage 1)",
+   "desc": [
+    {
+     "key": "yeti",
+     "if": [
+      "zin_people_is_yeti = yes"
+     ],
+     "text": "The hunting bands of the white valleys were cutting a path across the old ice when they found a man inside it, laid out like a drowned log and warm as a sleeper. When they broke him free, he breathed. He does not know his name, or ours, and he has no tongue that any of us can answer."
+    },
+    {
+     "key": "giants",
+     "if": [
+      "zin_people_is_giants = yes"
+     ],
+     "text": "Our herders, crossing the old ice with their sleds, found a man set in it as a stone is set in a wall. He was small, for one of ours to carry, and warm. When they cut him out, he breathed. He does not know his name, or ours, and he has no tongue that any of us can answer."
+    },
+    {
+     "text": "Hunters cutting a path across the old ice found a man inside it, laid out like a drowned log and warm as a sleeper. When the clan broke him free, he breathed. He does not know his name, or ours, and he has no tongue that any of us can answer."
+    }
+   ],
+   "immediate": [
+    "@fire zin_einar.150 days=30",
+    "@fire zin_einar.151 days=60"
+   ],
+   "options": [
+    {
+     "name": "Nurse the stranger.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "He will stay among us as a guest, and remember it.",
+     "effects": [
+      "zin_einar_set_host = yes",
+      "add_ideas = zin_einar_stranger_among_us",
+      "@call zin_einar_add_regard 20",
+      "@call zin_einar_add_renown 5",
+      "@fire zin_einar.200 days=90",
+      "zin_following_add_sledge_riders = yes"
+     ]
+    },
+    {
+     "name": "Leave him to the elders.",
+     "ai": 20,
+     "effects": [
+      "zin_einar_set_host = yes",
+      "@call zin_einar_add_regard 5",
+      "@fire zin_einar.200 days=90"
+     ]
+    },
+    {
+     "name": "Bind him to our service.",
+     "ai": {
+      "free": 10,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "He stays a year, and does not forget how.",
+     "effects": [
+      "zin_einar_set_host = yes",
+      "add_ideas = zin_einar_restless_guest",
+      "@call zin_einar_add_delay 120",
+      "@call zin_einar_add_regard -30",
+      "@call zin_einar_hold_guest days=365",
+      "@fire zin_einar.200 days=90"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 150,
+   "title": "Old Siula's Tale",
+   "picture": "beat_man_ice_b",
+   "requires": [
+    "zin_einar_awake"
+   ],
+   "to": "ice host",
+   "hist": "Thaw 1749",
+   "fired_by": "zin_einar.10",
+   "desc": "Old Siula, who found him, tells it at every fire: the ice was older than her grandmother's grandmother, and the man in it was warm as new bread. The children ask what he dreamed. She says that is the one thing he cannot tell, and that she has stopped asking.",
+   "options": [
+    {
+     "name": "Let the tale travel.",
+     "ai": 60,
+     "effects": [
+      "@call zin_einar_add_renown 5",
+      "@fire zin_einar.11 days=15 to=tag:Coldor",
+      "@fire zin_einar.11 days=15 to=tag:Melkgard"
+     ]
+    },
+    {
+     "name": "Keep it among the clans.",
+     "ai": 40,
+     "effects": [
+      "add_stability = 0.02",
+      "@fire zin_einar.11 days=30 to=tag:Coldor",
+      "@fire zin_einar.11 days=30 to=tag:Melkgard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "title": "The Man from the Ice Learns Our Words",
+   "picture": "beat_man_ice_b",
+   "requires": [
+    "zin_einar_awake"
+   ],
+   "to": "ice host",
+   "hist": "Rainwake 1749",
+   "fired_by": "zin_einar.10",
+   "desc": "In two months he speaks our tongue as if he had always known it, and a few words he should not know. He hunts better than our best. He shares the meat, and eats last.",
+   "options": [
+    {
+     "name": "He is one of us now.",
+     "ai": 70,
+     "effects": [
+      "@call zin_einar_add_regard 5",
+      "army_experience = 5"
+     ]
+    },
+    {
+     "name": "He is a guest, not a son.",
+     "ai": 30,
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "title": "Talk of a Man from the Ice",
+   "picture": "beat_man_ice",
+   "to": "Coldor, Melkgard",
+   "hist": "Sowing 1749",
+   "fired_by": "zin_einar.150",
+   "title_note": "the second firing, 90 days after a summons, carries the flag zin_einar_summoned",
+   "desc": [
+    {
+     "key": "left",
+     "if": [
+      "has_country_flag = zin_einar_summoned"
+     ],
+     "text": "The northern guest has sat at our table for a season. He has asked to go south with the traders before the snows close the Neck Road. He does not say why. We think he does not know."
+    },
+    {
+     "text": "Hunters from the north-west tell of a man cut alive from old ice, stronger than three men and gentler than one. At the Winter Court some laugh. Some listen."
+    }
+   ],
+   "options": [
+    {
+     "name": "Ignore northern tales.",
+     "hist": true,
+     "ai": 100,
+     "if": [
+      "NOT = { has_country_flag = zin_einar_summoned }"
+     ],
+     "effects": []
+    },
+    {
+     "name": "Summon him to court.",
+     "ai": {
+      "free": 20,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "if": [
+      "NOT = { has_country_flag = zin_einar_summoned }"
+     ],
+     "tip": "He may come, and he will stay a season.",
+     "effects": [
+      {
+       "random": [
+        [
+         50,
+         [
+          "zin_einar_set_host = yes",
+          "@flag zin_einar_summoned",
+          "@call zin_einar_add_delay 30",
+          "@call zin_einar_add_regard 10",
+          "@fire zin_einar.11 days=90"
+         ]
+        ],
+        [
+         50,
+         []
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Send the wardens to watch over him.",
+     "ai": 20,
+     "if": [
+      "tag:Coldor",
+      "has_country_flag = zin_coldor_far_wardens",
+      "NOT = { has_country_flag = zin_einar_summoned }"
+     ],
+     "tip": "Coldor's wardens will watch over him.",
+     "effects": [
+      "zin_cold_send_wardens = yes"
+     ]
+    },
+    {
+     "name": "Let him go with our thanks.",
+     "hist": true,
+     "ai": 100,
+     "if": [
+      "has_country_flag = zin_einar_summoned"
+     ],
+     "effects": [
+      {
+       "if": [
+        "zin_einar_is_host = yes"
+       ],
+       "then": [
+        "zin_einar_clear_host = yes"
+       ]
+      },
+      "add_stability = 0.01",
+      "@clr zin_einar_summoned"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "title": "The Traders' Road South",
+   "picture": "beat_traders_road",
+   "requires": [
+    "zin_einar_awake"
+   ],
+   "to": "ice host",
+   "hist": "Sowing 1749",
+   "fired_by": "zin_einar.10",
+   "desc": "Western traders are going south before the snows. The stranger asks to go with them. He wants to know who he is, and every story of men that he has heard begins in the south.",
+   "immediate": [
+    "@fire zin_einar.152 to=group:three_oaths_owner",
+    {
+     "scope": "tag:Coldor",
+     "do": [
+      {
+       "if": [
+        "has_global_flag = zin_cold_neck_road"
+       ],
+       "then": [
+        "@fire zin_einar.152"
+       ]
+      }
+     ]
+    }
+   ],
+   "options": [
+    {
+     "name": "Give him furs and provisions.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "He will leave with our goodwill.",
+     "effects": [
+      "@call zin_einar_add_delay -30",
+      "@call zin_einar_add_regard 10",
+      "@call zin_einar_add_renown 5",
+      {
+       "if": [
+        "has_global_flag = zin_cold_neck_road"
+       ],
+       "then": [
+        "@call zin_cold_reward_ice_host 5"
+       ]
+      },
+      "zin_company_join_alorid = yes"
+     ]
+    },
+    {
+     "name": "Let him go as he came.",
+     "ai": 30,
+     "effects": []
+    }
+   ]
+  },
+  {
+   "id": 200,
+   "title": "The Troll Winter",
+   "picture": "beat_traders_road",
+   "named": true,
+   "to": "the ice host",
+   "hist": "1749 (K133 addendum C, stop 1; the deed is proposed, the troll raids are canon IV l.61)",
+   "fired_by": "zin_einar.10 (90 days)",
+   "desc": "Ice trolls came down out of the high cold for the herds in the dark of the year. The stranger went out to meet them without a spear, turned the raid back with his hands, and walked home the herders they had taken.",
+   "options": [
+    {
+     "name": "Let them go back to their ice.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "The camps will tell of it for a generation.",
+     "effects": [
+      "add_timed_idea = { idea = zin_einar_troll_winter days = 365 }",
+      "@call zin_einar_add_renown 5",
+      {
+       "scope": "tag:Tinton",
+       "do": [
+        "zin_following_add_rime_shell = yes"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Take their iron.",
+     "ai": {
+      "free": 30,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "The trolls will remember who kept their iron.",
+     "effects": [
+      "add_equipment_to_stockpile = { type = zin_arms_equipment amount = 200 }",
+      "@call zin_einar_add_renown 5",
+      "@call zin_einar_add_regard -10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 201,
+   "title": "The Lamp in the Gap",
+   "picture": "beat_man_ice",
+   "named": true,
+   "to": "Glimkit",
+   "hist": "1750 (K133 addendum C, stop 2; proposed)",
+   "fired_by": "zin_einar.152 (20 days), on the Neck Road",
+   "trigger": [
+    "check_variable = { global.zin_einar_stage = 2 }"
+   ],
+   "desc": "A snow-slide closed the Neridor Gap on our lamp-keepers. The traders' stranger dug them out with his hands before the cold could finish what the snow began, and asked only for a light to walk the Gap by.",
+   "options": [
+    {
+     "name": "Lend him the lamp-keeper.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "Nubix will carry a lamp through the Gap at his side.",
+     "effects": [
+      "add_timed_idea = { idea = zin_einar_lamp_in_the_gap days = 180 }",
+      "zin_company_join_nubix = yes",
+      "@call zin_einar_add_renown 2",
+      "@call zin_einar_add_delay -15"
+     ]
+    },
+    {
+     "name": "Close the warren doors.",
+     "ai": {
+      "free": 30,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "The warrens keep their light.",
+     "effects": [
+      "@call zin_einar_add_regard -10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 152,
+   "title": "Traders Bring a Stranger",
+   "picture": "beat_traders_road_b",
+   "requires": [
+    "zin_einar_awake"
+   ],
+   "to": "owner of zin_is_site_three_oaths; Coldor with the Neck Road",
+   "hist": "Emberleaf 1749",
+   "fired_by": "zin_einar.12",
+   "desc": "A trading caravan has come over the Neck Road with a tall man from the north who works for his bread and asks questions about Aen. The drivers say he has not told them his own name, and that they have stopped asking him to.",
+   "options": [
+    {
+     "name": "Let him pass.",
+     "ai": 100,
+     "effects": [
+      "zin_company_join_oslic = yes",
+      "@fire zin_einar.201 days=20 to=tag:Glimkit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "title": "The Bridge of the Three Oaths",
+   "picture": "beat_traders_road",
+   "requires": [
+    "zin_einar_awake"
+   ],
+   "to": "owner of zin_is_site_three_oaths",
+   "hist": "Thaw 1750",
+   "fired_by": "zin_einar.22",
+   "desc": "Two lordships meet on the old bridge with torches, each come to burn the other's granary after a bad harvest. The stranger from the north, come down from his winter at the Oath-Ring of Gunwyn, stands in the middle of the planks and asks them to count the bread first.",
+   "options": [
+    {
+     "name": "Accept his mediation.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "Both lordships keep their grain.",
+     "effects": [
+      "add_stability = 0.03",
+      "@call zin_einar_add_regard 20",
+      "@call zin_einar_add_renown 5",
+      {
+       "each": "group:west_lands",
+       "limit": [
+        "is_neighbor_of = ROOT",
+        "NOT = { original_tag = ROOT }"
+       ],
+       "do": [
+        "@fire zin_einar.153"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Burn the grain anyway.",
+     "ai": {
+      "free": 10,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "Burned granaries will weigh on us for half a year.",
+     "effects": [
+      "add_timed_idea = { idea = zin_einar_burned_granaries days = 180 }",
+      "@call zin_einar_add_regard -20",
+      "@call zin_einar_add_renown 5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 153,
+   "title": "The Bread Counted",
+   "picture": "beat_traders_road_b",
+   "requires": [],
+   "to": "the other lordship, if different from the host",
+   "hist": "Emberleaf 1749",
+   "fired_by": "zin_einar.20",
+   "desc": "Our lord kept his granary, and the neighbour who came with a torch went home with a loaf. The tale of the bridge is told in both halls now, and each tells it so that its own lord looks wiser.",
+   "options": [
+    {
+     "name": "Remember the stranger.",
+     "ai": 100,
+     "effects": [
+      "@call zin_einar_add_regard 10",
+      "zin_following_add_bread_sharers = yes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "title": "Girdon's Winter Ford",
+   "picture": "beat_grey_ford",
+   "to": "owner of zin_is_site_winter_ford (Girdon)",
+   "hist": "Thaw 1750",
+   "fired_by": "zin_einar.22",
+   "desc": "The ford is breaking up under the ice, and a column of refugees is still on it. The stranger stands in the freezing water to his chest and holds the last cart until the children are across.",
+   "immediate": [
+    "@gflag zin_einar_episode_21_done",
+    "@flag zin_einar_hosted_stage2"
+   ],
+   "options": [
+    {
+     "name": "Hold the ford open for them.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "The refugees will settle on our side of the river.",
+     "effects": [
+      "add_manpower = 2000",
+      "@call zin_einar_add_regard 20",
+      "@call zin_einar_add_renown 5",
+      "@fire zin_einar.154 days=30",
+      "zin_company_join_werorn = yes"
+     ]
+    },
+    {
+     "name": "Close the ford.",
+     "ai": {
+      "free": 10,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "effects": [
+      "@call zin_einar_add_delay 60",
+      "@call zin_einar_add_regard -25"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "title": "The Refugees Settle",
+   "picture": "beat_grey_ford_b",
+   "to": "Girdon or the ford's owner",
+   "hist": "Deepwinter 1750",
+   "fired_by": "zin_einar.21",
+   "desc": "The refugees from the ford have built a village on our bank. They have named its well after the stranger, whose name they do not know, and so it is called the Well of the Man Who Stood in the Water.",
+   "options": [
+    {
+     "name": "Let the name stand.",
+     "ai": 100,
+     "effects": [
+      "add_stability = 0.02",
+      "@flag zin_einar_stood_in_water",
+      "zin_following_add_well_village = yes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "title": "Judgment in Gunwyn",
+   "picture": "beat_gunwyn_judgment",
+   "to": "Gunwyn, or the owner of its former capital",
+   "hist": "Goldfield 1749",
+   "fired_by": "zin_einar_advance_stage (stage 2)",
+   "desc": "The stranger beat three champions hired by a Gunwyn thane to settle a quarrel with a neighbour. Now the thane demands that he be tried for the champions' broken bones. The stranger agrees, and asks only that the law be the same for him as for any man in the hall.",
+   "immediate": [
+    "@gflag zin_einar_episode_22_done",
+    "@flag zin_einar_hosted_stage2",
+    "@fire zin_einar.20 days=260 to=var:zin_einar_bridge_host",
+    "@fire zin_einar.21 days=263 to=var:zin_einar_ford_host"
+   ],
+   "options": [
+    {
+     "name": "Try him fairly.",
+     "hist": true,
+     "ai": {
+      "free": 60,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "The judgment will be remembered for a year.",
+     "effects": [
+      "add_timed_idea = { idea = zin_einar_judgment_honoured days = 365 }",
+      "@call zin_einar_add_regard 20",
+      "@call zin_einar_add_renown 10",
+      "@fire zin_einar.155 days=7",
+      "zin_company_join_garid = yes"
+     ]
+    },
+    {
+     "name": "Make an example of him.",
+     "ai": {
+      "free": 10,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "He is held half a year, and Gunwyn is not thanked for it.",
+     "effects": [
+      "@call zin_einar_add_delay 180",
+      "@call zin_einar_add_regard -40",
+      "@call zin_einar_add_renown 5"
+     ]
+    },
+    {
+     "name": "Pardon him.",
+     "ai": {
+      "free": 30,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "He refuses to be spared a trial that others would face.",
+     "effects": [
+      "add_timed_idea = { idea = zin_einar_judgment_honoured days = 365 }",
+      "@call zin_einar_add_regard 20",
+      "@call zin_einar_add_renown 10",
+      "@fire zin_einar.155 days=7",
+      "zin_company_join_garid = yes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "title": "The Lawspeaker's Ruling",
+   "picture": "beat_grey_ford_b",
+   "to": "Gunwyn",
+   "hist": "Ironfrost 1750",
+   "fired_by": "zin_einar.22",
+   "desc": [
+    {
+     "key": "named",
+     "if": [
+      "has_character = zin_gunwaith_branorn"
+     ],
+     "text": "Lawspeaker Branorn rules: the stranger owes the thane a season's labour and nothing more. He pays it in a month, rebuilding the bridge that the champions broke, and the thane is seen to nod at the work."
+    },
+    {
+     "text": "The lawspeaker rules: the stranger owes the thane a season's labour and nothing more. He pays it in a month, rebuilding the bridge that the champions broke, and the thane is seen to nod at the work."
+    }
+   ],
+   "options": [
+    {
+     "name": "The law holds.",
+     "ai": 100,
+     "effects": [
+      "add_stability = 0.02"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "title": "The King Without a House",
+   "picture": "beat_king_without_house",
+   "requires": [
+    "zin_einar_awake"
+   ],
+   "to": "the countries the journey picks (every West Lands country once his renown is 20, otherwise the hosts of the road)",
+   "hist": "Thaw 1750",
+   "fired_by": "zin_einar_king_without_a_house (the stage runner)",
+   "desc": "From the courts of Gunwyn to the Bridge of the Three Oaths, people speak of [zin_loc_einar], who makes peace and asks for nothing. Some call him the King Without a House. He has been seen at the fords of three rivers and has never slept under a roof that was offered twice.",
+   "options": [
+    {
+     "name": "A good man, wherever he is from.",
+     "ai": 100,
+     "effects": [
+      {
+       "if": [
+        {
+         "names": [
+          "Gunwyn",
+          "Girdon"
+         ]
+        }
+       ],
+       "then": [
+        "@call zin_einar_add_regard 5"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "title": "The Grey Ford Breaks",
+   "picture": "beat_king_without_house",
+   "requires": [
+    "zin_einar_awake"
+   ],
+   "to": "leader of the Grey Ford Confederation",
+   "hist": "Rainwake 1750",
+   "fired_by": "zin_einar_stage3_runner",
+   "desc": "Gunwyn and Girdon are fighting at the Grey Ford again, and the crowns between them cannot stop it alone. Someone at our council table says what everyone has been thinking since the autumn: ask the stranger.",
+   "options": [
+    {
+     "name": "Ask him.",
+     "ai": 100,
+     "effects": [
+      "@fire zin_einar.32 days=3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "title": "Feud on the Grey Ford",
+   "picture": "beat_king_without_house",
+   "requires": [],
+   "to": "leader of the Grey Ford Confederation",
+   "hist": "none: fallback on 1 Fallowing 1750",
+   "fired_by": "zin_einar_stage3_runner",
+   "desc": "A border feud at the Grey Ford threatens the truce that Gunwyn and Girdon signed five years ago. No banners have moved, but the quarrel has drawn blood. The crowns between ask the stranger to stand between the two.",
+   "options": [
+    {
+     "name": "Ask him.",
+     "ai": 100,
+     "effects": [
+      "@fire zin_einar.32 days=3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "title": "A Crown Offered",
+   "picture": "beat_crown_offered",
+   "requires": [
+    "zin_einar_awake"
+   ],
+   "checkpoint": 4,
+   "to": "leader of the Grey Ford Confederation",
+   "hist": "Highsun 1750",
+   "fired_by": "zin_einar.30, .31",
+   "desc": "The confederation offers the stranger a war-king's crown for as long as it takes to make the peace, and not one day longer. He has said that he will carry it only so. The council wants to know whether we will lay it before him.",
+   "options": [
+    {
+     "name": "Refuse the stranger.",
+     "ai": 10,
+     "tip": "The offer passes to the next court.",
+     "effects": [
+      "@flag zin_einar_refused_crown",
+      {
+       "if": [
+        "any_country = { has_country_flag = zin_region_west_lands NOT = { has_country_flag = zin_einar_refused_crown } NOT = { original_tag = ROOT } check_variable = { zin_einar_regard > -0.001 } }"
+       ],
+       "then": [
+        {
+         "each": "group:west_lands",
+         "limit": [
+          "NOT = { has_country_flag = zin_einar_refused_crown }",
+          "check_variable = { zin_einar_regard > -0.001 }",
+          {
+           "not": [
+            {
+             "names": [
+              "Gunwyn",
+              "Girdon"
+             ]
+            }
+           ]
+          }
+         ],
+         "do": [
+          "@fire zin_einar.32 days=3"
+         ]
+        }
+       ],
+       "else": [
+        "@gflag zin_einar_stage_3_done",
+        {
+         "if": [
+          "zin_einar_historical = yes"
+         ],
+         "then": [
+          "@gflag zin_einar_war_king"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Name him war-king.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "The confederation marches under his banner for one season.",
+     "effects": [
+      "@call zin_einar_set_host role=2",
+      "@call zin_west_on_war_king event=named",
+      "@call zin_west_add_unity 5",
+      {
+       "each": "group:confederation_members",
+       "do": [
+        "add_ideas = zin_einar_war_kings_banner",
+        {
+         "each": "group:confederation_members",
+         "limit": [
+          "NOT = { original_tag = PREV }"
+         ],
+         "do": [
+          "give_military_access = PREV"
+         ]
+        }
+       ]
+      },
+      "@fire zin_einar.156 to=group:confederation_members",
+      "@fire zin_einar.33 days=60 to=group:ford_belligerents",
+      "@fire zin_einar.34 days=365 to=host"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 156,
+   "title": "The Confederation Gathers",
+   "picture": "beat_crown_offered_b",
+   "requires": [
+    "zin_einar_awake"
+   ],
+   "to": "each confederation member except the leader",
+   "hist": "Highsun 1750",
+   "fired_by": "zin_einar.32",
+   "trigger": [
+    "NOT = { zin_einar_is_host = yes }"
+   ],
+   "desc": "Our banners will march under the stranger's for one season. Our captains want to know if he can lead, and they have asked whether he can be made to explain where he learned to hold a line.",
+   "options": [
+    {
+     "name": "Send our captains.",
+     "ai": 70,
+     "effects": [
+      "army_experience = 5",
+      "@call zin_einar_add_regard 5",
+      "zin_following_add_ford_captains = yes"
+     ]
+    },
+    {
+     "name": "Watch from our own shore.",
+     "ai": 30,
+     "tip": "We leave the confederation.",
+     "effects": [
+      "remove_ideas = zin_einar_war_kings_banner",
+      "@call zin_einar_add_regard -5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "title": "The War-King's Terms",
+   "picture": "beat_war_king_terms",
+   "requires": [
+    "zin_einar_awake"
+   ],
+   "to": "each western belligerent (Gunwyn, Girdon)",
+   "hist": "Goldfield 1750",
+   "fired_by": "zin_einar.32",
+   "desc": "The war-king's host stands between the two armies at the Grey Ford. He offers terms: the old border, the dead buried, the prisoners sent home. He asks both sides to sign, and he asks it of each in the same words.",
+   "options": [
+    {
+     "name": "Accept his peace.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "When both sides accept, the war at the ford ends.",
+     "effects": [
+      "@flag zin_einar_accepted_peace",
+      "add_timed_idea = { idea = zin_einar_war_kings_peace days = 730 }",
+      "@call zin_einar_add_regard 15",
+      "@fire zin_einar.157 days=14",
+      {
+       "each": "group:ford_belligerents",
+       "limit": [
+        "NOT = { original_tag = ROOT }",
+        "has_country_flag = zin_einar_accepted_peace"
+       ],
+       "do": [
+        "@call zin_west_end_ford_war how=peace",
+        "@fire zin_einar.34 days=30 to=host"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Fight on.",
+     "ai": {
+      "free": 10,
+      "mods": [
+       "hinder"
+      ]
+     },
+     "tip": "The war goes on, and the stranger will remember who refused him.",
+     "effects": [
+      "@call zin_west_on_war_king event=refused",
+      "@call zin_einar_add_regard -20",
+      "@call zin_west_add_unity -10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 157,
+   "title": "A Feast at the Ford",
+   "picture": "beat_war_king_terms_b",
+   "requires": [
+    "zin_einar_awake"
+   ],
+   "to": "both belligerents, if both accepted",
+   "hist": "Goldfield 1750",
+   "fired_by": "zin_einar.33",
+   "trigger": [
+    {
+     "or": [
+      "tag:Gunwyn",
+      "tag:Girdon"
+     ]
+    },
+    "has_country_flag = zin_einar_accepted_peace"
+   ],
+   "desc": "Gunwyn's thanes and Girdon's wardens eat at one table at the ford for the first time in fifty years. The war-king sits at the foot of it, not the head, and carves the meat for others before he eats.",
+   "options": [
+    {
+     "name": "To the stranger.",
+     "ai": 100,
+     "effects": [
+      "add_stability = 0.02",
+      {
+       "each": "group:ford_belligerents",
+       "limit": [
+        "NOT = { original_tag = ROOT }"
+       ],
+       "do": [
+        "ROOT = { add_opinion_modifier = { target = PREV modifier = zin_einar_feast_at_the_ford } }"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "title": "The Crown Laid Down",
+   "picture": "beat_crown_laid_down",
+   "requires": [
+    "zin_einar_awake"
+   ],
+   "to": "leader of the Grey Ford Confederation",
+   "hist": "Harvest 1750",
+   "fired_by": "zin_einar.33 (the peace holds)",
+   "desc": "The war-king sets the crown on the council table and asks for a horse and a road to the sea. He wants to cross to the old kingdom of Aen, he says, and see whether anything of it remains.",
+   "options": [
+    {
+     "name": "Release him with honour.",
+     "hist": true,
+     "ai": {
+      "free": 70,
+      "mods": [
+       "friend"
+      ]
+     },
+     "tip": "The West will remember the war-king.",
+     "effects": [
+      "@gflag zin_einar_war_king",
+      "@call zin_west_on_war_king event=released",
+      "@call zin_einar_add_regard 20",
+      "@call zin_einar_add_renown 15",
+      "@news zin_einar.35 days=30",
+      "zin_company_join_werorn = yes"
+     ]
+    },
+    {
+     "name": "Try to keep the war-king.",
+     "ai": 0,
+     "tip": "He leaves by night, and the confederation dissolves.",
+     "effects": [
+      "@gflag zin_einar_war_king",
+      "@call zin_west_on_war_king event=fled",
+      "@call zin_einar_add_regard -50",
+      "@call zin_einar_add_renown 10",
+      "@call zin_west_add_unity -15",
+      {
+       "each": "group:confederation_members",
+       "do": [
+        "remove_ideas = zin_einar_war_kings_banner"
+       ]
+      },
+      "@news zin_einar.35 days=30"
+     ]
+    }
+   ],
+   "trigger": [
+    "NOT = { has_global_flag = zin_einar_war_king }"
+   ]
+  },
+  {
+   "id": 35,
+   "title": "The War-King Lays Down His Crown",
+   "news": true,
+   "picture": "beat_crown_laid_down",
+   "to": "news: every country",
+   "hist": "Harvest 1750",
+   "fired_by": "zin_einar.34",
+   "desc": "In the West a stranger made a peace that no king could make, and then gave the crown back. Taverns from the Grey Ford to the western shore argue about where he came from. Nobody knows his name.",
+   "options": [
+    {
+     "name": "A peace in the West.",
+     "ai": 100,
+     "effects": []
+    }
+   ]
+  }
+ ]
+}

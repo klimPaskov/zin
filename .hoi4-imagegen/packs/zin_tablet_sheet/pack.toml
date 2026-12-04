@@ -1,0 +1,23 @@
+schema = 1
+name = "zin_tablet_sheet"
+description = "ZIN K152 R1 test: one opaque catalog sheet of twelve focus icons in the clipped-corner tablet shape, on flat black, to be cut into single icons by code. Only the focus_tablet_test_sheet asset uses this pack."
+
+[families.gui_texture]
+look = "painted dark-fantasy strategy-game icon art: rich oil-paint texture, warm light from the upper left, muted earthy palette with gold accents"
+form = [
+    "An asset sheet of twelve separate icons seen straight on, in an exact grid of 4 columns and 3 rows on a solid flat pure black background, filling the whole {w}x{h} canvas with wide black gutters and a black margin at every edge.",
+    "Every icon is the same nearly square clipped-corner tablet of identical size, only 1.12 times as wide as it is tall, with a single thin gold rule as its edge; each holds one bold painted subject that reads when very small, on a quiet near-black ground with no sky and no landscape.",
+    "Opaque image: the black background is painted black, not transparent and not a checkerboard.",
+]
+negative = [
+    "text",
+    "letters or numbers",
+    "watermark or signature",
+    "a circle, roundel, medallion, coin or round frame",
+    "a braided, rope or heavy ornamental border",
+    "a glow, gradient or vignette in the background",
+    "a drawn checkerboard pattern",
+]
+
+[families.gui_texture.processing]
+fill_canvas = true

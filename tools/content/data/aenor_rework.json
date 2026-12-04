@@ -1,0 +1,451 @@
+{
+  "note": "Aenor's tree rework (docs/plans/aenor_rework/plan.md, approved by the lead under owner answer 286 on 27 November 2026). Tuning of the mechanics written by modules/aenor_rework.mjs. Every number here is the one place it is set. Soldier counts (the keys ending in manpower) are written in men for a 1,000-man battalion; the decisions scale them to the 200-man company with withSoldiers() (lib/manpower.mjs).",
+  "dusk_ride": {
+    "id": "zin_raid_dusk_ride",
+    "category": "zin_night_raids",
+    "open_flag": "zin_dusk_ride_open",
+    "target_owner": "Bloody Forest",
+    "rangers": {
+      "battalion": "zin_men_rangers",
+      "min": 2
+    },
+    "days_to_prepare": 20,
+    "days_re_enable": 90,
+    "command_power": 20,
+    "warded_days": 180,
+    "cause_gain": 3,
+    "art": {
+      "icon": "scout_lantern",
+      "target": "wild_hunt"
+    },
+    "text": {
+      "name": "The Dusk Ride",
+      "desc": "The Frontier Companies ride into the Bloody Forest at the last light, burn the dens by the border and are home before the beasts wake. Done well, the forest's night raids on the border villages fail for half a year. Done badly, the company does not come back.",
+      "warded_tt": "The border villages are warded: the Bloody Forest's night raids on them fail for half a year."
+    }
+  },
+  "camp_generals": { "note": "The named commanders each camp takes when it rises (character flag zin_aenor_camp_<camp>). Edwen Kormon's commission was bought at the Golden Court (characters/middle_lands.json). Knight-Captain Hadrel Soveran of the Auric leads the Faithful's knights (zin-lore f4c190bd8, approved by the lead 28 November 2026); the Host's march captains carry theirs from Commissions by Merit.", "court": ["zin_aenor_edwen"], "faithful": ["zin_aenor_hadrel"] },
+  "crown_hand": {
+    "id": "zin_crown_hand",
+    "category": "zin_fall_cat_crowns",
+    "start": -0.3,
+    "vain_pull_weekly": -0.01,
+    "push": {
+      "tool": 0.05,
+      "focus_small": 0.1,
+      "focus_large": 0.15,
+      "focus_jump": 0.2
+    },
+    "council_gilded_monthly": 0.5,
+    "close_camp": {
+      "gilded": [
+        "zin_aenor_camp_court",
+        20
+      ],
+      "golden": [
+        "zin_aenor_camp_court",
+        10
+      ],
+      "charters": [
+        "zin_aenor_camp_dominions",
+        15
+      ],
+      "iron": [
+        "zin_aenor_camp_host",
+        10
+      ],
+      "ironbound": [
+        "zin_aenor_camp_host",
+        10
+      ]
+    },
+    "ranges": [
+      {
+        "id": "zin_hand_gilded",
+        "side": "gold",
+        "min": -1,
+        "max": -0.6,
+        "name": "The Gilded Hand",
+        "modifier": {
+          "stability_factor": 0.05,
+          "political_power_factor": 0.1
+        }
+      },
+      {
+        "id": "zin_hand_golden",
+        "side": "gold",
+        "min": -0.6,
+        "max": -0.2,
+        "name": "The Golden Hand",
+        "modifier": {
+          "stability_factor": 0.03,
+          "political_power_factor": 0.05
+        }
+      },
+      {
+        "id": "zin_hand_charters",
+        "side": null,
+        "min": -0.2,
+        "max": 0.2,
+        "name": "The Charters' Rule",
+        "modifier": {
+          "political_power_factor": 0.05,
+          "drift_defence_factor": 0.1
+        }
+      },
+      {
+        "id": "zin_hand_iron",
+        "side": "iron",
+        "min": 0.2,
+        "max": 0.6,
+        "name": "The Iron Hand",
+        "modifier": {
+          "army_org_factor": 0.03,
+          "resistance_target_on_our_occupied_states": -0.05,
+          "required_garrison_factor": -0.05
+        }
+      },
+      {
+        "id": "zin_hand_ironbound",
+        "side": "iron",
+        "min": 0.6,
+        "max": 1,
+        "name": "The Iron-Bound Hand",
+        "modifier": {
+          "army_org_factor": 0.05,
+          "resistance_target_on_our_occupied_states": -0.1,
+          "stability_factor": -0.05
+        }
+      }
+    ],
+    "sides": {
+      "gold": {
+        "id": "zin_hand_gold_side",
+        "name": "The Golden Hand",
+        "icon": "crown_gold"
+      },
+      "iron": {
+        "id": "zin_hand_iron_side",
+        "name": "The Iron Hand",
+        "icon": "crown_iron"
+      }
+    },
+    "text": {
+      "name": "The Crown's Hand",
+      "desc": "How the King holds the union: by gold and spectacle, by the Charters' law, or by the captains and their garrisons.",
+      "close_tt": "The Crown's Hand closes with the old reign, and its last leaning goes to the camps that contest the crown."
+    }
+  },
+  "mantle": {
+    "note": "The Mantle of Aen (plan section 5.2; display interface docs/plans/aenor_rework/mantle_display.md). Crowns in display order n = 1 to 7; a crown names a roster realm or a realm key of data/aenor_places.json.",
+    "crowns": [
+      {
+        "n": 1,
+        "key": "leimon",
+        "realm": "Leimon",
+        "name": "Leimon",
+        "law": "the Shares",
+        "seat": "Tavunel"
+      },
+      {
+        "n": 2,
+        "key": "arcedor",
+        "realm": "Arcedor",
+        "name": "Arcedor",
+        "law": "the Shield",
+        "seat": "Rodenel"
+      },
+      {
+        "n": 3,
+        "key": "merandor",
+        "pending": "merandor",
+        "name": "Merandor",
+        "law": "the Ship",
+        "seat": "Calaron"
+      },
+      {
+        "n": 4,
+        "key": "eronola",
+        "realm": "Eronola",
+        "name": "Eronola",
+        "law": "the Stone Oath",
+        "seat": "Belmora"
+      },
+      {
+        "n": 5,
+        "key": "avenora",
+        "pending": "avenora",
+        "name": "Avenora",
+        "law": "the Bride",
+        "seat": "Merezon"
+      },
+      {
+        "n": 6,
+        "key": "torenor",
+        "pending": "torenor",
+        "name": "Torenor",
+        "law": "the Pass",
+        "seat": "Tellaron"
+      },
+      {
+        "n": 7,
+        "key": "aenoro",
+        "realm": "Aenoro",
+        "name": "Aenoro",
+        "law": "the Tide-Moot",
+        "seat": "Suvaira"
+      }
+    ],
+    "standings": [
+      "folded inside Aenor",
+      "crowned under the holder",
+      "free",
+      "sworn to the Lamp",
+      "sworn to the Heir",
+      "a claimant",
+      "under the Mantle"
+    ],
+    "needed": 4,
+    "letter_right": 10,
+    "letter_footholds": -1,
+    "take_cost": 50,
+    "take_gilt": 10,
+    "proclaim": {
+      "cost": 100,
+      "gold": 300,
+      "others_right": 25
+    },
+    "shares": {
+      "gold": 100,
+      "right": 40,
+      "cooldown": 365
+    },
+    "horses": {
+      "arms": 1000,
+      "mounts": 300,
+      "gold": 100,
+      "right": 30,
+      "forty_days": 40,
+      "forty_right": 40,
+      "divisions": 2,
+      "cooldown": 365
+    },
+    "refresh_days": 30,
+    "display_gui": "zin_mantle_display",
+    "display_note": "The scripted GUI ui-d attaches to the category (zin_mantle_display, modules/ui_mantle.mjs), staged by build.mjs after the rework."
+  },
+  "decisions": {
+    "viceroy": { "break_footholds": -3, "knights": { "manpower": 2000, "gold": 100, "cooldown": 180, "divisions": 1 }, "carry_auric": { "pp": 50, "cooldown": 365 }, "hide_men": { "gold": 50, "cause": 10, "footholds": -1, "found_chance": 20, "found_cause": -20, "cooldown": 180 } },
+    "note": "Costs and effects of the rework's own decisions and missions (plan section 15). Gold is the Golden Court's treasury (zin_aenor_gold).",
+    "borrow_houses": {
+      "gain": 300,
+      "repay": 350,
+      "days": 730,
+      "fail_corruption": 10,
+      "fail_court": 15,
+      "cooldown": 1095,
+      "ai_below": 150
+    },
+    "jubilee_coin": {
+      "gold": 150,
+      "gilt": 8,
+      "corruption": 3,
+      "cooldown": 180,
+      "ai_gilt_below": 60
+    },
+    "buy_crown_back": {
+      "gold": 250,
+      "pp": 50,
+      "opinion": 25,
+      "cooldown": 180
+    },
+    "grey_company": {
+      "gold": 300,
+      "days": 365,
+      "divisions": 2,
+      "cooldown": 365,
+      "ai_gold": 400
+    },
+    "honorary_crown": {
+      "pp": 25,
+      "cause": 3,
+      "opinion": 10
+    },
+    "ward_shore": {
+      "gold": 50,
+      "xp": 25,
+      "days": 180
+    },
+    "south_pass": {
+      "days": 90,
+      "divisions": 3,
+      "opinion_win": 20,
+      "opinion_fail": -10
+    },
+    "name_keepers_men": {
+      "pp": 50,
+      "favour": -10,
+      "court": -5,
+      "cooldown": 90
+    },
+    "levy_rolls": {
+      "pp": 25,
+      "favour": 5,
+      "manpower": 20000,
+      "cooldown": 365
+    },
+    "temple_wardens": {
+      "manpower": 2000,
+      "arms": 300,
+      "gold": 50,
+      "cooldown": 120
+    },
+    "oak_sworn": {
+      "manpower": 3000,
+      "arms": 500,
+      "cooldown": 120
+    },
+    "lake_levy": {
+      "pp": 25,
+      "stability": -0.05,
+      "manpower": 25000,
+      "cooldown": 365
+    },
+    "burn_fallen": {
+      "pp": 25,
+      "stability": -0.02,
+      "days": 90,
+      "cooldown": 120
+    },
+    "western_shore": {
+      "days": 120,
+      "grudge": -10,
+      "fail_gilt": -10
+    },
+    "hold_parim": {
+      "days": 180,
+      "gilt": 10,
+      "fail_gilt": -25
+    },
+    "shutter": {
+      "gold": 25,
+      "manpower": 1000,
+      "days": 365,
+      "cause": 2,
+      "cooldown": 60
+    },
+    "kingson_watch": {
+      "gold": 50,
+      "cooldown": 90,
+      "divisions": 2
+    },
+    "kin_oath": {
+      "gold": 100,
+      "grudge": -20,
+      "cooldown": 180,
+      "ai_grudge": 45
+    },
+    "charters_offered": {
+      "pp": 50,
+      "gold": 100,
+      "opinion": 50,
+      "loyalty": 60,
+      "cooldown": 180
+    },
+    "armouries": {
+      "arms": 1000,
+      "opinion": 15,
+      "influence": 10,
+      "cooldown": 60
+    },
+    "granaries": {
+      "gold": 100,
+      "stability_days": 180,
+      "loyalty": 5,
+      "cooldown": 365
+    },
+    "captains_pay": {
+      "gold": 50
+    },
+    "mint_gold": 25,
+    "safeton_gold": 25,
+    "merovan_favour_monthly": 0.25
+  },
+  "restructure": {
+    "mantle_herald": {
+      "pp": 25,
+      "right": 15,
+      "cooldown": 180
+    },
+    "mantle_law": {
+      "pp": 40,
+      "gold": 50,
+      "right": 25,
+      "cooldown": 240
+    },
+    "renew_treaties": {
+      "pp": 30,
+      "stability": 0.02,
+      "cooldown": 365
+    },
+    "redeem_pledge": {
+      "gold": 100,
+      "gilt": 5,
+      "cooldown": 240
+    },
+    "treaty_envoys": {
+      "pp": 25,
+      "loyalty": 5,
+      "cooldown": 180
+    },
+    "survey_waste": {
+      "pp": 30,
+      "cooldown": 180
+    },
+    "beacon_town_charter": {
+      "pp": 25,
+      "gold": 25,
+      "loyalty": 5,
+      "cooldown": 180
+    },
+    "far_shore_ships": {
+      "pp": 30,
+      "gold": 50,
+      "cooldown": 240
+    },
+    "beacon_silver": {
+      "gold": 50,
+      "cooldown": 365
+    },
+    "heron_watch": {
+      "pp": 25,
+      "cooldown": 240
+    },
+    "answer_the_lamp": {
+      "pp": 40,
+      "arms": 300,
+      "cooldown": 365
+    },
+    "ring_charter": {
+      "pp": 25,
+      "gilt": 3,
+      "loyalty": 5,
+      "cooldown": 180
+    },
+    "ring_levy": {
+      "pp": 30,
+      "manpower": 3000,
+      "cooldown": 240
+    },
+    "ring_walls": {
+      "pp": 40,
+      "gold": 50,
+      "cooldown": 365
+    },
+    "court_lost_crown": {
+      "pp": 35,
+      "right": 10,
+      "cooldown": 240
+    }
+  }
+}

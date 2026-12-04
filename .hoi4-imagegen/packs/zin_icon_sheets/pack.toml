@@ -1,0 +1,21 @@
+schema = 1
+name = "zin_icon_sheets"
+description = "ZIN icon sheets (owner answers 169 and 170): separate free-standing items in an exact grid on a flat key colour named in the brief (magenta, or white for silhouettes and line drawings), cut along their own outline by tools/content/assets_bulk/icon_sheets.mjs. The brief carries the family's form, grid and subjects."
+
+[families.gui_texture]
+look = "painted, worn, hand-painted in oils, matte, warm light from the upper left, bold readable silhouettes"
+form = [
+    "An asset sheet of separate items in the exact grid the brief names, on the flat key ground the brief names, filling the whole {w}x{h} canvas, with wide gutters and a margin at every edge.",
+    "Every item stands alone with its own outline; nothing touches another item or the edge of the canvas.",
+    "The ground is a flat key colour only: no shadow, glow, gradient, texture or reflection on it.",
+]
+negative = [
+    "text, letters, numbers, runes or writing of any kind",
+    "watermark or signature",
+    "a drawn checkerboard pattern",
+    "items touching each other",
+    "a frame or plate around an item unless the brief asks for one",
+]
+
+[families.gui_texture.processing]
+fill_canvas = true

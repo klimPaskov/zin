@@ -1,0 +1,231 @@
+{
+  "tree": "shared_meqqar",
+  "category": {
+    "id": "zin_kind_meqqar_shell_rows",
+    "icon": "GFX_idea_zin_island_shrine",
+    "priority": 5,
+    "name": "The Shell Rows",
+    "desc": "A Meqqar is never weaker than in the week between one house and the next. Moult stage [?zin_meqqar_moult|0] of 5. Free shells in the Rows: [?zin_meqqar_shells|0] of [?zin_meqqar_shell_cap|0]. The next moult needs [?zin_meqqar_next_cost|0] shells. A cracked shell has to be mended before the realm can climb.",
+    "visible": [
+      "has_country_flag = zin_meqqar_decisions_open"
+    ]
+  },
+  "loc": {
+    "zin_kind_meqqar_tip_shells_moult": "The Rows hold at least as many free shells as the next moult needs (shown in the Shell Rows header of the decision list).",
+    "zin_kind_meqqar_tip_whole": "The realm's shell is whole and not cracked.",
+    "zin_kind_meqqar_tip_baths": "The Bath Houses stand on the hot springs.",
+    "zin_kind_meqqar_tip_great_house": "The Great House is ready to be filled.",
+    "zin_kind_meqqar_tip_stage_2": "The realm wears the whelk shell or a larger one.",
+    "zin_kind_meqqar_tip_stage_3": "The realm wears the cowrie shell or a larger one.",
+    "zin_kind_meqqar_tip_stage_4": "The realm wears the whorl shell or a larger one.",
+    "zin_kind_meqqar_tip_tower_done": "The Tower Moult is done.",
+    "zin_kind_meqqar_tip_lake_rule": "The lake has a rule: the Toll Law or the Free Water has been taken.",
+    "zin_kind_meqqar_tip_rows_room": "The Rows have room for more shells.",
+    "zin_kind_meqqar_tip_combed": "The shallows have rested since they were last combed.",
+    "zin_kind_meqqar_tip_not_soft": "The realm is not in its soft weeks.",
+    "zin_kind_meqqar_tip_hand_rested": "No shell has been handed down in the last 140 days.",
+    "zin_kind_meqqar_tip_shells_mend": "The Rows hold at least 15 free shells.",
+    "zin_kind_meqqar_tip_shells_barrels": "The Rows hold at least 10 free shells.",
+    "zin_kind_meqqar_tip_brine_rested": "The brine has rested since it was last boiled.",
+    "zin_kind_meqqar_tip_road_rested": "The lake road has rested since the last toll or ferry.",
+    "zin_kind_meqqar_tip_house_found": "An emptied state borders the realm, or the realm rents its houses.",
+    "zin_kind_meqqar_tip_house_rested": "The last house taken has had time to settle.",
+    "zin_kind_meqqar_tip_comb": "Adds 10 free shells to the Rows.",
+    "zin_kind_meqqar_tip_comb_rows": "The kept Rows add 5 shells.",
+    "zin_kind_meqqar_tip_comb_ledger": "The Shell Ledger adds 5 shells.",
+    "zin_kind_meqqar_tip_comb_standing": "The Standing Shell adds 10 shells.",
+    "zin_kind_meqqar_tip_hand": "The realm falls one stage and moves into a smaller shell, and is soft for a time. The old shell returns 10 shells to the Rows and the young take it up: 1000 recruits.",
+    "zin_kind_meqqar_tip_hand_hatchling": "The Hatchling Rows add 1000 recruits and spare the realm the soft weeks.",
+    "zin_kind_meqqar_tip_hand_standing": "The Standing Shell returns 10 more shells.",
+    "zin_kind_meqqar_tip_mend": "The crack is mended and the shell of the stage returns. The Rows give up 15 shells.",
+    "zin_kind_meqqar_tip_mend_court": "The Court of Sizes spares 10 of the shells.",
+    "zin_kind_meqqar_tip_brine": "Spends 10 shells on barrels and sells the brine.",
+    "zin_kind_meqqar_tip_brine_barrels": "Salt in Shells spares 5 of the shells.",
+    "zin_kind_meqqar_tip_brine_crabs": "The Brine Crabs add 25 to the sale.",
+    "zin_kind_meqqar_tip_brine_kilns": "The Spring Kilns add 25 to the sale.",
+    "zin_kind_meqqar_tip_brine_exchange": "The Brine Exchange adds 25 to the sale and lets the brine be boiled every 35 days.",
+    "zin_kind_meqqar_tip_road_toll": "The Stone takes its toll: gold and 5 shells come in, and the lake likes the realm less.",
+    "zin_kind_meqqar_tip_road_open": "The free ferries bring 20 shells and a little custom.",
+    "zin_kind_meqqar_tip_road_reckoning": "The Reckoning House adds 25 to the toll.",
+    "zin_kind_meqqar_tip_road_hostels": "The Spring Hostels add 25 to the takings.",
+    "zin_kind_meqqar_tip_road_fairs": "The Lake Fairs add 10 shells.",
+    "zin_kind_meqqar_tip_road_closed": "The Closed Lake lets the toll be taken every 35 days.",
+    "zin_kind_meqqar_tip_road_openlake": "The Open Lake lets the ferries run every 35 days.",
+    "zin_kind_meqqar_tip_house_squat": "Claims a neighbouring emptied state and brings 25 shells, and the realm is not loved for it.",
+    "zin_kind_meqqar_tip_house_tenant": "The realm pays 25 in rent and brings 30 shells home, and nobody is angry.",
+    "zin_kind_meqqar_tip_house_plain": "A house with nobody in it brings 15 shells.",
+    "zin_kind_meqqar_tip_house_leases": "The Lease Rolls add 10 shells.",
+    "zin_kind_meqqar_tip_house_doors": "The House of Many Doors lets a house be taken every 70 days."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_meqqar_comb_the_shallows",
+      "icon": "GFX_idea_zin_river_ford",
+      "name": "Comb the Shallows",
+      "cost": 25,
+      "desc": "The combers go out at the ebb in pairs with baskets and hooks, and come back at dusk with what the lake had put down. The shallows need a few weeks to forget they were searched.",
+      "visible": [
+        "has_country_flag = zin_meqqar_decisions_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_meqqar_tip_combed\n\tNOT = { has_country_flag = zin_meqqar_combed }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_meqqar_tip_rows_room\n\tNOT = { zin_shared_meqqar_shells_full = yes }\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_meqqar_tip_comb",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_rows_start }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_comb_rows\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_ledger }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_comb_ledger\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_great_moult }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_comb_standing\n}",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = 10 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_meqqar_rows_start }\n\t\tadd_to_temp_variable = { zin_arg_number = 5 }\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_meqqar_ledger }\n\t\tadd_to_temp_variable = { zin_arg_number = 5 }\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_meqqar_great_moult }\n\t\tadd_to_temp_variable = { zin_arg_number = 10 }\n\t}\n\tzin_shared_meqqar_shells_change = yes\n\tif = {\n\t\tlimit = { has_country_flag = zin_meqqar_walk_start }\n\t\tset_country_flag = { flag = zin_meqqar_combed days = 21 }\n\t}\n\tif = {\n\t\tlimit = { NOT = { has_country_flag = zin_meqqar_walk_start } }\n\t\tset_country_flag = { flag = zin_meqqar_combed days = 35 }\n\t}\n}"
+      ],
+      "ai_will_do": [
+        "base = 10",
+        "modifier = {\n\tadd = 40\n\tzin_shared_meqqar_shells_thin = yes\n}",
+        "modifier = {\n\tadd = 15\n\tNOT = { zin_shared_meqqar_shells_for_moult = yes }\n}",
+        "modifier = {\n\tfactor = 0.5\n\tzin_shared_meqqar_shells_for_moult = yes\n}",
+        "modifier = {\n\tfactor = 0.5\n\tzin_shared_meqqar_shells_full = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_meqqar_hand_down_a_shell",
+      "icon": "GFX_idea_zin_ring_doors",
+      "name": "Hand Down a Shell",
+      "cost": 25,
+      "desc": "The elders step out of a house that has grown too heavy for the lake and into a smaller one, and the young move into the big shell before it is cold. It is a kindness, and the way back down a stair that only went up.",
+      "visible": [
+        "has_country_flag = zin_meqqar_first_moult"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_meqqar_tip_stage_2\n\tzin_shared_meqqar_stage_2 = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_meqqar_tip_hand_rested\n\tNOT = { has_country_flag = zin_meqqar_hand_rested }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_meqqar_tip_not_soft\n\tNOT = { zin_shared_meqqar_soft_now = yes }\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_meqqar_tip_hand",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_hatchling }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_hand_hatchling\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_great_moult }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_hand_standing\n}",
+        "hidden_effect = {\n\tzin_shared_meqqar_moult_down = yes\n\tset_temp_variable = { zin_arg_number = 10 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_meqqar_great_moult }\n\t\tadd_to_temp_variable = { zin_arg_number = 10 }\n\t}\n\tzin_shared_meqqar_shells_change = yes\n\tadd_manpower = 1000\n\tif = {\n\t\tlimit = { has_country_flag = zin_meqqar_hatchling }\n\t\tadd_manpower = 1000\n\t}\n\tset_country_flag = { flag = zin_meqqar_hand_rested days = 140 }\n}"
+      ],
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 20\n\thas_country_flag = zin_meqqar_cracked\n\tzin_shared_meqqar_shells_thin = yes\n}",
+        "modifier = {\n\tadd = 10\n\tzin_shared_meqqar_stage_4 = yes\n\tzin_shared_meqqar_shells_thin = yes\n}",
+        "modifier = {\n\tfactor = 0\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_meqqar_mend_the_shell",
+      "icon": "GFX_idea_zin_healer_herbs",
+      "name": "Mend the Shell",
+      "cost": 50,
+      "desc": "A cracked house is mended with clay from the Rows, ground shell and salt, and the elders sit with a hand on the seam until it rings true. Nobody speaks in the house until it does.",
+      "visible": [
+        "has_country_flag = zin_meqqar_cracked"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_meqqar_tip_shells_mend\n\tzin_shared_meqqar_shells_mend = yes\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_meqqar_tip_mend",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_court }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_mend_court\n}",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = -15 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_meqqar_court }\n\t\tadd_to_temp_variable = { zin_arg_number = 10 }\n\t}\n\tzin_shared_meqqar_shells_change = yes\n\tzin_shared_meqqar_mend = yes\n}"
+      ],
+      "ai_will_do": [
+        "base = 60",
+        "modifier = {\n\tadd = 20\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_meqqar_boil_the_brine",
+      "icon": "GFX_idea_zin_canal_lock",
+      "name": "Boil the Brine",
+      "cost": 25,
+      "desc": "The pans are raked, the crust is packed into shells and sealed, and the porters leave for the hills with a shell on every back. Shells that go out with salt do not come back until the next tide.",
+      "visible": [
+        "has_country_flag = zin_meqqar_pans_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_meqqar_tip_brine_rested\n\tNOT = { has_country_flag = zin_meqqar_brine_rested }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_meqqar_tip_shells_barrels\n\tzin_shared_meqqar_shells_barrels = yes\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_meqqar_tip_brine",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_barrels }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_brine_barrels\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_crabs }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_brine_crabs\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_kilns }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_brine_kilns\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_exchange }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_brine_exchange\n}",
+        "add_political_power = 50",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_crabs }\n\tadd_political_power = 25\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_kilns }\n\tadd_political_power = 25\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_exchange }\n\tadd_political_power = 25\n}",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = -10 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_meqqar_barrels }\n\t\tadd_to_temp_variable = { zin_arg_number = 5 }\n\t}\n\tzin_shared_meqqar_shells_change = yes\n\tif = {\n\t\tlimit = { has_country_flag = zin_meqqar_exchange }\n\t\tset_country_flag = { flag = zin_meqqar_brine_rested days = 35 }\n\t}\n\tif = {\n\t\tlimit = { NOT = { has_country_flag = zin_meqqar_exchange } }\n\t\tset_country_flag = { flag = zin_meqqar_brine_rested days = 70 }\n\t}\n}"
+      ],
+      "ai_will_do": [
+        "base = 10",
+        "modifier = {\n\tadd = 20\n\tzin_shared_meqqar_shells_for_moult = yes\n}",
+        "modifier = {\n\tadd = 15\n\tzin_shared_meqqar_shells_full = yes\n}",
+        "modifier = {\n\tfactor = 0.5\n\tzin_shared_meqqar_shells_thin = yes\n}",
+        "modifier = {\n\tfactor = 0.5\n\tzin_shared_meqqar_shells_for_moult = yes\n\tNOT = { has_country_flag = zin_meqqar_first_moult }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_meqqar_work_the_lake_road",
+      "icon": "GFX_idea_zin_toll_house",
+      "name": "Work the Lake Road",
+      "cost": 25,
+      "desc": "The Stone is manned from dawn to dark. Whether the barges pay or merely pass, the lake road is the realm's busiest street, and the realm knows to the day how busy.",
+      "visible": [
+        "OR = {\n\thas_country_flag = zin_meqqar_toll\n\thas_country_flag = zin_meqqar_open\n}"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_meqqar_tip_road_rested\n\tNOT = { has_country_flag = zin_meqqar_road_rested }\n}"
+      ],
+      "complete_effect": [
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_toll }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_road_toll\n\tadd_political_power = 75\n\tadd_stability = -0.05\n\thidden_effect = {\n\t\tset_temp_variable = { zin_arg_number = 5 }\n\t\tzin_shared_meqqar_shells_change = yes\n\t}\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_open }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_road_open\n\tadd_political_power = 25\n\thidden_effect = {\n\t\tset_temp_variable = { zin_arg_number = 20 }\n\t\tif = {\n\t\t\tlimit = { has_country_flag = zin_meqqar_fairs }\n\t\t\tadd_to_temp_variable = { zin_arg_number = 10 }\n\t\t}\n\t\tzin_shared_meqqar_shells_change = yes\n\t}\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_reckoning }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_road_reckoning\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_hostels }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_road_hostels\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_fairs }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_road_fairs\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_closed_lake }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_road_closed\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_open_lake }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_road_openlake\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_reckoning }\n\tadd_political_power = 25\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_hostels }\n\tadd_political_power = 25\n}",
+        "hidden_effect = {\n\tif = {\n\t\tlimit = {\n\t\t\tOR = {\n\t\t\t\thas_country_flag = zin_meqqar_closed_lake\n\t\t\t\thas_country_flag = zin_meqqar_open_lake\n\t\t\t}\n\t\t}\n\t\tset_country_flag = { flag = zin_meqqar_road_rested days = 35 }\n\t}\n\tif = {\n\t\tlimit = {\n\t\t\tNOT = { has_country_flag = zin_meqqar_closed_lake }\n\t\t\tNOT = { has_country_flag = zin_meqqar_open_lake }\n\t\t}\n\t\tset_country_flag = { flag = zin_meqqar_road_rested days = 70 }\n\t}\n}"
+      ],
+      "ai_will_do": [
+        "base = 15",
+        "modifier = {\n\tadd = 20\n\thas_country_flag = zin_meqqar_open\n\tzin_shared_meqqar_shells_thin = yes\n}",
+        "modifier = {\n\tadd = 10\n\thas_country_flag = zin_meqqar_toll\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_meqqar_take_an_empty_house",
+      "icon": "GFX_idea_zin_empty_throne",
+      "name": "Take an Empty House",
+      "cost": 50,
+      "desc": "A house with the roof on and nobody home is a gift or a grave, and the Meqqar have never found a way to tell which without moving in. The elders go first, and everyone else waits at the door to hear them say it is dry.",
+      "visible": [
+        "has_country_flag = zin_meqqar_houses_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_meqqar_tip_house_rested\n\tNOT = { has_country_flag = zin_meqqar_house_rested }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_meqqar_tip_house_found\n\tOR = {\n\t\thas_country_flag = zin_meqqar_tenant\n\t\tzin_shared_meqqar_empty_near = yes\n\t}\n}"
+      ],
+      "complete_effect": [
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_squat }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_house_squat\n\tzin_shared_meqqar_claim_empty = yes\n\tadd_stability = -0.05\n\thidden_effect = {\n\t\tset_temp_variable = { zin_arg_number = 25 }\n\t\tzin_shared_meqqar_shells_change = yes\n\t}\n}",
+        "else_if = {\n\tlimit = { has_country_flag = zin_meqqar_tenant }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_house_tenant\n\tadd_political_power = -25\n\thidden_effect = {\n\t\tset_temp_variable = { zin_arg_number = 30 }\n\t\tzin_shared_meqqar_shells_change = yes\n\t}\n}",
+        "else = {\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_house_plain\n\thidden_effect = {\n\t\tset_temp_variable = { zin_arg_number = 15 }\n\t\tzin_shared_meqqar_shells_change = yes\n\t}\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_lease_rolls }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_house_leases\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_meqqar_many_doors }\n\tcustom_effect_tooltip = zin_kind_meqqar_tip_house_doors\n}",
+        "hidden_effect = {\n\tif = {\n\t\tlimit = { has_country_flag = zin_meqqar_lease_rolls }\n\t\tset_temp_variable = { zin_arg_number = 10 }\n\t\tzin_shared_meqqar_shells_change = yes\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_meqqar_many_doors }\n\t\tset_country_flag = { flag = zin_meqqar_house_rested days = 70 }\n\t}\n\tif = {\n\t\tlimit = { NOT = { has_country_flag = zin_meqqar_many_doors } }\n\t\tset_country_flag = { flag = zin_meqqar_house_rested days = 140 }\n\t}\n}"
+      ],
+      "ai_will_do": [
+        "base = 10",
+        "modifier = {\n\tadd = 15\n\thas_country_flag = zin_meqqar_squat\n\tzin_shared_meqqar_empty_near = yes\n}",
+        "modifier = {\n\tadd = 15\n\thas_country_flag = zin_meqqar_tenant\n}",
+        "modifier = {\n\tadd = 15\n\tzin_shared_meqqar_shells_thin = yes\n}",
+        "modifier = {\n\tfactor = 0.5\n\thas_war = yes\n}"
+      ]
+    }
+  ]
+}

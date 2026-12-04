@@ -1,0 +1,1141 @@
+{
+ "about": "Canon look sheet of the named figures and the non-human peoples (owner answers 204 and 212) in event pictures, matched in each scene and in its event's own title and text (event_manifest.json; scripted names such as zin_loc_deliverer count) (owner answer 204, 23 November 2026: \"characters are not consistent, aurevan is not an old man\"). Each figure: the words that name it in a scene (a regular expression, whole words), its canon look with the decisions it comes from, and the picture the owner picked for it, sent as the subject anchor. Read by tools/content/assets_bulk/event_sheets.mjs (figureAnchors and the brief). A figure is added when the owner picks its portrait; the look text never contradicts the vault (docs/lore/vault/03 - Figures).",
+ "figures": [
+  {
+   "name": "Aurevan",
+   "match": "Aurevan|(?<!of )the Deliverer(?!'s)|zin_loc_deliverer|zin_loc_deliverer_public",
+   "look": "radiant and Christ-like, in his prime, white and gold robes, gold circlet, brown hair and short beard; never old",
+   "basis": "K111, K126; vault Aurevan the Deliverer; the match skips \"of the Deliverer\" and \"the Deliverer's\" (b084 event-250)",
+   "anchor": "art/source/portraits/v5/named/zin_aurevan_k126.png"
+  },
+  {
+   "name": "Afrit",
+   "match": "Afrit|zin_loc_deliverer_true",
+   "look": "Aurevan's true form, a horned, bat-winged demon with red-brown hide and ember eyes; shown only where his mask is gone, never as a man in white",
+   "basis": "K126, K119; vault Afrit; the owner's picked design afrit_true_v3_c",
+   "anchor": "art/source/design_refs/afrit_true_v3_c.png"
+  },
+  {
+   "name": "Einar",
+   "match": "Einar|son of Ein|zin_loc_einar|zin_loc_einar_start",
+   "look": "a man of the First Men with round human ears (never an elf's pointed ears, even beside Lerion), black hair, blue eyes; fur and leather as a wanderer, light-blue plate and a helmet once Lerion arms him",
+   "basis": "K37, K39, K126; vault Einar",
+   "anchor": "art/source/portraits/v5/named/zin_einar_wanderer.png",
+   "armoured": {
+    "when": "armou?r|armoured|helm|crowned|King Einar",
+    "anchor": "art/source/portraits/named/zin_einar.png"
+   }
+  },
+  {
+   "name": "Lerion",
+   "match": "Lerion",
+   "look": "a mythical male elf king, long white-gold hair, glowing yellow eyes, a golden and white robe",
+   "basis": "vault Lerion (owner, 24 October 2026), K129",
+   "anchor": "art/source/design_refs/lorien_v3_b.png"
+  },
+  {
+   "name": "Varner",
+   "match": "Varner",
+   "look": "a wizard, a Lesser Spirit as an old man, long white hair and beard, dark blue robe, gnarled staff",
+   "basis": "K40; vault Varner",
+   "anchor": "art/source/portraits/named/zin_varner.png"
+  },
+  {
+   "name": "Golbran",
+   "match": "Golbran|Varner's servant|small (purple|grey|slate-grey) servant",
+   "look": "a small slate-grey creature with a smooth domed head of stone, round glowing amber eyes, a wide mouth and stubby limbs, as in his portrait; never human, never purple, never a glowing blob",
+   "basis": "K44, K126; vault Golbran",
+   "anchor": "art/source/portraits/named/zin_golbran.png"
+  },
+  {
+   "name": "Volgan",
+   "match": "Volgan",
+   "look": "no human features: a purple smoke cloak, darkness and green eyes in the hood, a floating crown, green energy, a staff of black bone with one red gem; never an armoured knight",
+   "basis": "K81, K104, K146; vault Volgan; canon_prompt_rules volgan_knight",
+   "anchor": "art/source/design_refs/volgan_v4_b.png"
+  },
+  {
+   "name": "Luisa",
+   "match": "Luisa",
+   "look": "a dark-haired woman ranger in a dark hooded cloak, with a longbow",
+   "basis": "K76; vault Luisa of Selen",
+   "anchor": "art/source/design_refs/luisa_d.png"
+  },
+  {
+   "name": "Horos",
+   "match": "Horos",
+   "look": "a Great Spirit, an enormous knight in yellow-green armour, spiked helm, glowing blue eyes",
+   "basis": "vault Horos",
+   "anchor": "art/source/portraits/named/zin_horos.png"
+  },
+  {
+   "name": "Bastian",
+   "match": "Bastian",
+   "look": "a living human wizard, an older man dressed as a wizard",
+   "basis": "vault Varner (owner, 24 October 2026)",
+   "anchor": "art/source/design_refs/bastian_v2_b.png"
+  },
+  {
+   "name": "Kusven",
+   "match": "Kusven",
+   "look": "a Great Spirit, a magical being, never an ordinary person",
+   "basis": "K40; vault Kusven",
+   "anchor": "art/source/design_refs/kusven_v2_a.png"
+  }
+ ],
+ "peoples": [
+  {
+   "name": "Dwarf-goblins",
+   "match": "dwarf-goblins?|dwarf goblins?",
+   "look": "a people of their own, 0.7 to 1 metre, as in their six accepted portraits and the owner's cards: bright green skin, very long pointed ears sweeping outward, long hooked noses, grimacing wide mouths; tall flat-topped black caps, orange capes, striped coats, packs and staffs; never men and never dwarves",
+   "anchors": [
+    "art/source/peoples/dwarf_goblins/look_01_card.png",
+    "art/source/peoples/dwarf_goblins/look_02_pedlar.png",
+    "art/source/peoples/dwarf_goblins/look_03_warren_keeper.png",
+    "art/source/peoples/dwarf_goblins/look_04_elder.png",
+    "art/source/peoples/dwarf_goblins/look_05_slinger.png",
+    "art/source/peoples/dwarf_goblins/look_06_cook.png"
+   ],
+   "basis": "owner answer 260 (27 November 2026): the six dwarf-goblin portraits pass; owner cards 41 and 42; full-body looks art/source/peoples/dwarf_goblins/ (peoples lane)",
+   "anatomy": "a dwarf goblin, 0.7 to 1 metre: short and stout, a wide head set low on a crooked neck, bright green skin, very long pointed ears sweeping far out to the sides, a broad face with a long hooked nose and a grimacing wide mouth, small bright eyes, long-fingered green hands",
+   "must_not": "never a small human, never a dwarf, never a goblin, never a human face with recoloured skin",
+   "body_looks": [
+    "art/source/peoples/dwarf_goblins/look_01_card.png",
+    "art/source/peoples/dwarf_goblins/look_02_pedlar.png",
+    "art/source/peoples/dwarf_goblins/look_03_warren_keeper.png",
+    "art/source/peoples/dwarf_goblins/look_04_elder.png",
+    "art/source/peoples/dwarf_goblins/look_05_slinger.png",
+    "art/source/peoples/dwarf_goblins/look_06_cook.png"
+   ]
+  },
+  {
+   "name": "Ice orcs",
+   "match": "ice[- ]orcs?",
+   "look": "the ice orcs of the Cold Lands, as in their three accepted looks: stockier and fattier than other orcs, turquoise-cyan hide, a long heavy drooping nose that gives a little of a troll look at orc size, coarse copper-red manes and rimed whiskers, seal and walrus hide, whalebone and ivory gear",
+   "anchors": [
+    "art/source/peoples/ice_orcs/look_01.png",
+    "art/source/peoples/ice_orcs/look_02.png",
+    "art/source/peoples/ice_orcs/look_03.png"
+   ],
+   "anatomy": "the ice orcs of the Cold Lands, on the accepted orc anatomy (the reference pictures: the heavy hunched skull with the brow shelf, small deep-set yellow eyes, the very wide thick-lipped mouth, the jutting lower jaw with lower tusks, long pointed ears, deep folds of hide) but stockier and fattier for the cold with smaller ears, and with a LONG NOSE (owner answer 301): a long, heavy, fleshy nose that hooks down and droops over the upper lip, longer than any orc's, which with the longer heavy face gives them a little of a troll's look, yet they stay orc-sized, as tall as a heavy man and far smaller than a troll, with the orc's brow shelf, tusks and wide mouth; turquoise-cyan hide, the hue of a glacier crevasse, unmistakably cyan in every light, darker teal on the back, frost-white scar seams; coarse copper-red hair as a thick mane down the neck and shoulders and rimed whiskers along the jaw, braided with sinew and bone, never a mohawk; seal and walrus hide worn hair-out, whalebone and ivory gear. Never grey or green hide, never a man's face, never ice crystals growing from the body, never a horned helmet.",
+   "must_not": "never grey or green hide, never troll-sized, never a man's face, never ice crystals growing from the body, never a horned helmet",
+   "body_looks": [
+    "art/source/peoples/ice_orcs/look_01.png",
+    "art/source/peoples/ice_orcs/look_02.png",
+    "art/source/peoples/ice_orcs/look_03.png"
+   ],
+   "basis": "owner answers 331 to 346 (28 November 2026): the long-nosed ice orcs pass (answer 301 asked for them); full-body looks art/source/peoples/ice_orcs/ (peoples lane)"
+  },
+  {
+   "name": "Orcs",
+   "match": "orcs?|orcish",
+   "look": "orcs as in the three accepted looks (a warrior, an old chieftain, a tracker), in the direction the owner named (answer 283): heavy hunched orcs of man's size and more, dark charcoal-grey hide hanging in deep wrinkled folds, a broad low skull under a heavy brow shelf, small deep-set yellow eyes, a flat crushed nose with slit nostrils, a very wide mouth with thick dark lips, the lower jaw jutting with one or two tusks, crooked fangs, long torn pointed ears; scrap iron, hide, leather and trophies, cleavers, axes, spears and bows",
+   "anchors": [
+    "art/source/peoples/orcs/look_01_warrior.png",
+    "art/source/peoples/orcs/look_02_chieftain.png",
+    "art/source/peoples/orcs/look_03_tracker.png",
+    "art/source/peoples/orcs/field_01.png",
+    "art/source/peoples/orcs/field_02.png",
+    "art/source/peoples/orcs/field_03.png",
+    "art/source/peoples/orcs/field_04.png",
+    "art/source/peoples/orcs/field_05.png",
+    "art/source/peoples/orcs/field_06.png"
+   ],
+   "anatomy": "an orc, plainly an orc and never a man: a hunched heavy body, dark charcoal-grey heavy hide in deep wrinkled folds like an old rhinoceros's, a broad low skull with a heavy brow shelf, small deep-set yellow eyes, a flat crushed nose pad with slit nostrils and no bridge, a very wide mouth with thick dark lips, a jutting lower jaw with lower tusks, crooked fangs, long pointed torn ears",
+   "must_not": "never a man with tusks, never a boar or pig face, never a World of Warcraft orc (no green skin, no square jaw), never a goblin",
+   "body_looks": [
+    "art/source/peoples/orcs/look_01_warrior.png",
+    "art/source/peoples/orcs/look_02_chieftain.png",
+    "art/source/peoples/orcs/look_03_tracker.png",
+    "art/source/peoples/orcs/field_01.png",
+    "art/source/peoples/orcs/field_02.png",
+    "art/source/peoples/orcs/field_03.png",
+    "art/source/peoples/orcs/field_04.png",
+    "art/source/peoples/orcs/field_05.png",
+    "art/source/peoples/orcs/field_06.png"
+   ],
+   "basis": "owner answer 288 (27 November 2026): the orcs after the Wynia reference, 'Look is right' (answers 283 and 288); owner answer 301 (28 November 2026): the people fields pass (\"yes, all are good\"); full-body looks art/source/peoples/orcs/ (peoples lane)"
+  },
+  {
+   "name": "Goblins",
+   "match": "(?<!dwarf[- ])goblins?",
+   "look": "small, wiry, sharp-eared orc-kin as in their six accepted portraits: wrinkled grey-brown and ash hide, long hooked noses, crooked sharp teeth, large yellow eyes, long pointed drooping ears; ragged hoods, leather and scrap, scavenged finery for chiefs; sly and clever, never cute or green",
+   "anchors": [
+    "art/source/peoples/goblins/look_01_card.png",
+    "art/source/peoples/goblins/look_02_tunneller.png",
+    "art/source/peoples/goblins/look_03_raider.png",
+    "art/source/peoples/goblins/look_04_warren_chief.png",
+    "art/source/peoples/goblins/look_05_archer.png",
+    "art/source/peoples/goblins/look_06_tinkerer.png"
+   ],
+   "anatomy": "a goblin, adult orc-kin, 1.4 to 1.8 metres, wiry and hunched: a lumpy head, wrinkled mottled grey-brown hide, a long hooked nose, a wide thin-lipped mouth of small crooked sharp teeth, large yellow eyes under a low brow, long pointed ears that droop or sweep back, big knobbly long-nailed hands; every goblin a different face and age",
+   "must_not": "never green, never an orc, never an elf with grey skin, never a human child, never cute or cartoon, never a human face with recoloured skin",
+   "body_looks": [
+    "art/source/peoples/goblins/look_01_card.png",
+    "art/source/peoples/goblins/look_02_tunneller.png",
+    "art/source/peoples/goblins/look_03_raider.png",
+    "art/source/peoples/goblins/look_04_warren_chief.png",
+    "art/source/peoples/goblins/look_05_archer.png",
+    "art/source/peoples/goblins/look_06_tinkerer.png"
+   ],
+   "basis": "owner answer 260 (27 November 2026): the six goblin portraits pass; K118; full-body looks art/source/peoples/goblins/ (peoples lane)"
+  },
+  {
+   "name": "Trolls",
+   "match": "(?<!ice[- ])trolls?",
+   "look": "trolls of the troll tribes, as in the accepted field (the owner's apron troll, an old forest troll, a war troll in chained iron, the antler-crowned chief): a small head sunk between massive shoulders with no neck, a heavy overhanging brow over small yellow eyes, a broad short flattened nose pad, a heavy underslung jaw with short blunt yellow tusks, thick lumpy warty folded hide of grey-violet, olive or brown, very long arms with huge few-fingered hands, a huge belly, short bowed legs; four to six metres tall, a man reaching about its hip; never towering over trees and houses",
+   "anchors": [
+    "art/source/peoples/trolls/look_01.png",
+    "art/source/peoples/trolls/look_02.png",
+    "art/source/peoples/trolls/look_04.png",
+    "art/source/peoples/trolls/look_05.png",
+    "art/source/peoples/trolls/look_03.png",
+    "art/source/portraits/v5/trolls/trolls_troll_tribes_male_3_k118.png"
+   ],
+   "anatomy": "a troll four to six metres tall: a small head sunk between massive shoulders with no neck, a heavy overhanging brow, small yellow eyes, a broad short flattened nose pad with no bridge, a heavy underslung jaw with short blunt yellow tusks, thick lumpy warty folded living hide of grey-violet, olive or brown, very long arms with enormous few-fingered hands, a huge belly, short thick bowed legs and wide flat feet",
+   "must_not": "never a human face, never a bodybuilder, never an orc, never rock or a stone golem, never a colossus towering over forests and towns",
+   "body_looks": [
+    "art/source/peoples/trolls/look_01.png",
+    "art/source/peoples/trolls/look_02.png",
+    "art/source/peoples/trolls/look_04.png",
+    "art/source/peoples/trolls/look_05.png",
+    "art/source/peoples/trolls/look_03.png"
+   ],
+   "basis": "owner answers 280 and 288 (27 November 2026): troll field 1, 2, 4 and 5 and the redrawn troll 3 pass; trolls are four to six metres; ice trolls are their own people; full-body looks art/source/peoples/trolls/ (peoples lane)"
+  },
+  {
+   "name": "Ice trolls",
+   "match": "ice[- ]trolls?",
+   "look": "the ice trolls of the Cold Lands, a kind of their own and never ordinary trolls coloured blue, as in their three accepted looks: the gaunt crested drift-stalker, the fat blubber-troll and the hoar-plated troll; blue to cyan hide, skulls and bodies built for the cold (bony shelves over the eyes, slit nostrils that close against the wind, fat folds or horny plates rimed with frost); four to six metres tall, a man reaching about the hip; hide sledge ropes, whalebone clubs",
+   "anchors": [
+    "art/source/peoples/ice_trolls/look_01_drift_stalker.png",
+    "art/source/peoples/ice_trolls/look_02_blubber_troll.png",
+    "art/source/peoples/ice_trolls/look_03_hoar_plated.png"
+   ],
+   "basis": "owner answer 288 (27 November 2026): all three ice troll studies pass (answers 265 and 280: blue or cyan, a kind of their own); full-body looks art/source/peoples/ice_trolls/ (peoples lane)",
+   "body_looks": [
+    "art/source/peoples/ice_trolls/look_01_drift_stalker.png",
+    "art/source/peoples/ice_trolls/look_02_blubber_troll.png",
+    "art/source/peoples/ice_trolls/look_03_hoar_plated.png"
+   ],
+   "anatomy": "an ice troll of the Cold Lands, four to six metres tall, its own kind: blue to cyan hide; a skull built for the cold with heavy bony shelves shading small eyes, slit nostrils that close against the wind, a lipless or wide underslung mouth with short tusks or fangs; one of three body plans: gaunt and long-limbed with a crest of horny plates and black digging claws, rounded with deep folds of fat and short webbed feet, or hunched under overlapping frosted horny plates",
+   "must_not": "never an ordinary troll coloured blue, never a yeti, never an orc, never a walrus or seal face, never ice crystals growing from the body, never grey or white hide"
+  },
+  {
+   "name": "Ogres",
+   "match": "ogres?",
+   "look": "ogres as in the three accepted looks (the owner's card, the fairy-tale man-eater, the lantern-jawed brute): fleshy gluttonous man-eaters about three metres tall, a small cranium sunk into the shoulders, the face all jaw, jowls and a huge fleshy hanging nose with no bridge, tiny pinched greedy eyes, square broken teeth, fat rolls over hard muscle, a great gut, coarse sweaty mottled sallow skin; aprons, sacks, knives, keys, cooking pots and tree-trunk clubs",
+   "anchors": [
+    "art/source/peoples/ogres/look_01_card.png",
+    "art/source/peoples/ogres/look_02_man_eater.png",
+    "art/source/peoples/ogres/look_03_lantern_jaw.png",
+    "art/source/peoples/ogres/field_01.png",
+    "art/source/peoples/ogres/field_02.png",
+    "art/source/peoples/ogres/field_03.png",
+    "art/source/peoples/ogres/field_04.png",
+    "art/source/peoples/ogres/field_05.png",
+    "art/source/peoples/ogres/field_06.png"
+   ],
+   "anatomy": "an ogre about three metres tall: a small cranium sunk into the shoulders, a huge fleshy hanging nose with no bridge, heavy jowls and a dewlap, a wide mouth of square broken teeth, tiny pinched eyes high on the skull, small knob ears, fat rolls over hard muscle, a great gut and thighs, coarse mottled sallow skin",
+   "must_not": "never an orc (no fangs or tusks rising from the jaw), never a troll's flat warty face, never a fat man's face",
+   "body_looks": [
+    "art/source/peoples/ogres/look_01_card.png",
+    "art/source/peoples/ogres/look_02_man_eater.png",
+    "art/source/peoples/ogres/look_03_lantern_jaw.png",
+    "art/source/peoples/ogres/field_01.png",
+    "art/source/peoples/ogres/field_02.png",
+    "art/source/peoples/ogres/field_03.png",
+    "art/source/peoples/ogres/field_04.png",
+    "art/source/peoples/ogres/field_05.png",
+    "art/source/peoples/ogres/field_06.png"
+   ],
+   "basis": "owner answer 281 (27 November 2026): the three ogres pass as the ogre direction; owner answer 301 (28 November 2026): the people fields pass (\"yes, all are good\"); full-body looks art/source/peoples/ogres/ (peoples lane)"
+  },
+  {
+   "name": "Giants",
+   "match": "(?<!forge )giants?",
+   "look": "primeval giants more than ten metres tall, always with a man, a tree or a house shown for scale, as in the accepted giant of Hirolon: a large heavy head with a craggy overhanging brow, small deep-set pale eyes, a broad flat nose and an enormous jutting jaw, very long arms, a leathery hide deeply folded like an old elephant's with moss and lichen in the hair, beard and shoulders; hides, bark rope and bronze, Hirolon's year-stones; never stone, never a tall man",
+   "anchors": [
+    "art/source/peoples/giants/hirolon_3d_source.png",
+    "art/source/peoples/giants/hirolon_full_01.png",
+    "art/source/peoples/giants/titanos_full_01.png",
+    "art/source/peoples/giants/forgotten_full_01.png",
+    "art/source/peoples/giants/forgotten_full_02.png",
+    "art/source/peoples/giants/hirolon_field_01.png",
+    "art/source/peoples/giants/hirolon_field_02.png",
+    "art/source/peoples/giants/hirolon_field_03.png",
+    "art/source/peoples/giants/hirolon_field_04.png",
+    "art/source/peoples/giants/hirolon_field_05.png",
+    "art/source/peoples/giants/hirolon_field_06.png",
+    "art/source/peoples/giants/titanos_field_01.png",
+    "art/source/peoples/giants/titanos_field_02.png",
+    "art/source/peoples/giants/titanos_field_03.png",
+    "art/source/peoples/giants/titanos_field_04.png",
+    "art/source/peoples/giants/titanos_field_05.png",
+    "art/source/peoples/giants/titanos_field_06.png"
+   ],
+   "anatomy": "a primeval giant more than ten metres tall, never a big man, never a stone golem and never a tree: a large heavy head with a craggy overhanging brow, small deep-set pale eyes, a broad flat nose, an enormous jutting lower jaw with blunt worn flat teeth and no tusks; a deep barrel torso, arms reaching the knees, huge hands; living leathery hide, thick and deeply folded and wrinkled like a very old elephant's, weathered grey-brown with ochre and earth tones; green moss and grey lichen growing in the matted hair and long beard and in patches on the brow and shoulders",
+   "must_not": "never a stone golem, rock plates or a statue, never bark or wood skin, never a tall man or a man with a bigger head, never a troll with a flat warty face, never tusks, never a human face with recoloured skin",
+   "body_looks": [
+    "art/source/peoples/giants/hirolon_3d_source.png",
+    "art/source/peoples/giants/hirolon_full_01.png",
+    "art/source/peoples/giants/titanos_full_01.png",
+    "art/source/peoples/giants/forgotten_full_01.png",
+    "art/source/peoples/giants/forgotten_full_02.png",
+    "art/source/peoples/giants/hirolon_field_01.png",
+    "art/source/peoples/giants/hirolon_field_02.png",
+    "art/source/peoples/giants/hirolon_field_03.png",
+    "art/source/peoples/giants/hirolon_field_04.png",
+    "art/source/peoples/giants/hirolon_field_05.png",
+    "art/source/peoples/giants/hirolon_field_06.png",
+    "art/source/peoples/giants/titanos_field_01.png",
+    "art/source/peoples/giants/titanos_field_02.png",
+    "art/source/peoples/giants/titanos_field_03.png",
+    "art/source/peoples/giants/titanos_field_04.png",
+    "art/source/peoples/giants/titanos_field_05.png",
+    "art/source/peoples/giants/titanos_field_06.png"
+   ],
+   "basis": "owner answers 254, 280 and 288 (27 November 2026): the giant of Hirolon 3D source, the whole-figure studies of the giants of Hirolon and the ice giants of Titanos, and both Forgotten Giants pass; owner answer 302 (28 November 2026): the Sunhot elf, dark elf, Hirolon and Titanos fields pass; full-body looks art/source/peoples/giants/ (peoples lane)"
+  },
+  {
+   "name": "Moru",
+   "match": "Moru|Dunorar|forge giants?",
+   "look": "true cyclopes, one eye in the middle of the brow, twice a man's height, grey-skinned forge smiths of Luma Ronga",
+   "anchors": [
+    "art/source/peoples/dunorar/look_01.png"
+   ],
+   "basis": "owner answers 363 and 383 (answer 383: option 1, the eldest at the forge with the clouded central eye, is the approved Moru look; answer 363: one eye in the middle of the brow, not two); full-body looks art/source/peoples/dunorar/ (peoples lane)",
+   "anatomy": "a true cyclops of Luma Ronga, twice a man's height, heavy and broad: ONE single eye, whole, set in the middle of the brow above the nose, with no second eye and no empty socket; the brow runs unbroken from side to side; a broad head set low on a thick neck, a heavy brow ridge, a broad flat nose, a wide grave mouth closed in slow speech, a broad jaw without tusks; a chest and arms built for the hammer, the hands broad and scarred, the fingers thick; grey stone-textured skin, smoke-darkened at the hands and chest, with burn scars; a leather apron over the thighs and a bare chest; the eldest's single eye may be clouded white and blind",
+   "must_not": "never two eyes; never an eye on either side of the face; never an empty eye socket; never a grin; never a comic or film cyclops; never tusks; never a giant in a loincloth; never a steeple, altar or religious emblem in the forge; never a man with an eye patch; never a tall man in place of the giant",
+   "body_looks": [
+    "art/source/peoples/dunorar/look_01.png"
+   ]
+  },
+  {
+   "name": "Yeti",
+   "match": "yetis?",
+   "look": "huge white-furred beings with grey ape-like faces and fangs; never men in furs",
+   "anchors": [
+    "art/source/peoples/yeti/look_01.png",
+    "art/source/peoples/yeti/look_02.png",
+    "art/source/peoples/yeti/look_03.png"
+   ],
+   "anatomy": "YETI SHEET (owner answer 288: 'no nose, they should look like proper yetis, and don't add this triangle at the top'): the classic great yeti of the Cold Mountains: huge, powerful and white-furred, three times a man's height, a man of Aoaz or a mountain ox for scale; a real face of its own: a large broad dark-skinned leathery face framed by white fur, a strong heavy brow, deep-set calm pale or dark eyes, a proper broad nose with a wide flat bridge and large nostrils, a wide mouth with thick dark lips and blunt teeth, a heavy jaw; a big rounded head sitting low between massive shoulders, the crown of the head rounded and furred, never pointed, never a cone or triangle of hair on top; long thick white fur over a heavy powerful body, huge long arms with big dark leathery hands, broad flat feet; never a man in a costume, never a gorilla or chimpanzee face, never a hood of hair hiding the face, never a muppet.",
+   "must_not": "never a cone or a triangle of hair on top, never a man in a fur suit, never an ape, never cute",
+   "body_looks": [
+    "art/source/peoples/yeti/look_01.png",
+    "art/source/peoples/yeti/look_02.png",
+    "art/source/peoples/yeti/look_03.png"
+   ],
+   "basis": "owner answer 303 (28 November 2026): the Baelim after his card, the proper yeti and the earthy small folk pass; full-body looks art/source/peoples/yeti/ (peoples lane)"
+  },
+  {
+   "name": "Ulvkarn",
+   "match": "Ulvkarn|moon-cursed|werewol(f|ves)",
+   "look": "werewolves of the Deep Wood: a wolf's head and muzzle on an upright, man-shaped, furred body, with bow, ash spear and cord of knots, no silver",
+   "anchors": [
+    "art/source/peoples/ulvkarn/look_05.png"
+   ],
+   "basis": "owner answers 361 and 382 (answer 382: option 5, the hunter with spear and bow and a real wolf beside him, is the approved Ulvkarn look; answer 361: they should look like werewolves, the wolf head and muzzle on an upright furred body; answer 11 does not apply); full-body looks art/source/peoples/ulvkarn/ (peoples lane)",
+   "anatomy": "a werewolf of the Deep Wood: a wolf's head and muzzle, long and grey, the jaw heavy and the long canines white, the eyes wolf-grey with slit pupils, the ears long and pointed; on a man-shaped, upright body standing on two legs, the back broad and hunched, the shoulders thick, the arms long and furred with long dark claws, the legs of a man with furred and clawed feet; a coarse grey pelt over the head, neck, shoulders, back and arms, thinning on the chest; wool and hide clothes torn at the seams; a bow, an ash spear and a cord of knots at the belt, no silver anywhere",
+   "must_not": "never a man's face under the wolf's; never a wolf on four legs as the Ulvkarn themselves (upright only); never a handsome film werewolf; never a smile; never silver jewellery; never a costume; never a tongue out; never a man in a wolf mask",
+   "body_looks": [
+    "art/source/peoples/ulvkarn/look_05.png"
+   ]
+  },
+  {
+   "name": "Dwarves",
+   "match": "dwarf(?![- ]goblin)|dwarves|dwarven",
+   "look": "short and broad stone-folk, 1.3 to 1.5 m, as in their eight full-body looks and accepted portraits: wide heads set low on very short necks, shelf brows, big broad noses, ruddy weathered skin, long beards in braids with metal rings, huge hands; mail, steel plate, furs and leather, rich brocade and gold for hold-lords, horned and rounded helms; never tall",
+   "anchors": [
+    "art/source/peoples/dwarves/look_01.png",
+    "art/source/peoples/dwarves/look_02.png",
+    "art/source/peoples/dwarves/look_03.png",
+    "art/source/peoples/dwarves/look_04.png",
+    "art/source/peoples/dwarves/look_05.png",
+    "art/source/peoples/dwarves/look_06.png",
+    "art/source/peoples/dwarves/look_07.png",
+    "art/source/peoples/dwarves/look_08.png",
+    "art/source/portraits/v5/dwarves/dwarves_north_delvers_male_1.png",
+    "art/source/portraits/v5/dwarves/dwarves_ice_clans_male_1.png"
+   ],
+   "anatomy": "a dwarf of the stone-folk, never a human: a broad, wide head set low on a very short, thick neck; shoulders far wider than the head; a heavy shelf brow over small deep-set eyes; a big, broad, low nose; ruddy, weathered, stony skin; a thick, long beard braided into the chest; large thick hands where the hands show; stature 1.3 to 1.5 metres",
+   "must_not": "never a scaled-down human, never a bearded man in a helm, never a man of normal height, never a human face with recoloured skin",
+   "body_looks": [
+    "art/source/peoples/dwarves/look_01.png",
+    "art/source/peoples/dwarves/look_02.png",
+    "art/source/peoples/dwarves/look_03.png",
+    "art/source/peoples/dwarves/look_04.png",
+    "art/source/peoples/dwarves/look_05.png",
+    "art/source/peoples/dwarves/look_06.png",
+    "art/source/peoples/dwarves/look_07.png",
+    "art/source/peoples/dwarves/look_08.png"
+   ],
+   "basis": "owner answer 247 (27 November 2026): the eight dwarf looks 'all are good now'; answers 228, 231; full-body looks art/source/peoples/dwarves/ (peoples lane)"
+  },
+  {
+   "name": "Ents",
+   "match": "ents?|tree-folk|tree folk",
+   "look": "living trees of many kinds and ages that walk, ten to thirty metres tall and towering over men, as in their six accepted portraits (oak, pine, autumn, elder, at war, young birch): deep-furrowed bark bodies, crowns of living branches and leaves, moss and lichen, faces grown into the bark with heavy bark brows, knot-hollow eyes glowing soft yellow, a nose of a broken branch and a mouth that is a crack in the wood; slow, old and wise; tiny men, carts or houses at their roots for scale",
+   "anchors": [
+    "art/source/peoples/ents/look_01_oak.png",
+    "art/source/peoples/ents/look_02_pine.png",
+    "art/source/peoples/ents/look_03_autumn.png",
+    "art/source/peoples/ents/look_04_elder.png",
+    "art/source/peoples/ents/look_05_at_war.png",
+    "art/source/peoples/ents/look_06_young_birch.png"
+   ],
+   "anatomy": "a living ancient tree that walks, ten to thirty metres tall: a great trunk body of deep-furrowed bark, root-legs, long branch-arms with twig fingers, a crown of living branches with leaves, moss and lichen; a face grown into the bark high on the trunk with a heavy bark brow, deep knot-hollow eye sockets glowing soft yellow, a long nose of a broken branch and a mouth that is a crack in the wood; every ent its own kind of tree and its own age",
+   "must_not": "never a man with bark make-up, never a man with leaves in the hair, never a human face on a tree, never one of the walking tree people of Aenor Forest, never a human face with recoloured skin",
+   "body_looks": [
+    "art/source/peoples/ents/look_01_oak.png",
+    "art/source/peoples/ents/look_02_pine.png",
+    "art/source/peoples/ents/look_03_autumn.png",
+    "art/source/peoples/ents/look_04_elder.png",
+    "art/source/peoples/ents/look_05_at_war.png",
+    "art/source/peoples/ents/look_06_young_birch.png"
+   ],
+   "basis": "owner answer 256 (27 November 2026): all six ent portraits passed; full-body looks art/source/peoples/ents/ (peoples lane)"
+  },
+  {
+   "name": "The dead",
+   "match": "undead|skeletons?|grave-host|the dead (march|rise|ride|walk|stand|host)",
+   "look": "armoured skeletons of the grave hosts, as in their six accepted portraits: bare skulls with empty sockets and a faint cold grave-light, broken crowns, open and crested helms, mail coifs, rusted mail, lamellar and plate, grave-cloth and robes of rank; never corpses, ghosts or living men",
+   "anchors": [
+    "art/source/peoples/the_dead/look_01_barrow_king.png",
+    "art/source/peoples/the_dead/look_02_spearman.png",
+    "art/source/peoples/the_dead/look_03_knight.png",
+    "art/source/peoples/the_dead/look_04_archer.png",
+    "art/source/peoples/the_dead/look_05_priest.png",
+    "art/source/peoples/the_dead/look_06_standard_bearer.png"
+   ],
+   "anatomy": "an armoured skeleton, man-sized: a bare skull with empty eye sockets and a faint cold grave-light deep within, bared teeth, a jaw of bone, ribs and long bones of yellowed or stained bone showing through rusted armour and tattered grave-cloth; every one different in crown, helm, armour and bone",
+   "must_not": "never a rotting corpse, never a spectral see-through figure, never a pale living person, never a human face with recoloured skin, never a cartoon",
+   "body_looks": [
+    "art/source/peoples/the_dead/look_01_barrow_king.png",
+    "art/source/peoples/the_dead/look_02_spearman.png",
+    "art/source/peoples/the_dead/look_03_knight.png",
+    "art/source/peoples/the_dead/look_04_archer.png",
+    "art/source/peoples/the_dead/look_05_priest.png",
+    "art/source/peoples/the_dead/look_06_standard_bearer.png"
+   ],
+   "basis": "owner answer 260 (27 November 2026): the six portraits of the dead pass; K57; full-body looks art/source/peoples/the_dead/ (peoples lane)"
+  },
+  {
+   "name": "Elves",
+   "match": "(?<!dark[- ]|sun[- ]|sunhot )(elves|elf|elven)",
+   "look": "fair, ageless and beautiful like the elves of the Lord of the Rings films, as in their eight full-body looks: long strongly boned faces, majestic brows, large powerful eyes, long leaf-shaped ears, clear healthy skin, long healthy hair (silver in the Magical Forest; black, chestnut, copper or pale gold elsewhere); tall and slender, the Gala elves more than twice a man's height; rich worn dress of velvet and silver-leaf mail, white-and-gold armour, circlets and crowns; never withered, aged or grey",
+   "anchors": [
+    "art/source/peoples/elves/look_01.png",
+    "art/source/peoples/elves/look_02.png",
+    "art/source/peoples/elves/look_03.png",
+    "art/source/peoples/elves/look_04.png",
+    "art/source/peoples/elves/look_05.png",
+    "art/source/peoples/elves/look_06.png",
+    "art/source/peoples/elves/look_07.png",
+    "art/source/peoples/elves/look_08.png"
+   ],
+   "basis": "owner answer 247 (27 November 2026): the eight elf looks 'all are very good now'; answer 231 (elves too withered); answers 61, 62; full-body looks art/source/peoples/elves/ (peoples lane)",
+   "anatomy": "an elf of the immortal Great Folk, ageless and fair, never old: taller and more slender than a man with long limbs and long elegant hands; a long face with strong fine bones, a majestic brow with long sweeping eyebrows, high sharp cheekbones, a long straight nose, a firm narrow jaw; large luminous powerful eyes that seem older than the face; long leaf-shaped pointed ears rising above the hair; fair clear healthy skin with natural texture, no lines, no hollow cheeks, no gauntness; long healthy natural hair, silver for the elves of the Magical Forest",
+   "must_not": "never withered, aged, gaunt or grey-skinned, never dark-skinned, never a made-up model or influencer, never a human face with pointed ears added, never a recreated film character, never a human face with recoloured skin",
+   "body_looks": [
+    "art/source/peoples/elves/look_01.png",
+    "art/source/peoples/elves/look_02.png",
+    "art/source/peoples/elves/look_03.png",
+    "art/source/peoples/elves/look_04.png",
+    "art/source/peoples/elves/look_05.png",
+    "art/source/peoples/elves/look_06.png",
+    "art/source/peoples/elves/look_07.png",
+    "art/source/peoples/elves/look_08.png"
+   ]
+  },
+  {
+   "name": "Goldoroth's people",
+   "match": "Goldoroth|Goldorothi|Cocanoor",
+   "look": "men of Goldoroth under a dark king of the First Men (K79), as in their ruler's portrait: dark iron and black armour, weathered, grim faces; never orcs, goblins or horned beings",
+   "anchors": [
+    "art/source/portraits/v5/named/GOL_zin_ruler_k136.png"
+   ],
+   "men": "goldoroth",
+   "basis": "the lead, 23 November 2026: Goldoroth are men (K79); the accepted ruler portrait is their culture anchor"
+  },
+  {
+   "name": "Gnomes",
+   "match": "gnomes?|gnomish",
+   "look": "gnomes as in the accepted looks (his gnome, the model, then the field gnome, the root gnome and the hearth elder): about a metre tall, weathered, odd, earthy and grotesquely old; a huge head, a long bulbous drooping nose, tiny deep-set blue eyes in folds, large pointed leathery ears, ruddy skin creased like a dried apple with warts and broken veins, a long grey-white beard yellowed at the mouth, a weathered reddish pointed felt cap, patched earth-coloured homespun, root-like hands",
+   "anchors": [
+    "art/source/peoples/gnomes/look_01_card.png",
+    "art/source/peoples/gnomes/look_full_01_field.png",
+    "art/source/peoples/gnomes/look_full_02_root.png",
+    "art/source/peoples/gnomes/look_full_03_hearth.png"
+   ],
+   "basis": "owner answer 288 (27 November 2026): gnomes 1 to 3 pass, gnome 1 the best portrait; his gnome (answer 263) is the model; full-body looks art/source/peoples/gnomes/ (peoples lane)",
+   "anatomy": "a gnome about a metre tall, grotesquely old: a huge head a third of the height, a long bulbous drooping nose larger than the mouth and chin together, tiny deep-set bright blue eyes in folds of skin, large pointed leathery ears, ruddy skin creased like bark with warts and broken veins, a long grey-white beard, short bowed legs, big root-like hands",
+   "must_not": "never a garden-gnome ornament, never smooth round cheeks or a symmetrical smile, never big round eyes, never a goggled tinker, never a small old man",
+   "body_looks": [
+    "art/source/peoples/gnomes/look_01_card.png",
+    "art/source/peoples/gnomes/look_full_01_field.png",
+    "art/source/peoples/gnomes/look_full_02_root.png",
+    "art/source/peoples/gnomes/look_full_03_hearth.png"
+   ]
+  },
+  {
+   "name": "Small folk",
+   "match": "small folk|small-folk|halflings?|hearth-folk",
+   "look": "half a man's height, stout and broad-faced, with large pointed ears, in rustic homespun; never men of ordinary size",
+   "anchors": [
+    "art/source/peoples/small_folk/look_01.png",
+    "art/source/peoples/small_folk/look_02.png",
+    "art/source/peoples/small_folk/look_03.png"
+   ],
+   "basis": "owner answer 303 (28 November 2026): the Baelim after his card, the proper yeti and the earthy small folk pass; full-body looks art/source/peoples/small_folk/ (peoples lane)",
+   "anatomy": "SMALL FOLK SHEET (owner answers 249, 265, 288: one anatomy of their own; the last ones were 'too goofy'): weathered, earthy and grounded farm folk of 1.0 to 1.3 metres, a fence post or a goat for scale, never cute, never a puppet, never a cartoon, never a child, never a hobbit, never an animal head: a large broad head with heavy weathered cheeks and a strong brow, a broad heavy bulbous nose set low over a wide thin-lipped mouth, small deep-set shrewd eyes of amber or dark brown under bushy brows, large pointed leathery ears with folds set low and angled back; thick lined sun-browned skin, coarse hair on the head and backs of the hands, stubble or short beards on the men; a stocky strong body, short legs, big broad bare feet, big calloused worker's hands; patched homespun, sheepskin, leather; serious, hard-working faces. Cover test: with the ears and colour covered, nothing human is left in the face; no human expression.",
+   "must_not": "never cute, never a puppet, never a cartoon, never a child, never a hobbit, never goofy",
+   "body_looks": [
+    "art/source/peoples/small_folk/look_01.png",
+    "art/source/peoples/small_folk/look_02.png",
+    "art/source/peoples/small_folk/look_03.png"
+   ]
+  },
+  {
+   "name": "Dark elves",
+   "match": "dark[- ]elves|dark[- ]elf|dark[- ]elven",
+   "look": "the Nuril (dark elves), as in their two accepted whole figures: the elf skull of the accepted elves (a long skull, a high brow ridge, a long straight nose, a narrow jaw, long ears rising above the head) with matte black eyes with no reflection, a living pallor with fine ink-black veins at the temples, around the eyes and down the throat, grey-violet lips, dark hair; ageless; mourning wool in black and lake-green, tarnished silver and jet, black lacquered armour",
+   "anchors": [
+    "art/source/peoples/dark_elves/look_full_01.png",
+    "art/source/peoples/dark_elves/look_full_02.png",
+    "art/source/peoples/dark_elves/field_01.png",
+    "art/source/peoples/dark_elves/field_02.png",
+    "art/source/peoples/dark_elves/field_03.png",
+    "art/source/peoples/dark_elves/field_04.png",
+    "art/source/peoples/dark_elves/field_05.png",
+    "art/source/peoples/dark_elves/field_06.png"
+   ],
+   "basis": "owner answer 280 (27 November 2026): the Nuril whole-figure studies 9 and 10 pass; owner answer 302 (28 November 2026): the Sunhot elf, dark elf, Hirolon and Titanos fields pass; full-body looks art/source/peoples/dark_elves/ (peoples lane)",
+   "anatomy": "a Nuril (dark elf): a long elf skull with a high brow ridge, large wide-set eyes that are matte black with no reflection, a long straight nose, a narrow jaw, long ears rising above the head, an elf's pallor with fine ink-black veins at the temples, around the eyes and down the throat, grey-violet lips, dark hair, ageless",
+   "must_not": "never a human man with grey skin, never white eyes, never a drow of games with white hair and black skin",
+   "body_looks": [
+    "art/source/peoples/dark_elves/look_full_01.png",
+    "art/source/peoples/dark_elves/look_full_02.png",
+    "art/source/peoples/dark_elves/field_01.png",
+    "art/source/peoples/dark_elves/field_02.png",
+    "art/source/peoples/dark_elves/field_03.png",
+    "art/source/peoples/dark_elves/field_04.png",
+    "art/source/peoples/dark_elves/field_05.png",
+    "art/source/peoples/dark_elves/field_06.png"
+   ]
+  },
+  {
+   "name": "Sun elves",
+   "match": "sun[- ]elves|sun[- ]elf|sunhot elves|Sunhot",
+   "look": "the Sunhot elves, as in their two accepted whole figures: over three metres tall, broad-shouldered and long-limbed, a long skull with a high brow ridge, large wide-set ageless eyes, high sharp cheekbones, a long straight nose without a dip, a narrow jaw, long ears rising above the head; ageless sun-gold skin; bronze and gold plate over white linen, saffron robes, sunburst shields",
+   "anchors": [
+    "art/source/peoples/sun_elves/look_full_01.png",
+    "art/source/peoples/sun_elves/look_full_02.png",
+    "art/source/peoples/sun_elves/field_01.png",
+    "art/source/peoples/sun_elves/field_02.png",
+    "art/source/peoples/sun_elves/field_03.png",
+    "art/source/peoples/sun_elves/field_04.png",
+    "art/source/peoples/sun_elves/field_05.png",
+    "art/source/peoples/sun_elves/field_06.png"
+   ],
+   "basis": "owner answer 280 (27 November 2026): Sunhot elf whole-figure studies 7 and 8 pass; owner answer 302 (28 November 2026): the Sunhot elf, dark elf, Hirolon and Titanos fields pass; full-body looks art/source/peoples/sun_elves/ (peoples lane)",
+   "anatomy": "a Sunhot elf over three metres tall: a long skull with a high majestic brow ridge, large eyes set wider than a man's, high sharp cheekbones, a long straight nose running from the brow without a dip, a narrow jaw, long ears rising above the head, ageless sun-gold skin",
+   "must_not": "never a human man with pointed ears, never old, never a dark-skinned face",
+   "body_looks": [
+    "art/source/peoples/sun_elves/look_full_01.png",
+    "art/source/peoples/sun_elves/look_full_02.png",
+    "art/source/peoples/sun_elves/field_01.png",
+    "art/source/peoples/sun_elves/field_02.png",
+    "art/source/peoples/sun_elves/field_03.png",
+    "art/source/peoples/sun_elves/field_04.png",
+    "art/source/peoples/sun_elves/field_05.png",
+    "art/source/peoples/sun_elves/field_06.png"
+   ]
+  },
+  {
+   "name": "Demons",
+   "match": "demons?|demonic|netherborn|Nether (?:lords?|houses?|host|princes?)",
+   "look": "painted medieval-fantasy demons, corrupted immortals each its own creature, as in their twelve accepted portraits: withered, inhuman and terrible, never men with horns; skulls of goat, boar, bull, bat, bird-beak or bare bone, horns of every kind or none, hides of deep red, ash, soot, ochre, violet or charred black; demon lords larger, fat-bodied and ancient (K117), the Shachihata vast and plated; medieval cloth, hide, iron, bronze and gold",
+   "anchors": [
+    "art/source/peoples/demons/look_01_card47.png",
+    "art/source/peoples/demons/look_02_card48.png",
+    "art/source/peoples/demons/look_03_goat_skull.png",
+    "art/source/peoples/demons/look_04_demon_lord.png",
+    "art/source/peoples/demons/look_05_beaked.png",
+    "art/source/peoples/demons/look_06_boar_netherborn.png",
+    "art/source/peoples/demons/look_07_bat_faced.png",
+    "art/source/peoples/demons/look_08_pact_changed.png",
+    "art/source/peoples/demons/look_09_bull_sun_rim.png",
+    "art/source/peoples/demons/look_10_ancient_scholar.png",
+    "art/source/peoples/demons/look_11_shachihata.png",
+    "art/source/peoples/demons/look_12_new_fallen.png"
+   ],
+   "basis": "owner answer 257 (27 November 2026): the twelve medieval-fantasy demon portraits pass; answers 221, 231, 255; K117; full-body looks art/source/peoples/demons/ (peoples lane)",
+   "anatomy": "a demon of Aoaz, a corrupted immortal remade in the Nether's fire, never a man: an inhuman skull of its own kind (goat, boar, bull, bat, beaked, bare bone, or a ruined fallen-angel's face), sunken burning eyes, a lipless mouth of broken fangs kept closed or bared, horns or none, withered, cracked or charred hide over the bone, a gaunt body for the many and a vast fat ancient body for the lords; every demon different in skull, horns, hide, build and age",
+   "must_not": "never a red-skinned muscular man, never a handsome face with horns, never a human with make-up, never a tongue shown out of the mouth, never modern clothing (coats, collars, buttons, eyewear), never a cartoon or game-art finish, never ten versions of one red skull face, never a human face with recoloured skin",
+   "body_looks": [
+    "art/source/peoples/demons/look_01_card47.png",
+    "art/source/peoples/demons/look_02_card48.png",
+    "art/source/peoples/demons/look_03_goat_skull.png",
+    "art/source/peoples/demons/look_04_demon_lord.png",
+    "art/source/peoples/demons/look_05_beaked.png",
+    "art/source/peoples/demons/look_06_boar_netherborn.png",
+    "art/source/peoples/demons/look_07_bat_faced.png",
+    "art/source/peoples/demons/look_08_pact_changed.png",
+    "art/source/peoples/demons/look_09_bull_sun_rim.png",
+    "art/source/peoples/demons/look_10_ancient_scholar.png",
+    "art/source/peoples/demons/look_11_shachihata.png",
+    "art/source/peoples/demons/look_12_new_fallen.png"
+   ]
+  },
+  {
+   "name": "Devils",
+   "match": "devils?|devilish",
+   "look": "one kind only, the kind of the owner's devil card: gaunt skeletal beings of grey bone-coloured skin stretched over skull and ribs, great curving ram horns, a lipless grin of fangs, sunken burning eyes, enormous torn bat wings spread wide, a long thin tail, twenty to thirty metres tall; the great wings, horns and size always at full strength, never reduced; never goat, bat, bull or beaked species",
+   "anchors": [
+    "art/source/peoples/devils/look_full_01.png",
+    "art/source/peoples/devils/look_full_02.png",
+    "art/source/peoples/devils/field_01.png",
+    "art/source/peoples/devils/field_02.png",
+    "art/source/peoples/devils/field_03.png",
+    "art/source/peoples/devils/field_04.png",
+    "art/source/peoples/devils/field_05.png",
+    "art/source/peoples/devils/field_06.png",
+    "art/source/peoples/devils/look_01_full.png"
+   ],
+   "body_looks": [
+    "art/source/peoples/devils/look_full_01.png",
+    "art/source/peoples/devils/look_full_02.png",
+    "art/source/peoples/devils/field_01.png",
+    "art/source/peoples/devils/field_02.png",
+    "art/source/peoples/devils/field_03.png",
+    "art/source/peoples/devils/field_04.png",
+    "art/source/peoples/devils/field_05.png",
+    "art/source/peoples/devils/field_06.png"
+   ],
+   "anatomy": "a devil, a corrupted Lesser Spirit: a gaunt skeletal body of grey bone-coloured skin stretched tight over the skull and ribs, great curving ram horns, a lipless grin of long fangs, sunken burning eyes, enormous torn leathery bat wings spread wide, a long thin tail, twenty to thirty metres tall with tiny men, towers or trees for scale",
+   "must_not": "never another species (goat, bat, bull, beaked), never wings or horns shrunk, folded small or cropped, never a red muscular demon, never a man with horns, never a human face with recoloured skin",
+   "basis": "owner answer 280 (27 November 2026): devil whole-figure studies 3 and 4 pass; one kind only (answer 262), wings, horns and size at full strength; owner answer 301 (28 November 2026): the people fields pass (\"yes, all are good\"); owner answers 331 to 346 (28 November 2026): the cinematic pass passes and replaces the field pictures; full-body looks art/source/peoples/devils/ (peoples lane)"
+  },
+  {
+   "name": "Hobgoblins",
+   "match": "hobgoblins?",
+   "look": "the big brutish kin of goblins, as in their two accepted portraits (the owner's card and the warren king): broad, heavy goblinoid heads, long pointed ears swept out, broad squashed noses, small mean eyes, warty leathery hide of dull brown to rust; aprons, hides, horned iron and crude finery; never a World of Warcraft orc",
+   "anchors": [
+    "art/source/peoples/hobgoblins/look_01_card.png",
+    "art/source/peoples/hobgoblins/look_03_warren_king.png",
+    "art/source/peoples/hobgoblins/look_full_01.png",
+    "art/source/peoples/hobgoblins/look_full_02.png",
+    "art/source/peoples/hobgoblins/field_01.png",
+    "art/source/peoples/hobgoblins/field_02.png",
+    "art/source/peoples/hobgoblins/field_03.png",
+    "art/source/peoples/hobgoblins/field_04.png",
+    "art/source/peoples/hobgoblins/field_05.png",
+    "art/source/peoples/hobgoblins/field_06.png"
+   ],
+   "basis": "owner answers 262 and 280 (27 November 2026): hobgoblin portraits 1 and 3 and whole-figure studies 1 and 2 pass; owner answer 301 (28 November 2026): the people fields pass (\"yes, all are good\"); full-body looks art/source/peoples/hobgoblins/ (peoples lane)",
+   "anatomy": "a hobgoblin, about a man's height but far broader, a big round belly, long heavy arms: a large broad goblinoid head on a thick neck, long pointed ears swept out to the sides, a broad squashed nose, small mean eyes under a heavy brow, warty leathery hide of dull brown to rust",
+   "must_not": "never a World of Warcraft orc (no square tusked jaw, no glossy red-orange skin, no orc proportions), never a human soldier with a helmet, never a large goblin, never a human face with recoloured skin",
+   "body_looks": [
+    "art/source/peoples/hobgoblins/look_01_card.png",
+    "art/source/peoples/hobgoblins/look_03_warren_king.png",
+    "art/source/peoples/hobgoblins/look_full_01.png",
+    "art/source/peoples/hobgoblins/look_full_02.png",
+    "art/source/peoples/hobgoblins/field_01.png",
+    "art/source/peoples/hobgoblins/field_02.png",
+    "art/source/peoples/hobgoblins/field_03.png",
+    "art/source/peoples/hobgoblins/field_04.png",
+    "art/source/peoples/hobgoblins/field_05.png",
+    "art/source/peoples/hobgoblins/field_06.png"
+   ]
+  },
+  {
+   "name": "Mycids",
+   "match": "mycids?|mushroom[- ]folk",
+   "look": "the mycids, monsters of fungus, as in their three accepted looks: the earthstar walker (a cracked puffball body on split ray-legs, wet pores for eyes), the veiled stalk (a drooping cap whose gills shadow the face, a lace net veil, a ringed stalk-body on a cup-shaped volva, root-thread fingers) and the bracket elder (stacked ochre and orange shelf fungi, bleeding-tooth droplets, black club fungi on the back); mycelium threads trailing into the soil, drifting spores",
+   "anchors": [
+    "art/source/peoples/mycids/look_01_earthstar.png",
+    "art/source/peoples/mycids/look_02_veiled_stalk.png",
+    "art/source/peoples/mycids/look_03_bracket_elder.png"
+   ],
+   "basis": "owner answer 288 (27 November 2026): all three mycid studies pass; full-body looks art/source/peoples/mycids/ (peoples lane)",
+   "anatomy": "a mycid, fungus first: a body of fungal tissue (puffball, cap and stalk, or stacked shelf fungi) with no human skull, face, torso or limbs beneath; eyes absent or a few wet pores or droplets; mouth absent or a split in the gills; white mycelial threads trailing into the soil; spore clouds",
+   "must_not": "never a human with mushrooms on it, never a man under a cap, never armour with fungus growing on it, never a plain mushroom with a cute face",
+   "body_looks": [
+    "art/source/peoples/mycids/look_01_earthstar.png",
+    "art/source/peoples/mycids/look_02_veiled_stalk.png",
+    "art/source/peoples/mycids/look_03_bracket_elder.png"
+   ]
+  },
+  {
+   "name": "Baelim",
+   "match": "Baelim|tree[- ]people",
+   "look": "walking stands of bark and needle with faces of split bark, eyes of amber light and crowns of living branches; never men in bark costumes",
+   "anchors": [
+    "art/source/peoples/baelim/look_01.png",
+    "art/source/peoples/baelim/look_02.png",
+    "art/source/peoples/baelim/look_03.png",
+    "art/source/peoples/baelim/look_04.png",
+    "art/source/peoples/baelim/look_05.png",
+    "art/source/peoples/baelim/look_06.png",
+    "art/source/portraits/v5/tree_people/tree_people_baelim_none_1.png"
+   ],
+   "basis": "owner answer 303 (28 November 2026): the Baelim after his card, the proper yeti and the earthy small folk pass; full-body looks art/source/peoples/baelim/ (peoples lane)",
+   "anatomy": "BAELIM SHEET, the tree people of the Aenor Forest, drawn mostly after the owner's own card (the first reference picture, and its repaint in the second) (owner answer 288: 'they must look like my drawing mostly'): a massive heavy humanoid built of thick plates and segments of living conifer bark (red cedar-brown, grey pine or dark spruce bark), huge rounded shoulders and arms, short thick legs with flat stump feet, moss and shelf fungus in the seams; a blocky head of bark set into the shoulders, with a heavy brow plate, deep-cut glowing amber-yellow eyes and a wide glowing amber mouth-slit, no nose or a short bark ridge; real living conifers (firs, pines, spruce) and broken dead branches growing from the head and shoulders as its crown, never a leafy bush and never a wig of leaves; ten to fifteen metres tall, tiny men for scale. Never an ent (no long bark-man face, no beard of moss, no slender tree-man), never a walking tree without a body. Each Baelim its own individual: age, bark, crown, moss, scars and build differ.",
+   "must_not": null,
+   "body_looks": [
+    "art/source/peoples/baelim/look_01.png",
+    "art/source/peoples/baelim/look_02.png",
+    "art/source/peoples/baelim/look_03.png",
+    "art/source/peoples/baelim/look_04.png",
+    "art/source/peoples/baelim/look_05.png",
+    "art/source/peoples/baelim/look_06.png"
+   ]
+  },
+  {
+   "name": "Lake Aenoran men",
+   "men": "lake_aenoran",
+   "match": "Aenorans?|Lake Aenoran|men of Aenor|men of Parim|Parimese",
+   "look": "farmers, bargemen and scribes of the Great Lake, the best-fed folk of Aoaz, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_lake_aenoran_female_1_k118.png",
+    "art/source/portraits/v5/men/men_lake_aenoran_female_2_k118.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "Mirolon men",
+   "men": "mirolon_wardens",
+   "match": "Mirolon(?:i|ese)?",
+   "look": "wardens of the lake and the northern passes, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_mirolon_wardens_female_1_k118.png",
+    "art/source/portraits/v5/men/men_mirolon_wardens_male_1.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "Winter-Crown men",
+   "men": "winter_crown",
+   "match": "Winter[- ]Crown|Coldor(?:i|ic)?|Coldic",
+   "look": "the Winter Crown of the Cold Lands and its clan-fire keepers, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_winter_crown_male_7_k118.png",
+    "art/source/portraits/v5/men/men_winter_crown_male_1.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "Noric men",
+   "men": "noris_riders",
+   "match": "Noric|Norisi|men of Noris|Noris (?:riders?|men|lords?|well-lords?)",
+   "look": "camel warriors of the Noris desert, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_noris_riders_male_1_k118.png",
+    "art/source/portraits/v5/men/men_noris_riders_male_10.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "Leren men",
+   "men": "leren_sea_kings",
+   "match": "Leren(?:ese)?|Lerendor(?:i|ian)?",
+   "look": "sea-lords of the Narrow Strait, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_leren_sea_kings_male_1_k118.png",
+    "art/source/portraits/v5/men/men_leren_sea_kings_male_10.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "Zilin men",
+   "men": "zilin_pilgrims",
+   "match": "Zilin(?:ese)?",
+   "look": "keepers of the pilgrim hostels in the Zilin Hills, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_zilin_pilgrims_male_1.png",
+    "art/source/portraits/v5/men/men_zilin_pilgrims_male_2.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "Buldor men",
+   "men": "buldor_companies",
+   "match": "Buldor(?:i|an)?",
+   "look": "hired companies of Buldor, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_buldor_companies_male_1_k118.png",
+    "art/source/portraits/v5/men/men_buldor_companies_male_2.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "White-Loch men",
+   "men": "white_loch_folk",
+   "match": "White[- ]Loch",
+   "look": "coldic ice-clans, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_white_loch_folk_male_1_k118.png",
+    "art/source/portraits/v5/men/men_white_loch_folk_male_2_k118.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "Semposi men",
+   "men": "gektor_household",
+   "match": "Semposi|Sempos|Gektor",
+   "look": "the hill-folk of Sempos in the Corogon Highlands: olive-growers, pressers, scribes and carters, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_gektor_household_male_1.png",
+    "art/source/portraits/v5/men/men_gektor_household_male_2.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "River-King men",
+   "men": "river_kings",
+   "match": "River[- ]Kings?",
+   "look": "kings of the river lands, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_river_kings_male_10.png",
+    "art/source/portraits/v5/men/men_river_kings_male_8.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "Steppe Rider men",
+   "men": "steppe_rider",
+   "match": "steppe[- ]riders?|Konori|Hunhun",
+   "look": "horse-lords of Konori and Hunhun, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_steppe_rider_male_1_k118.png",
+    "art/source/portraits/v5/men/men_steppe_rider_male_6_k118.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "Vale-Folk men",
+   "men": "vale_folk",
+   "match": "Vale[- ]folk|Kingson(?:ese)?",
+   "look": "watch-families of the ringed vale of Kingson and the South Pass, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_vale_folk_male_1_k118.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "Selen men",
+   "men": "selen_ranger",
+   "match": "Selen(?:ese)?",
+   "look": "rangers of the Selen woods, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_selen_ranger_male_1_k118.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "Melkgard men",
+   "men": "melkgard_warlords",
+   "match": "Melkgard(?:i|ian)?",
+   "look": "warlords of the iron forts, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_melkgard_warlords_male_1_k118.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "March-Folk men",
+   "men": "march_folk",
+   "match": "March[- ]folk",
+   "look": "free farmers of the southern marches, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_march_folk_male_1_k118.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "Ice Clan men",
+   "men": "ice_clans",
+   "match": "ice[- ]clans?",
+   "look": "reindeer clans and sled-bands of the Cold Lands, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_ice_clans_male_1_k118.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "Gunwyn men",
+   "men": "gunwyn_clans",
+   "match": "Gunwyn(?:i|ian)?",
+   "look": "hill clans of Gunwyn, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_gunwyn_clans_male_1_k118.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "Girdon men",
+   "men": "girdon_wardens",
+   "match": "Girdon(?:i|ian)?",
+   "look": "ford-wardens and bridge-towns of the Girdon rivers, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_girdon_wardens_male_6_k118.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "Dondor men",
+   "men": "dondor_brutes",
+   "match": "Dondor(?:i|ian)?",
+   "look": "clan-moot kings and iron-halls of Dondor, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_dondor_brutes_male_1_k118.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "Caravan men",
+   "men": "caravan_princes",
+   "match": "Stabilo|Stabiline|caravan[- ]princes?",
+   "look": "merchant houses of Stabilo, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_caravan_princes_male_1_k118.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "Ergosi men",
+   "men": "devil_bound",
+   "match": "Ergosi|Ergos",
+   "look": "the devil-bound thralls of the Ergos caldera, as in their portrait: weathered, lined faces and their own dress",
+   "anchors": [
+    "art/source/portraits/v5/men/men_devil_bound_male_1.png",
+    "art/source/portraits/v5/men/men_devil_bound_male_2.png"
+   ],
+   "basis": "the accepted portraits, owner answer 221 (23 November 2026): every people drawn as its portraits, plainly non-human where it is not men"
+  },
+  {
+   "name": "Esiroth",
+   "match": "Esiroth|horse-folk|centaurs?|Rhumar(ae)?",
+   "look": "centaurs: a human head and torso on a horse's body, the horse-folk of the Rhumarae plateau, as in the passed looks",
+   "anchors": [
+    "art/source/peoples/esiroth/look_01.png",
+    "art/source/peoples/esiroth/look_02.png",
+    "art/source/peoples/esiroth/look_03.png",
+    "art/source/peoples/esiroth/look_04.png",
+    "art/source/peoples/esiroth/look_05.png",
+    "art/source/peoples/esiroth/look_06.png",
+    "art/source/peoples/esiroth/look_07.png",
+    "art/source/peoples/esiroth/look_08.png",
+    "art/source/peoples/esiroth/look_09.png"
+   ],
+   "basis": "owner answers 331-346 and 356-371 (answer 356: all nine Esiroth options pass as the people's look range); full-body looks art/source/peoples/esiroth/ (peoples lane)",
+   "body_looks": [
+    "art/source/peoples/esiroth/look_01.png",
+    "art/source/peoples/esiroth/look_02.png",
+    "art/source/peoples/esiroth/look_03.png",
+    "art/source/peoples/esiroth/look_04.png",
+    "art/source/peoples/esiroth/look_05.png",
+    "art/source/peoples/esiroth/look_06.png",
+    "art/source/peoples/esiroth/look_07.png",
+    "art/source/peoples/esiroth/look_08.png",
+    "art/source/peoples/esiroth/look_09.png"
+   ]
+  },
+  {
+   "name": "Shemaar",
+   "match": "Shemaar|sphinx(es)?",
+   "look": "sphinxes: grave human faces on lion bodies with eagle wings, of Dwaarqaad only",
+   "anchors": [
+    "art/source/peoples/shemaar/look_01.png"
+   ],
+   "basis": "owner answers 331-346 and 356-371 (answer 357: option 1 sets the Shemaar look); full-body looks art/source/peoples/shemaar/ (peoples lane)",
+   "body_looks": [
+    "art/source/peoples/shemaar/look_01.png"
+   ]
+  },
+  {
+   "name": "Baazir",
+   "match": "Baazir|roc[- ]riders?|raabaaz",
+   "look": "men who ride the raabaaz, a great bird of prey about four times a man's height; only the bird is non-human",
+   "anchors": [
+    "art/source/peoples/baazir/look_01.png"
+   ],
+   "basis": "owner answers 331-346 and 356-371 (answer 358: option 1 (v2) sets the Baazir look); full-body looks art/source/peoples/baazir/ (peoples lane)",
+   "body_looks": [
+    "art/source/peoples/baazir/look_01.png"
+   ]
+  },
+  {
+   "name": "Kaathrel",
+   "match": "Kaathrel|Ushkaal|living threads?",
+   "look": "faceless columns of living golden thread in the Obmi jungle, a man's height or more",
+   "anchors": [
+    "art/source/peoples/kaathrel/look_06.png"
+   ],
+   "basis": "owner answers 331-346 and 356-371 (answer 359: option 6 sets the Kaathrel look; the study is the ushkaal look page); full-body looks art/source/peoples/kaathrel/ (peoples lane)",
+   "body_looks": [
+    "art/source/peoples/kaathrel/look_06.png"
+   ]
+  },
+  {
+   "name": "Nurioth",
+   "match": "Nurioth|salamander[- ]folk",
+   "look": "the low salamander body throughout, broad flat heads, grave closed mouths",
+   "anchors": [
+    "art/source/peoples/nurioth/look_02.png",
+    "art/source/peoples/nurioth/look_03.png",
+    "art/source/peoples/nurioth/look_04.png",
+    "art/source/peoples/nurioth/look_06.png"
+   ],
+   "basis": "owner answers 331-346 and 356-371 (answer 360: the low-bodied options 2, 3, 4 and 6 set the Nurioth look); full-body looks art/source/peoples/nurioth/ (peoples lane)",
+   "body_looks": [
+    "art/source/peoples/nurioth/look_02.png",
+    "art/source/peoples/nurioth/look_03.png",
+    "art/source/peoples/nurioth/look_04.png",
+    "art/source/peoples/nurioth/look_06.png"
+   ]
+  },
+  {
+   "name": "Chorwyn",
+   "match": "Chorwyn|satyr(s)?",
+   "look": "satyrs of Laisura: a human upper body on goat legs with hooves, small horns, pointed ears and weathered, unhandsome faces, never a goat's head; their one realm is Laisura",
+   "anchors": [
+    "art/source/peoples/chorwyn/look_01.png",
+    "art/source/peoples/chorwyn/look_02.png",
+    "art/source/peoples/chorwyn/look_03.png",
+    "art/source/peoples/chorwyn/look_04.png",
+    "art/source/peoples/chorwyn/look_05.png",
+    "art/source/peoples/chorwyn/look_06.png"
+   ],
+   "basis": "owner answers 331-346 and 356-371 (answer 337: \"Yes, this form\" passes the Chorwyn form in all six options of chorwyn_look_page.jpg; Laisura only); full-body looks art/source/peoples/chorwyn/ (peoples lane)",
+   "body_looks": [
+    "art/source/peoples/chorwyn/look_01.png",
+    "art/source/peoples/chorwyn/look_02.png",
+    "art/source/peoples/chorwyn/look_03.png",
+    "art/source/peoples/chorwyn/look_04.png",
+    "art/source/peoples/chorwyn/look_05.png",
+    "art/source/peoples/chorwyn/look_06.png"
+   ],
+   "anatomy": "a goat-legged wild folk with a long face, curved ram-like horns, goat ears, slit-pupil yellow eyes, a shaggy beard, fur on the shoulders and chest and a wide grin",
+   "must_not": "never a goat's head, never a handsome satyr with a human face, never a man with fake horns, never a devil"
+  },
+  {
+   "name": "Rudthel",
+   "match": "Rudthel",
+   "look": "blood nobles of Neelkarun's blood house: gaunt, ashen, corpse-like, red-rimmed eyes, never handsome and never living-flushed",
+   "anchors": [
+    "art/source/peoples/rudthel/look_01.png",
+    "art/source/peoples/rudthel/look_02.png",
+    "art/source/peoples/rudthel/look_03.png",
+    "art/source/peoples/rudthel/look_04.png",
+    "art/source/peoples/rudthel/look_05.png",
+    "art/source/peoples/rudthel/look_06.png"
+   ],
+   "basis": "owner answers 331-346 and 356-371 (answer 334: the Rudthel look study passes; faces are varied more when their portraits scale); full-body looks art/source/peoples/rudthel/ (peoples lane)",
+   "body_looks": [
+    "art/source/peoples/rudthel/look_01.png",
+    "art/source/peoples/rudthel/look_02.png",
+    "art/source/peoples/rudthel/look_03.png",
+    "art/source/peoples/rudthel/look_04.png",
+    "art/source/peoples/rudthel/look_05.png",
+    "art/source/peoples/rudthel/look_06.png"
+   ],
+   "anatomy": "an ancient blood noble: the gaunt, sunken, desiccated face of a very old dead man with a long narrow human skull, a nose worn down to a narrow ridge with two slit nostrils, large sunken ink-black eyes with red rims, thin bloodless lips drawn back from two long fangs, ashen blue-white skin with dark veins showing, small ears pressed flat and a thin cord-like neck; clearly a corpse-like human face, not a smooth alien head, never a living flush and never a handsome face",
+   "must_not": "never a handsome or living-flushed face, never a Dracula-style count, never a smooth alien head"
+  },
+  {
+   "name": "Tiruun",
+   "match": "Tiruun",
+   "look": "frost giants of Oraunos, the fourth giant people: squat, the shortest and widest of the giant peoples, as wide as tall at the shoulders",
+   "anchors": [
+    "art/source/peoples/tiruun/look_01.png",
+    "art/source/peoples/tiruun/look_02.png",
+    "art/source/peoples/tiruun/look_03.png",
+    "art/source/peoples/tiruun/look_04.png",
+    "art/source/peoples/tiruun/look_05.png",
+    "art/source/peoples/tiruun/look_06.png"
+   ],
+   "basis": "owner answers 331-346 and 356-371 (answer 333: the Tiruun look study passes; faces are varied more when their portraits scale; answer 300); full-body looks art/source/peoples/tiruun/ (peoples lane)",
+   "body_looks": [
+    "art/source/peoples/tiruun/look_01.png",
+    "art/source/peoples/tiruun/look_02.png",
+    "art/source/peoples/tiruun/look_03.png",
+    "art/source/peoples/tiruun/look_04.png",
+    "art/source/peoples/tiruun/look_05.png",
+    "art/source/peoples/tiruun/look_06.png"
+   ],
+   "anatomy": "a squat frost giant, the shortest and widest of the giant peoples, four or five times a man and as wide as tall at the shoulders: a short thick neck sunk in a ridge of muscle; a wide flat-topped skull like an anvil, the face a slab wider than it is long; a thick straight brow shelf frost-whitened at its edge; narrow slit eyes under heavy hooded lids, set far apart, dark brown to black; a short upturned nose with a thick fleshy tip blackened by frostbite; a wide thin-lipped mouth-slit, a square jaw; small ears tucked close, rimmed with iron toll-rings; dark slate to blue-black hide, thick and creased, with pale frost-scars and coarse grey-black hair like a pelt over the shoulders and back",
+   "must_not": "never a tall lean giant, never the anatomy of the other giant peoples, never a man with frost added"
+  },
+  {
+   "name": "Suunaq",
+   "match": "Suunaq|scorpion (folk|nomad)s?",
+   "look": "scorpion dune nomads of Atssuun: a hard sand-coloured chitin face, four small black eyes, two curved mandibles, a veil of cloth and the barbed tail curling over one shoulder",
+   "anchors": [
+    "art/source/peoples/suunaq/look_01.png",
+    "art/source/peoples/suunaq/look_02.png",
+    "art/source/peoples/suunaq/look_03.png",
+    "art/source/peoples/suunaq/look_04.png",
+    "art/source/peoples/suunaq/look_05.png",
+    "art/source/peoples/suunaq/look_06.png"
+   ],
+   "basis": "owner answers 331-346 and 356-371 (answer 335: the Suunaq look study passes; number 2 is its v2, the human-looking abdomen made chitin); full-body looks art/source/peoples/suunaq/ (peoples lane)",
+   "body_looks": [
+    "art/source/peoples/suunaq/look_01.png",
+    "art/source/peoples/suunaq/look_02.png",
+    "art/source/peoples/suunaq/look_03.png",
+    "art/source/peoples/suunaq/look_04.png",
+    "art/source/peoples/suunaq/look_05.png",
+    "art/source/peoples/suunaq/look_06.png"
+   ],
+   "anatomy": "a scorpion dune nomad with a hard sand-coloured chitin face, four small black eyes, two curved mandibles at the mouth, a veil of cloth and the barbed tail curling over one shoulder",
+   "must_not": "never a man in a scorpion costume, never a giant insect with a human face"
+  },
+  {
+   "name": "Nyelith",
+   "match": "Nyelith|drowned dead",
+   "look": "the drowned dead of the Cursed Square: blank faces, rotted mail and dripping cloth",
+   "anchors": [
+    "art/source/peoples/nyelith/look_01.png"
+   ],
+   "basis": "owner answers 344 and 381 (answer 381: option 1, the rotted mail shirt and harbour by moonlight, is the approved Nyelith look; answer 344: the drowned dead only); full-body looks art/source/peoples/nyelith/ (peoples lane)",
+   "body_looks": [
+    "art/source/peoples/nyelith/look_01.png"
+   ],
+   "anatomy": "a ghost of the drowned: a translucent pale blue-grey figure whose outlines fade at the edges into water, water dripping from the face and hair, hollow dark eyes, clothes from many ages; the face is blurred and plain, with no lips, lashes or jewellery and no clear sex",
+   "must_not": "never a pale living man, never a skeleton or a bare skull, never a grinning ghost, never a fish-head or a sea-monster, never a glowing halo, never a crown; the drowned dead only"
+  },
+  {
+   "name": "Tholmis",
+   "match": "Tholmis|golems?|made things|kaar",
+   "look": "Tholmis makers in painted medieval dress, and their golems of irregular kiln-fired clay and stone with their own anatomy, rune eyes and a seal-word on the brow, never block-shaped",
+   "anchors": [
+    "art/source/peoples/tholmis/look_01.png",
+    "art/source/peoples/tholmis/look_04.png"
+   ],
+   "basis": "owner answers 346, 380 and 388 (answer 388: round-two options 1 (the maker) and 4 (the golem with yoke and water jars) are the Tholmis look; answer 380: round one fails, round two redrawn; answer 346: the Kaar become the Tholmis golem works); full-body looks art/source/peoples/tholmis/ (peoples lane)",
+   "body_looks": [
+    "art/source/peoples/tholmis/look_01.png",
+    "art/source/peoples/tholmis/look_04.png"
+   ],
+   "anatomy": "a golem of the Kaar: a rough slab of sand-packed stone, clay or black iron plate with a blunt blocky head and no neck, no nose or mouth, two glowing rune-lit eye slits cut straight into the slab and a seal-word cut into the brow; a worn, crude, made thing with chisel marks, cracks and crumbling edges, never a polished or articulated armour",
+   "must_not": "never a block-shaped golem with a box head, never a golem with a human face, never a photo-real maker, never a fleur-de-lis or real-world emblem on a golem"
+  },
+  {
+   "name": "Mukrom",
+   "match": "Mukroms?|mukkahrom",
+   "look": "small bat-winged cave beasts waist- to shoulder-high to a man: a huge brown two-lobed head, yellow-green slit eyes, a fang-filled mouth, a fur ruff and hip band, thin clawed arms separate from torn grey wings, bird legs with a spur",
+   "basis": "owner answers 350, 362 and 387 (answer 387: option 1, the spearman beside the beast at the snowy cave mouth, is the approved Mukrom look; answer 362: make them look more like the owner's initial drawing; answer 350: the Mukrom are the beast people of the Galleries); full-body looks art/source/peoples/mukrom/ (peoples lane)",
+   "body_looks": [
+    "art/source/peoples/mukrom/look_01.png"
+   ],
+   "anchors": [
+    "art/source/peoples/mukrom/look_01.png"
+   ],
+   "anatomy": "a mukrom of the Galleries: a small bat-like cave beast, 1.2 metres tall beside a grown man of 1.8 metres, with a huge brown two-lobed head, two enormous yellow-green eyes with black slit pupils and an oversized mouth of large cream fangs filling the lower half of the head; a thin brown sinewy torso, a brown fur ruff at the neck and a brown fur band at the hips; long thin clawed arms separate from the wings; short bird-like legs with taloned feet and a curved spur between the legs; wide grey membrane wings on brown bones, torn and holed along the trailing edges; skin brown, eyes yellow-green",
+   "must_not": "never a human face on the beast, never a dragon, griffin, demon, devil or gargoyle, never a cartoon bat, never a fluffy or cute creature, never a bird's head, never a smile, never armour or a rider, never green skin or fur, never vaulted or ecclesiastical shapes in the cave"
+  }
+ ]
+}

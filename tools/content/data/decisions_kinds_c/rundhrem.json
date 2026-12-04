@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "groups": [
+  {
+   "tree": "shared_rundhrem",
+   "category": {
+    "id": "zin_kind_rundhrem_deeds",
+    "icon": "GFX_idea_zin_mine_cart",
+    "priority": 5,
+    "name": "Under the Hill",
+    "desc": "The moles keep their accounts in depth: how far the galleries run, what the ore fetches, where the walls are hollow and whether the court dares the day. Each deed is open once its focus is taken, and each one deepens the roads.",
+    "visible": [
+     "has_country_flag = zin_shared_rundhrem_dug"
+    ]
+   },
+   "loc": {
+    "zin_kind_rundhrem_gallery_rested_tt": "No gallery has been dug in the last six months.",
+    "zin_kind_rundhrem_ore_rested_tt": "No cart of ore has been sold in the last six months.",
+    "zin_kind_rundhrem_collapse_rested_tt": "No collapse has been sprung in the last six months.",
+    "zin_kind_rundhrem_day_rested_tt": "The court has not walked in the day in the last year.",
+    "zin_kind_rundhrem_depth_tt": "The roads run to a depth of more than twenty."
+   },
+   "decisions": [
+    {
+     "id": "zin_kind_rundhrem_dig_a_gallery",
+     "icon": "GFX_idea_zin_quarry_stone",
+     "name": "Dig a Gallery",
+     "desc": "A new gallery is begun at the ore face and carried toward the nearest road, shored with timber and lit with a single lamp. It takes a season and leaves the hill a little more hollow.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_rundhrem_roads_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_rundhrem_gallery_rested_tt\n\tNOT = { has_country_flag = zin_kind_rundhrem_gallery_dug }\n}"
+     ],
+     "complete_effect": [
+      "random_owned_state = {\n\tadd_building_construction = {\n\t\ttype = infrastructure\n\t\tlevel = 1\n\t\tinstant_build = no\n\t}\n}",
+      "add_to_variable = { zin_rundhrem_depth = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_rundhrem_chalk_roads }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_rundhrem_blind_roads }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_rundhrem_under_roads }\n\tadd_to_variable = { zin_rundhrem_depth = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_rundhrem_gallery_dug\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8"
+     ]
+    },
+    {
+     "id": "zin_kind_rundhrem_sell_a_cart_of_ore",
+     "icon": "GFX_idea_zin_coin_chest",
+     "name": "Sell a Cart of Ore",
+     "desc": "A cart is weighed, the price is argued over for the proper three hours, and the buyer goes off with ore while the moles go off with arms for the hold.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_rundhrem_ore_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_rundhrem_ore_rested_tt\n\tNOT = { has_country_flag = zin_kind_rundhrem_ore_sold }\n}"
+     ],
+     "complete_effect": [
+      "add_equipment_to_stockpile = {\n\ttype = zin_arms_equipment\n\tamount = 50\n}",
+      "add_to_variable = { zin_rundhrem_depth = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_rundhrem_ore_by_weight }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_rundhrem_ore_by_bargain }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_rundhrem_ore_market }\n\tadd_to_variable = { zin_rundhrem_depth = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_rundhrem_ore_sold\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 6",
+      "modifier = {\n\tadd = 10\n\thas_war = yes\n}"
+     ]
+    },
+    {
+     "id": "zin_kind_rundhrem_spring_a_collapse",
+     "icon": "GFX_idea_zin_fort_wall",
+     "name": "Spring a Collapse",
+     "desc": "A prop is pulled in a tunnel that a besieger has found, and the roof comes down on the digging party. The sappers apologise to the neighbours, and the besieger is advised to dig somewhere else.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_rundhrem_sappers_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_rundhrem_collapse_rested_tt\n\tNOT = { has_country_flag = zin_kind_rundhrem_collapse_sprung }\n}",
+      "has_war = yes"
+     ],
+     "complete_effect": [
+      "army_experience = 10",
+      "add_war_support = 0.05",
+      "if = {\n\tlimit = { has_idea = zin_shared_rundhrem_tunnels_to_the_gate }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_rundhrem_walls_that_settle }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_rundhrem_sap_masters }\n\tadd_to_variable = { zin_rundhrem_depth = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_rundhrem_collapse_sprung\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 0",
+      "modifier = {\n\tadd = 25\n\thas_war = yes\n}"
+     ]
+    },
+    {
+     "id": "zin_kind_rundhrem_walk_in_the_day",
+     "icon": "GFX_idea_zin_sun_flowers",
+     "name": "Walk in the Day",
+     "desc": "The court goes up into the sun in a long line, hand on shoulder, with dark glass on every nose, and looks at what it has been selling to. They come back with headaches and opinions.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_rundhrem_dark_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_rundhrem_day_rested_tt\n\tNOT = { has_country_flag = zin_kind_rundhrem_day_walked }\n}",
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_rundhrem_depth_tt\n\tcheck_variable = { zin_rundhrem_depth > 20 }\n}"
+     ],
+     "complete_effect": [
+      "add_stability = 0.05",
+      "add_to_variable = { zin_rundhrem_depth = 5 }",
+      "set_country_flag = {\n\tflag = zin_kind_rundhrem_day_walked\n\tdays = 365\n}"
+     ],
+     "ai_will_do": [
+      "base = 6"
+     ]
+    }
+   ]
+  }
+ ]
+}

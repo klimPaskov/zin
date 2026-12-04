@@ -1,0 +1,6 @@
+# ZIN's hoi4-imagegen project config.
+# The owner set no fixed cap: start at 16 requests at once, and every sign-out lowers the learned limit by one
+# (answers 193, 205, 206, 209, 210). concurrency_confirmed records his standing confirmation for numbers above 10.
+[providers.chatgpt_login]
+concurrency = 11
+concurrency_confirmed = true

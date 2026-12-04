@@ -1,0 +1,466 @@
+{
+  "plan_id": "plan-4577ad93fd6f7380",
+  "plan_hash": "4577ad93fd6f73800ffc6483b57c446905f9d6e93ee37e8a47d75ebacea98f97",
+  "created": "2026-11-14T01:25:30Z",
+  "request": {
+    "family": "gui_texture",
+    "feature_slug": "zin_einar_watch",
+    "asset": "bg",
+    "brief": "A fully opaque interface background for a map window, 1120 x 584 pixels, in the Chancery style of the style anchor: dark walnut wood body with fine horizontal grain, bronze moulding with small gilt leaf corner ornaments, thin gilt flourishes on the title band (no letters), aged cream vellum reading panels. The style anchor is the look to keep, but its layout is WRONG: do not copy its three round sockets in the bottom row. Compose it with these regions, ALL LEFT EMPTY (no map, no text, no symbols, no sockets or medallions inside them): (1) a title band across the top, about 48 px tall, with a thin pale frost-blue accent strip (4 px) directly under it across the full width; (2) a large empty recessed dark well with a bronze frame at x 24, y 60, 720 x 360 px, its inner area a plain dark recess with no picture; (3) under that well, at x 24, y 436, 720 x 72 px, an empty flat walnut plate with a thin bronze border; (4) an empty action-bar strip at x 24, y 524, 720 x 44 px, walnut with a thin bronze border; (5) a right column starting at x 768 with three empty vellum panels with bronze borders and leaf corners: at y 60 height 176, at y 248 height 184, at y 444 height 124; a narrow bronze divider at x 752 separates the left from the right column. A bronze outer frame runs around the whole window. The bottom row between x 24 and x 744 must contain no round medallions or circles at all, only the flat walnut plate. Keep the composition exactly on these coordinates. No text, letters or numbers anywhere. No map, landmass or water inside the well. No people, animals, guns, crosses, church motifs, railways or modern objects.",
+    "style": null,
+    "references": [
+      {
+        "path": "docs/assets/zin_einar_watch/processed_png/bg-v1-p1.png",
+        "role": "style_anchor"
+      }
+    ],
+    "provider": "chatgpt_login",
+    "model": "gpt-6-luna",
+    "transparent": false,
+    "variants": 1,
+    "budget_usd": null,
+    "quality": null,
+    "canvas": [
+      1120,
+      584
+    ],
+    "texture_kind": "background",
+    "style_pack": "zin_einar_watch_bg"
+  },
+  "asset_id": "zin_einar_watch.bg",
+  "profile": {
+    "id": "gui_texture",
+    "hash": "16fc3dab76328fa60783465808e8962ce4fa52bf7415e3da902f59daa796a908",
+    "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+    "style_pack": "zin_einar_watch_bg"
+  },
+  "canvas": [
+    1120,
+    584
+  ],
+  "source_canvas": null,
+  "frames": 1,
+  "provider": "chatgpt_login",
+  "model": "gpt-6-luna",
+  "quality": null,
+  "generation": {
+    "width": 368,
+    "height": 192,
+    "transparent": false,
+    "aspect": "140:73"
+  },
+  "prompt": {
+    "text": "Create one Hearts of Iron IV GUI texture: A fully opaque interface background for a map window, 1120 x 584 pixels, in the Chancery style of the style anchor: dark walnut wood body with fine horizontal grain, bronze moulding with small gilt leaf corner ornaments, thin gilt flourishes on the title band (no letters), aged cream vellum reading panels. The style anchor is the look to keep, but its layout is WRONG: do not copy its three round sockets in the bottom row. Compose it with these regions, ALL LEFT EMPTY (no map, no text, no symbols, no sockets or medallions inside them): (1) a title band across the top, about 48 px tall, with a thin pale frost-blue accent strip (4 px) directly under it across the full width; (2) a large empty recessed dark well with a bronze frame at x 24, y 60, 720 x 360 px, its inner area a plain dark recess with no picture; (3) under that well, at x 24, y 436, 720 x 72 px, an empty flat walnut plate with a thin bronze border; (4) an empty action-bar strip at x 24, y 524, 720 x 44 px, walnut with a thin bronze border; (5) a right column starting at x 768 with three empty vellum panels with bronze borders and leaf corners: at y 60 height 176, at y 248 height 184, at y 444 height 124; a narrow bronze divider at x 752 separates the left from the right column. A bronze outer frame runs around the whole window. The bottom row between x 24 and x 744 must contain no round medallions or circles at all, only the flat walnut plate. Keep the composition exactly on these coordinates. No text, letters or numbers anywhere. No map, landmass or water inside the well. No people, animals, guns, crosses, church motifs, railways or modern objects.\n\nRequirements:\n- Take the frame, outline and overall form from the style anchor images, not from a fixed family form; the size, transparency, margin and readability requirements here still apply.\n- Take the frame, outline and overall form from the style anchor images, not from a fixed family form; the size, transparency, margin and readability requirements here still apply.\n- The exact size is 1120x584 pixels, and the texture fills it the way the element it is made for does.\n\nStyle:\n- opaque Chancery panel, dark walnut, bronze moulding with gilt leaves, vellum panels, no text\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: text; letters or numbers; a map; portraits; a drawn checkerboard pattern.\n\nProduce exactly one image.\n",
+    "negative": [
+      "text",
+      "letters or numbers",
+      "a map",
+      "portraits",
+      "a drawn checkerboard pattern"
+    ],
+    "sha256": "d0da0854434b6b7768fde8b0c81621bd31c31cf72ef90b6d249ce608a435ff7d"
+  },
+  "references": [
+    {
+      "path": "docs/assets/zin_einar_watch/processed_png/bg-v1-p1.png",
+      "role": "style_anchor",
+      "origin": "project",
+      "sha256": "7f18b129abbe6bc15ef98a3fdb98dfca667aec5e39401ed5099659506fc12242"
+    }
+  ],
+  "style": null,
+  "style_sha256": null,
+  "style_sources": {
+    "family": "gui_texture",
+    "chosen_tier": 3,
+    "tiers": [
+      {
+        "tier": 1,
+        "name": "pinned style",
+        "scanned": true,
+        "found": 0,
+        "chosen": false,
+        "note": "no pinned style profile applies to this family; nothing sent: the request sends its own style anchors (style_mode replace)"
+      },
+      {
+        "tier": 2,
+        "name": "mod asset folder copy",
+        "scanned": true,
+        "found": 0,
+        "chosen": false,
+        "note": "this family has no shelf folder; nothing sent: the request sends its own style anchors (style_mode replace)"
+      },
+      {
+        "tier": 3,
+        "name": "mod assets",
+        "scanned": true,
+        "found": 66,
+        "chosen": true,
+        "note": "used: 66 image(s) measured; nothing sent: the request sends its own style anchors (style_mode replace)"
+      },
+      {
+        "tier": 4,
+        "name": "vanilla",
+        "scanned": false,
+        "found": 0,
+        "chosen": false,
+        "note": "not scanned: a higher tier is used"
+      }
+    ],
+    "send_limit": 4,
+    "method": "descriptors (Lab mean/std, saturation, Sobel edge density, alpha coverage, dark-outline share, 6-bin hue histogram) are standardised; deterministic k-medoids (PAM, no random start, candidates ordered by content hash) picks up to 24 images for statistics and drift. Up to 4 images are sent: a pinned style as ordered; otherwise nation-specific files are left out unless the brief names the country, about half the slots are drawn from the files whose names best match the brief's words and themes and the rest from the family's most style-typical generic files, all seeded by a hash of the family, asset and brief",
+    "chosen": [
+      {
+        "path": "gfx/interface/diplo_action_guarantee_independence_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "mod asset: theme match (action; score 3), drawn from the 8 best of 26 matching gui_texture images by the request seed (not sent: the request sends its own style anchors (style_mode replace))",
+        "sha256": "641b43daef8c03ab9a1fdb3aa4c40556bc3ed27eaee957bc07b3c095c76989c0",
+        "sent_to_provider": false,
+        "used_for_statistics": false
+      },
+      {
+        "path": "gfx/interface/diplo_action_offer_peace_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "mod asset: theme match (action; score 3), drawn from the 8 best of 26 matching gui_texture images by the request seed (not sent: the request sends its own style anchors (style_mode replace))",
+        "sha256": "946f59cc3f9da896835f236975fd15690650228dd41eb20e0f0b46c43fcffa3e",
+        "sent_to_provider": false,
+        "used_for_statistics": false
+      },
+      {
+        "path": "gfx/interface/operational_destruction_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "mod asset: style-typical, drawn from the 33 most typical gui_texture images of 66 by the request seed, the furthest in style from the others of 6 looked at (z 0.57) (not sent: the request sends its own style anchors (style_mode replace))",
+        "sha256": "e345a8a76f955e697fb10888f8315cb12a4779afa7399ac0ea49072b5e8b7431",
+        "sent_to_provider": false,
+        "used_for_statistics": false
+      },
+      {
+        "path": "gfx/interface/air_unit_stats_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "mod asset: style-typical, drawn from the 33 most typical gui_texture images of 66 by the request seed, the furthest in style from the others of 6 looked at (z 0.56) (not sent: the request sends its own style anchors (style_mode replace))",
+        "sha256": "c61740c29b0408a4a3fb023dbda106e8bb50769881a8c0d61512ad39b359f0bb",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/trade_interdiction_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 1 of 24 for gui_texture images (local, never sent)",
+        "sha256": "43c787bdf6846d401b15db8af17e08b30f162b172167d79e2777308878958732",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/diplo_nonagression_pact_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 2 of 24 for gui_texture images (local, never sent)",
+        "sha256": "b119a3719717e3aa964a60528537394941bea157e8422b29bd0ebf9e9fbd2cd7",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/diplo_action_justify_wargoals_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 3 of 24 for gui_texture images (local, never sent)",
+        "sha256": "9971478aa004e35d39adfce647968c5484d3a4c12ff1733c35b38cbeedc830ad",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/army_hq_unit_details_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 5 of 24 for gui_texture images (local, never sent)",
+        "sha256": "ecdddeddecd7dcbb47533e0bebe2eba034066085a34436d6618632b96d4d133b",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/naval_battle_report_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 6 of 24 for gui_texture images (local, never sent)",
+        "sha256": "4860fcaa6cf457fb7f1ca3bacfff2c60e4e65358f79a58b5fd4b78b575c923c0",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/new_exile_hosted_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 7 of 24 for gui_texture images (local, never sent)",
+        "sha256": "738f0330bdb217f4da0b981a03cf6dc88676c8461791183e9f9e0a4fa7b6fc2c",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/diplo_action_expeditionary_force_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 8 of 24 for gui_texture images (local, never sent)",
+        "sha256": "a9ada5b8992f28d71f4bb98a71f3f7c32ffba412b358d712b8e1ce9bc0e2d33f",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/leader_selection_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 9 of 24 for gui_texture images (local, never sent)",
+        "sha256": "eb3b7f434fb60e979efb6c0c8f64e490d81ccf26830d5c97aeb41d1b8de1f2b8",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/army_hq_composition_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 10 of 24 for gui_texture images (local, never sent)",
+        "sha256": "139ec6bc6d66952a4a614785a36d633e6bf07e303557d2bf6c357d2cebb35ea4",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/world_tension_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 11 of 24 for gui_texture images (local, never sent)",
+        "sha256": "15587e6547209b0b077d26107c8e0bf32f08208a65485d80a3801518647d6800",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/diplo_action_foreign_garrison_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 12 of 24 for gui_texture images (local, never sent)",
+        "sha256": "1f3ae06a059ae7f90506a721d8d6b7cd23c79510ebd0d9b133f67577ed161778",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/diplo_action_join_allies_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 13 of 24 for gui_texture images (local, never sent)",
+        "sha256": "50874df4b82ffaea8605c8ea4b4917b58e1dc810a3f9c43160607f9bda3e561a",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/combat_log_info_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 14 of 24 for gui_texture images (local, never sent)",
+        "sha256": "17e6f8495cc0bf558702e4acd971db36769e138896329040fdf352f73221ee2d",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/armortech_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 15 of 24 for gui_texture images (local, never sent)",
+        "sha256": "2d32c0faaf20c2d65d2d47dd457ca70ba6e326b1a13dbc3c310f62c7b016ee8c",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/mass_assault_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 16 of 24 for gui_texture images (local, never sent)",
+        "sha256": "6e83778579e99fc50b8e2847d7212c5ce3eeda58a94b9d0a2ae0c814dab19bbe",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/diplo_action_invite_to_faction_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 17 of 24 for gui_texture images (local, never sent)",
+        "sha256": "7965ac9e277cf381ca5d51ca0c8f48e55bad6f57b7f1148e812d249c57529a39",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/wonderweapons_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 18 of 24 for gui_texture images (local, never sent)",
+        "sha256": "862979481e38323573526d11ad0b741ecf28cb126509c41ff093e61c57bc9aae",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/pol_goal_popup_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 19 of 24 for gui_texture images (local, never sent)",
+        "sha256": "8c6349913610d31fc17ceeb4235298e453373e5b6911bc13bb809d40a9861482",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/event_news_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 20 of 24 for gui_texture images (local, never sent)",
+        "sha256": "a2ed225f6202b71f8fb7188976d6080c4ee7fe9a8defcc1016926997b57ca6e7",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/new_exile_hosted_small_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 21 of 24 for gui_texture images (local, never sent)",
+        "sha256": "b1e16e705ace324124975e195c30197163de2ed5cac47a767c18cb38917abae5",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/army_insignia_selection_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 22 of 24 for gui_texture images (local, never sent)",
+        "sha256": "ee64db1fd6c44d4aaea8945e3d04e377a3167e7b4d5bbf8888e1cf72a7b325ae",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/lobby_right_sidepanel_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 23 of 24 for gui_texture images (local, never sent)",
+        "sha256": "fd543f3150fa708e95a5a1f9a42ca72001b220b61e04f5afc93ad32c1bed9344",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      },
+      {
+        "path": "gfx/interface/matchmaking_browser_bg.dds",
+        "origin": "project",
+        "tier": 3,
+        "reason": "statistics only: medoid 24 of 24 for gui_texture images (local, never sent)",
+        "sha256": "fe030ff8d068d82613a56e1d2de4a603794d4d7f46dea7196a79986097538c6d",
+        "sent_to_provider": false,
+        "used_for_statistics": true
+      }
+    ],
+    "statistics": {
+      "images": 24,
+      "palette": [
+        {
+          "hex": "#0b233c",
+          "name": "dark blue",
+          "share": 0.277
+        },
+        {
+          "hex": "#462619",
+          "name": "brown",
+          "share": 0.183
+        },
+        {
+          "hex": "#272727",
+          "name": "black",
+          "share": 0.085
+        },
+        {
+          "hex": "#3d2216",
+          "name": "brown",
+          "share": 0.065
+        },
+        {
+          "hex": "#341c12",
+          "name": "brown",
+          "share": 0.044
+        },
+        {
+          "hex": "#0d2741",
+          "name": "dark blue",
+          "share": 0.037
+        }
+      ],
+      "saturation": {
+        "mean": 0.573,
+        "std": 0.06
+      },
+      "value": {
+        "mean": 0.298,
+        "std": 0.042
+      },
+      "edge_density": 0.02,
+      "outline_presence": 0.056,
+      "alpha_coverage": 0.931,
+      "margin_px": 0.0,
+      "subject_span": 0.999
+    },
+    "style_paragraph": "Match the mod's existing GUI texture art: moderately saturated, dark palette dominated by dark blue, brown and black; little or no dark outline; smooth, softly shaded surfaces; about 93% of the canvas covered by the subject (measured on 24 images).",
+    "drift": {
+      "images": 66,
+      "p95_leave_one_out": 1.812,
+      "threshold": 1.812,
+      "minimum_threshold": 1.75
+    },
+    "near_duplicate": {
+      "images": 66,
+      "pairs": 2145,
+      "threshold_bits": 25
+    },
+    "notes": []
+  },
+  "style_selection": {
+    "applied": null,
+    "why": "none",
+    "detail": "no style profile applies: none was named, and no profile is marked default or lists this family",
+    "contributions": [],
+    "form_precedence": "caller_references",
+    "form_note": "the request sends its own style anchors: the prompt takes the form and framing from them in place of the family's form sentence, and with style_mode replace (the default) no automatic reference is sent beside them",
+    "style_mode": "replace"
+  },
+  "style_pack": {
+    "name": "zin_einar_watch_bg",
+    "sha256": "c10bb45b882a6892f1194c7d02a448a331b87cfbe26535903592247399d46097",
+    "why": "explicit",
+    "covered": true,
+    "entry": "gui_texture",
+    "look": "opaque Chancery panel, dark walnut, bronze moulding with gilt leaves, vellum panels, no text",
+    "form_override": false,
+    "negative_override": true,
+    "processing": [
+      "fill_canvas"
+    ],
+    "references": [],
+    "detail": "style pack 'zin_einar_watch_bg' (named in the request) applies its entry gui_texture: 0 of its 0 references are sent as style anchors, its look line is added to the style"
+  },
+  "estimate": {
+    "usd_per_call": 0.0,
+    "calls": 1,
+    "usd": 0.0,
+    "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+    "usage_unknown": true,
+    "funding": "plan_quota"
+  },
+  "paths": {
+    "candidate_dir": "docs/assets/zin_einar_watch/source_png",
+    "processed_dir": "docs/assets/zin_einar_watch/processed_png",
+    "preview_dir": "docs/assets/zin_einar_watch/contact_sheets",
+    "prompts_dir": "docs/assets/zin_einar_watch/prompts",
+    "final_files": [
+      "gfx/interface/zin_einar_watch/gui_bg.dds"
+    ],
+    "handoff": "docs/assets/zin_einar_watch/gfx_handoff.md"
+  },
+  "variants": 1,
+  "approvals": [],
+  "warnings": [
+    "style pack 'zin_einar_watch_bg' (named in the request) applies its entry gui_texture: 0 of its 0 references are sent as style anchors, its look line is added to the style"
+  ]
+}

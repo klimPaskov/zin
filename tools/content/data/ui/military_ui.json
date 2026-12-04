@@ -1,0 +1,5853 @@
+{
+ "format": 1,
+ "loc": {
+  "ZIN_CHOOSE_ADMIRAL": "Select an Admiral",
+  "ZIN_CHOOSE_AGENT": "Select an Agent",
+  "ZIN_CHOOSE_LEAGUE_COMMANDER": "Select a League Commander",
+  "ZIN_CHOOSE_DIVISION_COMMANDER": "Select a Divisional Commander",
+  "ZIN_CHOOSE_CAPTURED": "Captured Commanders",
+  "ZIN_NAVAL_RESULT_SURVIVED": "Survived",
+  "ZIN_NAVAL_RESULT_LOST": "Lost",
+  "ZIN_BATTLE_FRONT": "Front",
+  "ZIN_NAVAL_BATTLE_OUT": "Not engaged",
+  "ZIN_NAVAL_BATTLE_RAIDERS": "Raiders",
+  "ZIN_NAVAL_BATTLE_WINGS": "Wings"
+ },
+ "about": "The intelligence agency and intelligence ledger windows (UI overhaul lane W4; K70 lead mapping: intelligence is Chancery). modules/ui_military.mjs writes each override as the installed vanilla file with sprite names swapped: the swap table of data/ui/chancery.json (lane W2) plus the paper and insignia bodies below, which the agency view alone draws. The vellum column is the Chancery reading page. `set` adds keys to named elements: the two section titles sit on the dark Chancery title band, so they take the gold heading colour; `replace` sets them in the label face (hoi_16mbs) instead of the typewriter reading face, which is dark ink for vellum. The officer corps view keeps vanilla's sprites (`windows` empty: nothing is swapped); `copy` mends vanilla's air force academy slot, whose code binds a glow child (air_force_academy_spirit_glow) that the 1.19.4.1 layout lacks, so the engine logs it each time the slot draws: the copy is the air force slot's own glow, placed after the slot's button like the glow of every other slot. `placeholderTexts` empties button texts the engine overwrites (they are not localisation keys) and `templateSprites` gives the division counter template the mod's blank instead of the engine fallback, as data/ui/research_ui.json does. Window repairs (owner review, 6 November 2026): the trade view's land filters are laid out four to a row in a box tall enough for every row, so they no longer run over the sort row; the doctrine view's folder labels take the label face at a width that fits the tab, a Chronicle body lies under the folder tabs so the bar beneath does not show between them; the intelligence branch plates are pale, so their labels are set in the bold label face in reading ink instead of the small typewriter face. `raw` sets a value as written (numbers and position or size blocks), `insert` adds elements first in a container; an element name with `#n` is the n-th of that name. `pictures` are generated pictures fitted to a vanilla slot by slicing and resizing (modules/ui_military.mjs windowPicture): the Great Fairs overview panel shows a painted fair beside the plain cloth that carries its two buttons, where the reskin had left an empty cloth plate. Each doctrine track lies on its own pale ink leaf (a picture per track, so the track name is set in reading ink). No picture lies where the game draws rows (layout pass of 8 November 2026, after the owner's review; targets in docs/plans/ui_overhaul/renders/assembled/windows/): each group of a window sits on its own fitted plate cut from the theme's chrome sheet (GFX_zin_bh_* and GFX_zin_cn_*, data/ui/dialogs.json), inserted first in the window so the vanilla elements draw over it. The trade view retires vanilla's flat backing (trade_back and trade_header moved out of view), draws its counts, Trade Steward row, resource table, land filters, sort row and contract list on five plates and a header band on one 12 px grid, and moves the counts and the steward row to the left margin; the Great Fairs contract list is a framed well with its notice in a plate at its head; each command of the Council of Captains has a stat well under its modifier grid. Pictures are drawn opaque and painted in the muted palette of the event pictures.",
+ "swaps": {
+  "GFX_group_add_leader_bg": "GFX_zin_group_add_leader_bg",
+  "GFX_group_add_marshal_bg": "GFX_zin_group_add_marshal_bg",
+  "GFX_group_add_operative_bg": "GFX_zin_group_add_operative_bg",
+  "GFX_LG_select_group_btn": "GFX_zin_LG_select_group_btn",
+  "GFX_LG_select_group_marshal_btn": "GFX_zin_LG_select_group_marshal_btn",
+  "GFX_group_add_operative_anim": "GFX_zin_group_add_operative_anim",
+  "GFX_tiled_paper_bg": "GFX_zin_cha_reading",
+  "GFX_tiled_paper_flat_bg": "GFX_zin_cha_reading",
+  "GFX_tiled_paper_w_frame_bg": "GFX_zin_cha_reading",
+  "GFX_tiled_window_insigna": "GFX_zin_cha_section"
+ },
+ "overrides": {
+  "interface/notifications/notification.gui": {
+   "min": 0,
+   "note": "The message card (map chrome E, the owner's answer 367; before it option 2, answer 185: \"fix the overalpping like this silver arrow thing and make it more neat when stacked\"). The engine stacks its cards in notification_list, an OverlappingElementsBoxType, each new card maximum_offset lower and drawn over the last, so an older card shows only its top maximum_offset px: the base game's 20 px cut through each card's war icons (the silver arrow tips at its top). Here the card is a vellum scroll (GFX_zin_message_scroll, data/ui/kit.json) and the step is its head (68 px: the top roller, the woad band with both flags and the title, and the gilt rule under it), so a stack shows each older message as a rolled scroll's head above the newest card; the box is 392 px wide and 356 px tall, room for two heads and a card of 220. Its top stays on the base game's line (300 px above its foot at y -244) with the foot moved down to match, and its right edge stands 120 px in from the screen's (the base game's 85): at 1280 x 720 the top bar's lantern housing reaches y 186 from x 1168, and the box's top corner (y 176) would touch it. The card itself is interface/notifications/legacy_message_popup_window.gui.",
+   "layout": {
+    "notification_center": {
+     "size": "{ width = 392 height = 356 }",
+     "position": "{ x = -120 y = -188 }"
+    },
+    "notification_center/maximum_offset": {
+     "position": "{ x = 0 y = 68 }"
+    },
+    "notification_center/maximum_size": {
+     "position": "{ x = 392 y = 356 }"
+    },
+    "notification_center/notification_list": {
+     "size": "{ x = 392 y = 356 }"
+    },
+    "notification_entry": {
+     "size": "{ width = 392 height = 220 }"
+    },
+    "notification_entry/Background": {
+     "quadTextureSprite": "GFX_zin_message_scroll"
+    }
+   }
+  },
+  "interface/notifications/legacy_message_popup_window.gui": {
+   "min": 0,
+   "note": "The message card's face (with interface/notifications/notification.gui), map chrome E (the owner's answer 367: \"the flags should be on the top of the row, not on the reason text\"): the card is the E sheet's message scroll (GFX_zin_message_scroll, 392 x 220). Its woad band (y 28 to 62, x 28 to 364) carries the sender's flag, the title in gold and the receiver's flag, all inside the stack's 68 px head; the message reads in ink on the vellum (y 68 to 192) and the timeout bar (the base game's fixed 322 x 12) runs centred along the vellum's foot above the lower roller. The war icons stood at y 6, where every stacked card's head cut them into the silver arrow tips, and the flag frames are the base game's: they draw the blank. The base game's bottom plate (y 249) lies under the card's foot and draws the blank.",
+   "placeholderTexts": [
+    "Title",
+    "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+   ],
+   "layout": {
+    "message_popup_window/title": {
+     "position": "{ x = 78 y = 34 }",
+     "orientation": null,
+     "maxWidth": 236,
+     "maxHeight": 22,
+     "multiline": null,
+     "text_color_code": "Y"
+    },
+    "message_popup_window/diplo_war_large_icon": {
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "message_popup_window/diplo_war_large_icon2": {
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "message_popup_window/sender_flag": {
+     "position": "{ x = 32 y = 32 }"
+    },
+    "message_popup_window/sender_flag_frame": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "message_popup_window/receiver_flag": {
+     "position": "{ x = -73 y = 32 }"
+    },
+    "message_popup_window/receiver_flag_frame": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "message_popup_window/message": {
+     "position": "{ x = 34 y = 74 }",
+     "maxWidth": 324,
+     "maxHeight": 96,
+     "text_color_code": "b"
+    },
+    "message_popup_window/diplo_popup_bottom": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "message_popup_window/timeout_progressbar": {
+     "position": "{ x = 35 y = 174 }"
+    }
+   }
+  },
+  "interface/theatreselector.gui": {
+   "min": 0,
+   "note": "The theatre cards (theatreselector.gui; the lead, 18 November 2026; kit.md, The theatre cards): the counts beside their marks, 4 px apart, so no number stands unexplained; the cards' grounds and buttons are kit engine entries (data/ui/kit.json).",
+   "layout": {
+    "theatre_selection_entry/name": {
+     "font": "hoi_16mbs"
+    },
+    "strategic_region_item/name": {
+     "font": "hoi_16mbs"
+    },
+    "theater_group_item/orders_group_box": {
+     "position": "{ x = 10 y = 43 }",
+     "size": "{ x = 148 y = 23 }"
+    },
+    "theater_group_item/armies_count_box": {
+     "position": "{ x = 162 y = 46 }",
+     "maxWidth": 24,
+     "format": "=left"
+    },
+    "theater_group_item/attack_combat_btn": {
+     "position": "{ x = 196 y = 43 }",
+     "scale": 0.7
+    },
+    "theater_group_item/attack_combat_count": {
+     "position": "{ x = 224 y = 46 }",
+     "maxWidth": 18,
+     "format": "=left"
+    },
+    "theater_group_item/defence_combat_btn": {
+     "position": "{ x = 250 y = 43 }",
+     "scale": 0.7
+    },
+    "theater_group_item/defence_combat_count": {
+     "position": "{ x = 278 y = 46 }",
+     "maxWidth": 18,
+     "format": "=left"
+    },
+    "theater_group_item/combat_logs_btn": {
+     "position": "{ x = 232 y = 3 }"
+    },
+    "theater_group_item/theater_supply_priority": {
+     "position": "{ x = 210 y = 9 }"
+    },
+    "theater_group_item/name_box": {
+     "size": "{ x = 166 y = 32 }"
+    },
+    "navy_theater_group_item/fleets_box": {
+     "size": "{ x = 222 y = 23 }"
+    },
+    "navy_theater_group_item/ship_count_box": {
+     "position": "{ x = 236 y = 46 }",
+     "format": "=left"
+    },
+    "reserve_navy_theater_group_item/fleets_box": {
+     "size": "{ x = 222 y = 23 }"
+    },
+    "reserve_navy_theater_group_item/ship_count_box": {
+     "position": "{ x = 236 y = 46 }",
+     "format": "=left"
+    },
+    "air_theatre_item/air_groups_box": {
+     "size": "{ x = 222 y = 23 }"
+    },
+    "air_theatre_item/air_wing_count_box": {
+     "position": "{ x = 236 y = 46 }",
+     "format": "=left"
+    }
+   }
+  },
+  "interface/unitview.gui": {
+   "min": 0,
+   "note": "Unit Details (army_division_stats_view) as a real layout in the window kit (the lead, 18 November 2026; docs/assets/interface_r3/source_png/unit_details_reference-v1.png; docs/plans/interface_r3/kit.md, Unit Details): 900 x 560 in the thin frame under the top bar, centred; the identity row, the three tabs over their pane, the officer and the equipment at the right. The army card (army_badge_view) as a real layout in the kit (the lead, 18 November 2026; docs/assets/interface_r3/source_png/army_card_reference-v1.png; kit.md, The army card): 546 x 136, the tray's scale (K185), three lines parted by fine gilt rules, rims only on the portrait seat and on what is pressed.",
+   "raw": {
+    "army_division_stats_view": {
+     "position": "{ x = -450 y = 0 }"
+    }
+   },
+   "underTopBar": [
+    "army_division_stats_view",
+    "armies_view",
+    "army_division_list_view"
+   ],
+   "add": [
+    {
+     "container": "army_division_stats_view",
+     "kind": "plate",
+     "name": "zin_ud_title_plate",
+     "sprite": "kit:title",
+     "size": [
+      360,
+      36
+     ],
+     "position": [
+      270,
+      8
+     ]
+    },
+    {
+     "container": "army_division_stats_view",
+     "kind": "plate",
+     "name": "zin_ud_identity_ground",
+     "sprite": "kit:ground",
+     "size": [
+      840,
+      48
+     ],
+     "position": [
+      30,
+      54
+     ]
+    },
+    {
+     "container": "army_division_stats_view",
+     "kind": "plate",
+     "name": "zin_ud_name_well",
+     "sprite": "kit:well",
+     "size": [
+      272,
+      34
+     ],
+     "position": [
+      180,
+      61
+     ]
+    },
+    {
+     "container": "army_division_stats_view",
+     "kind": "plate",
+     "name": "zin_ud_pane_ground",
+     "sprite": "kit:ground",
+     "size": [
+      548,
+      390
+     ],
+     "position": [
+      30,
+      140
+     ]
+    },
+    {
+     "container": "army_division_stats_view",
+     "kind": "plate",
+     "name": "zin_ud_officer_ground",
+     "sprite": "kit:ground",
+     "size": [
+      280,
+      114
+     ],
+     "position": [
+      590,
+      110
+     ]
+    },
+    {
+     "container": "army_division_stats_view",
+     "kind": "plate",
+     "name": "zin_ud_portrait_seat",
+     "sprite": "kit:well",
+     "size": [
+      68,
+      76
+     ],
+     "position": [
+      598,
+      142
+     ]
+    },
+    {
+     "container": "army_badge_view",
+     "kind": "plate",
+     "name": "zin_card_seat",
+     "sprite": "kit:well",
+     "size": [
+      70,
+      88
+     ],
+     "position": [
+      8,
+      6
+     ],
+     "before": "leader_button"
+    },
+    {
+     "container": "army_division_list_view",
+     "kind": "plate",
+     "name": "zin_dl_ground",
+     "sprite": "kit:ground",
+     "size": [
+      -8,
+      -8
+     ],
+     "position": [
+      8,
+      8
+     ],
+     "before": "select_hq_shortcut_anchor"
+    },
+    {
+     "container": "army_division_list_view/content_window",
+     "kind": "plate",
+     "name": "zin_dl_heads_band",
+     "sprite": "kit:band",
+     "size": [
+      496,
+      22
+     ],
+     "position": [
+      12,
+      49
+     ],
+     "before": "army_group_header"
+    }
+   ],
+   "layout": {
+    "bottom_window/divisions_count": {
+     "position": "{ x = 18 y = -13 }",
+     "maxHeight": 32
+    },
+    "army_division_stats_view": {
+     "size": "{ width = 900 height = 560 }",
+     "orientation": "=center_up"
+    },
+    "army_division_stats_view/unit_stats_bg": {
+     "quadTextureSprite": "GFX_zin_kit_frame_thin"
+    },
+    "army_division_stats_view/unit_title": {
+     "position": "{ x = 286 y = 14 }",
+     "maxWidth": 328,
+     "maxHeight": 24,
+     "font": "hoi_24header",
+     "format": "=centre"
+    },
+    "army_division_stats_view/btn_close": {
+     "position": "{ x = 860 y = 10 }",
+     "quadTextureSprite": "kit:close"
+    },
+    "army_division_stats_view/btn_delete": {
+     "position": "{ x = 824 y = 11 }"
+    },
+    "army_division_stats_view/manpower_icon": {
+     "position": "{ x = 34 y = 13 }"
+    },
+    "army_division_stats_view/current_manpower": {
+     "position": "{ x = 64 y = 17 }",
+     "maxWidth": 64,
+     "format": "=left"
+    },
+    "army_division_stats_view/equipment_icon": {
+     "position": "{ x = 136 y = 18 }"
+    },
+    "army_division_stats_view/equipment_ratio": {
+     "position": "{ x = 162 y = 17 }",
+     "maxWidth": 56
+    },
+    "army_division_stats_view/expeditionary_force_icon": {
+     "position": "{ x = 224 y = 14 }"
+    },
+    "army_division_stats_view/divisions": {
+     "position": "{ x = 38 y = 62 }"
+    },
+    "army_division_stats_view/divisions/expand_button": {
+     "position": "{ x = 0 y = 0 }"
+    },
+    "army_division_stats_view/type_icon": {
+     "position": "{ x = 40 y = 61 }"
+    },
+    "army_division_stats_view/obsolete_template_warning": {
+     "position": "{ x = 42 y = 64 }"
+    },
+    "army_division_stats_view/change_template_icon": {
+     "position": "{ x = 120 y = 69 }"
+    },
+    "army_division_stats_view/template_change_icon": {
+     "position": "{ x = 136 y = 65 }"
+    },
+    "army_division_stats_view/division_name_dropdown": {
+     "position": "{ x = 182 y = 63 }"
+    },
+    "army_division_stats_view/division_name_dropdown/editbox": {
+     "position": "{ x = 10 y = 1 }",
+     "size": "{ x = 232 y = 30 }",
+     "font": "hoi_24header"
+    },
+    "army_division_stats_view/unit_level": {
+     "position": "{ x = 462 y = 65 }"
+    },
+    "army_division_stats_view/experience": {
+     "position": "{ x = 495 y = 69 }",
+     "maxWidth": 120
+    },
+    "army_division_stats_view/unitlist_priority_icon": {
+     "position": "{ x = 846 y = 67 }"
+    },
+    "army_division_stats_view/country_flag": {
+     "position": "{ x = 810 y = 68 }"
+    },
+    "army_division_stats_view/country_flag_frame": {
+     "position": "{ x = 810 y = 68 }"
+    },
+    "army_division_stats_view/foreign_template_flag": {
+     "position": "{ x = 774 y = 68 }"
+    },
+    "army_division_stats_view/colonial_force_flag_frame": {
+     "position": "{ x = 750 y = 67 }"
+    },
+    "army_division_stats_view/exile_force_flag_frame": {
+     "position": "{ x = 750 y = 67 }"
+    },
+    "army_division_stats_view/stats_tab_button": {
+     "position": "{ x = 30 y = 110 }",
+     "spriteType": "GFX_zin_unit_tab"
+    },
+    "army_division_stats_view/history_tab_button": {
+     "position": "{ x = 178 y = 110 }",
+     "spriteType": "GFX_zin_unit_tab"
+    },
+    "army_division_stats_view/template_tab_button": {
+     "position": "{ x = 326 y = 110 }",
+     "spriteType": "GFX_zin_unit_tab"
+    },
+    "army_division_stats_view/info": {
+     "position": "{ x = 30 y = 148 }",
+     "size": "{ width = 548 height = 229 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "army_division_stats_view/info/base_stats": {
+     "position": "{ x = 8 y = 0 }",
+     "size": "{ width = 251 height = 248 }"
+    },
+    "army_division_stats_view/info/base_stats/base_stats_label": {
+     "position": "{ x = 0 y = 0 }",
+     "font": "hoi_18mbs",
+     "maxWidth": 251,
+     "maxHeight": 22
+    },
+    "army_division_stats_view/info/base_stats/stats_grid": {
+     "position": "{ x = 0 y = 24 }",
+     "size": "{ width = 251 height = 100%% }",
+     "slotsize": "{ width = 251 height = 16 }"
+    },
+    "army_division_stats_view/info/combat_stats": {
+     "position": "{ x = 271 y = 0 }",
+     "size": "{ width = 251 height = 216 }"
+    },
+    "army_division_stats_view/info/combat_stats/combat_stats_label": {
+     "position": "{ x = 0 y = 0 }",
+     "font": "hoi_18mbs",
+     "maxWidth": 251,
+     "maxHeight": 22
+    },
+    "army_division_stats_view/info/combat_stats/stats_grid": {
+     "position": "{ x = 0 y = 24 }",
+     "size": "{ width = 251 height = 100%% }",
+     "slotsize": "{ width = 251 height = 16 }"
+    },
+    "army_division_stats_view/info/misc_stats": {
+     "position": "{ x = 271 y = 232 }",
+     "size": "{ width = 251 height = 152 }"
+    },
+    "army_division_stats_view/info/misc_stats/misc_stats_label": {
+     "position": "{ x = 0 y = 0 }",
+     "font": "hoi_18mbs",
+     "maxWidth": 251,
+     "maxHeight": 22
+    },
+    "army_division_stats_view/info/misc_stats/stats_grid": {
+     "position": "{ x = 0 y = 24 }",
+     "size": "{ width = 251 height = 100%% }",
+     "slotsize": "{ width = 251 height = 16 }"
+    },
+    "army_division_stats_view/adjuster_container": {
+     "position": "{ x = 30 y = 420 }"
+    },
+    "army_division_stats_view/composition_icon": {
+     "position": "{ x = 38 y = 387 }"
+    },
+    "army_division_stats_view/armor_softness_icon": {
+     "position": "{ x = 68 y = 392 }"
+    },
+    "army_division_stats_view/softness_ratio_frame": {
+     "position": "{ x = 106 y = 385 }"
+    },
+    "army_division_stats_view/softness": {
+     "position": "{ x = 111 y = 390 }"
+    },
+    "army_division_stats_view/inf_softness_icon": {
+     "position": "{ x = 319 y = 390 }"
+    },
+    "army_division_stats_view/adjuster_container/adjuster_label": {
+     "position": "{ x = 8 y = 0 }",
+     "maxWidth": 300
+    },
+    "army_division_stats_view/adjuster_container/adjuster_stats": {
+     "position": "{ x = 0 y = 20 }",
+     "size": "{ width = 548 height = 90 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "army_division_stats_view/adjuster_container/adjuster_stats/Background": {
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "army_division_stats_view/adjuster_container/adjuster_stats/stats_grid": {
+     "position": "{ x = 8 y = 4 }",
+     "slotsize": "{ width = 84 height = 82 }",
+     "max_slots_horizontal": 6
+    },
+    "army_division_stats_view/history_tab": {
+     "position": "{ x = 30 y = 140 }",
+     "size": "{ width = 548 height = 390 }"
+    },
+    "army_division_stats_view/history_tab/history_entry_container/history_entry_label": {
+     "position": "{ x = 0 y = 8 }",
+     "maxWidth": 260,
+     "maxHeight": 24
+    },
+    "army_division_stats_view/history_tab/history_entry_container/history_kill_count": {
+     "position": "{ x = 260 y = 8 }",
+     "maxWidth": 260
+    },
+    "army_division_stats_view/history_tab/history_entry_container/history_experience_count": {
+     "position": "{ x = 260 y = 28 }",
+     "maxWidth": 260
+    },
+    "army_division_stats_view/history_tab/history_entry_container/scrollbar_background": {
+     "position": "{ x = 508 y = 120 }",
+     "size": "{ x = 18 y = 262 }"
+    },
+    "army_division_stats_view/history_tab/history_entry_container/history_entry_grid": {
+     "position": "{ x = 0 y = 120 }",
+     "size": "{ x = 508 y = 262 }"
+    },
+    "army_division_stats_view/history_tab/history_entry_container/Background_1": {
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "army_division_stats_view/history_tab/history_entry_container/paper_background": {
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "army_division_stats_view/history_tab/history_entry_container/Background": {
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "army_division_stats_view/history_tab/medal_instance_container": {
+     "position": "{ x = 8 y = 52 }",
+     "size": "{ width = 532 height = 64 }"
+    },
+    "army_division_stats_view/history_tab/medal_instance_container/base_medals_label": {
+     "position": "{ x = 0 y = 20 }"
+    },
+    "army_division_stats_view/history_tab/medal_instance_container/medals_grid": {
+     "position": "{ x = 110 y = 2 }",
+     "size": "{ width = 422 height = 60 }"
+    },
+    "army_division_stats_view/template_tab": {
+     "position": "{ x = 30 y = 140 }",
+     "size": "{ width = 548 height = 390 }"
+    },
+    "army_division_stats_view/template_tab/unit_template_tab_bg": {
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "army_division_stats_view/template_tab/unit_template_hq_bg": {
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "army_division_stats_view/template_tab/subunits_hq/hq_modifiers_list/Background": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "army_division_stats_view/commanding_officer_header_list_entry": {
+     "position": "{ x = 590 y = 110 }",
+     "size": "{ width = 280 height = 30 }"
+    },
+    "army_division_stats_view/commanding_officer_header_list_entry/commanding_officer_list_entry_bg": {
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "army_division_stats_view/commanding_officer_title_text": {
+     "position": "{ x = 600 y = 116 }",
+     "maxWidth": 140,
+     "maxHeight": 20
+    },
+    "army_division_stats_view/promote_officer": {
+     "position": "{ x = 746 y = 113 }",
+     "quadTextureSprite": "kit:tablet_small",
+     "size": "{ x = 116 y = 26 }"
+    },
+    "army_division_stats_view/portraittime": {
+     "position": "{ x = 602 y = 146 }"
+    },
+    "army_division_stats_view/commanding_officer": {
+     "position": "{ x = 676 y = 152 }",
+     "maxWidth": 186
+    },
+    "army_division_stats_view/idea_traits": {
+     "position": "{ x = 688 y = 194 }"
+    },
+    "army_division_stats_view/equipment": {
+     "position": "{ x = 590 y = 232 }",
+     "size": "{ width = 280 height = 298 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "army_division_stats_view/equipment/unit_stats_list_bg": {
+     "quadTextureSprite": "kit:ground"
+    },
+    "army_division_stats_view/equipment/equipment_list": {
+     "position": "{ x = 8 y = 8 }"
+    },
+    "stat_equipment_entry": {
+     "size": "{ width = 248 height = 46 }"
+    },
+    "stat_equipment_entry/equipment_variant_bg": {
+     "position": "{ x = 0 y = 1 }",
+     "quadTextureSprite": "kit:row",
+     "spriteType": null,
+     "size": "{ x = 248 y = 44 }"
+    },
+    "stat_equipment_entry/equipment_icon": {
+     "position": "{ x = 40 y = 23 }",
+     "scale": 0.5
+    },
+    "stat_equipment_entry/creator_flag": {
+     "position": "{ x = 76 y = 13 }"
+    },
+    "stat_equipment_entry/equipment_name": {
+     "position": "{ x = 108 y = 2 }",
+     "maxWidth": 76,
+     "maxHeight": 42
+    },
+    "stat_equipment_entry/equipment_amount": {
+     "position": "{ x = 186 y = 2 }",
+     "maxWidth": 54,
+     "maxHeight": 42
+    },
+    "stat_archetype_header_list_entry": {
+     "size": "{ width = 248 height = 28 }"
+    },
+    "stat_archetype_header_list_entry/unit_stats_list_entry_bg": {
+     "quadTextureSprite": "kit:band"
+    },
+    "stat_archetype_header_list_entry/archetype_name": {
+     "position": "{ x = 8 y = 4 }",
+     "maxWidth": 160
+    },
+    "stat_archetype_header_list_entry/archetype_amount": {
+     "position": "{ x = 168 y = 4 }"
+    },
+    "stat_entry": {
+     "size": "{ width = 251 height = 16 }"
+    },
+    "stat_entry/label": {
+     "position": "{ x = 0 y = 0 }",
+     "font": "hoi_16mbs",
+     "maxWidth": 251,
+     "maxHeight": 16
+    },
+    "stat_entry/value": {
+     "position": "{ x = 0 y = 0 }",
+     "font": "hoi_16mbs",
+     "maxWidth": 251,
+     "maxHeight": 16
+    },
+    "army_badge_view": {
+     "size": "{ width = 546 height = 136 }"
+    },
+    "army_badge_view/Background": {
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "army_badge_view/army_bg": {
+     "position": "{ x = 0 y = 3 }",
+     "quadTextureSprite": "kit:ground",
+     "spriteType": null,
+     "size": "{ x = 546 y = 130 }"
+    },
+    "army_badge_view/army_group_bg": {
+     "position": "{ x = 0 y = 3 }",
+     "quadTextureSprite": "kit:ground",
+     "spriteType": null,
+     "size": "{ x = 546 y = 130 }"
+    },
+    "army_badge_view/army_item_bg": {
+     "position": "{ x = 88 y = 7 }"
+    },
+    "army_badge_view/armies_count_box": {
+     "position": "{ x = 90 y = 12 }",
+     "maxWidth": 29,
+     "maxHeight": 22
+    },
+    "army_badge_view/group_name": {
+     "position": "{ x = 126 y = 8 }",
+     "size": "{ x = 218 y = 30 }",
+     "font": "zin_army_name"
+    },
+    "army_badge_view/supply_icon": {
+     "position": "{ x = 348 y = 8 }",
+     "scale": 1.25
+    },
+    "army_badge_view/fuel_icon": {
+     "position": "{ x = 380 y = 10 }",
+     "scale": 1.1
+    },
+    "army_badge_view/army_group_item_button": {
+     "position": "{ x = 348 y = 7 }",
+     "scale": 1
+    },
+    "army_badge_view/army_group_count_box": {
+     "position": "{ x = 350 y = 12 }",
+     "maxWidth": 29,
+     "maxHeight": 22
+    },
+    "army_badge_view/div_count_bg": {
+     "position": "{ x = 408 y = 6 }",
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "army_badge_view/group_div_count_bg": {
+     "position": "{ x = 408 y = 6 }",
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "army_badge_view/divisions_count": {
+     "position": "{ x = 408 y = 15 }",
+     "maxWidth": 24,
+     "maxHeight": 16,
+     "font": "hoi_16mbs"
+    },
+    "army_badge_view/unassign_army_button": {
+     "position": "{ x = 468 y = 8 }"
+    },
+    "army_badge_view/close_button": {
+     "position": "{ x = 507 y = 8 }",
+     "spriteType": "kit:close"
+    },
+    "army_badge_view/army_color_button": {
+     "position": "{ x = 435 y = 11 }",
+     "quadTextureSprite": "GFX_zin_card_colour"
+    },
+    "army_badge_view/title": {
+     "position": "{ x = 88 y = 49 }",
+     "font": "hoi_16mbs",
+     "maxWidth": 170,
+     "maxHeight": 16
+    },
+    "army_badge_view/leader_name": {
+     "position": "{ x = 88 y = 66 }",
+     "font": "hoi_18mbs",
+     "maxWidth": 170,
+     "maxHeight": 20
+    },
+    "army_badge_view/skill_bg": {
+     "position": "{ x = 266 y = 68 }",
+     "spriteType": "GFX_zin_card_skill",
+     "scale": null
+    },
+    "army_badge_view/leader_skill": {
+     "position": "{ x = 280 y = 60 }",
+     "font": "hoi_16mbs",
+     "maxWidth": 18,
+     "maxHeight": 16
+    },
+    "army_badge_view/leader_stat_attack_bg": {
+     "position": "{ x = 302 y = 48 }"
+    },
+    "army_badge_view/leader_stat_attack": {
+     "position": "{ x = 300 y = 72 }",
+     "maxWidth": 30,
+     "maxHeight": 16
+    },
+    "army_badge_view/leader_stat_defense_bg": {
+     "position": "{ x = 334 y = 48 }"
+    },
+    "army_badge_view/leader_stat_defense": {
+     "position": "{ x = 332 y = 72 }",
+     "maxWidth": 30,
+     "maxHeight": 16
+    },
+    "army_badge_view/leader_stat_planning_bg": {
+     "position": "{ x = 366 y = 48 }"
+    },
+    "army_badge_view/leader_stat_planning": {
+     "position": "{ x = 364 y = 72 }",
+     "maxWidth": 30,
+     "maxHeight": 16
+    },
+    "army_badge_view/leader_stat_logistics_bg": {
+     "position": "{ x = 398 y = 48 }"
+    },
+    "army_badge_view/leader_stat_logistics": {
+     "position": "{ x = 396 y = 72 }",
+     "maxWidth": 30,
+     "maxHeight": 16
+    },
+    "army_badge_view/traits_grid": {
+     "position": "{ x = 436 y = 52 }",
+     "size": "{ width = 78 height = 32 }"
+    },
+    "army_badge_view/army_leader_prefered_tactic_type_icon": {
+     "position": "{ x = 527 y = 68 }"
+    },
+    "army_badge_view/leader_button": {
+     "position": "{ x = 13 y = 10 }",
+     "scale": 0.38
+    },
+    "army_badge_view/leader_icon": {
+     "position": "{ x = 13 y = 10 }",
+     "scale": 0.38
+    },
+    "army_badge_view/pending_leader_icon": {
+     "position": "{ x = 13 y = 10 }",
+     "scale": 0.188
+    },
+    "army_badge_view/leader_coming": {
+     "position": "{ x = 29 y = 10 }"
+    },
+    "army_badge_view/leader_portrait_frame": {
+     "position": "{ x = 8 y = 6 }",
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "army_badge_view/group_leader_portrait_frame": {
+     "position": "{ x = 8 y = 6 }",
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "army_badge_view/click_to_assign": {
+     "position": "{ x = 8 y = 32 }",
+     "maxWidth": 70,
+     "maxHeight": 36
+    },
+    "army_badge_view/leader_enroute": {
+     "position": "{ x = 13 y = 10 }"
+    },
+    "army_badge_view/pending_leader_shown_offset": {
+     "position": "{ x = 0 y = 31 }"
+    },
+    "army_badge_view/unit_leader_tutorial_glow": {
+     "position": "{ x = 12 y = 10 }"
+    },
+    "army_badge_view/leader_details_button": {
+     "position": "{ x = 8 y = 100 }",
+     "size": null,
+     "scale": 1.25
+    },
+    "army_badge_view/assign_staff_office": {
+     "position": "{ x = 47 y = 100 }",
+     "scale": 1.1
+    },
+    "army_badge_view/army_org_str_indicator": {
+     "position": "{ x = 88 y = 94 }"
+    },
+    "army_badge_view/army_org_str_indicator/Background": {
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "army_badge_view/divisions_summary": {
+     "position": "{ x = 114 y = 100 }",
+     "size": "{ x = 270 y = 27 }"
+    },
+    "army_badge_view/select_all_button": {
+     "position": "{ x = 390 y = 98 }",
+     "spriteType": "GFX_zin_card_select_divisions"
+    },
+    "army_badge_view/select_all_button_army_group_position": {
+     "position": "{ x = 429 y = 98 }"
+    },
+    "army_badge_view/army_motorization_priority_button": {
+     "position": "{ x = 429 y = 98 }",
+     "spriteType": "GFX_zin_card_carriage"
+    },
+    "army_badge_view/army_motorization_priority_button_army_group_position": {
+     "position": "{ x = 468 y = 98 }"
+    },
+    "army_badge_view/army_motorization_priority_button_overlay": {
+     "position": "{ x = 429 y = 98 }",
+     "spriteType": "GFX_zin_card_carriage_levels"
+    },
+    "army_badge_view/army_motorization_priority_button_overlay_army_group_position": {
+     "position": "{ x = 468 y = 98 }"
+    },
+    "army_badge_view/army_railway_gun_attachment_button": {
+     "position": "{ x = 468 y = 98 }",
+     "spriteType": "GFX_zin_card_siege"
+    },
+    "army_badge_view/toggle_armies_divisions_button": {
+     "position": "{ x = 507 y = 98 }",
+     "spriteType": "GFX_zin_card_armies_divisions"
+    },
+    "army_badge_view/select_all_wings_button": {
+     "position": "{ x = 507 y = 98 }",
+     "spriteType": "GFX_zin_card_select_flights"
+    },
+    "armies_view": {
+     "size": "{ width = 568 height = 100%% }"
+    },
+    "armies_view/army_badges_window": {
+     "size": "{ width = 568 height = 1 }"
+    },
+    "armies_view/army_badges_window/slider": {
+     "position": "{ x = -18 y = 3 }"
+    },
+    "army_division_list_view": {
+     "size": "{ width = 546 height = 538 }"
+    },
+    "army_division_list_view/Background": {
+     "quadTextureSprite": "GFX_zin_kit_frame_thin"
+    },
+    "army_division_list_view/content_window": {
+     "size": "{ width = 546 height = 1 }"
+    },
+    "army_division_list_view/content_window/army_group_header": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "army_division_list_view/content_window/btn_delete": {
+     "position": "{ x = 12 y = 10 }"
+    },
+    "army_division_list_view/content_window/divisions": {
+     "position": "{ x = 50 y = 12 }"
+    },
+    "army_division_list_view/content_window/selected_division_count": {
+     "position": "{ x = 252 y = 18 }",
+     "font": "hoi_16mbs",
+     "maxWidth": 24
+    },
+    "army_division_list_view/content_window/redeployment_type_button": {
+     "position": "{ x = 288 y = 10 }"
+    },
+    "army_division_list_view/content_window/btn_consolidate_selection": {
+     "position": "{ x = 323 y = 10 }"
+    },
+    "army_division_list_view/content_window/convoys_icon_bg": {
+     "position": "{ x = 358 y = 14 }",
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "army_division_list_view/content_window/convoys_icon": {
+     "position": "{ x = 358 y = 17 }"
+    },
+    "army_division_list_view/content_window/transport_weight": {
+     "position": "{ x = 388 y = 18 }",
+     "font": "hoi_16mbs",
+     "maxWidth": 24
+    },
+    "army_division_list_view/content_window/btn_select_half": {
+     "position": "{ x = 422 y = 10 }"
+    },
+    "army_division_list_view/content_window/btn_hold": {
+     "position": "{ x = 457 y = 10 }"
+    },
+    "army_division_list_view/content_window/btn_unassign": {
+     "position": "{ x = 503 y = 10 }"
+    },
+    "army_division_list_view/content_window/btn_close": {
+     "position": "{ x = 503 y = 10 }"
+    },
+    "army_division_list_view/content_window/column_heads": {
+     "position": "{ x = 12 y = 49 }",
+     "size": "{ width = 496 height = 22 }"
+    },
+    "army_division_list_view/content_window/column_heads/name/button": {
+     "size": "{ x = 270 y = 21 }",
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "army_division_list_view/content_window/column_heads/fuel": {
+     "position": "{ x = 441 y = 0 }"
+    },
+    "army_division_list_view/content_window/column_heads/army": {
+     "position": "{ x = 465 y = 0 }"
+    },
+    "army_division_list_view/content_window/divisions_window": {
+     "position": "{ x = 9 y = 77 }",
+     "size": "{ width = 524 height = 12 }"
+    },
+    "army_division_list_view/content_window/divisions_window/slider": {
+     "position": "{ x = 506 y = 0 }"
+    },
+    "army_division_list_view/content_window/bottom_window": {
+     "size": "{ width = 546 height = 50 }"
+    },
+    "army_division_view": {
+     "size": "{ width = 504 height = 40 }"
+    },
+    "army_division_view/btn_bg": {
+     "position": "{ x = 0 y = 0 }",
+     "spriteType": "GFX_zin_divlist_row"
+    },
+    "army_division_view/unit_name": {
+     "position": "{ x = 180 y = 7 }",
+     "maxWidth": 260
+    },
+    "army_division_view/unit_level": {
+     "position": "{ x = 97 y = 9 }"
+    },
+    "army_division_view/xp_bar": {
+     "position": "{ x = 128 y = 28 }"
+    },
+    "army_division_view/unitinfo_button": {
+     "position": "{ x = 22 y = 5 }",
+     "spriteType": "GFX_zin_divlist_info"
+    },
+    "army_division_view/hq_template_frame": {
+     "position": "{ x = 18 y = 1 }"
+    },
+    "army_division_view/unit_icon": {
+     "position": "{ x = 21 y = -2 }"
+    },
+    "army_division_view/fake_unit_icon_indicator": {
+     "position": "{ x = 89 y = 7 }"
+    },
+    "army_division_view/recall_volunteers_indicator": {
+     "position": "{ x = 443 y = -1 }"
+    },
+    "army_division_view/bar_org": {
+     "position": "{ x = 11 y = 32 }"
+    },
+    "army_division_view/bar_str": {
+     "position": "{ x = 19 y = 32 }"
+    },
+    "army_division_view/bar_prepare": {
+     "position": "{ x = 136 y = 28 }"
+    },
+    "army_division_view/unitlist_dig_in_icon": {
+     "position": "{ x = 149 y = 8 }"
+    },
+    "army_division_view/unitlist_fuel_icon": {
+     "position": "{ x = 445 y = 10 }"
+    },
+    "army_division_view/unitlist_acclimatization": {
+     "position": "{ x = 140 y = 20 }"
+    },
+    "army_division_view/unitlist_movement_icon": {
+     "position": "{ x = 148 y = 8 }"
+    },
+    "army_division_view/unitlist_exiled_icon": {
+     "position": "{ x = 24 y = 20 }"
+    },
+    "army_division_view/dig_in_bonus": {
+     "position": "{ x = 176 y = 28 }"
+    },
+    "army_division_view/btn_close": {
+     "position": "{ x = 465 y = 5 }"
+    },
+    "army_division_view/btn_army": {
+     "position": "{ x = 467 y = 5 }"
+    },
+    "army_division_view/no_orders": {
+     "position": "{ x = 23 y = 8 }"
+    },
+    "army_division_view/invalid_orders": {
+     "position": "{ x = 23 y = 8 }"
+    },
+    "army_division_view/obsolete_template": {
+     "position": "{ x = 30 y = 8 }"
+    },
+    "army_division_view/attrition": {
+     "position": "{ x = 52 y = 20 }"
+    },
+    "army_division_view/unitlist_priority_icon": {
+     "position": "{ x = 80 y = 3 }"
+    },
+    "army_division_view/low_supply": {
+     "position": "{ x = 40 y = 20 }"
+    },
+    "army_division_view/flag": {
+     "position": "{ x = 82 y = 22 }"
+    },
+    "army_division_view/colonial_force_flag_frame": {
+     "position": "{ x = 69 y = 17 }"
+    },
+    "army_division_view/available_medals": {
+     "position": "{ x = 79 y = 8 }"
+    },
+    "army_division_view/exile_force_flag_frame": {
+     "position": "{ x = 69 y = 17 }"
+    },
+    "army_division_view/foreign_template_flag": {
+     "position": "{ x = 70 y = 22 }"
+    },
+    "army_division_view/unit_land_combat_grid": {
+     "position": "{ x = 524 y = 4 }"
+    },
+    "army_division_list_view/content_window/column_heads/organisation_strength/button": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "army_division_list_view/content_window/column_heads/warning/button": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "army_division_list_view/content_window/column_heads/template/button": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "army_division_list_view/content_window/column_heads/experience/button": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "army_division_list_view/content_window/column_heads/preparedness/button": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "army_division_list_view/content_window/column_heads/status/button": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "army_division_list_view/content_window/column_heads/fuel/button": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "army_division_list_view/content_window/column_heads/army/button": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "expeditionary_force_container/content/country_grid_container/Background": {
+     "quadTextureSprite": "GFX_zin_cha_inset"
+    },
+    "ship_stats_window/air_wings/Background": {
+     "quadTextureSprite": "GFX_zin_cha_inset"
+    }
+   }
+  },
+  "interface/divisiondesignerview.gui": {
+   "min": 0,
+   "note": "The division designer as a real layout in the window kit (the lead, 18 November 2026; reference docs/assets/interface_r3/source_png/division_designer_reference-v1.png; docs/plans/interface_r3/kit.md, The division designer): 1188 wide at the screen's left under the top bar and running to the screen's foot (the lead's ruling 2 of 22 November 2026, option A: Raise & Muster stays open behind it, as the base game leaves its recruitment panel, so the designer covers that window's whole column; its button row is anchored to the foot, the composition and stat panes grow downward with the regimental support row at the composition's foot, the 3D view and the terrain pane keep their size). Every engine-bound name and gridbox stays as the base game has it; positions, sizes, row pitches and sprites change. The stat rows (designer_stat_entry, shared by the three stat panes) are 136 px and drawn in zin_designer_stats, ZIN's garamond_16 at the base size: the one face exempt from the 1.2 type size (data/ui/fonts.json size.exceptions; the owner, 21 November 2026, answer 107), because the engine's fixed 3D view leaves the panes no more width in a window that must clear the map-mode column at 1280 x 720. Do not move them to a scaled face.",
+   "underTopBar": [
+    "countrydivisiondesignerview"
+   ],
+   "add": [
+    {
+     "container": "countrydivisiondesignerview",
+     "kind": "plate",
+     "name": "zin_dd_title_plate",
+     "sprite": "kit:title",
+     "size": [
+      360,
+      36
+     ],
+     "position": [
+      414,
+      8
+     ]
+    },
+    {
+     "container": "countrydivisiondesignerview",
+     "kind": "plate",
+     "name": "zin_dd_identity_well",
+     "sprite": "kit:well",
+     "size": [
+      588,
+      88
+     ],
+     "position": [
+      30,
+      52
+     ]
+    },
+    {
+     "container": "countrydivisiondesignerview",
+     "kind": "plate",
+     "name": "zin_dd_composition_well",
+     "sprite": "kit:well",
+     "size": [
+      588,
+      -78
+     ],
+     "position": [
+      30,
+      184
+     ]
+    },
+    {
+     "container": "countrydivisiondesignerview",
+     "kind": "plate",
+     "name": "zin_dd_model_well",
+     "sprite": "kit:well",
+     "size": [
+      249,
+      252
+     ],
+     "position": [
+      630,
+      52
+     ]
+    },
+    {
+     "container": "countrydivisiondesignerview",
+     "kind": "plate",
+     "name": "zin_dd_terrain_well",
+     "sprite": "kit:well",
+     "size": [
+      267,
+      252
+     ],
+     "position": [
+      891,
+      52
+     ]
+    },
+    {
+     "container": "countrydivisiondesignerview",
+     "kind": "plate",
+     "name": "zin_dd_base_stats_well",
+     "sprite": "kit:well",
+     "size": [
+      168,
+      -78
+     ],
+     "position": [
+      630,
+      316
+     ]
+    },
+    {
+     "container": "countrydivisiondesignerview",
+     "kind": "plate",
+     "name": "zin_dd_combat_stats_well",
+     "sprite": "kit:well",
+     "size": [
+      168,
+      -78
+     ],
+     "position": [
+      810,
+      316
+     ]
+    },
+    {
+     "container": "countrydivisiondesignerview",
+     "kind": "plate",
+     "name": "zin_dd_equipment_stats_well",
+     "sprite": "kit:well",
+     "size": [
+      168,
+      -78
+     ],
+     "position": [
+      990,
+      316
+     ]
+    },
+    {
+     "container": "countrydivisiondesignerview/combat_width_view",
+     "kind": "background",
+     "name": "zin_dd_combat_width_view_bg",
+     "sprite": "kit:well"
+    },
+    {
+     "container": "countrydivisiondesignerview/combat_width_view",
+     "kind": "icon",
+     "name": "zin_dd_combat_width_view_icon",
+     "sprite": "GFX_combat_width_icon",
+     "position": [
+      8,
+      2
+     ],
+     "scale": 0.5
+    },
+    {
+     "container": "countrydivisiondesignerview/hq_overlay_images/combat_width_view_hq",
+     "kind": "background",
+     "name": "zin_dd_combat_width_view_hq_bg",
+     "sprite": "kit:well"
+    },
+    {
+     "container": "countrydivisiondesignerview/hq_overlay_images/combat_width_view_hq",
+     "kind": "icon",
+     "name": "zin_dd_combat_width_view_hq_icon",
+     "sprite": "GFX_combat_width_icon",
+     "position": [
+      8,
+      2
+     ],
+     "scale": 0.5
+    }
+   ],
+   "layout": {
+    "countrydivisiondesignerview": {
+     "size": "{ width = 1188 height = 100%% }",
+     "orientation": "=UPPER_LEFT",
+     "origo": null
+    },
+    "countrydivisiondesignerview/Background": {
+     "spriteType": "GFX_zin_kit_frame_thin"
+    },
+    "countrydivisiondesignerview/close_button": {
+     "position": "{ x = -40 y = 10 }",
+     "quadTextureSprite": "kit:close"
+    },
+    "countrydivisiondesignerview/division_title": {
+     "position": "{ x = 430 y = 14 }",
+     "maxWidth": 328,
+     "maxHeight": 24,
+     "font": "hoi_24header"
+    },
+    "countrydivisiondesignerview/hq_title": {
+     "position": "{ x = 430 y = 14 }",
+     "maxWidth": 328,
+     "maxHeight": 24,
+     "font": "hoi_24header"
+    },
+    "countrydivisiondesignerview/non_hq_view/div_templ_symbol_button": {
+     "position": "{ x = 48 y = 73 }"
+    },
+    "countrydivisiondesignerview/non_hq_view/division_equipment_btn": {
+     "position": "{ x = 483 y = 104 }",
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 127 y = 30 }",
+     "buttonFont": "hoi_18mbs"
+    },
+    "countrydivisiondesignerview/non_hq_view/equipment_warning": {
+     "position": "{ x = 467 y = 107 }"
+    },
+    "countrydivisiondesignerview/non_hq_view/division_priority_icon": {
+     "position": "{ x = 114 y = 78 }"
+    },
+    "countrydivisiondesignerview/non_hq_view/division_priority_bg": {
+     "position": "{ x = 483 y = 56 }"
+    },
+    "countrydivisiondesignerview/non_hq_view/priority_button_1": {
+     "position": "{ x = 492 y = 59 }"
+    },
+    "countrydivisiondesignerview/non_hq_view/priority_button_2": {
+     "position": "{ x = 528 y = 59 }"
+    },
+    "countrydivisiondesignerview/non_hq_view/priority_button_3": {
+     "position": "{ x = 564 y = 58 }"
+    },
+    "countrydivisiondesignerview/non_hq_view/can_paradrop_icon": {
+     "position": "{ x = 448 y = 66 }"
+    },
+    "countrydivisiondesignerview/non_hq_view/special_forces_icon": {
+     "position": "{ x = 448 y = 102 }"
+    },
+    "countrydivisiondesignerview/non_hq_view/divisions": {
+     "position": "{ x = 150 y = 58 }"
+    },
+    "countrydivisiondesignerview/hq_view/div_templ_symbol_button": {
+     "position": "{ x = 48 y = 73 }"
+    },
+    "countrydivisiondesignerview/hq_view/division_equipment_btn": {
+     "position": "{ x = 483 y = 104 }",
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 127 y = 30 }",
+     "buttonFont": "hoi_18mbs"
+    },
+    "countrydivisiondesignerview/hq_view/equipment_warning": {
+     "position": "{ x = 467 y = 107 }"
+    },
+    "countrydivisiondesignerview/hq_view/division_priority_icon": {
+     "position": "{ x = 114 y = 78 }"
+    },
+    "countrydivisiondesignerview/hq_view/division_priority_bg": {
+     "position": "{ x = 483 y = 56 }"
+    },
+    "countrydivisiondesignerview/hq_view/priority_button_1": {
+     "position": "{ x = 492 y = 59 }"
+    },
+    "countrydivisiondesignerview/hq_view/priority_button_2": {
+     "position": "{ x = 528 y = 59 }"
+    },
+    "countrydivisiondesignerview/hq_view/priority_button_3": {
+     "position": "{ x = 564 y = 58 }"
+    },
+    "countrydivisiondesignerview/hq_view/can_paradrop_icon": {
+     "position": "{ x = 448 y = 66 }"
+    },
+    "countrydivisiondesignerview/hq_view/special_forces_icon": {
+     "position": "{ x = 448 y = 102 }"
+    },
+    "countrydivisiondesignerview/hq_view/divisions": {
+     "position": "{ x = 150 y = 58 }"
+    },
+    "countrydivisiondesignerview/non_hq_view/division_icon_bg": {
+     "position": "{ x = 38 y = 72 }"
+    },
+    "countrydivisiondesignerview/non_hq_view/niche_icon_bg": {
+     "position": "{ x = 386 y = 70 }"
+    },
+    "countrydivisiondesignerview/non_hq_view/niche_button": {
+     "position": "{ x = 395 y = 74 }"
+    },
+    "countrydivisiondesignerview/non_hq_view/niche_icon_disabled": {
+     "position": "{ x = 394 y = 95 }"
+    },
+    "countrydivisiondesignerview/non_hq_view/composition_icon": {
+     "position": "{ x = 42 y = 188 }"
+    },
+    "countrydivisiondesignerview/division_names": {
+     "position": "{ x = 150 y = 100 }"
+    },
+    "countrydivisiondesignerview/template_emblem_slot/division_template_icon": {
+     "position": "{ x = 135 y = 59 }"
+    },
+    "countrydivisiondesignerview/template_emblem_slot/hq_badge": {
+     "position": "{ x = 134 y = 99 }"
+    },
+    "countrydivisiondesignerview/colonial_force_flag": {
+     "position": "{ x = 43 y = 97 }"
+    },
+    "countrydivisiondesignerview/colonial_force_flag_frame": {
+     "position": "{ x = 44 y = 90 }"
+    },
+    "countrydivisiondesignerview/niche_icon_selector": {
+     "position": "{ x = 228 y = 144 }"
+    },
+    "countrydivisiondesignerview/hardness_stat": {
+     "position": "{ x = 32 y = 148 }",
+     "size": "{ width = 114 height = 24 }"
+    },
+    "countrydivisiondesignerview/hardness_stat/hardness_stat_bg": {
+     "quadTextureSprite": "kit:well"
+    },
+    "countrydivisiondesignerview/hardness_stat/stat_icon": {
+     "position": "{ x = 5 y = 6 }"
+    },
+    "countrydivisiondesignerview/hardness_stat/stat_text": {
+     "valueTone": "neutral",
+     "position": "{ x = 38 y = 4 }",
+     "maxWidth": 72,
+     "font": "hoi_16mbs"
+    },
+    "countrydivisiondesignerview/org_stat": {
+     "position": "{ x = 150 y = 148 }",
+     "size": "{ width = 113 height = 24 }"
+    },
+    "countrydivisiondesignerview/org_stat/org_stat_bg": {
+     "quadTextureSprite": "kit:well"
+    },
+    "countrydivisiondesignerview/org_stat/stat_icon": {
+     "position": "{ x = 14 y = 5 }"
+    },
+    "countrydivisiondesignerview/org_stat/stat_text": {
+     "valueTone": "neutral",
+     "position": "{ x = 38 y = 4 }",
+     "maxWidth": 71,
+     "font": "hoi_16mbs"
+    },
+    "countrydivisiondesignerview/strength_stat": {
+     "position": "{ x = 267 y = 148 }",
+     "size": "{ width = 114 height = 24 }"
+    },
+    "countrydivisiondesignerview/strength_stat/strength_stat_bg": {
+     "quadTextureSprite": "kit:well"
+    },
+    "countrydivisiondesignerview/strength_stat/stat_icon": {
+     "position": "{ x = 14 y = 5 }"
+    },
+    "countrydivisiondesignerview/strength_stat/stat_text": {
+     "valueTone": "neutral",
+     "position": "{ x = 38 y = 4 }",
+     "maxWidth": 72,
+     "font": "hoi_16mbs"
+    },
+    "countrydivisiondesignerview/speed_stat": {
+     "position": "{ x = 385 y = 148 }",
+     "size": "{ width = 113 height = 24 }"
+    },
+    "countrydivisiondesignerview/speed_stat/speed_stat_bg": {
+     "quadTextureSprite": "kit:well"
+    },
+    "countrydivisiondesignerview/speed_stat/stat_icon": {
+     "position": "{ x = 6 y = 2 }"
+    },
+    "countrydivisiondesignerview/speed_stat/stat_text": {
+     "valueTone": "neutral",
+     "position": "{ x = 38 y = 4 }",
+     "maxWidth": 71,
+     "font": "hoi_16mbs"
+    },
+    "countrydivisiondesignerview/combat_width_view": {
+     "position": "{ x = 502 y = 148 }",
+     "size": "{ width = 114 height = 24 }"
+    },
+    "countrydivisiondesignerview/combat_width_view/combat_width_text": {
+     "valueTone": "neutral",
+     "position": "{ x = 38 y = 4 }",
+     "maxWidth": 72,
+     "format": "=left",
+     "font": "hoi_16mbs"
+    },
+    "countrydivisiondesignerview/hq_overlay_images/combat_width_view_hq": {
+     "position": "{ x = 502 y = 148 }",
+     "size": "{ width = 114 height = 24 }"
+    },
+    "countrydivisiondesignerview/hq_overlay_images/combat_width_view_hq/combat_width_text": {
+     "position": "{ x = 38 y = 4 }",
+     "maxWidth": 72,
+     "format": "=left",
+     "font": "hoi_16mbs"
+    },
+    "countrydivisiondesignerview/division_composition_label": {
+     "position": "{ x = 70 y = 189 }",
+     "maxWidth": 300
+    },
+    "countrydivisiondesignerview/subunits": {
+     "position": "{ x = 30 y = 184 }",
+     "size": "{ width = 588 height = -78 }"
+    },
+    "countrydivisiondesignerview/subunits/regiments_grid": {
+     "position": "{ x = 20 y = 32 }"
+    },
+    "countrydivisiondesignerview/subunits/support_header_label": {
+     "position": "{ x = 487 y = 5 }"
+    },
+    "countrydivisiondesignerview/subunits/support_grid": {
+     "position": "{ x = 510 y = 53 }"
+    },
+    "countrydivisiondesignerview/subunits/regimental_support_header_label": {
+     "orientation": "=LOWER_LEFT",
+     "position": "{ x = 137 y = -92 }",
+     "maxHeight": 18
+    },
+    "countrydivisiondesignerview/subunits/regiment_support_grid": {
+     "orientation": "=LOWER_LEFT",
+     "position": "{ x = 24 y = -80 }"
+    },
+    "countrydivisiondesignerview/hq_overlay_images/hq_header_background": {
+     "position": "{ x = 34 y = 56 }",
+     "size": "{ width = 580 height = 80 }",
+     "quadTextureSprite": "kit:ground",
+     "spriteType": null
+    },
+    "countrydivisiondesignerview/hq_overlay_images/hq_composition_background": {
+     "position": "{ x = 34 y = 212 }",
+     "size": "{ width = 336 height = 330 }",
+     "quadTextureSprite": "kit:ground",
+     "spriteType": null
+    },
+    "countrydivisiondesignerview/hq_overlay_images/hq_modifiers_background": {
+     "position": "{ x = 378 y = 212 }",
+     "size": "{ width = 236 height = 330 }",
+     "quadTextureSprite": "kit:ground",
+     "spriteType": null
+    },
+    "countrydivisiondesignerview/hq_overlay_images/hq_header": {
+     "position": "{ x = 34 y = 188 }",
+     "size": "{ width = 580 height = 22 }"
+    },
+    "countrydivisiondesignerview/hq_overlay_images/hq_header/hq_header_bar": {
+     "quadTextureSprite": "kit:ground"
+    },
+    "countrydivisiondesignerview/hq_overlay_images/hq_composition_label": {
+     "position": "{ x = 70 y = 189 }"
+    },
+    "countrydivisiondesignerview/hq_overlay_images/hq_modifiers_header": {
+     "position": "{ x = 386 y = 189 }",
+     "maxWidth": 220
+    },
+    "countrydivisiondesignerview/hq_overlay_images/hq_battalions_label": {
+     "position": "{ x = 137 y = 272 }"
+    },
+    "countrydivisiondesignerview/hq_overlay_images/hq_support_header": {
+     "position": "{ x = 32 y = 352 }"
+    },
+    "countrydivisiondesignerview/hq_overlay_images/hq_modifiers_list": {
+     "position": "{ x = 382 y = 216 }",
+     "size": "{ width = 228 height = 322 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "countrydivisiondesignerview/hq_overlay_images/hq_modifiers_list/Background": {
+     "quadTextureSprite": "kit:ground",
+     "spriteType": null
+    },
+    "countrydivisiondesignerview/subunits_hq": {
+     "position": "{ x = 34 y = 212 }",
+     "size": "{ width = 336 height = 330 }"
+    },
+    "countrydivisiondesignerview/subunits_hq/regiments_grid_lead": {
+     "position": "{ x = 130 y = 4 }"
+    },
+    "countrydivisiondesignerview/subunits_hq/regiments_grid": {
+     "position": "{ x = 28 y = 80 }"
+    },
+    "countrydivisiondesignerview/subunits_hq/support_grid": {
+     "position": "{ x = 4 y = 164 }"
+    },
+    "countrydivisiondesignerview/toggle_model_selector_button": {
+     "position": "{ x = 630 y = 53 }"
+    },
+    "countrydivisiondesignerview/select_model": {
+     "position": "{ x = 632 y = 56 }"
+    },
+    "countrydivisiondesignerview/info": {
+     "position": "{ x = 0 y = 0 }"
+    },
+    "countrydivisiondesignerview/info/adjuster_stats": {
+     "position": "{ x = 895 y = 55 }",
+     "size": "{ width = 259 height = 246 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "countrydivisiondesignerview/info/adjuster_stats/stats_grid": {
+     "slotsize": "{ width = 80 height = 82 }"
+    },
+    "countrydivisiondesignerview/info/adjuster_stats/Background": {
+     "quadTextureSprite": "kit:ground"
+    },
+    "countrydivisiondesignerview/info/base_stats": {
+     "position": "{ x = 634 y = 342 }",
+     "size": "{ width = 160 height = -82 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "countrydivisiondesignerview/info/base_stats/Background": {
+     "quadTextureSprite": "kit:ground"
+    },
+    "countrydivisiondesignerview/info/base_stats/stats_grid": {
+     "position": "{ x = 4 y = 0 }",
+     "size": "{ width = 136 height = 100%% }",
+     "slotsize": "{ width = 136 height = 16 }"
+    },
+    "countrydivisiondesignerview/info/base_stats_label": {
+     "position": "{ x = 640 y = 322 }",
+     "font": "hoi_18mbs",
+     "maxWidth": 148
+    },
+    "countrydivisiondesignerview/info/combat_stats": {
+     "position": "{ x = 814 y = 342 }",
+     "size": "{ width = 160 height = -82 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "countrydivisiondesignerview/info/combat_stats/Background": {
+     "quadTextureSprite": "kit:ground"
+    },
+    "countrydivisiondesignerview/info/combat_stats/stats_grid": {
+     "position": "{ x = 4 y = 0 }",
+     "size": "{ width = 136 height = 100%% }",
+     "slotsize": "{ width = 136 height = 16 }"
+    },
+    "countrydivisiondesignerview/info/combat_stats_label": {
+     "position": "{ x = 820 y = 322 }",
+     "font": "hoi_18mbs",
+     "maxWidth": 148
+    },
+    "countrydivisiondesignerview/info/equipment_stats": {
+     "position": "{ x = 994 y = 342 }",
+     "size": "{ width = 160 height = -82 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "countrydivisiondesignerview/info/equipment_stats/Background": {
+     "quadTextureSprite": "kit:ground"
+    },
+    "countrydivisiondesignerview/info/equipment_stats/stats_grid": {
+     "position": "{ x = 4 y = 0 }",
+     "size": "{ width = 136 height = 100%% }",
+     "slotsize": "{ width = 136 height = 16 }"
+    },
+    "countrydivisiondesignerview/info/equipment_stats_label": {
+     "position": "{ x = 1000 y = 322 }",
+     "font": "hoi_18mbs",
+     "maxWidth": 148
+    },
+    "countrydivisiondesignerview/reset_button": {
+     "position": "{ x = 30 y = -66 }",
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 123 y = 32 }"
+    },
+    "countrydivisiondesignerview/duplicate_button": {
+     "position": "{ x = 165 y = -66 }",
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 123 y = 32 }"
+    },
+    "countrydivisiondesignerview/cost": {
+     "position": "{ x = 300 y = -65 }",
+     "size": "{ width = 96 height = 30 }"
+    },
+    "countrydivisiondesignerview/cost/cost_bg": {
+     "position": "{ x = 0 y = 0 }",
+     "quadTextureSprite": "kit:well"
+    },
+    "countrydivisiondesignerview/experience": {
+     "position": "{ x = 308 y = -60 }",
+     "maxWidth": 80
+    },
+    "countrydivisiondesignerview/production_resources": {
+     "position": "{ x = 408 y = -60 }",
+     "maxWidth": 112
+    },
+    "countrydivisiondesignerview/production_value": {
+     "position": "{ x = 526 y = -66 }",
+     "maxWidth": 160,
+     "maxHeight": 32,
+     "font": "hoi_16mbs"
+    },
+    "countrydivisiondesignerview/save_button": {
+     "position": "{ x = 958 y = -66 }",
+     "quadTextureSprite": "kit:tablet_lit",
+     "size": "{ x = 200 y = 32 }"
+    },
+    "countrydivisiondesignerview/save_and_deploy_button": {
+     "position": "{ x = 698 y = -66 }",
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 248 y = 32 }"
+    },
+    "countrydivisiondesignerview/hq_view/deploy_time_container": {
+     "position": "{ x = 408 y = -65 }"
+    },
+    "countrydivisiondesignerview/hq_view/deploy_cost_container": {
+     "position": "{ x = 510 y = -65 }"
+    },
+    "countrydivisiondesignerview/designerregimentswindow": {
+     "position": "{ x = 26 y = 48 }",
+     "size": "{ width = 596 height = -74 }"
+    },
+    "countrydivisiondesignerview/designerregimentswindow/cancel_button": {
+     "position": "{ x = 457 y = 4 }",
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 123 y = 30 }"
+    },
+    "countrydivisiondesignerview/designerregimentswindow/designer_regiments_grid": {
+     "position": "{ x = 32 y = 40 }",
+     "size": "{ width = 520 height = -12 }"
+    },
+    "countrydivisiondesignerview/division_equipment_view": {
+     "position": "{ x = 26 y = 48 }",
+     "size": "{ width = 596 height = -74 }"
+    },
+    "countrydivisiondesignerview/division_equipment_view/equip_header": {
+     "position": "{ x = 2 y = 12 }",
+     "quadTextureSprite": "kit:band",
+     "spriteType": null,
+     "size": "{ width = 592 height = 38 }"
+    },
+    "countrydivisiondesignerview/division_equipment_view/foreign_equipment_allowed_text": {
+     "maxWidth": 270
+    },
+    "countrydivisiondesignerview/division_equipment_view/equipment_variants": {
+     "size": "{ width = 596 height = 100%% }"
+    },
+    "countrydivisiondesignerview/div_templ_custom_icon_view": {
+     "position": "{ x = 26 y = 48 }",
+     "size": "{ width = 596 height = -74 }"
+    },
+    "countrydivisiondesignerview/div_templ_custom_icon_view/default": {
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 221 y = 30 }"
+    },
+    "countrydivisiondesignerview/div_templ_custom_icon_view/back": {
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 123 y = 30 }"
+    },
+    "countrydivisiondesignerview/div_templ_custom_icon_view/symbols_grid": {
+     "size": "{ width = 504 height = -12 }"
+    },
+    "countrydivisiondesignerview/div_template_select_model": {
+     "position": "{ x = 620 y = 48 }",
+     "size": "{ width = 538 height = -74 }"
+    },
+    "countrydivisiondesignerview/div_template_select_model/border_container": {
+     "size": "{ width = 510 height = 250 }"
+    },
+    "countrydivisiondesignerview/div_template_select_model/equipment_categories": {
+     "position": "{ x = 150 y = 217 }"
+    },
+    "countrydivisiondesignerview/div_template_select_model/reset_equipment_categories_filter_button": {
+     "position": "{ x = 292 y = 220 }"
+    },
+    "countrydivisiondesignerview/div_template_select_model/best_match_window": {
+     "position": "{ x = 372 y = 218 }"
+    },
+    "countrydivisiondesignerview/div_template_select_model/grid_container": {
+     "position": "{ x = 0 y = 269 }",
+     "size": "{ width = 513 height = -8 }"
+    },
+    "designer_stat_entry": {
+     "size": "{ width = 136 height = 16 }"
+    },
+    "designer_hq_modifier_entry": {
+     "size": "{ width = 210 height = 20 }"
+    },
+    "designer_stat_entry/count": {
+     "position": "{ x = 50 y = 0 }",
+     "font": "zin_designer_stats"
+    },
+    "designer_stat_entry/label": {
+     "position": "{ x = 0 y = 0 }",
+     "maxWidth": 112,
+     "font": "zin_designer_stats"
+    },
+    "designer_adjuster_entry": {
+     "size": "{ width = 80 height = 82 }"
+    },
+    "designer_adjuster_entry/frame": {
+     "position": "{ x = 5 y = 0 }"
+    },
+    "designer_adjuster_entry/background": {
+     "position": "{ x = 16 y = 6 }"
+    },
+    "designer_adjuster_entry/movement": {
+     "position": "{ x = 17 y = 38 }"
+    },
+    "designer_adjuster_entry/attack": {
+     "position": "{ x = 42 y = 38 }"
+    },
+    "designer_adjuster_entry/defense": {
+     "position": "{ x = 30 y = 60 }"
+    },
+    "designer_adjuster_entry_with_modifier": {
+     "size": "{ width = 80 height = 82 }"
+    },
+    "designer_adjuster_entry_with_modifier/frame": {
+     "position": "{ x = 5 y = 0 }"
+    },
+    "designer_adjuster_entry_with_modifier/background": {
+     "position": "{ x = 16 y = 6 }"
+    },
+    "designer_adjuster_entry_with_modifier/movement": {
+     "position": "{ x = 17 y = 38 }"
+    },
+    "designer_adjuster_entry_with_modifier/attack_defense": {
+     "position": "{ x = 42 y = 38 }"
+    },
+    "designer_adjuster_entry_with_modifier/other": {
+     "position": "{ x = 30 y = 60 }"
+    },
+    "countrydivisiondesignerview/niche_icon_selector/grid_container/Background": {
+     "spriteType": "GFX_zin_cha_inset"
+    },
+    "countrydivisiondesignerview/div_template_select_model/grid_container/Background": {
+     "spriteType": "GFX_zin_cha_inset"
+    }
+   }
+  },
+  "interface/countrydiplomacyview.gui": {
+   "min": 30,
+   "note": "The diplomacy window as a real layout in the window kit (the lead, 18 November 2026; docs/assets/interface_r3/source_png/diplomacy_reference-v1.png; docs/plans/interface_r3/kit.md, The diplomacy window): 600 wide under the top bar, as tall as the screen less the bar; the realm header, the tabs, the ruler block and the national spirits fixed, the relations and the diplomatic actions taking the rest and scrolling; the country list page in the same frame. The Info tab's intel ledger (intel_ledger_container, x 0, y 151, the window's width) is the economy lane's.",
+   "underTopBar": [
+    "countrydiplomacyview"
+   ],
+   "add": [
+    {
+     "container": "countrydiplomacyview",
+     "kind": "plate",
+     "name": "zin_diplo_title_plate",
+     "sprite": "kit:title",
+     "size": [
+      220,
+      40
+     ],
+     "position": [
+      190,
+      12
+     ]
+    },
+    {
+     "container": "countrydiplomacyview/country_info",
+     "kind": "plate",
+     "name": "zin_diplo_header_ground",
+     "sprite": "kit:ground",
+     "size": [
+      520,
+      76
+     ],
+     "position": [
+      40,
+      58
+     ]
+    },
+    {
+     "container": "countrydiplomacyview/country_info/diplomacy_tab_top",
+     "kind": "background",
+     "name": "zin_diplo_ruler_ground",
+     "sprite": "kit:ground"
+    },
+    {
+     "container": "countrydiplomacyview/country_info/national_spirit_info",
+     "kind": "background",
+     "name": "zin_diplo_spirits_ground",
+     "sprite": "kit:ground"
+    }
+   ],
+   "layout": {
+    "lend_lease_equipment_window/no_equipment": {
+     "position": "{ x = 70 y = 70 }",
+     "maxWidth": 220
+    },
+    "incoming_lend_lease_equipment_window/no_equipment": {
+     "position": "{ x = 70 y = 70 }",
+     "maxWidth": 220
+    },
+    "countrydiplomacyview": {
+     "size": "{ width = 600 height = 100%% }"
+    },
+    "countrydiplomacyview/Background": {
+     "spriteType": "kit:frame"
+    },
+    "countrydiplomacyview/production_header_bg": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "countrydiplomacyview/diplomacy_title": {
+     "position": "{ x = 196 y = 20 }",
+     "maxWidth": 208,
+     "maxHeight": 24,
+     "format": "=centre",
+     "font": "hoi_24header"
+    },
+    "countrydiplomacyview/close_button": {
+     "position": "{ x = -48 y = 12 }",
+     "quadTextureSprite": "kit:close"
+    },
+    "countrydiplomacyview/player_info_box": {
+     "position": "{ x = 40 y = 16 }",
+     "size": "{ width = 144 height = 28 }"
+    },
+    "countrydiplomacyview/player_info_box/player_name_bg": {
+     "position": "{ x = 0 y = 0 }",
+     "quadTextureSprite": "kit:well",
+     "spriteType": null,
+     "size": "{ x = 144 y = 28 }"
+    },
+    "countrydiplomacyview/player_info_box/player_icon": {
+     "position": "{ x = 5 y = 4 }"
+    },
+    "countrydiplomacyview/player_info_box/player_name": {
+     "position": "{ x = 28 y = 5 }",
+     "maxWidth": 112,
+     "maxHeight": 20,
+     "font": "hoi_16mbs"
+    },
+    "countrydiplomacyview/country_info": {
+     "position": "{ x = 0 y = 0 }",
+     "size": "{ width = 600 height = 100%% }"
+    },
+    "countrydiplomacyview/country_info/diplo_upper_win_bg": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "countrydiplomacyview/country_info/diplo_flag_frame": {
+     "position": "{ x = 46 y = 67 }",
+     "spriteType": "GFX_large_flag_frame"
+    },
+    "countrydiplomacyview/country_info/diplo_country_flag": {
+     "position": "{ x = 51 y = 70 }"
+    },
+    "countrydiplomacyview/country_info/ideology_icon": {
+     "position": "{ x = 144 y = 71 }",
+     "scale": 0.75
+    },
+    "countrydiplomacyview/country_info/country_name": {
+     "position": "{ x = 202 y = 64 }",
+     "maxWidth": 175,
+     "maxHeight": 22
+    },
+    "countrydiplomacyview/country_info/faction": {
+     "position": "{ x = 202 y = 86 }",
+     "size": "{ width = 175 height = 22 }"
+    },
+    "countrydiplomacyview/country_info/faction/faction_name": {
+     "maxWidth": 175,
+     "maxHeight": 22
+    },
+    "countrydiplomacyview/country_info/leader_name": {
+     "position": "{ x = 202 y = 108 }",
+     "maxWidth": 175,
+     "maxHeight": 22
+    },
+    "countrydiplomacyview/country_info/opinion_info": {
+     "position": "{ x = 350 y = 69 }"
+    },
+    "countrydiplomacyview/country_info/stability_bg": {
+     "position": "{ x = 464 y = 65 }"
+    },
+    "countrydiplomacyview/country_info/stability_icon": {
+     "position": "{ x = 472 y = 73 }"
+    },
+    "countrydiplomacyview/country_info/stability_value": {
+     "position": "{ x = 463 y = 106 }"
+    },
+    "countrydiplomacyview/country_info/war_support_bg": {
+     "position": "{ x = 510 y = 65 }"
+    },
+    "countrydiplomacyview/country_info/war_support_icon": {
+     "position": "{ x = 518 y = 73 }"
+    },
+    "countrydiplomacyview/country_info/war_support_value": {
+     "position": "{ x = 509 y = 106 }"
+    },
+    "countrydiplomacyview/country_info/tabs_background": {
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "countrydiplomacyview/country_info/relations_tab_button": {
+     "position": "{ x = 40 y = 140 }",
+     "quadTextureSprite": "GFX_zin_diplo_tab"
+    },
+    "countrydiplomacyview/country_info/info_tab_button": {
+     "position": "{ x = 304 y = 140 }",
+     "quadTextureSprite": "GFX_zin_diplo_tab"
+    },
+    "countrydiplomacyview/country_info/diplomacy_tab_top": {
+     "position": "{ x = 40 y = 178 }",
+     "size": "{ width = 520 height = 111 }"
+    },
+    "countrydiplomacyview/country_info/diplomacy_tab_top/diplo_leader_frame": {
+     "position": "{ x = 8 y = 8 }",
+     "spriteType": "GFX_naval_unit_leader_frame"
+    },
+    "countrydiplomacyview/country_info/diplomacy_tab_top/leader_portrait": {
+     "position": "{ x = 11 y = 13 }",
+     "scale": 0.4
+    },
+    "countrydiplomacyview/country_info/diplomacy_tab_top/top_bg": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "countrydiplomacyview/country_info/diplomacy_tab_top/political_pie_chart": {
+     "position": "{ x = 73 y = 20 }"
+    },
+    "countrydiplomacyview/country_info/diplomacy_tab_top/ruling_party_info": {
+     "position": "{ x = 172 y = 22.5 }",
+     "size": "{ width = 148 height = 66 }"
+    },
+    "countrydiplomacyview/country_info/diplomacy_tab_top/ruling_party_info/party_name": {
+     "position": "{ x = 0 y = 0 }",
+     "maxWidth": 148,
+     "maxHeight": 22
+    },
+    "countrydiplomacyview/country_info/diplomacy_tab_top/ruling_party_info/ideology_name": {
+     "position": "{ x = 0 y = 22 }",
+     "maxWidth": 148,
+     "maxHeight": 22,
+     "fixedsize": "=yes"
+    },
+    "countrydiplomacyview/country_info/diplomacy_tab_top/ruling_party_info/elections": {
+     "position": "{ x = 0 y = 44 }",
+     "maxWidth": 148,
+     "maxHeight": 22,
+     "fixedsize": "=yes"
+    },
+    "countrydiplomacyview/country_info/diplomacy_tab_top/active_national_focus_info": {
+     "position": "{ x = 332 y = 8 }",
+     "size": "{ width = 180 height = 95 }"
+    },
+    "countrydiplomacyview/country_info/diplomacy_tab_top/active_national_focus_info/show_national_goal_button": {
+     "position": "{ x = 0 y = 0 }",
+     "quadTextureSprite": "kit:well",
+     "spriteType": null,
+     "size": "{ x = 180 y = 95 }"
+    },
+    "countrydiplomacyview/country_info/diplomacy_tab_top/active_national_focus_info/goal_icon": {
+     "position": "{ x = 90 y = 28 }",
+     "scale": 0.55
+    },
+    "countrydiplomacyview/country_info/diplomacy_tab_top/active_national_focus_info/national_focus_label": {
+     "position": "{ x = 6 y = 54 }",
+     "maxWidth": 168,
+     "maxHeight": 18,
+     "font": "hoi_16mbs"
+    },
+    "countrydiplomacyview/country_info/diplomacy_tab_top/active_national_focus_info/progress": {
+     "position": "{ x = 7 y = 76 }",
+     "scale": 0.7
+    },
+    "countrydiplomacyview/country_info/diplomacy_tab_top/active_national_focus_info/progress_frame": {
+     "position": "{ x = 6 y = 79 }",
+     "scale": 0.7
+    },
+    "countrydiplomacyview/country_info/national_spirit_info": {
+     "position": "{ x = 40 y = 295 }",
+     "size": "{ width = 520 height = 76 }"
+    },
+    "countrydiplomacyview/country_info/national_spirit_info/diplo_nat_spirits_bg": {
+     "spriteType": "GFX_zin_technology_blank",
+     "position": "{ x = 0 y = 0 }"
+    },
+    "countrydiplomacyview/country_info/national_spirit_info/national_spirit_container/national_spirit_ideas_grid": {
+     "position": "{ x = 0 y = 3 }"
+    },
+    "countrydiplomacyview/country_info/national_spirit_info/spirit_title": {
+     "position": "{ x = 12 y = 27 }",
+     "maxWidth": 121,
+     "maxHeight": 22
+    },
+    "countrydiplomacyview/country_info/national_spirit_info/national_spirit_container": {
+     "position": "{ x = 137 y = 1 }",
+     "orientation": "=upper_left"
+    },
+    "countrydiplomacyview/country_info/national_spirit_info/national_spirit_container/Background": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "countrydiplomacyview/country_info/relations_info": {
+     "position": "{ x = 40 y = 377 }",
+     "size": "{ width = 254 height = -96 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "countrydiplomacyview/country_info/relations_info/Background": {
+     "spriteType": "kit:ground"
+    },
+    "countrydiplomacyview/country_info/relations_info/relations_grid": {
+     "position": "{ x = 8 y = 0 }",
+     "size": "{ width = 220 height = 100%% }",
+     "slotsize": "{ width = 220 height = 40 }"
+    },
+    "countrydiplomacyview/country_info/diplomatic_actions": {
+     "position": "{ x = 306 y = 377 }",
+     "size": "{ width = 254 height = -96 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "countrydiplomacyview/country_info/diplomatic_actions/Background": {
+     "spriteType": "kit:ground"
+    },
+    "countrydiplomacyview/country_info/diplomatic_actions/win_header_short": {
+     "spriteType": "GFX_zin_technology_blank",
+     "position": "{ x = 0 y = 2000 }",
+     "hide": "=yes"
+    },
+    "countrydiplomacyview/country_info/diplomatic_actions/actions_title": {
+     "position": "{ x = 12 y = 6 }",
+     "maxWidth": 202,
+     "maxHeight": 22
+    },
+    "countrydiplomacyview/country_info/diplomatic_actions/edit_auto_response": {
+     "position": "{ x = 202 y = 4 }",
+     "quadTextureSprite": "GFX_zin_diplo_auto_response",
+     "buttonText": "",
+     "pdx_tooltip": "EDIT"
+    },
+    "countrydiplomacyview/country_info/diplomatic_actions/actions_grid": {
+     "position": "{ x = 8 y = 32 }",
+     "slotsize": "{ width = 220 height = 29 }"
+    },
+    "countrydiplomacyview/country_info/ideas_info": {
+     "position": "{ x = 40 y = 178 }",
+     "size": "{ width = 254 height = -96 }"
+    },
+    "countrydiplomacyview/country_info/ideas_info/Background": {
+     "spriteType": "kit:ground"
+    },
+    "countrydiplomacyview/country_info/trade_info": {
+     "position": "{ x = 306 y = 178 }",
+     "size": "{ width = 254 height = 84 }"
+    },
+    "countrydiplomacyview/country_info/trade_info/Background": {
+     "spriteType": "kit:ground"
+    },
+    "countrydiplomacyview/country_info/trade_info/trade_grid": {
+     "position": "{ x = 8 y = 4 }",
+     "size": "{ width = 238 height = 76 }"
+    },
+    "countrydiplomacyview/country_info/estimated_enemy_force_info": {
+     "position": "{ x = 306 y = 268 }",
+     "size": "{ width = 254 height = -96 }"
+    },
+    "countrydiplomacyview/country_info/estimated_enemy_force_info/Background": {
+     "spriteType": "kit:ground"
+    },
+    "countrydiplomacyview/country_info/diplomacy_bottom": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "countrydiplomacyview/country_info/back_button": {
+     "position": "{ x = 44 y = -90 }",
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 248 y = 32 }"
+    },
+    "countrydiplomacyview/country_info/logistics_button": {
+     "position": "{ x = 308 y = -90 }",
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 248 y = 32 }"
+    },
+    "countrydiplomacyview/country_list": {
+     "position": "{ x = 0 y = 0 }",
+     "size": "{ width = 600 height = 100%% }"
+    },
+    "countrydiplomacyview/country_list/top_filter_window": {
+     "position": "{ x = 40 y = 58 }",
+     "size": "{ width = 520 height = 84 }",
+     "margin": "{ top = 7 bottom = 7 }"
+    },
+    "countrydiplomacyview/country_list/top_filter_window/Background": {
+     "spriteType": "kit:ground"
+    },
+    "countrydiplomacyview/country_list/top_filter_window/diplo_filter_area_bg": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "countrydiplomacyview/country_list/top_filter_window/filters_grid": {
+     "position": "{ x = 8 y = 0 }",
+     "size": "{ width = 504 height = 100%% }",
+     "slotsize": "{ width = 126 height = 35 }"
+    },
+    "countrydiplomacyview/country_list/filters": {
+     "position": "{ x = 40 y = 148 }",
+     "size": "{ width = 520 height = 35 }"
+    },
+    "countrydiplomacyview/country_list/filters/Background": {
+     "spriteType": "kit:ground"
+    },
+    "countrydiplomacyview/country_list/filters/sort_alphabetical": {
+     "position": "{ x = 8 y = 3 }",
+     "quadTextureSprite": "GFX_zin_diplo_sort"
+    },
+    "countrydiplomacyview/country_list/filters/opinion_flag1": {
+     "position": "{ x = 244 y = 7 }"
+    },
+    "countrydiplomacyview/country_list/filters/opinion_flag2": {
+     "position": "{ x = 306 y = 7 }"
+    },
+    "countrydiplomacyview/country_list/filters/our_opinion_icon": {
+     "position": "{ x = 270 y = 9 }"
+    },
+    "countrydiplomacyview/country_list/filters/their_opinion_icon": {
+     "position": "{ x = 331 y = 9 }"
+    },
+    "diplomacy_country_list_country_entry/our_opinion": {
+     "valueTone": "neutral"
+    },
+    "diplomacy_country_list_country_entry/their_opinion": {
+     "valueTone": "neutral"
+    },
+    "countrydiplomacyview/country_list/countries": {
+     "position": "{ x = 40 y = 189 }",
+     "size": "{ width = 520 height = -60 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "countrydiplomacyview/country_list/countries/Background": {
+     "spriteType": "kit:ground"
+    },
+    "countrydiplomacyview/country_list/countries/countries_grid": {
+     "position": "{ x = 8 y = 0 }",
+     "size": "{ width = 486 height = 100%% }",
+     "slotsize": "{ width = 486 height = 45 }"
+    },
+    "relation_strip_view": {
+     "size": "{ width = 220 height = 40 }"
+    },
+    "relation_strip_view/diplo_relations_bg": {
+     "position": "{ x = 0 y = 2 }",
+     "quadTextureSprite": "kit:row",
+     "spriteType": null,
+     "size": "{ x = 220 y = 36 }"
+    },
+    "relation_strip_view/relation_icon": {
+     "position": "{ x = 4 y = 6.5 }"
+    },
+    "relation_strip_view/relation_flags": {
+     "position": "{ x = 56 y = 4 }",
+     "size": "{ x = 160 y = 32 }"
+    },
+    "subject_relation_strip_view": {
+     "size": "{ width = 220 height = 40 }"
+    },
+    "subject_relation_strip_view/diplo_relations_bg": {
+     "position": "{ x = 0 y = 2 }",
+     "quadTextureSprite": "kit:row",
+     "spriteType": null,
+     "size": "{ x = 220 y = 36 }"
+    },
+    "subject_relation_strip_view/relation_icon": {
+     "position": "{ x = 4 y = 6.5 }"
+    },
+    "subject_relation_strip_view/relation_flags": {
+     "position": "{ x = 56 y = 4 }",
+     "size": "{ x = 160 y = 32 }"
+    },
+    "diplomacy_action_entry": {
+     "size": "{ width = 220 height = 28 }"
+    },
+    "diplomacy_action_entry/diplo_actions_entry_bg": {
+     "position": "{ x = 0 y = 0 }",
+     "quadTextureSprite": "kit:row",
+     "size": "{ x = 220 y = 27 }"
+    },
+    "diplomacy_action_entry/name": {
+     "position": "{ x = 8 y = 4 }",
+     "maxWidth": 136
+    },
+    "diplomacy_action_entry/cost": {
+     "position": "{ x = 148 y = 4 }",
+     "maxWidth": 34
+    },
+    "diplomacy_action_entry/accept_icon": {
+     "position": "{ x = 192 y = 4 }"
+    },
+    "diplomacy_action_entry/response_icon": {
+     "position": "{ x = 188 y = 2 }"
+    },
+    "diplomacy_country_list_filter_entry/Background": {
+     "spriteType": "GFX_zin_diplo_filter"
+    },
+    "diplomacy_country_list_filter_entry/name": {
+     "position": "{ x = 0 y = 6 }",
+     "maxWidth": 120
+    },
+    "diplomacy_country_list_country_entry": {
+     "size": "{ width = 486 height = 44 }"
+    },
+    "diplomacy_country_list_country_entry/name": {
+     "maxWidth": 150
+    },
+    "diplomacy_country_list_country_entry/Background": {
+     "spriteType": "kit:row"
+    },
+    "diplomacy_country_list_country_entry/relations": {
+     "size": "{ x = 136 y = 32 }"
+    }
+   }
+  },
+  "interface/naviesview.gui": {
+   "min": 0,
+   "note": "The fleets' action bar re-spaced for the picture-button plates (the lead, 17 November 2026; docs/plans/interface_r3/kit.md, The picture-button plate): 58 px between mission buttons in three groups, every marker moved with its button, the bar as wide as its controls. The rest of the file stays the base game's, turned by the rule pass. The home-base selection is laid out in the kit under the top bar (the lead, 18 November 2026; kit.md, The fleets' home-base selection). The move-ships window is laid out in the kit; the engine still grows it by its rows (the lead, 18 November 2026; kit.md, The fleets' move-ships window). The fleet card and the task force row are laid out in the kit, 546 wide in the armies' column (the lead, 18 November 2026; kit.md, The fleet card); the ships' row is one or two lines of the base ship entry (C:\\zr3\\rv\\fleet_card.mjs LINES) until the fleet step of the capture shows what the engine puts in it. The fleet toolbar is laid out in the kit in two rows of 31 px controls in four groups (the lead, 18 November 2026; kit.md, The fleet toolbar).",
+   "layout": {
+    "action_bar_window": {
+     "size": "{ width = 604 height = 100 }",
+     "position": "{ x = -302 y = 0 }",
+     "show_position": "{ x = -302 y = -245 }"
+    },
+    "action_bar_window/btn_mission1": {
+     "position": "{ x = 12 y = 48 }"
+    },
+    "action_bar_window/btn_mission1_warn": {
+     "position": "{ x = 12 y = 48 }"
+    },
+    "action_bar_window/hint_highlight_mission_1": {
+     "position": "{ x = 12 y = 48 }"
+    },
+    "action_bar_window/btn_mission2": {
+     "position": "{ x = 70 y = 48 }"
+    },
+    "action_bar_window/btn_mission2_warn": {
+     "position": "{ x = 70 y = 48 }"
+    },
+    "action_bar_window/hint_highlight_mission_2": {
+     "position": "{ x = 70 y = 48 }"
+    },
+    "action_bar_window/btn_mission3": {
+     "position": "{ x = 128 y = 48 }"
+    },
+    "action_bar_window/btn_mission3_warn": {
+     "position": "{ x = 128 y = 48 }"
+    },
+    "action_bar_window/hint_highlight_mission_3": {
+     "position": "{ x = 128 y = 48 }"
+    },
+    "action_bar_window/btn_mission7": {
+     "position": "{ x = 194 y = 48 }"
+    },
+    "action_bar_window/btn_mission7_warn": {
+     "position": "{ x = 194 y = 48 }"
+    },
+    "action_bar_window/btn_mission4": {
+     "position": "{ x = 260 y = 48 }"
+    },
+    "action_bar_window/btn_mission4_warn": {
+     "position": "{ x = 260 y = 48 }"
+    },
+    "action_bar_window/hint_highlight_mission_4": {
+     "position": "{ x = 260 y = 48 }"
+    },
+    "action_bar_window/btn_mission5": {
+     "position": "{ x = 318 y = 48 }"
+    },
+    "action_bar_window/btn_mission5_warn": {
+     "position": "{ x = 318 y = 48 }"
+    },
+    "action_bar_window/hint_highlight_mission_5": {
+     "position": "{ x = 318 y = 48 }"
+    },
+    "action_bar_window/btn_mission6": {
+     "position": "{ x = 376 y = 48 }"
+    },
+    "action_bar_window/btn_mission6_warn": {
+     "position": "{ x = 376 y = 48 }"
+    },
+    "action_bar_window/hint_highlight_mission_6": {
+     "position": "{ x = 376 y = 48 }"
+    },
+    "action_bar_window/btn_mission9": {
+     "position": "{ x = 434 y = 48 }"
+    },
+    "action_bar_window/btn_mission9_warn": {
+     "position": "{ x = 434 y = 48 }"
+    },
+    "action_bar_window/hint_highlight_mission_9": {
+     "position": "{ x = 434 y = 48 }"
+    },
+    "action_bar_window/naval_dominance_texticon1": {
+     "position": "{ x = 22 y = 30 }"
+    },
+    "action_bar_window/naval_dominance_texticon2": {
+     "position": "{ x = 80 y = 30 }"
+    },
+    "action_bar_window/naval_dominance_texticon3": {
+     "position": "{ x = 138 y = 30 }"
+    },
+    "action_bar_window/training_will_stop_at_max_icon": {
+     "position": "{ x = 226 y = 53 }"
+    },
+    "action_bar_window/btn_target": {
+     "position": "{ x = 500 y = 52 }"
+    },
+    "action_bar_window/btn_mission0": {
+     "position": "{ x = 532 y = 54 }"
+    },
+    "action_bar_window/btn_remove_regions": {
+     "position": "{ x = 562 y = 54 }"
+    },
+    "home_base_selection_window": {
+     "size": "{ width = 460 height = 70%% }"
+    },
+    "home_base_selection_window/Background": {
+     "quadTextureSprite": "kit:frame"
+    },
+    "home_base_selection_window/homebase_title": {
+     "position": "{ x = 96 y = 20 }",
+     "Orientation": "=UPPER_LEFT",
+     "maxWidth": 268,
+     "maxHeight": 24,
+     "format": "=centre",
+     "font": "hoi_24header"
+    },
+    "home_base_selection_window/close": {
+     "position": "{ x = -48 y = 12 }",
+     "quadTextureSprite": "kit:close"
+    },
+    "home_base_selection_window/home_base_selection": {
+     "position": "{ x = 48 y = 176 }",
+     "size": "{ width = 364 height = -68 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "home_base_selection_window/home_base_selection/Background": {
+     "quadTextureSprite": "kit:ground"
+    },
+    "home_base_selection_window/home_base_selection/home_base_selection_grid": {
+     "position": "{ x = 4 y = 0 }"
+    },
+    "home_base_selection_window/show_subject_bases": {
+     "position": "{ x = 48 y = 64 }",
+     "Orientation": "=UPPER_LEFT"
+    },
+    "home_base_selection_window/subject_title": {
+     "position": "{ x = 88 y = 69 }",
+     "Orientation": "=UPPER_LEFT",
+     "maxWidth": 324
+    },
+    "home_base_selection_window/show_faction_bases": {
+     "position": "{ x = 48 y = 100 }",
+     "Orientation": "=UPPER_LEFT"
+    },
+    "home_base_selection_window/faction_title": {
+     "position": "{ x = 88 y = 105 }",
+     "Orientation": "=UPPER_LEFT",
+     "maxWidth": 324
+    },
+    "home_base_selection_window/show_accessible_bases": {
+     "position": "{ x = 48 y = 136 }",
+     "Orientation": "=UPPER_LEFT"
+    },
+    "home_base_selection_window/accessible_title": {
+     "position": "{ x = 88 y = 141 }",
+     "Orientation": "=UPPER_LEFT",
+     "maxWidth": 324
+    },
+    "move_ships_window": {
+     "size": "{ width = 568 height = 120 }"
+    },
+    "move_ships_window/Background": {
+     "spriteType": "kit:frame"
+    },
+    "move_ships_window/header_bg": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "move_ships_window/header_text": {
+     "position": "{ x = 140 y = 20 }",
+     "maxWidth": 288,
+     "maxHeight": 24,
+     "format": "=centre",
+     "font": "hoi_24header"
+    },
+    "move_ships_window/btn_close": {
+     "position": "{ x = 520 y = 12 }",
+     "spriteType": null,
+     "quadTextureSprite": "kit:close"
+    },
+    "move_ships_window/ships": {
+     "position": "{ x = 44 y = 60 }",
+     "size": "{ width = 480 height = 340 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "move_ships_window/ships/Background": {
+     "spriteType": "kit:ground"
+    },
+    "move_ships_window/ships/ships_grid": {
+     "position": "{ x = 2 y = 0 }"
+    },
+    "task_force_composition_editor_window/ships/Background": {
+     "spriteType": "GFX_zin_cha_inset"
+    },
+    "task_force_composition_editor_sub_unit_selection_window/sub_unit_list_window/Background": {
+     "spriteType": "GFX_zin_cha_inset"
+    },
+    "fleet_view_header": {
+     "size": "{ width = 546 height = 257 }"
+    },
+    "fleet_view_header/Background": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "fleet_view_header/background_image": {
+     "position": "{ x = 0 y = 3 }",
+     "quadTextureSprite": "kit:ground",
+     "spriteType": null,
+     "size": "{ x = 546 y = 251 }"
+    },
+    "fleet_view_header/highlight": {
+     "position": "{ x = 0 y = 3 }",
+     "spriteType": "GFX_zin_fleet_chosen"
+    },
+    "fleet_view_header/insigna": {
+     "position": "{ x = 8 y = 7 }"
+    },
+    "fleet_view_header/fleet_name": {
+     "position": "{ x = 48 y = 8 }",
+     "size": "{ x = 240 y = 30 }",
+     "font": "hoi_24header"
+    },
+    "fleet_view_header/taskforce_count": {
+     "position": "{ x = 328 y = 14 }",
+     "maxWidth": 60,
+     "maxHeight": 18,
+     "format": "=left"
+    },
+    "fleet_view_header/btn_fleet_color": {
+     "position": "{ x = 474 y = 11 }",
+     "quadTextureSprite": "GFX_zin_card_colour",
+     "size": "{ x = 25 y = 25 }"
+    },
+    "fleet_view_header/btn_close": {
+     "position": "{ x = 507 y = 8 }",
+     "spriteType": "kit:close"
+    },
+    "fleet_view_header/naval_unit_leader_frame": {
+     "position": "{ x = 8 y = 46 }",
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "fleet_view_header/leader_button": {
+     "position": "{ x = 13 y = 50 }",
+     "scale": 0.38
+    },
+    "fleet_view_header/leader_icon": {
+     "position": "{ x = 13 y = 50 }",
+     "scale": 0.38
+    },
+    "fleet_view_header/leader_enroute": {
+     "position": "{ x = 13 y = 50 }"
+    },
+    "fleet_view_header/click_to_assign": {
+     "position": "{ x = 8 y = 72 }",
+     "maxWidth": 70,
+     "maxHeight": 36
+    },
+    "fleet_view_header/leader_desc": {
+     "position": "{ x = 86 y = 47 }",
+     "font": "hoi_16mbs",
+     "maxWidth": 150,
+     "maxHeight": 16
+    },
+    "fleet_view_header/leader_name": {
+     "position": "{ x = 86 y = 64 }",
+     "font": "hoi_18mbs",
+     "maxWidth": 150,
+     "maxHeight": 20
+    },
+    "fleet_view_header/skill_icon": {
+     "position": "{ x = 250 y = 64 }",
+     "spriteType": "GFX_zin_card_skill",
+     "scale": null
+    },
+    "fleet_view_header/skill_text": {
+     "position": "{ x = 266 y = 56 }",
+     "maxWidth": 18,
+     "maxHeight": 16,
+     "format": "=left"
+    },
+    "fleet_view_header/leader_stat_attack_icon": {
+     "position": "{ x = 290 y = 50 }"
+    },
+    "fleet_view_header/leader_stat_attack_text": {
+     "position": "{ x = 321 y = 54 }",
+     "maxWidth": 18,
+     "maxHeight": 16,
+     "format": "=left"
+    },
+    "fleet_view_header/leader_stat_defense_icon": {
+     "position": "{ x = 347 y = 50 }"
+    },
+    "fleet_view_header/leader_stat_defense_text": {
+     "position": "{ x = 378 y = 54 }",
+     "maxWidth": 18,
+     "maxHeight": 16,
+     "format": "=left"
+    },
+    "fleet_view_header/leader_stat_maneuvering_icon": {
+     "position": "{ x = 404 y = 50 }"
+    },
+    "fleet_view_header/leader_stat_maneuvering_text": {
+     "position": "{ x = 435 y = 54 }",
+     "maxWidth": 18,
+     "maxHeight": 16,
+     "format": "=left"
+    },
+    "fleet_view_header/leader_stat_coordination_icon": {
+     "position": "{ x = 461 y = 50 }"
+    },
+    "fleet_view_header/leader_stat_coordination_text": {
+     "position": "{ x = 492 y = 54 }",
+     "maxWidth": 18,
+     "maxHeight": 16,
+     "format": "=left"
+    },
+    "fleet_view_header/btn_trait_tree": {
+     "position": "{ x = 86 y = 96 }",
+     "scale": 1.25
+    },
+    "fleet_view_header/btn_advisor_tree": {
+     "position": "{ x = 125 y = 97 }",
+     "scale": 1.1
+    },
+    "fleet_view_header/traits_grid": {
+     "position": "{ x = 164 y = 98 }",
+     "size": "{ width = 263 height = 28 }"
+    },
+    "fleet_view_header/pride_of_the_fleet_icon": {
+     "position": "{ x = 439 y = 97 }"
+    },
+    "fleet_view_header/fuel_icon": {
+     "position": "{ x = 479 y = 100 }"
+    },
+    "fleet_view_header/fuel_efficiency_warning_icon": {
+     "position": "{ x = 473 y = 100 }"
+    },
+    "fleet_view_header/air_base_btn": {
+     "position": "{ x = 511 y = 97 }"
+    },
+    "fleet_view_header/ships_compact": {
+     "position": "{ x = 10 y = 140 }",
+     "size": "{ width = 526 height = 72 }"
+    },
+    "fleet_view_header/ships_compact/background": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "fleet_view_header/active_in_regions": {
+     "position": "{ x = 10 y = 228 }",
+     "maxWidth": 108,
+     "maxHeight": 18
+    },
+    "fleet_view_header/home_base_view": {
+     "position": "{ x = 124 y = 225 }"
+    },
+    "fleet_view_header/home_base_view/automate_home_base_button": {
+     "position": "{ x = 0 y = -5 }"
+    },
+    "fleet_view_header/select_all_btn": {
+     "position": "{ x = 428 y = 222 }",
+     "spriteType": null,
+     "quadTextureSprite": "kit:tablet_small",
+     "size": "{ x = 110 y = 28 }"
+    },
+    "taskforce_view_entry": {
+     "size": "{ width = 546 height = 156 }"
+    },
+    "taskforce_view_entry/Background": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "taskforce_view_entry/background_sprite": {
+     "position": "{ x = 0 y = 3 }",
+     "quadTextureSprite": "kit:ground",
+     "spriteType": null,
+     "size": "{ x = 546 y = 150 }"
+    },
+    "taskforce_view_entry/highlight": {
+     "position": "{ x = 0 y = 3 }",
+     "spriteType": "GFX_zin_taskforce_chosen"
+    },
+    "taskforce_view_entry/insigna": {
+     "position": "{ x = 8 y = 4 }"
+    },
+    "taskforce_view_entry/unit_name": {
+     "position": "{ x = 48 y = 9 }",
+     "size": "{ x = 170 y = 23 }"
+    },
+    "taskforce_view_entry/naval_headquarter_icon": {
+     "position": "{ x = 222 y = 6 }",
+     "scale": 0.6
+    },
+    "taskforce_view_entry/pride": {
+     "position": "{ x = 254 y = 5 }"
+    },
+    "taskforce_view_entry/air_base": {
+     "position": "{ x = 292 y = 5 }"
+    },
+    "taskforce_view_entry/reserve_fleet_icon": {
+     "position": "{ x = 326 y = 5 }"
+    },
+    "taskforce_view_entry/fleet_insigna": {
+     "position": "{ x = 326 y = 4 }"
+    },
+    "taskforce_view_entry/select_btn": {
+     "position": "{ x = 403 y = 6 }",
+     "spriteType": null,
+     "quadTextureSprite": "kit:tablet_small",
+     "size": "{ x = 96 y = 28 }"
+    },
+    "taskforce_view_entry/deselect_btn": {
+     "position": "{ x = 507 y = 5 }",
+     "spriteType": "kit:close"
+    },
+    "taskforce_view_entry/current_mission_bg": {
+     "position": "{ x = 8 y = 36 }",
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "taskforce_view_entry/current_mission": {
+     "position": "{ x = 8 y = 39 }"
+    },
+    "taskforce_view_entry/current_activity": {
+     "position": "{ x = 13 y = 40 }"
+    },
+    "taskforce_view_entry/interrupted_mission": {
+     "position": "{ x = 34 y = 44 }"
+    },
+    "taskforce_view_entry/activity_description": {
+     "position": "{ x = 58 y = 47 }",
+     "maxWidth": 180,
+     "maxHeight": 18
+    },
+    "taskforce_view_entry/underway_replenishment_icon": {
+     "position": "{ x = 244 y = 40 }"
+    },
+    "taskforce_view_entry/dominance": {
+     "position": "{ x = 282 y = 48 }"
+    },
+    "taskforce_view_entry/fuel_stocks_icon": {
+     "position": "{ x = 318 y = 44 }"
+    },
+    "taskforce_view_entry/fuel_efficiency_warning_icon": {
+     "position": "{ x = 312 y = 44 }"
+    },
+    "taskforce_view_entry/toggle_btn_split_for_repair_indiv": {
+     "position": "{ x = 390 y = 40 }"
+    },
+    "taskforce_view_entry/toggle_btn_split_for_repair_indiv_icon": {
+     "position": "{ x = 390 y = 40 }"
+    },
+    "taskforce_view_entry/toggle_btn_for_repair_priority_indiv": {
+     "position": "{ x = 429 y = 40 }"
+    },
+    "taskforce_view_entry/toggle_btn_repair_priority_indiv_icon": {
+     "position": "{ x = 429 y = 40 }"
+    },
+    "taskforce_view_entry/toggle_btn_aggressiveness_indiv": {
+     "position": "{ x = 468 y = 40 }"
+    },
+    "taskforce_view_entry/toggle_btn_aggressiveness_indiv_icon": {
+     "position": "{ x = 468 y = 40 }"
+    },
+    "taskforce_view_entry/btn_composition_editor": {
+     "position": "{ x = 507 y = 40 }"
+    },
+    "taskforce_view_entry/ships_compact": {
+     "position": "{ x = 10 y = 78 }",
+     "size": "{ width = 526 height = 72 }"
+    },
+    "taskforce_view_entry/ships_detailed": {
+     "position": "{ x = 0 y = 78 }"
+    },
+    "ship_entry_compact": {
+     "background": "{ spriteType = \"GFX_zin_technology_blank\" }"
+    },
+    "naviesview_window": {
+     "size": "{ width = 568 height = 86%% }"
+    },
+    "naviesview_window/detailed_fleet_list": {
+     "size": "{ width = 568 height = 400 }"
+    },
+    "naviesview_window/detailed_fleet_list/detailed_fleet_box": {
+     "size": "{ width = 546 height = 100%% }"
+    },
+    "naviesview_window/slider": {
+     "position": "{ x = 548 y = 50 }"
+    },
+    "naviesview_window/tool_bar_window": {
+     "size": "{ width = 546 height = 78 }"
+    },
+    "naviesview_window/tool_bar_window/Background": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "naviesview_window/tool_bar_window/icn_background": {
+     "position": "{ x = 0 y = 0 }",
+     "quadTextureSprite": "kit:ground",
+     "spriteType": null,
+     "size": "{ x = 546 y = 78 }"
+    },
+    "naviesview_window/tool_bar_window/btn_delete": {
+     "position": "{ x = 8 y = 6 }"
+    },
+    "naviesview_window/tool_bar_window/btn_create_new_from_selected": {
+     "position": "{ x = 51 y = 6 }"
+    },
+    "naviesview_window/tool_bar_window/btn_split_in_half": {
+     "position": "{ x = 86 y = 6 }"
+    },
+    "naviesview_window/tool_bar_window/btn_select_half": {
+     "position": "{ x = 121 y = 6 }"
+    },
+    "naviesview_window/tool_bar_window/btn_merge": {
+     "position": "{ x = 156 y = 6 }"
+    },
+    "naviesview_window/tool_bar_window/btn_exclude": {
+     "position": "{ x = 191 y = 6 }"
+    },
+    "naviesview_window/tool_bar_window/btn_taskforce_o_matic": {
+     "position": "{ x = 226 y = 6 }"
+    },
+    "naviesview_window/tool_bar_window/btn_base_underway_replenishment": {
+     "position": "{ x = 8 y = 41 }"
+    },
+    "naviesview_window/tool_bar_window/btn_underway_replenishment": {
+     "position": "{ x = 8 y = 41 }"
+    },
+    "naviesview_window/tool_bar_window/btn_base_reinforce": {
+     "position": "{ x = 43 y = 41 }"
+    },
+    "naviesview_window/tool_bar_window/btn_reinforce": {
+     "position": "{ x = 43 y = 41 }"
+    },
+    "naviesview_window/tool_bar_window/btn_base_toggle_split_for_repair": {
+     "position": "{ x = 78 y = 41 }"
+    },
+    "naviesview_window/tool_bar_window/btn_toggle_split_for_repair": {
+     "position": "{ x = 78 y = 41 }"
+    },
+    "naviesview_window/tool_bar_window/repair_priority_dropdown": {
+     "position": "{ x = 113 y = 41 }"
+    },
+    "naviesview_window/tool_bar_window/repair_priority_icon": {
+     "position": "{ x = 113 y = 41 }"
+    },
+    "naviesview_window/tool_bar_window/aggressiveness_dropdown": {
+     "position": "{ x = 148 y = 41 }"
+    },
+    "naviesview_window/tool_bar_window/btn_aggressiveness": {
+     "position": "{ x = 148 y = 41 }"
+    },
+    "naviesview_window/tool_bar_window/defensive_stance_dropdown": {
+     "position": "{ x = 183 y = 41 }"
+    },
+    "naviesview_window/tool_bar_window/icon_defensive_stance": {
+     "position": "{ x = 183 y = 41 }"
+    },
+    "naviesview_window/tool_bar_window/btn_upgrade": {
+     "position": "{ x = 226 y = 41 }"
+    },
+    "naviesview_window/tool_bar_window/btn_repair_now": {
+     "position": "{ x = 261 y = 41 }"
+    },
+    "naviesview_window/tool_bar_window/btn_composition_editor_bulk": {
+     "position": "{ x = 296 y = 41 }"
+    }
+   },
+   "underTopBar": [
+    "home_base_selection_window"
+   ],
+   "add": [
+    {
+     "container": "home_base_selection_window",
+     "kind": "plate",
+     "name": "zin_home_base_selection_window_title_plate",
+     "sprite": "kit:title",
+     "size": [
+      300,
+      40
+     ],
+     "position": [
+      80,
+      12
+     ]
+    },
+    {
+     "container": "move_ships_window",
+     "kind": "plate",
+     "name": "zin_move_ships_window_title_plate",
+     "sprite": "kit:title",
+     "size": [
+      320,
+      40
+     ],
+     "position": [
+      124,
+      12
+     ]
+    },
+    {
+     "container": "fleet_view_header",
+     "kind": "icon",
+     "name": "zin_fleet_taskforces_mark",
+     "sprite": "GFX_zin_fleet_taskforces",
+     "position": [
+      300,
+      11
+     ],
+     "after": "insigna"
+    },
+    {
+     "container": "fleet_view_header",
+     "kind": "plate",
+     "name": "zin_fleet_seat",
+     "sprite": "kit:well",
+     "size": [
+      70,
+      88
+     ],
+     "position": [
+      8,
+      46
+     ],
+     "before": "leader_button"
+    }
+   ]
+  },
+  "interface/navalcombatresultswindow.gui": {
+   "min": 0,
+   "note": "the naval battle report in the kit (the lead, 18 November 2026: the next real layouts of surfaces.md; kit.md, The naval battle report): 760 x 560 in the kit frame, the battle's name on the kit title plate and the kit close; one woad ground inside the bead, the outcome as a heading on the kit band across its top; the two admirals in kit seats at the outer edges, the two sides between them, what survived and what was lost under their bands; Dismiss and the details book on the small plate in the footer row; the details panels outside the frame on the kit well. Only containers move: every child keeps its base offsets, by which the engine places its grids' entries (C:\\zr3\\rv\\naval_results.mjs)",
+   "add": [
+    {
+     "container": "navalcombatresultswindow",
+     "kind": "plate",
+     "name": "zin_navres_ground",
+     "sprite": "kit:well",
+     "size": [
+      680,
+      452
+     ],
+     "position": [
+      40,
+      54
+     ]
+    },
+    {
+     "container": "navalcombatresultswindow",
+     "kind": "plate",
+     "name": "zin_navres_outcome_band",
+     "sprite": "kit:band",
+     "size": [
+      664,
+      28
+     ],
+     "position": [
+      48,
+      60
+     ]
+    },
+    {
+     "container": "navalcombatresultswindow",
+     "kind": "plate",
+     "name": "zin_navres_title_plate",
+     "sprite": "kit:title",
+     "size": [
+      360,
+      40
+     ],
+     "position": [
+      200,
+      12
+     ]
+    },
+    {
+     "container": "navalcombatresultswindow/attacking_side",
+     "kind": "plate",
+     "name": "zin_navres_att_survived_band",
+     "sprite": "kit:band",
+     "size": [
+      236,
+      24
+     ],
+     "position": [
+      0,
+      2
+     ]
+    },
+    {
+     "container": "navalcombatresultswindow/attacking_side",
+     "kind": "text",
+     "name": "zin_navres_att_survived_word",
+     "font": "hoi_18mbs",
+     "text": "ZIN_NAVAL_RESULT_SURVIVED",
+     "maxWidth": 220,
+     "maxHeight": 20,
+     "format": "centre",
+     "position": [
+      8,
+      4
+     ]
+    },
+    {
+     "container": "navalcombatresultswindow/attacking_side",
+     "kind": "plate",
+     "name": "zin_navres_att_lost_band",
+     "sprite": "kit:band",
+     "size": [
+      236,
+      24
+     ],
+     "position": [
+      0,
+      84
+     ]
+    },
+    {
+     "container": "navalcombatresultswindow/attacking_side",
+     "kind": "text",
+     "name": "zin_navres_att_lost_word",
+     "font": "hoi_18mbs",
+     "text": "ZIN_NAVAL_RESULT_LOST",
+     "maxWidth": 220,
+     "maxHeight": 20,
+     "format": "centre",
+     "position": [
+      8,
+      86
+     ]
+    },
+    {
+     "container": "navalcombatresultswindow/defending_side",
+     "kind": "plate",
+     "name": "zin_navres_def_survived_band",
+     "sprite": "kit:band",
+     "size": [
+      236,
+      24
+     ],
+     "position": [
+      0,
+      2
+     ]
+    },
+    {
+     "container": "navalcombatresultswindow/defending_side",
+     "kind": "text",
+     "name": "zin_navres_def_survived_word",
+     "font": "hoi_18mbs",
+     "text": "ZIN_NAVAL_RESULT_SURVIVED",
+     "maxWidth": 220,
+     "maxHeight": 20,
+     "format": "centre",
+     "position": [
+      8,
+      4
+     ]
+    },
+    {
+     "container": "navalcombatresultswindow/defending_side",
+     "kind": "plate",
+     "name": "zin_navres_def_lost_band",
+     "sprite": "kit:band",
+     "size": [
+      236,
+      24
+     ],
+     "position": [
+      0,
+      84
+     ]
+    },
+    {
+     "container": "navalcombatresultswindow/defending_side",
+     "kind": "text",
+     "name": "zin_navres_def_lost_word",
+     "font": "hoi_18mbs",
+     "text": "ZIN_NAVAL_RESULT_LOST",
+     "maxWidth": 220,
+     "maxHeight": 20,
+     "format": "centre",
+     "position": [
+      8,
+      86
+     ]
+    },
+    {
+     "container": "navalcombatresultswindow/attacker_leader",
+     "kind": "plate",
+     "name": "zin_navres_att_seat",
+     "sprite": "kit:well",
+     "size": [
+      81,
+      107
+     ],
+     "position": [
+      11,
+      2
+     ],
+     "before": "leader_frame"
+    },
+    {
+     "container": "navalcombatresultswindow/defender_leader",
+     "kind": "plate",
+     "name": "zin_navres_def_seat",
+     "sprite": "kit:well",
+     "size": [
+      81,
+      107
+     ],
+     "position": [
+      0,
+      2
+     ],
+     "before": "leader_frame"
+    },
+    {
+     "container": "navalcombatresultswindow/attacker_hq_leader",
+     "kind": "plate",
+     "name": "zin_navres_att_hq_seat",
+     "sprite": "kit:well",
+     "size": [
+      61,
+      80
+     ],
+     "position": [
+      21,
+      140
+     ],
+     "before": "hq_leader_portrait"
+    },
+    {
+     "container": "navalcombatresultswindow/defender_hq_leader",
+     "kind": "plate",
+     "name": "zin_navres_def_hq_seat",
+     "sprite": "kit:well",
+     "size": [
+      61,
+      80
+     ],
+     "position": [
+      21,
+      140
+     ],
+     "before": "hq_leader_portrait"
+    }
+   ],
+   "layout": {
+    "navalcombatresultswindow": {
+     "size": "{ width = 760 height = 560 }"
+    },
+    "navalcombatresultswindow/Background": {
+     "spriteType": "kit:frame"
+    },
+    "navalcombatresultswindow/name": {
+     "position": "{ x = 216 y = 20 }",
+     "maxWidth": 328,
+     "maxHeight": 24,
+     "format": "=centre",
+     "font": "hoi_24header"
+    },
+    "navalcombatresultswindow/close_button": {
+     "position": "{ x = -48 y = 12 }",
+     "quadTextureSprite": "kit:close"
+    },
+    "navalcombatresultswindow/outcome": {
+     "position": "{ x = 170 y = 62 }",
+     "maxWidth": 420,
+     "maxHeight": 25,
+     "font": "hoi_24header"
+    },
+    "navalcombatresultswindow/attacker_leader": {
+     "position": "{ x = 39 y = 130 }"
+    },
+    "navalcombatresultswindow/attacker_leader/leader_frame": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "navalcombatresultswindow/attacker_hq_leader": {
+     "position": "{ x = 39 y = 180 }"
+    },
+    "navalcombatresultswindow/attacker_hq_leader/hq_leader_frame": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "navalcombatresultswindow/defender_leader": {
+     "position": "{ x = -131 y = 130 }"
+    },
+    "navalcombatresultswindow/defender_leader/leader_frame": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "navalcombatresultswindow/defender_hq_leader": {
+     "position": "{ x = 618 y = 180 }"
+    },
+    "navalcombatresultswindow/defender_hq_leader/hq_leader_frame": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "navalcombatresultswindow/attacking_side": {
+     "position": "{ x = 142 y = 96 }",
+     "size": "{ width = 236 height = 362 }"
+    },
+    "navalcombatresultswindow/attacking_side/Background": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "navalcombatresultswindow/attacking_side/survivors": {
+     "position": "{ x = 30 y = 30 }"
+    },
+    "navalcombatresultswindow/attacking_side/lost": {
+     "position": "{ x = 1 y = 112 }"
+    },
+    "navalcombatresultswindow/defending_side": {
+     "position": "{ x = 382 y = 96 }",
+     "size": "{ width = 236 height = 362 }"
+    },
+    "navalcombatresultswindow/defending_side/Background": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "navalcombatresultswindow/defending_side/survivors": {
+     "position": "{ x = 10 y = 30 }"
+    },
+    "navalcombatresultswindow/defending_side/lost": {
+     "position": "{ x = 15 y = 112 }"
+    },
+    "navalcombatresultswindow/open_details": {
+     "position": "{ x = 468 y = 466 }",
+     "quadTextureSprite": "GFX_zin_navres_details"
+    },
+    "navalcombatresultswindow/dismiss_button": {
+     "position": "{ x = -80 y = -94 }",
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 160 y = 32 }"
+    },
+    "navalcombatresultswindow/attacker_details": {
+     "position": "{ x = -258 y = 54 }",
+     "size": "{ width = 254 height = 452 }"
+    },
+    "navalcombatresultswindow/attacker_details/Background": {
+     "spriteType": "kit:well"
+    },
+    "navalcombatresultswindow/attacker_details/text": {
+     "maxWidth": 234,
+     "maxHeight": 432
+    },
+    "navalcombatresultswindow/defender_details": {
+     "position": "{ x = 764 y = 54 }",
+     "size": "{ width = 254 height = 452 }"
+    },
+    "navalcombatresultswindow/defender_details/Background": {
+     "spriteType": "kit:well"
+    },
+    "navalcombatresultswindow/defender_details/text": {
+     "maxWidth": 234,
+     "maxHeight": 432
+    }
+   }
+  },
+  "interface/mapmodes_interface.gui": {
+   "min": 0,
+   "note": "the map-mode console (map chrome option 2, owner answer 185; the lead's call B1 of 23 November 2026): the window stands 16 px further left (x -647) and the column's ground is one console of the kit frame, 114 x 249 on the column's own top line, where the theatre list stands (data/ui/kit.json mapmode_console), its carved corners clear of the buttons; the foot's own ground draws the blank. Before it, the map-mode column's top row (the lead, 18 November 2026; kit.md, The map-mode column): the chevron that opens the full list and the search glass as a pair of 31 px picture plates at the column's edges (x 564 and 597, y 4), each the kit's own sprite, where the base sets a 22 px chevron beside a 39 px glass. The three list windows (the full list, a slot's choices, the standalone list) take the kit well as their ground and the Default button the small tablet; their rows are the kit's by the base texture (kit.json engine). Every other place in the file is the base game's (C:\\zr3\\rv\\column_top.mjs)",
+   "rootX": { "MapmodesInterface_Ingame": -647 },
+   "layout": {
+    "MapmodesInterface_Ingame/map_modes_bg": { "spriteType": "GFX_zin_mapmode_console", "position": "{ x = 533 y = 0 }" },
+    "MapmodesInterface_Ingame/map_modes_bottom_bg": { "spriteType": "GFX_zin_technology_blank" },
+    "MapmodesInterface_Ingame/mapmodes_all": {
+     "position": "{ x = 564 y = 4 }",
+     "quadTextureSprite": "GFX_zin_mapmode_all"
+    },
+    "MapmodesInterface_Ingame/open_find_view_button": {
+     "position": "{ x = 597 y = 4 }",
+     "quadTextureSprite": "GFX_zin_mapmode_find"
+    },
+    "WindowWithAllMapModes/Background": {
+     "quadTextureSprite": "kit:well"
+    },
+    "WindowWithAllMapModes_Standalone/Background": {
+     "quadTextureSprite": "kit:well"
+    },
+    "WindowWithMapModeSlots/Background": {
+     "quadTextureSprite": "kit:well"
+    },
+    "WindowWithMapModeSlots/default": {
+     "quadTextureSprite": "kit:tablet_small",
+     "size": "{ x = 94 y = 28 }"
+    }
+   }
+  },
+  "interface/mapicons.gui": {
+   "min": 0,
+   "note": "the map's markers in the kit (the lead, 18 November 2026; docs/plans/interface_r3/mapicons_proposal.md, kit.md, The map's markers): the decision marker's button draws the kit's own square plate (GFX_zin_decision_marker) in place of the base's round disc. The construction marker's ground is the kit's quiet well at its window's size, in place of the shared mini dialog tile with its header, its count, infrastructure figure and dam mark moved off the base header into the well's field (C:\\zr3\\rv\\construction_marker2.py). The harbour's close-up button draws the kit's own lighthouse strip (GFX_zin_harbour_marker), and the air base's far-zoom button the kit's own eyrie strip (GFX_zin_eyrie_marker). Every other place in the file is the base game's (C:\\zr3\\rv\\decision_marker.mjs)",
+   "layout": {
+    "decision_mapicon_item/background_btn": {
+     "quadTextureSprite": "GFX_zin_decision_marker"
+    },
+    "construction_info_mapicon/construction_info_window/Background": {
+     "quadTextureSprite": "kit:well"
+    },
+    "construction_info_mapicon/construction_info_window/text": {
+     "position": "{ x = 0 y = 8 }"
+    },
+    "construction_info_mapicon/construction_info_window/infrastructure_effect": {
+     "position": "{ x = 8 y = 20 }"
+    },
+    "construction_info_mapicon/construction_info_window/dam_icon": {
+     "position": "{ x = 60 y = 12 }"
+    },
+    "naval_base_mapicon/bg_btn": {
+     "quadTextureSprite": "GFX_zin_harbour_marker"
+    },
+    "air_base_mapicon/bg_strat_btn": {
+     "quadTextureSprite": "GFX_zin_eyrie_marker"
+    }
+   }
+  },
+  "interface/navalcombat.gui": {
+   "min": 0,
+   "note": "the naval battle window in the kit (the lead, 18 November 2026: reference naval_battle_reference-v1 accepted with departures (a) to (e); kit.md, The naval battle window): one rectangle in the thin frame over the base game's code-placed cross, one woad ground inside it that follows the window's height, the title on the kit title plate and the kit close; the admirals in kit seats, the weather picture in a well, the progress bar the full width between the seats (the window's own bar sprites, `bars`); the six columns, the raiders' strip and the air pane as wells. Every engine place is the base game's (C:\\zr3\\rv\\naval_battle.mjs)",
+   "add": [
+    {
+     "container": "navalcombatview",
+     "kind": "plate",
+     "name": "zin_nb_ground",
+     "sprite": "kit:well",
+     "size": [
+      997,
+      -30
+     ],
+     "position": [
+      30,
+      30
+     ]
+    },
+    {
+     "container": "navalcombatview",
+     "kind": "plate",
+     "name": "zin_nb_title_plate",
+     "sprite": "kit:title",
+     "size": [
+      360,
+      36
+     ],
+     "position": [
+      348.5,
+      8
+     ]
+    },
+    {
+     "container": "navalcombatview/battle_window",
+     "kind": "plate",
+     "name": "zin_nb_column_rule_1",
+     "sprite": "kit:rule_v",
+     "size": [
+      4,
+      250
+     ],
+     "position": [
+      258,
+      16
+     ]
+    },
+    {
+     "container": "navalcombatview/battle_window",
+     "kind": "plate",
+     "name": "zin_nb_column_rule_2",
+     "sprite": "kit:rule_v",
+     "size": [
+      4,
+      250
+     ],
+     "position": [
+      404,
+      16
+     ]
+    },
+    {
+     "container": "navalcombatview/battle_window",
+     "kind": "plate",
+     "name": "zin_nb_column_rule_3",
+     "sprite": "kit:rule_v",
+     "size": [
+      4,
+      250
+     ],
+     "position": [
+      648,
+      16
+     ]
+    },
+    {
+     "container": "navalcombatview/battle_window",
+     "kind": "plate",
+     "name": "zin_nb_column_rule_4",
+     "sprite": "kit:rule_v",
+     "size": [
+      4,
+      250
+     ],
+     "position": [
+      794,
+      16
+     ]
+    },
+    {
+     "container": "navalcombatview/battle_window",
+     "kind": "plate",
+     "name": "zin_nb_centre_rule",
+     "sprite": "kit:rule_v",
+     "size": [
+      4,
+      250
+     ],
+     "position": [
+      526,
+      16
+     ]
+    },
+    {
+     "container": "navalcombatview/battle_window",
+     "kind": "plate",
+     "name": "zin_nb_out_left",
+     "sprite": "kit:well",
+     "size": [
+      94,
+      244
+     ],
+     "position": [
+      40,
+      18
+     ]
+    },
+    {
+     "container": "navalcombatview/battle_window",
+     "kind": "plate",
+     "name": "zin_nb_out_right",
+     "sprite": "kit:well",
+     "size": [
+      94,
+      244
+     ],
+     "position": [
+      922,
+      18
+     ]
+    },
+    {
+     "container": "navalcombatview/battle_window",
+     "kind": "text",
+     "name": "zin_nb_out_left_word",
+     "font": "hoi_18mbs",
+     "text": "ZIN_NAVAL_BATTLE_OUT",
+     "maxWidth": 102,
+     "maxHeight": 20,
+     "format": "centre",
+     "position": [
+      36,
+      -5
+     ]
+    },
+    {
+     "container": "navalcombatview/battle_window",
+     "kind": "text",
+     "name": "zin_nb_out_right_word",
+     "font": "hoi_18mbs",
+     "text": "ZIN_NAVAL_BATTLE_OUT",
+     "maxWidth": 102,
+     "maxHeight": 20,
+     "format": "centre",
+     "position": [
+      918,
+      -5
+     ]
+    },
+    {
+     "container": "navalcombatview/battle_window",
+     "kind": "text",
+     "name": "zin_nb_raiders_left_word",
+     "font": "hoi_18mbs",
+     "text": "ZIN_NAVAL_BATTLE_RAIDERS",
+     "maxWidth": 98,
+     "maxHeight": 20,
+     "format": "right",
+     "position": [
+      36,
+      301
+     ]
+    },
+    {
+     "container": "navalcombatview/battle_window",
+     "kind": "text",
+     "name": "zin_nb_raiders_right_word",
+     "font": "hoi_18mbs",
+     "text": "ZIN_NAVAL_BATTLE_RAIDERS",
+     "maxWidth": 98,
+     "maxHeight": 20,
+     "format": "left",
+     "position": [
+      922,
+      301
+     ]
+    },
+    {
+     "container": "navalcombatview/bottom_wnd",
+     "kind": "text",
+     "name": "zin_nb_wings_left_word",
+     "font": "hoi_18mbs",
+     "text": "ZIN_NAVAL_BATTLE_WINGS",
+     "maxWidth": 98,
+     "maxHeight": 20,
+     "format": "right",
+     "position": [
+      36,
+      64
+     ]
+    },
+    {
+     "container": "navalcombatview/bottom_wnd",
+     "kind": "text",
+     "name": "zin_nb_wings_right_word",
+     "font": "hoi_18mbs",
+     "text": "ZIN_NAVAL_BATTLE_WINGS",
+     "maxWidth": 98,
+     "maxHeight": 20,
+     "format": "left",
+     "position": [
+      922,
+      64
+     ]
+    },
+    {
+     "container": "navalcombatview/header_container",
+     "kind": "plate",
+     "name": "zin_nb_weather_well",
+     "sprite": "kit:well",
+     "size": [
+      492,
+      69
+     ],
+     "position": [
+      195,
+      52
+     ]
+    },
+    {
+     "container": "navalcombatview/header_container",
+     "kind": "plate",
+     "name": "zin_nb_bar_well",
+     "sprite": "kit:well",
+     "size": [
+      600,
+      26
+     ],
+     "position": [
+      100,
+      127
+     ]
+    },
+    {
+     "container": "navalcombatview/header_container",
+     "kind": "plate",
+     "name": "zin_nb_att_seat",
+     "sprite": "kit:well",
+     "size": [
+      81,
+      107
+     ],
+     "position": [
+      15,
+      53
+     ]
+    },
+    {
+     "container": "navalcombatview/header_container",
+     "kind": "plate",
+     "name": "zin_nb_def_seat",
+     "sprite": "kit:well",
+     "size": [
+      81,
+      107
+     ],
+     "position": [
+      710,
+      53
+     ]
+    }
+   ],
+   "layout": {
+    "navalcombatview": {
+     "size": "{ width = 1057 height = 736 }"
+    },
+    "navalcombatview/Background": {
+     "spriteType": "GFX_zin_kit_frame_thin"
+    },
+    "navalcombatview/header_container/close": {
+     "position": "{ x = 92 y = 10 }",
+     "quadTextureSprite": "kit:close"
+    },
+    "navalcombatview/header_container/naval_battle_title": {
+     "position": "{ x = 239.5 y = 14 }",
+     "maxWidth": 328,
+     "maxHeight": 24,
+     "font": "hoi_24header"
+    },
+    "navalcombatview/header_container/leader_attacker_frame": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "navalcombatview/header_container/leader_defender_frame": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "navalcombatview/header_container/progress_attacker": {
+     "position": "{ x = 104 y = 131 }",
+     "spriteType": "GFX_zin_navalcombat_progress_attacker"
+    },
+    "navalcombatview/header_container/progress_defender": {
+     "position": "{ x = 104 y = 131 }",
+     "spriteType": "GFX_zin_navalcombat_progress_defender"
+    },
+    "navalcombatview/header_container/disengage": {
+     "position": "{ x = 385 y = 160 }",
+     "spriteType": "GFX_zin_navalcombat_break_off"
+    },
+    "navalcombatview/left_wnd_capital_screening_efficiency_bg": {
+     "spriteType": null,
+     "quadTextureSprite": "kit:well",
+     "size": "{ x = 62 y = 27 }",
+     "frame": null
+    },
+    "navalcombatview/left_wnd_carrier_screening_efficiency_bg": {
+     "spriteType": null,
+     "quadTextureSprite": "kit:well",
+     "size": "{ x = 62 y = 27 }",
+     "frame": null
+    },
+    "navalcombatview/right_wnd_capital_screening_efficiency_bg": {
+     "spriteType": null,
+     "quadTextureSprite": "kit:well",
+     "size": "{ x = 62 y = 27 }",
+     "frame": null
+    },
+    "navalcombatview/right_wnd_carrier_screening_efficiency_bg": {
+     "spriteType": null,
+     "quadTextureSprite": "kit:well",
+     "size": "{ x = 62 y = 27 }",
+     "frame": null
+    },
+    "navalcombatview/battle_window/middle_wnd/left_wnd/box_subs/tooltip_background": {
+     "quadTextureSprite": "kit:well"
+    },
+    "navalcombatview/bottom_wnd/left_wnd/Background": {
+     "quadTextureSprite": "kit:well",
+     "spriteType": null
+    },
+    "navalcombatview/bottom_wnd/left_wnd": {
+     "position": "{ x = 142 y = 34 }",
+     "size": "{ width = 386 height = 82 }"
+    },
+    "navalcombatview/battle_window/middle_wnd/right_wnd/box_subs/tooltip_background": {
+     "quadTextureSprite": "kit:well"
+    },
+    "navalcombatview/bottom_wnd/right_wnd/Background": {
+     "quadTextureSprite": "kit:well",
+     "spriteType": null
+    },
+    "navalcombatview/bottom_wnd/right_wnd": {
+     "position": "{ x = 528 y = 34 }",
+     "size": "{ width = 386 height = 82 }"
+    }
+   }
+  },
+  "interface/landcombat.gui": {
+   "min": 0,
+   "note": "the land battle window in the kit (the lead, 18 November 2026: reference land_battle_reference-v1 accepted with four departures and three conditions; kit.md, The land battle window): 640 x 620 in the kit frame, one woad ground inside the bead; the terrain in a well across the top, the commanders' seats at the sides with the progress bar the full width between them (the window's own bar sprite, `bars`), the flags and widths at its ends, the tactics under it, the names, skills, traits and modifiers, then the two columns under bands, their rows bare with a hairline, the lists shortened to fit 620 px and scrolling. The side windows keep their base inner offsets. The file's tactics list stays the base game's (C:\\zr3\\rv\\land_battle.mjs)",
+   "add": [
+    {
+     "container": "landcombatview",
+     "kind": "plate",
+     "name": "zin_lb_ground",
+     "sprite": "kit:well",
+     "size": [
+      560,
+      512
+     ],
+     "position": [
+      40,
+      54
+     ]
+    },
+    {
+     "container": "landcombatview",
+     "kind": "plate",
+     "name": "zin_lb_title_plate",
+     "sprite": "kit:title",
+     "size": [
+      360,
+      40
+     ],
+     "position": [
+      140,
+      12
+     ]
+    },
+    {
+     "container": "landcombatview",
+     "kind": "plate",
+     "name": "zin_lb_terrain_well",
+     "sprite": "kit:well",
+     "size": [
+      419,
+      76
+     ],
+     "position": [
+      110,
+      59
+     ]
+    },
+    {
+     "container": "landcombatview",
+     "kind": "plate",
+     "name": "zin_lb_bar_well",
+     "sprite": "kit:well",
+     "size": [
+      352,
+      26
+     ],
+     "position": [
+      144,
+      140
+     ]
+    },
+    {
+     "container": "landcombatview",
+     "kind": "plate",
+     "name": "zin_lb_att_seat",
+     "sprite": "kit:well",
+     "size": [
+      82,
+      109
+     ],
+     "position": [
+      46,
+      140
+     ]
+    },
+    {
+     "container": "landcombatview",
+     "kind": "plate",
+     "name": "zin_lb_def_seat",
+     "sprite": "kit:well",
+     "size": [
+      82,
+      109
+     ],
+     "position": [
+      512,
+      140
+     ]
+    },
+    {
+     "container": "landcombatview/attacker_window",
+     "kind": "plate",
+     "name": "zin_lb_att_line_band",
+     "sprite": "kit:band",
+     "size": [
+      272,
+      22
+     ],
+     "position": [
+      4,
+      1
+     ]
+    },
+    {
+     "container": "landcombatview/attacker_window",
+     "kind": "plate",
+     "name": "zin_lb_att_reserves_band",
+     "sprite": "kit:band",
+     "size": [
+      272,
+      22
+     ],
+     "position": [
+      4,
+      161
+     ]
+    },
+    {
+     "container": "landcombatview/defender_window",
+     "kind": "plate",
+     "name": "zin_lb_def_line_band",
+     "sprite": "kit:band",
+     "size": [
+      272,
+      22
+     ],
+     "position": [
+      4,
+      1
+     ]
+    },
+    {
+     "container": "landcombatview/defender_window",
+     "kind": "plate",
+     "name": "zin_lb_def_reserves_band",
+     "sprite": "kit:band",
+     "size": [
+      272,
+      22
+     ],
+     "position": [
+      4,
+      161
+     ]
+    },
+    {
+     "container": "division_combat_attacker_entry",
+     "kind": "icon",
+     "name": "zin_lb_att_rule",
+     "sprite": "kit:rule",
+     "size": [
+      234,
+      2
+     ],
+     "position": [
+      10,
+      41
+     ]
+    },
+    {
+     "container": "division_combat_defender_entry",
+     "kind": "icon",
+     "name": "zin_lb_def_rule",
+     "sprite": "kit:rule",
+     "size": [
+      234,
+      2
+     ],
+     "position": [
+      10,
+      41
+     ]
+    },
+    {
+     "container": "reserve_combat_entry",
+     "kind": "icon",
+     "name": "zin_lb_reserve_rule",
+     "sprite": "kit:rule",
+     "size": [
+      234,
+      2
+     ],
+     "position": [
+      10,
+      27
+     ]
+    },
+    {
+     "container": "landcombatview",
+     "kind": "text",
+     "name": "zin_lb_front_word",
+     "font": "hoi_18mbs",
+     "text": "ZIN_BATTLE_FRONT",
+     "maxWidth": 80,
+     "maxHeight": 20,
+     "format": "right",
+     "position": [
+      236,
+      177
+     ]
+    }
+   ],
+   "layout": {
+    "landcombatview": {
+     "position": "{ x = -320 y = -310 }",
+     "size": "{ width = 640 height = 620 }"
+    },
+    "landcombatview/Background": {
+     "spriteType": "kit:frame"
+    },
+    "landcombatview/close": {
+     "position": "{ x = -48 y = 12 }",
+     "quadTextureSprite": "kit:close"
+    },
+    "landcombatview/window_title": {
+     "position": "{ x = 156 y = 20 }",
+     "maxWidth": 328,
+     "maxHeight": 24,
+     "font": "hoi_24header"
+    },
+    "landcombatview/terrain_picture": {
+     "position": "{ x = 113 y = 62 }"
+    },
+    "landcombatview/attacker_air_icon": {
+     "position": "{ x = 118 y = 65 }"
+    },
+    "landcombatview/attacker_air_count": {
+     "position": "{ x = 168 y = 63 }"
+    },
+    "landcombatview/attacker_air_text": {
+     "position": "{ x = 121 y = 78 }"
+    },
+    "landcombatview/defender_air_icon": {
+     "position": "{ x = -150 y = 65 }"
+    },
+    "landcombatview/defender_air_count": {
+     "position": "{ x = -217 y = 63 }"
+    },
+    "landcombatview/defender_air_text": {
+     "position": "{ x = -302 y = 78 }"
+    },
+    "landcombatview/attacker_leader": {
+     "position": "{ x = 48 y = 142 }"
+    },
+    "landcombatview/land_battle_leader_frame": {
+     "position": "{ x = 44 y = 140 }",
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "landcombatview/attacker_leader_initiative_overlay_glow": {
+     "position": "{ x = 43 y = 138 }"
+    },
+    "landcombatview/attacker_leader_army_hq_icon": {
+     "position": "{ x = 48 y = 143 }"
+    },
+    "landcombatview/defender_leader": {
+     "position": "{ x = -126 y = 142 }"
+    },
+    "landcombatview/land_battle_leader_frame2": {
+     "position": "{ x = -129 y = 140 }",
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "landcombatview/defender_leader_initiative_overlay_glow": {
+     "position": "{ x = -131 y = 138 }"
+    },
+    "landcombatview/defender_leader_army_hq_icon": {
+     "position": "{ x = -125 y = 143 }"
+    },
+    "landcombatview/land_battle_progress_frame": {
+     "position": "{ x = 144 y = 140 }",
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "landcombatview/combat_progress": {
+     "position": "{ x = 148 y = 144 }",
+     "spriteType": "GFX_zin_landcombat_progress"
+    },
+    "landcombatview/combat_heading": {
+     "position": "{ x = 148 y = 145 }"
+    },
+    "landcombatview/small_flag_frame_thin2": {
+     "position": "{ x = 144 y = 172 }"
+    },
+    "landcombatview/attacker_flag": {
+     "position": "{ x = 147 y = 174 }"
+    },
+    "landcombatview/attacker_army_width_icon": {
+     "position": "{ x = 198 y = 179 }"
+    },
+    "landcombatview/attacker_army_width": {
+     "position": "{ x = 128 y = 178 }"
+    },
+    "landcombatview/combat_width": {
+     "position": "{ x = 324 y = 177 }",
+     "maxWidth": 40,
+     "format": "=left"
+    },
+    "landcombatview/small_flag_frame_thin": {
+     "position": "{ x = 449 y = 172 }"
+    },
+    "landcombatview/defender_flag": {
+     "position": "{ x = 452 y = 174 }"
+    },
+    "landcombatview/defender_army_width_icon": {
+     "position": "{ x = -238 y = 179 }"
+    },
+    "landcombatview/defender_army_width": {
+     "position": "{ x = -308 y = 178 }"
+    },
+    "landcombatview/attacker_tactic": {
+     "position": "{ x = 144 y = 206 }"
+    },
+    "landcombatview/attacker_countered_tactic_overlay": {
+     "position": "{ x = 146 y = 208 }"
+    },
+    "landcombatview/tactics_list_button": {
+     "position": "{ x = 297 y = 206 }"
+    },
+    "landcombatview/defender_tactic": {
+     "position": "{ x = -233 y = 206 }"
+    },
+    "landcombatview/defender_countered_tactic_overlay": {
+     "position": "{ x = -231 y = 208 }"
+    },
+    "landcombatview/attacker_leader_name": {
+     "position": "{ x = 48 y = 258 }"
+    },
+    "landcombatview/attacker_leader_skill_bg": {
+     "position": "{ x = 242 y = 254 }",
+     "spriteType": "GFX_zin_card_skill"
+    },
+    "landcombatview/attacker_leader_skill": {
+     "position": "{ x = 270 y = 258 }",
+     "maxWidth": 24,
+     "format": "=left",
+     "font": "hoi_18mbs"
+    },
+    "landcombatview/defender_leader_name": {
+     "position": "{ x = -238 y = 258 }"
+    },
+    "landcombatview/defender_leader_skill_bg": {
+     "position": "{ x = -268 y = 254 }",
+     "spriteType": "GFX_zin_card_skill"
+    },
+    "landcombatview/defender_leader_skill": {
+     "position": "{ x = -294 y = 258 }",
+     "maxWidth": 24,
+     "format": "=right",
+     "font": "hoi_18mbs"
+    },
+    "landcombatview/attacker_traits_grid": {
+     "position": "{ x = 48 y = 280 }",
+     "size": "{ width = 160 height = 25 }"
+    },
+    "landcombatview/defender_traits_grid": {
+     "position": "{ x = 432 y = 280 }",
+     "size": "{ width = 160 height = 25 }"
+    },
+    "landcombatview/attacker_window": {
+     "position": "{ x = 40 y = 310 }",
+     "size": "{ width = 280 height = 256 }"
+    },
+    "landcombatview/attacker_window/modifier_icons_container": {
+     "position": "{ x = 152 y = -30 }"
+    },
+    "landcombatview/attacker_window/attacker_committed_label": {
+     "position": "{ x = 57 y = -1 }"
+    },
+    "landcombatview/attacker_window/committed_window": {
+     "position": "{ x = 0 y = 26 }",
+     "size": "{ width = 280 height = 131 }"
+    },
+    "landcombatview/attacker_window/attacker_reserves_label": {
+     "position": "{ x = 17 y = 159 }"
+    },
+    "landcombatview/attacker_window/reserves_window": {
+     "position": "{ x = 1 y = 184 }",
+     "size": "{ width = 270 height = 72 }"
+    },
+    "landcombatview/attacker_window/reserves_window/list": {
+     "position": "{ x = 31 y = 0 }",
+     "size": "{ width = 244 height = 72 }",
+     "slotsize": "{ width = 244 height = 26 }",
+     "max_slots_horizontal": 1
+    },
+    "landcombatview/defender_window": {
+     "position": "{ x = 320 y = 310 }",
+     "size": "{ width = 280 height = 256 }"
+    },
+    "landcombatview/defender_window/modifier_icons_container": {
+     "position": "{ x = 8 y = -30 }"
+    },
+    "landcombatview/defender_window/defender_committed_label": {
+     "position": "{ x = 57 y = -1 }"
+    },
+    "landcombatview/defender_window/committed_window": {
+     "position": "{ x = 0 y = 26 }",
+     "size": "{ width = 280 height = 131 }"
+    },
+    "landcombatview/defender_window/defender_reserves_label": {
+     "position": "{ x = 17 y = 159 }"
+    },
+    "landcombatview/defender_window/reserves_window": {
+     "position": "{ x = 10 y = 184 }",
+     "size": "{ width = 270 height = 72 }"
+    },
+    "landcombatview/defender_window/reserves_window/list": {
+     "position": "{ x = 0 y = 0 }",
+     "size": "{ width = 244 height = 72 }",
+     "slotsize": "{ width = 244 height = 26 }",
+     "max_slots_horizontal": 1
+    },
+    "division_combat_attacker_entry/Background": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "division_combat_defender_entry/Background": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "reserve_combat_entry/Background": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "reserve_combat_entry": {
+     "size": "{ width = 244 height = 29 }"
+    },
+    "reserve_combat_entry/name": {
+     "font": "hoi_16mbs",
+     "maxWidth": 176
+    },
+    "division_combat_attacker_entry/name": {
+     "font": "hoi_16mbs"
+    },
+    "division_combat_defender_entry/name": {
+     "font": "hoi_16mbs"
+    },
+    "reserve_combat_entry/org_bar": {
+     "position": "{ x = 226 y = 17 }"
+    },
+    "reserve_combat_entry/str_bar": {
+     "position": "{ x = 236 y = 17 }"
+    }
+   }
+  },
+  "interface/factions/new_faction_window.gui": {
+   "min": 0,
+   "note": "the new League's template chooser in the kit (the lead, 18 November 2026: the next real layouts of surfaces.md; kit.md, The new League window): 892 x 508 in the thin frame, the title on the kit title plate and the kit close; the template cards (the engine's, four across, their pictures swapped in code) on the woad ground with the kit's slider; the footer row with the show-unavailable check at the left and Create as the lit tablet in the middle. The setup panel (faction_setup_window) is 600 wide in the kit frame under the top bar, as the diplomacy window is: the chosen charter's summary on the engine's picture ground, the identity (sign, name, colour) and the invitations each under a kit band, who would lead and the influence list on the woad ground as tall as the screen leaves, Create as the lit tablet in the footer row. The members' list and the invitations (faction_countries_window, invite_countries_window) are 560 x 600 in the kit frame, the list on the woad ground with the kit's slider, each row the kit's row piece, Invite as the lit tablet (C:\\zr3\\rv\\new_league.mjs)",
+   "underTopBar": [
+    "faction_setup_window"
+   ],
+   "add": [
+    {
+     "container": "faction_setup_window",
+     "kind": "plate",
+     "name": "zin_league_setup_title_plate",
+     "sprite": "kit:title",
+     "size": [
+      360,
+      40
+     ],
+     "position": [
+      120,
+      12
+     ]
+    },
+    {
+     "container": "faction_setup_window/faction_identity",
+     "kind": "plate",
+     "name": "zin_league_identity_band",
+     "sprite": "kit:band",
+     "size": [
+      512,
+      28
+     ],
+     "position": [
+      44,
+      0
+     ]
+    },
+    {
+     "container": "faction_setup_window/invite_section",
+     "kind": "plate",
+     "name": "zin_league_invite_band",
+     "sprite": "kit:band",
+     "size": [
+      512,
+      28
+     ],
+     "position": [
+      44,
+      0
+     ]
+    },
+    {
+     "container": "faction_setup_window/faction_identity",
+     "kind": "plate",
+     "name": "zin_league_identity_ground",
+     "sprite": "kit:ground",
+     "size": [
+      512,
+      112
+     ],
+     "position": [
+      44,
+      34
+     ]
+    },
+    {
+     "container": "faction_setup_window/faction_identity",
+     "kind": "plate",
+     "name": "zin_league_name_well",
+     "sprite": "kit:well",
+     "size": [
+      316,
+      28
+     ],
+     "position": [
+      176,
+      76
+     ],
+     "before": "name_selection"
+    },
+    {
+     "container": "faction_countries_window",
+     "kind": "plate",
+     "name": "zin_league_members_title_plate",
+     "sprite": "kit:title",
+     "size": [
+      300,
+      40
+     ],
+     "position": [
+      130,
+      12
+     ]
+    },
+    {
+     "container": "invite_countries_window",
+     "kind": "plate",
+     "name": "zin_league_invite_title_plate",
+     "sprite": "kit:title",
+     "size": [
+      300,
+      40
+     ],
+     "position": [
+      130,
+      12
+     ]
+    },
+    {
+     "container": "new_faction_window",
+     "kind": "plate",
+     "name": "zin_league_new_title_plate",
+     "sprite": "kit:title",
+     "size": [
+      360,
+      36
+     ],
+     "position": [
+      266,
+      8
+     ]
+    }
+   ],
+   "layout": {
+    "new_faction_window": {
+     "position": "{ x = -446 y = -254 }",
+     "size": "{ width = 892 height = 508 }"
+    },
+    "new_faction_window/Background": {
+     "quadTextureSprite": "GFX_zin_kit_frame_thin"
+    },
+    "new_faction_window/new_faction_header": {
+     "position": "{ x = 0 y = 0 }"
+    },
+    "new_faction_window/new_faction_header/production_header_bg": {
+     "quadTextureSprite": "GFX_zin_technology_blank",
+     "scale": null
+    },
+    "new_faction_window/new_faction_header/title": {
+     "position": "{ x = 282 y = 14 }",
+     "maxWidth": 328,
+     "maxHeight": 24,
+     "font": "hoi_24header"
+    },
+    "new_faction_window/new_faction_header/close_button": {
+     "position": "{ x = 852 y = 10 }",
+     "quadTextureSprite": "kit:close",
+     "scale": null,
+     "Orientation": "=UPPER_LEFT"
+    },
+    "new_faction_window/new_faction_header/unavailable_checkbox": {
+     "position": "{ x = 38 y = 449 }"
+    },
+    "new_faction_window/new_faction_header/unavailable_name": {
+     "position": "{ x = 72 y = 452 }",
+     "maxWidth": 240,
+     "maxHeight": 20
+    },
+    "new_faction_window/gridbox_slider": {
+     "position": "{ x = 30 y = 52 }",
+     "size": "{ width = 832 height = 386 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "new_faction_window/gridbox_slider/Background": {
+     "quadTextureSprite": "kit:ground"
+    },
+    "new_faction_window/bottom_header": {
+     "position": "{ x = 0 y = 446 }",
+     "size": "{ width = 892 height = 40 }"
+    },
+    "new_faction_window/bottom_header/create_faction_button": {
+     "position": "{ x = 326 y = 0 }",
+     "quadTextureSprite": "kit:tablet_lit",
+     "size": "{ x = 240 y = 32 }"
+    },
+    "faction_setup_window": {
+     "size": "{ width = 600 height = 100%% }"
+    },
+    "faction_setup_window/Background": {
+     "quadTextureSprite": "kit:frame"
+    },
+    "faction_setup_window/faction_title": {
+     "size": "{ width = 600 }"
+    },
+    "faction_setup_window/faction_title/faction_header_bg": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "faction_setup_window/faction_title/title": {
+     "position": "{ x = 136 y = 20 }",
+     "maxWidth": 328,
+     "maxHeight": 24,
+     "font": "hoi_24header",
+     "format": "=centre"
+    },
+    "faction_setup_window/faction_title/close_button": {
+     "position": "{ x = -48 y = 12 }",
+     "quadTextureSprite": "kit:close"
+    },
+    "faction_setup_window/header_section": {
+     "position": "{ x = 44 y = 60 }",
+     "size": "{ width = 512 height = 110 }"
+    },
+    "faction_setup_window/header_section/rule_text": {
+     "position": "{ x = 364 y = 4 }"
+    },
+    "faction_setup_window/header_section/goal_text": {
+     "position": "{ x = 364 y = 29 }"
+    },
+    "faction_setup_window/header_section/name": {
+     "position": "{ x = 8 y = 4 }",
+     "maxWidth": 348
+    },
+    "faction_setup_window/header_section/manifest_name": {
+     "position": "{ x = 8 y = 29 }",
+     "maxWidth": 348
+    },
+    "faction_setup_window/header_section/manifest_desc": {
+     "position": "{ x = 8 y = 54 }",
+     "maxWidth": 496
+    },
+    "faction_setup_window/faction_identity": {
+     "position": "{ x = 0 y = 176 }"
+    },
+    "faction_setup_window/faction_identity/politics_bottom": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "faction_setup_window/faction_identity/faction_identity_title": {
+     "position": "{ x = 96 y = 4 }",
+     "maxWidth": 408,
+     "format": "=centre"
+    },
+    "faction_setup_window/faction_identity/background_window": {
+     "position": "{ x = 44 y = 34 }",
+     "size": "{ width = 512 height = 112 }"
+    },
+    "faction_setup_window/faction_identity/background_window/art_piece": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "faction_setup_window/faction_identity/choose_icon_button": {
+     "position": "{ x = 108 y = 90 }"
+    },
+    "faction_setup_window/faction_identity/name_selection": {
+     "position": "{ x = 184 y = 80 }",
+     "size": "{ x = 300 y = 20 }"
+    },
+    "faction_setup_window/faction_identity/choose_color": {
+     "position": "{ x = 512 y = 77 }",
+     "quadTextureSprite": "GFX_zin_card_colour",
+     "scale": null,
+     "size": "{ x = 25 y = 25 }"
+    },
+    "faction_setup_window/invite_section": {
+     "position": "{ x = 0 y = 330 }"
+    },
+    "faction_setup_window/invite_section/politics_bottom": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "faction_setup_window/invite_section/faction_identity_title": {
+     "position": "{ x = 96 y = 4 }",
+     "maxWidth": 408,
+     "format": "=centre"
+    },
+    "faction_setup_window/invite_section/invite_all_title": {
+     "position": "{ x = 48 y = 40 }",
+     "maxWidth": 330
+    },
+    "faction_setup_window/invite_section/invite_all_checkbox": {
+     "position": "{ x = 388 y = 36 }"
+    },
+    "faction_setup_window/invite_section/invite_all_amount": {
+     "position": "{ x = 428 y = 40 }",
+     "maxWidth": 124
+    },
+    "faction_setup_window/invite_section/invite_countries": {
+     "position": "{ x = 44 y = 70 }",
+     "quadTextureSprite": "kit:tablet_small",
+     "size": "{ x = 160 y = 28 }",
+     "frame": null
+    },
+    "faction_setup_window/invite_section/invited_flags": {
+     "position": "{ x = 216 y = 68 }",
+     "size": "{ x = 340 y = 32 }"
+    },
+    "faction_setup_window/influence_window": {
+     "position": "{ x = 44 y = 436 }",
+     "size": "{ width = 512 height = -108 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "faction_setup_window/influence_window/Background": {
+     "quadTextureSprite": "kit:ground"
+    },
+    "faction_setup_window/influence_window/faction_leader": {
+     "maxWidth": 464
+    },
+    "faction_setup_window/influence_window/faction_influence": {
+     "maxWidth": 464
+    },
+    "faction_setup_window/bottom_header/diplomacy_bottom": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "faction_setup_window/bottom_header/create_faction": {
+     "position": "{ x = 180 y = -100 }",
+     "quadTextureSprite": "kit:tablet_lit",
+     "size": "{ x = 240 y = 32 }"
+    },
+    "faction_countries_window": {
+     "size": "{ width = 560 height = 600 }"
+    },
+    "faction_countries_window/Background": {
+     "quadTextureSprite": "kit:frame"
+    },
+    "faction_countries_window/title": {
+     "position": "{ x = 146 y = 20 }",
+     "maxWidth": 268,
+     "maxHeight": 24,
+     "font": "hoi_24header",
+     "format": "=centre"
+    },
+    "faction_countries_window/close_button": {
+     "position": "{ x = -48 y = 12 }",
+     "quadTextureSprite": "kit:close"
+    },
+    "faction_countries_window/sort_container": {
+     "position": "{ x = 48 y = 64 }"
+    },
+    "faction_countries_window/grid_container": {
+     "position": "{ x = 40 y = 100 }",
+     "size": "{ width = 480 height = -58 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "faction_countries_window/grid_container/Background": {
+     "quadTextureSprite": "kit:ground"
+    },
+    "faction_countries_window/grid_container/countries_grid": {
+     "position": "{ x = 4 y = 0 }"
+    },
+    "faction_countries_window/invite_countries": {
+     "position": "{ x = 370 y = 64 }",
+     "quadTextureSprite": "kit:tablet_small",
+     "size": "{ x = 150 y = 28 }"
+    },
+    "invite_countries_window": {
+     "size": "{ width = 560 height = 600 }"
+    },
+    "invite_countries_window/Background": {
+     "quadTextureSprite": "kit:frame"
+    },
+    "invite_countries_window/title": {
+     "position": "{ x = 146 y = 20 }",
+     "maxWidth": 268,
+     "maxHeight": 24,
+     "font": "hoi_24header",
+     "format": "=centre"
+    },
+    "invite_countries_window/close_button": {
+     "position": "{ x = -48 y = 12 }",
+     "quadTextureSprite": "kit:close"
+    },
+    "invite_countries_window/sort_container": {
+     "position": "{ x = 48 y = 64 }"
+    },
+    "invite_countries_window/grid_container": {
+     "position": "{ x = 40 y = 132 }",
+     "size": "{ width = 480 height = -108 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "invite_countries_window/grid_container/Background": {
+     "quadTextureSprite": "kit:ground"
+    },
+    "invite_countries_window/grid_container/countries_grid": {
+     "position": "{ x = 4 y = 0 }"
+    },
+    "invite_countries_window/show_unavailable_checkbox": {
+     "position": "{ x = 48 y = 96 }"
+    },
+    "invite_countries_window/show_unavailable_text": {
+     "position": "{ x = 84 y = 101 }",
+     "maxWidth": 300
+    },
+    "invite_countries_window/invite_button": {
+     "position": "{ x = 200 y = 500 }",
+     "quadTextureSprite": "kit:tablet_lit",
+     "size": "{ x = 160 y = 32 }"
+    },
+    "invite_country_item/select_button": {
+     "quadTextureSprite": "kit:row"
+    },
+    "kick_from_faction_country_item/select_button": {
+     "quadTextureSprite": "kit:row"
+    },
+    "kick_from_faction_country_item/remove_from_faction_button": {
+     "position": "{ x = 416 y = 0 }"
+    },
+    "invite_countries_window/sort_container/sort_desire": {
+     "position": "{ x = 92 y = 0 }",
+     "spriteType": null,
+     "quadTextureSprite": "kit:tablet_small",
+     "size": "{ x = 132 y = 29 }",
+     "frame": null
+    },
+    "invite_countries_window/sort_container/sort_desire_arrow": {
+     "position": "{ x = 226 y = 0 }"
+    }
+   }
+  },
+  "interface/unitleaderwindow.gui": {
+   "min": 0,
+   "note": "The leader selections as real layouts in the window kit (the lead, 17 and 18 November 2026; docs/plans/interface_r3/kit.md, The commander selection): the commanders, admirals, operatives, faction commanders, divisional commanders and captured leaders, 640 x 680 each.",
+   "add": [
+    {
+     "container": "armyleaderwindow",
+     "kind": "plate",
+     "name": "zin_leader_title_plate",
+     "sprite": "kit:title",
+     "size": [
+      400,
+      40
+     ],
+     "position": [
+      120,
+      12
+     ]
+    },
+    {
+     "container": "armyleaderwindow",
+     "kind": "plate",
+     "name": "zin_leader_search_well",
+     "sprite": "kit:well",
+     "size": [
+      198,
+      28
+     ],
+     "position": [
+      191,
+      64
+     ]
+    },
+    {
+     "container": "navyleaderwindow",
+     "kind": "plate",
+     "name": "zin_navyleaderwindow_title_plate",
+     "sprite": "kit:title",
+     "size": [
+      400,
+      40
+     ],
+     "position": [
+      120,
+      12
+     ]
+    },
+    {
+     "container": "navyleaderwindow",
+     "kind": "plate",
+     "name": "zin_navyleaderwindow_search_well",
+     "sprite": "kit:well",
+     "size": [
+      198,
+      28
+     ],
+     "position": [
+      191,
+      64
+     ]
+    },
+    {
+     "container": "operativeleaderwindow",
+     "kind": "plate",
+     "name": "zin_operativeleaderwindow_title_plate",
+     "sprite": "kit:title",
+     "size": [
+      400,
+      40
+     ],
+     "position": [
+      120,
+      12
+     ]
+    },
+    {
+     "container": "operativeleaderwindow",
+     "kind": "plate",
+     "name": "zin_operativeleaderwindow_search_well",
+     "sprite": "kit:well",
+     "size": [
+      362,
+      28
+     ],
+     "position": [
+      230,
+      64
+     ]
+    },
+    {
+     "container": "factioncommanderwindow",
+     "kind": "plate",
+     "name": "zin_factioncommanderwindow_title_plate",
+     "sprite": "kit:title",
+     "size": [
+      400,
+      40
+     ],
+     "position": [
+      120,
+      12
+     ]
+    },
+    {
+     "container": "factioncommanderwindow",
+     "kind": "plate",
+     "name": "zin_factioncommanderwindow_search_well",
+     "sprite": "kit:well",
+     "size": [
+      245,
+      28
+     ],
+     "position": [
+      169,
+      64
+     ]
+    },
+    {
+     "container": "divisioncommanderwindow",
+     "kind": "plate",
+     "name": "zin_divisioncommanderwindow_title_plate",
+     "sprite": "kit:title",
+     "size": [
+      400,
+      40
+     ],
+     "position": [
+      120,
+      12
+     ]
+    },
+    {
+     "container": "divisioncommanderwindow",
+     "kind": "plate",
+     "name": "zin_divisioncommanderwindow_search_well",
+     "sprite": "kit:well",
+     "size": [
+      180,
+      28
+     ],
+     "position": [
+      230,
+      64
+     ]
+    },
+    {
+     "container": "capturedarmyleaderwindow",
+     "kind": "plate",
+     "name": "zin_capturedarmyleaderwindow_title_plate",
+     "sprite": "kit:title",
+     "size": [
+      400,
+      40
+     ],
+     "position": [
+      120,
+      12
+     ]
+    },
+    {
+     "container": "capturedarmyleaderwindow",
+     "kind": "plate",
+     "name": "zin_capturedarmyleaderwindow_search_well",
+     "sprite": "kit:well",
+     "size": [
+      220,
+      28
+     ],
+     "position": [
+      169,
+      108
+     ]
+    }
+   ],
+   "layout": {
+    "armyleaderwindow": {
+     "position": "{ x = -320 y = -340 }",
+     "size": "{ width = 640 height = 680 }"
+    },
+    "armyleaderwindow/Background": {
+     "spriteType": null,
+     "quadTextureSprite": "GFX_zin_plate_640x680"
+    },
+    "armyleaderwindow/header_text": {
+     "position": "{ x = 176 y = 20 }",
+     "maxWidth": 288,
+     "maxHeight": 24,
+     "format": "=centre",
+     "font": "hoi_24header"
+    },
+    "armyleaderwindow/close_button": {
+     "position": "{ x = -100 y = 16 }",
+     "quadTextureSprite": "kit:close"
+    },
+    "armyleaderwindow/sort_skills": {
+     "position": "{ x = 48 y = 64 }"
+    },
+    "armyleaderwindow/sort_advisor": {
+     "position": "{ x = 74 y = 64 }"
+    },
+    "armyleaderwindow/sort_name": {
+     "position": "{ x = 100 y = 64 }"
+    },
+    "armyleaderwindow/leader_view_search": {
+     "position": "{ x = 201 y = 68 }",
+     "size": "{ x = 178 y = 20 }"
+    },
+    "armyleaderwindow/sort_attack_skill": {
+     "position": "{ x = 397 y = 64 }"
+    },
+    "armyleaderwindow/sort_defense_skill": {
+     "position": "{ x = 423 y = 64 }"
+    },
+    "armyleaderwindow/sort_planning_skill": {
+     "position": "{ x = 449 y = 64 }"
+    },
+    "armyleaderwindow/sort_supply_skill": {
+     "position": "{ x = 475 y = 64 }"
+    },
+    "armyleaderwindow/sort_capacity": {
+     "position": "{ x = 509 y = 64 }"
+    },
+    "armyleaderwindow/leaders": {
+     "position": "{ x = 48 y = 100 }",
+     "size": "{ width = 544 height = 472 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "armyleaderwindow/leaders/Background": {
+     "spriteType": "kit:ground"
+    },
+    "armyleaderwindow/leaders/leaders_grid": {
+     "position": "{ x = 16 y = 1 }"
+    },
+    "armyleaderwindow/new_leader_button": {
+     "position": "{ x = 48 y = 580 }",
+     "Orientation": "=UPPER_LEFT",
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 200 y = 32 }"
+    },
+    "armyleaderwindow/show_divisional_commanders_button": {
+     "position": "{ x = 48 y = 580 }",
+     "Orientation": "=UPPER_LEFT",
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 200 y = 32 }"
+    },
+    "armyleaderwindow/show_assigned_text": {
+     "position": "{ x = 268 y = 586 }",
+     "maxWidth": 65,
+     "format": "=left"
+    },
+    "armyleaderwindow/show_assigned": {
+     "position": "{ x = 339 y = 581 }"
+    },
+    "armyleaderwindow/no_leader_button": {
+     "position": "{ x = 392 y = 580 }",
+     "Orientation": "=UPPER_LEFT",
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 200 y = 32 }"
+    },
+    "navyleaderwindow": {
+     "position": "{ x = -320 y = -340 }",
+     "size": "{ width = 640 height = 680 }",
+     "orientation": "=center"
+    },
+    "navyleaderwindow/Background": {
+     "spriteType": null,
+     "quadTextureSprite": "GFX_zin_plate_640x680"
+    },
+    "navyleaderwindow/header_text": {
+     "position": "{ x = 176 y = 20 }",
+     "maxWidth": 288,
+     "maxHeight": 24,
+     "format": "=centre",
+     "font": "hoi_24header",
+     "text": "ZIN_CHOOSE_ADMIRAL"
+    },
+    "navyleaderwindow/close_button": {
+     "position": "{ x = -100 y = 16 }",
+     "quadTextureSprite": "kit:close"
+    },
+    "navyleaderwindow/leaders": {
+     "position": "{ x = 48 y = 100 }",
+     "size": "{ width = 544 height = 472 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "navyleaderwindow/leaders/Background": {
+     "spriteType": "kit:ground"
+    },
+    "navyleaderwindow/leader_view_search": {
+     "position": "{ x = 201 y = 68 }",
+     "size": "{ x = 178 y = 20 }"
+    },
+    "navyleaderwindow/sort_skills": {
+     "position": "{ x = 48 y = 64 }"
+    },
+    "navyleaderwindow/sort_advisor": {
+     "position": "{ x = 74 y = 64 }"
+    },
+    "navyleaderwindow/sort_name": {
+     "position": "{ x = 100 y = 64 }"
+    },
+    "navyleaderwindow/sort_attack_skill": {
+     "position": "{ x = 397 y = 64 }"
+    },
+    "navyleaderwindow/sort_defense_skill": {
+     "position": "{ x = 423 y = 64 }"
+    },
+    "navyleaderwindow/sort_maneuvering_skill": {
+     "position": "{ x = 449 y = 64 }"
+    },
+    "navyleaderwindow/sort_coordination_skill": {
+     "position": "{ x = 475 y = 64 }"
+    },
+    "navyleaderwindow/sort_capacity": {
+     "position": "{ x = 509 y = 64 }"
+    },
+    "navyleaderwindow/show_assigned_text": {
+     "position": "{ x = 268 y = 586 }",
+     "maxWidth": 65,
+     "format": "=left"
+    },
+    "navyleaderwindow/show_assigned": {
+     "position": "{ x = 339 y = 581 }"
+    },
+    "navyleaderwindow/new_leader_button": {
+     "position": "{ x = 48 y = 580 }",
+     "Orientation": "=UPPER_LEFT",
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 200 y = 32 }"
+    },
+    "navyleaderwindow/show_ship_captains_button": {
+     "position": "{ x = 48 y = 580 }",
+     "Orientation": "=UPPER_LEFT",
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 200 y = 32 }"
+    },
+    "navyleaderwindow/no_leader_button": {
+     "position": "{ x = 392 y = 580 }",
+     "Orientation": "=UPPER_LEFT",
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 200 y = 32 }"
+    },
+    "operativeleaderwindow": {
+     "position": "{ x = -320 y = -340 }",
+     "size": "{ width = 640 height = 680 }",
+     "orientation": "=center"
+    },
+    "operativeleaderwindow/Background": {
+     "spriteType": null,
+     "quadTextureSprite": "GFX_zin_plate_640x680"
+    },
+    "operativeleaderwindow/header_text": {
+     "position": "{ x = 176 y = 20 }",
+     "maxWidth": 288,
+     "maxHeight": 24,
+     "format": "=centre",
+     "font": "hoi_24header",
+     "text": "ZIN_CHOOSE_AGENT"
+    },
+    "operativeleaderwindow/close_button": {
+     "position": "{ x = -100 y = 16 }",
+     "quadTextureSprite": "kit:close"
+    },
+    "operativeleaderwindow/leaders": {
+     "position": "{ x = 48 y = 100 }",
+     "size": "{ width = 544 height = 472 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "operativeleaderwindow/leaders/Background": {
+     "spriteType": "kit:ground"
+    },
+    "operativeleaderwindow/leader_view_search": {
+     "position": "{ x = 240 y = 68 }",
+     "size": "{ x = 342 y = 20 }"
+    },
+    "operativeleaderwindow/sort_skills": {
+     "position": "{ x = 48 y = 64 }"
+    },
+    "operativeleaderwindow/sort_name": {
+     "position": "{ x = 139 y = 64 }"
+    },
+    "operativeleaderwindow/resume_mission_cb": {
+     "position": "{ x = 48 y = 581 }",
+     "Orientation": "=UPPER_LEFT"
+    },
+    "operativeleaderwindow/resume_mission_txt": {
+     "position": "{ x = 90 y = 587 }"
+    },
+    "factioncommanderwindow": {
+     "position": "{ x = -320 y = -340 }",
+     "size": "{ width = 640 height = 680 }",
+     "orientation": "=center"
+    },
+    "factioncommanderwindow/Background": {
+     "spriteType": null,
+     "quadTextureSprite": "GFX_zin_plate_640x680"
+    },
+    "factioncommanderwindow/header_text": {
+     "position": "{ x = 176 y = 20 }",
+     "maxWidth": 288,
+     "maxHeight": 24,
+     "format": "=centre",
+     "font": "hoi_24header",
+     "text": "ZIN_CHOOSE_LEAGUE_COMMANDER"
+    },
+    "factioncommanderwindow/close_button": {
+     "position": "{ x = -100 y = 16 }",
+     "quadTextureSprite": "kit:close"
+    },
+    "factioncommanderwindow/leaders": {
+     "position": "{ x = 48 y = 100 }",
+     "size": "{ width = 544 height = 472 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "factioncommanderwindow/leaders/Background": {
+     "spriteType": "kit:ground"
+    },
+    "factioncommanderwindow/country_filter": {
+     "position": "{ x = 560 y = 64 }",
+     "size": "{ width = 32 height = 32 }",
+     "Orientation": "=UPPER_LEFT"
+    },
+    "factioncommanderwindow/leader_view_search": {
+     "position": "{ x = 179 y = 68 }",
+     "size": "{ x = 225 y = 20 }"
+    },
+    "factioncommanderwindow/sort_skills": {
+     "position": "{ x = 48 y = 64 }"
+    },
+    "factioncommanderwindow/sort_name": {
+     "position": "{ x = 78 y = 64 }"
+    },
+    "factioncommanderwindow/sort_faction_mastery": {
+     "position": "{ x = 422 y = 64 }"
+    },
+    "factioncommanderwindow/sort_faction_supply": {
+     "position": "{ x = 448 y = 64 }"
+    },
+    "factioncommanderwindow/sort_faction_navy_supply": {
+     "position": "{ x = 474 y = 64 }"
+    },
+    "factioncommanderwindow/sort_faction_capacity": {
+     "position": "{ x = 500 y = 64 }"
+    },
+    "factioncommanderwindow/sort_faction_regions": {
+     "position": "{ x = 526 y = 64 }"
+    },
+    "factioncommanderwindow/no_leader_button": {
+     "position": "{ x = 392 y = 580 }",
+     "Orientation": "=UPPER_LEFT",
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 200 y = 32 }"
+    },
+    "factioncommanderwindow/country_filter/type_dropdown": {
+     "position": "{ x = 0 y = 0 }"
+    },
+    "divisioncommanderwindow": {
+     "position": "{ x = -320 y = -340 }",
+     "size": "{ width = 640 height = 680 }",
+     "orientation": "=center"
+    },
+    "divisioncommanderwindow/Background": {
+     "spriteType": null,
+     "quadTextureSprite": "GFX_zin_plate_640x680"
+    },
+    "divisioncommanderwindow/header_text": {
+     "position": "{ x = 176 y = 20 }",
+     "maxWidth": 288,
+     "maxHeight": 24,
+     "format": "=centre",
+     "font": "hoi_24header",
+     "text": "ZIN_CHOOSE_DIVISION_COMMANDER"
+    },
+    "divisioncommanderwindow/close_button": {
+     "position": "{ x = -100 y = 16 }",
+     "quadTextureSprite": "kit:close"
+    },
+    "divisioncommanderwindow/leaders": {
+     "position": "{ x = 48 y = 100 }",
+     "size": "{ width = 544 height = 512 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "divisioncommanderwindow/leaders/Background": {
+     "spriteType": "kit:ground"
+    },
+    "divisioncommanderwindow/leader_view_search": {
+     "position": "{ x = 240 y = 68 }",
+     "size": "{ x = 160 y = 20 }"
+    },
+    "divisioncommanderwindow/sort_experience": {
+     "position": "{ x = 48 y = 64 }"
+    },
+    "divisioncommanderwindow/sort_unit_type": {
+     "position": "{ x = 139 y = 64 }"
+    },
+    "divisioncommanderwindow/unit_level_sort": {
+     "position": "{ x = 76 y = 65 }"
+    },
+    "divisioncommanderwindow/total_exp_sort": {
+     "position": "{ x = 76 y = 65 }"
+    },
+    "divisioncommanderwindow/sort_medals": {
+     "position": "{ x = 418 y = 64 }",
+     "size": null
+    },
+    "divisioncommanderwindow/sort_total_exp": {
+     "position": "{ x = 509 y = 64 }",
+     "size": null
+    },
+    "capturedarmyleaderwindow": {
+     "position": "{ x = -320 y = -340 }",
+     "size": "{ width = 640 height = 680 }",
+     "orientation": "=center"
+    },
+    "capturedarmyleaderwindow/Background": {
+     "spriteType": null,
+     "quadTextureSprite": "GFX_zin_plate_640x680"
+    },
+    "capturedarmyleaderwindow/header_text": {
+     "position": "{ x = 176 y = 20 }",
+     "maxWidth": 288,
+     "maxHeight": 24,
+     "format": "=centre",
+     "font": "hoi_24header",
+     "text": "ZIN_CHOOSE_CAPTURED"
+    },
+    "capturedarmyleaderwindow/close_button": {
+     "position": "{ x = -100 y = 16 }",
+     "quadTextureSprite": "kit:close"
+    },
+    "capturedarmyleaderwindow/leaders": {
+     "position": "{ x = 48 y = 144 }",
+     "size": "{ width = 544 height = 468 }",
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "capturedarmyleaderwindow/leaders/Background": {
+     "spriteType": "kit:ground"
+    },
+    "capturedarmyleaderwindow/our_leaders_tab": {
+     "position": "{ x = 48 y = 64 }",
+     "Orientation": "=UPPER_LEFT",
+     "quadTextureSprite": "kit:tab_engine",
+     "size": "{ x = 268 y = 36 }"
+    },
+    "capturedarmyleaderwindow/their_leaders_tab": {
+     "position": "{ x = 324 y = 64 }",
+     "Orientation": "=UPPER_LEFT",
+     "quadTextureSprite": "kit:tab_engine",
+     "size": "{ x = 268 y = 36 }"
+    },
+    "capturedarmyleaderwindow/leader_view_search": {
+     "position": "{ x = 179 y = 112 }",
+     "size": "{ x = 200 y = 20 }"
+    },
+    "capturedarmyleaderwindow/sort_skills": {
+     "position": "{ x = 48 y = 108 }"
+    },
+    "capturedarmyleaderwindow/sort_name": {
+     "position": "{ x = 78 y = 108 }"
+    },
+    "capturedarmyleaderwindow/sort_attack_skill": {
+     "position": "{ x = 397 y = 108 }"
+    },
+    "capturedarmyleaderwindow/sort_defense_skill": {
+     "position": "{ x = 423 y = 108 }"
+    },
+    "capturedarmyleaderwindow/sort_planning_skill": {
+     "position": "{ x = 449 y = 108 }"
+    },
+    "capturedarmyleaderwindow/sort_supply_skill": {
+     "position": "{ x = 475 y = 108 }"
+    },
+    "capturedarmyleaderwindow/sort_capacity": {
+     "position": "{ x = 509 y = 108 }"
+    }
+   }
+  },
+  "interface/doctrines/doctrines_view.gui": {
+   "min": 0,
+   "windows": [],
+   "replace": {
+    "folder_name": {
+     "font": "hoi_16mbs"
+    }
+   },
+   "raw": {
+    "folder_name": {
+     "position": "{ x = 60 y = 21 }",
+     "maxWidth": "180"
+    },
+    "sub_doctrine": { "position": "{ x=-100 y=131 }" },
+    "mastery_text_container": { "position": "{ x = 232 y = 112 }" },
+    "lock_icon": { "position": "{ x = -84 y = 113 }" },
+    "rewards_container": { "position": "{ x = 18 y = 196 }" },
+    "content": { "position": "{ x = 10 y = 80 }" },
+    "track_frame": { "quadTextureSprite": "GFX_zin_doctrine_arch", "position": "{ x = -10 y = -72 }" },
+    "track_name": { "position": "{ x = -130 y = 21 }" }
+   },
+   "layout": { "track_bg_image": { "position": "{ x = 12 y = 0 }" } },
+   "rawNote": "Direction B, Altarpiece II (the owner's answer 389): each track is an arch of one arcade. content is centred on its 424 px slot (x 10, the base game's 20), the arch GFX_zin_doctrine_arch (data/ui/kit.json) is laid from the slot's edge (content -10, -72) so the columns of neighbouring arches stand as one pair, the 360 px scene is centred in the opening (x 12 of the clipped container, set by layout: the base game writes that position before the name) and the track's name stands on the arch's woad plate (y 21). The sub-doctrine slot and the two marks that stand with it (the mastery count at its upper right, the lock) sit 16 px lower than the base game's (y 115, 96, 97), and the rewards list below them 16 px lower (y 180), to leave a line above the slot for its caption (modules/ui_doctrine_slot.mjs).",
+   "insertAfter": [
+    {
+     "after": "sub_doctrine_button",
+     "names": [
+      "zin_doctrine_slot_seal",
+      "zin_doctrine_slot_caption"
+     ],
+     "lines": [
+      "\t\t\t\t\ticonType = {",
+      "\t\t\t\t\t\tname = \"zin_doctrine_slot_seal\"",
+      "\t\t\t\t\t\tquadTextureSprite = \"GFX_zin_doctrine_slot_seal\"",
+      "\t\t\t\t\t\tposition = { x = -31 y = -33 }",
+      "\t\t\t\t\t\torientation = center_up",
+      "\t\t\t\t\t\talwaystransparent = yes",
+      "\t\t\t\t\t}",
+      "",
+      "\t\t\t\t\tinstantTextBoxType = {",
+      "\t\t\t\t\t\tname = \"zin_doctrine_slot_caption\"",
+      "\t\t\t\t\t\tposition = { x = -100 y = -58 }",
+      "\t\t\t\t\t\torientation = center_up",
+      "\t\t\t\t\t\tfont = \"zin_ink_16mbs\"",
+      "\t\t\t\t\t\tborderSize = { x = 0 y = 0 }",
+      "\t\t\t\t\t\tmaxWidth = 200",
+      "\t\t\t\t\t\tmaxHeight = 18",
+      "\t\t\t\t\t\ttext = \"zin_doctrine_slot_caption\"",
+      "\t\t\t\t\t\tformat = center",
+      "\t\t\t\t\t\tvertical_alignment = center",
+      "\t\t\t\t\t\tfixedsize = yes",
+      "\t\t\t\t\t\tpdx_tooltip = \"zin_doctrine_slot_tt\"",
+      "\t\t\t\t\t}"
+     ]
+    }
+   ],
+   "insert": [
+    {
+     "container": "country_doctrine_view",
+     "names": [
+      "zin_doctrine_band"
+     ],
+     "lines": [
+      "\t\tbackground = {",
+      "\t\t\tname = \"zin_doctrine_band\"",
+      "\t\t\tquadTextureSprite = \"GFX_zin_research_body\"",
+      "\t\t}"
+     ]
+    }
+   ],
+   "set": {
+    "track_name": {
+     "text_color_code": "b"
+    }
+   }
+  },
+  "interface/leadergroups.gui": {
+   "min": 0,
+   "scale": { "k": 1.25, "windows": ["leader_groups_window","group_wing_type_box","group_railway_guns_box","leader_groups_portrait_window_bg","leader_groups_portrait_window","army_group_window","army_group_portrait_window"] },
+   "layout": {
+    "leader_groups_portrait_window/portrait_highlighted_btn": { "spriteType": "GFX_zin_tray_add_leader_plinth" },
+    "army_group_portrait_window/portrait_highlighted_btn": { "spriteType": "GFX_zin_tray_add_marshal_plinth" }
+   },
+   "note": "the two add buttons stand on carved plinths (map chrome option 2, owner answer 185; the lead's call A1 of 23 November 2026: so they never float, answer 194, K183 to K186): the kit's plinth twins of the add slots (data/ui/kit.json tray_add_*_plinth), each the slot's own width with a slab of the kit frame under it, inside the portrait windows' scaled height (the general's slot ends at y 117 of 121, the marshal's at 121 of 134). The bottom tray at 1.25 times the base size (K185: the owner found the commander slots small; the lead, 16 November 2026): modules/ui_military.mjs scaleWindows multiplies every position, size and slot size of these windows by k and scales every icon and button by k (the engine spaces the slots by their containers), so the anchored bars keep their bottom at the screen edge as the base game has it, at every height"
+  },
+  "interface/navyleaderview.gui": {
+   "min": 0,
+   "scale": { "k": 1.25, "windows": ["navy_leader_window","navy_leader_portrait_window","navy_reserve_portrait_window"] },
+   "note": "the bottom tray at 1.25 times the base size (K185: the owner found the commander slots small; the lead, 16 November 2026): modules/ui_military.mjs scaleWindows multiplies every position, size and slot size of these windows by k and scales every icon and button by k (the engine spaces the slots by their containers), so the anchored bars keep their bottom at the screen edge as the base game has it, at every height"
+  },
+  "interface/operativeleader.gui": {
+   "min": 0,
+   "scale": { "k": 1.25, "windows": ["operative_leader_window","operative_empty_slot_window","operative_leader_portrait_window"] },
+   "note": "the bottom tray at 1.25 times the base size (K185: the owner found the commander slots small; the lead, 16 November 2026): modules/ui_military.mjs scaleWindows multiplies every position, size and slot size of these windows by k and scales every icon and button by k (the engine spaces the slots by their containers), so the anchored bars keep their bottom at the screen edge as the base game has it, at every height"
+  },
+  "interface/naval_strategic_region_view.gui": {
+   "min": 0,
+   "note": "F14 (playtest 28 November 2026), the lead's pick Sea 2 (docs/assets/panel_concepts/contact_sheets/sea_panel_round1.png): the sea region panel in the kit, its base layout recomposed: the frame, the kit title plate and close, the picture in its well, the naval control row on the kit band, the eight figures in two rows (every cell a vellum plate of the kit engine entries, the four ratios with ZIN's accepted pictograms: cask mine, mine on waves, sea flier, red flier), the access buttons and the logbook in a footer well. Every vanilla element keeps its name; the engine draws every picture, figure and bar.",
+   "add": [
+    {
+     "container": "navalregionview",
+     "kind": "plate",
+     "name": "zin_sea_title",
+     "sprite": "kit:title",
+     "size": [
+      330,
+      36
+     ],
+     "position": [
+      60,
+      9
+     ]
+    },
+    {
+     "container": "navalregionview",
+     "kind": "plate",
+     "name": "zin_sea_picture_well",
+     "sprite": "kit:well",
+     "size": [
+      418,
+      78
+     ],
+     "position": [
+      16,
+      46
+     ]
+    },
+    {
+     "container": "navalregionview",
+     "kind": "plate",
+     "name": "zin_sea_dominance_band",
+     "sprite": "kit:band",
+     "size": [
+      418,
+      28
+     ],
+     "position": [
+      16,
+      128
+     ]
+    },
+    {
+     "container": "navalregionview",
+     "kind": "plate",
+     "name": "zin_sea_footer_well",
+     "sprite": "kit:well",
+     "size": [
+      418,
+      46
+     ],
+     "position": [
+      16,
+      242
+     ]
+    }
+   ],
+   "layout": {
+    "navalregionview": {
+     "size": "{ width = 450 height = 304 }",
+     "position": "{ x = -452 y = -306 }",
+     "show_position": "{ x = 2 y = -306 }"
+    },
+    "navalregionview/Background": {
+     "quadTextureSprite": "kit:frame"
+    },
+    "navalregionview/Header": {
+     "position": "{ x = -9000 y = -9000 }"
+    },
+    "navalregionview/region_name": {
+     "position": "{ x = 66 y = 14 }",
+     "maxWidth": 318,
+     "maxHeight": 28,
+     "font": "hoi_24header"
+    },
+    "navalregionview/close_button": {
+     "position": "{ x = -46 y = 8 }",
+     "quadTextureSprite": "kit:close"
+    },
+    "navalregionview/terrain_picture": {
+     "position": "{ x = 19 y = 50 }"
+    },
+    "navalregionview/dominanceheader": {
+     "position": "{ x = -9000 y = -9000 }"
+    },
+    "navalregionview/dominance_icon": {
+     "position": "{ x = 24 y = 134 }"
+    },
+    "navalregionview/dominance_flag": {
+     "position": "{ x = 376 y = 131 }"
+    },
+    "navalregionview/progress_frame_window": {
+     "position": "{ x = 110 y = 132 }"
+    },
+    "navalregionview/progress_disabled": {
+     "position": "{ x = 114 y = 134 }"
+    },
+    "navalregionview/progress_enemy": {
+     "position": "{ x = 114 y = 134 }"
+    },
+    "navalregionview/progress": {
+     "position": "{ x = 114 y = 134 }"
+    },
+    "navalregionview/neutral_progress": {
+     "position": "{ x = 114 y = 134 }"
+    },
+    "navalregionview/modifier_grid": {
+     "position": "{ x = 282 y = 148 }"
+    },
+    "navalregionview/convoys_icon": {
+     "position": "{ x = 16 y = 164 }"
+    },
+    "navalregionview/convoys_text": {
+     "position": "{ x = 47 y = 172 }",
+     "valueTone": "neutral",
+     "ground": "vellum"
+    },
+    "navalregionview/mine_icon": {
+     "position": "{ x = 134 y = 164 }"
+    },
+    "navalregionview/mine_text": {
+     "position": "{ x = 144 y = 172 }",
+     "valueTone": "neutral",
+     "ground": "vellum"
+    },
+    "navalregionview/enemy_mine_icon": {
+     "position": "{ x = 229 y = 164 }"
+    },
+    "navalregionview/enemy_mine_text": {
+     "position": "{ x = 204 y = 172 }",
+     "valueTone": "neutral",
+     "ground": "vellum"
+    },
+    "navalregionview/enemy_convoys_icon": {
+     "position": "{ x = 324 y = 164 }"
+    },
+    "navalregionview/enemy_convoys_text": {
+     "position": "{ x = 321 y = 172 }",
+     "valueTone": "neutral",
+     "ground": "vellum"
+    },
+    "navalregionview/ship_icon": {
+     "position": "{ x = 16 y = 203 }"
+    },
+    "navalregionview/ship_text": {
+     "position": "{ x = 47 y = 211 }",
+     "valueTone": "neutral",
+     "ground": "vellum"
+    },
+    "navalregionview/plane_icon": {
+     "position": "{ x = 134 y = 203 }"
+    },
+    "navalregionview/plane_text": {
+     "position": "{ x = 144 y = 211 }",
+     "valueTone": "neutral",
+     "ground": "vellum"
+    },
+    "navalregionview/enemy_plane_icon": {
+     "position": "{ x = 229 y = 203 }"
+    },
+    "navalregionview/enemy_plane_text": {
+     "position": "{ x = 204 y = 211 }",
+     "valueTone": "neutral",
+     "ground": "vellum"
+    },
+    "navalregionview/enemy_ship_icon": {
+     "position": "{ x = 324 y = 203 }"
+    },
+    "navalregionview/enemy_ship_text": {
+     "position": "{ x = 321 y = 211 }",
+     "valueTone": "neutral",
+     "ground": "vellum"
+    },
+    "navalregionview/sunk_ships": {
+     "position": "{ x = 390 y = 246 }"
+    },
+    "navalregionview/naval_access": {
+     "position": "{ x = 16 y = 242 }"
+    },
+    "navalregionview/naval_access/naval_access_text": {
+     "position": "{ x = 12 y = 14 }"
+    },
+    "navalregionview/naval_access/naval_access_rule_allowed": {
+     "position": "{ x = 118 y = 6 }"
+    },
+    "navalregionview/naval_access/naval_access_rule_avoid": {
+     "position": "{ x = 154 y = 6 }"
+    },
+    "navalregionview/naval_access/naval_access_rule_blocked": {
+     "position": "{ x = 190 y = 6 }"
+    },
+    "navalregionview/naval_access/naval_access_rule_highlight": {
+     "position": "{ x = 116 y = 5 }"
+    }
+   }
+  },
+  "interface/countrystateview.gui": {
+   "min": 0,
+   "setRaw": {
+    "manpower": { "text_color_code": "\"Y\"" },
+    "owner": { "text_color_code": "\"b\"" },
+    "claims": { "text_color_code": "\"b\"" },
+    "state_modifiers": { "text_color_code": "\"b\"" },
+    "victory_points": { "text_color_code": "\"Y\"" },
+    "energy_text": { "text_color_code": "\"Y\"" },
+    "level": { "text_color_code": "\"Y\"" },
+    "level#2": { "text_color_code": "\"Y\"" },
+    "amount": { "text_color_code": "\"Y\"" },
+    "building_picture#3": { "scale": "0.7" },
+    "build_slot_bg": { "scale": "0.85" },
+    "modifiers_mud_icon": { "scale": "0.85" },
+    "modifiers_snow_icons": { "scale": "0.85" },
+    "modifiers_weather_icons": { "scale": "0.85" },
+    "temperature_icons": { "scale": "0.85" },
+    "impassability_icon": { "scale": "0.85" },
+    "building_picture#2": { "scale": "0.85" },
+    "building_status_overlay": { "scale": "0.85" }
+   },
+   "raw": {
+    "countrystateview": { "show_position": "{ x=-6 y=-615 }", "size": "{ width=436 height=610 }" },
+    "owner": { "position": "{ x = 16 y = 168 }", "maxWidth": "138" },
+    "state_owners": { "position": "{ x = 40 y = 186 }" },
+    "controller_flag": { "position": "{ x = 102 y = 186 }" },
+    "controller_flag_border": { "position": "{ x = 97 y = 182 }" },
+    "claims": { "position": "{ x = 166 y = 168 }", "maxWidth": "138" },
+    "state_claims": { "position": "{ x = 182 y = 187 }" },
+    "population_icon": { "position": "{ x = 326 y = 176 }" },
+    "manpower": { "position": "{ x = 358 y = 184 }", "font": "\"zin_ink_18mbs\"" },
+    "resistance_container": { "position": "{ x = 190 y = 86 }", "size": "{ width = 250 height = 32 }" },
+    "state_resources": { "position": "{ x = 200 y = 295 }", "size": "{ width=120 height=28 }" },
+    "state_building_entries": { "position": "{ x = 16 y = 220 }", "size": "{ width = 440 height = 72 }", "slotsize": "{ width = 88 height = 72 }" },
+    "shared_slot_count": { "position": "{ x = 24 y = 300 }" },
+    "energy_consumption_bg": { "position": "{ x = 384 y = 297 }" },
+    "energy_icon": { "position": "{ x = 399 y = 294 }" },
+    "energy_text": { "position": "{ x = 379 y = 302 }" },
+    "state_shared_slot_building_entries": { "position": "{ x = 14 y = 330 }", "size": "{ width = 440 height = 205 }", "max_slots_horizontal": "5", "max_slots_vertical": "5", "slotsize": "{ width = 88 height = 41 }" },
+    "scorched_earth_state_button": { "position": "{ x = -17 y = 569 }" },
+    "province_info_window": { "position": "{ x = 27 y = 50 }" },
+    "province": { "position": "{ x = 8 y = 3 }" },
+    "victory_points_bg": { "position": "{ x = 392 y = 52 }" },
+    "victory_points": { "position": "{ x = 362 y = 56 }" },
+    "building_modifiers_icon": { "position": "{ x = 393 y = 490 }" },
+    "state_modifiers": { "position": "{ x = -3 y = 495 }" },
+    "dynamic_modifiers_grid": { "position": "{ x = -7 y = 553 }" },
+    "state_info_window": { "size": "{ width=468 height=610 }" },
+    "state_resources_entries": { "position": "{ x = -44 y = -1 }", "size": "{ width = 110 height = 30 }", "max_slots_horizontal": "2", "max_slots_vertical": "1" },
+    "law_and_template_container": { "position": "{ x = 144 y = -68 }" },
+    "province_building_entries": { "position": "{ x = 0 y = 72 }", "size": "{ width = 413 height = 34 }", "slotsize": "{ width = 138 height = 34 }", "max_slots_horizontal": "3" },
+    "province_custom_icon_building_entries": { "position": "{ x = 210 y = 4 }" },
+    "custom_icon_container": { "position": "{ x = 210 y= 0 }" },
+    "modifiers_mud_icon": { "position": "{ x = 170 y = 28 }" },
+    "modifiers_snow_icons": { "position": "{ x = 170 y = 28 }" },
+    "modifiers_weather_icons": { "position": "{ x = 170 y = 28 }" },
+    "temperature_icons": { "position": "{ x = 170 y = 28 }" },
+    "impassability_icon": { "position": "{ x = 170 y = 28 }" },
+    "countrystateview_weathericons_position": { "position": "{ x = 170 y = 28 }" },
+    "province_required_rule": { "position": "{ x = 300 y = 15 }" },
+    "Background#3": { "spriteType": "\"GFX_zin_kit_well\"" },
+    "level_bg#2": { "position": "{ x=48 y=3 }" },
+    "level#2": { "position": "{ x = 48 y = 7 }", "font": "\"hoi_16mbs\"", "maxHeight": "20", "maxWidth": "50" },
+    "building_picture#3": { "position": "{ x = 4 y = 1 }" },
+    "province_building_entry": { "size": "{ width=134 height= 34 }" },
+    "damage_bar#3": { "position": "{ x=4 y=28  }" },
+    "state_name": { "position": "{ x = 24 y = 6 }", "font": "\"hoi_24header\"", "maxWidth": "420" },
+    "state_building_entry": { "size": "{ width=84 height= 72 }" },
+    "Background#2": { "spriteType": "\"GFX_zin_kit_vellum_plate\"" },
+    "level_bg": { "position": "{ x=-9000 y=-9000 }" },
+    "level": { "position": "{ x = 12 y = 48 }", "font": "\"zin_ink_18mbs\"" },
+    "building_picture": { "position": "{ x = 19 y = 2 }" },
+    "state_shared_slot_building_entry": { "position": "{ x=2 y=1 }", "size": "{ width=84 height= 39 }" },
+    "building_picture#2": { "position": "{ x = 22 y = 0 }" },
+    "building_status_overlay": { "position": "{ x = 22 y = 0 }" },
+    "remove": { "position": "{ x = 50 y = 22 }" },
+    "damage_bar#2": { "position": "{ x=20 y=30 }" },
+    "resistance_status_pos": { "position": "{ x = 24 y = 0 }" },
+    "state_compliance_icon": { "position": "{ x = 72 y = 0 }" },
+    "compliance_status_pos": { "position": "{ x = 96 y = 0 }" },
+    "template_need_text": { "position": "{ x = 70 y = 75 }" },
+    "build_slot_bg": { "position": "{ x=-9000 y=-9000 }" }
+   },
+   "rawNote": "State view C2 (owner answer 173), laid out as its concept after the lead's two reviews of 23 November 2026: the title in the header face sized to its plate; the province card (the picture, its buildings three equal plates under it, the rare province marks beside the name band, the occupation block along the picture's foot for an occupied state); owner, claims (on three seats) and population as three boxes of one height; the state's five buildings five equal plates across the full width; the slot count, the resources and the energy on a band; the 25 slots a 5 x 5 grid filling its well (88 x 41 cells, each slot's art at 0.9); the State Modifiers a heading band over the strip that holds them. Every engine element kept; the window 610 px tall. After the b2 capture (d60, 23 November 2026): a slot cell's kit plate is its only frame (the base game's square build_slot_bg is parked off the cell), and the energy group stands 12 px left, clear of the slot band's carved end.",
+   "note": "The layout of the State window to its mock-up (interface round 3, docs/plans/interface_r3/02_status.md; mock-up accepted by the lead on 13 November 2026): in the kit (the build 13 review): the state's name and the modifiers heading on the kit band (the woad plate made for 32 px; the title plate is drawn for 48); owner and claims, the building slots, the resources, the state's shared buildings and population and resistance each in a kit well (the light text of the engine reads on the dark well); the window's ground is the kit frame with a 16 px rim (kit.json engine); the province and its landscape strip (modules/ui_terrain_strips.mjs) framed in an inset well like the other groups. The plates lie over the window's backdrop (insertAfter Background), so they show; every vanilla element keeps its name and position, because the engine fills the grids at run time and their real extent is judged on the Linux captures.",
+   "insertAfter": [
+    {
+     "after": "terrain_picture",
+     "names": [
+      "zin_state_province_band",
+      "zin_state_province_band_bg"
+     ],
+     "lines": [
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_state_province_band\"",
+      "\t\t\t\tposition = { x = 0 y = 0 }",
+      "\t\t\t\tsize = { width = 200 height = 26 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_state_province_band_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_band\"",
+      "\t\t\t\t}",
+      "\t\t\t}"
+     ]
+    },
+    {
+     "after": "Background",
+     "names": [
+      "zin_state_title",
+      "zin_state_title_bg",
+      "zin_state_province",
+      "zin_state_province_bg",
+      "zin_state_owner_box",
+      "zin_state_owner_box_bg",
+      "zin_state_claims_box",
+      "zin_state_claims_box_bg",
+      "zin_state_people_box",
+      "zin_state_people_box_bg",
+      "zin_state_claim_well",
+      "zin_state_claim_well_bg",
+      "zin_state_slots",
+      "zin_state_slots_bg",
+      "zin_state_band",
+      "zin_state_band_bg",
+      "zin_state_buildings",
+      "zin_state_buildings_bg",
+      "zin_state_modifiers",
+      "zin_state_modifiers_bg",
+      "zin_state_modifier_strip",
+      "zin_state_modifier_strip_bg"
+     ],
+     "lines": [
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_state_title\"",
+      "\t\t\t\tposition = { x = 12 y = 8 }",
+      "\t\t\t\tsize = { width = 444 height = 32 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_state_title_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_band\"",
+      "\t\t\t\t}",
+      "\t\t\t}",
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_state_province\"",
+      "\t\t\t\tposition = { x = 12 y = 44 }",
+      "\t\t\t\tsize = { width = 444 height = 116 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_state_province_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\t}",
+      "\t\t\t}",
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_state_owner_box\"",
+      "\t\t\t\tposition = { x = 12 y = 164 }",
+      "\t\t\t\tsize = { width = 146 height = 52 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_state_owner_box_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_vellum_plate\"",
+      "\t\t\t\t}",
+      "\t\t\t}",
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_state_claims_box\"",
+      "\t\t\t\tposition = { x = 162 y = 164 }",
+      "\t\t\t\tsize = { width = 146 height = 52 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_state_claims_box_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_vellum_plate\"",
+      "\t\t\t\t}",
+      "\t\t\t}",
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_state_people_box\"",
+      "\t\t\t\tposition = { x = 312 y = 164 }",
+      "\t\t\t\tsize = { width = 144 height = 52 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_state_people_box_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_vellum_plate\"",
+      "\t\t\t\t}",
+      "\t\t\t}",
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_state_claim_well\"",
+      "\t\t\t\tposition = { x = 172 y = 184 }",
+      "\t\t\t\tsize = { width = 128 height = 30 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_state_claim_well_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\t}",
+      "\t\t\t}",
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_state_slots\"",
+      "\t\t\t\tposition = { x = 12 y = 220 }",
+      "\t\t\t\tsize = { width = 444 height = 72 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_state_slots_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\t}",
+      "\t\t\t}",
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_state_band\"",
+      "\t\t\t\tposition = { x = 12 y = 296 }",
+      "\t\t\t\tsize = { width = 444 height = 26 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_state_band_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_band\"",
+      "\t\t\t\t}",
+      "\t\t\t}",
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_state_buildings\"",
+      "\t\t\t\tposition = { x = 12 y = 326 }",
+      "\t\t\t\tsize = { width = 444 height = 212 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_state_buildings_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\t}",
+      "\t\t\t}",
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_state_modifiers\"",
+      "\t\t\t\tposition = { x = 12 y = 542 }",
+      "\t\t\t\tsize = { width = 444 height = 22 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_state_modifiers_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_vellum_plate\"",
+      "\t\t\t\t}",
+      "\t\t\t}",
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_state_modifier_strip\"",
+      "\t\t\t\tposition = { x = 12 y = 566 }",
+      "\t\t\t\tsize = { width = 444 height = 40 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_state_modifier_strip_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\t}",
+      "\t\t\t}"
+     ]
+    }
+   ],
+   "placeholderTexts": [
+    "STATE_NAME_TEST",
+    "SLOTS"
+   ],
+   "templateSprites": {
+    "GFX_idea_unknown": "GFX_zin_technology_blank"
+   },
+   "insert": [
+    {
+     "container": "state_shared_slot_building_entry",
+     "names": [
+      "zin_state_slot_plate",
+      "zin_state_slot_plate_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_state_slot_plate\"",
+      "\t\t\tposition = { x = 0 y = 0 }",
+      "\t\t\tsize = { width = 84 height = 39 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_state_slot_plate_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    }
+   ]
+  },
+  "interface/countrydeploymentview.gfx": {
+   "about": "the Host Rolls' template rows (named_division_template_entry, countrydeploymentview.gui): the engine sets the row's ground itself by these two sprites' names, and the base file draws them with buttonstate_nodowneffect, whose disabled state greys the texture by its luminance, so a template the realm cannot yet train showed the kit's woad row as a charcoal slab (the twenty-sixth build, d62); the copy draws them with the effect that has no down or disabled state, every other line the base file's",
+   "replace": {
+    "GFX_deployment_named_division_bg": { "effectFile": "gfx/FX/buttonstate_nodownordisableeffect.lua" },
+    "GFX_deployment_named_division_obsolete_bg": { "effectFile": "gfx/FX/buttonstate_nodownordisableeffect.lua" }
+   }
+  }
+ },
+ "bars": [
+  {
+   "sprite": "GFX_zin_landcombat_progress",
+   "size": [
+    344,
+    18
+   ],
+   "textureFile1": "gfx/interface/landcombat_attacker_progress.dds",
+   "textureFile2": "gfx/interface/landcombat_defender_progress.dds",
+   "effectFile": "gfx/FX/progress.lua",
+   "about": "the land battle's progress at the full width between the two commanders (the base sprite GFX_landcombat_progress is 179 x 14 over the same two textures and effect)"
+  },
+  {
+   "sprite": "GFX_zin_navalcombat_progress_attacker",
+   "size": [
+    592,
+    18
+   ],
+   "textureFile1": "gfx/interface/navalcombat/bar_progress_loose.dds",
+   "textureFile2": "gfx/interface/navalcombat/bar_progress_win.dds",
+   "effectFile": "gfx/FX/progress.lua",
+   "horizontal": true,
+   "about": "the naval battle's progress as the attacker sees it, at the full width between the two admirals (the base sprite GFX_navalcombat_bar_progress_attacker is 351 x 14 over the same two textures and effect)"
+  },
+  {
+   "sprite": "GFX_zin_navalcombat_progress_defender",
+   "size": [
+    592,
+    18
+   ],
+   "textureFile1": "gfx/interface/navalcombat/bar_progress_win.dds",
+   "textureFile2": "gfx/interface/navalcombat/bar_progress_loose.dds",
+   "effectFile": "gfx/FX/progress.lua",
+   "horizontal": true,
+   "about": "the naval battle's progress as the defender sees it, at the full width between the two admirals (the base sprite GFX_navalcombat_bar_progress_defender is 351 x 14 over the same two textures and effect)"
+  }
+ ],
+ "pictures": [
+  {
+   "sprite": "GFX_zin_great_fair_panel",
+   "art": "ui/windows/great_fair_panel.png",
+   "sha256": "558dd71038834041fb93581deb61c139ec6eb5e7d1b8e528843519c9ea91e368",
+   "texture": "gfx/interface/zin/windows/great_fair_panel.dds",
+   "size": [
+    500,
+    130
+   ],
+   "keep": [
+    0,
+    1440
+   ],
+   "fill": [
+    1440,
+    2140
+   ],
+   "tail": [
+    2140,
+    2170
+   ]
+  },
+  {
+   "sprite": "GFX_zin_doctrine_track_foot",
+   "art": "ui/windows/doctrine_track_foot.png",
+   "sha256": "80f5db80cb647f89cf65d398ebdd7830ec776a87697238dabb6fe0728c33c643",
+   "texture": "gfx/interface/zin/windows/doctrine_track_foot.dds",
+   "size": [
+    360,
+    660
+   ]
+  },
+  {
+   "sprite": "GFX_zin_doctrine_track_siege",
+   "art": "ui/windows/doctrine_track_siege.png",
+   "sha256": "9d4bcdc02c79227dfd291ba80a37f12a89710ee068354b885ba40029a38c1179",
+   "texture": "gfx/interface/zin/windows/doctrine_track_siege.dds",
+   "size": [
+    360,
+    660
+   ]
+  },
+  {
+   "sprite": "GFX_zin_doctrine_track_mounted",
+   "art": "ui/windows/doctrine_track_mounted.png",
+   "sha256": "c37063f22f0ab0b64dca75a10870780c7b031c601a0cdb44e9864b836c9fbee6",
+   "texture": "gfx/interface/zin/windows/doctrine_track_mounted.dds",
+   "size": [
+    360,
+    660
+   ]
+  },
+  {
+   "sprite": "GFX_zin_doctrine_track_command",
+   "art": "ui/windows/doctrine_track_command.png",
+   "sha256": "aa6d692d249e47b8ccb02d3ad9f3eb530368db214744c48f2e3108a62c75dc00",
+   "texture": "gfx/interface/zin/windows/doctrine_track_command.dds",
+   "size": [
+    360,
+    660
+   ]
+  },
+  {
+   "sprite": "GFX_zin_doctrine_track_galleys",
+   "art": "ui/windows/doctrine_track_galleys.png",
+   "sha256": "0ba216e022e17a49a9c33569c107e22a965d5bdd791290ee8f51b1820b246c4c",
+   "texture": "gfx/interface/zin/windows/doctrine_track_galleys.dds",
+   "size": [
+    360,
+    660
+   ]
+  },
+  {
+   "sprite": "GFX_zin_doctrine_track_warships",
+   "art": "ui/windows/doctrine_track_warships.png",
+   "sha256": "c7d3f8f3fbe7e81561702f7995993e4df817f6518a409a1e8f1469a26994a8e9",
+   "texture": "gfx/interface/zin/windows/doctrine_track_warships.dds",
+   "size": [
+    360,
+    660
+   ]
+  },
+  {
+   "sprite": "GFX_zin_doctrine_track_raiders",
+   "art": "ui/windows/doctrine_track_raiders.png",
+   "sha256": "584b8adff38b9d144239a3c1de489a884c0b75397b142574760145f3ef4c818e",
+   "texture": "gfx/interface/zin/windows/doctrine_track_raiders.dds",
+   "size": [
+    360,
+    660
+   ]
+  },
+  {
+   "sprite": "GFX_zin_doctrine_track_sea_lanes",
+   "art": "ui/windows/doctrine_track_sea_lanes.png",
+   "sha256": "70c3e9ed32d5748cba690da0a1fc8b516701057ed6d82ac4e4f3df04fc440e10",
+   "texture": "gfx/interface/zin/windows/doctrine_track_sea_lanes.dds",
+   "size": [
+    360,
+    660
+   ]
+  },
+  {
+   "sprite": "GFX_zin_doctrine_track_dragons",
+   "art": "ui/windows/doctrine_track_dragons.png",
+   "sha256": "da2ba29c408f8316607922fd7f87b2a7d72bdddc112d08bb7b38c4760d293e86",
+   "texture": "gfx/interface/zin/windows/doctrine_track_dragons.dds",
+   "size": [
+    360,
+    660
+   ]
+  },
+  {
+   "sprite": "GFX_zin_doctrine_track_griffins",
+   "art": "ui/windows/doctrine_track_griffins.png",
+   "sha256": "6da08bddb3fb7a19cfa9f09cf13f3724d08df2d6e7e2488e43f08ae19e113abb",
+   "texture": "gfx/interface/zin/windows/doctrine_track_griffins.dds",
+   "size": [
+    360,
+    660
+   ]
+  },
+  {
+   "sprite": "GFX_zin_empty_craft",
+   "art": "ui/windows/empty_craft.png",
+   "sha256": "7dd0ec9d2c00b8f096e914ff2ebc23f621bc854875f4780c614bc109c0a028db",
+   "texture": "gfx/interface/zin/windows/empty_craft.dds",
+   "size": [
+    180,
+    120
+   ]
+  },
+  {
+   "sprite": "GFX_zin_empty_muster",
+   "art": "ui/windows/empty_muster.png",
+   "sha256": "4ce53f8adf27dda1ee0227576ba6b8a1dd56fbe4a2b0ec8d3e95e6a2984554b3",
+   "texture": "gfx/interface/zin/windows/empty_muster.dds",
+   "size": [
+    288,
+    192
+   ]
+  },
+  {
+   "sprite": "GFX_zin_empty_hosts",
+   "art": "ui/windows/empty_hosts.png",
+   "sha256": "dd63df29c8d9f8361478c0aa2534cdb2e0ac6b636b781a56b7117ffc78a20cc7",
+   "texture": "gfx/interface/zin/windows/empty_hosts.dds",
+   "size": [
+    288,
+    192
+   ]
+  },
+  {
+   "sprite": "GFX_zin_empty_fleets",
+   "art": "ui/windows/empty_fleets.png",
+   "sha256": "57228c845448db62b049e15e557325c7bae2661ffba77ccdbf7a58b7d7e02d17",
+   "texture": "gfx/interface/zin/windows/empty_fleets.dds",
+   "size": [
+    288,
+    192
+   ]
+  },
+  {
+   "sprite": "GFX_zin_empty_wings",
+   "art": "ui/windows/empty_wings.png",
+   "sha256": "40c851baad914ab3f3c36b2ca5f769b0d71a45b8740a7909ed5ae9c3edb49294",
+   "texture": "gfx/interface/zin/windows/empty_wings.dds",
+   "size": [
+    288,
+    192
+   ]
+  },
+  {
+   "sprite": "GFX_zin_empty_trade",
+   "art": "ui/windows/empty_trade.png",
+   "sha256": "7936c2d2cda8311f845159c01c83bc4e079a4d10a53c3e1654ac628c03085314",
+   "texture": "gfx/interface/zin/windows/empty_trade.dds",
+   "size": [
+    120,
+    80
+   ]
+  },
+  {
+   "sprite": "GFX_zin_empty_fairs",
+   "art": "ui/windows/empty_fairs.png",
+   "sha256": "91ae328a357803eee751c2dac5d66f557d8ec1d2d79883bf8361a5fabbefbf8a",
+   "texture": "gfx/interface/zin/windows/empty_fairs.dds",
+   "size": [
+    288,
+    192
+   ]
+  },
+  {
+   "sprite": "GFX_zin_empty_works",
+   "art": "ui/windows/empty_works.png",
+   "sha256": "3dfa31b3205cb5501fab96a292c4d68949922423ccdcf0687bf8d2c22355b0a4",
+   "texture": "gfx/interface/zin/windows/empty_works.dds",
+   "size": [
+    288,
+    192
+   ]
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+  "tree": "shared_lone_powers",
+  "category": {
+    "id": "zin_kind_lone_powers_what_the_power_keeps",
+    "icon": "GFX_idea_zin_ledger_coins",
+    "priority": 5,
+    "name": "What the Power Keeps",
+    "desc": "A lone power keeps what it has by being there. Its hold on its place stands at [?zin_shared_lone_powers_hold|0] of a hundred, [?zin_shared_lone_powers_servants|0] servants are bound of the [?zin_shared_lone_powers_servants_cap|0] the house can feed, and [?zin_shared_lone_powers_favours|0] favours are owed by strangers. The old wrong stands at [?zin_shared_lone_powers_wrong|0] in the ledger.",
+    "visible": [
+      "has_variable = zin_shared_lone_powers_hold"
+    ]
+  },
+  "loc": {
+    "zin_kind_lone_powers_tip_servant_room": "The house has room for another servant.",
+    "zin_kind_lone_powers_tip_levies": "Two hundred men can be spared from the levies.",
+    "zin_kind_lone_powers_tip_levy_sharp": "Two hundred men are called up for the work. Where the host has been drilled or the table laid, nobody is called, and 25 authority is returned.",
+    "zin_kind_lone_powers_tip_favours_room": "Fewer than ten favours stand owed to the power.",
+    "zin_kind_lone_powers_tip_hear_rested": "No petitioner has been heard of late.",
+    "zin_kind_lone_powers_tip_hear": "A petitioner is heard at the threshold, and the hearing may leave favours owed. With the terms written down, 10 authority is returned and the next hearing may come after a month; where the price was named first, a further favour is owed.",
+    "zin_kind_lone_powers_tip_thrall_road": "Pornivior, whose carters go missing on the road, thinks the worse of the power.",
+    "zin_kind_lone_powers_tip_take_a_thrall_rested": "No thrall has been taken from the road in the last quarter of a year.",
+    "zin_kind_lone_powers_tip_bind_note": "Servants bound rise by 1, up to the limit of the house.",
+    "zin_kind_lone_powers_tip_horn_hold": "The ledges stand unwatched while the households come down. Hold falls by 5.",
+    "zin_kind_lone_powers_tip_sound_the_horn_rested": "The horn has not been sounded in the last quarter of a year.",
+    "zin_kind_lone_powers_tip_errand_stone": "The hireling may bring back a stone for the vault: three chances in ten, and six in ten where the errands are already a settled custom.",
+    "zin_kind_lone_powers_tip_hire_for_an_errand_rested": "No stranger has been hired for an errand in the last quarter of a year.",
+    "zin_kind_lone_powers_tip_strays": "The strays at the foot of the rim are counted and kept.",
+    "zin_kind_lone_powers_tip_keep_a_stray_rested": "No stray has been kept at the wall in the last quarter of a year.",
+    "zin_kind_lone_powers_tip_hold_firm": "The hold is firm enough to feed a table.",
+    "zin_kind_lone_powers_tip_feed": "The Unruly Servants give way to Servants Kept, or to the Bound Host where the house is full. The larder is opened, and Hold falls by 5.",
+    "zin_kind_lone_powers_tip_collect_coin": "The road-towns pay in coin. Authority rises by 50, and Pornivior resents the sum.",
+    "zin_kind_lone_powers_tip_collect_land": "The ash fields and the road under the mountain are walked and posted. Army experience rises by 10 and Hold by 5.",
+    "zin_kind_lone_powers_tip_collect_land_war": "Where the bounds are broken, the arrears are claimed by force, and a war goal is created against Pornivior, once.",
+    "zin_kind_lone_powers_tip_collect_stair": "A visitor comes down the stair and is heard. Favours owed rise by 1, and the ledges gain a research bonus.",
+    "zin_kind_lone_powers_tip_collect_rim": "The households come up to the ledges under the rim towers, and a claim is laid on one state of a neighbour along the rim: two in all, and three where the bounds are broken.",
+    "zin_kind_lone_powers_tip_collect_press": "The bill goes to Corogon in a good hand. Authority rises by 75, and Corogon thinks the less of Sempos for it.",
+    "zin_kind_lone_powers_tip_collect_forget": "Gektor remembers no letter at all. Favours owed rise by 1, and Corogon thinks the better of Sempos for it.",
+    "zin_kind_lone_powers_tip_collect_ash": "The march is held by one warden through the ash. Hold rises by 5.",
+    "zin_kind_lone_powers_tip_collect_dawn": "The dawn price is taken and written down. Authority rises by 50, and a servant is bound.",
+    "zin_kind_lone_powers_tip_collect": "Two favours are called in and the ledger of the old wrong moves on by 10. With the wrong pressed, the next collection may come after three months instead of four.",
+    "zin_kind_lone_powers_tip_favours_two": "At least two favours stand owed to the power.",
+    "zin_kind_lone_powers_tip_wrong_unfilled": "The ledger of the old wrong has not been paid in full.",
+    "zin_kind_lone_powers_tip_wrong_chosen": "The power has settled how the wrong is to be collected.",
+    "zin_kind_lone_powers_tip_collect_rested": "The wrong has not been pressed of late.",
+    "zin_kind_lone_powers_tip_favours_three": "At least three favours stand owed to the power.",
+    "zin_kind_lone_powers_tip_bargain_terms": "A realm already pays the power a tithe or a toll.",
+    "zin_kind_lone_powers_tip_standing": "Three favours are spent on the arrangement. The power gains a year of A Name Men Come To, which takes the place of the hold's own spirit until the year is out, and the realms that deal with it hear of its fair dealing.",
+    "zin_kind_lone_powers_tip_stone_kept": "At least one stone is kept in the vault.",
+    "zin_kind_lone_powers_tip_bleed": "A stone is opened for a fee of 50 authority and gives back 100, and a research bonus where the errands are a settled custom. In three cases of ten the stone takes its due from the hold, which falls by 15, and from a servant, who is lost."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_lone_powers_hear_a_petitioner",
+      "icon": "GFX_idea_zin_envoy",
+      "name": "Hear a Petitioner",
+      "desc": "A stranger has waited at the threshold since morning and has been told that the power will see him when it has finished what it was doing. It generally finishes sooner when there is something to be had.",
+      "cost": 30,
+      "visible": [
+        "has_country_flag = zin_shared_lone_powers_petitioner_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_favours_room\n\tcheck_variable = { zin_shared_lone_powers_favours < 10 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_hear_rested\n\tNOT = { has_country_flag = zin_kind_lone_powers_hear_rested }\n}"
+      ],
+      "complete_effect": [
+        "country_event = zin_shared_lone_powers.1",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_petitioner_sharp }\n\tadd_political_power = 10\n}\nif = {\n\tlimit = {\n\t\thas_country_flag = zin_shared_lone_powers_petitioner_sharp\n\t\thas_country_flag = zin_shared_lone_powers_terms_fair\n\t}\n\tset_temp_variable = { zin_arg_which = 3 }\n\tset_temp_variable = { zin_arg_value = 1 }\n\tzin_shared_lone_powers_move = yes\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_petitioner_sharp }\n\tset_country_flag = {\n\t\tflag = zin_kind_lone_powers_hear_rested\n\t\tdays = 30\n\t}\n}\nif = {\n\tlimit = { NOT = { has_country_flag = zin_shared_lone_powers_petitioner_sharp } }\n\tset_country_flag = {\n\t\tflag = zin_kind_lone_powers_hear_rested\n\t\tdays = 60\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_lone_powers_tip_hear"
+      ],
+      "days_remove": 30,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 20\n\tcheck_variable = { zin_shared_lone_powers_favours < 8 }\n\thas_political_power > 75\n}",
+        "modifier = {\n\tfactor = 2\n\toriginal_tag = SMP\n}",
+        "modifier = {\n\tfactor = 0.5\n\tOR = {\n\t\toriginal_tag = ABY\n\t\toriginal_tag = SHC\n\t}\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_lone_powers_take_a_thrall",
+      "icon": "GFX_idea_zin_ashen_waste",
+      "name": "Take a Thrall",
+      "desc": "A carter who took the wrong turning on the road below the mountain is not sent home. He is brought up the stair and given a place at the fire, and told that it is a great honour, which he is in no position to dispute.",
+      "cost": 50,
+      "visible": [
+        "original_tag = ERG\nhas_country_flag = zin_shared_lone_powers_servant_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_servant_room\n\tcheck_variable = { zin_shared_lone_powers_servants < zin_shared_lone_powers_servants_cap }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_levies\n\thas_manpower > 199\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_take_a_thrall_rested\n\tNOT = { has_country_flag = zin_kind_lone_powers_take_a_thrall_rested }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_lone_powers_bind = yes",
+        "custom_effect_tooltip = zin_kind_lone_powers_tip_bind_note",
+        "if = {\n\tlimit = { NOT = { has_country_flag = zin_shared_lone_powers_servant_sharp } }\n\tadd_manpower = -200\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_servant_sharp }\n\tadd_political_power = 25\n}",
+        "custom_effect_tooltip = zin_kind_lone_powers_tip_levy_sharp",
+        "if = {\n\tlimit = { country_exists = PON }\n\tadd_opinion_modifier = {\n\t\ttarget = PON\n\t\tmodifier = zin_shared_lone_powers_thralls_taken\n\t}\n\treverse_add_opinion_modifier = {\n\t\ttarget = PON\n\t\tmodifier = zin_shared_lone_powers_thralls_taken\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_lone_powers_tip_thrall_road",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_servant_sharp }\n\tset_country_flag = {\n\t\tflag = zin_kind_lone_powers_take_a_thrall_rested\n\t\tdays = 45\n\t}\n}\nif = {\n\tlimit = { NOT = { has_country_flag = zin_shared_lone_powers_servant_sharp } }\n\tset_country_flag = {\n\t\tflag = zin_kind_lone_powers_take_a_thrall_rested\n\t\tdays = 90\n\t}\n}"
+      ],
+      "days_remove": 45,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_shared_lone_powers_servants < 3 }\n}",
+        "modifier = {\n\tadd = 15\n\tcheck_variable = { zin_shared_lone_powers_servants < 6 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_lone_powers_sound_the_horn",
+      "icon": "GFX_idea_zin_war_drums",
+      "name": "Sound the Horn",
+      "desc": "The horn of the hall is blown once from the ledge, and by the next evening a household has come down the galleries with its bedding and its opinions. The ledges it left stand unwatched until somebody else is sent to sit on them.",
+      "cost": 50,
+      "visible": [
+        "original_tag = ABY\nhas_country_flag = zin_shared_lone_powers_servant_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_servant_room\n\tcheck_variable = { zin_shared_lone_powers_servants < zin_shared_lone_powers_servants_cap }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_levies\n\thas_manpower > 199\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_sound_the_horn_rested\n\tNOT = { has_country_flag = zin_kind_lone_powers_sound_the_horn_rested }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_lone_powers_bind = yes",
+        "custom_effect_tooltip = zin_kind_lone_powers_tip_bind_note",
+        "if = {\n\tlimit = { NOT = { has_country_flag = zin_shared_lone_powers_servant_sharp } }\n\tadd_manpower = -200\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_servant_sharp }\n\tadd_political_power = 25\n}",
+        "custom_effect_tooltip = zin_kind_lone_powers_tip_levy_sharp",
+        "set_temp_variable = { zin_arg_which = 1 }\nset_temp_variable = { zin_arg_value = -5 }\nzin_shared_lone_powers_move = yes",
+        "custom_effect_tooltip = zin_kind_lone_powers_tip_horn_hold",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_servant_sharp }\n\tset_country_flag = {\n\t\tflag = zin_kind_lone_powers_sound_the_horn_rested\n\t\tdays = 45\n\t}\n}\nif = {\n\tlimit = { NOT = { has_country_flag = zin_shared_lone_powers_servant_sharp } }\n\tset_country_flag = {\n\t\tflag = zin_kind_lone_powers_sound_the_horn_rested\n\t\tdays = 90\n\t}\n}"
+      ],
+      "days_remove": 45,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_shared_lone_powers_servants < 3 }\n}",
+        "modifier = {\n\tadd = 15\n\tcheck_variable = { zin_shared_lone_powers_servants < 6 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_lone_powers_hire_for_an_errand",
+      "icon": "GFX_idea_zin_coin_chest",
+      "name": "Hire for an Errand",
+      "desc": "Gektor wants a book fetched, a stone found and a bill delivered, and has quite forgotten whom he asked the last time. A stranger is hired for the lot at a price that is agreed twice and remembered once.",
+      "cost": 75,
+      "visible": [
+        "original_tag = SMP\nhas_country_flag = zin_shared_lone_powers_servant_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_servant_room\n\tcheck_variable = { zin_shared_lone_powers_servants < zin_shared_lone_powers_servants_cap }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_levies\n\thas_manpower > 199\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_hire_for_an_errand_rested\n\tNOT = { has_country_flag = zin_kind_lone_powers_hire_for_an_errand_rested }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_lone_powers_bind = yes",
+        "custom_effect_tooltip = zin_kind_lone_powers_tip_bind_note",
+        "if = {\n\tlimit = { NOT = { has_country_flag = zin_shared_lone_powers_servant_sharp } }\n\tadd_manpower = -200\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_servant_sharp }\n\tadd_political_power = 25\n}",
+        "custom_effect_tooltip = zin_kind_lone_powers_tip_levy_sharp",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_errand_hirelings }\n\trandom_list = {\n\t\t60 = {\n\t\t\tset_temp_variable = { zin_arg_which = 5 }\n\t\t\tset_temp_variable = { zin_arg_value = 1 }\n\t\t\tzin_shared_lone_powers_move = yes\n\t\t}\n\t\t40 = { }\n\t}\n}",
+        "if = {\n\tlimit = { NOT = { has_country_flag = zin_shared_lone_powers_errand_hirelings } }\n\trandom_list = {\n\t\t30 = {\n\t\t\tset_temp_variable = { zin_arg_which = 5 }\n\t\t\tset_temp_variable = { zin_arg_value = 1 }\n\t\t\tzin_shared_lone_powers_move = yes\n\t\t}\n\t\t70 = { }\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_lone_powers_tip_errand_stone",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_servant_sharp }\n\tset_country_flag = {\n\t\tflag = zin_kind_lone_powers_hire_for_an_errand_rested\n\t\tdays = 45\n\t}\n}\nif = {\n\tlimit = { NOT = { has_country_flag = zin_shared_lone_powers_servant_sharp } }\n\tset_country_flag = {\n\t\tflag = zin_kind_lone_powers_hire_for_an_errand_rested\n\t\tdays = 90\n\t}\n}"
+      ],
+      "days_remove": 45,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_shared_lone_powers_servants < 3 }\n}",
+        "modifier = {\n\tadd = 15\n\tcheck_variable = { zin_shared_lone_powers_servants < 6 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_lone_powers_keep_a_stray",
+      "icon": "GFX_idea_zin_caravan",
+      "name": "Keep a Stray",
+      "desc": "Whatever strays to the foot of the rim is not sent back. It is fed, put on the wall roll and told where the sun comes up, and by the second dawn it has stopped asking what the wall is for.",
+      "cost": 50,
+      "visible": [
+        "original_tag = SHC\nhas_country_flag = zin_shared_lone_powers_servant_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_servant_room\n\tcheck_variable = { zin_shared_lone_powers_servants < zin_shared_lone_powers_servants_cap }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_levies\n\thas_manpower > 199\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_strays\n\thas_country_flag = zin_shared_lone_powers_rim_strays\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_keep_a_stray_rested\n\tNOT = { has_country_flag = zin_kind_lone_powers_keep_a_stray_rested }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_lone_powers_bind = yes",
+        "custom_effect_tooltip = zin_kind_lone_powers_tip_bind_note",
+        "if = {\n\tlimit = { NOT = { has_country_flag = zin_shared_lone_powers_servant_sharp } }\n\tadd_manpower = -200\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_servant_sharp }\n\tadd_political_power = 25\n}",
+        "custom_effect_tooltip = zin_kind_lone_powers_tip_levy_sharp",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_servant_sharp }\n\tset_country_flag = {\n\t\tflag = zin_kind_lone_powers_keep_a_stray_rested\n\t\tdays = 45\n\t}\n}\nif = {\n\tlimit = { NOT = { has_country_flag = zin_shared_lone_powers_servant_sharp } }\n\tset_country_flag = {\n\t\tflag = zin_kind_lone_powers_keep_a_stray_rested\n\t\tdays = 90\n\t}\n}"
+      ],
+      "days_remove": 45,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_shared_lone_powers_servants < 3 }\n}",
+        "modifier = {\n\tadd = 15\n\tcheck_variable = { zin_shared_lone_powers_servants < 6 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_lone_powers_feed_the_hands",
+      "icon": "GFX_idea_zin_feast_table",
+      "name": "Feed the Hands",
+      "desc": "The hands have noticed that nothing happened to the one who ran, and have taken to muttering in the yard. A table is laid for all of them from the power's own larder, which settles most opinions.",
+      "cost": 50,
+      "visible": [
+        "has_idea = zin_shared_lone_powers_servants_unruly"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_hold_firm\n\tzin_shared_lone_powers_hold_firm = yes\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_lone_powers_calm_servants = yes",
+        "set_temp_variable = { zin_arg_which = 1 }\nset_temp_variable = { zin_arg_value = -5 }\nzin_shared_lone_powers_move = yes",
+        "custom_effect_tooltip = zin_kind_lone_powers_tip_feed"
+      ],
+      "days_remove": 180,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 100\n\thas_political_power > 49\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_lone_powers_collect_on_the_wrong",
+      "icon": "GFX_idea_zin_book_lore",
+      "name": "Collect on the Wrong",
+      "desc": "The ledger of the old wrong is taken down and read aloud to whoever can be made to listen. Each power collects in its own way, and none of them has ever been persuaded to stop at the sum first named.",
+      "cost": 40,
+      "visible": [
+        "has_country_flag = zin_shared_lone_powers_wrong_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_favours_two\n\tcheck_variable = { zin_shared_lone_powers_favours > 1 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_wrong_unfilled\n\tcheck_variable = { zin_shared_lone_powers_wrong < 100 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_wrong_chosen\n\tOR = {\n\t\thas_country_flag = zin_shared_lone_powers_wrong_coin\n\t\thas_country_flag = zin_shared_lone_powers_wrong_land\n\t\thas_country_flag = zin_shared_lone_powers_wrong_stair\n\t\thas_country_flag = zin_shared_lone_powers_wrong_rim\n\t\thas_country_flag = zin_shared_lone_powers_wrong_press\n\t\thas_country_flag = zin_shared_lone_powers_wrong_forget\n\t\thas_country_flag = zin_shared_lone_powers_wrong_ash\n\t\thas_country_flag = zin_shared_lone_powers_wrong_dawn\n\t}\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_collect_rested\n\tNOT = { has_country_flag = zin_kind_lone_powers_collect_rested }\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_which = 3 }\nset_temp_variable = { zin_arg_value = -2 }\nzin_shared_lone_powers_move = yes",
+        "set_temp_variable = { zin_arg_which = 4 }\nset_temp_variable = { zin_arg_value = 10 }\nzin_shared_lone_powers_move = yes",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_wrong_coin }\n\tadd_political_power = 50\n\tif = {\n\t\tlimit = { country_exists = PON }\n\t\tadd_opinion_modifier = {\n\t\t\ttarget = PON\n\t\t\tmodifier = zin_shared_lone_powers_fire_tithe_demanded\n\t\t}\n\t\treverse_add_opinion_modifier = {\n\t\t\ttarget = PON\n\t\t\tmodifier = zin_shared_lone_powers_fire_tithe_demanded\n\t\t}\n\t}\n\tcustom_effect_tooltip = zin_kind_lone_powers_tip_collect_coin\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_wrong_land }\n\tarmy_experience = 10\n\tset_temp_variable = { zin_arg_which = 1 }\n\tset_temp_variable = { zin_arg_value = 5 }\n\tzin_shared_lone_powers_move = yes\n\tcustom_effect_tooltip = zin_kind_lone_powers_tip_collect_land\n\tif = {\n\t\tlimit = {\n\t\t\thas_country_flag = zin_shared_lone_powers_stance_break\n\t\t\tcountry_exists = PON\n\t\t\tNOT = { has_war_with = PON }\n\t\t\tNOT = { has_country_flag = zin_kind_lone_powers_land_wargoal }\n\t\t}\n\t\tcreate_wargoal = {\n\t\t\ttype = take_claimed_state\n\t\t\ttarget = PON\n\t\t}\n\t\tset_country_flag = zin_kind_lone_powers_land_wargoal\n\t\tcustom_effect_tooltip = zin_kind_lone_powers_tip_collect_land_war\n\t}\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_wrong_stair }\n\tset_temp_variable = { zin_arg_which = 3 }\n\tset_temp_variable = { zin_arg_value = 1 }\n\tzin_shared_lone_powers_move = yes\n\tadd_tech_bonus = {\n\t\tname = zin_kind_lone_powers_collect_on_the_wrong\n\t\tbonus = 0.5\n\t\tuses = 1\n\t\tcategory = zin_cat_scholarship\n\t}\n\tcustom_effect_tooltip = zin_kind_lone_powers_tip_collect_stair\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_wrong_rim }\n\tif = {\n\t\tlimit = {\n\t\t\tOR = {\n\t\t\t\tcheck_variable = { zin_kind_lone_powers_rim_claims < 2 }\n\t\t\t\tAND = {\n\t\t\t\t\thas_country_flag = zin_shared_lone_powers_stance_break\n\t\t\t\t\tcheck_variable = { zin_kind_lone_powers_rim_claims < 3 }\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\trandom_neighbor_country = {\n\t\t\tlimit = {\n\t\t\t\tNOT = { is_in_faction_with = ROOT }\n\t\t\t}\n\t\t\trandom_owned_state = {\n\t\t\t\tlimit = {\n\t\t\t\t\tNOT = { is_claimed_by = ROOT }\n\t\t\t\t\tNOT = { is_core_of = ROOT }\n\t\t\t\t}\n\t\t\t\tadd_claim_by = ROOT\n\t\t\t}\n\t\t}\n\t\tadd_to_variable = { zin_kind_lone_powers_rim_claims = 1 }\n\t\tcustom_effect_tooltip = zin_kind_lone_powers_tip_collect_rim\n\t}\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_wrong_press }\n\tadd_political_power = 75\n\tif = {\n\t\tlimit = { country_exists = CRG }\n\t\tadd_opinion_modifier = {\n\t\t\ttarget = CRG\n\t\t\tmodifier = zin_shared_lone_powers_bill_pressed\n\t\t}\n\t\treverse_add_opinion_modifier = {\n\t\t\ttarget = CRG\n\t\t\tmodifier = zin_shared_lone_powers_bill_pressed\n\t\t}\n\t}\n\tcustom_effect_tooltip = zin_kind_lone_powers_tip_collect_press\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_wrong_forget }\n\tset_temp_variable = { zin_arg_which = 3 }\n\tset_temp_variable = { zin_arg_value = 1 }\n\tzin_shared_lone_powers_move = yes\n\tif = {\n\t\tlimit = { country_exists = CRG }\n\t\tadd_opinion_modifier = {\n\t\t\ttarget = CRG\n\t\t\tmodifier = zin_shared_lone_powers_clean_slate\n\t\t}\n\t\treverse_add_opinion_modifier = {\n\t\t\ttarget = CRG\n\t\t\tmodifier = zin_shared_lone_powers_clean_slate\n\t\t}\n\t}\n\tcustom_effect_tooltip = zin_kind_lone_powers_tip_collect_forget\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_wrong_ash }\n\tset_temp_variable = { zin_arg_which = 1 }\n\tset_temp_variable = { zin_arg_value = 5 }\n\tzin_shared_lone_powers_move = yes\n\tcustom_effect_tooltip = zin_kind_lone_powers_tip_collect_ash\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_wrong_dawn }\n\tadd_political_power = 50\n\tzin_shared_lone_powers_bind = yes\n\tcustom_effect_tooltip = zin_kind_lone_powers_tip_collect_dawn\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_wrong_sharp }\n\tset_country_flag = {\n\t\tflag = zin_kind_lone_powers_collect_rested\n\t\tdays = 90\n\t}\n}\nif = {\n\tlimit = { NOT = { has_country_flag = zin_shared_lone_powers_wrong_sharp } }\n\tset_country_flag = {\n\t\tflag = zin_kind_lone_powers_collect_rested\n\t\tdays = 120\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_lone_powers_tip_collect"
+      ],
+      "days_remove": 90,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 25\n\tcheck_variable = { zin_shared_lone_powers_favours > 1 }\n}",
+        "modifier = {\n\tfactor = 2\n\tOR = {\n\t\thas_war_with = PON\n\t\thas_war_with = CRG\n\t}\n}",
+        "modifier = {\n\tfactor = 0.5\n\tcheck_variable = { zin_shared_lone_powers_favours < 4 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_lone_powers_strike_a_standing_bargain",
+      "icon": "GFX_idea_zin_alliance_rings",
+      "name": "Strike a Standing Bargain",
+      "desc": "A bargain struck often enough stops being a favour and becomes a custom, and the power sets its seal on the custom. Travellers begin to come by the same road at the same season, and the road begins to profit by it.",
+      "cost": 0,
+      "visible": [
+        "has_country_flag = zin_shared_lone_powers_standing_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_favours_three\n\tcheck_variable = { zin_shared_lone_powers_favours > 2 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_bargain_terms\n\tOR = {\n\t\toriginal_tag = ERG\n\t\toriginal_tag = SMP\n\t\tAND = {\n\t\t\toriginal_tag = ABY\n\t\t\thas_country_flag = zin_shared_lone_powers_rim_envoys\n\t\t}\n\t\tAND = {\n\t\t\toriginal_tag = SHC\n\t\t\thas_country_flag = zin_shared_lone_powers_dawn_pact\n\t\t}\n\t}\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_which = 3 }\nset_temp_variable = { zin_arg_value = -3 }\nzin_shared_lone_powers_move = yes",
+        "zin_shared_lone_powers_window_bargain = yes",
+        "if = {\n\tlimit = { original_tag = ERG }\n\tif = {\n\t\tlimit = { country_exists = PON }\n\t\tadd_opinion_modifier = {\n\t\t\ttarget = PON\n\t\t\tmodifier = zin_shared_lone_powers_word_goes_round\n\t\t}\n\t\treverse_add_opinion_modifier = {\n\t\t\ttarget = PON\n\t\t\tmodifier = zin_shared_lone_powers_word_goes_round\n\t\t}\n\t}\n\tif = {\n\t\tlimit = { country_exists = STA }\n\t\tadd_opinion_modifier = {\n\t\t\ttarget = STA\n\t\t\tmodifier = zin_shared_lone_powers_word_goes_round\n\t\t}\n\t\treverse_add_opinion_modifier = {\n\t\t\ttarget = STA\n\t\t\tmodifier = zin_shared_lone_powers_word_goes_round\n\t\t}\n\t}\n}",
+        "if = {\n\tlimit = { original_tag = SMP }\n\tif = {\n\t\tlimit = { country_exists = CRG }\n\t\tadd_opinion_modifier = {\n\t\t\ttarget = CRG\n\t\t\tmodifier = zin_shared_lone_powers_word_goes_round\n\t\t}\n\t\treverse_add_opinion_modifier = {\n\t\t\ttarget = CRG\n\t\t\tmodifier = zin_shared_lone_powers_word_goes_round\n\t\t}\n\t}\n\tif = {\n\t\tlimit = { country_exists = BLD }\n\t\tadd_opinion_modifier = {\n\t\t\ttarget = BLD\n\t\t\tmodifier = zin_shared_lone_powers_word_goes_round\n\t\t}\n\t\treverse_add_opinion_modifier = {\n\t\t\ttarget = BLD\n\t\t\tmodifier = zin_shared_lone_powers_word_goes_round\n\t\t}\n\t}\n}",
+        "if = {\n\tlimit = {\n\t\tOR = {\n\t\t\toriginal_tag = ABY\n\t\t\toriginal_tag = SHC\n\t\t}\n\t}\n\trandom_neighbor_country = {\n\t\tlimit = { NOT = { has_war_with = ROOT } }\n\t\tadd_opinion_modifier = {\n\t\t\ttarget = ROOT\n\t\t\tmodifier = zin_shared_lone_powers_word_goes_round\n\t\t}\n\t\treverse_add_opinion_modifier = {\n\t\t\ttarget = ROOT\n\t\t\tmodifier = zin_shared_lone_powers_word_goes_round\n\t\t}\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_lone_powers_tip_standing"
+      ],
+      "days_remove": 365,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 10\n\tcheck_variable = { zin_shared_lone_powers_favours > 2 }\n}",
+        "modifier = {\n\tfactor = 2\n\toriginal_tag = SMP\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_lone_powers_bleed_a_stone",
+      "icon": "GFX_idea_zin_crystal_green",
+      "name": "Bleed a Stone",
+      "desc": "One of the stones in the vault is laid on the table and opened, and what is in it is sold or read, according to who is asking. The stone does not care for it, and now and then says so.",
+      "cost": 50,
+      "visible": [
+        "original_tag = SMP\nhas_country_flag = zin_shared_lone_powers_stone_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lone_powers_tip_stone_kept\n\tcheck_variable = { zin_shared_lone_powers_stones > 0 }\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_which = 5 }\nset_temp_variable = { zin_arg_value = -1 }\nzin_shared_lone_powers_move = yes",
+        "add_political_power = 100",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_lone_powers_errands_open }\n\tadd_tech_bonus = {\n\t\tname = zin_kind_lone_powers_bleed_a_stone\n\t\tbonus = 0.5\n\t\tuses = 1\n\t\tcategory = zin_cat_scholarship\n\t}\n}",
+        "random_list = {\n\t30 = {\n\t\tset_temp_variable = { zin_arg_which = 1 }\n\t\tset_temp_variable = { zin_arg_value = -15 }\n\t\tzin_shared_lone_powers_move = yes\n\t\tzin_shared_lone_powers_release = yes\n\t}\n\t70 = { }\n}",
+        "custom_effect_tooltip = zin_kind_lone_powers_tip_bleed"
+      ],
+      "days_remove": 60,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_shared_lone_powers_stones > 2 }\n\tNOT = { has_political_power > 99 }\n}"
+      ]
+    }
+  ]
+}

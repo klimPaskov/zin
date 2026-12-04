@@ -1,0 +1,91 @@
+{
+  "action": "zin_men_knights_defend",
+  "anim": "export/anim/zin_men_knights_defend.anim",
+  "anim_bytes": 43955,
+  "anim_text": "export/anim/zin_men_knights_defend.txt",
+  "armature": "zin_men_knights_armature",
+  "armature_world_scale": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "blend": "blender/checkpoints/death_pre_export.blend",
+  "export_transforms": {
+    "animation_translation_channels": {
+      "action": "zin_men_knights_defend",
+      "factor": 1.0,
+      "keyframes": 0,
+      "location_fcurves": 0,
+      "policy": "no_action_scale_required"
+    },
+    "armature": "zin_men_knights_armature",
+    "armature_data_scale_factor": 1.0,
+    "armature_world_scale_after": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "armature_world_scale_before": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mesh_world_scales_after": {
+      "zin_men_knights_component_000": [
+        3.5401201248168945,
+        3.5401201248168945,
+        3.5401201248168945
+      ]
+    },
+    "policy": "bake_uniform_armature_object_scale_into_armature_data_and_preserve_mesh_world_transform"
+  },
+  "exporter_report": {
+    "channels": [
+      "logging:io_pdx",
+      "python_warnings"
+    ],
+    "error_count": 0,
+    "log_records_seen": 34,
+    "reason": null,
+    "records": [],
+    "status": "captured",
+    "warning_count": 0
+  },
+  "fps": 24,
+  "frame_end": 47,
+  "frame_start": 0,
+  "initial_root_world_pose": {
+    "changes": {},
+    "child_and_sample_fields_preserved": true,
+    "expected_world_initial_roots": {
+      "Root": {
+        "q": [
+          -0.7071067690849304,
+          0.0,
+          0.0,
+          0.7071067690849304
+        ],
+        "t": [
+          -0.0002442940603941679,
+          -2.1100760250192252e-07,
+          0.0257109384983778
+        ]
+      }
+    },
+    "frame_start": 0,
+    "policy": "initial root t/q use identical locked POSE-to-WORLD conversion as samples; child/sample payload retained",
+    "retained_fields_sha256": "78024541A40586BFBBA97AFC4F1ADD6E9DB349A96DAA59BA02435DCDF7317A10",
+    "serialized_readback_passed": true
+  },
+  "scale_normalization": {
+    "initial_scale_values_changed": 0,
+    "initial_translation_values_changed": 0,
+    "policy": "normalize_exported_bone_scales_and_preserve_mesh_unit_translations",
+    "remaining_non_unit_initial_scales": 0,
+    "remaining_non_unit_sample_scales": 0,
+    "sample_scale_values_changed": 0,
+    "sample_translation_values_changed": 0,
+    "translation_scale": 1.0
+  },
+  "warnings": []
+}

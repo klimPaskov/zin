@@ -1,0 +1,66 @@
+{
+ "source": "Configuration of tools/content/checks/story_wiring.mjs (docs/design/alternate_history.md, SL-28, SL-29, SL-30). With `enforceAll` true (set on 25 October 2026, when every owner's findings were resolved) every finding of every owner stops the build; `enforce` keeps the owners that were enforced first. The findings are also staged in docs/design/validation/story_wiring_report.json and printed on the console. `allowance` lists flags that are read before their owner sets them, with that owner; an allowed flag is reported but never fails, and an allowed flag that is now set is reported as stale so the row can be removed.",
+ "enforceAll": true,
+ "enforce": [
+  "world systems",
+  "historical path"
+ ],
+ "owners": [
+  {
+   "owner": "world systems",
+   "pattern": "^(events/zin_world\\.txt|common/(scripted_triggers|scripted_effects|scripted_localisation)/zin_world_(tension|dates)\\.txt|common/on_actions/zin_world\\.txt|common/ideas/zin_world_endings\\.txt|common/script_constants/zin_world\\.txt)$"
+  },
+  {
+   "owner": "historical path",
+   "pattern": "^(common/(scripted_triggers|scripted_effects|scripted_localisation|script_constants)/zin_path\\.txt|events/zin_path\\.txt)$"
+  },
+  {
+   "owner": "magic and story AI",
+   "pattern": "^(events/zin_world_magic\\.txt|common/[a-z_]+/zin_(world_magic|story_ai|ui|mtth)\\.txt|common/ai_strategy/zin_path\\.txt|common/ai_strategy_plans/zin_[a-z_]+_(historical|plausible)\\.txt|interface/zz_zin_world_magic\\.gfx)$"
+  },
+  {
+   "owner": "pending stand-ins",
+   "pattern": "/zz_zin_pending_[a-z_]+\\.txt$"
+  },
+  {
+   "owner": "focus trees",
+   "pattern": "^common/national_focus/"
+  },
+  {
+   "owner": "crown and ending events",
+   "pattern": "/zin_(reign|ending|story|crown|world_endings)[a-z_]*\\.txt$"
+  },
+  {
+   "owner": "Afrit, Aenor, Einar",
+   "pattern": "/zin_(afrit|aenor|einar|worshipdom)[a-z_]*\\.txt$"
+  },
+  {
+   "owner": "Kusven, Volgan, Leren and the West",
+   "pattern": "/zin_(mistake|zol|dominion|volgan|leren|lerendor|west|lastwar)[a-z_]*\\.txt$"
+  },
+  {
+   "owner": "error-log causes (East, institutions, forces, warfare)",
+   "pattern": "/zin_(east|inst|institutions|forces|warfare|goldoroth)[a-z_]*\\.txt$"
+  }
+ ],
+ "allowance": [
+  {
+   "flag": "zin_pp_fifth_age",
+   "scope": "global",
+   "owner": "peoples systems",
+   "note": "The Fifth Age flag is set by modules/peoples_systems.mjs, built only with ZIN_PEOPLES=1 (the lead, 28 November 2026). Drak's Fifth Age focuses also open on the three endings. Remove this row when the peoples' systems are on."
+  },
+  {
+   "flag": "zin_regional_drak_guns_open",
+   "scope": "country",
+   "owner": "tier B",
+   "note": "Set by Drak's Thunder Salt gun focus, which is left out while hook:thunder_salt is not ready (data/tier_b_east_places.json); the decisions behind the flag stay closed until then. Remove this row when the hook is built."
+  },
+  {
+   "flag": "zin_beasts_of_zol",
+   "scope": "country",
+   "owner": "roster",
+   "note": "The Bloody Forest's beasts (owner answers 10 and 37): the roster sets the flag when the forest becomes Zol's beasts; until then the beasts' nights and invasions stay still (the lead, 21 November)."
+  }
+ ]
+}

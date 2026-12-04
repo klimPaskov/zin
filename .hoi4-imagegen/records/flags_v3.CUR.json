@@ -1,0 +1,713 @@
+{
+  "asset_id": "flags_v3.CUR",
+  "family": "flag",
+  "generated_at": "2026-11-28T02:05:03Z",
+  "last_install": {
+    "approval_id": "apr-044678f9100d28d3",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/CUR.tga",
+        "pixels_sha256": "5e93e0f8bb84cabe7fbbba4ce5b5b8ac1df0242d35e6cf19ff59f635275a0546",
+        "sha256": "9b5770e730c9a701018d49e6a0ec2ba99312d0360a4945a6b3417ce676fff3c5"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/CUR.tga",
+        "pixels_sha256": "c8d45119b2d7f850959ecf6187bc7c9827e30b37aa3306ab6aa1c77339c69845",
+        "sha256": "aa9706ec04398dbb708ebf1495887090142237ed78645cb017fcbdd424726feb"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/CUR.tga",
+        "pixels_sha256": "578c015e8e300999612e6dd8e87936047c77ccc0a73afe2440eadadf9ba2d9dd",
+        "sha256": "3a68d83b8a225c2e5a9adb06a314d68d82b039831f4ee665f9d79601f39cd24b"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.CUR-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.CUR",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "69ee4012dea18d71ab52a6392838cc7da043040e0dfa7a1eba6f633412a47345",
+        "plan_id": "plan-69ee4012dea18d71",
+        "provider": "chatgpt_login"
+      },
+      "hash": "838510528e1fd8faddeb0ba71a90c14e63446eb86d439dedbdeb8ea98a8598fd",
+      "kind": "plan_created",
+      "prev": "d91395c2a50fd3a16f77eee1f1926f5d3e0c2fd9abfc1d22f234b57dab8e0074",
+      "seq": 26532,
+      "ts": "2026-11-27T15:33:29Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.CUR",
+      "data": {
+        "asset_id": "flags_v3.CUR",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-CUR-v1",
+        "job_id": "job-5eccb1685b43",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Wild flag of Corduma, a realm of The Orran peoples: the Veiled and the Redbark tribes, painted in the manner of Pictish symbol stones (6th-9th century). Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. The flag: A deep russet-red banner; one large bone-coloured ram's head facing, its horns in great curls, cut as on a Pictish symbol stone, within a broad veil grey-violet border of Pictish knotwork..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "252f018f4cd3e5ec44f2710e6cd3337ee8d04c7d370a8f45f605a46d882f7dfe",
+        "template": {
+          "asset": "CUR",
+          "asset_id": "flags_v3.CUR",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-CUR-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "69ee4012dea18d71ab52a6392838cc7da043040e0dfa7a1eba6f633412a47345",
+          "plan_id": "plan-69ee4012dea18d71",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "3eeaa786af5eeccbaf688bd567f28541488be0818ec0a852ce11d1b49acd9e9c",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_13r.jpg",
+              "role": "style_anchor",
+              "sha256": "0b9a3db47dd9a21ef9f4da8e7edb4ca0e9c43207f5f6b02271f4d42a038db2e1"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_2v.jpg",
+              "role": "style_anchor",
+              "sha256": "13fc07304f404125e456242500ac4f0ecd0c70f756cf2606eebde457a95c544f"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_6v.jpg",
+              "role": "style_anchor",
+              "sha256": "de89660f40286a39b6bb2be5b8498d423fe5c7a4aa258a8a1b2871efb4c1fb1c"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_9v.jpg",
+              "role": "style_anchor",
+              "sha256": "66bb5b41c04080ed69f12ea59152f771571d8a8e4dad1ee59c2fba96359d43fa"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_16v.jpg",
+              "role": "style_anchor",
+              "sha256": "97a0dd85b5f872c14d2a876a67156759124727255969959aa3f655fd91f2f6ad"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_36v.jpg",
+              "role": "style_anchor",
+              "sha256": "fb9cc27e60f03dc73b22640a6a71944301ee487055e0e29ab86f8ce9769f688d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_43v.jpg",
+              "role": "style_anchor",
+              "sha256": "3464f78e2fc7a778dd64adb734a495cb715989daf131ecfa47a2cc7f71cd7feb"
+            }
+          ],
+          "request_hash": "252f018f4cd3e5ec44f2710e6cd3337ee8d04c7d370a8f45f605a46d882f7dfe",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "c40e57abdaa0cd4c5aa8f09f1a2a49beabce9802ee2968fd4e576007953578ee",
+      "kind": "job_intent",
+      "prev": "838510528e1fd8faddeb0ba71a90c14e63446eb86d439dedbdeb8ea98a8598fd",
+      "seq": 26533,
+      "ts": "2026-11-27T15:33:31Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.CUR",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "f04d2b9afa7424a372f8baaa5578c6b87e1442086a89c5393bd3a9e52c7c387a",
+        "plan_id": "plan-f04d2b9afa7424a3",
+        "provider": "chatgpt_login"
+      },
+      "hash": "c223f1bc488a32d2c485cb07ccc6ab2aa948aa41b6863d055dab674a86b508ef",
+      "kind": "plan_created",
+      "prev": "20e285330afac8754916ef0a345d31f85b27f30da1869449b5b9b5df9bcde0e4",
+      "seq": 31294,
+      "ts": "2026-11-27T17:27:47Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.CUR",
+      "data": {
+        "asset_id": "flags_v3.CUR",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-CUR-v2",
+        "job_id": "job-a51bcf04f35f",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Wild flag of Corduma, a realm of The Orran peoples: the Veiled and the Redbark tribes, painted in the manner of Pictish symbol stones (6th-9th century). Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. Paint flat, even colours exactly as named, edge to edge: no glow, halo, light rays or vignette, no darkening toward the edges, and no black where the flag names another colour. The flag:A deep russet-red banner; one large bone-coloured ram's head facing, its horns in great curls, cut as on a Pictish symbol stone, within a broad veil grey-violet border of Pictish knotwork..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "fb264646a0e77b3a662446ee505d11e67fabe184b8cbef9835694ea5d68b0d9c",
+        "template": {
+          "asset": "CUR",
+          "asset_id": "flags_v3.CUR",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-CUR-v2",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "f04d2b9afa7424a372f8baaa5578c6b87e1442086a89c5393bd3a9e52c7c387a",
+          "plan_id": "plan-f04d2b9afa7424a3",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "2ecdd2cd6e1dea0c53f511ffbf30383b8e3527f3ffdcd81ab60b776321ceb184",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_13r.jpg",
+              "role": "style_anchor",
+              "sha256": "0b9a3db47dd9a21ef9f4da8e7edb4ca0e9c43207f5f6b02271f4d42a038db2e1"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_2v.jpg",
+              "role": "style_anchor",
+              "sha256": "13fc07304f404125e456242500ac4f0ecd0c70f756cf2606eebde457a95c544f"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_6v.jpg",
+              "role": "style_anchor",
+              "sha256": "de89660f40286a39b6bb2be5b8498d423fe5c7a4aa258a8a1b2871efb4c1fb1c"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_9v.jpg",
+              "role": "style_anchor",
+              "sha256": "66bb5b41c04080ed69f12ea59152f771571d8a8e4dad1ee59c2fba96359d43fa"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_16v.jpg",
+              "role": "style_anchor",
+              "sha256": "97a0dd85b5f872c14d2a876a67156759124727255969959aa3f655fd91f2f6ad"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_36v.jpg",
+              "role": "style_anchor",
+              "sha256": "fb9cc27e60f03dc73b22640a6a71944301ee487055e0e29ab86f8ce9769f688d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_43v.jpg",
+              "role": "style_anchor",
+              "sha256": "3464f78e2fc7a778dd64adb734a495cb715989daf131ecfa47a2cc7f71cd7feb"
+            }
+          ],
+          "request_hash": "fb264646a0e77b3a662446ee505d11e67fabe184b8cbef9835694ea5d68b0d9c",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "68d788ddb3a729ec9e6fdc1fb536c752439a4b6c28129c0e32139496435c3017",
+      "kind": "job_intent",
+      "prev": "59a2c174f3436885ea3145588f37cd897633b56053ea85fd7b4d2c0ff4105952",
+      "seq": 31297,
+      "ts": "2026-11-27T17:27:50Z"
+    },
+    {
+      "artifact_id": "flags_v3.CUR-v1",
+      "asset_id": "flags_v3.CUR",
+      "data": {
+        "asset": "CUR",
+        "asset_id": "flags_v3.CUR",
+        "candidate_id": "flags_v3.CUR-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-CUR-v2",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: low; image background: opaque; image output_format: png; revised prompt: Create exactly one standalone national flag image, wide 3:2 horizontal rectangle, perfectly flat straight-on, filling the entire canvas edge-to-edge with flag color on all four sides. No outside background, margin, pole, frame, folds, shadow, perspective, tails, cuts, texture, fabric weave, damage, parchment, writing, letters, numbers, watermark or signature.\n\nFlag of Corduma, a medieval fantasy realm of the Orran peoples: solid deep russet-red field, perfectly even and flat to every edge. Centered and prominent, one large frontal bone-colored ram's head with broad curling horns, rendered as a bold ancient Pictish symbol-stone carving: archaic stylized symmetrical head, graphic strong shapes, lively hand-drawn ink outlines varying in weight, clear eyes and muzzle, elegant interlaced carved-like line details, no black fill. Around this central charge, a broad unmistakable veil grey-violet border of Pictish knotwork, arranged as a large rectangular ornamental frame within the red field, with clean red breathing space between border and outer flag edges. The knotwork is substantial, interwoven angular spirals and continuous loops, clearly visible and readable at small icon size; it is the secondary prominent element. Border must be veil grey-violet, not black. Ram head bone-colored, not white-grey. Field deep russet-red only, no gradients, no patches, no halos or edge darkening.\n\nStyle: period medieval roll-of-arms / early manuscript banner painting, with archaic Pictish symbol-stone sensibility, heraldic stylization, rich flat colors, lively hand-drawn contours and modest fine internal carved-line details. Strong simple silhouettes, balanced centered composition, high legibility at tiny strategy-game flag size. No naturalistic animal scene and no additional symbols.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/CUR-v1.png",
+        "pixels_sha256": "fd50410ba72114937a32890858829bf08221caa0a8e1a6b0842f63e839fbbf09",
+        "plan_hash": "f04d2b9afa7424a372f8baaa5578c6b87e1442086a89c5393bd3a9e52c7c387a",
+        "plan_id": "plan-f04d2b9afa7424a3",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "2ecdd2cd6e1dea0c53f511ffbf30383b8e3527f3ffdcd81ab60b776321ceb184",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_0d0cd8b0ce91eae3016b09bd96623c87d28abd21ac3677c3d5",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_13r.jpg",
+            "role": "style_anchor",
+            "sha256": "0b9a3db47dd9a21ef9f4da8e7edb4ca0e9c43207f5f6b02271f4d42a038db2e1"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_2v.jpg",
+            "role": "style_anchor",
+            "sha256": "13fc07304f404125e456242500ac4f0ecd0c70f756cf2606eebde457a95c544f"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_6v.jpg",
+            "role": "style_anchor",
+            "sha256": "de89660f40286a39b6bb2be5b8498d423fe5c7a4aa258a8a1b2871efb4c1fb1c"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_9v.jpg",
+            "role": "style_anchor",
+            "sha256": "66bb5b41c04080ed69f12ea59152f771571d8a8e4dad1ee59c2fba96359d43fa"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_16v.jpg",
+            "role": "style_anchor",
+            "sha256": "97a0dd85b5f872c14d2a876a67156759124727255969959aa3f655fd91f2f6ad"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_36v.jpg",
+            "role": "style_anchor",
+            "sha256": "fb9cc27e60f03dc73b22640a6a71944301ee487055e0e29ab86f8ce9769f688d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_43v.jpg",
+            "role": "style_anchor",
+            "sha256": "3464f78e2fc7a778dd64adb734a495cb715989daf131ecfa47a2cc7f71cd7feb"
+          }
+        ],
+        "request_hash": "fb264646a0e77b3a662446ee505d11e67fabe184b8cbef9835694ea5d68b0d9c",
+        "sha256": "ea1575c8ee32285d096a3f381342f9149c240053e6d6f3a649c4d93b1e22d0ba",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 6405,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 390,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 6795
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "44e27a2f49fdc249a40dfd15ef0e144d539b7ba00219b5835e167e772e3ab866",
+      "kind": "generated",
+      "prev": "62a17d3ffdf47fc40b494d6127601644553ff55ec677104ab9c0ba15df766574",
+      "seq": 31411,
+      "ts": "2026-11-27T17:30:53Z"
+    },
+    {
+      "artifact_id": "flags_v3.CUR-v1",
+      "asset_id": "flags_v3.CUR",
+      "data": {
+        "candidate_id": "flags_v3.CUR-v1",
+        "job_id": "job-a51bcf04f35f",
+        "outcome": "completed"
+      },
+      "hash": "7972533aeeabba68b65d3f190f4f0724e4673d9c80ea809ab321c5451de2b5e9",
+      "kind": "job_ended",
+      "prev": "44e27a2f49fdc249a40dfd15ef0e144d539b7ba00219b5835e167e772e3ab866",
+      "seq": 31412,
+      "ts": "2026-11-27T17:30:54Z"
+    },
+    {
+      "artifact_id": "flags_v3.CUR-v1-p1",
+      "asset_id": "flags_v3.CUR",
+      "data": {
+        "artifact_id": "flags_v3.CUR-v1-p1",
+        "asset_id": "flags_v3.CUR",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/CUR-v1-p1_medium.png",
+            "pixels_sha256": "c8d45119b2d7f850959ecf6187bc7c9827e30b37aa3306ab6aa1c77339c69845",
+            "sha256": "7c20c87ef9784b8fa5ed03e959ddaf8e7abb2c848428359e42170a3011486a33",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/CUR-v1-p1_small.png",
+            "pixels_sha256": "578c015e8e300999612e6dd8e87936047c77ccc0a73afe2440eadadf9ba2d9dd",
+            "sha256": "f8fd44ec2d14c847bcf97ada2869287d4a885abad7292bb0d782d22c9d1c117b",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/CUR-v1-p1.png",
+        "pixels_sha256": "5e93e0f8bb84cabe7fbbba4ce5b5b8ac1df0242d35e6cf19ff59f635275a0546",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "fd50410ba72114937a32890858829bf08221caa0a8e1a6b0842f63e839fbbf09",
+              "name": "flag_ladder",
+              "output_sha256": "5e93e0f8bb84cabe7fbbba4ce5b5b8ac1df0242d35e6cf19ff59f635275a0546"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "c1f0e7ca87aa9368dd088242d789c804328aee49db2016637dc744423d3aa1c7",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.CUR-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "fd50410ba72114937a32890858829bf08221caa0a8e1a6b0842f63e839fbbf09",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "fd50410ba72114937a32890858829bf08221caa0a8e1a6b0842f63e839fbbf09",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "0a954f030133985cf2e59ce3d23563737c8127f82a54545e779b574074a31acc",
+      "kind": "processed",
+      "prev": "bbb2b1650ca977379d8991a05818c46ea160db6d3162d1154ea1149e04a18f31",
+      "seq": 31416,
+      "ts": "2026-11-27T17:30:56Z"
+    },
+    {
+      "artifact_id": "flags_v3.CUR-v1-p1",
+      "asset_id": "flags_v3.CUR",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "hue_magenta",
+                  "z": 6.027
+                },
+                {
+                  "dimension": "edge_density",
+                  "z": 3.892
+                },
+                {
+                  "dimension": "outline_presence",
+                  "z": 1.363
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.889
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.89, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "f7057e3b0db9cf236ea9420485e5f40ad30fb4838c742bfbfb658f93d4fc59eb",
+        "status": "pass",
+        "target": "flags_v3.CUR-v1-p1",
+        "warnings": 0
+      },
+      "hash": "3c7169565c18674adc1652aac7df055a328200828dc0d16b14a8c8f354451644",
+      "kind": "validated",
+      "prev": "3d0a86840d7d1264ccdb6426245859cf8a0eb20ea31f2163d2cd42970f0733ff",
+      "seq": 31419,
+      "ts": "2026-11-27T17:31:05Z"
+    },
+    {
+      "artifact_id": "flags_v3.CUR-v1-p1",
+      "asset_id": "flags_v3.CUR",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "f7057e3b0db9cf236ea9420485e5f40ad30fb4838c742bfbfb658f93d4fc59eb",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_CUR-v1-p1-preview-v1.png",
+        "sheet_sha256": "bb76807e242e5db8da1f7a9ee673a14e70c6eacc3df5ae5859d745b51c48a61f",
+        "target": "flags_v3.CUR-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "912f3d80a98a3c73e89e8d148cd2e07e7282e6716c4ced224e116eff9c4e5c78",
+      "kind": "previewed",
+      "prev": "bcb4c21fca276fe6e20e4733bd6546cbf3cf6acce33594f350b345d1457daf98",
+      "seq": 51224,
+      "ts": "2026-11-28T02:01:59Z"
+    },
+    {
+      "artifact_id": "flags_v3.CUR-v1-p1",
+      "asset_id": "flags_v3.CUR",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-044678f9100d28d3",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "f7057e3b0db9cf236ea9420485e5f40ad30fb4838c742bfbfb658f93d4fc59eb",
+        "target": "flags_v3.CUR-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "cc584d35d1eb84eed4c8a9cc576ffb6fa0721733a7a36040dcdae777fb3d8221",
+      "kind": "reviewed",
+      "prev": "912f3d80a98a3c73e89e8d148cd2e07e7282e6716c4ced224e116eff9c4e5c78",
+      "seq": 51225,
+      "ts": "2026-11-28T02:02:01Z"
+    },
+    {
+      "artifact_id": "flags_v3.CUR-v1-p1",
+      "asset_id": "flags_v3.CUR",
+      "data": {
+        "approval_id": "apr-044678f9100d28d3",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/CUR.tga",
+            "pixels_sha256": "5e93e0f8bb84cabe7fbbba4ce5b5b8ac1df0242d35e6cf19ff59f635275a0546",
+            "sha256": "9b5770e730c9a701018d49e6a0ec2ba99312d0360a4945a6b3417ce676fff3c5"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/CUR.tga",
+            "pixels_sha256": "c8d45119b2d7f850959ecf6187bc7c9827e30b37aa3306ab6aa1c77339c69845",
+            "sha256": "aa9706ec04398dbb708ebf1495887090142237ed78645cb017fcbdd424726feb"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/CUR.tga",
+            "pixels_sha256": "578c015e8e300999612e6dd8e87936047c77ccc0a73afe2440eadadf9ba2d9dd",
+            "sha256": "3a68d83b8a225c2e5a9adb06a314d68d82b039831f4ee665f9d79601f39cd24b"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.CUR-v1-p1"
+      },
+      "hash": "8b88dc6d9ae3073d7e08cd6fd3ec2b7293fae849e6c4e7bc63cae5d61a1d543d",
+      "kind": "installed",
+      "prev": "2ee2d56aea6499e90f6f803675a55221b2b845a010b3aebd9a63bf52cd3fb2f2",
+      "seq": 51295,
+      "ts": "2026-11-28T02:05:02Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

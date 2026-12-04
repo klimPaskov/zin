@@ -1,0 +1,48 @@
+# Landmark models of Aoaz: the Castle of Yeldenne and the Golden Court of Parim.
+# Built by tools/zin3d_surfaces (Blender, io_pdx_mesh); see docs/plans/zin-3d-surfaces/PLAN.md.
+objectTypes = {
+	pdxmesh = {
+		name = "zin_landmark_castle_yeldenne_mesh"
+		file = "gfx/models/buildings/zin_landmarks/zin_landmark_castle_yeldenne/zin_landmark_castle_yeldenne.mesh"
+
+		meshsettings = {
+			name = "zin_landmark_castle_yeldenneShape"
+			index = 0
+			texture_diffuse = "zin_landmark_castle_yeldenne_diffuse.dds"
+			texture_normal = "zin_landmark_castle_yeldenne_normal.dds"
+			texture_specular = "zin_landmark_castle_yeldenne_specular.dds"
+			shader = "PdxMeshAdvancedSnow"
+		}
+		animation = { id = "idle" type = "zin_landmark_castle_yeldenne_idle_animation" }
+	}
+
+	pdxmesh = {
+		name = "zin_landmark_parim_palace_mesh"
+		file = "gfx/models/buildings/zin_landmarks/zin_landmark_parim_palace/zin_landmark_parim_palace.mesh"
+
+		meshsettings = {
+			name = "zin_landmark_parim_palaceShape"
+			index = 0
+			texture_diffuse = "zin_landmark_parim_palace_diffuse.dds"
+			texture_normal = "zin_landmark_parim_palace_normal.dds"
+			texture_specular = "zin_landmark_parim_palace_specular.dds"
+			shader = "PdxMeshAdvanced"
+		}
+		animation = { id = "idle" type = "zin_landmark_parim_palace_idle_animation" }
+	}
+
+	pdxmesh = {
+		name = "building_zin_landmark_spawn"
+		file = "gfx/models/buildings/TEST_building1.mesh"
+		scale = 1.0
+
+		meshsettings = {
+			name = "TEST_building3Shape"
+			index = 0
+			texture_diffuse = "gfx/models/buildings/test_buildings_diffuse.dds"
+			texture_normal = "gfx/models/buildings/test_buildings_normal.dds"
+			shader = "PdxMeshAdvanced"
+		}
+	}
+
+}

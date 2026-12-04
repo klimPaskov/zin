@@ -1,0 +1,586 @@
+{
+  "asset_id": "flags_v3.SAO_shadow",
+  "family": "flag",
+  "generated_at": "2026-11-28T02:42:05Z",
+  "last_install": {
+    "approval_id": "apr-d91107e9535a0293",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/SAO_shadow.tga",
+        "pixels_sha256": "0e37ccb59c40ce849a9cfef5edc00a60b87420758c88684162ee589dbc549875",
+        "sha256": "fe3ecaaa0f792774885e2e96a2fcbdc06dd83ba0dc4c81f7b354ae524582c1e5"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/SAO_shadow.tga",
+        "pixels_sha256": "8544a80c603503eaf37413082e1703346592606a77a3dfd944d265bed0709381",
+        "sha256": "6c6dcad620a142e1552cb58095a8d363c4a125ba2ae84e67437656e775a4cdd5"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/SAO_shadow.tga",
+        "pixels_sha256": "26d94a827d1637cb0073a3840835fa59515dd4497410752f23e2051fd8b9aa77",
+        "sha256": "fcea3478b7d44320669db2da5cd194f04f8b49316ccbcf8ee0f36b373e64ba2f"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.SAO_communism-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.SAO_shadow",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "3d105b286cd1c86eeebd66cab0e510fa8ad5c270b673f8bdc7f775fc88c29f46",
+        "plan_id": "plan-3d105b286cd1c86e",
+        "provider": "chatgpt_login"
+      },
+      "hash": "e7dfc58a985ce02b939b4a521047c698f8cccccd00884539544d7397ee3a9244",
+      "kind": "plan_created",
+      "prev": "e6b359d92c32faeb1d23d9bcfdbe9ec35c1785a73f0d65c28051cab6263c051b",
+      "seq": 29970,
+      "ts": "2026-11-27T16:59:55Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.SAO_shadow",
+      "data": {
+        "asset_id": "flags_v3.SAO_shadow",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-SAO_communism-v1",
+        "job_id": "job-e86a45016c07",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Shadow flag of Saopon, a realm of Western guild cities, companies and river wardens, fallen to Volgan: that power's own sign drawn in the people's manner, painted in the manner of Florentine and Sienese guild gonfalons (14th-15th century). Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. The flag: A deep purple banner; one large figure of Volgan enthroned as a dark guild saint, a cloak of purple smoke with green eyes in the hood, the bone staff across his knees, within a broad river-blue border..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "36db6c3658c13296cea54cd059e6fe68d41933170eb80bba18d85eb1f7f75dbc",
+        "template": {
+          "asset": "SAO_shadow",
+          "asset_id": "flags_v3.SAO_shadow",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-SAO_communism-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "3d105b286cd1c86eeebd66cab0e510fa8ad5c270b673f8bdc7f775fc88c29f46",
+          "plan_id": "plan-3d105b286cd1c86e",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "f0051aa30fdc76fe3ecdc542c7c694c6e4cea52c452d2dcd25cbc1855df1be5c",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_13r.jpg",
+              "role": "style_anchor",
+              "sha256": "0b9a3db47dd9a21ef9f4da8e7edb4ca0e9c43207f5f6b02271f4d42a038db2e1"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_2v.jpg",
+              "role": "style_anchor",
+              "sha256": "13fc07304f404125e456242500ac4f0ecd0c70f756cf2606eebde457a95c544f"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_6v.jpg",
+              "role": "style_anchor",
+              "sha256": "de89660f40286a39b6bb2be5b8498d423fe5c7a4aa258a8a1b2871efb4c1fb1c"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dark/khar_sulde_black_banner.jpg",
+              "role": "style_anchor",
+              "sha256": "2bcaf2e2d0e82c1040aed94c4174830468a7270a8980e203a544f734f0f09d97"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dark/hospitaller_cross_emblem.png",
+              "role": "style_anchor",
+              "sha256": "923b6ed5efa947ae835ad515a2ab96d129fc3d5bb719f3af3a17d56d5caf12bc"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dark/hrastovlje_totentanz_fresco.jpg",
+              "role": "style_anchor",
+              "sha256": "b621bff2555e8b02749d5385ae529d571dbc23ed6a3181d7f121fdd5c991b625"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dark/lubeck_totentanz_panel5.jpg",
+              "role": "style_anchor",
+              "sha256": "a9e0a1c64f52e1f5964e0e4ccc262185efb97e9b5058598569c59182364a5b39"
+            }
+          ],
+          "request_hash": "36db6c3658c13296cea54cd059e6fe68d41933170eb80bba18d85eb1f7f75dbc",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "cd6f8298c8bd9b6efbfaf08f70653572d78ea8e6668e153953431e1a2cf5d675",
+      "kind": "job_intent",
+      "prev": "41785c284eaa7a17920ee833fd8a456697e83dee495b7f3eb6ee53d08c8553c5",
+      "seq": 29973,
+      "ts": "2026-11-27T16:59:58Z"
+    },
+    {
+      "artifact_id": "flags_v3.SAO_communism-v1",
+      "asset_id": "flags_v3.SAO_shadow",
+      "data": {
+        "asset": "SAO_shadow",
+        "asset_id": "flags_v3.SAO_shadow",
+        "candidate_id": "flags_v3.SAO_communism-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-SAO_communism-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1619x971; image quality: low; image background: opaque; image output_format: png; revised prompt: Create exactly one Hearts of Iron IV style national flag, flat straight-on rectangular flag image edge-to-edge, wide 5:3 landscape ratio. No surroundings, pole, border frame, cloth texture, folds, shadows, typography or labels. Entire field is deep rich purple. Around all four edges, a broad continuous river-blue rectangular border, inset about 8% from the edge, with simple fine hand-painted inner gold piping optional only as tiny accents, predominantly river-blue. Within the purple central field, one large iconic enthroned figure of Volgan, styled as a dark medieval guild saint in the lively hand-drawn Florentine/Sienese 14th-15th century gonfalon and manuscript heraldry manner: seated frontally, solemn elongated human silhouette, hooded cloak of curling purple smoke, luminous small green eyes in the dark hood, recognizable silhouette against field; bone staff laid horizontally across his knees, pale ivory staff with carved simple knobby ends. Figure occupies most of central field, clean legible silhouette. Add a second large distinct heraldic element: a bold river-blue stylized winding river device below and around the throne, sweeping horizontally like a broad wave beneath the seated figure, clearly readable at tiny icon size and integrated into composition without competing. Period flat pigments, rich colors, lively varying-weight ink outlines, stylized anatomy and throne, intricate but restrained medieval ornamental drawing, slight painted modeling only, no realism, no modern vector-icon look. Strong contrast and spacious graphic composition; ensure all colors are solid and filled, no gray gaps or holes. The full flag must fill image edge to edge.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/SAO_communism-v1.png",
+        "pixels_sha256": "f1d848fe494ffba0522efac639a2dc7c7fbda491e3ad762ab36aaed2c43afd42",
+        "plan_hash": "3d105b286cd1c86eeebd66cab0e510fa8ad5c270b673f8bdc7f775fc88c29f46",
+        "plan_id": "plan-3d105b286cd1c86e",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "f0051aa30fdc76fe3ecdc542c7c694c6e4cea52c452d2dcd25cbc1855df1be5c",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_09b5b478aa6e9940016b09b70f0e0887d28b01d42845bed68d",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_13r.jpg",
+            "role": "style_anchor",
+            "sha256": "0b9a3db47dd9a21ef9f4da8e7edb4ca0e9c43207f5f6b02271f4d42a038db2e1"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_2v.jpg",
+            "role": "style_anchor",
+            "sha256": "13fc07304f404125e456242500ac4f0ecd0c70f756cf2606eebde457a95c544f"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_6v.jpg",
+            "role": "style_anchor",
+            "sha256": "de89660f40286a39b6bb2be5b8498d423fe5c7a4aa258a8a1b2871efb4c1fb1c"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dark/khar_sulde_black_banner.jpg",
+            "role": "style_anchor",
+            "sha256": "2bcaf2e2d0e82c1040aed94c4174830468a7270a8980e203a544f734f0f09d97"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dark/hospitaller_cross_emblem.png",
+            "role": "style_anchor",
+            "sha256": "923b6ed5efa947ae835ad515a2ab96d129fc3d5bb719f3af3a17d56d5caf12bc"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dark/hrastovlje_totentanz_fresco.jpg",
+            "role": "style_anchor",
+            "sha256": "b621bff2555e8b02749d5385ae529d571dbc23ed6a3181d7f121fdd5c991b625"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dark/lubeck_totentanz_panel5.jpg",
+            "role": "style_anchor",
+            "sha256": "a9e0a1c64f52e1f5964e0e4ccc262185efb97e9b5058598569c59182364a5b39"
+          }
+        ],
+        "request_hash": "36db6c3658c13296cea54cd059e6fe68d41933170eb80bba18d85eb1f7f75dbc",
+        "sha256": "0fc1bba7af4ad44df648bf1f3d6c805c657b1502032dcd5a7d1379fbe207402c",
+        "size": [
+          1619,
+          971
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 7666,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 344,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 8010
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "1e583422ebad4eb9ec36304343409d2fd967f5b4ea61ad34c5d8cad84b2d985f",
+      "kind": "generated",
+      "prev": "2a307c39edbf173307cad583ed7631850d75bb59921bb7b8f631c9b02d1504f6",
+      "seq": 30064,
+      "ts": "2026-11-27T17:01:42Z"
+    },
+    {
+      "artifact_id": "flags_v3.SAO_communism-v1",
+      "asset_id": "flags_v3.SAO_shadow",
+      "data": {
+        "candidate_id": "flags_v3.SAO_communism-v1",
+        "job_id": "job-e86a45016c07",
+        "outcome": "completed"
+      },
+      "hash": "9b9e35c7987bdbff6e67f378b5782706277d2b46dada8a706003a68f7d251a4b",
+      "kind": "job_ended",
+      "prev": "1e583422ebad4eb9ec36304343409d2fd967f5b4ea61ad34c5d8cad84b2d985f",
+      "seq": 30065,
+      "ts": "2026-11-27T17:01:42Z"
+    },
+    {
+      "artifact_id": "flags_v3.SAO_communism-v1-p1",
+      "asset_id": "flags_v3.SAO_shadow",
+      "data": {
+        "artifact_id": "flags_v3.SAO_communism-v1-p1",
+        "asset_id": "flags_v3.SAO_shadow",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/SAO_communism-v1-p1_medium.png",
+            "pixels_sha256": "8544a80c603503eaf37413082e1703346592606a77a3dfd944d265bed0709381",
+            "sha256": "4c0f9192832fa9bda04ef5ed399c0e1ffc453708bae76ccee5b2b2f227d276f5",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/SAO_communism-v1-p1_small.png",
+            "pixels_sha256": "26d94a827d1637cb0073a3840835fa59515dd4497410752f23e2051fd8b9aa77",
+            "sha256": "eceafae05f74052ee58483a42f6d0d2efe5b78d2dbddf191e6bc5d0ca535ecc8",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/SAO_communism-v1-p1.png",
+        "pixels_sha256": "0e37ccb59c40ce849a9cfef5edc00a60b87420758c88684162ee589dbc549875",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "f1d848fe494ffba0522efac639a2dc7c7fbda491e3ad762ab36aaed2c43afd42",
+              "name": "flag_ladder",
+              "output_sha256": "0e37ccb59c40ce849a9cfef5edc00a60b87420758c88684162ee589dbc549875"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "ba5b793cb35f2ca5392e9a4f114082048687856ba3c2f17c907647440c5d2b7a",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.SAO_communism-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "f1d848fe494ffba0522efac639a2dc7c7fbda491e3ad762ab36aaed2c43afd42",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "f1d848fe494ffba0522efac639a2dc7c7fbda491e3ad762ab36aaed2c43afd42",
+            "output_size": [
+              1619,
+              971
+            ]
+          }
+        ]
+      },
+      "hash": "ad963d52af1b6efb916e9bcb326bbdbbc9ee7245a0514908a9b7846cd89b28d6",
+      "kind": "processed",
+      "prev": "9b9e35c7987bdbff6e67f378b5782706277d2b46dada8a706003a68f7d251a4b",
+      "seq": 30066,
+      "ts": "2026-11-27T17:01:43Z"
+    },
+    {
+      "artifact_id": "flags_v3.SAO_communism-v1-p1",
+      "asset_id": "flags_v3.SAO_shadow",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-DRIFT",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "hue_magenta",
+                  "z": 30.757
+                },
+                {
+                  "dimension": "edge_density",
+                  "z": 2.566
+                },
+                {
+                  "dimension": "lab_l_mean",
+                  "z": -1.608
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 7.754
+            },
+            "frame": null,
+            "level": "warning",
+            "message": "the image is far from the mod's own reference shelf for country flag art: RMS z-score 7.75 against a threshold of 2.05 (furthest: hue_magenta +30.8, edge_density +2.6, lab_l_mean -1.6). Review it against the references; this never blocks an install"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "38ea630bb4ea6ecb5d1b1b280cffee65d8c7fab565e4397d1764d3fa8e2d33a0",
+        "status": "pass",
+        "target": "flags_v3.SAO_communism-v1-p1",
+        "warnings": 1
+      },
+      "hash": "bba468e1fdd2fb636030f19e05ae94f58eab0eb333c5765a1ed36212a91eb6f3",
+      "kind": "validated",
+      "prev": "0427deef374b0b8078754471a13412b66086c0939c573514ba70e496ec2da612",
+      "seq": 30077,
+      "ts": "2026-11-27T17:01:51Z"
+    },
+    {
+      "artifact_id": "flags_v3.SAO_communism-v1-p1",
+      "asset_id": "flags_v3.SAO_shadow",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "38ea630bb4ea6ecb5d1b1b280cffee65d8c7fab565e4397d1764d3fa8e2d33a0",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_SAO_communism-v1-p1-preview-v1.png",
+        "sheet_sha256": "107f604f99df5f007a0bb5f6f89cd1b23f5f59aa1ff6ee914ccbebf0e981b09f",
+        "target": "flags_v3.SAO_communism-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "f04d831f36e01ffac310da4b3efc5493df8f44c5fb6b6283ce6c107bc42ab927",
+      "kind": "previewed",
+      "prev": "cbbcd1299e268b0777380016481dc87b5f35235f18c4a371e6729f97009f1bf0",
+      "seq": 51962,
+      "ts": "2026-11-28T02:39:14Z"
+    },
+    {
+      "artifact_id": "flags_v3.SAO_communism-v1-p1",
+      "asset_id": "flags_v3.SAO_shadow",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-d91107e9535a0293",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "38ea630bb4ea6ecb5d1b1b280cffee65d8c7fab565e4397d1764d3fa8e2d33a0",
+        "target": "flags_v3.SAO_communism-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "209ca62bdd8e788d9d1a4607c4e7a4d042d08b30231843b2f2dc6b5b8d4a18b0",
+      "kind": "reviewed",
+      "prev": "f04d831f36e01ffac310da4b3efc5493df8f44c5fb6b6283ce6c107bc42ab927",
+      "seq": 51963,
+      "ts": "2026-11-28T02:39:16Z"
+    },
+    {
+      "artifact_id": "flags_v3.SAO_communism-v1-p1",
+      "asset_id": "flags_v3.SAO_shadow",
+      "data": {
+        "approval_id": "apr-d91107e9535a0293",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/SAO_shadow.tga",
+            "pixels_sha256": "0e37ccb59c40ce849a9cfef5edc00a60b87420758c88684162ee589dbc549875",
+            "sha256": "fe3ecaaa0f792774885e2e96a2fcbdc06dd83ba0dc4c81f7b354ae524582c1e5"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/SAO_shadow.tga",
+            "pixels_sha256": "8544a80c603503eaf37413082e1703346592606a77a3dfd944d265bed0709381",
+            "sha256": "6c6dcad620a142e1552cb58095a8d363c4a125ba2ae84e67437656e775a4cdd5"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/SAO_shadow.tga",
+            "pixels_sha256": "26d94a827d1637cb0073a3840835fa59515dd4497410752f23e2051fd8b9aa77",
+            "sha256": "fcea3478b7d44320669db2da5cd194f04f8b49316ccbcf8ee0f36b373e64ba2f"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.SAO_communism-v1-p1"
+      },
+      "hash": "fae8fa28f782e9dc5ccd1edfe7f16319ae6b4fedae6836a1c4d4fc4e75d02a9b",
+      "kind": "installed",
+      "prev": "96767c33597d4fb6cf17dd261c6a681ae7c5903ba7b0c284969bf6cb50b6afb4",
+      "seq": 51985,
+      "ts": "2026-11-28T02:42:05Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

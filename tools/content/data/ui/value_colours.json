@@ -1,0 +1,15 @@
+{
+ "about": "Values in text carry a colour (owner answer 194, 23 November 2026, on the Golden Court: \"there should be colour on text as well, to differientate values better for example (readable still, so no yellow on light background\"). One rule for every window, read by lib/value_colours.mjs: a value in a text (a figure, a percentage, a count, or a state word such as a meter's band) carries a colour code that sets it apart from the prose around it. The tones are those of the meter rule (docs/specs/07_interface/01_interface.md, 'Colour of a meter value': gold in the safe band, amber in a warning band, red in a crisis band, no colour meaning good or evil for a camp); a value with no band is neutral gold. On dark grounds (walnut, woad, the tooltip) a code draws in the design system's text.* colours; on vellum every code draws in its ink form (the zin_ink_* faces and the typewriter faces, data/ui/textcolors.json; docs/plans/interface_r3/kit.md, the vellum rule), so no light colour lands on vellum. The build pass gives every bare [?variable] in prose the neutral code; a mechanic's warning and crisis words take their tone where its data defines the bands (val(text, tone)).",
+ "tones": {
+  "neutral": "Y",
+  "safe": "Y",
+  "warning": "O",
+  "crisis": "R"
+ },
+ "distinct": {
+  "about": "Every pair of tones (and each tone against the plain text of its ground) must stay apart by at least minDeltaE (CIEDE2000) in the colours the build writes: on dark grounds the global block, on vellum the ink faces. 10 is about where small text of two colours stops reading as one.",
+  "minDeltaE": 10,
+  "dark": { "font": null, "plain": "W", "codes": ["Y", "O", "R"] },
+  "ink": { "font": "zin_ink_18mbs", "plain": "b", "codes": ["Y", "O", "R"] }
+ }
+}

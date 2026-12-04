@@ -1,0 +1,34 @@
+{
+  "tranche": "R24",
+  "feature_slug": "named_figures_k126",
+  "accepted": [
+    {
+      "sprite": "GFX_zin_portrait_gol_zin_ruler",
+      "id": "gol_zin_ruler",
+      "character": "GOL_zin_ruler (The Dark King, King of Goldoroth), from tools/content/data/world/characters/dark_lands.json",
+      "candidate": "docs/assets/named_figures_k126/source_png/gol_zin_ruler-v1.png",
+      "candidate_id": "named_figures_k126.gol_zin_ruler-v1",
+      "plan_id": "plan-261c751f99aed9b7",
+      "kind": "generate",
+      "prompt": "Dark King of Goldoroth: a tall, gaunt, ageless man of the First Men, grey-skinned, hollow cheeks, long straight nose, grim proud mouth, eyes black from lid to lid with no whites; long straight black hair streaked ash-grey; plain three-pointed crown of blackened iron with a pale stone at the brow; long black mantle over old riveted mail and dull gold rings; the volcanic stronghold of Goldoroth at night, black smoke, lava and ember light, forge-fires below the ridge; lava-red rim light, basalt black, ash grey; cinematic painterly oil; male; no text, border or second figure.",
+      "references": [
+        "art/source/design_refs/bastian_v2_b.png",
+        "docs/reference/originals/k118_refs/named/gol_zin_ruler/gol_zin_ruler_a.png",
+        "docs/reference/originals/k118_refs/named/gol_zin_ruler/gol_zin_ruler_b.png"
+      ],
+      "reference_urls": [
+        "https://static.wikia.nocookie.net/lotr/images/a/a0/Mount_Doom%2C_Kulisz.png/revision/latest/scale-to-width-down/1000?cb=20240619040904",
+        "https://static.wikia.nocookie.net/lotr/images/3/30/Dol_Guldur%2C_Gelekas.jpg/revision/latest?cb=20240620210842"
+      ],
+      "attempts": 1,
+      "note": "Both setting references are dark landscape paintings used for the setting only; the Dol Guldur painting shows a robed figure, which is not copied. Checked at 156x210: the iron crown, grey skin, black eyes and the volcano read. The pale brow stone is not visible at this size. Not processed or installed. Two reference files were overwritten by a helper naming error during the run (a map sketch and a Barad-dur painting were removed or replaced); the set is now the Kulisz volcano painting and the Dol Guldur painting, saved by hand. Its sources.jsonl hash records may not match these files."
+    }
+  ],
+  "dropped": [
+    {
+      "reference_dropped": "Mount Doom map sketch (wikia Mount_Doom.jpg)",
+      "reason": "a cartographic map sketch, not a setting picture; removed from the set before use"
+    }
+  ],
+  "note": "R24 generated and checked as a candidate only. The reference set was repaired after a helper naming error, so the sources.jsonl record may need a correction. No processing, install, wiring, provenance or commit."
+}

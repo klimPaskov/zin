@@ -1,0 +1,208 @@
+{
+  "tree": "shared_baazir",
+  "category": {
+    "id": "zin_kind_baazir_the_brood",
+    "icon": "GFX_idea_zin_dragon_wing",
+    "priority": 5,
+    "name": "The Brood",
+    "desc": "Eggs warm in the nests: [?zin_baazir_eggs|0] of [?zin_baazir_nests|0]. Rocs bonded on the perches: [?zin_baazir_rocs|0] of [?zin_baazir_perches|0]. A hatch turns [?zin_baazir_hatch_eggs|0] eggs into [?zin_baazir_hatch_rocs|0] young rocs. Hunger, thieves and war take them back, and a brood below five pairs leaves the perches bare.",
+    "visible": [
+      "has_country_flag = zin_baazir_decisions_open"
+    ]
+  },
+  "loc": {
+    "zin_kind_baazir_tip_eggs_hatch": "At least [?zin_baazir_hatch_eggs|0] eggs lie in the nests.",
+    "zin_kind_baazir_tip_eggs_room": "The nests have room for more eggs.",
+    "zin_kind_baazir_tip_rocs_room": "The perches have room for more rocs.",
+    "zin_kind_baazir_tip_rocs_fledged": "At least 10 rocs are bonded on the perches.",
+    "zin_kind_baazir_tip_rocs_soaring": "At least 25 rocs are bonded on the perches.",
+    "zin_kind_baazir_tip_rocs_great": "At least 45 rocs are bonded on the perches.",
+    "zin_kind_baazir_tip_not_empty": "The perches are not standing bare.",
+    "zin_kind_baazir_tip_has_rival": "A rival eyrie of the Baazir still keeps its perches.",
+    "zin_kind_baazir_tip_no_rival_war": "The realm is not already at war with a rival eyrie.",
+    "zin_kind_baazir_tip_riders_hall": "The Riders' Hall is raised.",
+    "zin_kind_baazir_tip_wardens": "The Hatch-Wardens sit the eggs.",
+    "zin_kind_baazir_tip_far_grazing": "The Far Grazing is kept.",
+    "zin_kind_baazir_tip_perch_posts": "The Perch Posts are raised.",
+    "zin_kind_baazir_tip_warm": "Adds [?zin_baazir_clutch|0] eggs to the nests, up to the room they have.",
+    "zin_kind_baazir_tip_hatch": "Spends [?zin_baazir_hatch_eggs|0] eggs and brings [?zin_baazir_hatch_rocs|0] young rocs to the perches. If the perches stood bare, the form of the Brood that was earned comes back.",
+    "zin_kind_baazir_tip_herds": "The Brood eats from the high pastures for 140 days, and the hunger of the next season costs the realm nothing.",
+    "zin_kind_baazir_tip_herds_far": "The far pastures calm the realm.",
+    "zin_kind_baazir_tip_scouts_hired": "A buyer comes to the eyrie with a price for the sight.",
+    "zin_kind_baazir_tip_scouts_lend": "The hired wing brings in 50 more.",
+    "zin_kind_baazir_tip_scouts_free": "The scouts' count of the roads gives a research bonus in the signal arts.",
+    "zin_kind_baazir_tip_feud": "Creates a war goal against the rival eyrie, whose claims the eyrie already holds.",
+    "zin_kind_baazir_tip_feud_flights": "The Night Flights add 25 army experience.",
+    "zin_kind_baazir_tip_feud_will": "The Hunted Eyrie, the Hunt of Every Bird and a named thief each lift the will to fight.",
+    "zin_kind_baazir_tip_wing_lance": "The lances go out: 100 arms, 25 army experience, and [?zin_baazir_loss|0] rocs leave the perches.",
+    "zin_kind_baazir_tip_wing_bow": "The bows go out: 100 mounts and 15 army experience. No rocs are lost.",
+    "zin_kind_baazir_tip_wing_host": "The Host of the Wind adds 1000 riders to the muster.",
+    "zin_kind_baazir_tip_wing_home": "Without the Walkers, the realm loses a little peace at home while the wing is away."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_baazir_warm_a_clutch",
+      "icon": "GFX_idea_zin_birth_rolls",
+      "name": "Warm a Clutch",
+      "cost": 25,
+      "desc": "The riders take the eggs out of the common nest in twos and threes and carry them inside their cloaks, sleeping upright, until the eyrie has another clutch to count.",
+      "visible": [
+        "has_country_flag = zin_baazir_decisions_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_eggs_room\n\tzin_shared_baazir_eggs_room = yes\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_number = zin_baazir_clutch }\nzin_shared_baazir_eggs_change = yes",
+        "custom_effect_tooltip = zin_kind_baazir_tip_warm"
+      ],
+      "days_remove": 35,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tzin_shared_baazir_eggs_low = yes\n}",
+        "modifier = {\n\tadd = 15\n\tzin_shared_baazir_eggs_room = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_baazir_hatch_the_clutch",
+      "icon": "GFX_idea_zin_griffin_rider",
+      "name": "Hatch the Clutch",
+      "cost": 50,
+      "desc": "The eggs are carried to the warmest ledge and the riders sit down beside them to wait. A bird that breaks its shell in front of a rider belongs to him from that moment, and the oath is sworn over the wet shell.",
+      "visible": [
+        "has_country_flag = zin_baazir_decisions_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_eggs_hatch\n\tzin_shared_baazir_eggs_hatchable = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_rocs_room\n\tzin_shared_baazir_rocs_room = yes\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_number = 1 }\nzin_shared_baazir_hatch = yes",
+        "zin_shared_baazir_restore_form = yes",
+        "custom_effect_tooltip = zin_kind_baazir_tip_hatch"
+      ],
+      "days_remove": 70,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tzin_shared_baazir_eggs_hatchable = yes\n}",
+        "modifier = {\n\tadd = 20\n\thas_country_flag = zin_baazir_perches_empty\n}",
+        "modifier = {\n\tfactor = 0.5\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_baazir_drive_the_herds_up",
+      "icon": "GFX_idea_zin_herds",
+      "name": "Drive the Herds Up",
+      "cost": 50,
+      "desc": "The reeves bring the flocks up to the high pastures in a line a day long, and the brood eats from the pastures instead of from the valley farms. The shepherds are paid in grain and told not to look up.",
+      "visible": [
+        "has_country_flag = zin_baazir_herd_reeves"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_rocs_fledged\n\tzin_shared_baazir_rocs_fledged = yes\n}"
+      ],
+      "complete_effect": [
+        "set_country_flag = { flag = zin_baazir_herds_driven days = 140 }",
+        "custom_effect_tooltip = zin_kind_baazir_tip_herds",
+        "if = {\n\tlimit = { has_country_flag = zin_baazir_far_grazing }\n\tadd_stability = 0.05\n\tcustom_effect_tooltip = zin_kind_baazir_tip_herds_far\n}"
+      ],
+      "days_remove": 140,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tzin_shared_baazir_rocs_fledged = yes\n}",
+        "modifier = {\n\tadd = 20\n\tzin_shared_baazir_rocs_soaring = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_baazir_send_the_scouts",
+      "icon": "GFX_idea_zin_eye_watchful",
+      "name": "Send the Scouts",
+      "cost": 25,
+      "desc": "A wing goes out over the roads and the passes for a season and comes home with the count of every wagon, the face of every steward and a long list of prices. What it is worth depends on who is asking.",
+      "visible": [
+        "has_country_flag = zin_baazir_scouts_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_rocs_fledged\n\tzin_shared_baazir_rocs_fledged = yes\n}"
+      ],
+      "complete_effect": [
+        "army_experience = 10",
+        "if = {\n\tlimit = { has_country_flag = zin_baazir_perch_posts }\n\tarmy_experience = 15\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_baazir_far_eyes }\n\tarmy_experience = 25\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_baazir_hired }\n\tcountry_event = { id = zin_shared_baazir.4 }\n\tcustom_effect_tooltip = zin_kind_baazir_tip_scouts_hired\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_baazir_lend_wings }\n\tadd_political_power = 50\n\tcustom_effect_tooltip = zin_kind_baazir_tip_scouts_lend\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_baazir_free }\n\tadd_tech_bonus = {\n\t\tname = zin_kind_baazir_send_the_scouts\n\t\tbonus = 0.5\n\t\tuses = 1\n\t\tcategory = zin_cat_beacons\n\t}\n\tcustom_effect_tooltip = zin_kind_baazir_tip_scouts_free\n}"
+      ],
+      "days_remove": 70,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tzin_shared_baazir_rocs_fledged = yes\n}",
+        "modifier = {\n\tadd = 20\n\thas_country_flag = zin_baazir_hired\n}",
+        "modifier = {\n\tfactor = 0.5\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_baazir_call_the_egg_feud",
+      "icon": "GFX_idea_zin_wild_hunt",
+      "name": "Call the Egg Feud",
+      "cost": 100,
+      "desc": "The eyrie sends a feather with a black tip to the rival and says nothing else. By the oath of the eggs the rival has the length of a season to bring the egg back or to be hunted for it.",
+      "visible": [
+        "has_country_flag = zin_baazir_egg_claim_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_rocs_fledged\n\tzin_shared_baazir_rocs_fledged = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_has_rival\n\tzin_shared_baazir_has_rival = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_no_rival_war\n\tNOT = {\n\t\thas_war_with = KHB\n\t\thas_war_with = SEB\n\t}\n}"
+      ],
+      "complete_effect": [
+        "if = {\n\tlimit = {\n\t\toriginal_tag = KHB\n\t\tcountry_exists = SEB\n\t}\n\tcreate_wargoal = {\n\t\ttype = take_claimed_state\n\t\ttarget = SEB\n\t}\n}",
+        "if = {\n\tlimit = {\n\t\toriginal_tag = SEB\n\t\tcountry_exists = KHB\n\t}\n\tcreate_wargoal = {\n\t\ttype = take_claimed_state\n\t\ttarget = KHB\n\t}\n}",
+        "army_experience = 25",
+        "custom_effect_tooltip = zin_kind_baazir_tip_feud",
+        "if = {\n\tlimit = { has_country_flag = zin_baazir_night_flights }\n\tarmy_experience = 25\n\tcustom_effect_tooltip = zin_kind_baazir_tip_feud_flights\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_baazir_hunted_eyrie }\n\tadd_war_support = 0.05\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_baazir_hunt_called }\n\tadd_war_support = 0.05\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_baazir_thief_named }\n\tadd_war_support = 0.05\n\tcustom_effect_tooltip = zin_kind_baazir_tip_feud_will\n}"
+      ],
+      "days_remove": 140,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tzin_shared_baazir_rocs_soaring = yes\n}",
+        "modifier = {\n\tadd = 20\n\thas_country_flag = zin_baazir_night_flights\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_baazir_rocs_empty = yes\n}",
+        "modifier = {\n\tfactor = 0\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_baazir_saddle_the_wing",
+      "icon": "GFX_idea_zin_horse_cavalry",
+      "name": "Saddle the Wing",
+      "cost": 75,
+      "desc": "A wing of riders is called down from the ledges and sent to the front with its birds, its hooks and its grudges. The eyrie notes the names of those who go and does not note the names of those who come back.",
+      "visible": [
+        "has_country_flag = zin_baazir_riders_hall"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_rocs_fledged\n\tzin_shared_baazir_rocs_fledged = yes\n}"
+      ],
+      "complete_effect": [
+        "army_experience = 10",
+        "if = {\n\tlimit = { zin_shared_baazir_rocs_soaring = yes }\n\tadd_manpower = 2000\n}",
+        "if = {\n\tlimit = { NOT = { zin_shared_baazir_rocs_soaring = yes } }\n\tadd_manpower = 1000\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_baazir_lance_wing }\n\tset_temp_variable = { zin_arg_number = 1 }\n\tzin_shared_baazir_rocs_lose = yes\n\tadd_equipment_to_stockpile = {\n\t\ttype = zin_arms_equipment\n\t\tamount = 100\n\t}\n\tarmy_experience = 25\n\tcustom_effect_tooltip = zin_kind_baazir_tip_wing_lance\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_baazir_bow_wing }\n\tadd_equipment_to_stockpile = {\n\t\ttype = zin_mounts_equipment\n\t\tamount = 100\n\t}\n\tarmy_experience = 15\n\tcustom_effect_tooltip = zin_kind_baazir_tip_wing_bow\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_baazir_host_raised }\n\tadd_manpower = 1000\n\tcustom_effect_tooltip = zin_kind_baazir_tip_wing_host\n}",
+        "if = {\n\tlimit = { NOT = { has_country_flag = zin_baazir_walkers } }\n\tadd_stability = -0.05\n\tcustom_effect_tooltip = zin_kind_baazir_tip_wing_home\n}"
+      ],
+      "days_remove": 105,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\thas_war = yes\n}",
+        "modifier = {\n\tadd = 20\n\tzin_shared_baazir_rocs_soaring = yes\n}",
+        "modifier = {\n\tfactor = 0\n\thas_war = no\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_baazir_rocs_empty = yes\n}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Review rubric: ruler portraits of the new realms
+
+Used on each candidate at full size before it goes on a sheet (owner answer 153, 22 November 2026). A single failed item blocks the candidate.
+
+1. Rank (answer 151 and 153). A settled ruler (king, hold-lord, chief with a seat, order's marshal, speaker with a seat) shows the rank and regalia its culture gives such a ruler: a crown, circlet or helm of rank, fine worked armour or robes, jewels, a badge of office, a chain or key of office, the culture's own ornament (beard rings for dwarves, feathers and jet for the Nuril, glass for the Kiln-folk). Plain or ragged dress is a fail unless the brief states why the culture justifies it (plain_reason) and the picture keeps that reason.
+2. Wild creature realms (answer 153) stay undecorated. A wild realm's ruler that is decorated is a fail.
+3. Dead rulers are judged by their own culture: a dead ruler of a settled people shows rank; a wild company of the dead with no seat keeps its one badge and no crown.
+4. Spirit rulers have no regalia; the storm or the spirit's own mark is their badge. The face is still readable at 156x210.
+5. Face: the people's own features (card faces kept for the four repaints; the Nuril look A kept). Not a human face under a recoloured skin, not a beauty or influencer face.
+6. Framing at the game size: head whole, the helm, crown or hair not cut, the face about a third of the picture height, the eyes near 38 percent from the top, and the crop gate of `.tools/portrait_crop/face_crop.py` passed or a manual crop recorded with its box.
+7. No text, frame, halo, cross, watermark or second figure.
+8. Provenance: prompt hash, references by hash, plan id and provider request id recorded in `art/source/provenance.jsonl`.
+9. Redraw gate (owner answer 153, after ILV v2 was refused as barely changed from round 1). Each change the brief lists is checked at 1x (156x210) with `compare_redraw.py`, which prints two 1x signals for the refused version and the redraw: skin warmth over the face (red minus blue; warm brown is high, cool grey is near zero) and eye brightness (99th-percentile luminance over the eye band). It also writes the two 1x crops side by side. The reviewer, who did not write the brief, then answers the question: would the owner see the change he asked for at 1x? A no fails the redraw before it is sent. Measured so far: round 1 to round 2 moved skin warmth 39.9 to 32.5 and the eye peak 156 to 149; v3 moved skin to 28.1 and the eye peak to 204 but did not read as lightning at full size; v4 moved skin to 4.6 (cool grey) and the eyes to silver-white at full size. The pixel-difference figures (mean_abs_diff, changed_frac) are printed but do not separate these redraws, because a different framing moves pixels; they are not a gate.
+
+Rank check script: `docs/plans/portraits_new_realms/build_briefs.py` refuses a brief for a settled ruler with no regalia or with plain dress and no plain_reason, and refuses an undecorated ruler with no undecorated_reason.

@@ -1,0 +1,1848 @@
+{
+ "land": "cold_lands",
+ "source": "worker 3 for the Cold Lands lane (worker 4), 22 November 2026; cold_lands.md sections 3, 4, 16.2 and 16.3 for the realms",
+ "realms": {
+  "hendair": {
+   "advisors": [
+    {
+     "id": "zin_hendair_arvald",
+     "name": "Arvald of the Hendairing",
+     "given": "Arvald",
+     "office": "Keeper of the Hall Fire",
+     "gender": "male",
+     "people": "men",
+     "born": 6741,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Keeps the hall's own fire, which the Hendairing knelt to the Winter Crown on condition of keeping, and the bargain that goes with it.",
+     "portrait": "A grey, heavy-browed hill lord in a fur-collared coat by a great hearth, iron rings on his fingers, smoke in the rafters.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_hendair_ennok",
+     "name": "Ennok, Master of the Iron",
+     "given": "Ennok",
+     "office": "Master of the Hill Iron",
+     "gender": "male",
+     "people": "men",
+     "born": 6752,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Sells the hills' iron to the crown through Grindok's harbour, and keeps back what the hall needs.",
+     "portrait": "A broad ironmaster with soot-black forearms and a pig of iron under one arm, a smelter glowing behind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_hendair_torim",
+     "name": "Torim the Rune-Cutter",
+     "given": "Torim",
+     "office": "Keeper of the Hall Runes",
+     "gender": "male",
+     "people": "men",
+     "born": 6738,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_sage"
+     ],
+     "role": "Cuts the hall's frost-runes in bone and birch bark and keeps the oldest hearth-line's records.",
+     "portrait": "An old man with a bone knife and a birch-bark roll, frost on a small window behind.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_hendair_kelvar",
+     "name": "Kelvar of Tummhalv",
+     "given": "Kelvar",
+     "office": "Captain of the Hill Hearths",
+     "gender": "male",
+     "people": "men",
+     "born": 6758,
+     "type": "corps_commander",
+     "skill": {
+      "level": 3,
+      "attack": 3,
+      "defense": 3,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "hill_fighter",
+      "winter_specialist"
+     ],
+     "role": "Leads the hill hearths' men in the Winter Crown's wars.",
+     "portrait": "A big hillman in iron scale and a bearskin, a long-hafted axe, snow on the hills behind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_hendair_dagvar",
+     "name": "Dagvar of the Hendair Hills",
+     "given": "Dagvar",
+     "office": "Warden of the Passes",
+     "gender": "male",
+     "people": "men",
+     "born": 6766,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "trait_mountaineer"
+     ],
+     "role": "Keeps the hill passes for the hall.",
+     "portrait": "A lean hillman with a spear and a fur hood on a snowy pass.",
+     "canon": "P"
+    }
+   ]
+  },
+  "grindok": {
+   "advisors": [
+    {
+     "id": "zin_grindok_askar",
+     "name": "Askar of Isenhavn",
+     "given": "Askar",
+     "office": "Keeper of the Shore Beacons",
+     "gender": "male",
+     "people": "men",
+     "born": 6749,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_warden_of_beacons"
+     ],
+     "role": "Keeps the beacons of the north-west coast against the keel-hall raiders of Zhagrask.",
+     "portrait": "A wind-scoured shore-warden with a beacon-iron on a black cliff, the grey sea below.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_grindok_gisan",
+     "name": "Gisan, Harbour-Master of Isenhavn",
+     "given": "Gisan",
+     "office": "Harbour-Master",
+     "gender": "male",
+     "people": "men",
+     "born": 6744,
+     "slot": "navy_chief",
+     "traits": [
+      "zin_adv_master_of_ships"
+     ],
+     "role": "Keeps the harbour that ships the Hendair iron, and the ships that carry it.",
+     "portrait": "A grizzled harbour-master in oilskins with a coil of rope on an icy quay.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_grindok_venok",
+     "name": "Venok, Reeve of the Shore",
+     "given": "Venok",
+     "office": "Reeve of the Shore-Lordship",
+     "gender": "male",
+     "people": "men",
+     "born": 6756,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Collects the shore-lordship's dues from the iron ships and the fishers.",
+     "portrait": "A thin reeve in a sealskin coat with a tally-stick, fish drying on racks behind.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_grindok_kettan",
+     "name": "Kettan of the North Coast",
+     "given": "Kettan",
+     "office": "Captain of the Shore Ships",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "type": "navy_leader",
+     "skill": {
+      "level": 2,
+      "attack": 3,
+      "defense": 2,
+      "maneuvering": 2,
+      "coordination": 2
+     },
+     "traits": [
+      "bold",
+      "green_water_expert"
+     ],
+     "role": "Takes the shore ships out against the raiders' keels.",
+     "portrait": "A hard, bearded sea-captain with an axe on his belt at a longship's prow in sleet.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_grindok_sigan",
+     "name": "Sigan of Isenhavn",
+     "given": "Sigan",
+     "office": "Captain of the Harbour Guard",
+     "gender": "male",
+     "people": "men",
+     "born": 6770,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 3,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the harbour walls.",
+     "portrait": "A heavy guard in iron scale with a spear on a harbour wall in snow.",
+     "canon": "P"
+    }
+   ]
+  },
+  "belor": {
+   "advisors": [
+    {
+     "id": "zin_belor_ravim",
+     "name": "Ravim, Keeper of the Guest Fire",
+     "given": "Ravim",
+     "office": "Keeper of the Guest Fire",
+     "gender": "male",
+     "people": "men",
+     "born": 6740,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_fire_speaker"
+     ],
+     "role": "Keeps the coal carried out of the Frost-Hall in 4A 1388 burning at the hot spring, and the law that a fed slave is still a guest.",
+     "portrait": "An old fire-keeper with a burn-scarred face and a coal-pot on a chain, steam from a hot spring behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_belor_tavar",
+     "name": "Tavar, Keeper of the Given",
+     "given": "Tavar",
+     "office": "Keeper of the Given",
+     "gender": "male",
+     "people": "men",
+     "born": 6750,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Takes in the Given whose tally is full and whom nobody else will house, and finds them a hearth.",
+     "portrait": "A grave, broad man with a hand on a thin stranger's shoulder, a fire behind them.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_belor_vigald",
+     "name": "Vigald of Velktan",
+     "given": "Vigald",
+     "office": "Steward of the Spring",
+     "gender": "male",
+     "people": "men",
+     "born": 6758,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Keeps the hot spring's stores and the fire-keepers' few goods.",
+     "portrait": "A careful steward with a ladle and a sack of meal, steam rising.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_belor_ormald",
+     "name": "Ormald of the Guest Fire",
+     "given": "Ormald",
+     "office": "Captain of the Fire Guard",
+     "gender": "male",
+     "people": "men",
+     "born": 6762,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 3,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Guards the Guest Fire and its hearth-guests.",
+     "portrait": "A strong man in a fur cloak with a spear, a fire burning behind him in snow.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_belor_torald",
+     "name": "Torald of the Spring",
+     "given": "Torald",
+     "office": "Warden of the Spring Road",
+     "gender": "male",
+     "people": "men",
+     "born": 6772,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "winter_specialist"
+     ],
+     "role": "Keeps the road to the spring open in winter.",
+     "portrait": "A young man with snowshoes and a spear on a white road.",
+     "canon": "P"
+    }
+   ]
+  },
+  "faaennar": {
+   "advisors": [
+    {
+     "id": "zin_faaennar_kaarim",
+     "name": "Kaarim of the Gauntlet",
+     "given": "Kaarim",
+     "office": "Keeper of the Oath-Roll",
+     "gender": "male",
+     "people": "men",
+     "born": 6745,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_trait_keeper_of_rolls"
+     ],
+     "role": "Keeps the roll of every man sworn into the gauntlet on the plain.",
+     "portrait": "A grim, one-handed oath-keeper with a gauntlet hung at his belt and a roll of hide.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_faaennar_askar",
+     "name": "Askar of the Plain",
+     "given": "Askar",
+     "office": "Settler-Reeve of the Plain",
+     "gender": "male",
+     "people": "men",
+     "born": 6755,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_road_warden"
+     ],
+     "role": "Settles the runaways the march takes in on the grass and keeps the roads between their steadings.",
+     "portrait": "A weathered reeve on a horse with a map case, flat grass behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_faaennar_arvald",
+     "name": "Arvald of Faaennvord",
+     "given": "Arvald",
+     "office": "Master of the Muster",
+     "gender": "male",
+     "people": "men",
+     "born": 6748,
+     "slot": "army_chief",
+     "traits": [
+      "zin_adv_muster_master"
+     ],
+     "role": "Musters the sworn men of the plain for the warlord's war.",
+     "portrait": "A heavy marcher in black iron scale with a muster-horn, men gathering behind.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_faaennar_torim",
+     "name": "Torim of the Gauntlet",
+     "given": "Torim",
+     "office": "Captain of the Sworn Riders",
+     "gender": "male",
+     "people": "men",
+     "born": 6757,
+     "type": "corps_commander",
+     "skill": {
+      "level": 3,
+      "attack": 3,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 3
+     },
+     "traits": [
+      "cavalry_leader",
+      "offensive_doctrine"
+     ],
+     "role": "Leads the march's riders on the grass where the war of the runaways is fought.",
+     "portrait": "A hard-faced rider in a black gauntlet and a fur cloak, a lance, the plain behind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_faaennar_ennok",
+     "name": "Ennok of the Grass",
+     "given": "Ennok",
+     "office": "Captain of the Plain Forts",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 1,
+      "defense": 3,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the sod forts that keep Pertolor's herders off the plain.",
+     "portrait": "A thick-set soldier behind a turf wall with a spear, wind flattening the grass.",
+     "canon": "P"
+    }
+   ]
+  },
+  "nimm": {
+   "advisors": [
+    {
+     "id": "zin_nimm_kelvar",
+     "name": "Kelvar of the Seal Rocks",
+     "given": "Kelvar",
+     "office": "Keeper of the Seal Rocks",
+     "gender": "male",
+     "people": "men",
+     "born": 6747,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Keeps the seal rocks and the shares of each sealing family.",
+     "portrait": "A weathered sealer with a hooked club and a sealskin coat on wet black rocks.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_nimm_sigan",
+     "name": "Sigan, Seller of Oil and Ivory",
+     "given": "Sigan",
+     "office": "Seller of Oil and Ivory",
+     "gender": "male",
+     "people": "men",
+     "born": 6754,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Sells the seal-oil and walrus ivory in Vindklev and pays nobody.",
+     "portrait": "A shrewd trader with a walrus tusk and a barrel of oil on a quay.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_nimm_tavar",
+     "name": "Tavar the Ice-Reader",
+     "given": "Tavar",
+     "office": "Reader of the Gulf Ice",
+     "gender": "male",
+     "people": "men",
+     "born": 6740,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_weather_reader"
+     ],
+     "role": "Reads the gulf ice and says when it frees the shore and when Zhagrask's sleds can cross.",
+     "portrait": "An old sealer kneeling on the ice with an ear to it, grey light.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_nimm_torald",
+     "name": "Torald of Nimmhavn",
+     "given": "Torald",
+     "office": "Captain of the Sealing Boats",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "type": "navy_leader",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "maneuvering": 2,
+      "coordination": 1
+     },
+     "traits": [
+      "inshore_fighter"
+     ],
+     "role": "Leads the sealing boats against raiders in the summer.",
+     "portrait": "A strong boatman with a harpoon in a skin boat among ice floes.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_nimm_vigald",
+     "name": "Vigald of the Winter Ice",
+     "given": "Vigald",
+     "office": "Captain of the Ice Watch",
+     "gender": "male",
+     "people": "men",
+     "born": 6770,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "winter_specialist"
+     ],
+     "role": "Watches the winter ice for the sleds.",
+     "portrait": "A hooded man on the ice with a spear and a horn, snow driving.",
+     "canon": "P"
+    }
+   ]
+  },
+  "essenus": {
+   "advisors": [
+    {
+     "id": "zin_essenus_uuro",
+     "name": "Uuro, Speaker to the Giants",
+     "given": "Uuro",
+     "office": "Speaker to the Giants",
+     "gender": "male",
+     "people": "men",
+     "born": 6738,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Pays the giants' toll for all the herders and speaks for them with one voice, as the moot oath of 2A 1312 asks.",
+     "portrait": "An old reindeer herder in embroidered furs with a toll-bundle on his back, a giant's shadow on the snow.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_essenus_douno",
+     "name": "Douno of the Herd Roads",
+     "given": "Douno",
+     "office": "Keeper of the Herd Roads",
+     "gender": "male",
+     "people": "men",
+     "born": 6752,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_road_warden"
+     ],
+     "role": "Keeps the oldest herd roads to the edge of the ice.",
+     "portrait": "A lean herder on skis with a staff, reindeer strung out behind him to the horizon.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_essenus_saeno",
+     "name": "Saeno the Old",
+     "given": "Saeno",
+     "office": "Reader of the Sky",
+     "gender": "male",
+     "people": "men",
+     "born": 6730,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_star_reader"
+     ],
+     "role": "Reads the sky lights and the herds' moods for the clans.",
+     "portrait": "A very old man in furs looking up at green lights in the night sky.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_essenus_vitto",
+     "name": "Vitto of Eciele",
+     "given": "Vitto",
+     "office": "Captain of the Herd Guard",
+     "gender": "male",
+     "people": "men",
+     "born": 6766,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "winter_specialist",
+      "ranger"
+     ],
+     "role": "Guards the herds on the roads.",
+     "portrait": "A young herder with a bow and a lasso on a snowy plain.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_essenus_kauno",
+     "name": "Kauno of the Ice Edge",
+     "given": "Kauno",
+     "office": "Warden of the Ice Edge",
+     "gender": "male",
+     "people": "men",
+     "born": 6769,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "winter_specialist"
+     ],
+     "role": "Keeps watch at the edge of the ice.",
+     "portrait": "A herder in a hooded fur coat with a spear at the edge of white ice.",
+     "canon": "P"
+    }
+   ]
+  },
+  "etoses": {
+   "advisors": [
+    {
+     "id": "zin_etoses_annivo",
+     "name": "Annivo of the Shore Clans",
+     "given": "Annivo",
+     "office": "Speaker of the Shore Clans",
+     "gender": "male",
+     "people": "men",
+     "born": 6740,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Speaks for the poorest of the herd clans at the moot.",
+     "portrait": "A thin old herder in patched furs with a fishing spear, a grey sea behind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_etoses_kaerino",
+     "name": "Kaerino the Fisher",
+     "given": "Kaerino",
+     "office": "Master of the Summer Fishing",
+     "gender": "male",
+     "people": "men",
+     "born": 6750,
+     "slot": "navy_chief",
+     "traits": [
+      "zin_adv_weather_reader"
+     ],
+     "role": "Leads the shore clans out to sea in the Long Light, the only herders who go.",
+     "portrait": "A weathered man in a skin boat with a net, the midnight sun low behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_etoses_ilvi",
+     "name": "Ilvi of Luivinen",
+     "given": "Ilvi",
+     "office": "Keeper of the Calving",
+     "gender": "male",
+     "people": "men",
+     "born": 6744,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_hedge_wise"
+     ],
+     "role": "Keeps the calves alive through the Long Dark with the oldest herd-lore.",
+     "portrait": "A crouched herder with a newborn calf in his arms, snow all around.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_etoses_vaeri",
+     "name": "Vaeri of the Seteno",
+     "given": "Vaeri",
+     "office": "Captain of the Shore Herders",
+     "gender": "male",
+     "people": "men",
+     "born": 6768,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 2
+     },
+     "traits": [
+      "winter_specialist"
+     ],
+     "role": "Leads the shore herders when they must fight.",
+     "portrait": "A young herder with a spear below an ice-covered range.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_etoses_uuro",
+     "name": "Uuro of the Boats",
+     "given": "Uuro",
+     "office": "Captain of the Skin Boats",
+     "gender": "male",
+     "people": "men",
+     "born": 6765,
+     "type": "navy_leader",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 1,
+      "maneuvering": 2,
+      "coordination": 1
+     },
+     "traits": [
+      "inshore_fighter"
+     ],
+     "role": "Takes the skin boats along the shore.",
+     "portrait": "A boatman in a skin boat with a paddle among ice.",
+     "canon": "P"
+    }
+   ]
+  },
+  "gaadon": {
+   "advisors": [
+    {
+     "id": "zin_gaadon_kauno",
+     "name": "Kauno of Raevala",
+     "given": "Kauno",
+     "office": "Master of the Reindeer Trade",
+     "gender": "male",
+     "people": "men",
+     "born": 6748,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Sells reindeer and hides to Xison's road league and Coldor's ports, and holds out for a fair price.",
+     "portrait": "A broad herder-trader with a bundle of hides and a purse, turf houses behind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_gaadon_saeno",
+     "name": "Saeno of the Passes",
+     "given": "Saeno",
+     "office": "Keeper of the Pass Roads",
+     "gender": "male",
+     "people": "men",
+     "born": 6755,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_road_warden"
+     ],
+     "role": "Keeps the roads to the passes of the Icy Mountains open for the herds and the buyers.",
+     "portrait": "A lean herder on a pass with a staff, mountains white behind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_gaadon_douno",
+     "name": "Douno of the Turf Towns",
+     "given": "Douno",
+     "office": "Speaker of the Turf Towns",
+     "gender": "male",
+     "people": "men",
+     "born": 6741,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Speaks for the half-settled turf towns that stand all year.",
+     "portrait": "An old man at a turf-house door with a pipe, smoke rising.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_gaadon_annivo",
+     "name": "Annivo of the South Herds",
+     "given": "Annivo",
+     "office": "Captain of the Herd Riders",
+     "gender": "male",
+     "people": "men",
+     "born": 6764,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "winter_specialist",
+      "cavalry_leader"
+     ],
+     "role": "Leads the reindeer riders.",
+     "portrait": "A rider on a reindeer with a light spear, snow flying.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_gaadon_vitto",
+     "name": "Vitto of the Icy Mountains",
+     "given": "Vitto",
+     "office": "Warden of the Passes",
+     "gender": "male",
+     "people": "men",
+     "born": 6771,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "trait_mountaineer"
+     ],
+     "role": "Keeps the passes.",
+     "portrait": "A young herder with a bow on a mountain pass.",
+     "canon": "P"
+    }
+   ]
+  },
+  "udrav": {
+   "advisors": [
+    {
+     "id": "zin_udrav_garet",
+     "name": "Garet of the South",
+     "given": "Garet",
+     "office": "Keeper of the Tallies",
+     "gender": "male",
+     "people": "men",
+     "born": 6739,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Keeps the tally-sticks of the runaway Given, each with the name its owner carried south of the ice.",
+     "portrait": "A gaunt old man with a bundle of notched tally-sticks, inside a sunken turf steading lit by one lamp.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_udrav_lizan",
+     "name": "Lizan of the Night Trade",
+     "given": "Lizan",
+     "office": "Master of the Night Trade",
+     "gender": "male",
+     "people": "men",
+     "born": 6752,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Trades by night with whoever will not tell the crown where the steadings are.",
+     "portrait": "A wary man with a covered lantern and a sack, snow and darkness around him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_udrav_fano",
+     "name": "Fano the Pathfinder",
+     "given": "Fano",
+     "office": "Keeper of the Hidden Paths",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Keeps the paths that no road reaches, and closes them behind every trader.",
+     "portrait": "A lean man on snowshoes brushing out his tracks with a pine bough.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_udrav_tirel",
+     "name": "Tirel of Kvitholt",
+     "given": "Tirel",
+     "office": "Captain of the Steadings",
+     "gender": "male",
+     "people": "men",
+     "born": 6765,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 3,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "ambusher",
+      "winter_specialist"
+     ],
+     "role": "Leads the runaways' few spears, who fight only if found.",
+     "portrait": "A hard-faced man in mismatched furs with a spear in a snow trench.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_udrav_bakku",
+     "name": "Bakku of the High Ice",
+     "given": "Bakku",
+     "office": "Warden of the High Ice",
+     "gender": "male",
+     "people": "men",
+     "born": 6768,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "winter_specialist"
+     ],
+     "role": "Watches the high ice for the crown's riders.",
+     "portrait": "A dark-skinned southerner wrapped in furs, watching a white horizon.",
+     "canon": "P"
+    }
+   ]
+  },
+  "ilvaro": {
+   "advisors": [
+    {
+     "id": "zin_ilvaro_gisla",
+     "name": "Gisla, Eldest of the Knot-Wives",
+     "given": "Gisla",
+     "office": "Eldest of the Knot-Wives",
+     "gender": "female",
+     "people": "men",
+     "born": 6690,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Speaks for the Mother of the Knots to the pilots who come to buy a wind, and takes the lock of hair and the year of silence.",
+     "portrait": "A weathered old woman of the coast in a wind-torn grey shawl, a cord of three knots in her hands, a storm sky over the cape behind her.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_ilvaro_ennid",
+     "name": "Ennid of the Cape",
+     "given": "Ennid",
+     "office": "Keeper of the Cords",
+     "gender": "female",
+     "people": "men",
+     "born": 6720,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_weather_reader"
+     ],
+     "role": "Keeps the cords the spirit has knotted, counted and hung by the strength of their winds, though no knot will tie in her own hands.",
+     "portrait": "A middle-aged woman with salt in her hair hanging knotted cords in a stone hut, wind howling at the door.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [],
+   "note": "The Wind-Wife keeps no court of men: the knot-wives who serve her (the owner kept her kind and its court, answer 104) speak for the cape to the pilots who come to buy, and she never goes to war, so there is no commander."
+  },
+  "dountumm": {
+   "people": "men",
+   "ruler": {
+    "name": "Pit-Lord Osvan",
+    "given": "Osvan",
+    "gender": "male",
+    "bio": "Osvan is the Pit-Lord of the deep miners under the Hendair Hills, and he sells passage on the under-roads to whoever pays, which is his realm's one weapon.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_dountumm_garet",
+     "name": "Garet, Keeper of the Under-Roads",
+     "given": "Garet",
+     "office": "Keeper of the Under-Roads",
+     "gender": "male",
+     "people": "men",
+     "born": 6774,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_road_warden"
+     ],
+     "role": "Knows every under-road and sells the way through it.",
+     "portrait": "A pale miner with a lamp and a coil of rope.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dountumm_kaerino",
+     "name": "Kaerino, Master of the Seam",
+     "given": "Kaerino",
+     "office": "Master of the Seam",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Counts the iron of the deep seam and what Hendair claims of it.",
+     "portrait": "A careful man with a weighing board.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dountumm_zenvald",
+     "name": "Zenvald, Master of the Props",
+     "given": "Zenvald",
+     "office": "Master of the Props",
+     "gender": "male",
+     "people": "men",
+     "born": 6782,
+     "slot": "army_chief",
+     "traits": [
+      "zin_adv_quartermaster"
+     ],
+     "role": "Keeps the shafts propped and the miners alive.",
+     "portrait": "A thick-armed timberman.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_dountumm_vaeri",
+     "name": "Vaeri, Captain of the Deep",
+     "given": "Vaeri",
+     "office": "Captain of the Deep",
+     "gender": "male",
+     "people": "men",
+     "born": 6771,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "trait_engineer"
+     ],
+     "role": "Fights in the under-roads, where torches show only a pace ahead.",
+     "portrait": "A short broad miner with a hammer.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dountumm_kolvek",
+     "name": "Kolvek, Warden of the Pit Mouth",
+     "given": "Kolvek",
+     "office": "Warden of the Pit Mouth",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the pit-town at the mouth of the deep.",
+     "portrait": "An old miner with a scarred face.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred an animal-shaped kind (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "halgloch": {
+   "people": "men",
+   "ruler": {
+    "name": "Tarn-Warden Ellid",
+    "given": "Ellid",
+    "gender": "male",
+    "bio": "Ellid is the Tarn-Warden of the Cold Tarn at the head of the Naepu, and he keeps the moors' only winter water for every herd that comes to it.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_halgloch_torim",
+     "name": "Torim, Keeper of the Water Dues",
+     "given": "Torim",
+     "office": "Keeper of the Water Dues",
+     "gender": "male",
+     "people": "men",
+     "born": 6774,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_tally_keeper"
+     ],
+     "role": "Counts which herds drank in which winter and what each owes.",
+     "portrait": "A careful man with a notched staff.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_halgloch_ormald",
+     "name": "Ormald, Envoy to the Hall of Many Lords",
+     "given": "Ormald",
+     "office": "Envoy to the Hall of Many Lords",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Goes to Naepu's lords over the tarn and the claim they make on it.",
+     "portrait": "A tall moor-man in a grey cloak.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_halgloch_kelvar",
+     "name": "Kelvar, Keeper of the Tarn Rites",
+     "given": "Kelvar",
+     "office": "Keeper of the Tarn Rites",
+     "gender": "male",
+     "people": "men",
+     "born": 6782,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_fire_speaker"
+     ],
+     "role": "Keeps the tarn-hall's fire and its rites at the thaw.",
+     "portrait": "An old fire-keeper with soot on his hands.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_halgloch_esrald",
+     "name": "Esrald, Captain of the Tarn",
+     "given": "Esrald",
+     "office": "Captain of the Tarn",
+     "gender": "male",
+     "people": "men",
+     "born": 6771,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "winter_specialist"
+     ],
+     "role": "Holds the tarn in the hard winters, when every herd wants it.",
+     "portrait": "A hardy herder with a long spear.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_halgloch_ulvrak",
+     "name": "Ulvrak, Rider of the Moors",
+     "given": "Ulvrak",
+     "office": "Rider of the Moors",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 2,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "cavalry_leader"
+     ],
+     "role": "Rides the moors to warn of raiders.",
+     "portrait": "A young rider on a shaggy pony.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred grove spirits (invented) (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "saenntarv": {
+   "people": "men",
+   "ruler": {
+    "name": "Shore-Elder Kovan",
+    "given": "Kovan",
+    "gender": "male",
+    "bio": "Kovan is the Shore-Elder of the deer-herders of the coast forest below Wonderland, who winter on the shore and keep the tideline moot.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_saenntarv_ulvdan",
+     "name": "Ulvdan, Keeper of the Herd Roads",
+     "given": "Ulvdan",
+     "office": "Keeper of the Herd Roads",
+     "gender": "male",
+     "people": "men",
+     "born": 6773,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_road_warden"
+     ],
+     "role": "Keeps the roads the herds take from forest to shore.",
+     "portrait": "An old herder with a crook.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_saenntarv_kolvek",
+     "name": "Kolvek, Envoy to the Whale Coast",
+     "given": "Kolvek",
+     "office": "Envoy to the Whale Coast",
+     "gender": "male",
+     "people": "men",
+     "born": 6762,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Goes to Wonderland over the coast forest's timber.",
+     "portrait": "A tall herder in a deer-hide coat.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_saenntarv_stenim",
+     "name": "Stenim, Keeper of the Tideline Moot",
+     "given": "Stenim",
+     "office": "Keeper of the Tideline Moot",
+     "gender": "male",
+     "people": "men",
+     "born": 6781,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Keeps the moot's laws on the shore.",
+     "portrait": "An old man with antler beads.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_saenntarv_vitto",
+     "name": "Vitto, Captain of the Forest",
+     "given": "Vitto",
+     "office": "Captain of the Forest",
+     "gender": "male",
+     "people": "men",
+     "born": 6770,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "ranger"
+     ],
+     "role": "Holds the coast forest against the whale coast.",
+     "portrait": "A hunter with a long bow.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_saenntarv_vaesim",
+     "name": "Vaesim, Warden of the Shore",
+     "given": "Vaesim",
+     "office": "Warden of the Shore",
+     "gender": "male",
+     "people": "men",
+     "born": 6759,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "winter_specialist"
+     ],
+     "role": "Holds the winter shore camps.",
+     "portrait": "A hardy herder in furs.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred antler-folk (invented) (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "ulvark": {
+   "people": "men",
+   "ruler": {
+    "name": "Forest-Lord Varnok",
+    "given": "Varnok",
+    "gender": "male",
+    "bio": "Varnok is the Forest-Lord of the forest clans of the north bank's wolf-forest, chosen in the forest hall by the clan heads.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_ulvark_vitto",
+     "name": "Vitto, Elder of the Forest Clans",
+     "given": "Vitto",
+     "office": "Elder of the Forest Clans",
+     "gender": "male",
+     "people": "men",
+     "born": 6776,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Settles the feuds of the forest clans.",
+     "portrait": "An old clansman in a wolf-skin cloak.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_ulvark_annivo",
+     "name": "Annivo, Watcher of the River Bank",
+     "given": "Annivo",
+     "office": "Watcher of the River Bank",
+     "gender": "male",
+     "people": "men",
+     "born": 6765,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Watches the Long Ice from the forest's edge.",
+     "portrait": "A lean hunter in grey.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_ulvark_dagvar",
+     "name": "Dagvar, Master of the Fur Trade",
+     "given": "Dagvar",
+     "office": "Master of the Fur Trade",
+     "gender": "male",
+     "people": "men",
+     "born": 6754,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Sells the forest's furs over the bridges.",
+     "portrait": "A trader with furs over his shoulder.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_ulvark_zenvar",
+     "name": "Zenvar, Captain of the Forest Clans",
+     "given": "Zenvar",
+     "office": "Captain of the Forest Clans",
+     "gender": "male",
+     "people": "men",
+     "born": 6773,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "ranger"
+     ],
+     "role": "Leads the clans in the wolf-forest.",
+     "portrait": "A hunter with a long bow.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_ulvark_sigan",
+     "name": "Sigan, Warden of the Forest Hall",
+     "given": "Sigan",
+     "office": "Warden of the Forest Hall",
+     "gender": "male",
+     "people": "men",
+     "born": 6762,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "winter_specialist"
+     ],
+     "role": "Holds the forest hall through the winter.",
+     "portrait": "A hardy clansman in furs.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred skin-changers outside the West (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "vatolt": {
+   "people": "men",
+   "ruler": {
+    "name": "Pilot Seldka",
+    "given": "Seldka",
+    "gender": "male",
+    "bio": "Seldka is the Pilot of the tide-hall on Lochvait's north shore, chosen by the tide-pilots who alone know the straits of the ice coast's isles.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_vatolt_vitto",
+     "name": "Vitto, Keeper of the Straits",
+     "given": "Vitto",
+     "office": "Keeper of the Straits",
+     "gender": "male",
+     "people": "men",
+     "born": 6776,
+     "slot": "navy_chief",
+     "traits": [
+      "zin_adv_master_of_ships"
+     ],
+     "role": "Knows every strait among the isles and when the ice closes it.",
+     "portrait": "An old pilot with a chart of seal-skin.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_vatolt_kerak",
+     "name": "Kerak, Master of the Wreck-Rights",
+     "given": "Kerak",
+     "office": "Master of the Wreck-Rights",
+     "gender": "male",
+     "people": "men",
+     "born": 6765,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Claims the isle's wrecks and counts what they bring.",
+     "portrait": "A careful man with a tally board.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_vatolt_ezhvar",
+     "name": "Ezhvar, Watcher of the Ice Coast",
+     "given": "Ezhvar",
+     "office": "Watcher of the Ice Coast",
+     "gender": "male",
+     "people": "men",
+     "born": 6754,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Watches the ice coast for raiders over the ice.",
+     "portrait": "A lean man in white fur.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_vatolt_esrald",
+     "name": "Esrald, Master of the Tide Boats",
+     "given": "Esrald",
+     "office": "Master of the Tide Boats",
+     "gender": "male",
+     "people": "men",
+     "born": 6773,
+     "type": "navy_leader",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 1,
+      "maneuvering": 2,
+      "coordination": 1
+     },
+     "traits": [
+      "inshore_fighter"
+     ],
+     "role": "Leads the pilots' boats among the isles.",
+     "portrait": "A pilot at a boat's stern.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_vatolt_torim",
+     "name": "Torim, Captain of the Tide-Hall",
+     "given": "Torim",
+     "office": "Captain of the Tide-Hall",
+     "gender": "male",
+     "people": "men",
+     "born": 6762,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "winter_specialist"
+     ],
+     "role": "Holds the tide-hall through the winter.",
+     "portrait": "A hardy captain in seal-skin.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred the fish people (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "vindklev": {
+   "people": "men",
+   "ruler": {
+    "name": "Ledge-Elder Ivkar",
+    "given": "Ivkar",
+    "gender": "male",
+    "bio": "Ivkar is the Ledge-Elder of the cliff-climbers of the isle of Braenndor off the Vindael arm, chosen by the families of the high ledges.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_vindklev_grinvak",
+     "name": "Grinvak, Keeper of the Wreck-Claims",
+     "given": "Grinvak",
+     "office": "Keeper of the Wreck-Claims",
+     "gender": "male",
+     "people": "men",
+     "born": 6774,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Claims every wreck the storms drive onto the isle.",
+     "portrait": "A careful climber with a tally board.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_vindklev_branim",
+     "name": "Branim, Watcher of the Ledges",
+     "given": "Branim",
+     "office": "Watcher of the Ledges",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Watches the passage past the isle from the high ledges.",
+     "portrait": "A lean climber in a wind-cloak.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_vindklev_dagvar",
+     "name": "Dagvar, Master of the Passage Money",
+     "given": "Dagvar",
+     "office": "Master of the Passage Money",
+     "gender": "male",
+     "people": "men",
+     "born": 6782,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Sells Vindael's ships the passage past the cliffs.",
+     "portrait": "A trader in oiled wool.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_vindklev_yorek",
+     "name": "Yorek, Captain of the Climbers",
+     "given": "Yorek",
+     "office": "Captain of the Climbers",
+     "gender": "male",
+     "people": "men",
+     "born": 6771,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 2,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "trait_mountaineer"
+     ],
+     "role": "Fights on the cliffs.",
+     "portrait": "A wiry climber with a short bow.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_vindklev_kettan",
+     "name": "Kettan, Master of the Wreck Boats",
+     "given": "Kettan",
+     "office": "Master of the Wreck Boats",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "type": "navy_leader",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 1,
+      "maneuvering": 2,
+      "coordination": 1
+     },
+     "traits": [
+      "inshore_fighter"
+     ],
+     "role": "Takes the boats to the wrecks.",
+     "portrait": "A sailor with a salt-white beard.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred harpies (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "mpe": {
+   "advisors": [
+    {
+     "id": "zin_mpe_halm",
+     "name": "Halm, Keeper of the Wards",
+     "given": "Halm",
+     "office": "Keeper of the Wards",
+     "gender": "male",
+     "people": "men",
+     "born": 6744,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_lantern_warden"
+     ],
+     "role": "Walks the castle's outer ways each dusk, reads the old wards by their frost and tells the Warden where they thin; he has never set foot in the hall.",
+     "portrait": "A lean grey warden in a hooded wool mantle with a horn lantern, frost on the castle stones behind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_mpe_lund",
+     "name": "Lund the Tithe-Reeve",
+     "given": "Lund",
+     "office": "Reeve of the Heights' Tithe",
+     "gender": "male",
+     "people": "men",
+     "born": 6759,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_tally_keeper"
+     ],
+     "role": "Gathers the heights' herds and tithes that feed the household and keeps the tally of every seeker turned back.",
+     "portrait": "A weathered herdsman-reeve in a sheepskin coat with a notched tally-staff and a ram's-horn cup at his belt.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_mpe_tolle",
+     "name": "Tolle, Singer of the Old North",
+     "given": "Tolle",
+     "office": "Keeper of the Vale's Songs",
+     "gender": "male",
+     "people": "men",
+     "born": 6736,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_sage"
+     ],
+     "role": "Keeps the vale's old songs of the sleeping king in the hall, and sings the wardens the verse that says why no warden walks past the second bend.",
+     "portrait": "A very old man with a white braided beard and a wooden harp, a fur-lined hood, snow at a narrow window behind.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_mpe_teodar",
+     "name": "Teodar of the Hall Guard",
+     "given": "Teodar",
+     "office": "Captain of the Hall Guard",
+     "gender": "male",
+     "people": "men",
+     "born": 6755,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 1,
+      "defense": 3,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "winter_specialist",
+      "hill_fighter"
+     ],
+     "role": "Leads the few guards who keep the castle's gate and the Silent Road to its first bend; he turns seekers back without a blow when he can.",
+     "portrait": "A broad, quiet guardsman in grey iron scale and a white fur cloak, a long spear, the castle's dark gate behind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_mpe_arnhal",
+     "name": "Arnhal of the Silent Road",
+     "given": "Arnhal",
+     "office": "Warden of the Second Bend",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "ranger",
+      "winter_specialist"
+     ],
+     "role": "Leads the wardens who walk the Silent Road as far as the second bend, and no further, and brings back the ones who go too far.",
+     "portrait": "A hooded warden with a rope and a lantern on a pole, a narrow snow road vanishing into the dark behind him.",
+     "canon": "P"
+    }
+   ],
+   "note": "Mp'E (docs/plans/tier_b/mp_e.md): a household of about 400 that serves the hall and never enters it. The ruler is the Warden of Mp'E, a title without a personal name (realm file §6; the Glo spec's zin_yeldenne_warden is the same office). Horos is a site, not this court's ruler."
+  },
+  "mpeadomar": {
+   "advisors": [
+    {
+     "id": "zin_mpeadomar_ennar",
+     "name": "Ennar of the Three Questions",
+     "given": "Ennar",
+     "office": "Keeper of the Three Questions",
+     "gender": "male",
+     "people": "men",
+     "born": 6741,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_reader_of_names"
+     ],
+     "role": "Asks every stranger at the pass his name, his errand and his road, and remembers each answer for a lifetime; a disguised party meets his memory first.",
+     "portrait": "An old pass-warden with a cropped white beard and sharp eyes, a staff of carved ash, the narrow pass and its snow behind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_mpeadomar_vigen",
+     "name": "Vigen the Guide",
+     "given": "Vigen",
+     "office": "Master of the Guides",
+     "gender": "male",
+     "people": "men",
+     "born": 6762,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Leads the guides who take herders and pilgrims through the vale and send word up to the castle when too many swords come.",
+     "portrait": "A wiry guide in a felted hood and snow-boots, a coil of rope over his shoulder and a signal horn at his hip.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_mpeadomar_ravn",
+     "name": "Ravn, Keeper of the Pass-Rolls",
+     "given": "Ravn",
+     "office": "Keeper of the Pass-Rolls",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_tally_keeper"
+     ],
+     "role": "Writes down every stranger's three answers and the toll each party paid, so that the pass-hall's memory outlives Ennar's.",
+     "portrait": "A stooped pass-clerk in a heavy wool coat with a bound roll of birch bark and an ink-horn, the pass-hall's hearth behind.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_mpeadomar_kettil",
+     "name": "Kettil of the Pass-Hall",
+     "given": "Kettil",
+     "office": "Warden of the One Pass",
+     "gender": "male",
+     "people": "men",
+     "born": 6757,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 3,
+      "planning": 2,
+      "logistics": 1
+     },
+     "traits": [
+      "winter_specialist",
+      "hill_fighter"
+     ],
+     "role": "Holds the pass-hall's gate, the only way an army enters the vale.",
+     "portrait": "A stocky pass-warden in a fur-lined coat over mail, an axe and a round shield, the pass-hall's stone gate behind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_mpeadomar_eskil",
+     "name": "Eskil of the Lower Gate",
+     "given": "Eskil",
+     "office": "Captain of the Guides' Spears",
+     "gender": "male",
+     "people": "men",
+     "born": 6765,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 1
+     },
+     "traits": [
+      "ambusher",
+      "trait_mountaineer"
+     ],
+     "role": "Leads the guides' spearmen who close the vale's lower gate behind a party that will not answer the three questions.",
+     "portrait": "A lean mountain spearman in felt and mail, snow-goggles of carved bone pushed up on his brow, a narrow gate of piled stone behind.",
+     "canon": "P"
+    }
+   ],
+   "note": "Mp'Eadomar (docs/plans/tier_b/mp_e.md, the One Pass; ids on the zin_mpeadomar_ prefix): its ruler is Pass-Reeve Ostim from the overlay."
+  },
+  "seyrun": {
+   "advisors": [
+    {
+     "id": "zin_seyrun_ashiv",
+     "name": "Ashiv, the Ear at the Valley Mouth",
+     "given": "Ashiv",
+     "office": "The Ear at the Valley Mouth",
+     "gender": "male",
+     "people": "men",
+     "born": 6766,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_weather_reader"
+     ],
+     "role": "Sits all winter at the mouth of the Still Valley with his ears open to the ice, and says a day ahead which glacier will calve and which slope will run.",
+     "portrait": "A tall thin Seyrun with a narrow skull and a flat, nearly noseless face, his grey-blue ear-membranes opened like sails above the snow, eyes half shut, listening.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_seyrun_hesse",
+     "name": "Hesse, who carries the warnings",
+     "given": "Hesse",
+     "office": "Carrier of Warnings",
+     "gender": "male",
+     "people": "men",
+     "born": 6781,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Walks the warnings down to the herders and the sealers in a whisper, and takes back the meat they leave at the valley mouth.",
+     "portrait": "A long-limbed hairless Seyrun wrapped in his own folded ear-membranes as a hood and cape, wide flat feet in the snow, a sledge of meat behind him.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [],
+   "note": "The Seyrun keep a silent hall and no army: horns, drums and battle madden them (the peoples proposal A2; answer 398). The eldest by the scars on his ears speaks for the valley; the ear who listens at the valley mouth and the walker who carries the warnings are his counsel. Their own look is owed before any portrait (people_looks)."
+  }
+ }
+}

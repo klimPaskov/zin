@@ -1,0 +1,1167 @@
+{
+ "id": "umbric",
+ "name": "Umbric",
+ "endonym": "Umbreth",
+ "family": "elvish",
+ "parent": "sylvan",
+ "status": "living",
+ "summary": "The speech of the Nuril, the dark elves of Nurlaeth: the lake dialect of Sylvan, cut off from the Water-Court after 1A 480 and changed in the fens. Its vowels darken, s before a vowel hisses as sh, and final vowels fall away, so its words close on a consonant.",
+ "speakers": [
+  "the Nuril of Nurlaeth"
+ ],
+ "script": {
+  "name": "Weir-hand",
+  "feel": "the Sylvan leaf-script cut short and upright, scratched with a bone point on lead tablets and on the weir-posts",
+  "status": "P"
+ },
+ "sound": {
+  "consonants": "p t th k h b d g f v s m n l r w y",
+  "vowels": "a e i o u",
+  "diphthongs": "ae ia ie ea",
+  "syllable": "(C)V(C), open syllables favoured",
+  "codas": "l n r th s",
+  "stress": "second to last",
+  "orthography": "Plain letters; th is one sound. iel is three sounds said as one.",
+  "rules": [
+   "names end in a consonant: -eth -ir -ath -un -ar -il",
+   "o darkens to u",
+   "s before a vowel is sh"
+  ],
+  "signature": [
+   "sh",
+   "eth",
+   "ends in a consonant"
+  ]
+ },
+ "morphology": {
+  "order": "mod-head",
+  "join": "closed",
+  "junction": {
+   "vv": "elide-left",
+   "cc": "link-if:a",
+   "maxC": 2
+  },
+  "junction_person": {
+   "vv": "elide-left",
+   "cc": "link-if:a",
+   "maxC": 2
+  },
+  "bound_stem_strip": "(iel|a)$",
+  "notes": "As Sylvan: genitive by -in after the possessor, and a house name before the person in council. A held soul is named with the house name and no given name."
+ },
+ "sound_laws": [
+  "ss > s",
+  "o > u",
+  "s > sh before a vowel",
+  "w > v before a vowel",
+  "final -e > -eth",
+  "final vowel lost in words of two or more syllables"
+ ],
+ "elements": {
+  "river": {
+   "form": "nael",
+   "bound": "nael",
+   "tags": [
+    "f",
+    "w"
+   ],
+   "origin": "regular"
+  },
+  "mountain": {
+   "form": "urneth",
+   "bound": "urneth",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "regular"
+  },
+  "lake": {
+   "form": "il",
+   "bound": "il",
+   "tags": [
+    "f",
+    "w",
+    "l"
+   ],
+   "origin": "regular"
+  },
+  "valley": {
+   "form": "veneth",
+   "bound": "veneth",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "regular"
+  },
+  "forest": {
+   "form": "laeth",
+   "bound": "laeth",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "regular"
+  },
+  "ford": {
+   "form": "sharn",
+   "bound": "sharn",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "regular"
+  },
+  "hill": {
+   "form": "tham",
+   "bound": "tham",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "regular"
+  },
+  "coast": {
+   "form": "faen",
+   "bound": "faen",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "regular"
+  },
+  "island": {
+   "form": "uel",
+   "bound": "uel",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "regular"
+  },
+  "bridge": {
+   "form": "ran",
+   "bound": "ran",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "regular"
+  },
+  "wall": {
+   "form": "dren",
+   "bound": "dren",
+   "tags": [
+    "f",
+    "h"
+   ],
+   "origin": "regular"
+  },
+  "fort": {
+   "form": "kurin",
+   "bound": "kurin",
+   "tags": [
+    "h"
+   ],
+   "origin": "regular"
+  },
+  "hall": {
+   "form": "aleth",
+   "bound": "aleth",
+   "tags": [
+    "h"
+   ],
+   "origin": "regular"
+  },
+  "high": {
+   "form": "aran",
+   "bound": "aran",
+   "tags": [
+    "q"
+   ],
+   "origin": "regular"
+  },
+  "low": {
+   "form": "nereth",
+   "bound": "nereth",
+   "tags": [
+    "q"
+   ],
+   "origin": "regular"
+  },
+  "old": {
+   "form": "eld",
+   "bound": "eld",
+   "tags": [
+    "q"
+   ],
+   "origin": "regular"
+  },
+  "new": {
+   "form": "neth",
+   "bound": "neth",
+   "tags": [
+    "q"
+   ],
+   "origin": "regular"
+  },
+  "red": {
+   "form": "shar",
+   "bound": "shar",
+   "tags": [
+    "q"
+   ],
+   "origin": "regular"
+  },
+  "white": {
+   "form": "lun",
+   "bound": "lun",
+   "tags": [
+    "q"
+   ],
+   "origin": "regular"
+  },
+  "dark": {
+   "form": "nur",
+   "bound": "nur",
+   "tags": [
+    "q"
+   ],
+   "origin": "regular"
+  },
+  "bright": {
+   "form": "ail",
+   "bound": "ail",
+   "tags": [
+    "q"
+   ],
+   "origin": "regular"
+  },
+  "holy": {
+   "form": "ael",
+   "bound": "ael",
+   "tags": [
+    "q",
+    "s"
+   ],
+   "origin": "regular"
+  },
+  "king": {
+   "form": "dune",
+   "bound": "dune",
+   "tags": [
+    "r"
+   ],
+   "origin": "regular"
+  },
+  "queen": {
+   "form": "duna",
+   "bound": "duna",
+   "tags": [
+    "r"
+   ],
+   "origin": "regular"
+  },
+  "stone": {
+   "form": "tur",
+   "bound": "tur",
+   "tags": [
+    "m",
+    "f"
+   ],
+   "origin": "regular"
+  },
+  "iron": {
+   "form": "angeth",
+   "bound": "angeth",
+   "tags": [
+    "m"
+   ],
+   "origin": "regular"
+  },
+  "gold": {
+   "form": "ular",
+   "bound": "ular",
+   "tags": [
+    "m"
+   ],
+   "origin": "regular"
+  },
+  "sea": {
+   "form": "thal",
+   "bound": "thal",
+   "tags": [
+    "f",
+    "w"
+   ],
+   "origin": "regular"
+  },
+  "harbour": {
+   "form": "usheth",
+   "bound": "usheth",
+   "tags": [
+    "h"
+   ],
+   "origin": "regular"
+  },
+  "city": {
+   "form": "kelun",
+   "bound": "kelun",
+   "tags": [
+    "h"
+   ],
+   "origin": "regular"
+  },
+  "town": {
+   "form": "man",
+   "bound": "man",
+   "tags": [
+    "h"
+   ],
+   "origin": "regular"
+  },
+  "field": {
+   "form": "yar",
+   "bound": "yar",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "regular"
+  },
+  "road": {
+   "form": "fer",
+   "bound": "fer",
+   "tags": [
+    "f"
+   ],
+   "origin": "regular"
+  },
+  "gate": {
+   "form": "vaen",
+   "bound": "vaen",
+   "tags": [
+    "h"
+   ],
+   "origin": "regular"
+  },
+  "tower": {
+   "form": "tumel",
+   "bound": "tumel",
+   "tags": [
+    "h"
+   ],
+   "origin": "regular"
+  },
+  "spring": {
+   "form": "lisheth",
+   "bound": "lisheth",
+   "tags": [
+    "f",
+    "w",
+    "h"
+   ],
+   "origin": "regular"
+  },
+  "marsh": {
+   "form": "mur",
+   "bound": "mur",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "regular"
+  },
+  "ice": {
+   "form": "ryneth",
+   "bound": "ryneth",
+   "tags": [
+    "f"
+   ],
+   "origin": "regular"
+  },
+  "fire": {
+   "form": "kaer",
+   "bound": "kaer",
+   "tags": [
+    "f"
+   ],
+   "origin": "regular"
+  },
+  "tree": {
+   "form": "gal",
+   "bound": "gal",
+   "tags": [
+    "f"
+   ],
+   "origin": "regular"
+  },
+  "wind": {
+   "form": "vael",
+   "bound": "vael",
+   "tags": [
+    "f"
+   ],
+   "origin": "regular"
+  },
+  "sun": {
+   "form": "hyal",
+   "bound": "hyal",
+   "tags": [
+    "s",
+    "f"
+   ],
+   "origin": "regular"
+  },
+  "moon": {
+   "form": "nyel",
+   "bound": "nyel",
+   "tags": [
+    "s",
+    "f"
+   ],
+   "origin": "regular"
+  },
+  "star": {
+   "form": "ishel",
+   "bound": "ishel",
+   "tags": [
+    "s",
+    "f"
+   ],
+   "origin": "regular"
+  },
+  "grave": {
+   "form": "umbeth",
+   "bound": "umbeth",
+   "tags": [
+    "s",
+    "f"
+   ],
+   "origin": "regular"
+  },
+  "north": {
+   "form": "bureth",
+   "bound": "bureth",
+   "tags": [
+    "n"
+   ],
+   "origin": "regular"
+  },
+  "south": {
+   "form": "nesh",
+   "bound": "nesh",
+   "tags": [
+    "n"
+   ],
+   "origin": "regular"
+  },
+  "east": {
+   "form": "eth",
+   "bound": "eth",
+   "tags": [
+    "n"
+   ],
+   "origin": "regular"
+  },
+  "west": {
+   "form": "vesh",
+   "bound": "vesh",
+   "tags": [
+    "n"
+   ],
+   "origin": "regular"
+  },
+  "great": {
+   "form": "mar",
+   "bound": "mar",
+   "tags": [
+    "q"
+   ],
+   "origin": "regular"
+  },
+  "small": {
+   "form": "tir",
+   "bound": "tir",
+   "tags": [
+    "q"
+   ],
+   "origin": "regular"
+  },
+  "black": {
+   "form": "sorn",
+   "bound": "sorn",
+   "tags": [
+    "q"
+   ],
+   "origin": "irregular"
+  },
+  "green": {
+   "form": "yaveth",
+   "bound": "yaveth",
+   "tags": [
+    "q"
+   ],
+   "origin": "regular"
+  },
+  "grey": {
+   "form": "gaeleth",
+   "bound": "gaeleth",
+   "tags": [
+    "q"
+   ],
+   "origin": "regular"
+  },
+  "deep": {
+   "form": "dul",
+   "bound": "dul",
+   "tags": [
+    "q"
+   ],
+   "origin": "regular"
+  },
+  "wolf": {
+   "form": "vul",
+   "bound": "vul",
+   "tags": [
+    "a"
+   ],
+   "origin": "regular"
+  },
+  "bear": {
+   "form": "bar",
+   "bound": "bar",
+   "tags": [
+    "a"
+   ],
+   "origin": "regular"
+  },
+  "eagle": {
+   "form": "thur",
+   "bound": "thur",
+   "tags": [
+    "a"
+   ],
+   "origin": "regular"
+  },
+  "horse": {
+   "form": "ruh",
+   "bound": "ruh",
+   "tags": [
+    "a"
+   ],
+   "origin": "regular"
+  },
+  "fish": {
+   "form": "ish",
+   "bound": "ish",
+   "tags": [
+    "a"
+   ],
+   "origin": "regular"
+  },
+  "raven": {
+   "form": "kur",
+   "bound": "kur",
+   "tags": [
+    "a"
+   ],
+   "origin": "regular"
+  },
+  "water": {
+   "form": "uis",
+   "bound": "uis",
+   "tags": [
+    "w"
+   ],
+   "origin": "regular"
+  },
+  "cliff": {
+   "form": "kraneth",
+   "bound": "kraneth",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "regular"
+  },
+  "pass": {
+   "form": "thul",
+   "bound": "thul",
+   "tags": [
+    "f",
+    "l"
+   ],
+   "origin": "regular"
+  },
+  "house": {
+   "form": "hameth",
+   "bound": "hameth",
+   "tags": [
+    "h"
+   ],
+   "origin": "regular"
+  },
+  "lord": {
+   "form": "hael",
+   "bound": "hael",
+   "tags": [
+    "r"
+   ],
+   "origin": "regular"
+  },
+  "warden": {
+   "form": "gerith",
+   "bound": "gerith",
+   "tags": [
+    "r"
+   ],
+   "origin": "regular"
+  },
+  "silver": {
+   "form": "thyl",
+   "bound": "thyl",
+   "tags": [
+    "m"
+   ],
+   "origin": "regular"
+  },
+  "salt": {
+   "form": "shal",
+   "bound": "shal",
+   "tags": [
+    "m",
+    "f"
+   ],
+   "origin": "regular"
+  },
+  "ash": {
+   "form": "esh",
+   "bound": "esh",
+   "tags": [
+    "m",
+    "f"
+   ],
+   "origin": "regular"
+  },
+  "blood": {
+   "form": "rudeth",
+   "bound": "rudeth",
+   "tags": [
+    "m"
+   ],
+   "origin": "regular"
+  },
+  "bone": {
+   "form": "usth",
+   "bound": "usth",
+   "tags": [
+    "m"
+   ],
+   "origin": "regular"
+  },
+  "bell": {
+   "form": "bel",
+   "bound": "bel",
+   "tags": [
+    "s"
+   ],
+   "origin": "regular"
+  },
+  "lamp": {
+   "form": "lum",
+   "bound": "lum",
+   "tags": [
+    "s"
+   ],
+   "origin": "regular"
+  },
+  "oak": {
+   "form": "dar",
+   "bound": "dar",
+   "tags": [
+    "f"
+   ],
+   "origin": "regular"
+  },
+  "leaf": {
+   "form": "ruth",
+   "bound": "ruth",
+   "tags": [
+    "f"
+   ],
+   "origin": "regular"
+  },
+  "song": {
+   "form": "lyra",
+   "bound": "lyra",
+   "tags": [
+    "s"
+   ],
+   "origin": "regular"
+  },
+  "dawn": {
+   "form": "aur",
+   "bound": "aur",
+   "tags": [
+    "s"
+   ],
+   "origin": "regular"
+  },
+  "mist": {
+   "form": "mish",
+   "bound": "mish",
+   "tags": [
+    "f"
+   ],
+   "origin": "regular"
+  },
+  "root": {
+   "form": "ruan",
+   "bound": "ruan",
+   "tags": [
+    "f"
+   ],
+   "origin": "regular"
+  }
+ },
+ "suffixes": {
+  "settlement": [
+   {
+    "form": "eth",
+    "weight": 4,
+    "gloss": "place"
+   },
+   {
+    "form": "ir",
+    "weight": 3,
+    "gloss": "great place"
+   },
+   {
+    "form": "un",
+    "weight": 2,
+    "gloss": "hollow"
+   },
+   {
+    "form": "lund",
+    "weight": 2,
+    "gloss": "haven"
+   }
+  ],
+  "region": [
+   {
+    "form": "ath",
+    "weight": 4,
+    "gloss": "country"
+   },
+   {
+    "form": "ira",
+    "weight": 3,
+    "gloss": "land"
+   },
+   {
+    "form": "durn",
+    "weight": 1,
+    "gloss": "land (chart)"
+   }
+  ],
+  "river": [
+   {
+    "form": "aer",
+    "weight": 3,
+    "gloss": "river"
+   },
+   {
+    "form": "uis",
+    "weight": 2,
+    "gloss": "water"
+   }
+  ],
+  "sea": [
+   {
+    "form": "uis",
+    "weight": 2,
+    "gloss": "water"
+   }
+  ],
+  "mountain": [
+   {
+    "form": "urneth",
+    "weight": 2,
+    "gloss": "peak"
+   }
+  ]
+ },
+ "suffix_kind_for": {
+  "settlement": "settlement",
+  "region": "region",
+  "river": "river",
+  "lake": "river",
+  "sea": "sea",
+  "mountain": "mountain",
+  "site": "settlement"
+ },
+ "person": {
+  "male": {
+   "stems": [
+    "vesh",
+    "nur",
+    "umb",
+    "ish",
+    "dul",
+    "thar",
+    "shae",
+    "ur",
+    "vael",
+    "rud",
+    "ael",
+    "sorn"
+   ],
+   "endings": [
+    "eth",
+    "ir",
+    "ath",
+    "un",
+    "iel",
+    "ar"
+   ]
+  },
+  "female": {
+   "stems": [
+    "shae",
+    "il",
+    "nyel",
+    "ish",
+    "vael",
+    "umb",
+    "mish"
+   ],
+   "endings": [
+    "eth",
+    "ae",
+    "ira",
+    "un"
+   ]
+  },
+  "house": {
+   "style": "surname",
+   "stems": [
+    "vesh",
+    "umb",
+    "dul",
+    "shar",
+    "nur",
+    "sorn"
+   ],
+   "suffixes": [
+    "urin",
+    "ath",
+    "eth"
+   ],
+   "notes": "A house is named for its founder; the held dead keep the house name and lose the given one."
+  },
+  "patronymic": {
+   "forms": [
+    "inia"
+   ],
+   "rule": "Rare; elves count by house."
+  },
+  "epithets": [
+   [
+    "sorn",
+    "the black"
+   ],
+   [
+    "nur",
+    "the dark"
+   ],
+   [
+    "umbeth",
+    "the held"
+   ],
+   [
+    "eld",
+    "the old"
+   ],
+   [
+    "mar",
+    "the great"
+   ],
+   [
+    "tir",
+    "the small"
+   ]
+  ],
+  "titles": {
+   "ruler_m": "Weir-Lord",
+   "ruler_f": "Weir-Lady",
+   "marshal": "Marshal",
+   "warden": "Warden",
+   "loremaster": "Loremaster",
+   "captain": "Captain"
+  },
+  "notes": "The first among the houses is called First Speaker and is elected for a term of years that can be long."
+ },
+ "established_names": [],
+ "samples": {
+  "places": [
+   {
+    "name": "Drentumel",
+    "recipe": "wall tower",
+    "gloss": "wall tower"
+   },
+   {
+    "name": "Yarman",
+    "recipe": "field town",
+    "gloss": "field town"
+   },
+   {
+    "name": "Rynethatham",
+    "recipe": "ice hill",
+    "gloss": "ice hill"
+   },
+   {
+    "name": "Laethuis",
+    "recipe": "forest water",
+    "gloss": "forest water"
+   },
+   {
+    "name": "Lunnael",
+    "recipe": "white river",
+    "gloss": "white river"
+   },
+   {
+    "name": "Nerethanael",
+    "recipe": "low river",
+    "gloss": "low river"
+   },
+   {
+    "name": "Naelfaen",
+    "recipe": "river coast",
+    "gloss": "river coast"
+   },
+   {
+    "name": "Shalira",
+    "recipe": "salt +ira",
+    "gloss": "salt -land"
+   },
+   {
+    "name": "Nerethadren",
+    "recipe": "low wall",
+    "gloss": "low wall"
+   },
+   {
+    "name": "Umbethaman",
+    "recipe": "grave town",
+    "gloss": "grave town"
+   },
+   {
+    "name": "Nethakaereth",
+    "recipe": "new fire +eth",
+    "gloss": "new fire -place"
+   },
+   {
+    "name": "Nethakelun",
+    "recipe": "new city",
+    "gloss": "new city"
+   },
+   {
+    "name": "Vaeluel",
+    "recipe": "wind island",
+    "gloss": "wind island"
+   },
+   {
+    "name": "Kuruis",
+    "recipe": "raven water",
+    "gloss": "raven water"
+   },
+   {
+    "name": "Umbethalisheth",
+    "recipe": "grave spring",
+    "gloss": "grave spring"
+   },
+   {
+    "name": "Yarveneth",
+    "recipe": "field valley",
+    "gloss": "field valley"
+   },
+   {
+    "name": "Laethira",
+    "recipe": "forest +ira",
+    "gloss": "forest -land"
+   },
+   {
+    "name": "Hameth",
+    "recipe": "+eth house",
+    "gloss": "-place house"
+   },
+   {
+    "name": "Dulasharn",
+    "recipe": "deep ford",
+    "gloss": "deep ford"
+   },
+   {
+    "name": "Ailadren",
+    "recipe": "bright wall",
+    "gloss": "bright wall"
+   },
+   {
+    "name": "Thamfaen",
+    "recipe": "hill coast",
+    "gloss": "hill coast"
+   },
+   {
+    "name": "Urnethadurn",
+    "recipe": "mountain +durn",
+    "gloss": "mountain -land (chart)"
+   },
+   {
+    "name": "Burethanael",
+    "recipe": "north river",
+    "gloss": "north river"
+   },
+   {
+    "name": "Urnethil",
+    "recipe": "mountain lake",
+    "gloss": "mountain lake"
+   },
+   {
+    "name": "Nethalisheth",
+    "recipe": "new spring",
+    "gloss": "new spring"
+   },
+   {
+    "name": "Lishethadurn",
+    "recipe": "spring +durn",
+    "gloss": "spring -land (chart)"
+   },
+   {
+    "name": "Kranetharan",
+    "recipe": "cliff bridge",
+    "gloss": "cliff bridge"
+   },
+   {
+    "name": "Ranhameth",
+    "recipe": "bridge house",
+    "gloss": "bridge house"
+   },
+   {
+    "name": "Thulvaen",
+    "recipe": "pass gate",
+    "gloss": "pass gate"
+   },
+   {
+    "name": "Laetharan",
+    "recipe": "forest bridge",
+    "gloss": "forest bridge"
+   }
+  ],
+  "persons": [
+   {
+    "name": "Vesheth",
+    "recipe": "G vesh+eth",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Nurir",
+    "recipe": "G nur+ir",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Umbath",
+    "recipe": "G umb+ath",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Ishun",
+    "recipe": "G ish+un",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Duliel",
+    "recipe": "G dul+iel",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Tharar",
+    "recipe": "G thar+ar",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Shaeth",
+    "recipe": "G shae+eth",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Urir",
+    "recipe": "G ur+ir",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Vaelath",
+    "recipe": "G vael+ath",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Rudun",
+    "recipe": "G rud+un",
+    "gloss": "given name, male"
+   },
+   {
+    "name": "Ilun",
+    "recipe": "F il+un",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Nyelira",
+    "recipe": "F nyel+ira",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Ishae",
+    "recipe": "F ish+ae",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Vaeleth",
+    "recipe": "F vael+eth",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Umbun",
+    "recipe": "F umb+un",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Mishira",
+    "recipe": "F mish+ira",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Shaira",
+    "recipe": "F shae+ira",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Ilae",
+    "recipe": "F il+ae",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Nyeleth",
+    "recipe": "F nyel+eth",
+    "gloss": "given name, female"
+   },
+   {
+    "name": "Vaelira",
+    "recipe": "F vael+ira",
+    "gloss": "given name, female"
+   }
+  ]
+ },
+ "measured_capacity": {
+  "places": 2500,
+  "persons": 500
+ }
+}

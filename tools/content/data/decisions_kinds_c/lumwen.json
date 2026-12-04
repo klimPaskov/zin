@@ -1,0 +1,124 @@
+{
+ "schema": 1,
+ "groups": [
+  {
+   "tree": "shared_lumwen",
+   "category": {
+    "id": "zin_kind_lumwen_lamps",
+    "icon": "GFX_idea_zin_lantern_chain",
+    "priority": 5,
+    "name": "The Hive Lamps",
+    "desc": "The hive keeps its business in light: the combs lit at dusk, the spore beds fed, the fords lit for ferrymen and the swarm called on the dark nights. Each deed is open once its focus is taken, and each one raises the glow of the hill.",
+    "visible": [
+     "has_country_flag = zin_shared_lumwen_lit"
+    ]
+   },
+   "loc": {
+    "zin_kind_lumwen_combs_rested_tt": "The combs have not been lit together in the last six months.",
+    "zin_kind_lumwen_spore_rested_tt": "No spore bed has been fed in the last six months.",
+    "zin_kind_lumwen_ford_rested_tt": "No crossing has been lit in the last six months.",
+    "zin_kind_lumwen_swarm_rested_tt": "No swarm-night has been called in the last six months.",
+    "zin_kind_lumwen_glow_tt": "The hive glows more brightly than twenty."
+   },
+   "decisions": [
+    {
+     "id": "zin_kind_lumwen_light_the_combs",
+     "icon": "GFX_idea_zin_staff_arcane",
+     "name": "Light the Combs Together",
+     "desc": "At dusk the lamp-masters give the word and every comb takes the glow in its proper order, until the whole hill is lit. The hive stands about and looks pleased with itself.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_lumwen_glow_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lumwen_combs_rested_tt\n\tNOT = { has_country_flag = zin_kind_lumwen_combs_lit }\n}"
+     ],
+     "complete_effect": [
+      "add_stability = 0.05",
+      "add_to_variable = { zin_lumwen_glow = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_lumwen_one_colour }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_lumwen_many_colours }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_lumwen_hill_alight }\n\tadd_to_variable = { zin_lumwen_glow = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_lumwen_combs_lit\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8",
+      "modifier = {\n\tadd = 15\n\thas_stability < 0.55\n}"
+     ]
+    },
+    {
+     "id": "zin_kind_lumwen_feed_the_spore_beds",
+     "icon": "GFX_idea_zin_mushroom_grove",
+     "name": "Feed the Spore Beds",
+     "desc": "Honey-water and leaf-mould go onto the beds in careful measure, and the caps answer within a week with a brighter glow and a better flavour.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_lumwen_spore_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lumwen_spore_rested_tt\n\tNOT = { has_country_flag = zin_kind_lumwen_spore_fed }\n}"
+     ],
+     "complete_effect": [
+      "add_manpower = 200",
+      "add_to_variable = { zin_lumwen_glow = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_lumwen_spore_gardens }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_lumwen_wild_bloom }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_lumwen_cap_and_comb }\n\tadd_to_variable = { zin_lumwen_glow = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_lumwen_spore_fed\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8"
+     ]
+    },
+    {
+     "id": "zin_kind_lumwen_light_a_crossing",
+     "icon": "GFX_idea_zin_scout_lantern",
+     "name": "Light a Crossing",
+     "desc": "A lantern goes up at a ford that has been drowning travellers, and by the end of the week three ferrymen have moved their stands to stand beside it.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_lumwen_lantern_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lumwen_ford_rested_tt\n\tNOT = { has_country_flag = zin_kind_lumwen_ford_lit }\n}"
+     ],
+     "complete_effect": [
+      "random_owned_state = {\n\tadd_building_construction = {\n\t\ttype = infrastructure\n\t\tlevel = 1\n\t\tinstant_build = no\n\t}\n}",
+      "add_to_variable = { zin_lumwen_glow = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_lumwen_lamps_to_hire }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_lumwen_lamps_for_all }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_lumwen_lamp_roads }\n\tadd_to_variable = { zin_lumwen_glow = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_lumwen_ford_lit\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8"
+     ]
+    },
+    {
+     "id": "zin_kind_lumwen_call_the_swarm_night",
+     "icon": "GFX_idea_zin_beacon",
+     "name": "Call the Swarm-Night",
+     "desc": "The hive rises as one, in the thousands, and the night sky over the border is full of wings and light. Neighbours who were thinking about a raid decide to think about it for another year.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_lumwen_swarm_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lumwen_swarm_rested_tt\n\tNOT = { has_country_flag = zin_kind_lumwen_swarm_called }\n}",
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_lumwen_glow_tt\n\tcheck_variable = { zin_lumwen_glow > 20 }\n}"
+     ],
+     "complete_effect": [
+      "add_war_support = 0.05",
+      "army_experience = 10",
+      "add_to_variable = { zin_lumwen_glow = 5 }",
+      "set_country_flag = {\n\tflag = zin_kind_lumwen_swarm_called\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 0",
+      "modifier = {\n\tadd = 25\n\thas_war = yes\n}"
+     ]
+    }
+   ]
+  }
+ ]
+}

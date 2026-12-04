@@ -1,0 +1,27 @@
+{
+ "batch": "b147",
+ "sheets": {
+  "state-modifier-repair-05": {
+   "raw": "docs/assets/assets_bulk/source_png/state_modifier_repair_05-v1.png",
+   "dir": "docs/assets/assets_bulk/batches/b147/state-modifier-repair-05",
+   "gate": "fail",
+   "fails": [
+    "zin_zol_presence: style: brightness 38 is under the first ten's 56",
+    "style: the sheet's mean brightness 71 has drifted from the first ten's 101 (by more than 1.5 standard deviations)",
+    "style: the sheet's mean colourfulness 93 has drifted from the first ten's 68 (by more than 1.5 standard deviations)"
+   ],
+   "reviewed": {
+    "by": "assets-lead",
+    "form": "icon (answer 179 first ten)",
+    "result": "pass with holds",
+    "note": "read beside the first ten; the sheet drift is warmer and more saturated, not drab, and reads in style; The Presence is dark by design and reads"
+   },
+   "hold": [
+    {
+     "key": "zin_cold_winter_mod",
+     "reason": "a wooden door on golden sand does not read as a long winter (the warm-colour rewrite lost the subject)"
+    }
+   ]
+  }
+ }
+}

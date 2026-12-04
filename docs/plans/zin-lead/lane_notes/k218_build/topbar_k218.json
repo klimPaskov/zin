@@ -1,0 +1,104 @@
+{
+ "on": false,
+ "about": "The top bar K218 'stepped' (the owner's choice of 19 November 2026 among the from-scratch concepts of K216: docs/assets/interface_r3/source_png/topbar_k215_fresh_1_stepped-v1.png, read by K202: layout from it, style from the kit, its flag and signs placeholders). Behind its own switch, off (or ZIN_TOPBAR_K218=1 for a render stage); the lead turns it on for a game run and the owner accepts it only from the real game. Built new: every piece is cut from five generated sheets of 21 November 2026 (art/source/ui/topbar/k218_*.png), nothing of x10 or K156 but the engine facts and the bar's own value signs, window emblems and Gathering Dark lanterns (K210). Measured at 1600 x 900, held to the engine: the bar's body stays within 92 px (beam 0 to 46, tier 40 to 92) so no window moves, and only the corner hangs deeper. x from the screen's left unless an element names its anchor ('right' counts from the right edge, 'centre' from the screen's centre). Spec: docs/plans/interface_r3/topbar_k218_build.md (the layout of the first tranche: topbar_k218_layout.md).",
+ "screen": { "reference": [1600, 900], "narrow": [1280, 720], "wide": [1920, 1080], "windowTop": 92 },
+ "sheets": {
+  "housingBeam": "ui/topbar/k218_housing_beam.png",
+  "tier": "ui/topbar/k218_tier.png",
+  "corner": "ui/topbar/k218_corner.png",
+  "labels": "ui/topbar/k218_labels.png",
+  "candles": "ui/topbar/k218_candles.png",
+  "emblems": "ui/topbar/k156_window_button_icons.png",
+  "market": "ui/topbar/k174_market_emblem.png",
+  "gdLanterns": "ui/topbar/k188_gd_lanterns.png"
+ },
+ "sheetSha256": {
+  "housingBeam": "c46cb4b4b62b993584da283a2735c5fb815ae4dd6912a31a29c8248efd40336f",
+  "tier": "2bb9292d48021c5d413cad7019c06ca8fc0808cc9ea1d1fa8ba53572ea1be726",
+  "corner": "0ad93496cef9af70c0d1ceff375f93611eccdf1c2225dace466b1d7e75ca7d0b",
+  "labels": "3a0a52f9ae6b5befabed563b52f0b4d82f945e6b1fadbfa1abdd3dcee2b7cf5a",
+  "candles": "bc98e84303a0bba1c76fb90ee1400f709055e351ed34a493f3ed43d744d0dabb"
+ },
+ "pieces": {
+  "about": "Boxes [left, top, width, height] on the sheets, measured from their alpha (each piece cut to its drawing) and their colours (the wells).",
+  "housing": [31, 73, 715, 530],
+  "housingOpening": [177, 93, 446, 263],
+  "beam": [16, 763, 1504, 131],
+  "beamTile": [385, 741],
+  "seat": [406, 43, 293, 367],
+  "seatNiche": [43, 17, 210, 236],
+  "litNiche": [197, 663, 152, 147],
+  "post": [694, 504, 103, 479],
+  "scroll": [1040, 517, 281, 422],
+  "corner": [33, 68, 1473, 915],
+  "label": [68, 35, 1401, 222],
+  "labelBorder": 44,
+  "plate": [30, 395, 1476, 169],
+  "plateEnds": [120, 120],
+  "smallSigns": { "menu": [68, 647, 169, 331], "help": [338, 673, 260, 282], "dismissed": [661, 650, 198, 328], "music": [951, 646, 176, 339], "deeds": [1186, 674, 315, 285] },
+  "candlesUnlit": [[271, 198, 80, 131], [503, 158, 80, 171], [730, 120, 80, 209], [959, 80, 80, 249], [1188, 34, 81, 295]],
+  "candlesLit": [[271, 534, 80, 161], [503, 487, 80, 208], [730, 452, 79, 243], [959, 410, 80, 285], [1189, 369, 80, 326]],
+  "minus": [443, 766, 221, 221],
+  "plus": [873, 766, 221, 221],
+  "emblems": {
+   "decisions": [13, 56, 289, 281], "faction": [310, 56, 331, 296], "intelligence": [648, 7, 238, 325], "technology": [901, 52, 346, 278], "diplomacy": [1259, 34, 233, 304],
+   "trade": [1, 358, 319, 298], "construction": [320, 375, 276, 279], "production": [591, 357, 329, 301], "deployment": [905, 349, 319, 307], "logistics": [1216, 356, 310, 309],
+   "officer_corp": [15, 692, 360, 317], "army": [407, 672, 277, 347], "navy": [713, 683, 357, 319], "air": [1076, 701, 434, 317]
+  },
+  "marketEmblem": [71, 74, 1108, 1114]
+ },
+ "housing": { "height": 92, "about": "the flag in its carved housing, the whole 92 px, the acanthus scroll at the outer left; the engine's flag is masked to the measured opening (77 x 46 at this scale: the flag drawn about 7 % flatter than its own 41:26, as the opening is drawn 1.70:1)" },
+ "beam": { "height": 46, "about": "the slim beam from the housing to the corner, one measured repeat of its four-fold ogee moulding laid across the base game bar's width" },
+ "tier": {
+  "about": "under the beam's left part only, x from the housing: a post, then the fourteen seats in the mod's four groups (realm; study and envoys; craft; host), a post between groups, the carved scroll at the end with open map to its right. Each seat is the generated seat cut at its repeat (36 x 45), its woad niche holding the window's emblem; the posts stand 48 px from y 40 and so step the tier's lower edge down between the groups.",
+  "x": 104, "y": 40, "seatW": 36, "postH": 48, "emblem": 24,
+  "groups": [["faction", "decisions", "intelligence"], ["technology", "diplomacy", "trade"], ["construction", "production", "deployment", "logistics"], ["officer_corp", "army", "navy", "air"]]
+ },
+ "values": {
+  "about": "the seven watched values on the beam, each a pale label holding only its figure in dark ink, its sign (28 px, the bar's own) standing outside at the label's left end and overlapping it by 10. Each value is anchored on its own: two from the left, three from the centre, two from the right, so at 1280 they stand evenly 122 apart and at 1600 and 1920 the three groups part (politics; people and industry; supply) with bare beam between them.",
+  "sign": 28, "signY": 9, "overlap": 10, "label": { "y": 7, "height": 30 }, "textY": 4, "textPad": 3, "padRight": 7, "barY": 32, "face": "zin_k218_ink_30",
+  "items": [
+   { "key": "pol_power", "icon": "pol_power_icon", "anchor": "left", "centre": 200, "figure": 46 },
+   { "key": "stability", "icon": "stability_icon", "anchor": "left", "centre": 322, "figure": 48 },
+   { "key": "war_support", "icon": "war_support_icon", "anchor": "centre", "centre": -196, "figure": 48 },
+   { "key": "manpower", "icon": "manpower_icon", "anchor": "centre", "centre": -74, "figure": 78 },
+   { "key": "industrial_capacity", "icon": "industrial_capacity_icon", "anchor": "centre", "centre": 48, "figure": 46, "bar": "industrial_ratio_bar" },
+   { "key": "fuel_value", "icon": "fuel_icon", "anchor": "right", "centre": -470, "figure": 59, "bar": "fuel_ratio_bar" },
+   { "key": "supply_value", "icon": "supply_icon", "anchor": "right", "centre": -348, "figure": 48, "bar": "supply_ratio_bar" }
+  ]
+ },
+ "plate": {
+  "about": "the five lesser values on the slim plate that hangs from the beam on two short posts beside the corner (right-anchored, its right end 8 px before the corner): each sign (18 px) over its pale label's left end, the figure in dark ink (hoi_18mbs digits)",
+  "right": 308, "y": 50, "height": 32, "pad": 22, "sign": 18, "overlap": 6, "textPad": 1, "padRight": 3, "gap": 3, "label": { "height": 20 }, "face": "zin_k218_ink_18", "hanger": [6, 10],
+  "items": [
+   { "key": "convoys_count", "icon": "convoys_icon", "figure": 28, "bar": "convoys_ratio_bar" },
+   { "key": "command_power_value", "icon": "command_power_icon", "window": "cp", "figure": 21 },
+   { "key": "experience_value", "icon": "experience_icon", "window": "land", "figure": 21 },
+   { "key": "navy_experience_value", "icon": "navy_experience_icon", "window": "navy", "figure": 21 },
+   { "key": "air_experience_value", "icon": "air_experience_icon", "window": "air", "figure": 21 }
+  ]
+ },
+ "corner": {
+  "about": "the richer corner at the right (300 px wide, 186 deep at its volute): its wells measured on the generated corner at its scale (300 / 1473), x from the corner's left edge, which stands 300 px from the screen's right",
+  "width": 300,
+  "niche": [26, 16, 47, 81],
+  "lanternLabel": [28, 101, 43, 13],
+  "dateWell": [89, 15, 192, 23],
+  "shelf": [89, 47, 192, 29],
+  "labels": { "age": [91, 86, 87, 16], "m1": [187, 86, 94, 16], "m2": [91, 109, 87, 16], "m3": [187, 109, 94, 16] },
+  "foot": { "x": [98, 124, 151, 177, 203, 230, 256], "y": 136, "size": 20 },
+  "footButtons": ["zin_aoaz_realm", "zin_aoaz_panel", "achievements_button", "playlist_button", "dismissed_alerts_button", "help_button", "menu_button"],
+  "lantern": [40, 60],
+  "candle": [16, 26],
+  "tablet": 22,
+  "speedGap": 5
+ },
+ "alerts": { "x": 152, "y": 95, "pitch": [48, 44], "cell": [43, 38], "endFromRight": 580, "about": "the alert row hangs under the tier, its first alert under the first seat; it ends 580 px from the screen's right (at 1280 before the tier's scroll; at 1600 before the hanging plate), so it never floats past the bar's lower edge at the narrow screen and wraps to a second row under itself" },
+ "fonts": [
+  { "name": "zin_k218_ink_30", "fontfiles": ["gfx/fonts/hoi_30header"], "color": "0xff0c0602", "note": "K218: the watched values in walnut ink on their pale labels (hoi_30header, 15 px digits); every colour code dark, because the engine colours some top bar figures itself and a code overrides the face's colour (the engine fact x10 proved in b33)" },
+  { "name": "zin_k218_ink_18", "fontfiles": ["gfx/fonts/hoi_18mbs"], "color": "0xff0c0602", "note": "K218: the lesser values and the corner's labels in walnut ink (hoi_18mbs)" },
+  { "name": "zin_k218_ink_16", "fontfiles": ["gfx/fonts/hoi_16mbs"], "color": "0xff0c0602", "note": "K218: the Gathering Dark's figure on the small label under the lantern (hoi_16mbs)" }
+ ],
+ "signLift": { "about": "the bar's own value signs (K210) lifted in tone so they read on the walnut beam and the woad plate, as the lead ruled for the same signs on x10 (20 November 2026); a tone change only. Remove this key to ship them untouched.", "gamma": 0.75, "gain": 1.25 },
+ "inkCodes": { "dark": [12, 6, 2], "G": [34, 96, 30], "R": [150, 26, 18], "O": [150, 78, 0] }
+}

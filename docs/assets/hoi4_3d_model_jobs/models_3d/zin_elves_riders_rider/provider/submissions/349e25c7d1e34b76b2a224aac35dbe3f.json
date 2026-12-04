@@ -1,0 +1,39 @@
+{
+  "arguments": {
+    "input_task_id": "01a1af28-de33-73da-8f82-5610fd88b8fd",
+    "response_format": "json",
+    "target_formats": [
+      "glb",
+      "fbx"
+    ],
+    "target_polycount": 50000,
+    "topology": "triangle"
+  },
+  "automatic_retry": false,
+  "estimate_credits": 5,
+  "fingerprint": "64F02E68E42148BD6C7BCE4F0552F9E1EB1ED29767102B28A29F8359D330B609",
+  "lifecycle": {
+    "cleanup_inspection_error": null,
+    "owned_process_ids_at_cleanup": [],
+    "ownership": "windows_job_object",
+    "root_pid": 2264,
+    "surviving_process_ids": []
+  },
+  "response": {
+    "content": [
+      {
+        "text": "{\n  \"task_id\": \"01a1af2f-b08f-767a-945f-972f86d42a45\",\n  \"status\": \"PENDING\",\n  \"message\": \"Remesh task created successfully. Task ID: 01a1af2f-b08f-767a-945f-972f86d42a45\",\n  \"estimated_time\": \"1-2 minutes\"\n}",
+        "type": "text"
+      }
+    ],
+    "structuredContent": {
+      "estimated_time": "1-2 minutes",
+      "message": "Remesh task created successfully. Task ID: 01a1af2f-b08f-767a-945f-972f86d42a45",
+      "status": "PENDING",
+      "task_id": "01a1af2f-b08f-767a-945f-972f86d42a45"
+    }
+  },
+  "state": "response_received",
+  "timestamp": "2026-11-06T04:47:58Z",
+  "tool": "meshy_remesh"
+}

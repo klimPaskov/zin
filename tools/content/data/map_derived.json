@@ -1,0 +1,44 @@
+{
+ "note": "Map textures and graphics values derived by code from ZIN's own map files (owner decision K130; docs/plans/map_style/proposal.md section 5.3 step 1). Style-neutral: they remove the Earth-shaped vanilla files and values; the chosen map style (proposal section 6) tunes them later. Read by modules/ui_minimap.mjs, modules/map_fow.mjs, modules/posteffect_volumes.mjs and modules/map_graphics_defines.mjs.",
+ "minimap": {
+  "file": "gfx/minimap/minimap.dds",
+  "size": [268, 97],
+  "vanilla": "gfx/minimap/minimap.dds of the installed game: 268 x 97, A8R8G8B8, one mip, opaque; the minimap.gui widget draws the whole world in it",
+  "landColormap": "map/terrain/colormap_rgb_cityemissivemask_a.dds",
+  "waterColormap": "map/terrain/colormap_water_0.dds"
+ },
+ "fow": {
+  "file": "map/terrain/fow_rgb_waterspec_a.dds",
+  "vanilla": "map/terrain/fow_rgb_waterspec_a.dds of the installed game: half the map's size (2816 x 1024 for 5632 x 2048), DXT5, 12 mips; RGB is a grey fog tint, alpha the sparkle on water. Measured on the vanilla map with its own sea mask (13 November 2026): land RGB p5/p50/p95 123/145/173, sea RGB 60/66/87; land alpha p50 21, sea alpha p5/p50/p95 14/39/59. ZIN ships it uncompressed (A8R8G8B8) with the full mip chain, as its colour maps.",
+  "landGrey": 145,
+  "landShadeGain": 6,
+  "landGreyMin": 118,
+  "landGreyMax": 178,
+  "lightDirection": [-0.7071, -0.7071],
+  "seaGreyOpen": 62,
+  "seaGreyCoast": 86,
+  "seaAlphaCoast": 14,
+  "seaAlphaOpen": 52,
+  "coastFadePixels": 24,
+  "landAlpha": 21
+ },
+ "posteffect": {
+  "file": "gfx/posteffect_volumes.txt",
+  "vanilla": "gfx/posteffect_volumes.txt of the installed game: 22 values blocks, 3 height volumes and 27 boxes at Earth's coordinates (wiki posteffect_modding.md kit notes). The height volumes and the blocks they name must stay (MA-055).",
+  "baseBlocks": ["standard", "default", "default_night", "mid_distance", "mid_distance_night", "max_distance", "max_distance_night"],
+  "heightVolumes": [
+   { "name": "Base Highest", "day": "max_distance", "night": "max_distance_night", "height": 1600, "fade": 200 },
+   { "name": "Base Medium", "day": "mid_distance", "night": "mid_distance_night", "height": 900, "fade": 200 },
+   { "name": "Base", "day": "default", "night": "default_night", "height": 0, "fade": 0 }
+  ],
+  "dayBase": "default",
+  "nightBase": "default_night",
+  "heightCentre": 300,
+  "heightSize": 800,
+  "fadeDistance": 75,
+  "minBoxPixels": 48
+ },
+ "graphicsDefines": {
+  "note": "Style-neutral values that depend on the map's size, not its look (proposal section 5.1): GMT_OFFSET is an x position on the map where the day-night terminator starts; vanilla's 2793 is about half its 5632-wide map, so ZIN takes half its own width."
+ }
+}

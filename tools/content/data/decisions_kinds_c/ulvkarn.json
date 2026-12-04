@@ -1,0 +1,122 @@
+{
+ "schema": 1,
+ "groups": [
+  {
+   "tree": "shared_ulvkarn",
+   "category": {
+    "id": "zin_kind_ulvkarn_moon",
+    "icon": "GFX_idea_zin_wild_hunt",
+    "priority": 5,
+    "name": "The Moon and the Clans",
+    "desc": "The clans keep their year by the moon: the third night to be answered, the newcomers to be welcomed, the silver to be faced and the cure to be sought. Each deed is open once its focus is taken, and each one changes the hold of the moon.",
+    "visible": [
+     "has_country_flag = zin_shared_ulvkarn_howled"
+    ]
+   },
+   "loc": {
+    "zin_kind_ulvkarn_moon_rested_tt": "The moon has not been answered in the last month.",
+    "zin_kind_ulvkarn_newcomer_rested_tt": "No newcomer has been taken in during the last two months.",
+    "zin_kind_ulvkarn_silver_rested_tt": "No silver night has been faced in the last six months.",
+    "zin_kind_ulvkarn_cure_rested_tt": "No dose of the cure has been tried in the last six months.",
+    "zin_kind_ulvkarn_bond_tt": "The hold of the moon stands above twenty."
+   },
+   "decisions": [
+    {
+     "id": "zin_kind_ulvkarn_answer_the_moon",
+     "icon": "GFX_idea_zin_hermitage_hills",
+     "name": "Answer the Moon",
+     "desc": "On the third night the clans go out, or are chained in, as their lodge decides. In the morning the forest is a little quieter, the lodges are a little fuller and the wardens have a good many forms to fill.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_ulvkarn_moon_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulvkarn_moon_rested_tt\n\tNOT = { has_country_flag = zin_kind_ulvkarn_moon_answered }\n}"
+     ],
+     "complete_effect": [
+      "army_experience = 10",
+      "add_to_variable = { zin_ulvkarn_bond = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_ulvkarn_embraced_bond }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_ulvkarn_ruled_bond }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_ulvkarn_moon_bond }\n\tadd_to_variable = { zin_ulvkarn_bond = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_ulvkarn_moon_answered\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8"
+     ]
+    },
+    {
+     "id": "zin_kind_ulvkarn_take_in_a_newcomer",
+     "icon": "GFX_idea_zin_alms_bread",
+     "name": "Take In a Newcomer",
+     "desc": "Someone has come to the lodge door at night with a wound and a story. The clans feed him, listen to him and show him the room with the chain on the wall, which most of the newcomers consider fair.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_ulvkarn_curse_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulvkarn_newcomer_rested_tt\n\tNOT = { has_country_flag = zin_kind_ulvkarn_newcomer_taken }\n}"
+     ],
+     "complete_effect": [
+      "add_manpower = 1000",
+      "add_to_variable = { zin_ulvkarn_bond = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_ulvkarn_willing_bitten }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_ulvkarn_taken_bitten }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_ulvkarn_pack_grown }\n\tadd_to_variable = { zin_ulvkarn_bond = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_ulvkarn_newcomer_taken\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8"
+     ]
+    },
+    {
+     "id": "zin_kind_ulvkarn_face_the_silver",
+     "icon": "GFX_idea_zin_potent_blade",
+     "name": "Face the Silver",
+     "desc": "A band of silver-armed hunters has come to the edge of the wood with a priest, a hound and a very full purse, and the clans have chosen to meet them on the road, in daylight, with a table and a pot of tea.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_ulvkarn_silver_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulvkarn_silver_rested_tt\n\tNOT = { has_country_flag = zin_kind_ulvkarn_silver_faced }\n}"
+     ],
+     "complete_effect": [
+      "add_stability = 0.05",
+      "add_to_variable = { zin_ulvkarn_bond = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_ulvkarn_fearful_name }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_ulvkarn_gentle_name }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_ulvkarn_name_that_was_made }\n\tadd_to_variable = { zin_ulvkarn_bond = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_ulvkarn_silver_faced\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 6"
+     ]
+    },
+    {
+     "id": "zin_kind_ulvkarn_try_a_dose_of_the_cure",
+     "icon": "GFX_idea_zin_healer_herbs",
+     "name": "Try a Dose of the Cure",
+     "desc": "A volunteer takes the dose at the full moon in a locked room with a physician at the door, and the next morning the clans wait to see whether she wakes as she was or as she is.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_ulvkarn_cure_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulvkarn_cure_rested_tt\n\tNOT = { has_country_flag = zin_kind_ulvkarn_cure_tried }\n}",
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulvkarn_bond_tt\n\tcheck_variable = { zin_ulvkarn_bond > 20 }\n}"
+     ],
+     "complete_effect": [
+      "add_stability = 0.05",
+      "add_manpower = -100",
+      "add_to_variable = { zin_ulvkarn_bond = -5 }",
+      "set_country_flag = {\n\tflag = zin_kind_ulvkarn_cure_tried\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 3"
+     ]
+    }
+   ]
+  }
+ ]
+}

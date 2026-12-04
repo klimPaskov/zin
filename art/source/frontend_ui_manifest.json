@@ -1,0 +1,236 @@
+{
+ "generator": "tools/content/modules/ui_frontend.mjs",
+ "files": [
+  {
+   "out": "gfx/interface/zin/frontend/difficulty.dds",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "sources": [
+    "art/source/ui/kit/kit_tablet.png",
+    "art/source/ui/kit/kit_tablet_lit.png"
+   ],
+   "sourcesSha256": [
+    "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+    "c9a34a6a5a7851e955b3c03d2d3a1eb9fb9e9c9cac95b058bd88af33e84b2e5d"
+   ],
+   "ops": [
+    "frame 1: art/source/ui/kit/kit_tablet.png, crop 51,130 1435 x 134, resized to the kit piece's 400 x 40 (lanczos3), laid out at 100 x 32 as a nine-slice, its 28 x 12 border drawn at 4 x 8 (lanczos3)",
+    "frame 2: art/source/ui/kit/kit_tablet_lit.png, crop 52,129 1432 x 132, resized to the kit piece's 400 x 40 (lanczos3), laid out at 100 x 32 as a nine-slice, its 28 x 12 border drawn at 4 x 8 (lanczos3)",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "41250e6522982609a89533ef570feb8a2af53e1ea95b4332c9c687abdfdb0d55"
+  },
+  {
+   "out": "gfx/interface/zin/frontend/filter.dds",
+   "source": "art/source/ui/reskin/ui-chrome-banner-hall.png",
+   "sourceSha256": "acbda7032ce7fdb26a066d5fddcd9fe5d28d72bbf32446580aebe7453d75c007",
+   "cells": [
+    "tab",
+    "tab_selected"
+   ],
+   "sheets": [
+    "ui-chrome-banner-hall"
+   ],
+   "ops": [
+    "strip 2 frames of 60x33",
+    "frame_tile reduce 0.267 to 94x55",
+    "rim 4x4",
+    "repeat x 45 at 44 (step 0.005)",
+    "repeat y 28 at 6 (step 0.006)",
+    "scale 0.27",
+    "alpha opaque",
+    "dds a8r8g8b8"
+   ],
+   "sha256": "d14ca2f11fd4baae8e4223215930628d8e4d4b35594b014ab2585bfec8f7fc0d"
+  },
+  {
+   "out": "gfx/interface/zin/frontend/land_tab.dds",
+   "source": "art/source/ui/kit/kit_tabs_rows.png",
+   "sourceSha256": "67b6072520c52c421c1fbc5d055a1824c7fd61f9b16be073f37a054d80b5c2ed",
+   "ops": [
+    "frame 1: crop 779,186 348 x 112, resized to the kit tab's 176 x 36 (lanczos3)",
+    "frame 2: crop 45,186 348 x 112, resized to the kit tab's 176 x 36 (lanczos3)",
+    "each laid out at 60 x 33 as a nine-slice, its 24 x 12 border drawn at 12 x 8 (lanczos3)",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "102a64ac4fc4998fe256eba8f059ec4745618133a2b9c6b7ee54402dcbfc3d0a"
+  },
+  {
+   "out": "gfx/interface/zin/frontend/social_discord.dds",
+   "source": "art/source/ui/frontend/menu_social_glyphs.png",
+   "sourceSha256": "b4dcc92c08d9bdc6585c383a2bd878dc42ef6f3cee889f45168bcf09a0c426fd",
+   "ops": [
+    "cell 1,0 of the 768 x 512 grid, cut to its opaque box (925,104 452 x 329)",
+    "fitted whole into 24 x 24 on a transparent ground (lanczos3)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "c13b344f9e46a45d7d7636ef7ff5e24d3327ee12dfdad7200b20d36c625fec03"
+  },
+  {
+   "out": "gfx/interface/zin/frontend/social_github.dds",
+   "source": "art/source/ui/frontend/menu_social_glyphs.png",
+   "sourceSha256": "b4dcc92c08d9bdc6585c383a2bd878dc42ef6f3cee889f45168bcf09a0c426fd",
+   "ops": [
+    "cell 0,0 of the 768 x 512 grid, cut to its opaque box (193,81 376 x 371)",
+    "fitted whole into 24 x 24 on a transparent ground (lanczos3)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "a143d57805f63aa0e712ee95c306ac7fa25b3f4bcdb783ae2b309563520ed452"
+  },
+  {
+   "out": "gfx/interface/zin/frontend/social_workshop.dds",
+   "source": "art/source/ui/frontend/menu_social_glyphs.png",
+   "sourceSha256": "b4dcc92c08d9bdc6585c383a2bd878dc42ef6f3cee889f45168bcf09a0c426fd",
+   "ops": [
+    "cell 1,1 of the 768 x 512 grid, cut to its opaque box (897,578 477 x 390)",
+    "fitted whole into 24 x 24 on a transparent ground (lanczos3)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "9e056f467fad9ad1c3a161904b0f44affa41c1d3297b8660577c713367cb399f"
+  },
+  {
+   "out": "gfx/interface/zin/frontend/social_youtube.dds",
+   "source": "art/source/ui/frontend/menu_social_glyphs.png",
+   "sourceSha256": "b4dcc92c08d9bdc6585c383a2bd878dc42ef6f3cee889f45168bcf09a0c426fd",
+   "ops": [
+    "cell 0,1 of the 768 x 512 grid, cut to its opaque box (169,619 430 x 303)",
+    "fitted whole into 24 x 24 on a transparent ground (lanczos3)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "d96aca6c6c8717f5e52b686f6b57dc4efb2bb99337e13ba0d3f086216f7309b7"
+  },
+  {
+   "out": "gfx/interface/zin/frontend/start.dds",
+   "source": "art/source/ui/kit/kit_tablet_lit.png",
+   "sourceSha256": "c9a34a6a5a7851e955b3c03d2d3a1eb9fb9e9c9cac95b058bd88af33e84b2e5d",
+   "ops": [
+    "frame 1: crop 52,129 1432 x 132, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 2: crop 52,347 1432 x 132, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 3: crop 52,559 1432 x 132, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 4: crop 52,769 1432 x 132, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "each laid out at 280 x 44 as a nine-slice, its 28 x 12 border at its own size (lanczos3)",
+    "dds A8R8G8B8, 4 frames, no mipmaps"
+   ],
+   "sha256": "8cee2220fad69fa7669d499340abe04295e14d903db109fd2026f6f1eba13245"
+  },
+  {
+   "out": "gfx/interface/zin/frontend/tablet_124x36.dds",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "ops": [
+    "frame 1: crop 51,130 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 2: crop 51,347 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 3: crop 51,559 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 4: crop 51,769 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "each laid out at 124 x 36 as a nine-slice, its 28 x 12 border at its own size (lanczos3)",
+    "dds A8R8G8B8, 4 frames, no mipmaps"
+   ],
+   "sha256": "7cc7a86356a0f6d221231590103cc166ca3447bb06757d236a19af6833c99f2e"
+  },
+  {
+   "out": "gfx/interface/zin/frontend/tablet_150x36.dds",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "ops": [
+    "frame 1: crop 51,130 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 2: crop 51,347 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 3: crop 51,559 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 4: crop 51,769 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "each laid out at 150 x 36 as a nine-slice, its 28 x 12 border at its own size (lanczos3)",
+    "dds A8R8G8B8, 4 frames, no mipmaps"
+   ],
+   "sha256": "0d5e929fed90b4464ec98c4209097c7e4a49dc14ac1ca2be3943e7863f0790a6"
+  },
+  {
+   "out": "gfx/interface/zin/frontend/tablet_160x30.dds",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "ops": [
+    "frame 1: crop 51,130 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 2: crop 51,347 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 3: crop 51,559 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 4: crop 51,769 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "each laid out at 160 x 30 as a nine-slice, its 28 x 12 border at its own size (lanczos3)",
+    "dds A8R8G8B8, 4 frames, no mipmaps"
+   ],
+   "sha256": "2d2d5f61142cc2b51dc4a09e892260b0556d79dc88e6d06ced7cb21f6b64edcf"
+  },
+  {
+   "out": "gfx/interface/zin/frontend/tablet_200x28.dds",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "ops": [
+    "frame 1: crop 51,130 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 2: crop 51,347 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 3: crop 51,559 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 4: crop 51,769 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "each laid out at 200 x 28 as a nine-slice, its 28 x 12 border at its own size (lanczos3)",
+    "dds A8R8G8B8, 4 frames, no mipmaps"
+   ],
+   "sha256": "51e674cefa170589e0f99e10e11758bc4a64c033086b1e491a0039362e5d6700"
+  },
+  {
+   "out": "gfx/interface/zin/frontend/tablet_260x30.dds",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "ops": [
+    "frame 1: crop 51,130 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 2: crop 51,347 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 3: crop 51,559 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 4: crop 51,769 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "each laid out at 260 x 30 as a nine-slice, its 28 x 12 border at its own size (lanczos3)",
+    "dds A8R8G8B8, 4 frames, no mipmaps"
+   ],
+   "sha256": "df999bd4efc197d8b8150bbd23da3c2ab74da1d5ecacd4ed6a1ad403c77541a2"
+  },
+  {
+   "out": "gfx/interface/zin/frontend/tablet_260x36.dds",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "ops": [
+    "frame 1: crop 51,130 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 2: crop 51,347 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 3: crop 51,559 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 4: crop 51,769 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "each laid out at 260 x 36 as a nine-slice, its 28 x 12 border at its own size (lanczos3)",
+    "dds A8R8G8B8, 4 frames, no mipmaps"
+   ],
+   "sha256": "7e9c435282589c57e3061050ab2dec3fce964ca2f81df8327cf438b136930eaa"
+  },
+  {
+   "out": "gfx/interface/zin/frontend/tablet_280x36.dds",
+   "source": "art/source/ui/kit/kit_tablet.png",
+   "sourceSha256": "168ba9c51630ac76a3c59af3c6aa7f780b0851c40881318bfa3cbf601b75fe7f",
+   "ops": [
+    "frame 1: crop 51,130 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 2: crop 51,347 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 3: crop 51,559 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "frame 4: crop 51,769 1435 x 134, resized to the kit tablet's 400 x 40 (lanczos3)",
+    "each laid out at 280 x 36 as a nine-slice, its 28 x 12 border at its own size (lanczos3)",
+    "dds A8R8G8B8, 4 frames, no mipmaps"
+   ],
+   "sha256": "8de5c322dc577cd3e7fd111e7a72f3fc3d959159479f91b74173691c2f69cc53"
+  },
+  {
+   "out": "gfx/interface/zin/frontend/title_plate.dds",
+   "source": "art/source/ui/reskin/ui-chrome-banner-hall.png",
+   "sourceSha256": "acbda7032ce7fdb26a066d5fddcd9fe5d28d72bbf32446580aebe7453d75c007",
+   "cells": [
+    "title"
+   ],
+   "sheets": [
+    "ui-chrome-banner-hall"
+   ],
+   "ops": [
+    "frame_tile reduce 0.471 to 167x99",
+    "rim 8x8",
+    "repeat x 40 at 69 (step 0.010)",
+    "repeat y 40 at 47 (step 0.012)",
+    "scale 0.47",
+    "alpha opaque",
+    "dds a8r8g8b8"
+   ],
+   "sha256": "df3c39ed40b72162d864d4ff51c508898abbc8fb217135f28c5820125107dedb"
+  }
+ ]
+}

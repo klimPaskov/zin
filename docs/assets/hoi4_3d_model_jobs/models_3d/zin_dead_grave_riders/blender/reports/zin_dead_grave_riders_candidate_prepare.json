@@ -1,0 +1,451 @@
+{
+  "asset_kind": "creature",
+  "base_weight_sanitization": null,
+  "checkpoints": {
+    "geometry": "blender/checkpoints/01_geometry_approved.blend",
+    "imported": "blender/checkpoints/00_imported_candidate.blend",
+    "materials": "blender/checkpoints/02_materials_approved.blend",
+    "pre_export": "blender/checkpoints/05_pre_export.blend",
+    "rig": null,
+    "source": "blender/source/zin_dead_grave_riders_candidate_provider_source.blend"
+  },
+  "controlled_reduction": {
+    "after_triangles": 21000,
+    "applied": true,
+    "before_triangles": 3537410,
+    "method": "bounded iterative Blender DECIMATE collapse followed by explicit triangulation",
+    "objects": [
+      {
+        "after_triangles": 21000,
+        "before_triangles": 3537410,
+        "object": "Mesh_0.001",
+        "passes": [
+          {
+            "after_triangles": 35374,
+            "before_triangles": 3537410,
+            "ratio": 0.01
+          },
+          {
+            "after_triangles": 21000,
+            "before_triangles": 35374,
+            "ratio": 0.5936563577768983
+          }
+        ],
+        "target_triangles": 21000
+      }
+    ],
+    "target_triangles": 21000
+  },
+  "dual_source_base_rig": null,
+  "excluded_provider_objects": [],
+  "geometry": {
+    "boundary_component_count": 2439,
+    "bounds_max": [
+      1.182663083076477,
+      3.208251953125,
+      5.712499618530273
+    ],
+    "bounds_min": [
+      -1.193727731704712,
+      -3.2224035263061523,
+      0.0
+    ],
+    "branched_boundary_component_count": 80,
+    "closed_boundary_component_count": 2359,
+    "degenerate_faces": 0,
+    "dimensions": [
+      2.3763909339904785,
+      6.430655479431152,
+      5.712499618530273
+    ],
+    "loose_boundary_edges": 23516,
+    "loose_component_count": 3042,
+    "max_boundary_component_edges": 100,
+    "negative_scale_objects": [],
+    "non_manifold_edges": 0,
+    "objects": 1,
+    "polygons": 21000,
+    "position_welded_topology": {
+      "boundary_component_count": 2439,
+      "degenerate_faces": 0,
+      "loose_boundary_edges": 23516,
+      "loose_component_count": 3042,
+      "max_boundary_component_edges": 100,
+      "non_manifold_edges": 0,
+      "objects": [
+        {
+          "boundary_component_count": 2439,
+          "branched_boundary_component_count": 80,
+          "closed_boundary_component_count": 2359,
+          "degenerate_faces": 0,
+          "loose_boundary_edges": 23516,
+          "loose_component_count": 3042,
+          "max_boundary_component_edges": 100,
+          "non_manifold_edges": 0,
+          "object": "Mesh_0.001",
+          "triangles": 21000,
+          "vertices_after_position_weld": 27687,
+          "vertices_before": 27687,
+          "weld_distance": 1e-06,
+          "zero_length_normals": 0
+        }
+      ],
+      "policy": "diagnostic_position_weld_only; exported UV and normal seams remain unchanged",
+      "weld_distance": 1e-06
+    },
+    "triangles": 21000,
+    "uv_layers": {
+      "Mesh_0.001": [
+        "UVMap"
+      ]
+    },
+    "vertices": 27687,
+    "zero_length_normals": 0
+  },
+  "geometry_source": null,
+  "geometry_transfer": null,
+  "imported_geometry": {
+    "boundary_component_count": 3077,
+    "bounds_max": [
+      0.3483799993991852,
+      0.9408050179481506,
+      0.838683009147644
+    ],
+    "bounds_min": [
+      -0.3486210107803345,
+      -0.9453449845314026,
+      -0.8323839902877808
+    ],
+    "branched_boundary_component_count": 1,
+    "closed_boundary_component_count": 3076,
+    "degenerate_faces": 0,
+    "dimensions": [
+      0.6970009803771973,
+      1.8861500024795532,
+      1.6710669994354248
+    ],
+    "loose_boundary_edges": 274618,
+    "loose_component_count": 3077,
+    "max_boundary_component_edges": 538,
+    "negative_scale_objects": [],
+    "non_manifold_edges": 0,
+    "objects": 1,
+    "polygons": 3537410,
+    "triangles": 3537410,
+    "uv_layers": {
+      "Mesh_0.001": [
+        "UVMap"
+      ]
+    },
+    "vertices": 1909090,
+    "zero_length_normals": 0
+  },
+  "io_pdx_mesh_manifest": "C:\\Users\\klimp\\AppData\\Roaming\\Blender Foundation\\Blender\\5.2\\extensions\\user_default\\io_pdx_mesh\\blender_manifest.toml",
+  "materials": {
+    "materials": [
+      "Material_0"
+    ],
+    "shader": "PdxMeshAdvanced",
+    "texture_bindings": []
+  },
+  "normalization": {
+    "bounds_max": [
+      1.1909281015396118,
+      3.2161178588867188,
+      5.712499618530273
+    ],
+    "bounds_min": [
+      -1.1917519569396973,
+      -3.231637716293335,
+      0.0
+    ],
+    "ground_contact_z": 0.0,
+    "scale_factor": 3.418474544665167,
+    "target_height_m": 5.7125
+  },
+  "normalization_persistence": {
+    "armatures": [],
+    "checkpoint": "blender/checkpoints/05_pre_export.blend",
+    "dependency_graph_corrections": [
+      {
+        "correction_factor": 0.9977856120083608,
+        "height_delta_m": 0.01267776489257777,
+        "normalization": {
+          "bounds_max": [
+            1.182663083076477,
+            3.208251953125,
+            5.712499618530273
+          ],
+          "bounds_min": [
+            -1.193727731704712,
+            -3.2224035263061523,
+            0.0
+          ],
+          "ground_contact_z": 0.0,
+          "scale_factor": 0.9977856535600205,
+          "target_height_m": 5.7125
+        },
+        "pass": 0,
+        "persisted_height_m": 5.725177764892578,
+        "target_height_m": 5.7125
+      },
+      {
+        "correction_factor": null,
+        "height_delta_m": -3.8146972691777137e-07,
+        "pass": 1,
+        "persisted_height_m": 5.712499618530273,
+        "target_height_m": 5.7125
+      }
+    ],
+    "geometry": {
+      "boundary_component_count": 2439,
+      "bounds_max": [
+        1.182663083076477,
+        3.208251953125,
+        5.712499618530273
+      ],
+      "bounds_min": [
+        -1.193727731704712,
+        -3.2224035263061523,
+        0.0
+      ],
+      "branched_boundary_component_count": 80,
+      "closed_boundary_component_count": 2359,
+      "degenerate_faces": 0,
+      "dimensions": [
+        2.3763909339904785,
+        6.430655479431152,
+        5.712499618530273
+      ],
+      "loose_boundary_edges": 23516,
+      "loose_component_count": 3042,
+      "max_boundary_component_edges": 100,
+      "negative_scale_objects": [],
+      "non_manifold_edges": 0,
+      "objects": 1,
+      "polygons": 21000,
+      "position_welded_topology": {
+        "boundary_component_count": 2439,
+        "degenerate_faces": 0,
+        "loose_boundary_edges": 23516,
+        "loose_component_count": 3042,
+        "max_boundary_component_edges": 100,
+        "non_manifold_edges": 0,
+        "objects": [
+          {
+            "boundary_component_count": 2439,
+            "branched_boundary_component_count": 80,
+            "closed_boundary_component_count": 2359,
+            "degenerate_faces": 0,
+            "loose_boundary_edges": 23516,
+            "loose_component_count": 3042,
+            "max_boundary_component_edges": 100,
+            "non_manifold_edges": 0,
+            "object": "Mesh_0.001",
+            "triangles": 21000,
+            "vertices_after_position_weld": 27687,
+            "vertices_before": 27687,
+            "weld_distance": 1e-06,
+            "zero_length_normals": 0
+          }
+        ],
+        "policy": "diagnostic_position_weld_only; exported UV and normal seams remain unchanged",
+        "weld_distance": 1e-06
+      },
+      "triangles": 21000,
+      "uv_layers": {
+        "Mesh_0.001": [
+          "UVMap"
+        ]
+      },
+      "vertices": 27687,
+      "zero_length_normals": 0
+    },
+    "height_delta_m": -3.8146972691777137e-07,
+    "persisted_height_m": 5.712499618530273,
+    "policy": "save_reopen_monotonic_convergence_and_strict_reverify",
+    "post_stabilization_verification": {
+      "armatures": [],
+      "checkpoint": "C:\\Users\\klimp\\Documents\\Projects\\hoi4-factory\\.work\\z3d\\docs\\assets\\hoi4_3d_model_jobs\\models_3d\\zin_dead_grave_riders\\blender\\checkpoints\\05_pre_export.blend",
+      "geometry": {
+        "boundary_component_count": 2439,
+        "bounds_max": [
+          1.182663083076477,
+          3.208251953125,
+          5.712499618530273
+        ],
+        "bounds_min": [
+          -1.193727731704712,
+          -3.2224035263061523,
+          0.0
+        ],
+        "branched_boundary_component_count": 80,
+        "closed_boundary_component_count": 2359,
+        "degenerate_faces": 0,
+        "dimensions": [
+          2.3763909339904785,
+          6.430655479431152,
+          5.712499618530273
+        ],
+        "loose_boundary_edges": 23516,
+        "loose_component_count": 3042,
+        "max_boundary_component_edges": 100,
+        "negative_scale_objects": [],
+        "non_manifold_edges": 0,
+        "objects": 1,
+        "polygons": 21000,
+        "position_welded_topology": {
+          "boundary_component_count": 2439,
+          "degenerate_faces": 0,
+          "loose_boundary_edges": 23516,
+          "loose_component_count": 3042,
+          "max_boundary_component_edges": 100,
+          "non_manifold_edges": 0,
+          "objects": [
+            {
+              "boundary_component_count": 2439,
+              "branched_boundary_component_count": 80,
+              "closed_boundary_component_count": 2359,
+              "degenerate_faces": 0,
+              "loose_boundary_edges": 23516,
+              "loose_component_count": 3042,
+              "max_boundary_component_edges": 100,
+              "non_manifold_edges": 0,
+              "object": "Mesh_0.001",
+              "triangles": 21000,
+              "vertices_after_position_weld": 27687,
+              "vertices_before": 27687,
+              "weld_distance": 1e-06,
+              "zero_length_normals": 0
+            }
+          ],
+          "policy": "diagnostic_position_weld_only; exported UV and normal seams remain unchanged",
+          "weld_distance": 1e-06
+        },
+        "triangles": 21000,
+        "uv_layers": {
+          "Mesh_0.001": [
+            "UVMap"
+          ]
+        },
+        "vertices": 27687,
+        "zero_length_normals": 0
+      },
+      "height_delta_m": -3.8146972691777137e-07,
+      "persisted_height_m": 5.712499618530273,
+      "policy": "save_reopen_and_remeasure_working_world_bounds",
+      "target_height_m": 5.7125,
+      "tolerance_m": 5.7125000000000006e-05
+    },
+    "target_height_m": 5.7125,
+    "tolerance_m": 5.7125000000000006e-05
+  },
+  "previews": [
+    "blender/previews/zin_dead_grave_riders_candidate_front.png",
+    "blender/previews/zin_dead_grave_riders_candidate_left.png",
+    "blender/previews/zin_dead_grave_riders_candidate_rear.png",
+    "blender/previews/zin_dead_grave_riders_candidate_right.png",
+    "blender/previews/zin_dead_grave_riders_candidate_three_quarter.png",
+    "blender/previews/zin_dead_grave_riders_candidate_top.png",
+    "blender/previews/zin_dead_grave_riders_candidate_underside.png"
+  ],
+  "rig_and_actions": {
+    "actions": [],
+    "armatures": [],
+    "root_translation_sanitization": {
+      "actions": [],
+      "policy": "not_applicable"
+    },
+    "scale_sanitization": {
+      "actions": [],
+      "policy": "not_applicable",
+      "remaining_scale_fcurves": 0
+    }
+  },
+  "runtime_calibration": {
+    "effective_runtime_height_m": 4.57,
+    "entity_scale": 0.8,
+    "mesh_target_height_m": 5.7125,
+    "policy": "bake the calibrated pilot source height into mesh coordinates and preserve the specified vanilla entity scale"
+  },
+  "runtime_footprint": {
+    "max_runtime_footprint_m": null,
+    "policy": "reject",
+    "status": "not_configured"
+  },
+  "source": "provider/downloads/generation_model.glb",
+  "source_objects": 1,
+  "topology_repair": {
+    "applied": true,
+    "method": "bmesh remove_doubles at 1e-05, remove duplicate-overlap faces, then bounded holes_fill/triangle_fill on loops up to 96 edges with cap-only non-manifold rollback",
+    "objects": [
+      {
+        "boundary_edges_after": 23516,
+        "boundary_edges_before": 23522,
+        "cap_methods": {
+          "holes_fill": 155,
+          "triangle_fill": 1022
+        },
+        "component_rejections": 1182,
+        "degenerate_faces_removed": 0,
+        "duplicate_faces_removed": 0,
+        "faces_added": 0,
+        "non_manifold_edges_after": 0,
+        "non_manifold_edges_before": 0,
+        "object": "Mesh_0.001",
+        "rolled_back_non_manifold": true,
+        "skipped_components": 1262,
+        "triangles_after": 21000,
+        "weld_rolled_back": false,
+        "welded_boundary_edges": 23516,
+        "welded_non_manifold_edges": 0,
+        "welded_vertices": 39
+      }
+    ]
+  },
+  "triangulation": {
+    "triangulated_objects": [
+      "Mesh_0.001"
+    ]
+  },
+  "vanilla_reference": {
+    "bounds_max": [
+      2.724771022796631,
+      0.758027970790863,
+      7.360243797302246
+    ],
+    "bounds_min": [
+      -2.724771022796631,
+      -0.7881979942321777,
+      0.00841899961233139
+    ],
+    "effective_runtime_height": 5.881459838151932,
+    "entity_scale": 0.8,
+    "excluded_patterns": [
+      "collision"
+    ],
+    "expected_mesh_height": 7.3518242835,
+    "expected_runtime_height": 5.8814594268,
+    "final_effective_runtime_height": 4.580142211914063,
+    "final_mesh_height": 5.725177764892578,
+    "final_runtime_height_delta": 0.010142211914062393,
+    "forward_axis": "-Y",
+    "ground_contact_z": 0.00841899961233139,
+    "mesh_rel": "blender/reference/western_european_infantry.mesh",
+    "objects": [
+      "pCube1",
+      "polySurface106"
+    ],
+    "pilot_entity_scale": 0.8,
+    "pilot_target_runtime_height": 4.57,
+    "reference_policy": "read_only_vanilla_source_measurement; pilot mesh target may bake its calibrated runtime scale",
+    "selected_meshes": [
+      "polySurface106"
+    ],
+    "source_mesh_height": 7.351824797689915,
+    "status": "passed",
+    "up_axis": "+Z"
+  },
+  "working_objects": 1,
+  "working_source_objects": 1
+}

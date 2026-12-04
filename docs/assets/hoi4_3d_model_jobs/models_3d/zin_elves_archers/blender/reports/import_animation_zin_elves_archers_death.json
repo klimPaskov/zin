@@ -1,0 +1,2532 @@
+{
+  "action": "zin_elves_archers_death",
+  "action_provenance": {
+    "processing_policy": "verified_source_transfer_only",
+    "provenance_rel": "provider/animation_receipts/death.json",
+    "source_action_name": "Armature|Shot_and_Fall_Backward|baselayer",
+    "source_kind": "meshy_animate",
+    "source_reference_id": "01a1ae7f-0ee9-7717-bfed-6d9733af0234",
+    "source_sha256": "4CFAEEBDB2D9B0769C1429C01A6E9D30C3C0BBB997FDC1097940AE7EC3A4A177"
+  },
+  "audited_target_promotion": {
+    "applied": false,
+    "policy": "working objects only",
+    "promoted_meshes": [],
+    "requested": false,
+    "target_armature": null
+  },
+  "blend": "blender/checkpoints/unit_retreat_grounded.blend",
+  "bone_chains": {
+    "Head": [
+      "Head"
+    ],
+    "Hips": [
+      "Hips"
+    ],
+    "LeftArm": [
+      "LeftArm"
+    ],
+    "LeftFoot": [
+      "LeftFoot"
+    ],
+    "LeftForeArm": [
+      "LeftForeArm"
+    ],
+    "LeftHand": [
+      "LeftHand"
+    ],
+    "LeftLeg": [
+      "LeftLeg"
+    ],
+    "LeftShoulder": [
+      "LeftShoulder"
+    ],
+    "LeftToeBase": [
+      "LeftToeBase"
+    ],
+    "LeftUpLeg": [
+      "LeftUpLeg"
+    ],
+    "RightArm": [
+      "RightArm"
+    ],
+    "RightFoot": [
+      "RightFoot"
+    ],
+    "RightForeArm": [
+      "RightForeArm"
+    ],
+    "RightHand": [
+      "RightHand"
+    ],
+    "RightLeg": [
+      "RightLeg"
+    ],
+    "RightShoulder": [
+      "RightShoulder"
+    ],
+    "RightToeBase": [
+      "RightToeBase"
+    ],
+    "RightUpLeg": [
+      "RightUpLeg"
+    ],
+    "Spine": [
+      "Spine"
+    ],
+    "Spine01": [
+      "Spine01"
+    ],
+    "Spine02": [
+      "Spine02"
+    ],
+    "neck": [
+      "neck"
+    ]
+  },
+  "checkpoint": "blender/checkpoints/unit_death.blend",
+  "data_length_ratio": 1.0,
+  "fps": 24,
+  "frame_end": 85,
+  "frame_start": 0,
+  "imported_objects_removed": [
+    "Armature.002",
+    "char1.002",
+    "Icosphere.001"
+  ],
+  "location_coordinate_space": "pose_bone_matrix_basis_translation",
+  "location_scale": 0.24485612360937764,
+  "location_scale_formula": "source_world_delta * measured_world_joint_span_ratio then inverse_target_world_rest_basis",
+  "new_provider_call": false,
+  "policy": "provider_skeletal_action_retargeted_by_explicit_bone_chains_and_hierarchy_aware_target_rest_bases",
+  "provenance": "provider/animation_receipts/death.json",
+  "provider_actions_removed": [
+    "Armature|Shot_and_Fall_Backward|baselayer"
+  ],
+  "rest_data_length_ratio_applied_to_location": false,
+  "retained_action_hashes": {
+    "Armature|Archery_Shot|baselayer": "AB8BDC4A326042B00B9719CDE9727B054851BB7AF8D20E883102830ADBC9E596",
+    "Armature|Archery_Shot|baselayer_WORKING": "8A1ADB1332EB07E7CC8613711520A5D93B2A60A7C51AC172514C9459BD2F3A07",
+    "zin_elves_archers_attack": "63EC2D8A8D47ABBAE5251727AE10FDE070DF425DAD95833F853C276AA8857D20",
+    "zin_elves_archers_defend": "5AD966AC61C3516B357D4018EB1A5B4EF5A8B49BC497FD70C58023FA8C3E83B9",
+    "zin_elves_archers_idle": "4FFE36CAC4DCA9CD742B21234FDE5325074515E351C954ECB14FE4C5524E8238",
+    "zin_elves_archers_move": "0BF646058B6B403555B194C405F0775508212000B458444263772BB9A9F3045B",
+    "zin_elves_archers_retreat": "7DAC6EB1CF3015FF3CC122D462441A7947B27F0FA535D73ECE8F60F3F06164FF"
+  },
+  "retained_actions_preserved": true,
+  "retention_evidence": {
+    "manual_or_procedural_replacement_authored": false,
+    "provider_source_objects_removed_after_transfer": [
+      "Armature.002",
+      "char1.002",
+      "Icosphere.001"
+    ],
+    "source_driven_bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftShoulder",
+      "LeftToeBase",
+      "LeftUpLeg",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightShoulder",
+      "RightToeBase",
+      "RightUpLeg",
+      "Spine",
+      "Spine01",
+      "Spine02",
+      "neck"
+    ],
+    "source_motion_peak": 12.196247011138153,
+    "target_action_fcurves": 168,
+    "target_driven_bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftShoulder",
+      "LeftToeBase",
+      "LeftUpLeg",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightShoulder",
+      "RightToeBase",
+      "RightUpLeg",
+      "Spine",
+      "Spine01",
+      "Spine02",
+      "neck"
+    ],
+    "target_motion_peak": 12.196247511065035
+  },
+  "root_cleanup": {
+    "action": "zin_elves_archers_death",
+    "anatomical_scale": {
+      "policy": "measured_world_joint_head_span",
+      "ratio": 4.084030992600887,
+      "reference": {
+        "source_head_bones": [
+          "LeftFoot",
+          "Head"
+        ],
+        "target_head_bones": [
+          "LeftFoot",
+          "Head"
+        ]
+      },
+      "source_world_span": 1.4005588494629626,
+      "target_world_span": 5.71992574816818
+    },
+    "data_length_ratio": 1.0,
+    "location_coordinate_space": "pose_bone_matrix_basis_translation",
+    "location_scale": 0.24485612360937764,
+    "location_scale_formula": "source_world_delta * measured_world_joint_span_ratio then inverse_target_world_rest_basis",
+    "maximum_world_root_error": 4.824250936508179e-07,
+    "policy": "source hierarchy world-root delta scaled by explicit measured joint-head span; world X/Y removed; world Z converted through inverse target armature/rest-root basis; rotations conjugated through source/target object orientations",
+    "rest_data_length_ratio_applied_to_location": false,
+    "source_armature_world_scale": [
+      0.009999999776482582,
+      0.009999999776482582,
+      0.009999999776482582
+    ],
+    "source_root_location": [
+      0.8498125672340393,
+      -2.1154143810272217,
+      -0.2686100900173187
+    ],
+    "source_root_z_delta_peak": 105.54633894562721,
+    "target_armature_world_scale": [
+      0.040840309113264084,
+      0.040840309113264084,
+      0.040840309113264084
+    ],
+    "target_root": "Hips",
+    "world_root_displacement_proof": [
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "error": 0.0,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "frame": 0,
+        "source_world": [
+          -0.07324874401092529,
+          0.032406046986579895,
+          0.9781858325004578
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.000518798828125
+        ],
+        "error": 1.8801074475049973e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.0005189868388697505
+        ],
+        "frame": 1,
+        "source_world": [
+          -0.0734291523694992,
+          0.03268620744347572,
+          0.9783129096031189
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.0031533241271972656
+        ],
+        "error": 2.7543865144252777e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.003153599565848708
+        ],
+        "frame": 2,
+        "source_world": [
+          -0.07434893399477005,
+          0.03411092981696129,
+          0.978958010673523
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.005684852600097656
+        ],
+        "error": 1.4668330550193787e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.005684999283403158
+        ],
+        "frame": 3,
+        "source_world": [
+          -0.07525806128978729,
+          0.035544298589229584,
+          0.9795778393745422
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.007633209228515625
+        ],
+        "error": 4.246830940246582e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.00763363391160965
+        ],
+        "frame": 4,
+        "source_world": [
+          -0.07601255923509598,
+          0.03683667629957199,
+          0.9800549745559692
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.00835418701171875
+        ],
+        "error": 8.381903171539307e-09,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.008354178629815578
+        ],
+        "frame": 5,
+        "source_world": [
+          -0.07634981721639633,
+          0.03778070956468582,
+          0.9802314043045044
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.007875919342041016
+        ],
+        "error": 7.543712854385376e-08,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.007875843904912472
+        ],
+        "frame": 6,
+        "source_world": [
+          -0.07604093104600906,
+          0.038448307663202286,
+          0.9801142811775208
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.006453990936279297
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.0064542293548583984
+        ],
+        "frame": 7,
+        "source_world": [
+          -0.07547259330749512,
+          0.038871653378009796,
+          0.9797661900520325
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.004077911376953125
+        ],
+        "error": 2.2491440176963806e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.004078136291354895
+        ],
+        "frame": 8,
+        "source_world": [
+          -0.07503114640712738,
+          0.03888947144150734,
+          0.9791843891143799
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.0005817413330078125
+        ],
+        "error": 4.9709342420101166e-08,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.0005817910423502326
+        ],
+        "frame": 9,
+        "source_world": [
+          -0.07533121109008789,
+          0.03812013566493988,
+          0.978328287601471
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.005297183990478516
+        ],
+        "error": 2.076849341392517e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.005296976305544376
+        ],
+        "frame": 10,
+        "source_world": [
+          -0.07666219770908356,
+          0.03626303747296333,
+          0.9768888354301453
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.013147354125976562
+        ],
+        "error": 1.4994293451309204e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.013147504068911076
+        ],
+        "frame": 11,
+        "source_world": [
+          -0.07839202880859375,
+          0.033795565366744995,
+          0.9749665856361389
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.02128458023071289
+        ],
+        "error": 2.775341272354126e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.021284302696585655
+        ],
+        "frame": 12,
+        "source_world": [
+          -0.08008205145597458,
+          0.03115280345082283,
+          0.9729742407798767
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.025643348693847656
+        ],
+        "error": 4.824250936508179e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.025642866268754005
+        ],
+        "frame": 13,
+        "source_world": [
+          -0.08114800602197647,
+          0.028881018981337547,
+          0.9719070196151733
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.02409839630126953
+        ],
+        "error": 7.636845111846924e-08,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.024098319932818413
+        ],
+        "frame": 14,
+        "source_world": [
+          -0.08131834119558334,
+          0.026782436296343803,
+          0.9722852110862732
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.01971435546875
+        ],
+        "error": 1.5832483768463135e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.019714197143912315
+        ],
+        "frame": 15,
+        "source_world": [
+          -0.08120415359735489,
+          0.02493620291352272,
+          0.973358690738678
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.014107227325439453
+        ],
+        "error": 1.3317912817001343e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.014107094146311283
+        ],
+        "frame": 16,
+        "source_world": [
+          -0.0812695175409317,
+          0.023922404274344444,
+          0.9747316241264343
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.008880615234375
+        ],
+        "error": 3.902241587638855e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.008880225010216236
+        ],
+        "frame": 17,
+        "source_world": [
+          -0.08219576627016068,
+          0.02476593479514122,
+          0.9760114550590515
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.003971099853515625
+        ],
+        "error": 3.152526915073395e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.003970784600824118
+        ],
+        "frame": 18,
+        "source_world": [
+          -0.08420361578464508,
+          0.02786850556731224,
+          0.9772135615348816
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.0011277198791503906
+        ],
+        "error": 3.2188836485147476e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.001128041767515242
+        ],
+        "frame": 19,
+        "source_world": [
+          -0.08672173321247101,
+          0.032223451882600784,
+          0.9784620404243469
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.0061397552490234375
+        ],
+        "error": 2.0954757928848267e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.006139964796602726
+        ],
+        "frame": 20,
+        "source_world": [
+          -0.08945412188768387,
+          0.03724641352891922,
+          0.9796892404556274
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.010803699493408203
+        ],
+        "error": 1.564621925354004e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.010803543031215668
+        ],
+        "frame": 21,
+        "source_world": [
+          -0.09205494076013565,
+          0.04230484366416931,
+          0.9808311462402344
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.015475273132324219
+        ],
+        "error": 1.257285475730896e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.015475398860871792
+        ],
+        "frame": 22,
+        "source_world": [
+          -0.09445331245660782,
+          0.04722488299012184,
+          0.9819750785827637
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.01989126205444336
+        ],
+        "error": 1.4901161193847656e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.019891411066055298
+        ],
+        "frame": 23,
+        "source_world": [
+          -0.09685470163822174,
+          0.05240338295698166,
+          0.983056366443634
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.023431777954101562
+        ],
+        "error": 2.8312206268310547e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.023432061076164246
+        ],
+        "frame": 24,
+        "source_world": [
+          -0.09931905567646027,
+          0.05803387612104416,
+          0.9839233160018921
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.025140762329101562
+        ],
+        "error": 1.564621925354004e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.025140918791294098
+        ],
+        "frame": 25,
+        "source_world": [
+          -0.10193925350904465,
+          0.06444673985242844,
+          0.9843417406082153
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.024953365325927734
+        ],
+        "error": 1.1548399925231934e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.024953480809926987
+        ],
+        "frame": 26,
+        "source_world": [
+          -0.10473205149173737,
+          0.07157744467258453,
+          0.9842958450317383
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.023542404174804688
+        ],
+        "error": 1.7136335372924805e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.023542575538158417
+        ],
+        "frame": 27,
+        "source_world": [
+          -0.10762810707092285,
+          0.07929480075836182,
+          0.9839503765106201
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.020971298217773438
+        ],
+        "error": 4.284083843231201e-08,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.020971255376935005
+        ],
+        "frame": 28,
+        "source_world": [
+          -0.11060912907123566,
+          0.08775438368320465,
+          0.9833207726478577
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.017121315002441406
+        ],
+        "error": 3.818422555923462e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.017121696844697
+        ],
+        "frame": 29,
+        "source_world": [
+          -0.11365801841020584,
+          0.09727384150028229,
+          0.9823781847953796
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.012261390686035156
+        ],
+        "error": 2.812594175338745e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.01226167194545269
+        ],
+        "frame": 30,
+        "source_world": [
+          -0.11672581732273102,
+          0.10766773670911789,
+          0.981188178062439
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          0.006232261657714844
+        ],
+        "error": 3.818422555923462e-08,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          0.0062322234734892845
+        ],
+        "frame": 31,
+        "source_world": [
+          -0.11986737698316574,
+          0.11890668421983719,
+          0.9797118306159973
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.0014920234680175781
+        ],
+        "error": 5.809124559164047e-08,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.0014919653767719865
+        ],
+        "frame": 32,
+        "source_world": [
+          -0.12316879630088806,
+          0.13135085999965668,
+          0.9778205156326294
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.011782169342041016
+        ],
+        "error": 4.842877388000488e-08,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.011782120913267136
+        ],
+        "frame": 33,
+        "source_world": [
+          -0.12674924731254578,
+          0.14566417038440704,
+          0.9753009080886841
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.02395915985107422
+        ],
+        "error": 8.009374141693115e-08,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.023959079757332802
+        ],
+        "frame": 34,
+        "source_world": [
+          -0.13050733506679535,
+          0.16160164773464203,
+          0.9723193049430847
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.03831815719604492
+        ],
+        "error": 2.7939677238464355e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.03831787779927254
+        ],
+        "frame": 35,
+        "source_world": [
+          -0.13448575139045715,
+          0.17898157238960266,
+          0.9688034653663635
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.05630970001220703
+        ],
+        "error": 3.6135315895080566e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.05630933865904808
+        ],
+        "frame": 36,
+        "source_world": [
+          -0.1388835906982422,
+          0.1983049511909485,
+          0.9643981456756592
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.08008098602294922
+        ],
+        "error": 2.4586915969848633e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.08008074015378952
+        ],
+        "frame": 37,
+        "source_world": [
+          -0.14401231706142426,
+          0.22056511044502258,
+          0.958577573299408
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.10769510269165039
+        ],
+        "error": 2.2351741790771484e-08,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.10769512504339218
+        ],
+        "frame": 38,
+        "source_world": [
+          -0.14973831176757812,
+          0.24545878171920776,
+          0.9518160223960876
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.14008021354675293
+        ],
+        "error": 1.4901161193847656e-08,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.14008019864559174
+        ],
+        "frame": 39,
+        "source_world": [
+          -0.15601584315299988,
+          0.27261486649513245,
+          0.9438863396644592
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.18107819557189941
+        ],
+        "error": 1.4901161193847656e-08,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.1810782104730606
+        ],
+        "frame": 40,
+        "source_world": [
+          -0.16312041878700256,
+          0.3026653826236725,
+          0.9338477253913879
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.23643016815185547
+        ],
+        "error": 2.682209014892578e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.23642989993095398
+        ],
+        "frame": 41,
+        "source_world": [
+          -0.1716003715991974,
+          0.3371601104736328,
+          0.9202945232391357
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.3018314838409424
+        ],
+        "error": 0.0,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.3018314838409424
+        ],
+        "frame": 42,
+        "source_world": [
+          -0.18145354092121124,
+          0.3763269782066345,
+          0.9042805433273315
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.3784453868865967
+        ],
+        "error": 5.960464477539063e-08,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.3784453272819519
+        ],
+        "frame": 43,
+        "source_world": [
+          -0.19231700897216797,
+          0.41881901025772095,
+          0.8855211734771729
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.4743661880493164
+        ],
+        "error": 5.960464477539063e-08,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.47436612844467163
+        ],
+        "frame": 44,
+        "source_world": [
+          -0.2042170912027359,
+          0.4642985761165619,
+          0.8620343804359436
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.6028892993927002
+        ],
+        "error": 1.7881393432617188e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.6028891205787659
+        ],
+        "frame": 45,
+        "source_world": [
+          -0.21743124723434448,
+          0.5132190585136414,
+          0.8305647373199463
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.7598006725311279
+        ],
+        "error": 5.960464477539063e-08,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.7598006129264832
+        ],
+        "frame": 46,
+        "source_world": [
+          -0.23203906416893005,
+          0.5664562582969666,
+          0.7921440005302429
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -0.9410672187805176
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -0.9410669803619385
+        ],
+        "frame": 47,
+        "source_world": [
+          -0.24770969152450562,
+          0.622516393661499,
+          0.7477598190307617
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -1.155339002609253
+        ],
+        "error": 3.5762786865234375e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -1.1553386449813843
+        ],
+        "frame": 48,
+        "source_world": [
+          -0.2643243074417114,
+          0.6798439621925354,
+          0.6952940821647644
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -1.429955005645752
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -1.4299547672271729
+        ],
+        "frame": 49,
+        "source_world": [
+          -0.28221389651298523,
+          0.7371668815612793,
+          0.6280526518821716
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -1.8015563488006592
+        ],
+        "error": 0.0,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -1.8015563488006592
+        ],
+        "frame": 50,
+        "source_world": [
+          -0.3024752140045166,
+          0.796188235282898,
+          0.537063717842102
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -2.213252067565918
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -2.213251829147339
+        ],
+        "frame": 51,
+        "source_world": [
+          -0.32360708713531494,
+          0.8554277420043945,
+          0.436257541179657
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -2.6013894081115723
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -2.601389169692993
+        ],
+        "frame": 52,
+        "source_world": [
+          -0.3436719477176666,
+          0.9115766882896423,
+          0.34121978282928467
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -2.8773019313812256
+        ],
+        "error": 0.0,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -2.8773019313812256
+        ],
+        "frame": 53,
+        "source_world": [
+          -0.3596048653125763,
+          0.9589288830757141,
+          0.273660808801651
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.0290157794952393
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.02901554107666
+        ],
+        "frame": 54,
+        "source_world": [
+          -0.3695846498012543,
+          0.9936014413833618,
+          0.23651282489299774
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.1343891620635986
+        ],
+        "error": 4.76837158203125e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.134389638900757
+        ],
+        "frame": 55,
+        "source_world": [
+          -0.3743470013141632,
+          1.0157376527786255,
+          0.21071135997772217
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.2124083042144775
+        ],
+        "error": 0.0,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.2124083042144775
+        ],
+        "frame": 56,
+        "source_world": [
+          -0.37444567680358887,
+          1.0259302854537964,
+          0.19160796701908112
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.2688188552856445
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.2688190937042236
+        ],
+        "frame": 57,
+        "source_world": [
+          -0.3732006847858429,
+          1.0317763090133667,
+          0.17779548466205597
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.2966365814208984
+        ],
+        "error": 0.0,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.2966365814208984
+        ],
+        "frame": 58,
+        "source_world": [
+          -0.3733789324760437,
+          1.0411297082901,
+          0.1709841936826706
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.3003933429718018
+        ],
+        "error": 0.0,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.3003933429718018
+        ],
+        "frame": 59,
+        "source_world": [
+          -0.3739711046218872,
+          1.0512523651123047,
+          0.170064315199852
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.293987989425659
+        ],
+        "error": 0.0,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.293987989425659
+        ],
+        "frame": 60,
+        "source_world": [
+          -0.37519994378089905,
+          1.0615383386611938,
+          0.17163269221782684
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.293133020401001
+        ],
+        "error": 0.0,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.293133020401001
+        ],
+        "frame": 61,
+        "source_world": [
+          -0.377360075712204,
+          1.0705903768539429,
+          0.1718420386314392
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.3029284477233887
+        ],
+        "error": 4.76837158203125e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.3029279708862305
+        ],
+        "frame": 62,
+        "source_world": [
+          -0.3811036944389343,
+          1.0787293910980225,
+          0.16944366693496704
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.312244176864624
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.312243938446045
+        ],
+        "frame": 63,
+        "source_world": [
+          -0.38567450642585754,
+          1.086386799812317,
+          0.16716262698173523
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.3149476051330566
+        ],
+        "error": 4.76837158203125e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.3149471282958984
+        ],
+        "frame": 64,
+        "source_world": [
+          -0.3900354206562042,
+          1.0927211046218872,
+          0.16650070250034332
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.3006393909454346
+        ],
+        "error": 0.0,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.3006393909454346
+        ],
+        "frame": 65,
+        "source_world": [
+          -0.3926698863506317,
+          1.096343994140625,
+          0.17000404000282288
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.2630105018615723
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.2630107402801514
+        ],
+        "frame": 66,
+        "source_world": [
+          -0.39311161637306213,
+          1.0967997312545776,
+          0.17921768128871918
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.2141590118408203
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.214158773422241
+        ],
+        "frame": 67,
+        "source_world": [
+          -0.3924192786216736,
+          1.0949429273605347,
+          0.19117935001850128
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.16426157951355
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.1642613410949707
+        ],
+        "frame": 68,
+        "source_world": [
+          -0.3910837769508362,
+          1.091335654258728,
+          0.20339706540107727
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.126903533935547
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.126903772354126
+        ],
+        "frame": 69,
+        "source_world": [
+          -0.3897128105163574,
+          1.0866354703903198,
+          0.21254432201385498
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.104429244995117
+        ],
+        "error": 0.0,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.104429244995117
+        ],
+        "frame": 70,
+        "source_world": [
+          -0.38825324177742004,
+          1.0805917978286743,
+          0.21804732084274292
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.088569402694702
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.088569164276123
+        ],
+        "frame": 71,
+        "source_world": [
+          -0.38670724630355835,
+          1.0739502906799316,
+          0.22193077206611633
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.077727794647217
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.0777275562286377
+        ],
+        "frame": 72,
+        "source_world": [
+          -0.3854794204235077,
+          1.0680299997329712,
+          0.2245854139328003
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          1.4901161193847656e-08,
+          -3.071377754211426
+        ],
+        "error": 1.4901161193847656e-08,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.071377754211426
+        ],
+        "frame": 73,
+        "source_world": [
+          -0.385264128446579,
+          1.0648664236068726,
+          0.22614020109176636
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.0709357261657715
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.0709354877471924
+        ],
+        "frame": 74,
+        "source_world": [
+          -0.3865009844303131,
+          1.0653451681137085,
+          0.22624847292900085
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.074435234069824
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.074434995651245
+        ],
+        "frame": 75,
+        "source_world": [
+          -0.3883278965950012,
+          1.0674482583999634,
+          0.22539161145687103
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.079063892364502
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.079063653945923
+        ],
+        "frame": 76,
+        "source_world": [
+          -0.3900398313999176,
+          1.0698522329330444,
+          0.22425825893878937
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.0815696716308594
+        ],
+        "error": 0.0,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.0815696716308594
+        ],
+        "frame": 77,
+        "source_world": [
+          -0.39075613021850586,
+          1.0709606409072876,
+          0.22364462912082672
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.08195161819458
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.081951379776001
+        ],
+        "frame": 78,
+        "source_world": [
+          -0.39062148332595825,
+          1.0708531141281128,
+          0.2235511690378189
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.082042932510376
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.082042694091797
+        ],
+        "frame": 79,
+        "source_world": [
+          -0.3902590870857239,
+          1.0705097913742065,
+          0.22352881729602814
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.081894874572754
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.081894636154175
+        ],
+        "frame": 80,
+        "source_world": [
+          -0.38970744609832764,
+          1.0699721574783325,
+          0.22356505692005157
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.0815281867980957
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.0815279483795166
+        ],
+        "frame": 81,
+        "source_world": [
+          -0.3889855444431305,
+          1.069262981414795,
+          0.2236548513174057
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.0810420513153076
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.0810418128967285
+        ],
+        "frame": 82,
+        "source_world": [
+          -0.38817259669303894,
+          1.0684642791748047,
+          0.22377388179302216
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.0805282592773438
+        ],
+        "error": 0.0,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.0805282592773438
+        ],
+        "frame": 83,
+        "source_world": [
+          -0.3873416483402252,
+          1.0676523447036743,
+          0.22389960289001465
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.0800483226776123
+        ],
+        "error": 4.76837158203125e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.0800487995147705
+        ],
+        "frame": 84,
+        "source_world": [
+          -0.3865400552749634,
+          1.0668749809265137,
+          0.22401702404022217
+        ]
+      },
+      {
+        "actual_target_delta": [
+          0.0,
+          0.0,
+          -3.0797436237335205
+        ],
+        "error": 2.384185791015625e-07,
+        "expected_target_delta": [
+          0.0,
+          0.0,
+          -3.0797438621520996
+        ],
+        "frame": 85,
+        "source_world": [
+          -0.3859618008136749,
+          1.0663201808929443,
+          0.22409170866012573
+        ]
+      }
+    ]
+  },
+  "scale_cleanup": {
+    "action": "zin_elves_archers_death",
+    "policy": "only location/quaternion authored; existing action scale channels untouched"
+  },
+  "source": "provider/downloads/animation_death_provider.glb",
+  "source_action": "Armature|Shot_and_Fall_Backward|baselayer",
+  "source_armature": "Armature.002",
+  "source_armature_world_scale": [
+    0.009999999776482582,
+    0.009999999776482582,
+    0.009999999776482582
+  ],
+  "source_driven_bones": [
+    "Head",
+    "Hips",
+    "LeftArm",
+    "LeftFoot",
+    "LeftForeArm",
+    "LeftHand",
+    "LeftLeg",
+    "LeftShoulder",
+    "LeftToeBase",
+    "LeftUpLeg",
+    "RightArm",
+    "RightFoot",
+    "RightForeArm",
+    "RightHand",
+    "RightLeg",
+    "RightShoulder",
+    "RightToeBase",
+    "RightUpLeg",
+    "Spine",
+    "Spine01",
+    "Spine02",
+    "neck"
+  ],
+  "source_fcurves": 220,
+  "source_sha256": "4CFAEEBDB2D9B0769C1429C01A6E9D30C3C0BBB997FDC1097940AE7EC3A4A177",
+  "source_target_motion_crosscheck": {
+    "metric": "sum_of_mapped_bone_angular_deltas_radians; world_root_translation_verified_separately_per_frame",
+    "sample_frames": [
+      0,
+      21,
+      42,
+      64,
+      85
+    ],
+    "samples": [
+      {
+        "bones": [
+          {
+            "bone": "Head",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "Hips",
+            "source_delta_from_start": 0.0006905339694324072,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "LeftArm",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "LeftFoot",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "LeftForeArm",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "LeftHand",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "LeftLeg",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "LeftShoulder",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "LeftToeBase",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "LeftUpLeg",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "RightArm",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "RightFoot",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "RightForeArm",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "RightHand",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "RightLeg",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "RightShoulder",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "RightToeBase",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "RightUpLeg",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "Spine",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "Spine01",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "Spine02",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "neck",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          }
+        ],
+        "frame": 0,
+        "source_motion_total": 0.0006905339694324072,
+        "target_motion_total": 0.0
+      },
+      {
+        "bones": [
+          {
+            "bone": "Head",
+            "source_delta_from_start": 0.5575015927261846,
+            "target_delta_from_start": 0.5575020259703442
+          },
+          {
+            "bone": "Hips",
+            "source_delta_from_start": 0.288692977799036,
+            "target_delta_from_start": 0.28869380652788695
+          },
+          {
+            "bone": "LeftArm",
+            "source_delta_from_start": 1.1067117740751988,
+            "target_delta_from_start": 1.1067117740751988
+          },
+          {
+            "bone": "LeftFoot",
+            "source_delta_from_start": 0.01812575655681625,
+            "target_delta_from_start": 0.018099429919316696
+          },
+          {
+            "bone": "LeftForeArm",
+            "source_delta_from_start": 0.0970018796340984,
+            "target_delta_from_start": 0.09699942076319866
+          },
+          {
+            "bone": "LeftHand",
+            "source_delta_from_start": 0.28416769423539434,
+            "target_delta_from_start": 0.2841685360703997
+          },
+          {
+            "bone": "LeftLeg",
+            "source_delta_from_start": 0.04708416227075463,
+            "target_delta_from_start": 0.04708416227075463
+          },
+          {
+            "bone": "LeftShoulder",
+            "source_delta_from_start": 0.30134749032468083,
+            "target_delta_from_start": 0.3013482845001371
+          },
+          {
+            "bone": "LeftToeBase",
+            "source_delta_from_start": 0.007075871242208012,
+            "target_delta_from_start": 0.007109486056952977
+          },
+          {
+            "bone": "LeftUpLeg",
+            "source_delta_from_start": 0.3312993602941062,
+            "target_delta_from_start": 0.3312993602941062
+          },
+          {
+            "bone": "RightArm",
+            "source_delta_from_start": 1.1886154318198678,
+            "target_delta_from_start": 1.1886154318198678
+          },
+          {
+            "bone": "RightFoot",
+            "source_delta_from_start": 0.07769225779997856,
+            "target_delta_from_start": 0.07769225779997856
+          },
+          {
+            "bone": "RightForeArm",
+            "source_delta_from_start": 0.24648599022422477,
+            "target_delta_from_start": 0.24648599022422477
+          },
+          {
+            "bone": "RightHand",
+            "source_delta_from_start": 0.18067401641736633,
+            "target_delta_from_start": 0.18067401641736633
+          },
+          {
+            "bone": "RightLeg",
+            "source_delta_from_start": 0.15309621931703785,
+            "target_delta_from_start": 0.15309621931703785
+          },
+          {
+            "bone": "RightShoulder",
+            "source_delta_from_start": 0.129178150865729,
+            "target_delta_from_start": 0.129178150865729
+          },
+          {
+            "bone": "RightToeBase",
+            "source_delta_from_start": 0.00284714472031762,
+            "target_delta_from_start": 0.00284714472031762
+          },
+          {
+            "bone": "RightUpLeg",
+            "source_delta_from_start": 0.3740894975887755,
+            "target_delta_from_start": 0.3740894975887755
+          },
+          {
+            "bone": "Spine",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "Spine01",
+            "source_delta_from_start": 0.026012332956624844,
+            "target_delta_from_start": 0.026012332956624844
+          },
+          {
+            "bone": "Spine02",
+            "source_delta_from_start": 0.010585697604639104,
+            "target_delta_from_start": 0.010585697604639104
+          },
+          {
+            "bone": "neck",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          }
+        ],
+        "frame": 21,
+        "source_motion_total": 5.428285298473039,
+        "target_motion_total": 5.428293025762857
+      },
+      {
+        "bones": [
+          {
+            "bone": "Head",
+            "source_delta_from_start": 0.5572974982638625,
+            "target_delta_from_start": 0.5572970648648415
+          },
+          {
+            "bone": "Hips",
+            "source_delta_from_start": 0.6072845236601712,
+            "target_delta_from_start": 0.6072849223562214
+          },
+          {
+            "bone": "LeftArm",
+            "source_delta_from_start": 1.1433956195471555,
+            "target_delta_from_start": 1.1433956195471555
+          },
+          {
+            "bone": "LeftFoot",
+            "source_delta_from_start": 0.34870620982727174,
+            "target_delta_from_start": 0.3487068970263648
+          },
+          {
+            "bone": "LeftForeArm",
+            "source_delta_from_start": 0.014369111929217436,
+            "target_delta_from_start": 0.014369111929217436
+          },
+          {
+            "bone": "LeftHand",
+            "source_delta_from_start": 0.8441675058274617,
+            "target_delta_from_start": 0.8441680878154784
+          },
+          {
+            "bone": "LeftLeg",
+            "source_delta_from_start": 0.009911037060155654,
+            "target_delta_from_start": 0.009862807785162058
+          },
+          {
+            "bone": "LeftShoulder",
+            "source_delta_from_start": 0.3839669926242488,
+            "target_delta_from_start": 0.3839669926242488
+          },
+          {
+            "bone": "LeftToeBase",
+            "source_delta_from_start": 0.005736007886035966,
+            "target_delta_from_start": 0.005736007886035966
+          },
+          {
+            "bone": "LeftUpLeg",
+            "source_delta_from_start": 0.16396448191120558,
+            "target_delta_from_start": 0.16396302618789824
+          },
+          {
+            "bone": "RightArm",
+            "source_delta_from_start": 1.124630683584814,
+            "target_delta_from_start": 1.124630683584814
+          },
+          {
+            "bone": "RightFoot",
+            "source_delta_from_start": 0.257892159460227,
+            "target_delta_from_start": 0.25789308651492077
+          },
+          {
+            "bone": "RightForeArm",
+            "source_delta_from_start": 0.37367321957946553,
+            "target_delta_from_start": 0.37367386134652053
+          },
+          {
+            "bone": "RightHand",
+            "source_delta_from_start": 0.4726621132104311,
+            "target_delta_from_start": 0.4726621132104311
+          },
+          {
+            "bone": "RightLeg",
+            "source_delta_from_start": 0.30259575266020755,
+            "target_delta_from_start": 0.30259575266020755
+          },
+          {
+            "bone": "RightShoulder",
+            "source_delta_from_start": 0.08675886786545388,
+            "target_delta_from_start": 0.08675886786545388
+          },
+          {
+            "bone": "RightToeBase",
+            "source_delta_from_start": 0.009238723022986266,
+            "target_delta_from_start": 0.009212880344721432
+          },
+          {
+            "bone": "RightUpLeg",
+            "source_delta_from_start": 0.16773804767251624,
+            "target_delta_from_start": 0.16773804767251624
+          },
+          {
+            "bone": "Spine",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "Spine01",
+            "source_delta_from_start": 0.007627201571068196,
+            "target_delta_from_start": 0.007627201571068196
+          },
+          {
+            "bone": "Spine02",
+            "source_delta_from_start": 0.005694290883112685,
+            "target_delta_from_start": 0.005736007886035966
+          },
+          {
+            "bone": "neck",
+            "source_delta_from_start": 0.07067806649665447,
+            "target_delta_from_start": 0.07067469241028305
+          }
+        ],
+        "frame": 42,
+        "source_motion_total": 6.957988114543724,
+        "target_motion_total": 6.957953733089597
+      },
+      {
+        "bones": [
+          {
+            "bone": "Head",
+            "source_delta_from_start": 0.3637812053600373,
+            "target_delta_from_start": 0.3637798873219155
+          },
+          {
+            "bone": "Hips",
+            "source_delta_from_start": 1.343945287097047,
+            "target_delta_from_start": 1.3439450956056982
+          },
+          {
+            "bone": "LeftArm",
+            "source_delta_from_start": 1.2707318913736945,
+            "target_delta_from_start": 1.2707318913736945
+          },
+          {
+            "bone": "LeftFoot",
+            "source_delta_from_start": 0.2032899554276152,
+            "target_delta_from_start": 0.2032911302467606
+          },
+          {
+            "bone": "LeftForeArm",
+            "source_delta_from_start": 0.7616005732238127,
+            "target_delta_from_start": 0.7616008939689226
+          },
+          {
+            "bone": "LeftHand",
+            "source_delta_from_start": 0.399972199747303,
+            "target_delta_from_start": 0.3999727998267203
+          },
+          {
+            "bone": "LeftLeg",
+            "source_delta_from_start": 0.3772336694811031,
+            "target_delta_from_start": 0.37723303369919015
+          },
+          {
+            "bone": "LeftShoulder",
+            "source_delta_from_start": 0.6350224295496573,
+            "target_delta_from_start": 0.6350224295496573
+          },
+          {
+            "bone": "LeftToeBase",
+            "source_delta_from_start": 0.07221343947446507,
+            "target_delta_from_start": 0.07221343947446507
+          },
+          {
+            "bone": "LeftUpLeg",
+            "source_delta_from_start": 1.0137794989301812,
+            "target_delta_from_start": 1.0137797444893812
+          },
+          {
+            "bone": "RightArm",
+            "source_delta_from_start": 1.1129226486830632,
+            "target_delta_from_start": 1.1129224229868313
+          },
+          {
+            "bone": "RightFoot",
+            "source_delta_from_start": 0.3257671286517693,
+            "target_delta_from_start": 0.3257678637653275
+          },
+          {
+            "bone": "RightForeArm",
+            "source_delta_from_start": 0.9172794513837751,
+            "target_delta_from_start": 0.9172797206440266
+          },
+          {
+            "bone": "RightHand",
+            "source_delta_from_start": 0.5123642785022678,
+            "target_delta_from_start": 0.5123642785022678
+          },
+          {
+            "bone": "RightLeg",
+            "source_delta_from_start": 0.6708359115144874,
+            "target_delta_from_start": 0.6708366358298882
+          },
+          {
+            "bone": "RightShoulder",
+            "source_delta_from_start": 0.388317266696975,
+            "target_delta_from_start": 0.3883178845499336
+          },
+          {
+            "bone": "RightToeBase",
+            "source_delta_from_start": 0.05207157808107069,
+            "target_delta_from_start": 0.05207157808107069
+          },
+          {
+            "bone": "RightUpLeg",
+            "source_delta_from_start": 1.240997925643185,
+            "target_delta_from_start": 1.240998130666985
+          },
+          {
+            "bone": "Spine",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "Spine01",
+            "source_delta_from_start": 0.22296756681409638,
+            "target_delta_from_start": 0.22296756681409638
+          },
+          {
+            "bone": "Spine02",
+            "source_delta_from_start": 0.11799135748999531,
+            "target_delta_from_start": 0.11798933565564963
+          },
+          {
+            "bone": "neck",
+            "source_delta_from_start": 0.1931617480125517,
+            "target_delta_from_start": 0.1931617480125517
+          }
+        ],
+        "frame": 64,
+        "source_motion_total": 12.196247011138153,
+        "target_motion_total": 12.196247511065035
+      },
+      {
+        "bones": [
+          {
+            "bone": "Head",
+            "source_delta_from_start": 0.16464870015545371,
+            "target_delta_from_start": 0.16464870015545371
+          },
+          {
+            "bone": "Hips",
+            "source_delta_from_start": 1.5958709621993408,
+            "target_delta_from_start": 1.5958709621993408
+          },
+          {
+            "bone": "LeftArm",
+            "source_delta_from_start": 1.7926063761335946,
+            "target_delta_from_start": 1.7926063761335946
+          },
+          {
+            "bone": "LeftFoot",
+            "source_delta_from_start": 0.30747002728651857,
+            "target_delta_from_start": 0.307470805768979
+          },
+          {
+            "bone": "LeftForeArm",
+            "source_delta_from_start": 0.8301750679577746,
+            "target_delta_from_start": 0.8301756591708078
+          },
+          {
+            "bone": "LeftHand",
+            "source_delta_from_start": 0.0038447309992390337,
+            "target_delta_from_start": 0.0038447309992390337
+          },
+          {
+            "bone": "LeftLeg",
+            "source_delta_from_start": 0.38101312186935965,
+            "target_delta_from_start": 0.38101438096752627
+          },
+          {
+            "bone": "LeftShoulder",
+            "source_delta_from_start": 0.07901019071897249,
+            "target_delta_from_start": 0.07901320901383171
+          },
+          {
+            "bone": "LeftToeBase",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "LeftUpLeg",
+            "source_delta_from_start": 0.9792099076809453,
+            "target_delta_from_start": 0.9792094007063555
+          },
+          {
+            "bone": "RightArm",
+            "source_delta_from_start": 1.7086941662178299,
+            "target_delta_from_start": 1.7086946404358019
+          },
+          {
+            "bone": "RightFoot",
+            "source_delta_from_start": 0.07346409266566756,
+            "target_delta_from_start": 0.07346733869957338
+          },
+          {
+            "bone": "RightForeArm",
+            "source_delta_from_start": 0.8124925265528385,
+            "target_delta_from_start": 0.8124925265528385
+          },
+          {
+            "bone": "RightHand",
+            "source_delta_from_start": 0.00976563470130284,
+            "target_delta_from_start": 0.00976563470130284
+          },
+          {
+            "bone": "RightLeg",
+            "source_delta_from_start": 0.6595509432133051,
+            "target_delta_from_start": 0.6595509432133051
+          },
+          {
+            "bone": "RightShoulder",
+            "source_delta_from_start": 0.31727790330912076,
+            "target_delta_from_start": 0.3172794125284864
+          },
+          {
+            "bone": "RightToeBase",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "RightUpLeg",
+            "source_delta_from_start": 1.2947816892329778,
+            "target_delta_from_start": 1.2947820845499818
+          },
+          {
+            "bone": "Spine",
+            "source_delta_from_start": 0.0,
+            "target_delta_from_start": 0.0
+          },
+          {
+            "bone": "Spine01",
+            "source_delta_from_start": 0.06383136003421147,
+            "target_delta_from_start": 0.06383136003421147
+          },
+          {
+            "bone": "Spine02",
+            "source_delta_from_start": 0.051263958664836795,
+            "target_delta_from_start": 0.051263958664836795
+          },
+          {
+            "bone": "neck",
+            "source_delta_from_start": 0.30961047196396013,
+            "target_delta_from_start": 0.30961047196396013
+          }
+        ],
+        "frame": 85,
+        "source_motion_total": 11.43458183155725,
+        "target_motion_total": 11.434592596459428
+      }
+    ],
+    "source_motion_peak": 12.196247011138153,
+    "status": "pass",
+    "target_motion_peak": 12.196247511065035
+  },
+  "target_armature": "Armature.001",
+  "target_armature_world_scale": [
+    0.040840309113264084,
+    0.040840309113264084,
+    0.040840309113264084
+  ],
+  "target_driven_bones": [
+    "Head",
+    "Hips",
+    "LeftArm",
+    "LeftFoot",
+    "LeftForeArm",
+    "LeftHand",
+    "LeftLeg",
+    "LeftShoulder",
+    "LeftToeBase",
+    "LeftUpLeg",
+    "RightArm",
+    "RightFoot",
+    "RightForeArm",
+    "RightHand",
+    "RightLeg",
+    "RightShoulder",
+    "RightToeBase",
+    "RightUpLeg",
+    "Spine",
+    "Spine01",
+    "Spine02",
+    "neck"
+  ],
+  "target_source_sha256": "B0303611A1E8C46B1076747E849EA9156A8DC52AA3445F0FE7C827F0B03D2A35",
+  "unmapped_target_controls": {
+    "names": [
+      "head_end",
+      "headfront"
+    ],
+    "policy": "identity_local_transform_keys_at_start_and_end_inherit_animated_parent"
+  },
+  "warnings": []
+}

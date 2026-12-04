@@ -1,0 +1,3219 @@
+{
+  "schema": 1,
+  "decision": "K116",
+  "owner": "tools/content/population_targets.mjs writes `realms` and `totals` from `design` and the written map (node tools/content/population_targets.mjs --write); edit `design` by hand, never `realms`",
+  "note": "The living people of Aoaz at the start of play (owner decision K116, 9 November 2026): the further north, the fewer; Zol's Mistake and the black islands almost empty, some states at 0; the East's great river and lake realms at the scale of the world's greatest; the Middle Lands dense and Aenor among the most populous realms of men. A state's manpower in history/states is its living people. The dead of Volgan and Zol are not counted (they are raised by mechanics). Region totals are design; realm totals share each region by the land's capacity (terrain, rivers, lake and sea shores, latitude, snow, people) unless lore fixes a realm; states share their realm by the same capacity. Reasoning and departures from the dossiers: docs/specs/02_lore/07_demography_and_settlement.md section 11.",
+  "design": {
+    "worldTotal": 646280000,
+    "regions": {
+      "east_lands": {
+        "total": 517028000,
+        "why": "The great river and lake civilisations of Aoaz at the scale of the world’s greatest (owner, K116 review of 9 November 2026: “bigger east”, the largest realms at 50 to 100 million): the Hot Lake shore, the river valleys of the rift, the oasis strings. The East holds 28% of the land and about four-fifths of the people. Answer 133 (22 November 2026): the regions follow the land, and each realm keeps its reviewed number, so this total is the sum of its realms’ numbers: Miaed, Zaahduum, Yaalkhoor and Dwaarqaad come in east of the Hardtmuth crest; Ghurgorak leaves for the Magical Lands, Hardfich and Luthuus for the South Lands."
+      },
+      "middle_lands": {
+        "total": 30999000,
+        "why": "The warm, twice-harvested plain round the Great Lake after seventeen centuries of peace: the densest land of the west of the world (dossier 21.65 million, raised with the new world scale; K116 \"the Middle Lands are dense\"). Answer 133 (22 November 2026): the regions follow the land, and each realm keeps its reviewed number, so this total is the sum of its realms’ numbers: Kingson, Skribik, Korrazek and Modhi Rodirik, east of the Wall’s crest, leave for the Magical Lands."
+      },
+      "west_lands": {
+        "total": 22039000,
+        "why": "Temperate hills and river plains, thin toward the Cold Lands neck in the north and thickly peopled on the warm southern peninsulas and coasts (owner, K116 review; dossier 8.2 million). Answer 133 (22 November 2026): the regions follow the land, and each realm keeps its reviewed number, so this total is the sum of its realms’ numbers: Worlond, Ulvark and Glimkit, south of the Long Ice, come in from the Cold Lands.",
+        "south": {
+          "fromRow": 1300,
+          "factor": 3,
+          "why": "The southern West Lands (owner, K116 review: “west lands southern realms should also have more people”): the warm, wet peninsulas of Corogon, Varnondor and Kradlon, the Girdon-to-Buldor river country and the guild ports on the Blue Sea and the Kradlon Sea, with two harvests on the coast, olives and vines on the southern slopes and fishing in every bay (west_lands.md 2, 4). A realm whose land lies on average at or south of map row 1,300 weighs three times more; the realms north of it keep their numbers."
+        }
+      },
+      "south_lands": {
+        "total": 20863000,
+        "why": "The great desert of South-Earth holds people only on its rivers and oases, but its rivers are long and old: Miaed’s and Wahatud’s valleys are river kingdoms of the sand, each a green ribbon of fields and towns, and the open dune sea holds almost no one (owner, K116 review: “also south”; dossier 0.67 million). Miaed stays under Aenor. Answer 133 (22 November 2026): the regions follow the land, and each realm keeps its reviewed number, so this total is the sum of its realms’ numbers: the South Lands end at the Hardtmuth crest; Miaed and the Noris desert realms leave for the East, Hardfich, Luthuus and Olen come in."
+      },
+      "north_lands": {
+        "total": 3000000,
+        "why": "North of the strait and a quarter under snow: thin (K116; dossier 3.9 million)."
+      },
+      "dark_lands": {
+        "total": 3000000,
+        "why": "Mountains, forest and volcano country, but orcs and goblins are many where they live (dossier 1.6 million, raised for the orc and goblin holds)."
+      },
+      "lands_of_the_sun": {
+        "total": 1172900,
+        "why": "Sun-blessed fields held mostly by the few, long-lived Sunhot elves; Goodin's men are the most of them (dossier 1.96 million). Answer 133 (22 November 2026): the regions follow the land, and each realm keeps its reviewed number, so this total is the sum of its realms’ numbers: the Lands of the Sun are the Sunhot mainland; Elvana, Soyano, the Lunts, Ihuj and Tariyyan go to the Islands of the South, Sang Tilu to Maelwen’s Isles."
+      },
+      "cold_lands": {
+        "total": 1728200,
+        "why": "The largest landmass and the emptiest of the living lands: farms only on the southern coasts and valleys, the interior and the far north almost no one (K116; dossier 10.5 million, revised there to 2.5 million, cut further). Answer 133 (22 November 2026): the regions follow the land, and each realm keeps its reviewed number, so this total is the sum of its realms’ numbers: Worlond, Ulvark and Glimkit go to the West Lands; Poolho’s cold north isle comes in."
+      },
+      "ember_lands": {
+        "total": 2102000,
+        "why": "Volcanic ash makes the richest soil of the south once it weathers: Mirolon’s lake country and swamp, the coast freeholds and Olen’s fields are thickly farmed, and Volgan’s dominion keeps great numbers of living thralls, orc broods and labourers (owner, K116 review: “ember lands should have much more”; dossier 1.9 million). Answer 133 (22 November 2026): the regions follow the land, and each realm keeps its reviewed number, so this total is the sum of its realms’ numbers: the Ember Lands are Vez and the Nether; the Mirolon peninsula goes to the Magical Lands and Olen to the South Lands."
+      },
+      "tritons_islands": {
+        "total": 1453800,
+        "why": "Harbour towns and chart-houses on cool, gale-swept isles (dossier 1.2 million). Answer 133 (22 November 2026): the regions follow the land, and each realm keeps its reviewed number, so this total is the sum of its realms’ numbers: Maelwen’s Isles are the tornado isles; Poolho leaves for the Cold Lands and Sang Tilu comes in."
+      },
+      "islands_of_the_south": {
+        "total": 30966100,
+        "why": "Warm volcanic islands with two harvests of rice and endless fish, terraced to the ridges: as thickly peopled as any land outside the East (owner, K116 review: “like populated indonesia”; dossier 1.0 million). Answer 133 (22 November 2026): the regions follow the land, and each realm keeps its reviewed number, so this total is the sum of its realms’ numbers: the Sun’s island realms come in."
+      },
+      "magical_lands": {
+        "total": 11908000,
+        "why": "Elven groves of few, long-lived folk; the men of Worshipdom and Luv-zhise are most of the region's people (dossier about 0.7 million). Answer 133 (22 November 2026): the regions follow the land, and each realm keeps its reviewed number, so this total is the sum of its realms’ numbers: Kingson, Skribik, Korrazek, Modhi Rodirik, Ghurgorak and the Mirolon peninsula (Mirolon, Halia, Krittik, Mohelin, Vengaron) come in."
+      },
+      "zols_mistake": {
+        "total": 20000,
+        "why": "Black wasteland: some 15,000 fisher-folk on the outer black isles and Furviatlon, at most a town; the dead are not counted (zols_mistake.md, revised 20,000)."
+      }
+    },
+    "density": {
+      "note": "Relative people per pixel of land before the factors. Urban provinces are towns and cities.",
+      "terrain": {
+        "plains": 1,
+        "urban": 2,
+        "hills": 0.5,
+        "forest": 0.22,
+        "marsh": 0.15,
+        "mountain": 0.08,
+        "desert": 0.015,
+        "unknown": 0.3
+      },
+      "river": {
+        "desert": 14,
+        "plains": 2,
+        "other": 1.6,
+        "note": "A province with river pixels: a river in the desert is a green valley in the sand, many times the dune sea; on a plain it doubles the farms."
+      },
+      "lakeShore": 1.6,
+      "seaCoast": 1.25,
+      "snowCut": 0.9,
+      "latitude": {
+        "zero": 150,
+        "full": 1300,
+        "power": 1.6,
+        "floor": 0.01,
+        "note": "Rows of the 5,120 x 2,560 map, 0 at the north edge: no one from the row `zero` northward (but `floor`), full from the row `full` (the Middle Lands' north shore) southward. Row 870 (the North Lands) gives 0.47, row 440 (the Cold Lands) 0.11, row 250 (Zol's Mistake) 0.03."
+      }
+    },
+    "peoples": {
+      "note": "A people's density relative to men on the same ground. The great peoples of the kit: elves few, giants and dragons very few, orcs and goblins many where they live. The peoples of the roster additions take their kind's people per state in data/additions_content.json over men's 120,000, unless noted. Demons count with the thralls of their houses (ember_lands.md 3).",
+      "factor": {
+        "men": 1,
+        "dwarves": 0.45,
+        "gnomes": 0.35,
+        "small_folk": 0.7,
+        "goblins": 1,
+        "dwarf_goblins": 0.8,
+        "orcs": 0.9,
+        "trolls": 0.15,
+        "elves": 0.08,
+        "dark_elves": 0.08,
+        "sun_elves": 0.12,
+        "mycids": 0.1,
+        "giants": 0.03,
+        "yeti": 0.06,
+        "ents": 0.02,
+        "tree_people": 0.01,
+        "demons": 0.15,
+        "devils": 0.05,
+        "the_dead": 0.03,
+        "rokas_people": 0.05,
+        "kuthar": 0.25,
+        "nyelith": 0.17,
+        "taxum": 0.12,
+        "chalgwyn": 0.05,
+        "koldrok": 0.12,
+        "tiruun": 0.03,
+        "groonar": 0.03,
+        "arcanists": 0.03,
+        "gwyrrith": 0.21,
+        "streimai": 0.25,
+        "ulazek": 0.1,
+        "meqqar": 0.12,
+        "venkir": 0.12,
+        "iselwen": 0.04,
+        "nuurlen": 0.08,
+        "baazir": 0.05,
+        "nurioth": 0.21,
+        "suunaq": 0.17,
+        "zhavesh": 0.08,
+        "hoolshiin": 0.025,
+        "selaar": 0.12,
+        "ushkaal": 0.17,
+        "rundhrem": 0.25,
+        "lumwen": 0.17,
+        "tzurkan": 0.12,
+        "esiroth": 0.29,
+        "dunorar": 0.025,
+        "chorwyn": 0.17,
+        "ulvkarn": 0.12,
+        "rudthel": 0.07,
+        "tzorrin": 0.03,
+        "kaar": 0.04,
+        "shemaar": 0.03,
+        "gektor": 0.04
+      },
+      "highland": [
+        "dwarves",
+        "dwarf_goblins",
+        "gnomes",
+        "goblins",
+        "orcs",
+        "trolls",
+        "koldrok",
+        "yeti",
+        "rundhrem",
+        "groonar",
+        "tiruun",
+        "dunorar",
+        "kaar",
+        "tzurkan",
+        "venkir"
+      ],
+      "highlandDensity": {
+        "mountain": 0.3,
+        "hills": 0.6
+      },
+      "woodland": [
+        "elves",
+        "ents",
+        "tree_people",
+        "mycids",
+        "chalgwyn",
+        "nuurlen",
+        "lumwen",
+        "chorwyn",
+        "iselwen",
+        "trolls",
+        "ulvkarn"
+      ],
+      "woodlandForest": 0.7
+    },
+    "climate": {
+      "WOQ": {
+        "factor": 0.08,
+        "why": "The white snow coast of the East faces the Kusmeel: sealers and lake hamlets, not farms (east_lands.md 3)."
+      },
+      "VND": {
+        "factor": 0.5,
+        "why": "The Vindael arm reaches south but keeps the Cold Lands' winter (cold_lands.md 3: about 40,000)."
+      },
+      "NAA": {
+        "factor": 0.6,
+        "why": "The northern coast plain of the East lies under the Kusmeel's cold wind."
+      }
+    },
+    "blend": {
+      "dossier": 0.55,
+      "note": "The weight of the regional dossiers’ figures against the map’s capacity in each realm’s share of its region (a geometric blend)."
+    },
+    "lore": {
+      "AEN": {
+        "share": 0.594338,
+        "why": "Two-fifths of the Middle Lands and the most populous realm of men outside the East's great river crowns (demography spec 1; middle_lands.md 3.2; K116). The Vale and the north shore are the densest land of the map, so Aenor's states are small and many. K128: Skurmoroth took 212,500 of its people with the southern Gigantic pastures, so its share is 0.41356. K143 and K162: Leimon, Arcedor, Infous and Eronola start inside it with Kilinti's arm round Parim, so its share is 0.56134. K180: Naizim and Gaeletanon start Konori's and Kunhrim's, so its share is 0.5583. K133: the Middle Lands lose the realms east of the Wall’s crest and Aenor keeps its number, so its share is 0.586916."
+      },
+      "ANR": {
+        "total": 1500,
+        "why": "The Baelim, a slow, huge tree-people; no men live inside the forest (middle_lands.md 3.2)."
+      },
+      "DLN": {
+        "total": 37000,
+        "why": "A few demons ruling thralls, orc and goblin labourers and men of the old coast (ember_lands.md 3)."
+      },
+      "GAA": {
+        "total": 135000,
+        "why": "Gala’s elves (lands_of_the_sun.md); its named host of 4 divisions keeps the share of its people it had before K116."
+      },
+      "HIR": {
+        "total": 158000,
+        "why": "About 8,000 giants, 90,000 small folk in the valleys and 60,000 herders on the Grano (hirolon.md 3.2)."
+      },
+      "KHO": {
+        "total": 37000,
+        "why": "A few demons ruling thralls, orc and goblin labourers and men of the old coast (ember_lands.md 3)."
+      },
+      "KIL": {
+        "total": 75000,
+        "why": "About 2,500 ents and 72,500 men in the forest clearings (middle_lands.md 3.2)."
+      },
+      "MAG": {
+        "total": 70600,
+        "why": "The Magical Forest’s elves, few and deathless (magical_lands.md 3.2); its named host of 12 divisions keeps the share of its people it had before K116. K128: lowered with the provinces it gave to the new realms of border revision 3."
+      },
+      "MLK": {
+        "total": 200000,
+        "why": "Coldor’s rival keeps its forts manned and its oath-companies in arms (cold_lands.md 5); its named host of 10 divisions (forces_templates.json) needs a people of this size. The far north of its land holds almost no one: its people live in the forts and on the east side of the Ormolak valley. Fewer than the dossier’s 300,000 (K116)."
+      },
+      "NET": {
+        "total": 36000,
+        "why": "Some 6,000 demons of the houses and about 30,000 thralls (nether.md)."
+      },
+      "NEZ": {
+        "total": 74000,
+        "why": "About 2,500 demons ruling thralls, orc and goblin labourers and men of the old coast (ember_lands.md 3)."
+      },
+      "NIV": {
+        "total": 3000,
+        "why": "The ice giants (cold_lands.md 3)."
+      },
+      "PUV": {
+        "total": 1500000,
+        "why": "The living of Volgan’s realm: the orcs, goblins, trolls and ogres of his hosts under demon captains (K112), their broods, and the thralls who feed them (ember_lands.md 3); the dead are not counted."
+      },
+      "TRO": {
+        "total": 600,
+        "why": "Trolls are few (dark_lands.md 3)."
+      },
+      "ZOL": {
+        "total": 20000,
+        "why": "Some 15,000 fisher-folk on the outer black isles and Furviatlon (zols_mistake.md)."
+      },
+      "SKB": {
+        "total": 161500,
+        "why": "The people of the provinces it took in border revision 3: KIN 161500."
+      },
+      "NRV": {
+        "total": 47600,
+        "why": "The people of the provinces it took in border revision 3: NOH 47600."
+      },
+      "SKO": {
+        "total": 438100,
+        "why": "The people of the provinces it took in border revision 3: DNL 1500, HNH 204600, AEN 212500, PAZ 19500."
+      },
+      "UNS": {
+        "total": 5100,
+        "why": "The people of the provinces it took in border revision 3: ANE 5100."
+      },
+      "KVT": {
+        "total": 8500,
+        "why": "The people of the provinces it took in border revision 3: ANE 8500."
+      },
+      "NTL": {
+        "total": 11800,
+        "why": "The people of the provinces it took in border revision 3: ANE 11000, MIH 700."
+      },
+      "ZRG": {
+        "total": 9500,
+        "why": "The people of the provinces it took in border revision 3: ANE 9500."
+      },
+      "NMR": {
+        "total": 6700,
+        "why": "The people of the provinces it took in border revision 3: ANE 2100, LCC 4600."
+      },
+      "LVF": {
+        "total": 36000,
+        "why": "The people of the provinces it took in border revision 3: ANE 5400, MAG 30700."
+      },
+      "LNW": {
+        "total": 31100,
+        "why": "The people of the provinces it took in border revision 3: THY 22400, ISM 3900, LCC 4900."
+      },
+      "LBH": {
+        "total": 19100,
+        "why": "The people of the provinces it took in border revision 3: ISM 3900, LCC 15200."
+      },
+      "VDN": {
+        "total": 25900,
+        "why": "The people of the provinces it took in border revision 3: LCC 5300, MAG 17300, LUV 3300."
+      },
+      "RIX": {
+        "total": 13800,
+        "why": "The people of the provinces it took in border revision 3: ANE 9700, MAG 4100."
+      },
+      "ELL": {
+        "total": 30400,
+        "why": "The people of the provinces it took in border revision 3: MAG 30400."
+      },
+      "GLT": {
+        "total": 24700,
+        "why": "The people of the provinces it took in border revision 3: MAG 14300, LUV 10400."
+      },
+      "GLR": {
+        "total": 18100,
+        "why": "The people of the provinces it took in border revision 3: MAG 12700, MSH 5400."
+      },
+      "KOA": {
+        "total": 3000,
+        "why": "Korasuna, the shell-folk's one realm: a few thousand (islands_of_the_south.md); the lead, 28 November 2026: answer 299 (each strange people's one realm small and insignificant) and answer 261 (giants few) are newer than the K116 review and win"
+      },
+      "NIP": {
+        "total": 30000,
+        "why": "Nipalawun, the one sea folk, remote: about 30,000 (islands_of_the_south.md; FRAME 5); the lead, 28 November 2026: answer 299 (each strange people's one realm small and insignificant) and answer 261 (giants few) are newer than the K116 review and win"
+      },
+      "LAI": {
+        "total": 3000,
+        "why": "Laisura, the satyrs: a few thousand (lands_of_the_sun.md; FRAME 5); the lead, 28 November 2026: answer 299 (each strange people's one realm small and insignificant) and answer 261 (giants few) are newer than the K116 review and win"
+      },
+      "FIL": {
+        "total": 400,
+        "why": "Filion, a lich and its wreckers: about four hundred (magical_lands.md; FRAME 5, one lich); the lead, 28 November 2026: answer 299 (each strange people's one realm small and insignificant) and answer 261 (giants few) are newer than the K116 review and win"
+      },
+      "MAS": {
+        "total": 800,
+        "why": "Maruunos, the giants of the Giant Forest: about 800 (dark_lands.md; K66); the lead, 28 November 2026: answer 299 (each strange people's one realm small and insignificant) and answer 261 (giants few) are newer than the K116 review and win"
+      },
+      "ULW": {
+        "total": 10000,
+        "why": "Ulw-Moruk, the skin-changers' one realm: about 10,000 (west_lands.md; answer 40); the lead, 28 November 2026: answer 299 (each strange people's one realm small and insignificant) and answer 261 (giants few) are newer than the K116 review and win"
+      },
+      "MDK": {
+        "total": 3000,
+        "why": "Medek, a small pedlars' post of dwarf goblins: about 3,000 (magical_lands.md); the lead, 28 November 2026: answer 299 (each strange people's one realm small and insignificant) and answer 261 (giants few) are newer than the K116 review and win"
+      },
+      "GLM": {
+        "total": 4000,
+        "why": "Glimzit, a small warren of goblins at the Warm Springs: about 4,000 (cold_lands.md); the lead, 28 November 2026: answer 299 (each strange people's one realm small and insignificant) and answer 261 (giants few) are newer than the K116 review and win"
+      },
+      "YLK": {
+        "total": 3000,
+        "why": "Yaalkhoor, the maze keepers on one state: a few thousand (east_lands.md); the lead, 28 November 2026: answer 299 (each strange people's one realm small and insignificant) and answer 261 (giants few) are newer than the K116 review and win"
+      },
+      "HLS": {
+        "total": 5000,
+        "why": "Hailasang, the pool-keepers of the Good Volcanoes, men since answer 299: about 5,000 (lands_of_the_sun.md); the lead, 28 November 2026: answer 299 (each strange people's one realm small and insignificant) and answer 261 (giants few) are newer than the K116 review and win"
+      },
+      "BLO": {
+        "floor": true,
+        "why": "The Bloody Forest is a beast host with no people of its own (answer 116; the Canon Policy): it holds the realm floor, the least a realm with land may hold. the lead, 28 November 2026: answer 299 (each strange people's one realm small and insignificant) and answer 261 (giants few) are newer than the K116 review and win"
+      }
+    },
+    "dossier": {
+      "ADE": 300000,
+      "AEN": 11900000,
+      "ALR": 2396600,
+      "ANE": 50000,
+      "ANR": 1500,
+      "AUT": 100000,
+      "AZA": 760500,
+      "BEN": 50000,
+      "BLD": 620000,
+      "BLK": 200000,
+      "BLN": 80000,
+      "BLO": 90000,
+      "BOR": 50000,
+      "BRR": 85000,
+      "BRT": 50000,
+      "BRU": 40000,
+      "BUN": 60000,
+      "CLD": 820000,
+      "CRG": 950000,
+      "CUR": 40000,
+      "DAK": 60000,
+      "DLB": 2115400,
+      "DLN": 37000,
+      "DND": 250000,
+      "DNL": 5000,
+      "DOB": 120000,
+      "DOL": 200000,
+      "DRA": 760500,
+      "DRE": 40000,
+      "DRK": 40000,
+      "DUL": 150000,
+      "DUN": 50000,
+      "EEK": 600000,
+      "ELD": 8000,
+      "ELV": 164000,
+      "ENH": 250000,
+      "ERC": 1253600,
+      "FEA": 250000,
+      "FNG": 80000,
+      "FOT": 300000,
+      "FRE": 1250000,
+      "GAA": 135000,
+      "GHH": 15000,
+      "GIR": 600000,
+      "GLI": 15000,
+      "GNW": 1450000,
+      "GOF": 4000,
+      "GOL": 500000,
+      "GOO": 300000,
+      "GRO": 30000,
+      "HAL": 355700,
+      "HEO": 250000,
+      "HER": 700000,
+      "HIR": 100000,
+      "HLD": 80000,
+      "HLN": 80000,
+      "HNH": 560000,
+      "HOO": 400,
+      "HOR": 220000,
+      "HRA": 50000,
+      "HRR": 55000,
+      "HWN": 180000,
+      "IGA": 82000,
+      "IHU": 217000,
+      "KAM": 40000,
+      "KEA": 120000,
+      "KER": 250000,
+      "KHO": 37000,
+      "KIL": 75000,
+      "KIN": 420000,
+      "KLU": 120000,
+      "KON": 530000,
+      "KRA": 750000,
+      "KRS": 599100,
+      "KUN": 60000,
+      "KVI": 50000,
+      "LAB": 850000,
+      "LCC": 60000,
+      "LEN": 20000,
+      "LER": 1200000,
+      "LIG": 552000,
+      "LUV": 80000,
+      "MAG": 180000,
+      "MIA": 200000,
+      "MIE": 480000,
+      "MIR": 800000,
+      "MLK": 300000,
+      "MOA": 838800,
+      "MOO": 200000,
+      "MOS": 829600,
+      "MSH": 12000,
+      "MUS": 60000,
+      "NAA": 737400,
+      "NAN": 59300,
+      "NAR": 80000,
+      "NET": 36000,
+      "NEZ": 74100,
+      "NIV": 3000,
+      "NLR": 15000,
+      "NND": 90000,
+      "NOL": 1040000,
+      "NRS": 1769800,
+      "OBM": 483900,
+      "OLE": 237100,
+      "OLO": 12000,
+      "OMR": 50000,
+      "ORA": 221300,
+      "ORH": 300000,
+      "ORW": 60000,
+      "OST": 1917200,
+      "OXU": 9000,
+      "PAZ": 1250000,
+      "PLL": 120000,
+      "PLO": 1253600,
+      "PLT": 60000,
+      "PON": 530000,
+      "POT": 50000,
+      "PRT": 90000,
+      "PUV": 300000,
+      "RAE": 250000,
+      "REN": 300000,
+      "RHA": 193600,
+      "SAO": 500000,
+      "SDE": 60000,
+      "SEI": 70000,
+      "SEL": 1900000,
+      "SFT": 1110000,
+      "SKR": 60000,
+      "SNT": 60000,
+      "SOY": 217000,
+      "STA": 2885100,
+      "TES": 55000,
+      "THN": 400000,
+      "TIR": 45000,
+      "TLV": 400000,
+      "TOL": 200000,
+      "TOR": 144000,
+      "TRO": 600,
+      "VER": 120000,
+      "VES": 2000,
+      "VND": 40000,
+      "VRN": 650000,
+      "WAH": 190000,
+      "WEN": 600000,
+      "WER": 550000,
+      "WIL": 30000,
+      "WND": 80000,
+      "WOQ": 250000,
+      "WOR": 150000,
+      "WRL": 160000,
+      "XIS": 120000,
+      "YAV": 6000,
+      "YEI": 25000,
+      "YEN": 144000,
+      "YON": 150000,
+      "ZOL": 20000
+    },
+    "dossierNote": "The population of each of the first 155 realms as the regional dossiers set it (roster of 24 October 2026, before K116); a frozen input of the blend, not the result.",
+    "realmFloor": {
+      "perState": 200,
+      "min": 1000,
+      "note": "No realm with land holds fewer than max(min, perState x its states): a realm keeps a court, a muster and its seat, however poor its land."
+    }
+  },
+  "spreading": {
+    "rule": "A realm’s total is spread over its states as a settled country (`settlement`): every state holds at least `minState` people (or the realm total divided by its states, if less); of the rest, a rural part follows the states’ capacity (the density rule of `design`) and a town part (the region’s `urbanShare`) follows their victory points, each value raised to `vpPower` and the capital’s weighed `capitalWeight` times; the capital then holds at least `capitalLead` times the next most populous state. In `zeroRegions` the seat in `seats` takes its number first, and a state whose share by capacity would be under `zeroBelow` people holds 0 (marked in the call); vanilla never writes a state under 10, so 0 is checked in game before it ships, and if the engine refuses it, the zero states take `zeroFallback` instead. Values round to 10 and the rounding remainder goes to the capital, so a realm’s states sum to its total. Run node tools/content/population_targets.mjs --states <modRoot> --call <file> after a map write: it writes one update_states operation with { stateId, changes: { manpower } } for every owned state.",
+    "minState": 200,
+    "zeroRegions": [
+      "zols_mistake"
+    ],
+    "zeroBelow": 150,
+    "zeroFallback": 10,
+    "zeroRefused": {
+      "date": "2026-11-14",
+      "evidence": "The isolated Linux run of 3b02ead23 logged \"State #N has no people living in it.\" for the 95 states of Zol held at 0 (C:/zlog/linux_error_diag.log); vanilla writes no state at 0. The zero states hold zeroFallback."
+    },
+    "seats": {
+      "ZOL": 5000
+    },
+    "settlement": {
+      "note": "How a realm reads as a settled country (owner, 9 November 2026: “in aenor there are clearly states with more people and states with less”): a rural part follows the land, a town part follows the victory points the map places at its towns and cities, and the capital leads.",
+      "urbanShare": {
+        "default": 0.1,
+        "middle_lands": 0.18,
+        "east_lands": 0.15,
+        "south_lands": 0.25,
+        "west_lands": 0.12,
+        "north_lands": 0.1,
+        "islands_of_the_south": 0.1,
+        "ember_lands": 0.1,
+        "lands_of_the_sun": 0.08,
+        "tritons_islands": 0.15,
+        "dark_lands": 0.06,
+        "cold_lands": 0.06,
+        "magical_lands": 0.05
+      },
+      "urbanShareRealm": {
+        "KIN": 0.18,
+        "MIR": 0.1
+      },
+      "urbanShareRealmNote": "A realm with a town share of its own, over its region's (answer 133, the lead's ruling of 22 November 2026): Kingson and Mirolon moved to the Magical Lands, whose 5% is for the elven groves, and keep the shares of the lands they left (the Middle Lands' 18%, the Ember Lands' 10%).",
+      "urbanNote": "The share of a realm’s people living in its towns and cities, by region (demography spec section 1 urban shares, raised for the larger world): the lake and river towns of the Middle Lands, the East and the desert rivers, where the sand leaves the people nowhere but the towns; fewer in the north, the orc holds and the elven groves.",
+      "vpPower": 1,
+      "capitalWeight": 1,
+      "capitalLead": 1.3,
+      "vpBase": 4
+    },
+    "categories": {
+      "note": "A state’s category follows its people (the lead, 9 November 2026). The map tool set the categories from its own population model, which K116 replaced, so a state of a million could be rural and a state of 8,000 a town. Within each realm the realm’s own categories go to its states by rank of people, the most populous taking the highest, so every realm keeps exactly its count of each category and its building slots. A state that falls below the slot buildings it holds gives up the excess to a state of the same realm with a free slot (first the states that rose a category; dockyards only to a coastal state), so every realm keeps its building totals. Whether the populous East should hold more slots is an economy question outside this rule. The map lane writes categories and buildings with --categories, after the manpower.",
+      "order": [
+        "wasteland",
+        "enclave",
+        "tiny_island",
+        "pastoral",
+        "small_island",
+        "rural",
+        "large_island",
+        "town",
+        "large_town",
+        "city",
+        "large_city",
+        "metropolis",
+        "megalopolis"
+      ],
+      "slots": {
+        "wasteland": 0,
+        "enclave": 0,
+        "tiny_island": 0,
+        "pastoral": 1,
+        "small_island": 1,
+        "rural": 2,
+        "large_island": 3,
+        "town": 4,
+        "large_town": 5,
+        "city": 6,
+        "large_city": 8,
+        "metropolis": 10,
+        "megalopolis": 12
+      },
+      "slotsNote": "local_building_slots of the base game’s common/state_category (the mod does not override them); state modifiers that add slots are not counted.",
+      "sharedBuildings": [
+        "industrial_complex",
+        "arms_factory",
+        "dockyard",
+        "synthetic_refinery",
+        "fuel_silo",
+        "rocket_site",
+        "nuclear_reactor"
+      ],
+      "coastalBuildings": [
+        "dockyard"
+      ]
+    }
+  },
+  "realms": {
+    "ABY": {
+      "key": "abyss",
+      "name": "The Abyss",
+      "region": "ember_lands",
+      "people": "rokas_people",
+      "total": 31000,
+      "basis": "geography"
+    },
+    "ADE": {
+      "key": "adel",
+      "name": "Adel",
+      "region": "tritons_islands",
+      "people": "men",
+      "total": 224000,
+      "basis": "geography and dossier"
+    },
+    "AEL": {
+      "key": "aelisiel",
+      "name": "Aelisiel",
+      "region": "magical_lands",
+      "people": "chalgwyn",
+      "total": 5200,
+      "basis": "geography"
+    },
+    "AEN": {
+      "key": "aenor",
+      "name": "Aenor",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 18423880,
+      "basis": "lore share",
+      "why": "K143 and K162: Leimon, Arcedor, Infous and Eronola start inside Aenor with Kilinti's arm round Parim, their people with them. K180: Naizim and Gaeletanon start Konori's and Kunhrim's.",
+      "k128": "Gave 212500 people with the provinces of the new realms of border revision 3."
+    },
+    "ALN": {
+      "key": "alangsol",
+      "name": "Alangsol",
+      "region": "lands_of_the_sun",
+      "people": "baazir",
+      "total": 13300,
+      "basis": "geography"
+    },
+    "ALR": {
+      "key": "alerhia",
+      "name": "Alerhia",
+      "region": "east_lands",
+      "people": "men",
+      "total": 40005200,
+      "basis": "geography and dossier"
+    },
+    "ANE": {
+      "key": "andos_enda",
+      "name": "Andos Enda",
+      "region": "magical_lands",
+      "people": "elves",
+      "total": 19900,
+      "basis": "geography and dossier",
+      "k128": "Gave 51300 people with the provinces of the new realms of border revision 3."
+    },
+    "ANR": {
+      "key": "aenor_forest",
+      "name": "Aenor Forest",
+      "region": "middle_lands",
+      "people": "tree_people",
+      "total": 1500,
+      "basis": "lore",
+      "why": "The Baelim, a slow, huge tree-people; no men live inside the forest (middle_lands.md 3.2)."
+    },
+    "ARO": {
+      "key": "arcedor",
+      "name": "Arcedor",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 0,
+      "basis": "landless",
+      "why": "K143, K161 and K162: Arcedor starts inside Aenor (its state 639 went to Selen)."
+    },
+    "ASH": {
+      "key": "ashnuur",
+      "name": "Ashnuur",
+      "region": "south_lands",
+      "people": "nurioth",
+      "total": 261000,
+      "basis": "geography"
+    },
+    "ATS": {
+      "key": "atssuun",
+      "name": "Atssuun",
+      "region": "south_lands",
+      "people": "suunaq",
+      "total": 241000,
+      "basis": "geography"
+    },
+    "AUO": {
+      "key": "austoklevo",
+      "name": "Austoklevo",
+      "region": "tritons_islands",
+      "people": "ulazek",
+      "total": 30000,
+      "basis": "geography"
+    },
+    "AUT": {
+      "key": "austklev",
+      "name": "Austklev",
+      "region": "cold_lands",
+      "people": "men",
+      "total": 136900,
+      "basis": "geography and dossier"
+    },
+    "AZA": {
+      "key": "azano",
+      "name": "Azano",
+      "region": "east_lands",
+      "people": "men",
+      "total": 14226300,
+      "basis": "geography and dossier"
+    },
+    "BAU": {
+      "key": "brakurg",
+      "name": "Brakurg",
+      "region": "dark_lands",
+      "people": "orcs",
+      "total": 158100,
+      "basis": "geography"
+    },
+    "BEK": {
+      "key": "brekund",
+      "name": "Brekund",
+      "region": "middle_lands",
+      "people": "dwarves",
+      "total": 36500,
+      "basis": "geography"
+    },
+    "BEN": {
+      "key": "benan",
+      "name": "Benan",
+      "region": "tritons_islands",
+      "people": "men",
+      "total": 140000,
+      "basis": "geography and dossier"
+    },
+    "BLD": {
+      "key": "buldor",
+      "name": "Buldor",
+      "region": "west_lands",
+      "people": "men",
+      "total": 1795900,
+      "basis": "geography and dossier, southern"
+    },
+    "BLK": {
+      "key": "blackton",
+      "name": "Blackton",
+      "region": "dark_lands",
+      "people": "men",
+      "total": 402300,
+      "basis": "geography and dossier"
+    },
+    "BLN": {
+      "key": "belonton",
+      "name": "Belonton",
+      "region": "dark_lands",
+      "people": "orcs",
+      "total": 227100,
+      "basis": "geography and dossier"
+    },
+    "BLO": {
+      "key": "bloody_forest",
+      "name": "Bloody Forest",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 3600,
+      "basis": "lore: the realm floor"
+    },
+    "BLU": {
+      "key": "bethulun",
+      "name": "Bethu-Lun",
+      "region": "west_lands",
+      "people": "chalgwyn",
+      "total": 97700,
+      "basis": "geography, southern"
+    },
+    "BOR": {
+      "key": "bordon",
+      "name": "Bordon",
+      "region": "dark_lands",
+      "people": "orcs",
+      "total": 103100,
+      "basis": "geography and dossier"
+    },
+    "BRR": {
+      "key": "burrikkrit",
+      "name": "Burrikkrit",
+      "region": "magical_lands",
+      "people": "goblins",
+      "total": 395500,
+      "basis": "geography and dossier"
+    },
+    "BRT": {
+      "key": "britadon",
+      "name": "Britadon",
+      "region": "dark_lands",
+      "people": "orcs",
+      "total": 99100,
+      "basis": "geography and dossier"
+    },
+    "BRU": {
+      "key": "brundahrim",
+      "name": "Brundahrim",
+      "region": "west_lands",
+      "people": "dwarves",
+      "total": 266600,
+      "basis": "geography and dossier, southern"
+    },
+    "BRZ": {
+      "key": "barzoth",
+      "name": "Barzoth",
+      "region": "east_lands",
+      "people": "kaar",
+      "total": 227100,
+      "basis": "geography"
+    },
+    "BUD": {
+      "key": "burndrik",
+      "name": "Burndrik",
+      "region": "east_lands",
+      "people": "goblins",
+      "total": 3066900,
+      "basis": "geography"
+    },
+    "BUN": {
+      "key": "burnikit",
+      "name": "Burnikit",
+      "region": "dark_lands",
+      "people": "goblins",
+      "total": 117100,
+      "basis": "geography and dossier"
+    },
+    "BUU": {
+      "key": "bruunar",
+      "name": "Bruunar",
+      "region": "east_lands",
+      "people": "tiruun",
+      "total": 272100,
+      "basis": "geography"
+    },
+    "CLD": {
+      "key": "coldor",
+      "name": "Coldor",
+      "region": "cold_lands",
+      "people": "men",
+      "total": 488700,
+      "basis": "geography and dossier"
+    },
+    "CRG": {
+      "key": "corogon",
+      "name": "Corogon",
+      "region": "west_lands",
+      "people": "men",
+      "total": 4062900,
+      "basis": "geography and dossier, southern"
+    },
+    "CUR": {
+      "key": "cursed_lands",
+      "name": "Cursed Lands",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 102400,
+      "basis": "geography and dossier"
+    },
+    "DAE": {
+      "key": "darkhere",
+      "name": "Darkhere",
+      "region": "magical_lands",
+      "people": "ulvkarn",
+      "total": 26200,
+      "basis": "geography"
+    },
+    "DAK": {
+      "key": "the_darks",
+      "name": "The Darks",
+      "region": "dark_lands",
+      "people": "orcs",
+      "total": 146100,
+      "basis": "geography and dossier"
+    },
+    "DLB": {
+      "key": "delbiz",
+      "name": "Delbiz",
+      "region": "east_lands",
+      "people": "men",
+      "total": 50474400,
+      "basis": "geography and dossier"
+    },
+    "DLD": {
+      "key": "daldar",
+      "name": "Daldar",
+      "region": "middle_lands",
+      "people": "gnomes",
+      "total": 374300,
+      "basis": "geography"
+    },
+    "DLN": {
+      "key": "dolon",
+      "name": "Dolon",
+      "region": "ember_lands",
+      "people": "demons",
+      "total": 37000,
+      "basis": "lore",
+      "why": "A few demons ruling thralls, orc and goblin labourers and men of the old coast (ember_lands.md 3)."
+    },
+    "DLO": {
+      "key": "dlomntod",
+      "name": "Dlomntod",
+      "region": "magical_lands",
+      "people": "streimai",
+      "total": 8700,
+      "basis": "geography"
+    },
+    "DND": {
+      "key": "dondor",
+      "name": "Dondor",
+      "region": "dark_lands",
+      "people": "men",
+      "total": 321200,
+      "basis": "geography and dossier"
+    },
+    "DNL": {
+      "key": "dunelaeth",
+      "name": "Dunelaeth",
+      "region": "middle_lands",
+      "people": "elves",
+      "total": 20800,
+      "basis": "geography and dossier",
+      "k128": "Gave 1500 people with the provinces of the new realms of border revision 3."
+    },
+    "DNR": {
+      "key": "dunorum",
+      "name": "Dunorum",
+      "region": "east_lands",
+      "people": "dunorar",
+      "total": 77000,
+      "basis": "geography"
+    },
+    "DNT": {
+      "key": "dountumm",
+      "name": "Dountumm",
+      "region": "cold_lands",
+      "people": "rundhrem",
+      "total": 1200,
+      "basis": "geography"
+    },
+    "DOB": {
+      "key": "dobbum",
+      "name": "Dobbum",
+      "region": "west_lands",
+      "people": "small_folk",
+      "total": 954400,
+      "basis": "geography and dossier, southern"
+    },
+    "DOL": {
+      "key": "dolpar",
+      "name": "Dolpar",
+      "region": "north_lands",
+      "people": "men",
+      "total": 0,
+      "basis": "landless",
+      "why": "K178: Dolpar is held by Lerendor under the Lake Writ, 4A 1719; it starts without land and is released in play."
+    },
+    "DRA": {
+      "key": "drak",
+      "name": "Drak",
+      "region": "east_lands",
+      "people": "men",
+      "total": 7886400,
+      "basis": "geography and dossier"
+    },
+    "DRE": {
+      "key": "dreson",
+      "name": "Dreson",
+      "region": "dark_lands",
+      "people": "orcs",
+      "total": 62000,
+      "basis": "geography and dossier"
+    },
+    "DRK": {
+      "key": "dark_gate",
+      "name": "Dark Gate",
+      "region": "dark_lands",
+      "people": "orcs",
+      "total": 104100,
+      "basis": "geography and dossier"
+    },
+    "DRN": {
+      "key": "dransel",
+      "name": "Dransel",
+      "region": "north_lands",
+      "people": "selaar",
+      "total": 0,
+      "basis": "landless",
+      "why": "K178: Dransel is held by Lerendor under the Forest Writs over the Swy Forest, 4A 1734; it starts without land and is released in play."
+    },
+    "DSK": {
+      "key": "daskund",
+      "name": "Daskund",
+      "region": "west_lands",
+      "people": "dwarves",
+      "total": 185200,
+      "basis": "geography"
+    },
+    "DUL": {
+      "key": "dulundur",
+      "name": "Dulundur",
+      "region": "dark_lands",
+      "people": "orcs",
+      "total": 198100,
+      "basis": "geography and dossier"
+    },
+    "DUN": {
+      "key": "dun",
+      "name": "Dun",
+      "region": "dark_lands",
+      "people": "orcs",
+      "total": 141100,
+      "basis": "geography and dossier"
+    },
+    "DUS": {
+      "key": "duskit",
+      "name": "Duskit",
+      "region": "dark_lands",
+      "people": "goblins",
+      "total": 111100,
+      "basis": "geography"
+    },
+    "DWA": {
+      "key": "dwaarqaad",
+      "name": "Dwaarqaad",
+      "region": "east_lands",
+      "people": "shemaar",
+      "total": 17000,
+      "basis": "geography"
+    },
+    "EEK": {
+      "key": "eekedor",
+      "name": "Eekedor",
+      "region": "north_lands",
+      "people": "men",
+      "total": 343000,
+      "basis": "geography and dossier"
+    },
+    "ELD": {
+      "key": "eldafaen",
+      "name": "Eldafaen",
+      "region": "magical_lands",
+      "people": "elves",
+      "total": 10100,
+      "basis": "geography and dossier"
+    },
+    "ELV": {
+      "key": "elvana",
+      "name": "Elvana",
+      "region": "islands_of_the_south",
+      "people": "sun_elves",
+      "total": 160600,
+      "basis": "geography and dossier"
+    },
+    "ENH": {
+      "key": "enhis_is_rond",
+      "name": "Enhis Is Rond",
+      "region": "islands_of_the_south",
+      "people": "men",
+      "total": 6524000,
+      "basis": "geography and dossier"
+    },
+    "ERC": {
+      "key": "erco",
+      "name": "Erco",
+      "region": "east_lands",
+      "people": "men",
+      "total": 17085200,
+      "basis": "geography and dossier"
+    },
+    "ERG": {
+      "key": "ergos",
+      "name": "Ergos",
+      "region": "east_lands",
+      "people": "devils",
+      "total": 218100,
+      "basis": "geography"
+    },
+    "ERO": {
+      "key": "eronola",
+      "name": "Eronola",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 0,
+      "basis": "landless",
+      "why": "K143 and K162: starts inside Aenor, released in its fall; it holds no state at the start."
+    },
+    "ESI": {
+      "key": "esiurth",
+      "name": "Esiurth",
+      "region": "east_lands",
+      "people": "tiruun",
+      "total": 364100,
+      "basis": "geography"
+    },
+    "ETZ": {
+      "key": "etzurrin",
+      "name": "Etzurrin",
+      "region": "middle_lands",
+      "people": "ulazek",
+      "total": 23300,
+      "basis": "geography"
+    },
+    "FEA": {
+      "key": "fearno",
+      "name": "Fearno",
+      "region": "cold_lands",
+      "people": "men",
+      "total": 80100,
+      "basis": "geography and dossier"
+    },
+    "FII": {
+      "key": "finingrenros",
+      "name": "Finingrenros",
+      "region": "south_lands",
+      "people": "hoolshiin",
+      "total": 27000,
+      "basis": "geography"
+    },
+    "FIL": {
+      "key": "filion",
+      "name": "Filion",
+      "region": "magical_lands",
+      "people": "nyelith",
+      "total": 400,
+      "basis": "lore"
+    },
+    "FNG": {
+      "key": "fineger",
+      "name": "Fineger",
+      "region": "tritons_islands",
+      "people": "men",
+      "total": 201000,
+      "basis": "geography and dossier"
+    },
+    "FOT": {
+      "key": "fotan",
+      "name": "Fotan",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 50950,
+      "basis": "geography and dossier",
+      "k128": "Gave 160400 people with the provinces of the new realms of border revision 3.",
+      "why": "State 641 (18,350 people) went back to Selen in K152, its people with it."
+    },
+    "FRE": {
+      "key": "freshon",
+      "name": "Freshon",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 856000,
+      "basis": "geography and dossier",
+      "why": "K162: Freshon holds the drawn Belurithon coast (Safeton's land before); its own people are spread over it."
+    },
+    "GAA": {
+      "key": "gala",
+      "name": "Gala",
+      "region": "lands_of_the_sun",
+      "people": "elves",
+      "total": 135000,
+      "basis": "lore",
+      "why": "Gala’s elves (lands_of_the_sun.md); its named host of 4 divisions keeps the share of its people it had before K116."
+    },
+    "GHH": {
+      "key": "ghaahu",
+      "name": "Ghaahu",
+      "region": "cold_lands",
+      "people": "yeti",
+      "total": 9100,
+      "basis": "geography and dossier"
+    },
+    "GHU": {
+      "key": "ghurgorak",
+      "name": "Ghurgorak",
+      "region": "magical_lands",
+      "people": "orcs",
+      "total": 3798900,
+      "basis": "geography"
+    },
+    "GIR": {
+      "key": "girdon",
+      "name": "Girdon",
+      "region": "west_lands",
+      "people": "men",
+      "total": 569800,
+      "basis": "geography and dossier"
+    },
+    "GLI": {
+      "key": "glimkit",
+      "name": "Glimkit",
+      "region": "west_lands",
+      "people": "goblins",
+      "total": 56000,
+      "basis": "geography and dossier"
+    },
+    "GLL": {
+      "key": "gull_kingdom",
+      "name": "The Gull Kingdom",
+      "region": "dark_lands",
+      "people": "venkir",
+      "total": 7300,
+      "basis": "geography"
+    },
+    "GLM": {
+      "key": "glimzit",
+      "name": "Glimzit",
+      "region": "cold_lands",
+      "people": "goblins",
+      "total": 4000,
+      "basis": "lore"
+    },
+    "GNW": {
+      "key": "gunwyn",
+      "name": "Gunwyn",
+      "region": "west_lands",
+      "people": "men",
+      "total": 3505300,
+      "basis": "geography and dossier"
+    },
+    "GOF": {
+      "key": "god_forest",
+      "name": "God Forest",
+      "region": "lands_of_the_sun",
+      "people": "elves",
+      "total": 12200,
+      "basis": "geography and dossier"
+    },
+    "GOL": {
+      "key": "goldoroth",
+      "name": "Goldoroth",
+      "region": "dark_lands",
+      "people": "orcs",
+      "total": 483400,
+      "basis": "geography and dossier"
+    },
+    "GOO": {
+      "key": "goodin",
+      "name": "Goodin",
+      "region": "lands_of_the_sun",
+      "people": "men",
+      "total": 318900,
+      "basis": "geography and dossier"
+    },
+    "GRO": {
+      "key": "gromkerm",
+      "name": "Gromkerm",
+      "region": "west_lands",
+      "people": "dwarves",
+      "total": 83400,
+      "basis": "geography and dossier"
+    },
+    "HAL": {
+      "key": "halia",
+      "name": "Halia",
+      "region": "magical_lands",
+      "people": "men",
+      "total": 1309700,
+      "basis": "geography and dossier"
+    },
+    "HAP": {
+      "key": "hapos",
+      "name": "Hapos",
+      "region": "tritons_islands",
+      "people": "groonar",
+      "total": 2600,
+      "basis": "geography"
+    },
+    "HEO": {
+      "key": "heodwa_lands",
+      "name": "Heodwa Lands",
+      "region": "north_lands",
+      "people": "men",
+      "total": 89000,
+      "basis": "geography and dossier"
+    },
+    "HER": {
+      "key": "herez",
+      "name": "Herez",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 410800,
+      "basis": "geography and dossier"
+    },
+    "HII": {
+      "key": "hiimarhu",
+      "name": "Hiimarhu",
+      "region": "cold_lands",
+      "people": "yeti",
+      "total": 1000,
+      "basis": "realm floor"
+    },
+    "HIR": {
+      "key": "hirolon",
+      "name": "Hirolon",
+      "region": "middle_lands",
+      "people": "giants",
+      "total": 158000,
+      "basis": "lore",
+      "why": "About 8,000 giants, 90,000 small folk in the valleys and 60,000 herders on the Grano (hirolon.md 3.2)."
+    },
+    "HLD": {
+      "key": "holdon",
+      "name": "Holdon",
+      "region": "cold_lands",
+      "people": "men",
+      "total": 69000,
+      "basis": "geography and dossier"
+    },
+    "HLG": {
+      "key": "halgloch",
+      "name": "Halgloch",
+      "region": "cold_lands",
+      "people": "chalgwyn",
+      "total": 1000,
+      "basis": "realm floor"
+    },
+    "HLL": {
+      "key": "hullbrum",
+      "name": "Hullbrum",
+      "region": "cold_lands",
+      "people": "trolls",
+      "total": 1000,
+      "basis": "realm floor"
+    },
+    "HLN": {
+      "key": "halenor",
+      "name": "Halenor",
+      "region": "tritons_islands",
+      "people": "men",
+      "total": 46000,
+      "basis": "geography and dossier"
+    },
+    "HLS": {
+      "key": "hailasang",
+      "name": "Hailasang",
+      "region": "lands_of_the_sun",
+      "people": "nurioth",
+      "total": 5000,
+      "basis": "lore"
+    },
+    "HNH": {
+      "key": "hunhun",
+      "name": "Hunhun",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 769190,
+      "basis": "geography and dossier",
+      "k128": "Gave 204600 people with the provinces of the new realms of border revision 3.",
+      "why": "K162: Kilinti's spur (state 1249) came to Hunhun with its people."
+    },
+    "HOO": {
+      "key": "hoorunoron",
+      "name": "Hoorunoron",
+      "region": "dark_lands",
+      "people": "giants",
+      "total": 1600,
+      "basis": "geography and dossier"
+    },
+    "HOR": {
+      "key": "horidor",
+      "name": "Horidor",
+      "region": "cold_lands",
+      "people": "men",
+      "total": 264700,
+      "basis": "geography and dossier"
+    },
+    "HOT": {
+      "key": "horrost",
+      "name": "Horrost",
+      "region": "north_lands",
+      "people": "dwarves",
+      "total": 21000,
+      "basis": "geography"
+    },
+    "HRA": {
+      "key": "hrakbrund",
+      "name": "Hrakbrund",
+      "region": "north_lands",
+      "people": "dwarves",
+      "total": 0,
+      "basis": "landless",
+      "why": "K178: Hrakbrund is held by Lerendor under the Gate Pledge of the High Gate, 4A 1727; it starts without land and is released in play."
+    },
+    "HRD": {
+      "key": "hardfich",
+      "name": "Hardfich",
+      "region": "south_lands",
+      "people": "dunorar",
+      "total": 417000,
+      "basis": "geography"
+    },
+    "HRN": {
+      "key": "hornans_kos",
+      "name": "Hornan's Kos",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 1398600,
+      "basis": "geography"
+    },
+    "HRR": {
+      "key": "herrodon",
+      "name": "Herrodon",
+      "region": "magical_lands",
+      "people": "elves",
+      "total": 21200,
+      "basis": "geography and dossier"
+    },
+    "HWN": {
+      "key": "howan",
+      "name": "Howan",
+      "region": "islands_of_the_south",
+      "people": "men",
+      "total": 4926500,
+      "basis": "geography and dossier"
+    },
+    "IFO": {
+      "key": "infous",
+      "name": "Infous",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 0,
+      "basis": "landless",
+      "why": "K143 and K162: starts inside Aenor, released in its fall; it holds no state at the start."
+    },
+    "IGA": {
+      "key": "igara",
+      "name": "Igara",
+      "region": "lands_of_the_sun",
+      "people": "sun_elves",
+      "total": 33300,
+      "basis": "geography and dossier"
+    },
+    "IHU": {
+      "key": "ihuy",
+      "name": "Ihuj",
+      "region": "islands_of_the_south",
+      "people": "sun_elves",
+      "total": 116900,
+      "basis": "geography and dossier"
+    },
+    "ILA": {
+      "key": "ilathel",
+      "name": "Ilathel",
+      "region": "magical_lands",
+      "people": "meqqar",
+      "total": 5000,
+      "basis": "geography"
+    },
+    "ILM": {
+      "key": "ilamola",
+      "name": "Ilamola",
+      "region": "lands_of_the_sun",
+      "people": "meqqar",
+      "total": 76700,
+      "basis": "geography"
+    },
+    "ISD": {
+      "key": "isdun",
+      "name": "Isdun",
+      "region": "north_lands",
+      "people": "iselwen",
+      "total": 0,
+      "basis": "landless",
+      "why": "K178: Isdun is held by Lerendor under the Forest Writs over the Eagle Forest, 4A 1734; it starts without land and is released in play."
+    },
+    "ISM": {
+      "key": "isemkei",
+      "name": "Isemkei",
+      "region": "magical_lands",
+      "people": "iselwen",
+      "total": 18400,
+      "basis": "geography",
+      "k128": "Gave 7800 people with the provinces of the new realms of border revision 3."
+    },
+    "KAA": {
+      "key": "kaaloor",
+      "name": "Kaaloor",
+      "region": "east_lands",
+      "people": "ushkaal",
+      "total": 463100,
+      "basis": "geography"
+    },
+    "KAM": {
+      "key": "kamu_lamo",
+      "name": "Kamu Lamo",
+      "region": "islands_of_the_south",
+      "people": "men",
+      "total": 1900700,
+      "basis": "geography and dossier"
+    },
+    "KAU": {
+      "key": "kaurnolk",
+      "name": "Kaurnolk",
+      "region": "middle_lands",
+      "people": "rudthel",
+      "total": 58800,
+      "basis": "geography"
+    },
+    "KEA": {
+      "key": "kea",
+      "name": "Kea",
+      "region": "islands_of_the_south",
+      "people": "men",
+      "total": 2669100,
+      "basis": "geography and dossier"
+    },
+    "KER": {
+      "key": "keredor_hellekton",
+      "name": "Keredor-Hellekton",
+      "region": "north_lands",
+      "people": "men",
+      "total": 209140,
+      "basis": "geography and dossier",
+      "why": "K178: the tongue state 132 came to Keredor-Hellekton with its people."
+    },
+    "KHB": {
+      "key": "khaarbaaz",
+      "name": "Khaarbaaz",
+      "region": "east_lands",
+      "people": "baazir",
+      "total": 531200,
+      "basis": "geography"
+    },
+    "KHO": {
+      "key": "khorvrath",
+      "name": "Khorvrath",
+      "region": "ember_lands",
+      "people": "demons",
+      "total": 37000,
+      "basis": "lore",
+      "why": "A few demons ruling thralls, orc and goblin labourers and men of the old coast (ember_lands.md 3)."
+    },
+    "KHR": {
+      "key": "khrazael",
+      "name": "Khrazael",
+      "region": "ember_lands",
+      "people": "hoolshiin",
+      "total": 26000,
+      "basis": "geography"
+    },
+    "KIL": {
+      "key": "kilinti",
+      "name": "Kilinti",
+      "region": "middle_lands",
+      "people": "ents",
+      "total": 75000,
+      "basis": "lore",
+      "why": "K162: Kilinti starts as one block east of Parim; its arm and spur went to Aenor and Hunhun, and its people (the lore's 75,000) live on the block."
+    },
+    "KIN": {
+      "key": "kingson",
+      "name": "Kingson",
+      "region": "magical_lands",
+      "people": "men",
+      "total": 1093300,
+      "basis": "geography and dossier",
+      "k128": "Gave 161500 people with the provinces of the new realms of border revision 3."
+    },
+    "KLU": {
+      "key": "klungori_guard",
+      "name": "Klungori Guard",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 226200,
+      "basis": "geography and dossier"
+    },
+    "KNO": {
+      "key": "knorskar",
+      "name": "Knorskar",
+      "region": "north_lands",
+      "people": "kuthar",
+      "total": 13000,
+      "basis": "geography"
+    },
+    "KOA": {
+      "key": "korasuna",
+      "name": "Korasuna",
+      "region": "islands_of_the_south",
+      "people": "meqqar",
+      "total": 3000,
+      "basis": "lore"
+    },
+    "KON": {
+      "key": "konori",
+      "name": "Konori",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 1008860,
+      "basis": "geography and dossier",
+      "why": "K180: Naizim (706) starts Konori's, with its people."
+    },
+    "KRA": {
+      "key": "kradlon",
+      "name": "Kradlon",
+      "region": "west_lands",
+      "people": "men",
+      "total": 1538500,
+      "basis": "geography and dossier, southern"
+    },
+    "KRR": {
+      "key": "korrazek",
+      "name": "Korrazek",
+      "region": "magical_lands",
+      "people": "tzurkan",
+      "total": 110000,
+      "basis": "geography"
+    },
+    "KRS": {
+      "key": "kersian",
+      "name": "Kersian",
+      "region": "east_lands",
+      "people": "men",
+      "total": 6678000,
+      "basis": "geography and dossier"
+    },
+    "KRT": {
+      "key": "krittik",
+      "name": "Krittik",
+      "region": "magical_lands",
+      "people": "goblins",
+      "total": 605400,
+      "basis": "geography"
+    },
+    "KTD": {
+      "key": "kitodolwai",
+      "name": "Kitodolwai",
+      "region": "tritons_islands",
+      "people": "venkir",
+      "total": 6600,
+      "basis": "geography"
+    },
+    "KUN": {
+      "key": "kunhrim",
+      "name": "Kunhrim",
+      "region": "middle_lands",
+      "people": "dwarves",
+      "total": 158820,
+      "basis": "geography and dossier",
+      "why": "K180: Gaeletanon (2588) starts Kunhrim's, with its people."
+    },
+    "KVI": {
+      "key": "kvittumm",
+      "name": "Kvittumm",
+      "region": "cold_lands",
+      "people": "men",
+      "total": 40600,
+      "basis": "geography and dossier"
+    },
+    "LAB": {
+      "key": "lambin",
+      "name": "Lambin",
+      "region": "west_lands",
+      "people": "men",
+      "total": 686800,
+      "basis": "geography and dossier"
+    },
+    "LAI": {
+      "key": "laisura",
+      "name": "Laisura",
+      "region": "lands_of_the_sun",
+      "people": "chorwyn",
+      "total": 3000,
+      "basis": "lore"
+    },
+    "LBS": {
+      "key": "lebshiin",
+      "name": "Lebshiin",
+      "region": "south_lands",
+      "people": "hoolshiin",
+      "total": 19000,
+      "basis": "geography"
+    },
+    "LCC": {
+      "key": "lccimio",
+      "name": "Lccimio",
+      "region": "magical_lands",
+      "people": "elves",
+      "total": 33400,
+      "basis": "geography and dossier",
+      "k128": "Gave 29900 people with the provinces of the new realms of border revision 3."
+    },
+    "LEI": {
+      "key": "leimon",
+      "name": "Leimon",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 0,
+      "basis": "landless",
+      "why": "K143 and K162: starts inside Aenor, released in its fall; it holds no state at the start."
+    },
+    "LEN": {
+      "key": "the_lens",
+      "name": "The Lens",
+      "region": "tritons_islands",
+      "people": "men",
+      "total": 56000,
+      "basis": "geography and dossier"
+    },
+    "LER": {
+      "key": "lerendor",
+      "name": "Lerendor",
+      "region": "north_lands",
+      "people": "men",
+      "total": 715740,
+      "basis": "geography and dossier",
+      "why": "K178: Lerendor holds the south with Sonargur and the five small realms round Dolpar; the north is Eilaar's. Its people are those of its states."
+    },
+    "LIG": {
+      "key": "lands_of_light",
+      "name": "The Lands of Light",
+      "region": "lands_of_the_sun",
+      "people": "sun_elves",
+      "total": 187800,
+      "basis": "geography and dossier"
+    },
+    "LIO": {
+      "key": "liotus",
+      "name": "Liotus",
+      "region": "east_lands",
+      "people": "men",
+      "total": 15118600,
+      "basis": "geography"
+    },
+    "LMK": {
+      "key": "lomkerm",
+      "name": "Lomkerm",
+      "region": "north_lands",
+      "people": "dwarves",
+      "total": 42000,
+      "basis": "geography"
+    },
+    "LUN": {
+      "key": "lunts",
+      "name": "The Lunts",
+      "region": "islands_of_the_south",
+      "people": "goblins",
+      "total": 599000,
+      "basis": "geography"
+    },
+    "LUT": {
+      "key": "luthuus",
+      "name": "Luthuus",
+      "region": "south_lands",
+      "people": "men",
+      "total": 5257000,
+      "basis": "geography"
+    },
+    "LUV": {
+      "key": "luv_zhise",
+      "name": "Luv-zhise",
+      "region": "magical_lands",
+      "people": "men",
+      "total": 62900,
+      "basis": "geography and dossier",
+      "k128": "Gave 13700 people with the provinces of the new realms of border revision 3."
+    },
+    "MAG": {
+      "key": "magical_forest",
+      "name": "Magical Forest",
+      "region": "magical_lands",
+      "people": "elves",
+      "total": 70600,
+      "basis": "lore",
+      "why": "The Magical Forest’s elves, few and deathless (magical_lands.md 3.2); its named host of 12 divisions keeps the share of its people it had before K116.",
+      "k128": "Gave 109400 people with the provinces of the new realms of border revision 3."
+    },
+    "MAS": {
+      "key": "maruunos",
+      "name": "Maruunos",
+      "region": "dark_lands",
+      "people": "groonar",
+      "total": 800,
+      "basis": "lore"
+    },
+    "MDH": {
+      "key": "modhi_rodirik",
+      "name": "Modhi Rodirik",
+      "region": "magical_lands",
+      "people": "iselwen",
+      "total": 257300,
+      "basis": "geography"
+    },
+    "MDK": {
+      "key": "medek",
+      "name": "Medek",
+      "region": "magical_lands",
+      "people": "dwarf_goblins",
+      "total": 3000,
+      "basis": "lore"
+    },
+    "MGG": {
+      "key": "moggrum",
+      "name": "Moggrum",
+      "region": "north_lands",
+      "people": "trolls",
+      "total": 12940,
+      "basis": "geography",
+      "why": "K178: the tongue state 110 came to Moggrum with its people."
+    },
+    "MIA": {
+      "key": "mina",
+      "name": "Mina",
+      "region": "north_lands",
+      "people": "men",
+      "total": 75000,
+      "basis": "geography and dossier"
+    },
+    "MIE": {
+      "key": "miaed",
+      "name": "Miaed",
+      "region": "east_lands",
+      "people": "men",
+      "total": 11195400,
+      "basis": "geography and dossier"
+    },
+    "MIH": {
+      "key": "mishaleth",
+      "name": "Mishaleth",
+      "region": "magical_lands",
+      "people": "selaar",
+      "total": 8200,
+      "basis": "geography",
+      "k128": "Gave 700 people with the provinces of the new realms of border revision 3."
+    },
+    "MIR": {
+      "key": "mirolon",
+      "name": "Mirolon",
+      "region": "magical_lands",
+      "people": "men",
+      "total": 2938200,
+      "basis": "geography and dossier"
+    },
+    "MLK": {
+      "key": "melkgard",
+      "name": "Melkgard",
+      "region": "cold_lands",
+      "people": "men",
+      "total": 200000,
+      "basis": "lore",
+      "why": "Coldor’s rival keeps its forts manned and its oath-companies in arms (cold_lands.md 5); its named host of 10 divisions (forces_templates.json) needs a people of this size. The far north of its land holds almost no one: its people live in the forts and on the east side of the Ormolak valley. Fewer than the dossier’s 300,000 (K116)."
+    },
+    "MLM": {
+      "key": "melmeq",
+      "name": "Melmeq",
+      "region": "east_lands",
+      "people": "meqqar",
+      "total": 401100,
+      "basis": "geography"
+    },
+    "MOA": {
+      "key": "mora",
+      "name": "Mora",
+      "region": "east_lands",
+      "people": "men",
+      "total": 15611800,
+      "basis": "geography and dossier"
+    },
+    "MOH": {
+      "key": "mohelin",
+      "name": "Mohelin",
+      "region": "magical_lands",
+      "people": "gwyrrith",
+      "total": 94800,
+      "basis": "geography"
+    },
+    "MOO": {
+      "key": "molot",
+      "name": "Molot",
+      "region": "north_lands",
+      "people": "men",
+      "total": 73000,
+      "basis": "geography and dossier"
+    },
+    "MOS": {
+      "key": "mostok",
+      "name": "Mostok",
+      "region": "east_lands",
+      "people": "men",
+      "total": 7858400,
+      "basis": "geography and dossier"
+    },
+    "MRW": {
+      "key": "morwelc",
+      "name": "Morwelc",
+      "region": "west_lands",
+      "people": "ulazek",
+      "total": 121100,
+      "basis": "geography, southern"
+    },
+    "MSG": {
+      "key": "mosgul",
+      "name": "Mosgul",
+      "region": "dark_lands",
+      "people": "ulazek",
+      "total": 8900,
+      "basis": "geography"
+    },
+    "MSH": {
+      "key": "mushroom_forest",
+      "name": "Mushroom Forest",
+      "region": "magical_lands",
+      "people": "mycids",
+      "total": 12700,
+      "basis": "geography and dossier",
+      "k128": "Gave 5400 people with the provinces of the new realms of border revision 3."
+    },
+    "MUD": {
+      "key": "murthdoun",
+      "name": "Murth-Doun",
+      "region": "west_lands",
+      "people": "tzurkan",
+      "total": 66100,
+      "basis": "geography"
+    },
+    "MUS": {
+      "key": "mustnom",
+      "name": "Mustnom",
+      "region": "north_lands",
+      "people": "dwarf_goblins",
+      "total": 0,
+      "basis": "landless",
+      "why": "K178: Mustnom is held by Lerendor under the road-rights of the southern hills, 4A 1722; it starts without land and is released in play."
+    },
+    "NAA": {
+      "key": "naamis",
+      "name": "Naamis",
+      "region": "east_lands",
+      "people": "men",
+      "total": 17954500,
+      "basis": "geography and dossier"
+    },
+    "NAN": {
+      "key": "nan",
+      "name": "Nan",
+      "region": "ember_lands",
+      "people": "men",
+      "total": 295000,
+      "basis": "geography and dossier"
+    },
+    "NAR": {
+      "key": "nara",
+      "name": "Nara",
+      "region": "islands_of_the_south",
+      "people": "men",
+      "total": 2001300,
+      "basis": "geography and dossier"
+    },
+    "NET": {
+      "key": "nether",
+      "name": "Nether",
+      "region": "ember_lands",
+      "people": "demons",
+      "total": 36000,
+      "basis": "lore",
+      "why": "Some 6,000 demons of the houses and about 30,000 thralls (nether.md)."
+    },
+    "NEZ": {
+      "key": "nezer",
+      "name": "Nezer",
+      "region": "ember_lands",
+      "people": "demons",
+      "total": 74000,
+      "basis": "lore",
+      "why": "About 2,500 demons ruling thralls, orc and goblin labourers and men of the old coast (ember_lands.md 3)."
+    },
+    "NGH": {
+      "key": "naghkrum",
+      "name": "Naghkrum",
+      "region": "dark_lands",
+      "people": "kuthar",
+      "total": 26000,
+      "basis": "geography"
+    },
+    "NGI": {
+      "key": "ngiruwa",
+      "name": "Ngiruwa",
+      "region": "islands_of_the_south",
+      "people": "nuurlen",
+      "total": 695200,
+      "basis": "geography"
+    },
+    "NIM": {
+      "key": "nimdol",
+      "name": "Nimdol",
+      "region": "north_lands",
+      "people": "rundhrem",
+      "total": 28000,
+      "basis": "geography"
+    },
+    "NIP": {
+      "key": "nipalawun",
+      "name": "Nipalawun",
+      "region": "islands_of_the_south",
+      "people": "streimai",
+      "total": 30000,
+      "basis": "lore"
+    },
+    "NIV": {
+      "key": "nivaros",
+      "name": "Nivaros",
+      "region": "cold_lands",
+      "people": "giants",
+      "total": 3000,
+      "basis": "lore",
+      "why": "The ice giants (cold_lands.md 3)."
+    },
+    "NLD": {
+      "key": "noaldel",
+      "name": "Noaldel",
+      "region": "dark_lands",
+      "people": "rudthel",
+      "total": 5200,
+      "basis": "geography"
+    },
+    "NLK": {
+      "key": "neelkarun",
+      "name": "Neelkarun",
+      "region": "north_lands",
+      "people": "rudthel",
+      "total": 8200,
+      "basis": "geography"
+    },
+    "NLR": {
+      "key": "nolorim",
+      "name": "Nolorim",
+      "region": "magical_lands",
+      "people": "elves",
+      "total": 14100,
+      "basis": "geography and dossier"
+    },
+    "NND": {
+      "key": "nondondor",
+      "name": "Nondondor",
+      "region": "tritons_islands",
+      "people": "men",
+      "total": 79000,
+      "basis": "geography and dossier"
+    },
+    "NOH": {
+      "key": "noloreh",
+      "name": "Noloreh",
+      "region": "middle_lands",
+      "people": "esiroth",
+      "total": 180900,
+      "basis": "geography",
+      "k128": "Gave 47600 people with the provinces of the new realms of border revision 3."
+    },
+    "NOL": {
+      "key": "noleksun",
+      "name": "Noleksun",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 1037600,
+      "basis": "geography and dossier"
+    },
+    "NOQ": {
+      "key": "noquis",
+      "name": "Noquis",
+      "region": "ember_lands",
+      "people": "taxum",
+      "total": 34000,
+      "basis": "geography"
+    },
+    "NRS": {
+      "key": "noris",
+      "name": "Noris",
+      "region": "east_lands",
+      "people": "men",
+      "total": 44383600,
+      "basis": "geography and dossier"
+    },
+    "NSH": {
+      "key": "neshil",
+      "name": "Neshil",
+      "region": "magical_lands",
+      "people": "venkir",
+      "total": 1200,
+      "basis": "geography"
+    },
+    "NUA": {
+      "key": "nurathis",
+      "name": "Nurathis",
+      "region": "east_lands",
+      "people": "nurioth",
+      "total": 241100,
+      "basis": "geography"
+    },
+    "NUH": {
+      "key": "nuhihal",
+      "name": "Nuhihal",
+      "region": "north_lands",
+      "people": "yeti",
+      "total": 5800,
+      "basis": "geography"
+    },
+    "NUR": {
+      "key": "nurolena",
+      "name": "Nurolena",
+      "region": "east_lands",
+      "people": "nuurlen",
+      "total": 2681800,
+      "basis": "geography"
+    },
+    "NUU": {
+      "key": "nuurkhaar",
+      "name": "Nuurkhaar",
+      "region": "east_lands",
+      "people": "nurioth",
+      "total": 244100,
+      "basis": "geography"
+    },
+    "NUW": {
+      "key": "nuwanuwa",
+      "name": "Nuwanuwa",
+      "region": "islands_of_the_south",
+      "people": "gwyrrith",
+      "total": 208400,
+      "basis": "geography"
+    },
+    "OBM": {
+      "key": "obmi",
+      "name": "Obmi",
+      "region": "east_lands",
+      "people": "men",
+      "total": 11828600,
+      "basis": "geography and dossier"
+    },
+    "OLE": {
+      "key": "olen",
+      "name": "Olen",
+      "region": "south_lands",
+      "people": "men",
+      "total": 2656000,
+      "basis": "geography and dossier"
+    },
+    "OLO": {
+      "key": "olodor",
+      "name": "Olodor",
+      "region": "middle_lands",
+      "people": "gnomes",
+      "total": 56800,
+      "basis": "geography and dossier"
+    },
+    "OMR": {
+      "key": "omar",
+      "name": "Omar",
+      "region": "cold_lands",
+      "people": "men",
+      "total": 34500,
+      "basis": "geography and dossier"
+    },
+    "ORA": {
+      "key": "orato",
+      "name": "Orato",
+      "region": "east_lands",
+      "people": "men",
+      "total": 6471000,
+      "basis": "geography and dossier"
+    },
+    "ORH": {
+      "key": "orohaf",
+      "name": "Orohaf",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 249500,
+      "basis": "geography and dossier"
+    },
+    "ORN": {
+      "key": "oraunos",
+      "name": "Oraunos",
+      "region": "cold_lands",
+      "people": "tiruun",
+      "total": 1000,
+      "basis": "realm floor"
+    },
+    "ORW": {
+      "key": "orewele",
+      "name": "Orewele",
+      "region": "cold_lands",
+      "people": "men",
+      "total": 21300,
+      "basis": "geography and dossier"
+    },
+    "OST": {
+      "key": "ostoroth",
+      "name": "Ostoroth",
+      "region": "east_lands",
+      "people": "men",
+      "total": 98371200,
+      "basis": "geography and dossier"
+    },
+    "OTR": {
+      "key": "otkrag",
+      "name": "Otkrag",
+      "region": "middle_lands",
+      "people": "venkir",
+      "total": 47700,
+      "basis": "geography"
+    },
+    "OXU": {
+      "key": "red_order",
+      "name": "Oxur",
+      "region": "ember_lands",
+      "people": "the_dead",
+      "total": 16000,
+      "basis": "geography and dossier"
+    },
+    "PAZ": {
+      "key": "pazoma",
+      "name": "Pazoma",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 967100,
+      "basis": "geography and dossier",
+      "k128": "Gave 19500 people with the provinces of the new realms of border revision 3."
+    },
+    "PEK": {
+      "key": "pellkith",
+      "name": "Pellkith",
+      "region": "west_lands",
+      "people": "gwyrrith",
+      "total": 108900,
+      "basis": "geography, southern"
+    },
+    "PLH": {
+      "key": "poolho",
+      "name": "Poolho",
+      "region": "cold_lands",
+      "people": "yeti",
+      "total": 7300,
+      "basis": "geography"
+    },
+    "PLL": {
+      "key": "pollos",
+      "name": "Pollos",
+      "region": "tritons_islands",
+      "people": "men",
+      "total": 88000,
+      "basis": "geography and dossier"
+    },
+    "PLO": {
+      "key": "plutondo",
+      "name": "Plutondo",
+      "region": "east_lands",
+      "people": "men",
+      "total": 32074800,
+      "basis": "geography and dossier"
+    },
+    "PLT": {
+      "key": "poloto",
+      "name": "Poloto",
+      "region": "cold_lands",
+      "people": "men",
+      "total": 29400,
+      "basis": "geography and dossier"
+    },
+    "PON": {
+      "key": "pornivior",
+      "name": "Pornivior",
+      "region": "east_lands",
+      "people": "men",
+      "total": 7716400,
+      "basis": "geography and dossier"
+    },
+    "POT": {
+      "key": "portogalor",
+      "name": "Portogalor",
+      "region": "cold_lands",
+      "people": "men",
+      "total": 19300,
+      "basis": "geography and dossier"
+    },
+    "PRL": {
+      "key": "perlona",
+      "name": "Perlona",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 840800,
+      "basis": "geography"
+    },
+    "PRT": {
+      "key": "pertolor",
+      "name": "Pertolor",
+      "region": "cold_lands",
+      "people": "men",
+      "total": 88200,
+      "basis": "geography and dossier"
+    },
+    "PUV": {
+      "key": "puvulan",
+      "name": "Puvulan",
+      "region": "ember_lands",
+      "people": "the_dead",
+      "total": 1500000,
+      "basis": "lore",
+      "why": "The living of Volgan’s realm: the orcs, goblins, trolls and ogres of his hosts under demon captains (K112), their broods, and the thralls who feed them (ember_lands.md 3); the dead are not counted."
+    },
+    "RAE": {
+      "key": "raerby",
+      "name": "Raerby",
+      "region": "tritons_islands",
+      "people": "men",
+      "total": 246700,
+      "basis": "geography and dossier"
+    },
+    "RAK": {
+      "key": "rakhool",
+      "name": "Rakhool",
+      "region": "east_lands",
+      "people": "suunaq",
+      "total": 1416400,
+      "basis": "geography"
+    },
+    "REN": {
+      "key": "ren",
+      "name": "R'en",
+      "region": "north_lands",
+      "people": "men",
+      "total": 162000,
+      "basis": "geography and dossier"
+    },
+    "RFW": {
+      "key": "rifaiwe",
+      "name": "Rifaiwe",
+      "region": "tritons_islands",
+      "people": "streimai",
+      "total": 11000,
+      "basis": "geography"
+    },
+    "RHA": {
+      "key": "rhachia",
+      "name": "Rhachia",
+      "region": "east_lands",
+      "people": "men",
+      "total": 8694700,
+      "basis": "geography and dossier"
+    },
+    "RHM": {
+      "key": "rhumarae",
+      "name": "Rhumarae",
+      "region": "east_lands",
+      "people": "esiroth",
+      "total": 682200,
+      "basis": "geography"
+    },
+    "RHV": {
+      "key": "rhavoth",
+      "name": "Rhavoth",
+      "region": "middle_lands",
+      "people": "kuthar",
+      "total": 1300,
+      "basis": "geography"
+    },
+    "RNB": {
+      "key": "ronbo",
+      "name": "Ronbo",
+      "region": "west_lands",
+      "people": "dwarves",
+      "total": 773300,
+      "basis": "geography, southern"
+    },
+    "RON": {
+      "key": "rongayaso",
+      "name": "Rongayaso",
+      "region": "islands_of_the_south",
+      "people": "nurioth",
+      "total": 428900,
+      "basis": "geography"
+    },
+    "SAE": {
+      "key": "saenntarv",
+      "name": "Saenntarv",
+      "region": "cold_lands",
+      "people": "selaar",
+      "total": 2200,
+      "basis": "geography"
+    },
+    "SAO": {
+      "key": "saopon",
+      "name": "Saopon",
+      "region": "west_lands",
+      "people": "men",
+      "total": 850600,
+      "basis": "geography and dossier"
+    },
+    "SDE": {
+      "key": "sidea",
+      "name": "Sidea",
+      "region": "islands_of_the_south",
+      "people": "men",
+      "total": 2387500,
+      "basis": "geography and dossier"
+    },
+    "SEB": {
+      "key": "selbaaz",
+      "name": "Selbaaz",
+      "region": "south_lands",
+      "people": "baazir",
+      "total": 201000,
+      "basis": "geography"
+    },
+    "SEI": {
+      "key": "seite_islands",
+      "name": "Seite Islands",
+      "region": "tritons_islands",
+      "people": "men",
+      "total": 70000,
+      "basis": "geography and dossier"
+    },
+    "SEL": {
+      "key": "selen",
+      "name": "Selen",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 2048000,
+      "basis": "geography and dossier",
+      "k128": "Gave 367500 people with the provinces of the new realms of border revision 3.",
+      "why": "K161: Aellaethadorn, Snaritik, Faenveniel and state 639 folded back, their people with them."
+    },
+    "SEU": {
+      "key": "sessur",
+      "name": "Sessur",
+      "region": "north_lands",
+      "people": "gwyrrith",
+      "total": 37000,
+      "basis": "geography"
+    },
+    "SFT": {
+      "key": "safeton",
+      "name": "Safeton",
+      "region": "middle_lands",
+      "people": "men",
+      "total": 550700,
+      "basis": "geography and dossier",
+      "why": "K162: Safeton holds the drawn Safeton directly below the Great Lake (states 1591 to 1599); its people moved with it."
+    },
+    "SHC": {
+      "key": "shachihata",
+      "name": "Shachihata",
+      "region": "south_lands",
+      "people": "demons",
+      "total": 1352000,
+      "basis": "geography"
+    },
+    "SHH": {
+      "key": "sheekhadar",
+      "name": "Sheekhadar",
+      "region": "east_lands",
+      "people": "koldrok",
+      "total": 651200,
+      "basis": "geography"
+    },
+    "SHN": {
+      "key": "shindor",
+      "name": "Shindor",
+      "region": "south_lands",
+      "people": "suunaq",
+      "total": 1264000,
+      "basis": "geography"
+    },
+    "SKR": {
+      "key": "skragdurg",
+      "name": "Skragdurg",
+      "region": "dark_lands",
+      "people": "orcs",
+      "total": 167100,
+      "basis": "geography and dossier"
+    },
+    "SKU": {
+      "key": "skurmash",
+      "name": "Skurmash",
+      "region": "dark_lands",
+      "people": "zhavesh",
+      "total": 5400,
+      "basis": "geography"
+    },
+    "SMP": {
+      "key": "sempos",
+      "name": "Sempos",
+      "region": "west_lands",
+      "people": "men",
+      "total": 23400,
+      "basis": "geography, southern"
+    },
+    "SNT": {
+      "key": "santon",
+      "name": "Santon",
+      "region": "tritons_islands",
+      "people": "men",
+      "total": 114000,
+      "basis": "geography and dossier"
+    },
+    "SOY": {
+      "key": "soyano",
+      "name": "Soyano",
+      "region": "islands_of_the_south",
+      "people": "sun_elves",
+      "total": 100600,
+      "basis": "geography and dossier"
+    },
+    "SRR": {
+      "key": "sorrolo",
+      "name": "Sorrolo",
+      "region": "middle_lands",
+      "people": "gnomes",
+      "total": 155200,
+      "basis": "geography"
+    },
+    "STA": {
+      "key": "stabilo",
+      "name": "Stabilo",
+      "region": "east_lands",
+      "people": "men",
+      "total": 84451800,
+      "basis": "geography and dossier"
+    },
+    "STE": {
+      "key": "sterrchalwe",
+      "name": "Sterr-Chalwe",
+      "region": "west_lands",
+      "people": "iselwen",
+      "total": 11200,
+      "basis": "geography"
+    },
+    "STI": {
+      "key": "sang_tilu",
+      "name": "Sang Tilu",
+      "region": "tritons_islands",
+      "people": "streimai",
+      "total": 61000,
+      "basis": "geography"
+    },
+    "STO": {
+      "key": "sterrotumai",
+      "name": "Sterrotumai",
+      "region": "tritons_islands",
+      "people": "kuthar",
+      "total": 12000,
+      "basis": "geography"
+    },
+    "SUK": {
+      "key": "sukro",
+      "name": "Sukro",
+      "region": "lands_of_the_sun",
+      "people": "dunorar",
+      "total": 7700,
+      "basis": "geography"
+    },
+    "SUL": {
+      "key": "sulbael",
+      "name": "Sulbael",
+      "region": "middle_lands",
+      "people": "chalgwyn",
+      "total": 21300,
+      "basis": "geography",
+      "why": "K162: Sulbael keeps the two Kingdom Forests states behind Safeton; its people moved with it."
+    },
+    "SUY": {
+      "key": "suyotamo",
+      "name": "Suyotamo",
+      "region": "islands_of_the_south",
+      "people": "chalgwyn",
+      "total": 168700,
+      "basis": "geography"
+    },
+    "TAM": {
+      "key": "tamoyyan",
+      "name": "Tamoyyan",
+      "region": "islands_of_the_south",
+      "people": "streimai",
+      "total": 1128200,
+      "basis": "geography"
+    },
+    "TES": {
+      "key": "teste",
+      "name": "Teste",
+      "region": "magical_lands",
+      "people": "men",
+      "total": 43400,
+      "basis": "geography and dossier"
+    },
+    "THN": {
+      "key": "thenon",
+      "name": "Thenon",
+      "region": "west_lands",
+      "people": "men",
+      "total": 487400,
+      "basis": "geography and dossier"
+    },
+    "THY": {
+      "key": "thylumi",
+      "name": "Thylumi",
+      "region": "magical_lands",
+      "people": "lumwen",
+      "total": 68200,
+      "basis": "geography",
+      "k128": "Gave 22400 people with the provinces of the new realms of border revision 3."
+    },
+    "TIN": {
+      "key": "tinton",
+      "name": "Tinton",
+      "region": "cold_lands",
+      "people": "koldrok",
+      "total": 3000,
+      "basis": "geography"
+    },
+    "TIR": {
+      "key": "tirlan",
+      "name": "Tirlan",
+      "region": "middle_lands",
+      "people": "small_folk",
+      "total": 62900,
+      "basis": "geography and dossier"
+    },
+    "TLS": {
+      "key": "talsel",
+      "name": "Talsel",
+      "region": "middle_lands",
+      "people": "taxum",
+      "total": 29400,
+      "basis": "geography"
+    },
+    "TLV": {
+      "key": "tolvael",
+      "name": "Tolvael",
+      "region": "north_lands",
+      "people": "men",
+      "total": 237000,
+      "basis": "geography and dossier"
+    },
+    "TOL": {
+      "key": "tolhon",
+      "name": "Tolhon",
+      "region": "north_lands",
+      "people": "men",
+      "total": 137000,
+      "basis": "geography and dossier"
+    },
+    "TOR": {
+      "key": "tor_luni",
+      "name": "Tor Luni",
+      "region": "lands_of_the_sun",
+      "people": "sun_elves",
+      "total": 93300,
+      "basis": "geography and dossier"
+    },
+    "TRO": {
+      "key": "troll_forest",
+      "name": "Troll Forest",
+      "region": "dark_lands",
+      "people": "trolls",
+      "total": 600,
+      "basis": "lore",
+      "why": "Trolls are few (dark_lands.md 3)."
+    },
+    "TRR": {
+      "key": "torrum",
+      "name": "Torrum",
+      "region": "cold_lands",
+      "people": "koldrok",
+      "total": 1000,
+      "basis": "realm floor"
+    },
+    "TRW": {
+      "key": "tarweligh",
+      "name": "Tarwe-Ligh",
+      "region": "west_lands",
+      "people": "chorwyn",
+      "total": 46800,
+      "basis": "geography"
+    },
+    "TRY": {
+      "key": "tariyyan",
+      "name": "Tariyyan",
+      "region": "islands_of_the_south",
+      "people": "venkir",
+      "total": 4900,
+      "basis": "geography"
+    },
+    "TTH": {
+      "key": "tathai",
+      "name": "Tathai",
+      "region": "tritons_islands",
+      "people": "selaar",
+      "total": 7900,
+      "basis": "geography"
+    },
+    "TUM": {
+      "key": "tummmelk",
+      "name": "Tumm-Melk",
+      "region": "west_lands",
+      "people": "rundhrem",
+      "total": 115000,
+      "basis": "geography, southern"
+    },
+    "TUO": {
+      "key": "tumo",
+      "name": "Tumo",
+      "region": "south_lands",
+      "people": "shemaar",
+      "total": 142000,
+      "basis": "geography"
+    },
+    "UKA": {
+      "key": "ukhazorr",
+      "name": "Ukhazorr",
+      "region": "middle_lands",
+      "people": "tzorrin",
+      "total": 11200,
+      "basis": "geography"
+    },
+    "ULV": {
+      "key": "ulvark",
+      "name": "Ulvark",
+      "region": "west_lands",
+      "people": "ulvkarn",
+      "total": 14200,
+      "basis": "geography"
+    },
+    "ULW": {
+      "key": "ulwmoruk",
+      "name": "Ulw-Moruk",
+      "region": "west_lands",
+      "people": "ulvkarn",
+      "total": 10000,
+      "basis": "lore"
+    },
+    "VAE": {
+      "key": "vaemur",
+      "name": "Vaemur",
+      "region": "middle_lands",
+      "people": "streimai",
+      "total": 27400,
+      "basis": "geography"
+    },
+    "VAT": {
+      "key": "vatolt",
+      "name": "Vatolt",
+      "region": "cold_lands",
+      "people": "streimai",
+      "total": 5500,
+      "basis": "realm floor"
+    },
+    "VER": {
+      "key": "verde",
+      "name": "Verde",
+      "region": "islands_of_the_south",
+      "people": "men",
+      "total": 4101200,
+      "basis": "geography and dossier"
+    },
+    "VES": {
+      "key": "veshazel",
+      "name": "Veshazel",
+      "region": "dark_lands",
+      "people": "demons",
+      "total": 7100,
+      "basis": "geography and dossier"
+    },
+    "VID": {
+      "key": "vindklev",
+      "name": "Vindklev",
+      "region": "cold_lands",
+      "people": "venkir",
+      "total": 3000,
+      "basis": "realm floor"
+    },
+    "VND": {
+      "key": "vindael",
+      "name": "Vindael",
+      "region": "cold_lands",
+      "people": "men",
+      "total": 124700,
+      "basis": "geography and dossier"
+    },
+    "VNG": {
+      "key": "vengaron",
+      "name": "Vengaron",
+      "region": "magical_lands",
+      "people": "venkir",
+      "total": 341000,
+      "basis": "geography"
+    },
+    "VRD": {
+      "key": "verdahil",
+      "name": "Verdahil",
+      "region": "middle_lands",
+      "people": "chorwyn",
+      "total": 68000,
+      "basis": "geography"
+    },
+    "VRH": {
+      "key": "vorheul",
+      "name": "Vorheul",
+      "region": "cold_lands",
+      "people": "kuthar",
+      "total": 1400,
+      "basis": "geography"
+    },
+    "VRN": {
+      "key": "varnondor",
+      "name": "Varnondor",
+      "region": "west_lands",
+      "people": "men",
+      "total": 3055600,
+      "basis": "geography and dossier, southern"
+    },
+    "VST": {
+      "key": "vestmurt",
+      "name": "Vestmurt",
+      "region": "cold_lands",
+      "people": "koldrok",
+      "total": 1000,
+      "basis": "realm floor"
+    },
+    "WAH": {
+      "key": "wahatud",
+      "name": "Wahatud",
+      "region": "south_lands",
+      "people": "men",
+      "total": 9026000,
+      "basis": "geography and dossier"
+    },
+    "WEL": {
+      "key": "welcegwit",
+      "name": "Welce-Gwit",
+      "region": "west_lands",
+      "people": "chalgwyn",
+      "total": 459900,
+      "basis": "geography, southern"
+    },
+    "WEN": {
+      "key": "wennarith",
+      "name": "Wennarith",
+      "region": "west_lands",
+      "people": "men",
+      "total": 1513000,
+      "basis": "geography and dossier, southern"
+    },
+    "WER": {
+      "key": "werlendor",
+      "name": "Werlendor",
+      "region": "west_lands",
+      "people": "men",
+      "total": 366300,
+      "basis": "geography and dossier"
+    },
+    "WIL": {
+      "key": "wild_lands",
+      "name": "Wild Lands",
+      "region": "dark_lands",
+      "people": "orcs",
+      "total": 81100,
+      "basis": "geography and dossier"
+    },
+    "WND": {
+      "key": "windy_lands",
+      "name": "Windy Lands",
+      "region": "tritons_islands",
+      "people": "men",
+      "total": 58000,
+      "basis": "geography and dossier"
+    },
+    "WOQ": {
+      "key": "woqood",
+      "name": "Woqood",
+      "region": "east_lands",
+      "people": "men",
+      "total": 7287200,
+      "basis": "geography and dossier"
+    },
+    "WOR": {
+      "key": "worshipdom",
+      "name": "Worshipdom",
+      "region": "magical_lands",
+      "people": "men",
+      "total": 99900,
+      "basis": "geography and dossier"
+    },
+    "WRL": {
+      "key": "worlond",
+      "name": "Worlond",
+      "region": "west_lands",
+      "people": "men",
+      "total": 213700,
+      "basis": "geography and dossier"
+    },
+    "WUL": {
+      "key": "wulgruk",
+      "name": "Wulgruk",
+      "region": "dark_lands",
+      "people": "ulvkarn",
+      "total": 15000,
+      "basis": "geography"
+    },
+    "XIS": {
+      "key": "xison",
+      "name": "Xison",
+      "region": "cold_lands",
+      "people": "men",
+      "total": 67900,
+      "basis": "geography and dossier"
+    },
+    "YAI": {
+      "key": "yailanga",
+      "name": "Yailanga",
+      "region": "lands_of_the_sun",
+      "people": "esiroth",
+      "total": 151100,
+      "basis": "geography"
+    },
+    "YAS": {
+      "key": "yasohata",
+      "name": "Yasohata",
+      "region": "islands_of_the_south",
+      "people": "venkir",
+      "total": 124000,
+      "basis": "geography"
+    },
+    "YAV": {
+      "key": "yavieth",
+      "name": "Yavieth",
+      "region": "magical_lands",
+      "people": "elves",
+      "total": 10100,
+      "basis": "geography and dossier"
+    },
+    "YEI": {
+      "key": "yeti_lands",
+      "name": "Yeti Lands",
+      "region": "cold_lands",
+      "people": "yeti",
+      "total": 17200,
+      "basis": "geography and dossier"
+    },
+    "YEN": {
+      "key": "yeni_alang",
+      "name": "Yeni Alang",
+      "region": "lands_of_the_sun",
+      "people": "sun_elves",
+      "total": 135600,
+      "basis": "geography and dossier"
+    },
+    "YLK": {
+      "key": "yaalkhoor",
+      "name": "Yaalkhoor",
+      "region": "east_lands",
+      "people": "tzurkan",
+      "total": 3000,
+      "basis": "lore"
+    },
+    "YON": {
+      "key": "yongyong",
+      "name": "Yongyong",
+      "region": "islands_of_the_south",
+      "people": "men",
+      "total": 2687400,
+      "basis": "geography and dossier"
+    },
+    "ZAA": {
+      "key": "zaahduum",
+      "name": "Zaahduum",
+      "region": "east_lands",
+      "people": "kaar",
+      "total": 97000,
+      "basis": "geography"
+    },
+    "ZHA": {
+      "key": "zhavokh",
+      "name": "Zhavokh",
+      "region": "ember_lands",
+      "people": "zhavesh",
+      "total": 16000,
+      "basis": "geography"
+    },
+    "ZHN": {
+      "key": "zhen",
+      "name": "Zhen",
+      "region": "magical_lands",
+      "people": "arcanists",
+      "total": 1700,
+      "basis": "geography"
+    },
+    "ZIL": {
+      "key": "zilmora",
+      "name": "Zilmora",
+      "region": "magical_lands",
+      "people": "gwyrrith",
+      "total": 17200,
+      "basis": "geography"
+    },
+    "ZOL": {
+      "key": "zols_mistake",
+      "name": "Umbravel",
+      "region": "zols_mistake",
+      "people": "the_dead",
+      "total": 20000,
+      "basis": "lore",
+      "why": "Some 15,000 fisher-folk on the outer black isles and Furviatlon (zols_mistake.md)."
+    },
+    "SKB": {
+      "key": "skribik",
+      "name": "Skribik",
+      "region": "magical_lands",
+      "people": "goblins",
+      "total": 161500,
+      "basis": "K128 map write",
+      "why": "The people of the provinces it took in border revision 3: KIN 161500."
+    },
+    "NRV": {
+      "key": "nerivaellora",
+      "name": "Nerivaellora",
+      "region": "middle_lands",
+      "people": "elves",
+      "total": 47600,
+      "basis": "K128 map write",
+      "why": "The people of the provinces it took in border revision 3: NOH 47600."
+    },
+    "SKO": {
+      "key": "skurmoroth",
+      "name": "Skurmoroth",
+      "region": "middle_lands",
+      "people": "orcs",
+      "total": 438100,
+      "basis": "K128 map write",
+      "why": "The people of the provinces it took in border revision 3: DNL 1500, HNH 204600, AEN 212500, PAZ 19500."
+    },
+    "UNS": {
+      "key": "nurlaeth",
+      "name": "Nurlaeth",
+      "region": "magical_lands",
+      "people": "dark_elves",
+      "total": 5100,
+      "basis": "K128 map write",
+      "why": "The people of the provinces it took in border revision 3: ANE 5100."
+    },
+    "KVT": {
+      "key": "kvitloch",
+      "name": "Kvitloch",
+      "region": "magical_lands",
+      "people": "men",
+      "total": 8500,
+      "basis": "K128 map write",
+      "why": "The people of the provinces it took in border revision 3: ANE 8500."
+    },
+    "NTL": {
+      "key": "naitalor",
+      "name": "Naitalor",
+      "region": "magical_lands",
+      "people": "men",
+      "total": 11800,
+      "basis": "K128 map write",
+      "why": "The people of the provinces it took in border revision 3: ANE 11000, MIH 700."
+    },
+    "ZRG": {
+      "key": "zarghoroth",
+      "name": "Zarghoroth",
+      "region": "magical_lands",
+      "people": "orcs",
+      "total": 9500,
+      "basis": "K128 map write",
+      "why": "The people of the provinces it took in border revision 3: ANE 9500."
+    },
+    "NMR": {
+      "key": "naelmora",
+      "name": "Naelmora",
+      "region": "magical_lands",
+      "people": "elves",
+      "total": 6700,
+      "basis": "K128 map write",
+      "why": "The people of the provinces it took in border revision 3: ANE 2100, LCC 4600."
+    },
+    "LVF": {
+      "key": "living_forest",
+      "name": "Living Forest",
+      "region": "magical_lands",
+      "people": "elves",
+      "total": 36000,
+      "basis": "K128 map write",
+      "why": "The people of the provinces it took in border revision 3: ANE 5400, MAG 30700."
+    },
+    "LNW": {
+      "key": "luniwelo",
+      "name": "Luniwelo",
+      "region": "magical_lands",
+      "people": "elves",
+      "total": 31100,
+      "basis": "K128 map write",
+      "why": "The people of the provinces it took in border revision 3: THY 22400, ISM 3900, LCC 4900."
+    },
+    "LBH": {
+      "key": "lebsahia",
+      "name": "Lebsahia",
+      "region": "magical_lands",
+      "people": "men",
+      "total": 19100,
+      "basis": "K128 map write",
+      "why": "The people of the provinces it took in border revision 3: ISM 3900, LCC 15200."
+    },
+    "VDN": {
+      "key": "vardorn",
+      "name": "Vardorn",
+      "region": "magical_lands",
+      "people": "elves",
+      "total": 25900,
+      "basis": "K128 map write",
+      "why": "The people of the provinces it took in border revision 3: LCC 5300, MAG 17300, LUV 3300."
+    },
+    "RIX": {
+      "key": "rikskrit",
+      "name": "Rikskrit",
+      "region": "magical_lands",
+      "people": "goblins",
+      "total": 13800,
+      "basis": "K128 map write",
+      "why": "The people of the provinces it took in border revision 3: ANE 9700, MAG 4100."
+    },
+    "ELL": {
+      "key": "eldalaeth",
+      "name": "Eldalaeth",
+      "region": "magical_lands",
+      "people": "elves",
+      "total": 30400,
+      "basis": "K128 map write",
+      "why": "The people of the provinces it took in border revision 3: MAG 30400."
+    },
+    "GLT": {
+      "key": "glitritik",
+      "name": "Glitritik",
+      "region": "magical_lands",
+      "people": "goblins",
+      "total": 24700,
+      "basis": "K128 map write",
+      "why": "The people of the provinces it took in border revision 3: MAG 14300, LUV 10400."
+    },
+    "GLR": {
+      "key": "gloam_rings",
+      "name": "Gloam Rings",
+      "region": "magical_lands",
+      "people": "mycids",
+      "total": 18100,
+      "basis": "K128 map write",
+      "why": "The people of the provinces it took in border revision 3: MAG 12700, MSH 5400."
+    },
+    "ELR": {
+      "key": "eilaar",
+      "name": "Eilaar",
+      "region": "north_lands",
+      "people": "men",
+      "total": 791180,
+      "basis": "geography and dossier",
+      "why": "K178: Eilaar holds the north coast, the snow country of the west; its people are those of its states."
+    }
+  },
+  "totals": {
+    "world": 646280000,
+    "byRegion": {
+      "east_lands": 517028000,
+      "middle_lands": 30999000,
+      "islands_of_the_south": 30966100,
+      "west_lands": 22039000,
+      "south_lands": 20863000,
+      "magical_lands": 11908000,
+      "dark_lands": 3000000,
+      "north_lands": 3000000,
+      "ember_lands": 2102000,
+      "cold_lands": 1728200,
+      "tritons_islands": 1453800,
+      "lands_of_the_sun": 1172900,
+      "zols_mistake": 20000
+    },
+    "realms": 295,
+    "states": 2513
+  }
+}

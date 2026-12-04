@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "owner": "tools/content/lib/event_rest.mjs; owner ruling of 21 November 2026 (docs/specs/owner_brief_20261121.md, \"Fix spammy events\"): an event that can fire again rests after it fires, so it cannot interrupt the player again soon. Every value is days and is written as a script constant of common/script_constants/zin_event_rest.txt (key: the event id with the dot written as an underscore). The rest flag is a timed country flag on the event's own country, <key>_rest, set in the event's immediate and tested in its trigger.",
+ "events": {
+  "zin_aenor.101": {
+   "days": 365,
+   "why": "A defiant dominion petitions at most once a year."
+  },
+  "zin_leren.15": {
+   "days": 730,
+   "why": "A merchantman refuses the toll at most once in two years while the tolls are high."
+  },
+  "zin_leren.50": {
+   "days": 1095,
+   "why": "The black ships among the islands are sighted again only after a long silence."
+  },
+  "zin_leren.80": {
+   "days": 365,
+   "why": "The question of the north is put to the crown at most once a year while the union is weak."
+  },
+  "zin_east.15": {
+   "days": 365,
+   "why": "Trouble at the wells at most once a year; the turn still passes between Noris and Stabilo."
+  },
+  "zin_east.36": {
+   "days": 730,
+   "why": "Dry wells in the south court at most once in two years."
+  },
+  "zin_elves.20": {
+   "days": 1095,
+   "why": "The boundary groves are quarrelled over at most once in three years."
+  },
+  "zin_elves.21": {
+   "days": 1095,
+   "why": "The old slight is remembered at most once in three years."
+  },
+  "zin_elves.22": {
+   "days": 1095,
+   "why": "The dragon keeper presses its roost claim at most once in three years."
+  },
+  "zin_afrit.90": {
+   "days": 730,
+   "why": "The temples heal in a foothold realm at most once in two years."
+  },
+  "zin_afrit.91": {
+   "days": 730,
+   "why": "The pilgrims bring their tale at most once in two years."
+  },
+  "zin_afrit.92": {
+   "days": 730,
+   "why": "The thief grows restless at most once in two years."
+  },
+  "zin_cold.31": {
+   "days": 730,
+   "why": "Melkgard rides to the forts at most once in two years."
+  },
+  "zin_mistake.4": {
+   "days": 365,
+   "why": "A service of the bound falters at most once a year."
+  },
+  "zin_waking.20": {
+   "days": 540,
+   "why": "The beasts of the Bloody Forest take a village of the same realm at most once in a year and a half."
+  }
+ }
+}

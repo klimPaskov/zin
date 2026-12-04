@@ -1,0 +1,316 @@
+{
+  "note": "Coldor's tree rework (docs/plans/coldor_rework/plan.md, approved by the lead under owner answer 286 on 28 November 2026). Tuning of the mechanics written by modules/coldor_rework.mjs: the Frost-Hall (plan 5.2), the Relighting (5.1) and the decisions and missions of section 15. Every number here is the one place it is set. Soldier counts (the keys ending in manpower) are written in men for a 1,000-man battalion; the decisions scale them to the 200-man company with withSoldiers() (lib/manpower.mjs).",
+  "frost_hall": {
+    "id": "zin_frost_hall",
+    "category": "zin_coldor_cat_frost_hall",
+    "prefix": "zin_frost_hall",
+    "start": 0.25,
+    "push": {
+      "tool": 0.05,
+      "focus_small": 0.1,
+      "focus_large": 0.2
+    },
+    "left": {
+      "key": "guest",
+      "id": "zin_frost_hall_guest_side",
+      "art": "chain_broken",
+      "name": "The Guest Fire"
+    },
+    "right": {
+      "key": "tally",
+      "id": "zin_frost_hall_tally_side",
+      "art": "ledger_coins",
+      "name": "The Tally"
+    },
+    "ranges": [
+      {
+        "id": "zin_frost_hall_guest_hall",
+        "key": "guest_hall",
+        "side": "left",
+        "min": -1,
+        "max": -0.6,
+        "name": "The Guest Hall",
+        "modifier": {
+          "stability_factor": 0.03,
+          "army_core_defence_factor": -0.05
+        }
+      },
+      {
+        "id": "zin_frost_hall_keepers_hall",
+        "key": "keepers_hall",
+        "side": "left",
+        "min": -0.6,
+        "max": -0.2,
+        "name": "The Fire-Keepers' Hall",
+        "modifier": {
+          "stability_factor": 0.02
+        }
+      },
+      {
+        "id": "zin_frost_hall_hearth_kept",
+        "key": "hearth_kept",
+        "side": null,
+        "min": -0.2,
+        "max": 0.2,
+        "name": "The Hearth Kept",
+        "modifier": {
+          "political_power_factor": 0.05
+        }
+      },
+      {
+        "id": "zin_frost_hall_tally_hall",
+        "key": "tally_hall",
+        "side": "right",
+        "min": 0.2,
+        "max": 0.6,
+        "name": "The Tally's Hall",
+        "modifier": {
+          "industrial_capacity_factory": 0.03
+        }
+      },
+      {
+        "id": "zin_frost_hall_iron_hall",
+        "key": "iron_hall",
+        "side": "right",
+        "min": 0.6,
+        "max": 1,
+        "name": "The Iron Hall",
+        "modifier": {
+          "industrial_capacity_factory": 0.05,
+          "stability_factor": -0.03
+        }
+      }
+    ],
+    "name": "The Frost-Hall",
+    "desc": "Half the fire-keepers say a fed slave is still a guest of the hearth and that the crown broke the first law with the holds. Half say the Last Bridge is the road to the fire. Which side the hall leans to sets the price of every hold way.",
+    "monthly_temper": {
+      "keepers_hall": -0.5,
+      "tally_hall": 0.3
+    },
+    "crisis": {
+      "resign_days": 365,
+      "resign_guard": -0.5,
+      "walkout_stability": -0.1,
+      "walkout_belor_lean": -30
+    },
+    "start_value_pp": 0
+  },
+  "relighting": {
+    "window_days": 60,
+    "send_pp": 15,
+    "send_cooldown": 300,
+    "taken_lean": 8,
+    "relit_lean": -3,
+    "withhold_lean": -20,
+    "insult_years": 20,
+    "insult_cap": 40,
+    "hearth_kept_lean": 2,
+    "crown_ember_lean": 4,
+    "fealty_per_coal": 1,
+    "fealty_cap": 5,
+    "ai_lean": 20,
+    "vindklev_pp": 25,
+    "vindklev_cooldown": 365,
+    "vindklev_taken": -10,
+    "vindklev_refused": 5
+  },
+  "court": {
+    "hear_tally": {
+      "pp": 25,
+      "cooldown": 90,
+      "given": 2,
+      "guard": 0.1
+    },
+    "hear_eldest": {
+      "pp": 25,
+      "cooldown": 90,
+      "temper": -3,
+      "light": 0.01
+    },
+    "guest_coal": {
+      "pp": 50,
+      "cooldown": 365,
+      "temper": -10,
+      "lean": 10
+    }
+  },
+  "war": {
+    "ride_vale": {
+      "pp": 25,
+      "cooldown": 120,
+      "days": 60
+    },
+    "man_beacons": {
+      "manpower": 1000
+    },
+    "man_march_forts": {
+      "dig_in": 5
+    },
+    "winter_host": {
+      "manpower": 3000,
+      "arms": 300,
+      "cooldown": 180,
+      "count": 2,
+      "times": 2
+    },
+    "call_steadings": {
+      "pp": 50,
+      "cooldown": 365,
+      "lean": 60,
+      "days": 180,
+      "manpower": 2000
+    }
+  },
+  "accord": {
+    "buy_lord": {
+      "pp": 35,
+      "arms": 200,
+      "cooldown": 180,
+      "lords": 7,
+      "invite_at": 4
+    },
+    "protect_poloto": {
+      "pp": 75,
+      "cooldown": 365
+    },
+    "greefe_pilots": {
+      "navy_xp": 25
+    }
+  },
+  "holds": {
+    "find_steadings": {
+      "pp": 50,
+      "days": 365,
+      "cooldown": 730,
+      "fail_temper": 5
+    },
+    "bread_debt": {
+      "pp": 25,
+      "cooldown": 365,
+      "arms": 500
+    },
+    "penal_levies": {
+      "given": 5,
+      "temper": 5,
+      "cooldown": 180
+    },
+    "bread_on_time": {
+      "days": 365,
+      "temper_ok": -5,
+      "temper_late": 5
+    },
+    "hold_fort_line": {
+      "days": 365,
+      "defiance": -10
+    }
+  },
+  "old_peoples": {
+    "hire_giants": {
+      "pp": 100,
+      "cooldown": 365,
+      "days": 90
+    },
+    "troll_watch": {
+      "pp": 15,
+      "cooldown": 90
+    },
+    "tusk_tribute": {
+      "pp": 50,
+      "arms": 300,
+      "cooldown": 180
+    },
+    "raid_keel_halls": {
+      "army_xp": 25,
+      "cooldown": 180
+    }
+  },
+  "iron_tally": {
+    "arms": 300,
+    "years": 5
+  },
+  "sledge_road": {
+    "pp": 25,
+    "cooldown": 60,
+    "supplies": 0.2
+  },
+  "restructure": {
+    "great_thaw": {
+      "pp": 60,
+      "lean": 4,
+      "cooldown": 365
+    },
+    "moot_of_embers": {
+      "pp": 40,
+      "recent": 3,
+      "lean": 3,
+      "cooldown": 365
+    },
+    "hunt_runaways": {
+      "pp": 25,
+      "guard": 0.2,
+      "given": 1,
+      "temper": 4,
+      "cooldown": 120
+    },
+    "treat_runaways": {
+      "pp": 25,
+      "temper": -5,
+      "cooldown": 120
+    },
+    "buy_out_given": {
+      "pp": 15,
+      "release": 2,
+      "cooldown": 90
+    },
+    "open_granaries": {
+      "pp": 50,
+      "lean": 4,
+      "stability": 0.03,
+      "cooldown": 180
+    },
+    "ration_winter": {
+      "pp": 20,
+      "stability": 0.02,
+      "temper": -2,
+      "days": 120,
+      "cooldown": 240
+    },
+    "bread_for_oath": {
+      "pp": 35,
+      "lean": 10,
+      "cooldown": 120
+    },
+    "stock_stores": {
+      "pp": 40,
+      "days": 240,
+      "cooldown": 365
+    },
+    "feast_lords": {
+      "pp": 30,
+      "lean": 5,
+      "cooldown": 180
+    },
+    "swear_lords": {
+      "pp": 50,
+      "lean": 10
+    },
+    "hall_vote": {
+      "pp": 75
+    },
+    "march_patrol": {
+      "pp": 25,
+      "defiance": -3,
+      "war_support": 0.02,
+      "cooldown": 120
+    },
+    "vindklev_gifts": {
+      "pp": 30,
+      "defiance": -5,
+      "cooldown": 180
+    },
+    "ember_road": {
+      "pp": 30,
+      "cooldown": 180
+    }
+  }
+}

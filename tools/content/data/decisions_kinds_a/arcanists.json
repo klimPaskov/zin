@@ -1,0 +1,355 @@
+{
+  "tree": "shared_arcanists",
+  "category": {
+    "id": "zin_kind_arcanists_the_kiln_and_the_gate",
+    "icon": "GFX_idea_zin_seal_wax",
+    "priority": 5,
+    "name": "The Kiln and the Gate",
+    "desc": "The school lives by what it knows and by what it is thought to know. Craft stands at [?zin_arcanists_craft|0] of a hundred and Standing at [?zin_arcanists_standing|0], with [?zin_arcanists_wardens|0] Clay Wardens in the garrison and [?zin_arcanists_wards_sold|0] wards written in the gate ledger.",
+    "visible": [
+      "has_country_flag = zin_shared_arcanists_study_open"
+    ]
+  },
+  "loc": {
+    "zin_kind_arcanists_tip_study_rested": "The school has not set a morning aside for study of late.",
+    "zin_kind_arcanists_tip_study": "Craft rises by 10. Once the price list of the hills is read, the next study comes sooner.",
+    "zin_kind_arcanists_tip_craft_ready": "The school's Craft stands at 25 or more.",
+    "zin_kind_arcanists_tip_room": "The garrison has room for another Warden.",
+    "zin_kind_arcanists_tip_warden_rested": "The kilns have not been fired for a Warden of late.",
+    "zin_kind_arcanists_tip_warden": "One Clay Warden stands in the garrison, up to what the kilns allow, and a hundred kits of arms come with it. The cost is 15 Craft, or 10 once the Second Kiln is lit; the price list of the hills shortens the wait.",
+    "zin_kind_arcanists_tip_two_wardens": "At least two Wardens stand in the garrison, so that one stays.",
+    "zin_kind_arcanists_tip_craft_fifteen": "The school can spare 15 Craft.",
+    "zin_kind_arcanists_tip_hire_rested": "No company is hired out at present.",
+    "zin_kind_arcanists_tip_hire_buyer": "A neighbour of Zhen, or the Magical Forest, is at peace with the school and has no company of Wardens hired.",
+    "zin_kind_arcanists_tip_hire": "A company is hired out for a year to a neighbour, or to the Forest. It costs 15 Craft and brings in 100 authority and 5 Standing, and the buyer thinks the better of the school for the loan.",
+    "zin_kind_arcanists_tip_craft_ten": "The school can spare 10 Craft.",
+    "zin_kind_arcanists_tip_ledger_room": "Fewer than ten wards are written in the gate ledger.",
+    "zin_kind_arcanists_tip_sold_rested": "No ward has been sold in the last two months.",
+    "zin_kind_arcanists_tip_sell_buyer": "A neighbour of Zhen, or the Magical Forest, thinks no ill of the school, is at peace with it and holds no ward of Zhen.",
+    "zin_kind_arcanists_tip_sell": "A ward is sold at the gate: 10 Craft are spent, 50 authority come in, and the ledger records the sale. A house for hire or a ward with a Warden on the step sells dearer, and the published rolls sell it cheaper; the clasped volume sells it dearer still. Standing rises by 5 unless the school keeps silence.",
+    "zin_kind_arcanists_tip_craft_five": "The school can spare 5 Craft.",
+    "zin_kind_arcanists_tip_renew_rested": "No ward has been renewed in the last month.",
+    "zin_kind_arcanists_tip_renew_buyer": "A buyer of an earlier ward is at peace with the school and its seal has lapsed.",
+    "zin_kind_arcanists_tip_renew": "A lapsed ward is renewed for a year: 5 Craft are spent and 50 authority come in. The ledger is not raised.",
+    "zin_kind_arcanists_tip_two_counters": "The school has learned two counters.",
+    "zin_kind_arcanists_tip_craft_twentyfive": "The school can spare 25 Craft.",
+    "zin_kind_arcanists_tip_hall_rested": "No hall has been warded in the last four and a half months.",
+    "zin_kind_arcanists_tip_hall_buyer": "A neighbour of Zhen, or the Magical Forest, thinks well of the school or has bought a ward before, and has had no hall-ward in the year.",
+    "zin_kind_arcanists_tip_hall": "A hall is warded: 25 Craft are spent, 150 authority come in, Standing rises by 5 and the ledger gains two wards. The buyer holds the Warded Halls for a year and may not buy another hall-ward in that time.",
+    "zin_kind_arcanists_tip_craft_twenty": "The school can spare 20 Craft.",
+    "zin_kind_arcanists_tip_break_rested": "No seal has been broken in the last four and a half months.",
+    "zin_kind_arcanists_tip_break_buyer": "A buyer of a ward has let its seal lapse, or thinks ill of the school.",
+    "zin_kind_arcanists_tip_break": "A seal is broken at a buyer who has stopped paying: 20 Craft are spent and the price is recovered as 100 authority. Standing falls by 10, by 5 in a school that keeps silence and by 15 in one with open doors. The buyer loses its wards, its Warden company and a little calm, and thinks ill of the school.",
+    "zin_kind_arcanists_tip_envoy_rested": "No envoy has been received in the last two months and a half.",
+    "zin_kind_arcanists_tip_receive": "Standing rises by 10. The talk costs 5 Craft unless the school keeps open doors, and a house for hire is paid 25 authority for the trouble.",
+    "zin_kind_arcanists_tip_turned_rested": "No envoy has been turned away in the last month.",
+    "zin_kind_arcanists_tip_turn": "Craft rises by 5, because the school has kept its mornings. Standing falls by 5 unless the school already keeps silence.",
+    "zin_kind_arcanists_tip_study_deep": "Craft rises by 20, and the next study waits longer. The price list of the hills halves the price and shortens the wait.",
+    "zin_kind_arcanists_tip_study_deep_open": "The Books of the Hills have been read.",
+    "zin_kind_arcanists_tip_one_counter": "The school has learned a counter."
+  },
+  "dynamic_modifiers": [
+    {
+      "id": "zin_kind_arcanists_warded_halls",
+      "name": "The Warded Halls",
+      "desc": "There are cellars, archives and gatehouses across the middle of Aoaz with a clay seal over the lintel, and their owners sleep rather better than their neighbours, which they mention to their neighbours.",
+      "modifier": {
+        "stability_factor": 0.1,
+        "trade_opinion_factor": 0.1
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "id": "zin_kind_arcanists_study_a_working",
+      "icon": "GFX_idea_zin_book_lore",
+      "name": "Study a Working",
+      "cost": 25,
+      "desc": "The school sets a morning aside for a working that nobody has yet written down properly, and by evening somebody has written it down improperly, which is how most of the library began.",
+      "visible": [
+        "has_country_flag = zin_shared_arcanists_study_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_study_rested\n\tNOT = { has_country_flag = zin_kind_arcanists_study_rested }\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_value = 10 }\nzin_shared_arcanists_craft = yes",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_arcanists_masters_open }\n\tset_country_flag = {\n\t\tflag = zin_kind_arcanists_study_rested\n\t\tdays = 21\n\t}\n}\nif = {\n\tlimit = { NOT = { has_country_flag = zin_shared_arcanists_masters_open } }\n\tset_country_flag = {\n\t\tflag = zin_kind_arcanists_study_rested\n\t\tdays = 35\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_arcanists_tip_study"
+      ],
+      "days_remove": 21,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_arcanists_craft < 50 }\n}",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_arcanists_craft < 30 }\n}",
+        "modifier = {\n\tfactor = 0\n\tcheck_variable = { zin_arcanists_craft > 79 }\n}",
+        "modifier = {\n\tfactor = 0\n\tNOT = { has_political_power > 75 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_arcanists_study_a_deep_working",
+      "icon": "GFX_idea_zin_book_lore",
+      "name": "Study a Deep Working",
+      "cost": 50,
+      "desc": "A working is taken down into the lower cellars, where the clerks are not allowed to follow and the lamps are lit before breakfast. What comes back up is a good deal better understood, and a good deal dearer to have understood.",
+      "visible": [
+        "has_country_flag = zin_shared_arcanists_study_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_study_deep_open\n\thas_country_flag = zin_shared_arcanists_study_deep\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_one_counter\n\tcheck_variable = { zin_arcanists_counters > 0 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_study_rested\n\tNOT = { has_country_flag = zin_kind_arcanists_study_rested }\n}"
+      ],
+      "complete_effect": [
+        "if = {\n\tlimit = { has_country_flag = zin_shared_arcanists_masters_open }\n\tadd_political_power = 25\n}",
+        "set_temp_variable = { zin_arg_value = 20 }\nzin_shared_arcanists_craft = yes",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_arcanists_masters_open }\n\tset_country_flag = {\n\t\tflag = zin_kind_arcanists_study_rested\n\t\tdays = 49\n\t}\n}\nif = {\n\tlimit = { NOT = { has_country_flag = zin_shared_arcanists_masters_open } }\n\tset_country_flag = {\n\t\tflag = zin_kind_arcanists_study_rested\n\t\tdays = 70\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_arcanists_tip_study_deep"
+      ],
+      "days_remove": 49,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_arcanists_craft < 50 }\n}",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_arcanists_craft < 30 }\n}",
+        "modifier = {\n\tfactor = 0\n\tcheck_variable = { zin_arcanists_craft > 79 }\n}",
+        "modifier = {\n\tfactor = 0\n\tNOT = { has_political_power > 75 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_arcanists_commission_a_warden",
+      "icon": "GFX_idea_zin_sword_shield",
+      "name": "Commission a Warden",
+      "cost": 50,
+      "desc": "A new Clay Warden is shaped in the Kiln Yard, fired through a night and a day, and sealed with its line of words. It is carried to its place at the gate and told to stay there, which it does with a patience the human guards find rather pointed.",
+      "visible": [
+        "has_country_flag = zin_shared_arcanists_clay_wardens_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_craft_ready\n\tzin_shared_arcanists_craft_ready = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_room\n\tzin_shared_arcanists_room_in_garrison = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_warden_rested\n\tNOT = { has_country_flag = zin_kind_arcanists_warden_rested }\n}"
+      ],
+      "complete_effect": [
+        "if = {\n\tlimit = { has_country_flag = zin_shared_arcanists_clay_wardens_sharp }\n\tset_temp_variable = { zin_arg_value = -10 }\n\tzin_shared_arcanists_craft = yes\n}",
+        "if = {\n\tlimit = { NOT = { has_country_flag = zin_shared_arcanists_clay_wardens_sharp } }\n\tset_temp_variable = { zin_arg_value = -15 }\n\tzin_shared_arcanists_craft = yes\n}",
+        "set_temp_variable = { zin_arg_value = 1 }\nzin_shared_arcanists_wardens = yes",
+        "set_temp_variable = { zin_kd_amount = constant:zin_kind_equipment.arcanists_warden_arms }\nadd_equipment_to_stockpile = {\n\ttype = zin_arms_equipment\n\tamount = zin_kd_amount\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_arcanists_masters_open }\n\tset_country_flag = {\n\t\tflag = zin_kind_arcanists_warden_rested\n\t\tdays = 56\n\t}\n}",
+        "if = {\n\tlimit = {\n\t\thas_country_flag = zin_shared_arcanists_clay_wardens_sharp\n\t\tNOT = { has_country_flag = zin_shared_arcanists_masters_open }\n\t}\n\tset_country_flag = {\n\t\tflag = zin_kind_arcanists_warden_rested\n\t\tdays = 70\n\t}\n}",
+        "if = {\n\tlimit = { NOT = { has_country_flag = zin_shared_arcanists_clay_wardens_sharp } }\n\tset_country_flag = {\n\t\tflag = zin_kind_arcanists_warden_rested\n\t\tdays = 105\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_arcanists_tip_warden"
+      ],
+      "days_remove": 56,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tzin_shared_arcanists_room_in_garrison = yes\n}",
+        "modifier = {\n\tfactor = 2\n\tOR = {\n\t\thas_war = yes\n\t\thas_country_flag = zin_arcanists_seals_loose\n\t}\n}",
+        "modifier = {\n\tfactor = 0\n\tNOT = { zin_shared_arcanists_room_in_garrison = yes }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_arcanists_hire_out_a_warden_company",
+      "icon": "GFX_idea_zin_warden_crown",
+      "name": "Hire Out a Warden Company",
+      "cost": 50,
+      "desc": "A company of Wardens is lent to a neighbour with road trouble and a full purse, on terms written in a fair hand. The neighbour is assured that the clay obeys the letter of the seal, which most find a comfort until they read the letter.",
+      "visible": [
+        "has_country_flag = zin_shared_arcanists_clay_hire_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_two_wardens\n\tcheck_variable = { zin_arcanists_wardens > 1 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_craft_fifteen\n\tcheck_variable = { zin_arcanists_craft > 14 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_hire_rested\n\tNOT = { has_country_flag = zin_kind_arcanists_warden_lent }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_hire_buyer\n\tOR = {\n\t\tany_neighbor_country = {\n\t\t\tNOT = { has_war_with = ROOT }\n\t\t\tNOT = { has_country_flag = zin_kind_arcanists_warden_hired }\n\t\t}\n\t\tAND = {\n\t\t\tcountry_exists = MAG\n\t\t\tMAG = {\n\t\t\t\tNOT = { has_war_with = ROOT }\n\t\t\t\tNOT = { has_country_flag = zin_kind_arcanists_warden_hired }\n\t\t\t}\n\t\t}\n\t}\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_value = -15 }\nzin_shared_arcanists_craft = yes",
+        "add_political_power = 100",
+        "set_temp_variable = { zin_arg_value = 5 }\nzin_shared_arcanists_standing = yes",
+        "set_country_flag = {\n\tflag = zin_kind_arcanists_warden_lent\n\tdays = 365\n}",
+        "random_other_country = {\n\tlimit = {\n\t\tOR = {\n\t\t\tis_neighbor_of = ROOT\n\t\t\toriginal_tag = MAG\n\t\t}\n\t\tNOT = { has_war_with = ROOT }\n\t\tNOT = { has_country_flag = zin_kind_arcanists_warden_hired }\n\t}\n\tset_country_flag = {\n\t\tflag = zin_kind_arcanists_warden_hired\n\t\tdays = 365\n\t}\n\tadd_opinion_modifier = {\n\t\ttarget = ROOT\n\t\tmodifier = zin_shared_arcanists_warden_lent\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_arcanists_tip_hire"
+      ],
+      "days_remove": 365,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 20\n\tcheck_variable = { zin_arcanists_wardens > 2 }\n\tNOT = { has_political_power > 99 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_arcanists_sell_a_ward",
+      "icon": "GFX_idea_zin_scroll_sealed",
+      "name": "Sell a Ward",
+      "cost": 40,
+      "desc": "A buyer with a cellar and a worry is shown the ward, told what it holds back and what it does not, and handed a receipt. The clerk enters the sale in the gate ledger and the worry in a separate column.",
+      "visible": [
+        "has_country_flag = zin_shared_arcanists_wards_sale_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_craft_ten\n\tcheck_variable = { zin_arcanists_craft > 9 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_ledger_room\n\tcheck_variable = { zin_arcanists_wards_sold < 10 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_sold_rested\n\tNOT = { has_country_flag = zin_kind_arcanists_sold_recently }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_sell_buyer\n\tOR = {\n\t\tany_neighbor_country = {\n\t\t\tNOT = { has_war_with = ROOT }\n\t\t\thas_opinion = {\n\t\t\t\ttarget = ROOT\n\t\t\t\tvalue > -1\n\t\t\t}\n\t\t\tNOT = { has_country_flag = zin_arcanists_ward_held }\n\t\t}\n\t\tAND = {\n\t\t\tcountry_exists = MAG\n\t\t\tMAG = {\n\t\t\t\tNOT = { has_war_with = ROOT }\n\t\t\t\thas_opinion = {\n\t\t\t\t\ttarget = ROOT\n\t\t\t\t\tvalue > -1\n\t\t\t\t}\n\t\t\t\tNOT = { has_country_flag = zin_arcanists_ward_held }\n\t\t\t}\n\t\t}\n\t}\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_value = -10 }\nzin_shared_arcanists_craft = yes",
+        "add_political_power = 50",
+        "if = {\n\tlimit = { has_country_flag = zin_arcanists_lean_hire }\n\tadd_political_power = 10\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_arcanists_ward_and_warden }\n\tadd_political_power = 10\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_arcanists_counters_public }\n\tadd_political_power = -10\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_arcanists_counters_closed }\n\tadd_political_power = 10\n}",
+        "if = {\n\tlimit = { NOT = { has_country_flag = zin_arcanists_lean_silent } }\n\tset_temp_variable = { zin_arg_value = 5 }\n\tzin_shared_arcanists_standing = yes\n}",
+        "zin_shared_arcanists_ward_sold = yes",
+        "set_country_flag = {\n\tflag = zin_kind_arcanists_sold_recently\n\tdays = 63\n}",
+        "random_other_country = {\n\tlimit = {\n\t\tOR = {\n\t\t\tis_neighbor_of = ROOT\n\t\t\toriginal_tag = MAG\n\t\t}\n\t\tNOT = { has_war_with = ROOT }\n\t\thas_opinion = {\n\t\t\ttarget = ROOT\n\t\t\tvalue > -1\n\t\t}\n\t\tNOT = { has_country_flag = zin_arcanists_ward_held }\n\t}\n\tset_country_flag = {\n\t\tflag = zin_arcanists_ward_held\n\t\tdays = 365\n\t}\n\tset_country_flag = zin_arcanists_ward_sold_to\n\tadd_opinion_modifier = {\n\t\ttarget = ROOT\n\t\tmodifier = zin_shared_arcanists_wards_held\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_arcanists_tip_sell"
+      ],
+      "days_remove": 63,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n}",
+        "modifier = {\n\tadd = 15\n\tNOT = { has_political_power > 75 }\n\tcheck_variable = { zin_arcanists_craft > 39 }\n}",
+        "modifier = {\n\tfactor = 0\n\thas_war_with = MAG\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_arcanists_renew_a_ward",
+      "icon": "GFX_idea_zin_ledger_coins",
+      "name": "Renew a Ward",
+      "cost": 25,
+      "desc": "The dues roll is opened at the page where a ward was sold a year ago, and a polite letter goes out, enclosing a reminder that a seal left alone does not go on holding for ever.",
+      "visible": [
+        "has_country_flag = zin_shared_arcanists_wards_dues_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_craft_five\n\tcheck_variable = { zin_arcanists_craft > 4 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_renew_rested\n\tNOT = { has_country_flag = zin_kind_arcanists_renew_recently }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_renew_buyer\n\tOR = {\n\t\tany_neighbor_country = {\n\t\t\tNOT = { has_war_with = ROOT }\n\t\t\thas_country_flag = zin_arcanists_ward_sold_to\n\t\t\tNOT = { has_country_flag = zin_arcanists_ward_held }\n\t\t}\n\t\tAND = {\n\t\t\tcountry_exists = MAG\n\t\t\tMAG = {\n\t\t\t\tNOT = { has_war_with = ROOT }\n\t\t\t\thas_country_flag = zin_arcanists_ward_sold_to\n\t\t\t\tNOT = { has_country_flag = zin_arcanists_ward_held }\n\t\t\t}\n\t\t}\n\t}\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_value = -5 }\nzin_shared_arcanists_craft = yes",
+        "add_political_power = 50",
+        "set_country_flag = {\n\tflag = zin_kind_arcanists_renew_recently\n\tdays = 35\n}",
+        "random_other_country = {\n\tlimit = {\n\t\tOR = {\n\t\t\tis_neighbor_of = ROOT\n\t\t\toriginal_tag = MAG\n\t\t}\n\t\tNOT = { has_war_with = ROOT }\n\t\thas_country_flag = zin_arcanists_ward_sold_to\n\t\tNOT = { has_country_flag = zin_arcanists_ward_held }\n\t}\n\tset_country_flag = {\n\t\tflag = zin_arcanists_ward_held\n\t\tdays = 365\n\t}\n\tadd_opinion_modifier = {\n\t\ttarget = ROOT\n\t\tmodifier = zin_shared_arcanists_wards_held\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_arcanists_tip_renew"
+      ],
+      "days_remove": 35,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 35\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_arcanists_sell_a_hall_ward",
+      "icon": "GFX_idea_zin_charter_wall",
+      "name": "Sell a Hall-Ward",
+      "cost": 75,
+      "desc": "A whole court is warded, from the gatehouse to the archive, and the buyer is walked through it by a clerk who stops at every threshold to point out what is now kept out. By the end the buyer has stopped asking about the price.",
+      "visible": [
+        "has_country_flag = zin_shared_arcanists_wards_hall_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_two_counters\n\tcheck_variable = { zin_arcanists_counters > 1 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_craft_twentyfive\n\tcheck_variable = { zin_arcanists_craft > 24 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_hall_rested\n\tNOT = { has_country_flag = zin_kind_arcanists_hall_recently }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_hall_buyer\n\tOR = {\n\t\tany_neighbor_country = {\n\t\t\tNOT = { has_war_with = ROOT }\n\t\t\tOR = {\n\t\t\t\thas_opinion = {\n\t\t\t\t\ttarget = ROOT\n\t\t\t\t\tvalue > 19\n\t\t\t\t}\n\t\t\t\thas_country_flag = zin_arcanists_ward_sold_to\n\t\t\t}\n\t\t\tNOT = { has_country_flag = zin_arcanists_hall_ward_held }\n\t\t}\n\t\tAND = {\n\t\t\tcountry_exists = MAG\n\t\t\tMAG = {\n\t\t\t\tNOT = { has_war_with = ROOT }\n\t\t\t\tOR = {\n\t\t\t\t\thas_opinion = {\n\t\t\t\t\t\ttarget = ROOT\n\t\t\t\t\t\tvalue > 19\n\t\t\t\t\t}\n\t\t\t\t\thas_country_flag = zin_arcanists_ward_sold_to\n\t\t\t\t}\n\t\t\t\tNOT = { has_country_flag = zin_arcanists_hall_ward_held }\n\t\t\t}\n\t\t}\n\t}\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_value = -25 }\nzin_shared_arcanists_craft = yes",
+        "add_political_power = 150",
+        "set_temp_variable = { zin_arg_value = 5 }\nzin_shared_arcanists_standing = yes",
+        "zin_shared_arcanists_ward_sold = yes",
+        "zin_shared_arcanists_ward_sold = yes",
+        "set_country_flag = {\n\tflag = zin_kind_arcanists_hall_recently\n\tdays = 140\n}",
+        "random_other_country = {\n\tlimit = {\n\t\tOR = {\n\t\t\tis_neighbor_of = ROOT\n\t\t\toriginal_tag = MAG\n\t\t}\n\t\tNOT = { has_war_with = ROOT }\n\t\tOR = {\n\t\t\thas_opinion = {\n\t\t\t\ttarget = ROOT\n\t\t\t\tvalue > 19\n\t\t\t}\n\t\t\thas_country_flag = zin_arcanists_ward_sold_to\n\t\t}\n\t\tNOT = { has_country_flag = zin_arcanists_hall_ward_held }\n\t}\n\tset_country_flag = {\n\t\tflag = zin_arcanists_hall_ward_held\n\t\tdays = 365\n\t}\n\tset_country_flag = {\n\t\tflag = zin_arcanists_ward_held\n\t\tdays = 365\n\t}\n\tset_country_flag = zin_arcanists_ward_sold_to\n\tadd_dynamic_modifier = {\n\t\tmodifier = zin_kind_arcanists_warded_halls\n\t\tdays = 365\n\t}\n\tadd_opinion_modifier = {\n\t\ttarget = ROOT\n\t\tmodifier = zin_shared_arcanists_wards_held\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_arcanists_tip_hall"
+      ],
+      "days_remove": 140,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 25\n\tcheck_variable = { zin_arcanists_craft > 49 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_arcanists_break_a_word_seal",
+      "icon": "GFX_idea_zin_seal_wax",
+      "name": "Break a Word-Seal",
+      "cost": 50,
+      "desc": "The word-seal is unwritten at the buyer's lintel by a clerk who has brought a ladder and the receipts. The school takes no pleasure in it, and every other buyer in the district learns something from it.",
+      "visible": [
+        "has_country_flag = zin_shared_arcanists_word_seal_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_craft_twenty\n\tcheck_variable = { zin_arcanists_craft > 19 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_break_rested\n\tNOT = { has_country_flag = zin_kind_arcanists_break_recently }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_break_buyer\n\tOR = {\n\t\tany_neighbor_country = {\n\t\t\thas_country_flag = zin_arcanists_ward_sold_to\n\t\t\tOR = {\n\t\t\t\tNOT = { has_country_flag = zin_arcanists_ward_held }\n\t\t\t\thas_opinion = {\n\t\t\t\t\ttarget = ROOT\n\t\t\t\t\tvalue < -20\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\tAND = {\n\t\t\tcountry_exists = MAG\n\t\t\tMAG = {\n\t\t\t\thas_country_flag = zin_arcanists_ward_sold_to\n\t\t\t\tOR = {\n\t\t\t\t\tNOT = { has_country_flag = zin_arcanists_ward_held }\n\t\t\t\t\thas_opinion = {\n\t\t\t\t\t\ttarget = ROOT\n\t\t\t\t\t\tvalue < -20\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_value = -20 }\nzin_shared_arcanists_craft = yes",
+        "add_political_power = 100",
+        "if = {\n\tlimit = { has_country_flag = zin_arcanists_lean_silent }\n\tset_temp_variable = { zin_arg_value = -5 }\n\tzin_shared_arcanists_standing = yes\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_arcanists_lean_open }\n\tset_temp_variable = { zin_arg_value = -15 }\n\tzin_shared_arcanists_standing = yes\n}",
+        "if = {\n\tlimit = {\n\t\tNOT = {\n\t\t\thas_country_flag = zin_arcanists_lean_silent\n\t\t\thas_country_flag = zin_arcanists_lean_open\n\t\t}\n\t}\n\tset_temp_variable = { zin_arg_value = -10 }\n\tzin_shared_arcanists_standing = yes\n}",
+        "set_country_flag = {\n\tflag = zin_kind_arcanists_break_recently\n\tdays = 140\n}",
+        "random_other_country = {\n\tlimit = {\n\t\tOR = {\n\t\t\tis_neighbor_of = ROOT\n\t\t\toriginal_tag = MAG\n\t\t}\n\t\thas_country_flag = zin_arcanists_ward_sold_to\n\t\tOR = {\n\t\t\tNOT = { has_country_flag = zin_arcanists_ward_held }\n\t\t\thas_opinion = {\n\t\t\t\ttarget = ROOT\n\t\t\t\tvalue < -20\n\t\t\t}\n\t\t}\n\t}\n\tclr_country_flag = zin_arcanists_ward_held\n\tclr_country_flag = zin_arcanists_ward_sold_to\n\tclr_country_flag = zin_kind_arcanists_warden_hired\n\tclr_country_flag = zin_arcanists_hall_ward_held\n\tadd_stability = -0.05\n\tif = {\n\t\tlimit = { has_dynamic_modifier = { modifier = zin_kind_arcanists_warded_halls } }\n\t\tremove_dynamic_modifier = { modifier = zin_kind_arcanists_warded_halls }\n\t}\n\tadd_opinion_modifier = {\n\t\ttarget = ROOT\n\t\tmodifier = zin_shared_arcanists_a_door_shut\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_arcanists_tip_break"
+      ],
+      "days_remove": 140,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 10\n}",
+        "modifier = {\n\tadd = 20\n\thas_country_flag = zin_arcanists_lean_silent\n}",
+        "modifier = {\n\tfactor = 0\n\thas_country_flag = zin_arcanists_lean_open\n\thas_war = no\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_arcanists_receive_an_envoy",
+      "icon": "GFX_idea_zin_envoy",
+      "name": "Receive an Envoy",
+      "cost": 25,
+      "desc": "An envoy is taken in out of the weather and given the porch, a bench and a cup of something warm, and is permitted to ask three questions. The school answers two of them.",
+      "visible": [
+        "has_country_flag = zin_shared_arcanists_door_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_envoy_rested\n\tNOT = { has_country_flag = zin_kind_arcanists_envoy_received }\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_value = 10 }\nzin_shared_arcanists_standing = yes",
+        "if = {\n\tlimit = { NOT = { has_country_flag = zin_arcanists_lean_open } }\n\tset_temp_variable = { zin_arg_value = -5 }\n\tzin_shared_arcanists_craft = yes\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_arcanists_lean_hire }\n\tadd_political_power = 25\n}",
+        "set_country_flag = {\n\tflag = zin_kind_arcanists_envoy_received\n\tdays = 70\n}",
+        "custom_effect_tooltip = zin_kind_arcanists_tip_receive"
+      ],
+      "days_remove": 70,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tcheck_variable = { zin_arcanists_standing < 0 }\n\tNOT = { has_country_flag = zin_arcanists_lean_silent }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_arcanists_turn_an_envoy_away",
+      "icon": "GFX_idea_zin_ring_doors",
+      "name": "Turn an Envoy Away",
+      "cost": 10,
+      "desc": "The envoy is told, courteously and without being let past the porch, that the school is not receiving, and is handed a sealed note saying so in case he should forget on the road.",
+      "visible": [
+        "has_country_flag = zin_shared_arcanists_door_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_arcanists_tip_turned_rested\n\tNOT = { has_country_flag = zin_kind_arcanists_envoy_turned }\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_value = 5 }\nzin_shared_arcanists_craft = yes",
+        "if = {\n\tlimit = { NOT = { has_country_flag = zin_arcanists_lean_silent } }\n\tset_temp_variable = { zin_arg_value = -5 }\n\tzin_shared_arcanists_standing = yes\n}",
+        "set_country_flag = {\n\tflag = zin_kind_arcanists_envoy_turned\n\tdays = 35\n}",
+        "custom_effect_tooltip = zin_kind_arcanists_tip_turn"
+      ],
+      "days_remove": 35,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_arcanists_standing > 30 }\n\thas_country_flag = zin_arcanists_lean_silent\n}"
+      ]
+    }
+  ]
+}

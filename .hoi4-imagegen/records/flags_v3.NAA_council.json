@@ -1,0 +1,586 @@
+{
+  "asset_id": "flags_v3.NAA_council",
+  "family": "flag",
+  "generated_at": "2026-11-27T18:27:23Z",
+  "last_install": {
+    "approval_id": "apr-76ebdd03b9774d71",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/NAA_council.tga",
+        "pixels_sha256": "8d562b7e86fb7e1ed060a81929dc84cf2482678f1ab23ab526de7fc5a9143039",
+        "sha256": "a9d679093920388673cf714550fa506efa5e9db05f8fff8dca7433fe431fb6d0"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/NAA_council.tga",
+        "pixels_sha256": "0d7e92c4d71c13a40ab0d52ebb8410fbad7a0a26da33e8ff729a5d2f224d24a6",
+        "sha256": "420153f2963b7bce1c82b055de5f3b56b3377f5afabf821e6320c230210584f4"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/NAA_council.tga",
+        "pixels_sha256": "56c4fa144483c06b7fdcb9b042ed5106d033efca10a0ad71b99a26143900a983",
+        "sha256": "4a0bafc42dd331734155c23b527ecd36a89c9fe07b1467d7110e4388438ff37d"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.NAA_democratic-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.NAA_council",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "5759ef8788a853207fe8a4c1566774a2f48e9cfe4d8131c5b2cd7b577d0b40f5",
+        "plan_id": "plan-5759ef8788a85320",
+        "provider": "chatgpt_login"
+      },
+      "hash": "82d50a9ebd2bb7db97f43796d18ea964776de8dab97c062473d4092502d1edcf",
+      "kind": "plan_created",
+      "prev": "d1a9347bd5b68e23b2f8948e0ac0e647505b16d485c48a48363897cac5456bc6",
+      "seq": 28019,
+      "ts": "2026-11-27T16:09:26Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.NAA_council",
+      "data": {
+        "asset_id": "flags_v3.NAA_council",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-NAA_democratic-v1",
+        "job_id": "job-12a86f87960c",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Light flag of Naamis, a realm of Noric peoples of the wells and the sea crown, painted in the manner of Mamluk and Fatimid banners with script bands (12th-15th century). Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. The flag: A pale sea-cream banner; one large figure of a harbour-mother, a veiled Noric woman in indigo robes standing tall, between two broad slate pales at the hoist and the fly..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "6eb4af1fc517bc817b337788d4c73964a75dbac42be2f382b8bb26555220675d",
+        "template": {
+          "asset": "NAA_council",
+          "asset_id": "flags_v3.NAA_council",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-NAA_democratic-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "5759ef8788a853207fe8a4c1566774a2f48e9cfe4d8131c5b2cd7b577d0b40f5",
+          "plan_id": "plan-5759ef8788a85320",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "8de02a1e95323f3e6986a2873807f983b1ce6b307e85f8f23ddb91acdbe4d8d2",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/zafarnama_1436_china_campaign.jpg",
+              "role": "style_anchor",
+              "sha256": "2d9fb5f1d60f975f884c2c47a97a7412ba9910c0ddf04b6edb0bdbad62e0f862"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/zafarnama_1533_amlu_khan.jpg",
+              "role": "style_anchor",
+              "sha256": "1d44235123bcce9d399f43552ff24948ae295b315c9d1f941419a9740df4e2bc"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/mongol_banner_redraw_c1310.png",
+              "role": "style_anchor",
+              "sha256": "d5408fd94d45ed253a80999ec61e6449eb713244cdedd791c54ee94bacd87a95"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f022.jpg",
+              "role": "style_anchor",
+              "sha256": "947fb8c49de5ccb776300644b24c4560b43386429293f315d7ffb92b0c315adf"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f053.jpg",
+              "role": "style_anchor",
+              "sha256": "60fcb3c1bbbb3f793f9817eaeca7af53df1b359c2bc86a3bedce8a4461b7a0e1"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_flag_c1490_1701_redraw.png",
+              "role": "style_anchor",
+              "sha256": "aa2dbcb3ab8c0426892ee38f16f139824fcd93a2ea811d3d5653ff37497c640d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/golden_horde_catalan_1375.png",
+              "role": "style_anchor",
+              "sha256": "9a60b92828ca782f74ca99117544cfced8f94909c611be33f3fb1aeb059b98c1"
+            }
+          ],
+          "request_hash": "6eb4af1fc517bc817b337788d4c73964a75dbac42be2f382b8bb26555220675d",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "6b5e8a3c7ca61008e111e8f338eb63002b81a59aaa1dbc337a5d3f423629a6bc",
+      "kind": "job_intent",
+      "prev": "5c286dcadf6d2ac40a4f11ec8004053656e3c75919f7a72a7db5093dc27cbd9a",
+      "seq": 28023,
+      "ts": "2026-11-27T16:09:32Z"
+    },
+    {
+      "artifact_id": "flags_v3.NAA_democratic-v1",
+      "asset_id": "flags_v3.NAA_council",
+      "data": {
+        "asset": "NAA_council",
+        "asset_id": "flags_v3.NAA_council",
+        "candidate_id": "flags_v3.NAA_democratic-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-NAA_democratic-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: low; image background: opaque; image output_format: png; revised prompt: Create exactly one Hearts of Iron IV style national flag, a wide 3:2 rectangle filling the full image edge-to-edge, flat straight-on, absolutely no margin or surroundings. Pale sea-cream field, warm clean uniform cream (not parchment, no texture or aging). At the hoist and fly, two broad slate-blue vertical pales running full height, each about 12% of width, framing the central cream field. In the center, one large full-length standing harbour-mother: a tall veiled Noric woman, dignified and iconic, in rich indigo robes with modest gold trim, stylized medieval manuscript manner inspired by Mamluk/Fatimid 12th–15th century banners and illuminated roll-of-arms painting; elegant lively hand-drawn dark outlines of varied weight, flat rich color, very light painted modeling, simplified readable silhouette. Her veil frames a small calm face, arms held in composed welcoming pose, robe reaches the lower edge area. Add a prominent simple gold well-and-sea-crown motif as the second large heraldic element, positioned above her head: a stylized crown with three squared tower-like points and a central well arch, integrated and clearly legible. Keep figure and motif large and bold for readability at tiny flag size. Rich indigo, slate, gold accents, pale sea-cream. Composition orderly, symmetric and heraldic. No letters, no script, no numbers, no crosses, no crescents, no birds, no fish. No pole, folds, perspective, shadows, frame, border, environment, weave, stitching, texture, damage, painterly background, or extra elements.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/NAA_democratic-v1.png",
+        "pixels_sha256": "dd6396c9b56117d250a14431090c5498c5f5864af09cc618fafc67749153ef8c",
+        "plan_hash": "5759ef8788a853207fe8a4c1566774a2f48e9cfe4d8131c5b2cd7b577d0b40f5",
+        "plan_id": "plan-5759ef8788a85320",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "8de02a1e95323f3e6986a2873807f983b1ce6b307e85f8f23ddb91acdbe4d8d2",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_0fe1e663e0f37227016b09ab3e33a887d2a0a244df6b282aa3",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/zafarnama_1436_china_campaign.jpg",
+            "role": "style_anchor",
+            "sha256": "2d9fb5f1d60f975f884c2c47a97a7412ba9910c0ddf04b6edb0bdbad62e0f862"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/zafarnama_1533_amlu_khan.jpg",
+            "role": "style_anchor",
+            "sha256": "1d44235123bcce9d399f43552ff24948ae295b315c9d1f941419a9740df4e2bc"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/mongol_banner_redraw_c1310.png",
+            "role": "style_anchor",
+            "sha256": "d5408fd94d45ed253a80999ec61e6449eb713244cdedd791c54ee94bacd87a95"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f022.jpg",
+            "role": "style_anchor",
+            "sha256": "947fb8c49de5ccb776300644b24c4560b43386429293f315d7ffb92b0c315adf"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f053.jpg",
+            "role": "style_anchor",
+            "sha256": "60fcb3c1bbbb3f793f9817eaeca7af53df1b359c2bc86a3bedce8a4461b7a0e1"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_flag_c1490_1701_redraw.png",
+            "role": "style_anchor",
+            "sha256": "aa2dbcb3ab8c0426892ee38f16f139824fcd93a2ea811d3d5653ff37497c640d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/golden_horde_catalan_1375.png",
+            "role": "style_anchor",
+            "sha256": "9a60b92828ca782f74ca99117544cfced8f94909c611be33f3fb1aeb059b98c1"
+          }
+        ],
+        "request_hash": "6eb4af1fc517bc817b337788d4c73964a75dbac42be2f382b8bb26555220675d",
+        "sha256": "65adc79d2d07edb6d2d5fb6faddd7372457c02bac01a324397f117eb920cfc71",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 12178,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 352,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 12530
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "8112f97b576200dfaa3fd7622290ed91e06b9f498543d3477c6a1eb227800a59",
+      "kind": "generated",
+      "prev": "1167d3e736c4013e0c56b8654c94f4b3b5fb858269338af08fff83af824f681b",
+      "seq": 28141,
+      "ts": "2026-11-27T16:12:33Z"
+    },
+    {
+      "artifact_id": "flags_v3.NAA_democratic-v1",
+      "asset_id": "flags_v3.NAA_council",
+      "data": {
+        "candidate_id": "flags_v3.NAA_democratic-v1",
+        "job_id": "job-12a86f87960c",
+        "outcome": "completed"
+      },
+      "hash": "aded40557925aaa1de7931fea597ab103722e04e37845acd3f09504a748978f3",
+      "kind": "job_ended",
+      "prev": "4db723ddb0818ae629d598d54c0f3edf182f50d53590770e94a77373fb53bb85",
+      "seq": 28143,
+      "ts": "2026-11-27T16:12:34Z"
+    },
+    {
+      "artifact_id": "flags_v3.NAA_democratic-v1-p1",
+      "asset_id": "flags_v3.NAA_council",
+      "data": {
+        "artifact_id": "flags_v3.NAA_democratic-v1-p1",
+        "asset_id": "flags_v3.NAA_council",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/NAA_democratic-v1-p1_medium.png",
+            "pixels_sha256": "0d7e92c4d71c13a40ab0d52ebb8410fbad7a0a26da33e8ff729a5d2f224d24a6",
+            "sha256": "287b92af1aba4657f856cbbfa3440846728de99d65003c3acf51c4bfb3a914df",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/NAA_democratic-v1-p1_small.png",
+            "pixels_sha256": "56c4fa144483c06b7fdcb9b042ed5106d033efca10a0ad71b99a26143900a983",
+            "sha256": "958513cb1ae455cbe3d8d2a85713cf918c050952e318549df02e931f85dfae60",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/NAA_democratic-v1-p1.png",
+        "pixels_sha256": "8d562b7e86fb7e1ed060a81929dc84cf2482678f1ab23ab526de7fc5a9143039",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "dd6396c9b56117d250a14431090c5498c5f5864af09cc618fafc67749153ef8c",
+              "name": "flag_ladder",
+              "output_sha256": "8d562b7e86fb7e1ed060a81929dc84cf2482678f1ab23ab526de7fc5a9143039"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "48e68d66c40195a8e79c92e7b34156adae7769421cd488db1abd1b628d5ec27e",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.NAA_democratic-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "dd6396c9b56117d250a14431090c5498c5f5864af09cc618fafc67749153ef8c",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "dd6396c9b56117d250a14431090c5498c5f5864af09cc618fafc67749153ef8c",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "740bc7f5c7f18fbb88da247cfad3364e841ea07026ae55a01a333fa53daeec21",
+      "kind": "processed",
+      "prev": "3de84918c94582288b29366965876b2ea03b329e9631d756d8b3229cba80860d",
+      "seq": 29749,
+      "ts": "2026-11-27T16:55:19Z"
+    },
+    {
+      "artifact_id": "flags_v3.NAA_democratic-v1-p1",
+      "asset_id": "flags_v3.NAA_council",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "hue_yellow",
+                  "z": 3.1
+                },
+                {
+                  "dimension": "lab_a_std",
+                  "z": -1.761
+                },
+                {
+                  "dimension": "saturation_mean",
+                  "z": -1.385
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.112
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.11, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "053996c06e2a662686294690e7b14380c7e19ef2385d691dc0c5e8d3bb39d8f9",
+        "status": "pass",
+        "target": "flags_v3.NAA_democratic-v1-p1",
+        "warnings": 0
+      },
+      "hash": "6de35aa6da3ce2d510dc6357ccbd342821512f7ec91271ee5b4fdb183265a48e",
+      "kind": "validated",
+      "prev": "d68cfdb6db280ceef83675e584c8c1651219bbe4e0f5dd680dcbdcb7b71d6f74",
+      "seq": 29755,
+      "ts": "2026-11-27T16:55:28Z"
+    },
+    {
+      "artifact_id": "flags_v3.NAA_democratic-v1-p1",
+      "asset_id": "flags_v3.NAA_council",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "053996c06e2a662686294690e7b14380c7e19ef2385d691dc0c5e8d3bb39d8f9",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_NAA_democratic-v1-p1-preview-v1.png",
+        "sheet_sha256": "0777ff20ddee5dd1f0362b38a60eeeac7b1374a1de6f7a096378253034c8a012",
+        "target": "flags_v3.NAA_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "92509830cc563ef50f82e7ed0e5389246b895172bdcf5d376cbb996d3b2e621a",
+      "kind": "previewed",
+      "prev": "c93a6095a4790063ff3920e80eb053a76c363a78ad86e1840e8e7d9f962f265a",
+      "seq": 33468,
+      "ts": "2026-11-27T18:26:23Z"
+    },
+    {
+      "artifact_id": "flags_v3.NAA_democratic-v1-p1",
+      "asset_id": "flags_v3.NAA_council",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-76ebdd03b9774d71",
+        "family": "flag",
+        "notes": "flags v3 g3, page check passed",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "053996c06e2a662686294690e7b14380c7e19ef2385d691dc0c5e8d3bb39d8f9",
+        "target": "flags_v3.NAA_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "c3e770c174f4d3e43d6781302dacbac5bebe11b40e878bd5f3158a0a528062fb",
+      "kind": "reviewed",
+      "prev": "92509830cc563ef50f82e7ed0e5389246b895172bdcf5d376cbb996d3b2e621a",
+      "seq": 33469,
+      "ts": "2026-11-27T18:26:25Z"
+    },
+    {
+      "artifact_id": "flags_v3.NAA_democratic-v1-p1",
+      "asset_id": "flags_v3.NAA_council",
+      "data": {
+        "approval_id": "apr-76ebdd03b9774d71",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/NAA_council.tga",
+            "pixels_sha256": "8d562b7e86fb7e1ed060a81929dc84cf2482678f1ab23ab526de7fc5a9143039",
+            "sha256": "a9d679093920388673cf714550fa506efa5e9db05f8fff8dca7433fe431fb6d0"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/NAA_council.tga",
+            "pixels_sha256": "0d7e92c4d71c13a40ab0d52ebb8410fbad7a0a26da33e8ff729a5d2f224d24a6",
+            "sha256": "420153f2963b7bce1c82b055de5f3b56b3377f5afabf821e6320c230210584f4"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/NAA_council.tga",
+            "pixels_sha256": "56c4fa144483c06b7fdcb9b042ed5106d033efca10a0ad71b99a26143900a983",
+            "sha256": "4a0bafc42dd331734155c23b527ecd36a89c9fe07b1467d7110e4388438ff37d"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.NAA_democratic-v1-p1"
+      },
+      "hash": "bc036b25c9bac41c4db742dfaa7f422edee4514b74f6a233ebfe21bc53f34040",
+      "kind": "installed",
+      "prev": "b0205e11be23399872dd48ccc919dad0c2620ce955fd0606f8b78c35cb766d9a",
+      "seq": 33508,
+      "ts": "2026-11-27T18:27:23Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

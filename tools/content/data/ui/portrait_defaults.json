@@ -1,0 +1,42 @@
+{
+ "format": 1,
+ "about": "The engine's unknown-portrait textures drawn as ZIN portraits (code_art_audit.md R8; K136 unknown portraits, commit ca2f8e72e), never as a stretched cloth plate. lib/ui_plan.mjs gives each listed texture fit portrait; modules/ui_reskin.mjs cover-crops the accepted art (lib/ui_portraits.mjs) to the vanilla size. art: the accepted portrait under art/source/portraits/; sha256: its exact bytes; focus and zoom: the optional crop (default the whole picture). swaps: a drawn texture whose portrait is a named stand-in until its own is accepted, with the reason. pending: an unknown-portrait texture that has no portrait yet, with the reason; the reskin check refuses any other unknown-portrait slot that is not a portrait.",
+ "textures": {
+  "gfx/leaders/leader_unknown.dds": {
+   "art": "art/source/portraits/v5/unknown/unknown_hooded_man_k136.png",
+   "sha256": "7dec7ce205294324430bcd029c26d99d250aa8c3f6e5ba1f8c091975ba79ecf9",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "gfx/leaders/leader_unknown_female.dds": {
+   "art": "art/source/portraits/v5/unknown/unknown_hooded_woman_k136.png",
+   "sha256": "9c7ed3869c368c2b97a303934ba5294c0832c2f38763841bbdd0db65574b47a5",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "gfx/leaders/leader_marshal_unknown.dds": {
+   "art": "art/source/portraits/v5/unknown/unknown_marshal_k136.png",
+   "sha256": "5123b630fac62a3d7ce2e79eebcdc6aad8fea7d9412650b6e19131dd6d729f1e",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "gfx/leaders/operative_unknown.dds": {
+   "art": "art/source/portraits/v5/unknown/unknown_faceless_k136.png",
+   "sha256": "cee5d13adb476cea7cae3177515ae6d596383801d56087ff8dd2edb7b5761693",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "pending": {},
+ "swaps": {
+  "gfx/leaders/operative_unknown.dds": "The faceless figure stands in for the operative (the lead, 15 November): the cowled operative of Aoaz (K136, portraits lane) replaces it when it is accepted. The map icon (GFX_mapicon_operative_unknown, scale 0.25) shares this texture and reads at that size."
+ }
+}

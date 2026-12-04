@@ -1,0 +1,3757 @@
+{
+ "id": "shared_gwyrrith",
+ "tier": "shared",
+ "countries": [],
+ "kinds": [
+  "gwyrrith"
+ ],
+ "summary": "The reed-serpent folk of the fens and mangroves (proposed lore): the Reed Count of safe paths, walked, sold and burnt; the roads of the fen, the cure or the fang, the ferries and their tolls, and the old rule of the Coil-Mothers or the Ferry-Reeve.",
+ "spirits": {
+  "reed_law": {
+   "name": "The Reed-Law",
+   "desc": "Every mark on the cord and every colour of the reed carries a rule, and the folk of [ROOT.GetName] keep them as they keep their own scales: without thinking and without exception. A rule that nobody has written down is hard to argue with.",
+   "modifier": {
+    "stability_factor": 0.05,
+    "army_defence_factor": 0.05
+   }
+  },
+  "reed_law_mothers": {
+   "name": "The Moot of Coil-Mothers",
+   "desc": "The eldest mothers of every house sit on the green hearth and settle the fen by the long silence. Nothing is quick in [ROOT.GetName] now, and nothing that the moot has settled is ever settled twice.",
+   "modifier": {
+    "stability_factor": 0.1,
+    "political_power_gain": 0.1,
+    "army_org_factor": -0.05
+   }
+  },
+  "reed_law_reeve": {
+   "name": "The Ferry-Reeve's Rule",
+   "desc": "One reeve holds every landing key and signs for the whole fen with a single pressed thumb. [ROOT.GetName] trades faster than it ever has, and the poorer houses have begun to count how often the reeve eats at the guild table.",
+   "modifier": {
+    "trade_opinion_factor": 0.15,
+    "political_power_gain": 0.1,
+    "stability_factor": -0.05
+   }
+  },
+  "reed_law_rot": {
+   "name": "Silted Law",
+   "desc": "The paths have gone under the water faster than the cord could be re-cut, and the old rules no longer match the fen. A cord that names a path nobody can find is worse than no cord at all.",
+   "icon": "shipwreck",
+   "modifier": {
+    "stability_factor": -0.1,
+    "political_power_gain": -0.1,
+    "army_defence_factor": -0.05
+   }
+  },
+  "white_reed_flag": {
+   "name": "Cure-Houses on the Water",
+   "desc": "A healer rides at every landing, and the sick of three realms know where the white reed flag is flown. [ROOT.GetName] is hard to attack and easy to forgive, which the fen has found are much the same thing.",
+   "modifier": {
+    "trade_opinion_factor": 0.1,
+    "land_reinforce_rate": 0.1,
+    "stability_factor": 0.05
+   }
+  },
+  "black_wax": {
+   "name": "The Fang-Stores",
+   "desc": "The venom is milked in spring, aged in clay under guard, and counted like silver. Nobody in [ROOT.GetName] explains why strangers stay on the roads, and nobody in [ROOT.GetName] needs to.",
+   "modifier": {
+    "army_attack_factor": 0.1,
+    "army_defence_factor": 0.05,
+    "trade_opinion_factor": -0.1
+   }
+  }
+ },
+ "events": {
+  "reed_tide": {
+   "n": 1,
+   "title": "The Reed Tide",
+   "picture": "generic_wilds",
+   "desc": "The fen has risen with the thaw and the water is going over the stakes. The tide-wardens of [ROOT.GetName] stand at the water gate with their poles and wait to hear which paths will be kept this year.",
+   "options": [
+    {
+     "name": "Let the water take what it takes.",
+     "effects": [
+      {
+       "call": "zin_shared_gwyrrith_reeds_change",
+       "args": {
+        "number": -10
+       }
+      },
+      {
+       "tooltip": "The Reed Count falls by 10."
+      },
+      {
+       "event": {
+        "key": "reed_tide",
+        "days": 360
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "variable": {
+           "name": "zin_gwyrrith_reed_count",
+           "below": 25
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Walk the paths with poles and mend them.",
+     "effects": [
+      {
+       "political_power": -50
+      },
+      {
+       "call": "zin_shared_gwyrrith_reeds_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "tooltip": "The Reed Count rises by 5."
+      },
+      {
+       "event": {
+        "key": "reed_tide",
+        "days": 360
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 50,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "variable": {
+           "name": "zin_gwyrrith_reed_count",
+           "below": 25
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Sell the flooded paths to the ferry-houses.",
+     "effects": [
+      {
+       "political_power": 75
+      },
+      {
+       "call": "zin_shared_gwyrrith_reeds_change",
+       "args": {
+        "number": -20
+       }
+      },
+      {
+       "tooltip": "The Reed Count falls by 20."
+      },
+      {
+       "event": {
+        "key": "reed_tide",
+        "days": 360
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "variable": {
+           "name": "zin_gwyrrith_reed_count",
+           "below": 40
+          }
+         }
+        ]
+       },
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Nuwanuwa"
+         }
+        ]
+       },
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Sessur"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "fever_in_the_fen": {
+   "n": 2,
+   "title": "Fever in the Fen",
+   "picture": "hermitage",
+   "desc": "The midges came early and the fever has gone through three landings in a week. The cure-houses of [ROOT.GetName] have more patients than reed beds, and the ferrymen are asking whether the boats should be stopped.",
+   "options": [
+    {
+     "name": "Stop the boats until the fever passes.",
+     "effects": [
+      {
+       "call": "zin_shared_gwyrrith_reeds_change",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "tooltip": "The Reed Count falls by 5."
+      }
+     ],
+     "ai_chance": {
+      "base": 20
+     }
+    },
+    {
+     "name": "Open the cure-reeds to everyone who comes.",
+     "effects": [
+      {
+       "political_power": -50
+      },
+      {
+       "stability": 0.05
+      },
+      {
+       "call": "zin_shared_gwyrrith_reeds_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "tooltip": "The Reed Count rises by 5."
+      },
+      {
+       "flag": "zin_gwyrrith_cures_given"
+      }
+     ],
+     "ai_chance": {
+      "base": 45,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Mohelin"
+         }
+        ]
+       },
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Zilmora"
+         }
+        ]
+       },
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "country": "Pellkith"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Sell the cure-reeds to the ferry-houses at their price.",
+     "effects": [
+      {
+       "political_power": 75
+      },
+      {
+       "stability": -0.05
+      },
+      {
+       "flag": "zin_gwyrrith_cures_sold"
+      }
+     ],
+     "ai_chance": {
+      "base": 35,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Pellkith"
+         }
+        ]
+       },
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Nuwanuwa"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "ferry_quarrel": {
+   "n": 3,
+   "title": "A Quarrel at the Landing",
+   "picture": "strait_toll",
+   "desc": "A great house's boat has refused the toll and says its grandfather never paid it. Both crews are standing on the planks with their poles in their hands, and the ferry-bell has not yet been rung.",
+   "options": [
+    {
+     "name": "Hear both crews and decide nothing today.",
+     "effects": [
+      {
+       "political_power": 25
+      }
+     ],
+     "ai_chance": {
+      "base": 25
+     }
+    },
+    {
+     "name": "Take the toll in full and ring the bell twice.",
+     "effects": [
+      {
+       "political_power": 75
+      },
+      {
+       "call": "zin_shared_gwyrrith_reeds_change",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "tooltip": "The Reed Count falls by 5."
+      },
+      {
+       "flag": "zin_gwyrrith_toll_hard"
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Pellkith"
+         }
+        ]
+       },
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "country": "Zilmora"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Waive the toll for a season.",
+     "effects": [
+      {
+       "political_power": -25
+      },
+      {
+       "call": "zin_shared_gwyrrith_reeds_change",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "tooltip": "The Reed Count rises by 10."
+      },
+      {
+       "flag": "zin_gwyrrith_toll_soft"
+      }
+     ],
+     "ai_chance": {
+      "base": 35,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Sessur"
+         }
+        ]
+       },
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Zilmora"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "mothers_and_reeve": {
+   "n": 4,
+   "title": "Mothers and Reeve",
+   "picture": "houses",
+   "desc": "The eldest mother and the senior ferry-reeve have come to the Coil-Hall of [ROOT.GetName] with the same grievance: each says the other has been counting the egg-roads wrongly. The hall is silent, which in the fen is how a quarrel is announced.",
+   "options": [
+    {
+     "name": "Hear the mothers first.",
+     "effects": [
+      {
+       "stability": 0.05
+      },
+      {
+       "flag": "zin_gwyrrith_lean_mothers"
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Mohelin"
+         }
+        ]
+       },
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Zilmora"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Hear the reeve first.",
+     "effects": [
+      {
+       "political_power": 25
+      },
+      {
+       "flag": "zin_gwyrrith_lean_reeve"
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Sessur"
+         }
+        ]
+       },
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Nuwanuwa"
+         }
+        ]
+       },
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Pellkith"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Hear them both at once and fine whoever interrupts.",
+     "effects": [
+      {
+       "political_power": 50
+      },
+      {
+       "stability": -0.05
+      }
+     ],
+     "ai_chance": {
+      "base": 20
+     }
+    }
+   ]
+  },
+  "black_reed": {
+   "n": 5,
+   "title": "Black Reed",
+   "picture": "ember_lands_storm",
+   "desc": "Black reed has come up in two reaches of [ROOT.GetName]. It looks like any reed until a path is walked on it, and then the path is gone. The fire-wardens have asked for an answer before the next wet month.",
+   "options": [
+    {
+     "name": "Wait for the frost to kill it.",
+     "effects": [
+      {
+       "call": "zin_shared_gwyrrith_reeds_change",
+       "args": {
+        "number": -10
+       }
+      },
+      {
+       "tooltip": "The Reed Count falls by 10."
+      }
+     ],
+     "ai_chance": {
+      "base": 15,
+      "modifiers": [
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "variable": {
+           "name": "zin_gwyrrith_reed_count",
+           "below": 25
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cut it out by hand, bed by bed.",
+     "effects": [
+      {
+       "manpower": -5000
+      },
+      {
+       "call": "zin_shared_gwyrrith_reeds_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "tooltip": "The Reed Count rises by 5."
+      }
+     ],
+     "ai_chance": {
+      "base": 55,
+      "modifiers": [
+       {
+        "factor": 1.5,
+        "if": [
+         {
+          "variable": {
+           "name": "zin_gwyrrith_reed_count",
+           "below": 30
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Burn the bed and its path together.",
+     "effects": [
+      {
+       "call": "zin_shared_gwyrrith_reeds_change",
+       "args": {
+        "number": -15
+       }
+      },
+      {
+       "tooltip": "The Reed Count falls by 15."
+      },
+      {
+       "war_support": 0.05
+      },
+      {
+       "flag": "zin_gwyrrith_burnt_once"
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "at_war": true
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "variable": {
+           "name": "zin_gwyrrith_reed_count",
+           "below": 30
+          }
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "the_marsh_stirs": {
+   "n": 6,
+   "title": "The Marsh Stirs",
+   "picture": "black_isles_lights",
+   "desc": "The great marsh has been quiet for three seasons and the keepers of [ROOT.GetName] do not trust the quiet. A reed-lamp on the far shore has burned green all night, and the herons have not come down to feed.",
+   "options": [
+    {
+     "name": "Leave the lamp where it is.",
+     "effects": [
+      {
+       "political_power": 25
+      }
+     ],
+     "ai_chance": {
+      "base": 25
+     }
+    },
+    {
+     "name": "Send the oldest keeper to speak to what stirs.",
+     "effects": [
+      {
+       "political_power": -50
+      },
+      {
+       "stability": 0.05
+      },
+      {
+       "call": "zin_shared_gwyrrith_reeds_change",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "tooltip": "The Reed Count rises by 10."
+      },
+      {
+       "flag": "zin_gwyrrith_keepers_spoke"
+      }
+     ],
+     "ai_chance": {
+      "base": 50
+     }
+    },
+    {
+     "name": "Bar the east paths and set a double watch.",
+     "effects": [
+      {
+       "call": "zin_shared_gwyrrith_reeds_change",
+       "args": {
+        "number": -10
+       }
+      },
+      {
+       "tooltip": "The Reed Count falls by 10."
+      },
+      {
+       "army_experience": 15
+      },
+      {
+       "building": {
+        "type": "bunker",
+        "level": 1,
+        "where": "random_owned"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 25,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "at_war": true
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "scripted_effects": {
+  "zin_shared_gwyrrith_reeds_change": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "hidden_effect = {\n\tadd_to_variable = { zin_gwyrrith_reed_count = zin_arg_number }\n\tif = {\n\t\tlimit = { check_variable = { zin_gwyrrith_reed_count > zin_gwyrrith_reed_cap } }\n\t\tset_variable = { zin_gwyrrith_reed_count = zin_gwyrrith_reed_cap }\n\t}\n\tif = {\n\t\tlimit = { check_variable = { zin_gwyrrith_reed_count < 0 } }\n\t\tset_variable = { zin_gwyrrith_reed_count = 0 }\n\t}\n\tzin_shared_gwyrrith_fen_check = yes\n}"
+    }
+   ]
+  },
+  "zin_shared_gwyrrith_fen_check": {
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "reed_law"
+       },
+       {
+        "check": "zin_shared_gwyrrith_reeds_thin"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "reed_law",
+         "reed_law_rot"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "reed_law_mothers"
+       },
+       {
+        "check": "zin_shared_gwyrrith_reeds_thin"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "reed_law_mothers",
+         "reed_law_rot"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "reed_law_reeve"
+       },
+       {
+        "check": "zin_shared_gwyrrith_reeds_thin"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "reed_law_reeve",
+         "reed_law_rot"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "reed_law_rot"
+       },
+       {
+        "check": "zin_shared_gwyrrith_reeds_mended"
+       },
+       {
+        "flag": "zin_gwyrrith_rule_mothers"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "reed_law_rot",
+         "reed_law_mothers"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "reed_law_rot"
+       },
+       {
+        "check": "zin_shared_gwyrrith_reeds_mended"
+       },
+       {
+        "flag": "zin_gwyrrith_rule_reeve"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "reed_law_rot",
+         "reed_law_reeve"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "reed_law_rot"
+       },
+       {
+        "check": "zin_shared_gwyrrith_reeds_mended"
+       },
+       {
+        "not_flag": "zin_gwyrrith_rule_mothers"
+       },
+       {
+        "not_flag": "zin_gwyrrith_rule_reeve"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "reed_law_rot",
+         "reed_law"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_gwyrrith_warm_crown": {
+   "effects": [
+    {
+     "raw": "hidden_effect = {\n\tif = {\n\t\tlimit = { original_tag = SEU }\n\t\tadd_opinion_modifier = { target = LER modifier = zin_shared_gwyrrith_landing_welcome }\n\t\treverse_add_opinion_modifier = { target = LER modifier = zin_shared_gwyrrith_landing_welcome }\n\t}\n\tif = {\n\t\tlimit = { original_tag = PEK }\n\t\tadd_opinion_modifier = { target = BLD modifier = zin_shared_gwyrrith_landing_welcome }\n\t\treverse_add_opinion_modifier = { target = BLD modifier = zin_shared_gwyrrith_landing_welcome }\n\t}\n\tif = {\n\t\tlimit = { original_tag = MOH }\n\t\tadd_opinion_modifier = { target = MIR modifier = zin_shared_gwyrrith_landing_welcome }\n\t\treverse_add_opinion_modifier = { target = MIR modifier = zin_shared_gwyrrith_landing_welcome }\n\t}\n\tif = {\n\t\tlimit = { original_tag = ZIL }\n\t\tadd_opinion_modifier = { target = WOR modifier = zin_shared_gwyrrith_landing_welcome }\n\t\treverse_add_opinion_modifier = { target = WOR modifier = zin_shared_gwyrrith_landing_welcome }\n\t}\n\tif = {\n\t\tlimit = { original_tag = NUW }\n\t\tadd_opinion_modifier = { target = GAA modifier = zin_shared_gwyrrith_landing_welcome }\n\t\treverse_add_opinion_modifier = { target = GAA modifier = zin_shared_gwyrrith_landing_welcome }\n\t}\n}"
+    }
+   ]
+  },
+  "zin_shared_gwyrrith_cure_crown": {
+   "effects": [
+    {
+     "raw": "hidden_effect = {\n\tif = {\n\t\tlimit = { original_tag = SEU }\n\t\tadd_opinion_modifier = { target = LER modifier = zin_shared_gwyrrith_cures_welcome }\n\t\treverse_add_opinion_modifier = { target = LER modifier = zin_shared_gwyrrith_cures_welcome }\n\t}\n\tif = {\n\t\tlimit = { original_tag = PEK }\n\t\tadd_opinion_modifier = { target = BLD modifier = zin_shared_gwyrrith_cures_welcome }\n\t\treverse_add_opinion_modifier = { target = BLD modifier = zin_shared_gwyrrith_cures_welcome }\n\t}\n\tif = {\n\t\tlimit = { original_tag = MOH }\n\t\tadd_opinion_modifier = { target = MIR modifier = zin_shared_gwyrrith_cures_welcome }\n\t\treverse_add_opinion_modifier = { target = MIR modifier = zin_shared_gwyrrith_cures_welcome }\n\t}\n\tif = {\n\t\tlimit = { original_tag = ZIL }\n\t\tadd_opinion_modifier = { target = WOR modifier = zin_shared_gwyrrith_cures_welcome }\n\t\treverse_add_opinion_modifier = { target = WOR modifier = zin_shared_gwyrrith_cures_welcome }\n\t}\n\tif = {\n\t\tlimit = { original_tag = NUW }\n\t\tadd_opinion_modifier = { target = GAA modifier = zin_shared_gwyrrith_cures_welcome }\n\t\treverse_add_opinion_modifier = { target = GAA modifier = zin_shared_gwyrrith_cures_welcome }\n\t}\n}"
+    }
+   ]
+  },
+  "zin_shared_gwyrrith_fear_crown": {
+   "effects": [
+    {
+     "raw": "hidden_effect = {\n\tif = {\n\t\tlimit = { original_tag = SEU }\n\t\tadd_opinion_modifier = { target = LER modifier = zin_shared_gwyrrith_venom_feared }\n\t\treverse_add_opinion_modifier = { target = LER modifier = zin_shared_gwyrrith_venom_feared }\n\t}\n\tif = {\n\t\tlimit = { original_tag = PEK }\n\t\tadd_opinion_modifier = { target = BLD modifier = zin_shared_gwyrrith_venom_feared }\n\t\treverse_add_opinion_modifier = { target = BLD modifier = zin_shared_gwyrrith_venom_feared }\n\t}\n\tif = {\n\t\tlimit = { original_tag = MOH }\n\t\tadd_opinion_modifier = { target = MIR modifier = zin_shared_gwyrrith_venom_feared }\n\t\treverse_add_opinion_modifier = { target = MIR modifier = zin_shared_gwyrrith_venom_feared }\n\t}\n\tif = {\n\t\tlimit = { original_tag = ZIL }\n\t\tadd_opinion_modifier = { target = WOR modifier = zin_shared_gwyrrith_venom_feared }\n\t\treverse_add_opinion_modifier = { target = WOR modifier = zin_shared_gwyrrith_venom_feared }\n\t}\n\tif = {\n\t\tlimit = { original_tag = NUW }\n\t\tadd_opinion_modifier = { target = GAA modifier = zin_shared_gwyrrith_venom_feared }\n\t\treverse_add_opinion_modifier = { target = GAA modifier = zin_shared_gwyrrith_venom_feared }\n\t}\n}"
+    }
+   ]
+  }
+ },
+ "scripted_triggers": {
+  "zin_shared_gwyrrith_reeds_thin": {
+   "conditions": [
+    {
+     "variable": {
+      "name": "zin_gwyrrith_reed_count",
+      "below": 15
+     }
+    }
+   ]
+  },
+  "zin_shared_gwyrrith_reeds_mended": {
+   "conditions": [
+    {
+     "variable": {
+      "name": "zin_gwyrrith_reed_count",
+      "above": 25
+     }
+    }
+   ]
+  },
+  "zin_shared_gwyrrith_reeds_walked": {
+   "conditions": [
+    {
+     "variable": {
+      "name": "zin_gwyrrith_reed_count",
+      "above": 30
+     }
+    }
+   ]
+  },
+  "zin_shared_gwyrrith_reeds_firm": {
+   "conditions": [
+    {
+     "variable": {
+      "name": "zin_gwyrrith_reed_count",
+      "above": 50
+     }
+    }
+   ]
+  },
+  "zin_shared_gwyrrith_reeds_wide": {
+   "conditions": [
+    {
+     "variable": {
+      "name": "zin_gwyrrith_reed_count",
+      "above": 70
+     }
+    }
+   ]
+  }
+ },
+ "opinion_modifiers": {
+  "cures_welcome": {
+   "value": 20,
+   "name": "Cures at the Landing"
+  },
+  "venom_feared": {
+   "value": -20,
+   "name": "Venom in the Fen"
+  },
+  "landing_welcome": {
+   "value": 15,
+   "name": "A Landing Kept"
+  }
+ },
+ "ai_strategies": [
+  {
+   "country": "Sessur",
+   "type": "befriend",
+   "target": "Lerendor",
+   "value": 30
+  },
+  {
+   "country": "Pellkith",
+   "type": "antagonize",
+   "target": "Saopon",
+   "value": 40,
+   "if": [
+    {
+     "focus_done": "far_bank_claims"
+    }
+   ]
+  },
+  {
+   "country": "Mohelin",
+   "type": "befriend",
+   "target": "Mirolon",
+   "value": 30
+  },
+  {
+   "country": "Zilmora",
+   "type": "protect",
+   "target": "Worshipdom",
+   "value": 50
+  },
+  {
+   "country": "Nuwanuwa",
+   "type": "befriend",
+   "target": "Gala",
+   "value": 30
+  }
+ ],
+ "focuses": [
+  {
+   "key": "the_first_reed",
+   "name": "The First Reed",
+   "icon": "lake_town",
+   "x": 11,
+   "y": 0,
+   "days": 35,
+   "desc": "Before there was a hall there was a reed, and the first of the Gwyrrith to read its colour did not drown. [ROOT.GetName] writes its count of safe paths on a knotted cord and hangs the cord at the water gate, where everyone can see how little of the fen can be trusted.",
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 25
+    },
+    {
+     "variable": {
+      "name": "zin_gwyrrith_reed_count",
+      "set": 20
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_gwyrrith_reed_cap",
+      "set": 100
+     }
+    },
+    {
+     "flag": "zin_gwyrrith_decisions_open"
+    },
+    {
+     "add_spirit": "reed_law"
+    },
+    {
+     "tooltip": "The Reed Count of safe paths is kept from now on and shown in the decisions. Walking the paths raises it, selling and burning them lowers it, and a count that falls too low lets the fen take the law with it."
+    }
+   ]
+  },
+  {
+   "key": "cutters_and_markers",
+   "name": "Cutters and Markers",
+   "icon": "workshop_tools",
+   "x": 5,
+   "y": 1,
+   "days": 35,
+   "desc": "The reed-cutters mark the safe path with split poles: one notch for a hand of water and two for a drowned man. Whoever holds the knife decides where the fen may be crossed, so the cutters have been given a hall and a seal.",
+   "prerequisite": [
+    [
+     "the_first_reed"
+    ]
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Pellkith"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Mohelin"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_gwyrrith_reeds_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "The Reed Count rises by 5."
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_gwyrrith_cutters"
+    }
+   ]
+  },
+  {
+   "key": "the_reed_tide",
+   "name": "The Reed Tide",
+   "icon": "storm_sea",
+   "x": 11,
+   "y": 1,
+   "days": 35,
+   "desc": "Every year the fen rises, takes the weak paths and lays silt on the strong ones. The tide-wardens sit at the water gate and wait to be told whether to mend, to wait or to sell.",
+   "prerequisite": [
+    [
+     "the_first_reed"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "variable": {
+         "name": "zin_gwyrrith_reed_count",
+         "below": 25
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 25
+    },
+    {
+     "event": {
+      "key": "reed_tide",
+      "days": 60
+     }
+    },
+    {
+     "tooltip": "Each year the fen rises and asks how many paths [ROOT.GetName] will mend. The answer moves the Reed Count, and the question comes round again."
+    }
+   ]
+  },
+  {
+   "key": "ferrymens_bell",
+   "name": "The Ferrymen's Bell",
+   "icon": "beacon",
+   "x": 17,
+   "y": 1,
+   "days": 35,
+   "desc": "A bronze bell hangs at the first landing, and every ferryman who has paid his share may ring it. A traveller who hears it knows that the reed path is open and that somebody is owed.",
+   "prerequisite": [
+    [
+     "the_first_reed"
+    ]
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Sessur"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nuwanuwa"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Mohelin"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "political_power": 50
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_gwyrrith_bell"
+    }
+   ]
+  },
+  {
+   "key": "staked_reeds",
+   "name": "Green Stakes",
+   "icon": "scout_lantern",
+   "x": 2,
+   "y": 2,
+   "days": 70,
+   "desc": "A green reed is a sound reed, and a stake driven beside it tells the next walker so. The stakers go out in pairs, one to drive and one to watch the water, and the one who watches is paid more.",
+   "prerequisite": [
+    [
+     "cutters_and_markers"
+    ]
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "variable": {
+         "name": "zin_gwyrrith_reed_count",
+         "below": 30
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_gwyrrith_reeds_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "tooltip": "The Reed Count rises by 10."
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_gwyrrith_stake_open"
+    },
+    {
+     "tooltip": "Opens the decision Stake a New Path."
+    }
+   ]
+  },
+  {
+   "key": "plank_roads",
+   "name": "Planks over Black Water",
+   "icon": "roads_paved",
+   "x": 1,
+   "y": 3,
+   "days": 70,
+   "desc": "Where the reed gives out the planks begin: split alder laid on poles and pegged against the tide. A plank road costs more than a reed path, and it carries a laden cart.",
+   "prerequisite": [
+    [
+     "staked_reeds"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Sessur"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nuwanuwa"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "call": "zin_shared_gwyrrith_reeds_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "The Reed Count rises by 5."
+    },
+    {
+     "political_power": -25
+    }
+   ]
+  },
+  {
+   "key": "heron_posts",
+   "name": "Heron Posts",
+   "icon": "eye_watchful",
+   "x": 3,
+   "y": 3,
+   "days": 70,
+   "desc": "A tall post with a platform at the top lets one watcher see a whole reach, and herons nest in them if nobody shoots the herons. The watchers learn the fen faster than any ranger.",
+   "prerequisite": [
+    [
+     "staked_reeds"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Pellkith"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Mohelin"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "army_experience": 10
+    },
+    {
+     "flag": "zin_gwyrrith_heron_posts"
+    }
+   ]
+  },
+  {
+   "key": "wide_count",
+   "name": "The Wide Count",
+   "icon": "heir_rolls",
+   "x": 2,
+   "y": 4,
+   "days": 70,
+   "desc": "At the dry end of the season the cord is taken down and every mark on it is walked in person: green, yellow, red and black. The reeve who finishes first is not asked how.",
+   "prerequisite": [
+    [
+     "plank_roads",
+     "heron_posts"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_tip_reeds_walked\n\tzin_shared_gwyrrith_reeds_walked = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "variable": {
+         "name": "zin_gwyrrith_reed_count",
+         "below": 40
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_gwyrrith_reeds_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "tooltip": "The Reed Count rises by 10."
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_gwyrrith_count_wide"
+    },
+    {
+     "tooltip": "Walking the Reeds raises the Reed Count by twice as much, and the walkers rest twice as long."
+    }
+   ]
+  },
+  {
+   "key": "far_bank_claims",
+   "name": "The Far Bank",
+   "icon": "river_ford",
+   "x": 1,
+   "y": 5,
+   "days": 70,
+   "desc": "Every reed path ends on somebody's bank, and the folk of [ROOT.GetName] hold that a landing used for a hundred years belongs to those who staked it. The cords are carried to the neighbours and read aloud in front of their halls.",
+   "prerequisite": [
+    [
+     "wide_count"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_tip_ferry_chartered\n\thas_country_flag = zin_gwyrrith_passage_open\n}"
+    }
+   ],
+   "ai": {
+    "base": 35,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "country": "Pellkith"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Zilmora"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "annexation"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Sessur"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Eekedor"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Pellkith"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Saopon"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Mohelin"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Olen"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Zilmora"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Teste"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Nuwanuwa"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Nara"
+       }
+      ]
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "Claims on the nearest realm across the reeds, where the staked paths already end."
+    }
+   ]
+  },
+  {
+   "key": "fen_depots",
+   "name": "Dry Granges",
+   "icon": "granary",
+   "x": 3,
+   "y": 5,
+   "days": 70,
+   "desc": "Raised granges of reed and clay keep grain, dried eel and spare poles above the flood line, and a host that marches between them need not carry its supper.",
+   "prerequisite": [
+    [
+     "wide_count"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "variable": {
+         "name": "zin_gwyrrith_reed_count",
+         "below": 40
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry",
+    "research"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_granaries"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    }
+   ]
+  },
+  {
+   "key": "reed_runners",
+   "name": "Reed-Runners",
+   "icon": "ranger_cloak",
+   "x": 1,
+   "y": 6,
+   "days": 70,
+   "desc": "Light skirmishers who slide over mud on their belly-plates and are gone before the water settles. They carry short spears and long memories of every ford.",
+   "prerequisite": [
+    [
+     "far_bank_claims"
+    ]
+   ],
+   "ai": {
+    "base": 35,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "country": "Pellkith"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "army_experience": 20
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 100
+     }
+    },
+    {
+     "flag": "zin_gwyrrith_runners"
+    }
+   ]
+  },
+  {
+   "key": "fire_breaks",
+   "name": "Fire-Breaks",
+   "icon": "ember_desert",
+   "x": 3,
+   "y": 6,
+   "days": 70,
+   "desc": "A fen can be burnt, and the Gwyrrith learnt long ago to burn it on their own terms: a belt of cut reed, a wet wind, a line of torches held by the old. What lies behind the belt lives; what lies in front does not.",
+   "prerequisite": [
+    [
+     "fen_depots"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Mohelin"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "event": "black_reed"
+    },
+    {
+     "flag": "zin_gwyrrith_burn_open"
+    },
+    {
+     "tooltip": "Opens the decision Burn the Reeds. Burning lowers the Reed Count and rallies the fen."
+    }
+   ]
+  },
+  {
+   "key": "reed_roads_unbroken",
+   "name": "The Unbroken Roads",
+   "icon": "bridge_oaths",
+   "x": 2,
+   "y": 7,
+   "days": 105,
+   "desc": "From the staked path to the last landing there is no gap a laden cart cannot cross, and the cord that records it is so long that two women carry it. Neighbours who once asked leave to pass now ask for the price.",
+   "prerequisite": [
+    [
+     "reed_runners",
+     "fire_breaks"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_tip_reeds_wide\n\tzin_shared_gwyrrith_reeds_wide = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "variable": {
+         "name": "zin_gwyrrith_reed_count",
+         "above": 70
+        }
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_gwyrrith_reeds_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "tooltip": "The Reed Count rises by 10."
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "flag": "zin_gwyrrith_roads_unbroken"
+    },
+    {
+     "tooltip": "Stake a New Path now raises the Reed Count by a further 5."
+    }
+   ]
+  },
+  {
+   "key": "what_the_reed_gives",
+   "name": "What the Reed Gives",
+   "icon": "healer_herbs",
+   "x": 8,
+   "y": 2,
+   "days": 70,
+   "desc": "The soft pith heals a burn, the sap numbs a bite, and the root of the red reed stops a heart in four breaths. The old women of the fen know which is which and have never been asked to write it down.",
+   "prerequisite": [
+    [
+     "cutters_and_markers",
+     "the_reed_tide"
+    ]
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Mohelin"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Pellkith"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "flag": "zin_gwyrrith_pith"
+    }
+   ]
+  },
+  {
+   "key": "bitter_beds",
+   "name": "The Bitter Beds",
+   "icon": "farm_sowing",
+   "x": 8,
+   "y": 3,
+   "days": 70,
+   "desc": "Whole reaches are given over to the cure-reeds, cut in turn and left to stand. The beds smell of sweat and rain, and the cutters wear wet cloth across their mouths.",
+   "prerequisite": [
+    [
+     "what_the_reed_gives"
+    ]
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Mohelin"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Pellkith"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "call": "zin_shared_gwyrrith_reeds_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "The Reed Count rises by 5."
+    }
+   ]
+  },
+  {
+   "key": "the_two_pots",
+   "name": "The Two Pots",
+   "icon": "mirror_rain",
+   "x": 8,
+   "y": 4,
+   "days": 35,
+   "desc": "Two clay pots stand in the oldest cure-house, one sealed with green wax and one with black. The first holds what mends and the second holds what ends, and the fen must decide which it wishes to be known for.",
+   "prerequisite": [
+    [
+     "bitter_beds"
+    ]
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event": "fever_in_the_fen"
+    },
+    {
+     "tooltip": "A fever tests the fen before it chooses between the cure and the fang."
+    }
+   ]
+  },
+  {
+   "key": "cure_houses",
+   "name": "Cure-Houses on the Water",
+   "icon": "alms_bread",
+   "x": 7,
+   "y": 5,
+   "days": 35,
+   "desc": "Floating halls with a healer in every one: they ride at the ferry landings, take what travellers can pay, and send the rest away mended. A fen that heals its neighbours is a hard fen to attack.",
+   "prerequisite": [
+    [
+     "the_two_pots"
+    ]
+   ],
+   "mutually_exclusive": [
+    "fang_stores"
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "flag": "zin_gwyrrith_cures_sold"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "flag": "zin_gwyrrith_cures_given"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Mohelin"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Zilmora"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Pellkith"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "add_spirit": "white_reed_flag"
+    },
+    {
+     "flag": "zin_gwyrrith_cure_open"
+    },
+    {
+     "tooltip": "Opens the decision Open a Cure-House."
+    }
+   ]
+  },
+  {
+   "key": "fang_stores",
+   "name": "The Fang-Stores",
+   "icon": "potent_blade",
+   "x": 9,
+   "y": 5,
+   "days": 35,
+   "desc": "Black wax, deep cellars and a guard on the stair: the venom is milked in spring, aged in clay and counted like silver. It is sold to nobody, and it is the reason nobody walks into the fen uninvited.",
+   "prerequisite": [
+    [
+     "the_two_pots"
+    ]
+   ],
+   "mutually_exclusive": [
+    "cure_houses"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "flag": "zin_gwyrrith_cures_sold"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "flag": "zin_gwyrrith_cures_given"
+       }
+      ]
+     },
+     {
+      "factor": 3,
+      "if": [
+       {
+        "country": "Pellkith"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "add_spirit": "black_wax"
+    },
+    {
+     "flag": "zin_gwyrrith_fang_open"
+    },
+    {
+     "tooltip": "Opens the decision Season the Fangs."
+    }
+   ]
+  },
+  {
+   "key": "physic_barges",
+   "name": "Physic-Barges",
+   "icon": "galley_oars",
+   "x": 7,
+   "y": 6,
+   "days": 70,
+   "desc": "Long barges with a deckhouse and a flag of white reed, sent up the rivers at the first sign of fever. The great realms learn to expect them and to send grain in return.",
+   "prerequisite": [
+    [
+     "cure_houses"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Sessur"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nuwanuwa"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_gwyrrith_cure_crown"
+    },
+    {
+     "building": {
+      "type": "dockyard",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "tooltip": "The nearest great realm thinks well of the fen's healers."
+    }
+   ]
+  },
+  {
+   "key": "fang_season",
+   "name": "The Fang Season",
+   "icon": "wild_hunt",
+   "x": 9,
+   "y": 6,
+   "days": 70,
+   "desc": "When the reeds go brown the fen tips its arrows and spearheads with venom, and the hunters go down to the water with their faces blacked. What they hunt is not always a beast.",
+   "prerequisite": [
+    [
+     "fang_stores"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Pellkith"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "army_experience": 20
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "call": "zin_shared_gwyrrith_fear_crown"
+    },
+    {
+     "tooltip": "The nearest great realm learns to fear the fen's venom."
+    }
+   ]
+  },
+  {
+   "key": "fen_physicians",
+   "name": "The Fen Physicians",
+   "icon": "university_hall",
+   "x": 7,
+   "y": 7,
+   "days": 70,
+   "desc": "A school of twelve healers sits under a reed roof and teaches anyone who can stay awake for a night. Its pupils serve every ferry from the fen to the sea, and some of them serve the great courts.",
+   "prerequisite": [
+    [
+     "physic_barges"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Zilmora"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Mohelin"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_gwyrrith_physicians"
+    }
+   ]
+  },
+  {
+   "key": "quiet_fangs",
+   "name": "The Quiet Fangs",
+   "icon": "bow_archers",
+   "x": 9,
+   "y": 7,
+   "days": 70,
+   "desc": "The venom-hunters form a company that goes where it is told and leaves nothing behind but a sleeper's smile. No one can say how many there are, which is the point.",
+   "prerequisite": [
+    [
+     "fang_season"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Pellkith"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "research"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_bows"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 100
+     }
+    },
+    {
+     "flag": "zin_gwyrrith_quiet_fangs"
+    }
+   ]
+  },
+  {
+   "key": "the_fens_name",
+   "name": "The Fen's Name",
+   "icon": "necklace_deep",
+   "x": 8,
+   "y": 8,
+   "days": 105,
+   "desc": "Every people is known at the far end of a trade road for one thing. For [ROOT.GetName] the word is the cure or the fang, and the traders no longer ask which cord to follow.",
+   "prerequisite": [
+    [
+     "fen_physicians",
+     "quiet_fangs"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_tip_reeds_firm\n\tzin_shared_gwyrrith_reeds_firm = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "variable": {
+         "name": "zin_gwyrrith_reed_count",
+         "above": 70
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_gwyrrith_reeds_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "tooltip": "The Reed Count rises by 10."
+    },
+    {
+     "flag": "zin_gwyrrith_name_known"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_gwyrrith_cure_open"
+       }
+      ],
+      "then": [
+       {
+        "political_power": 100
+       },
+       {
+        "stability": 0.05
+       },
+       {
+        "call": "zin_shared_gwyrrith_cure_crown"
+       }
+      ],
+      "else": [
+       {
+        "war_support": 0.1
+       },
+       {
+        "army_experience": 20
+       },
+       {
+        "call": "zin_shared_gwyrrith_fear_crown"
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "The Cure-House and Season the Fangs decisions are stronger once the fen has a name."
+    }
+   ]
+  },
+  {
+   "key": "ferry_posts",
+   "name": "Ferry-Posts",
+   "icon": "shipwreck",
+   "x": 14,
+   "y": 2,
+   "days": 70,
+   "desc": "A ferry-post is a hut, a rope and a family. Where there is a post on both banks the reed path becomes a road, and the family at each end keeps a ledger of who crossed and what they owed.",
+   "prerequisite": [
+    [
+     "the_reed_tide",
+     "ferrymens_bell"
+    ]
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Sessur"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nuwanuwa"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "political_power": 50
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "call": "zin_shared_gwyrrith_reeds_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "The Reed Count rises by 5."
+    }
+   ]
+  },
+  {
+   "key": "toll_poles",
+   "name": "Toll-Poles",
+   "icon": "ring_doors",
+   "x": 13,
+   "y": 3,
+   "days": 70,
+   "desc": "Painted poles stand where a path meets a landing: red for the foot-toll, blue for the cart, white for the one who walks free. A man who cuts one down pays twice, once to the ferrymen and once to the folk who painted it.",
+   "prerequisite": [
+    [
+     "ferry_posts"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Pellkith"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Sessur"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 75
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_gwyrrith_toll_poles"
+    }
+   ]
+  },
+  {
+   "key": "ferry_guild",
+   "name": "The Ferry-Guild",
+   "icon": "guild_hall",
+   "x": 15,
+   "y": 3,
+   "days": 70,
+   "desc": "The ferrymen swear into one guild with one fee, one bell and one rule: no stranded traveller and no short count. The guild houses are built of reed and clay, and none has yet been burnt by its own members.",
+   "prerequisite": [
+    [
+     "ferry_posts"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nuwanuwa"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Mohelin"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "flag": "zin_gwyrrith_ferry_guild"
+    }
+   ]
+  },
+  {
+   "key": "ferry_charter",
+   "name": "The Ferry-Charter",
+   "icon": "charter_free",
+   "x": 14,
+   "y": 4,
+   "days": 70,
+   "desc": "The charter is cut into a plank of reed-wood and hung at the landing: the fen's fees, the fen's rights, the fen's promise to every crew that passes. It is read aloud twice a year, and nobody has ever said it was unclear.",
+   "prerequisite": [
+    [
+     "toll_poles",
+     "ferry_guild"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_tip_reeds_walked\n\tzin_shared_gwyrrith_reeds_walked = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Sessur"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nuwanuwa"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_gwyrrith_passage_open"
+    },
+    {
+     "tooltip": "Opens the decision Sell Passage. Selling passage trades Reed Count for standing at court."
+    }
+   ]
+  },
+  {
+   "key": "nearest_crown",
+   "name": "The Nearest Crown",
+   "icon": "envoy",
+   "x": 13,
+   "y": 5,
+   "days": 70,
+   "desc": "Every fen has one great neighbour whose envoys arrive with gifts and leave with the cord-count. [ROOT.GetName] decides to meet them at the landing, with a ferry, and to charge for the crossing.",
+   "prerequisite": [
+    [
+     "ferry_charter"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Sessur"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Nuwanuwa"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Mohelin"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Pellkith"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political",
+    "annexation"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_gwyrrith_warm_crown"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Sessur"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Lerendor"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Pellkith"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Buldor"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Mohelin"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Mirolon"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Nuwanuwa"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Gala"
+       }
+      ]
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "The nearest great realm thinks well of the fen's landings, and a pact of no attack is offered where the fen is free to make one."
+    }
+   ]
+  },
+  {
+   "key": "barge_yards",
+   "name": "Barge-Yards",
+   "icon": "shipwright_yard",
+   "x": 15,
+   "y": 5,
+   "days": 70,
+   "desc": "Flat-bottomed barges of split alder, long enough to carry a cart and a mule across a mere in one tide. The yards stand in the lee of the reed beds, where the wind cannot reach the pitch pots.",
+   "prerequisite": [
+    [
+     "ferry_charter"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nuwanuwa"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Sessur"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry",
+    "research"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "dockyard",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_galleys"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 25
+    }
+   ]
+  },
+  {
+   "key": "landing_quarrel",
+   "name": "A Quarrel at the Landing",
+   "icon": "bracelet_seal",
+   "x": 13,
+   "y": 6,
+   "days": 35,
+   "desc": "A great house's boat refuses the toll, and the crews of both sides have gathered on the planks. How the fen answers will be told in every inn on the road.",
+   "prerequisite": [
+    [
+     "nearest_crown"
+    ]
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 25
+    },
+    {
+     "event": "ferry_quarrel"
+    }
+   ]
+  },
+  {
+   "key": "reed_market",
+   "name": "The Floating Market",
+   "icon": "market_stalls",
+   "x": 15,
+   "y": 6,
+   "days": 70,
+   "desc": "Once a season the ferries lash together in the widest mere and the fen holds a market on the water: cure-reed, eel, salt and every rumour of the three nearest courts. Anything sold there is paid for in coin, and anything bought is paid for in news.",
+   "prerequisite": [
+    [
+     "barge_yards"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Sessur"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "dockyard",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "call": "zin_shared_gwyrrith_reeds_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "The Reed Count rises by 5."
+    }
+   ]
+  },
+  {
+   "key": "the_long_ferry",
+   "name": "The Long Ferry",
+   "icon": "ship_voyage",
+   "x": 14,
+   "y": 7,
+   "days": 105,
+   "desc": "One ferry-line runs from the fen's heart to the sea and on to three foreign quays, with the same bell at every landing. A crew that signs for it is fed, housed and paid by the Guild.",
+   "prerequisite": [
+    [
+     "landing_quarrel",
+     "reed_market"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_tip_count_wide\n\thas_country_flag = zin_gwyrrith_count_wide\n}"
+    }
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "flag": "zin_gwyrrith_toll_law"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political",
+    "navy"
+   ],
+   "effects": [
+    {
+     "political_power": 100
+    },
+    {
+     "call": "zin_shared_gwyrrith_warm_crown"
+    },
+    {
+     "building": {
+      "type": "naval_base",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "flag": "zin_gwyrrith_long_ferry"
+    },
+    {
+     "tooltip": "Sell Passage pays 25 more."
+    }
+   ]
+  },
+  {
+   "key": "pilgrim_ferries",
+   "name": "Pilgrim Ferries",
+   "icon": "courier_pilgrim",
+   "x": 16,
+   "y": 7,
+   "days": 70,
+   "desc": "The temple-folk of the hills come down in grey robes to cross the fen, and a ferryman who takes their coin must take their blessing too. The pilgrims pay well, and the confessors who ride with them listen harder than they speak.",
+   "allow_branch": [
+    {
+     "country": "Zilmora"
+    }
+   ],
+   "prerequisite": [
+    [
+     "reed_market"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 75
+    },
+    {
+     "opinion": {
+      "target": "Worshipdom",
+      "modifier": "landing_welcome",
+      "both_ways": true
+     }
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "flag": "zin_gwyrrith_pilgrims"
+    }
+   ]
+  },
+  {
+   "key": "old_coil_hall",
+   "name": "The Coil-Hall",
+   "icon": "council_table",
+   "x": 20,
+   "y": 2,
+   "days": 70,
+   "desc": "The oldest house of the fen is a ring of reed walls with a single door, and in it the eldest women sit coiled round a hearth of green coals. Nothing is decided in [ROOT.GetName] that the Coil-Hall has not heard first.",
+   "prerequisite": [
+    [
+     "ferrymens_bell"
+    ]
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Mohelin"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Zilmora"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 50
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "flag": "zin_gwyrrith_coil_hall"
+    },
+    {
+     "tooltip": "The Coil-Hall opens the question of who keeps the Reed-Law: the mothers or a reeve."
+    }
+   ]
+  },
+  {
+   "key": "marsh_keepers",
+   "name": "Keepers of the Marsh",
+   "icon": "forest_ancient",
+   "x": 22,
+   "y": 3,
+   "days": 70,
+   "desc": "The keepers of the east marsh are the only folk who walk the great mere at night, and they say that what lives under it has more heads than the council has members. They leave bread on the water and take what comes back.",
+   "allow_branch": [
+    {
+     "country": "Mohelin"
+    }
+   ],
+   "prerequisite": [
+    [
+     "old_coil_hall"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 50
+    },
+    {
+     "event": {
+      "key": "the_marsh_stirs",
+      "days": 30
+     }
+    },
+    {
+     "flag": "zin_gwyrrith_keepers"
+    }
+   ]
+  },
+  {
+   "key": "count_of_coils",
+   "name": "The Count of Coils",
+   "icon": "birth_rolls",
+   "x": 20,
+   "y": 3,
+   "days": 70,
+   "desc": "Each house sends a reed ring to be hung in the hall, one ring for every living member, and the eldest count them while the rest look away. It is the only census the fen has, and nobody trusts the answer.",
+   "prerequisite": [
+    [
+     "old_coil_hall"
+    ]
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Mohelin"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Zilmora"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "manpower"
+   ],
+   "effects": [
+    {
+     "manpower": 5000
+    },
+    {
+     "event": "mothers_and_reeve"
+    }
+   ]
+  },
+  {
+   "key": "moot_of_mothers",
+   "name": "The Moot of Coil-Mothers",
+   "icon": "elven_council",
+   "x": 19,
+   "y": 4,
+   "days": 35,
+   "desc": "The eldest mothers of every house take their seats on the green hearth and decide by the long silence: whoever speaks first has lost the argument. The moot is slow, and for that reason it is hard to buy.",
+   "prerequisite": [
+    [
+     "count_of_coils"
+    ]
+   ],
+   "mutually_exclusive": [
+    "ferry_reeve_chosen"
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "flag": "zin_gwyrrith_lean_mothers"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "flag": "zin_gwyrrith_lean_reeve"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Mohelin"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Zilmora"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Pellkith"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_gwyrrith_rule_mothers"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "reed_law"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "reed_law",
+         "reed_law_mothers"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "The Reed-Law passes to the Moot of Coil-Mothers: calm and standing at court rise, and the host musters slowly."
+    }
+   ]
+  },
+  {
+   "key": "ferry_reeve_chosen",
+   "name": "The Ferry-Reeve",
+   "icon": "seal_chancellor",
+   "x": 21,
+   "y": 4,
+   "days": 35,
+   "desc": "One reeve holds the keys of every landing, signs for the whole fen and answers for it to the guilds. A single hand is quick and a single hand can be bought, but the ferrymen would sooner argue with one man than with a hundred women.",
+   "prerequisite": [
+    [
+     "count_of_coils"
+    ]
+   ],
+   "mutually_exclusive": [
+    "moot_of_mothers"
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "flag": "zin_gwyrrith_lean_reeve"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "flag": "zin_gwyrrith_lean_mothers"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Sessur"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Nuwanuwa"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Pellkith"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Mohelin"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_gwyrrith_rule_reeve"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "reed_law"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "reed_law",
+         "reed_law_reeve"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "tooltip": "The Reed-Law passes to the Ferry-Reeve: trade and standing at court rise, and calm falls."
+    }
+   ]
+  },
+  {
+   "key": "mothers_hearth",
+   "name": "The Mothers' Hearth",
+   "icon": "hymn_choir",
+   "x": 19,
+   "y": 5,
+   "days": 70,
+   "desc": "A fire that never goes out keeps the hall warm, and a fire fed from every house keeps the houses together. The mothers send their daughters out with coals in clay pots to light new halls in the outer reaches.",
+   "prerequisite": [
+    [
+     "moot_of_mothers"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "variable": {
+         "name": "zin_gwyrrith_reed_count",
+         "below": 30
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "stability",
+    "manpower"
+   ],
+   "effects": [
+    {
+     "stability": 0.1
+    },
+    {
+     "manpower": 5000
+    },
+    {
+     "call": "zin_shared_gwyrrith_reeds_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "The Reed Count rises by 5."
+    }
+   ]
+  },
+  {
+   "key": "reeve_seals",
+   "name": "The Reeve's Seals",
+   "icon": "seal_royal",
+   "x": 21,
+   "y": 5,
+   "days": 70,
+   "desc": "A wax seal with a heron on it is as good as a ferry fee. The reeve signs for the whole fen with one pressed thumb, and a landing that refuses the seal is a landing that goes to bed hungry.",
+   "prerequisite": [
+    [
+     "ferry_reeve_chosen"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Sessur"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nuwanuwa"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 100
+    },
+    {
+     "call": "zin_shared_gwyrrith_reeds_change",
+     "args": {
+      "number": -5
+     }
+    },
+    {
+     "tooltip": "The Reed Count falls by 5."
+    },
+    {
+     "tooltip": "The reeve sells the right to cross the fen's paths, and the Reed Count falls."
+    }
+   ]
+  },
+  {
+   "key": "hatchling_wards",
+   "name": "Hatchling Wards",
+   "icon": "fort_wall",
+   "x": 19,
+   "y": 6,
+   "days": 70,
+   "desc": "The mothers keep the eggs behind a ring of clay walls, and the heron posts watch the walls. No raider has ever been fool enough to ask what the walls are for.",
+   "prerequisite": [
+    [
+     "mothers_hearth"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_tip_heron_posts\n\thas_country_flag = zin_gwyrrith_heron_posts\n}"
+    }
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_gwyrrith_hatchling_wards"
+    }
+   ]
+  },
+  {
+   "key": "reeves_boats",
+   "name": "The Reeve's Boats",
+   "icon": "warship_sail",
+   "x": 21,
+   "y": 6,
+   "days": 70,
+   "desc": "The reeve builds boats the way other rulers build walls: one after another, in every yard that will take the order. They are slow and broad, and they carry the toll-collectors as well as the guards.",
+   "prerequisite": [
+    [
+     "reeve_seals"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_tip_ferry_guild\n\thas_country_flag = zin_gwyrrith_ferry_guild\n}"
+    }
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nuwanuwa"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Sessur"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "navy"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "dockyard",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "building": {
+      "type": "naval_base",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "navy_experience": 15
+    },
+    {
+     "flag": "zin_gwyrrith_reeve_boats"
+    }
+   ]
+  },
+  {
+   "key": "daughters_levy",
+   "name": "The Daughters' Levy",
+   "icon": "levy_muster",
+   "x": 19,
+   "y": 7,
+   "days": 70,
+   "desc": "When the fen is threatened the unmarried daughters of every house are called to the hall and given a spear and a coil of rope. The houses grumble, because the daughters are the ones who count the eggs.",
+   "prerequisite": [
+    [
+     "hatchling_wards"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Mohelin"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "manpower",
+    "army"
+   ],
+   "effects": [
+    {
+     "manpower": 10000
+    },
+    {
+     "army_experience": 15
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 100
+     }
+    },
+    {
+     "stability": -0.05
+    },
+    {
+     "flag": "zin_gwyrrith_daughters_levy"
+    }
+   ]
+  },
+  {
+   "key": "reeve_toll_law",
+   "name": "The Reeve's Toll-Law",
+   "icon": "ledger_coins",
+   "x": 21,
+   "y": 7,
+   "days": 70,
+   "desc": "One law, one table and one price list nailed to every landing. The fen is richer for it, and the poorer houses have begun to ask who the reeve is really working for.",
+   "prerequisite": [
+    [
+     "reeves_boats"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Sessur"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 100
+    },
+    {
+     "stability": -0.05
+    },
+    {
+     "call": "zin_shared_gwyrrith_reeds_change",
+     "args": {
+      "number": -5
+     }
+    },
+    {
+     "tooltip": "The Reed Count falls by 5."
+    },
+    {
+     "flag": "zin_gwyrrith_toll_law"
+    },
+    {
+     "tooltip": "Sell Passage costs the Reed Count 5 less."
+    }
+   ]
+  },
+  {
+   "key": "the_coil_settled",
+   "name": "The Coil Settled",
+   "icon": "regency_seals",
+   "x": 20,
+   "y": 8,
+   "days": 105,
+   "desc": "The fen has chosen who holds the keys, and the choice has been tested by a flood, a fever and a bad harvest. The cord that records it is hung beside the first cord at the water gate, and nobody has yet suggested taking either down.",
+   "prerequisite": [
+    [
+     "daughters_levy",
+     "reeve_toll_law"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_gwyrrith_tip_trade_chosen\n\tOR = {\n\t\thas_country_flag = zin_gwyrrith_cure_open\n\t\thas_country_flag = zin_gwyrrith_fang_open\n\t}\n}"
+    }
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "variable": {
+         "name": "zin_gwyrrith_reed_count",
+         "above": 50
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political",
+    "stability"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_gwyrrith_reeds_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "tooltip": "The Reed Count rises by 10."
+    },
+    {
+     "flag": "zin_gwyrrith_coil_settled"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_gwyrrith_rule_mothers"
+       }
+      ],
+      "then": [
+       {
+        "manpower": 10000
+       },
+       {
+        "stability": 0.1
+       }
+      ],
+      "else": [
+       {
+        "political_power": 100
+       },
+       {
+        "call": "zin_shared_gwyrrith_warm_crown"
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "Stake a New Path can be repeated after 70 days instead of 105."
+    }
+   ]
+  }
+ ]
+}

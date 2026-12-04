@@ -1,0 +1,4512 @@
+{
+ "format": 1,
+ "about": "The court and council windows of the court lane (interface round 3, docs/plans/interface_r3/court_windows.md): Crown and Council (politics), Events and Decisions, Court of Whispers (intelligence agency), Council of Captains (officer corps) and The Great Fairs (international market). Each entry is an override of the same form as data/ui/military_ui.json `overrides` (moved from there unchanged on 15 November 2026 so that the lanes edit separate files); modules/ui_military.mjs applies both with one engine, and a file may be named in only one of them.",
+ "overrides": {
+  "interface/countryintelligenceagencyview.gui": {
+   "min": 6,
+   "note": "Court of Whispers, restyled to the composition the lead approved on 15 November 2026 (docs/plans/interface_r3/court_windows.md) on the base game's geometry, because the engine places its sections by the file's own constants (@window_width, @operatives_height) and fills them. A 550 x 618 window under the bar (ends at y 710 under the 92 px bar), so the schemes' notice ends above the frame's bottom bead: the kit frame and title plate (gold title), the Chancery grounds of lane W4 for the founding, branches, agents and schemes; the section titles in hoi_22tech (gold on their bands), the branch names and their counts in hoi_18mbs, every other 16 px or typewriter label in hoi_18mbs, the Schemes and Seals tabs in hoi_22tech. The branch pictures are the court lane's to draw when the image route is back (court_windows.md, art list). Every vanilla element keeps its name and order. The window opens under the top bar at the kit's TOP_BAR_HEIGHT (`underTopBar`, K174), never at a written height.",
+   "setRaw": {
+    "production_header_bg": {
+     "hide": "yes"
+    },
+    "intelligenceagencyview_title": {
+     "fixedsize": "yes"
+    },
+    "agency_branches_title": {
+     "maxWidth": "360",
+     "fixedsize": "yes"
+    },
+    "agency_agents_title": {
+     "maxWidth": "510",
+     "fixedsize": "yes"
+    },
+    "agency_branches_title#2": {
+     "maxHeight": "36"
+    }
+   },
+   "set": {
+    "agency_branches_title": {
+     "text_color_code": "W"
+    },
+    "agency_agents_title": {
+     "text_color_code": "W"
+    },
+    "agency_branches_title#2": {
+     "text_color_code": "W"
+    },
+    "opportunities": {
+     "text_color_code": "b"
+    },
+    "intelligenceagencyview_title": {
+     "text_color_code": "Y"
+    },
+    "operations_not_active": {
+     "text_color_code": "b"
+    },
+    "crypto_not_active": {
+     "text_color_code": "b"
+    }
+   },
+   "replace": {
+    "agency_defense_level": {
+     "font": "hoi_18mbs"
+    },
+    "spymaster_title": {
+     "font": "hoi_18mbs"
+    },
+    "spymaster_button": {
+     "buttonFont": "hoi_18mbs"
+    },
+    "faction_button": {
+     "buttonFont": "hoi_18mbs"
+    },
+    "spymaster_button_cost": {
+     "font": "hoi_18mbs"
+    },
+    "agency_branches_title": {
+     "font": "hoi_22tech"
+    },
+    "ai_factory_allocation": {
+     "font": "hoi_18mbs"
+    },
+    "agency_agents_title": {
+     "font": "hoi_22tech"
+    },
+    "operations_not_active": {
+     "font": "hoi_18mbs"
+    },
+    "crypto_not_active": {
+     "font": "hoi_18mbs"
+    },
+    "operations_tab_button": {
+     "font": "hoi_18mbs",
+     "quadTextureSprite": "GFX_zin_court_tab"
+    },
+    "crypto_tab_button": {
+     "font": "hoi_18mbs",
+     "quadTextureSprite": "GFX_zin_court_tab"
+    },
+    "agency_branches_title#2": {
+     "font": "hoi_18mbs"
+    },
+    "opportunities": {
+     "font": "hoi_18mbs"
+    },
+    "Background": {
+     "spriteType": "GFX_zin_kit_frame"
+    },
+    "close_button": {
+     "quadTextureSprite": "GFX_zin_kit_close"
+    },
+    "intelligenceagencyview_title": {
+     "font": "hoi_24header"
+    },
+    "show_unavailable_operations": {
+     "quadTextureSprite": "GFX_zin_kit_check"
+    },
+    "empty_agency_slot_glow": {
+     "spriteType": "GFX_zin_technology_blank"
+    }
+   },
+   "raw": {
+    "operations_not_active": {
+     "position": "{ x = 40 y = 14 }",
+     "maxWidth": "440"
+    },
+    "countryintelligenceagencyview": {
+     "position": "{ x = -556 y = 0 }",
+     "show_position": "{ x = 0 y = 0 }",
+     "size": "{ width = 550 height = 618 }"
+    },
+    "intelligenceagencyview_title": {
+     "position": "{ x = 91 y = 16 }",
+     "maxHeight": "26",
+     "maxWidth": "368",
+     "format": "centre"
+    },
+    "close_button": {
+     "position": "{ x = -48 y = 12 }"
+    },
+    "agency_branches_title": {
+     "position": "{ x = 10 y = 9 }",
+     "format": "centre"
+    },
+    "agency_agents_title": {
+     "position": "{ x = 10 y = 9 }",
+     "format": "centre"
+    },
+    "agency_branches_title#2": {
+     "position": "{ x = 8 y = 5 }",
+     "maxWidth": "80"
+    },
+    "operations_tab_button": {
+     "position": "{ x = 95 y = 414 }"
+    },
+    "crypto_tab_button": {
+     "position": "{ x = 279 y = 414 }"
+    },
+    "operations_grid_container": {
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "active_crypto_items": {
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "country_list_container": {
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "crypto_not_active": {
+     "position": "{ x = 40 y = 100 }",
+     "maxWidth": "440"
+    },
+    "ai_factory_allocation": {
+     "position": "{ x = 380 y = 9 }"
+    },
+    "operations_header": {
+     "position": "{ x = 1 y = -2 }"
+    },
+    "crypto_header": {
+     "position": "{ x = 1 y = -2 }"
+    },
+    "agency_operations": {
+     "size": "{ width = @window_width height = -40 }"
+    },
+    "upgrades_list": {
+     "position": "{ x = 23 y = 30 }"
+    }
+   },
+   "insertAfter": [
+    {
+     "after": "production_header_bg",
+     "names": [
+      "zin_whisper_title",
+      "zin_whisper_title_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_whisper_title\"",
+      "\t\t\tposition = { x = 75 y = 8 }",
+      "\t\t\tsize = { width = 400 height = 40 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_whisper_title_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_title\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    }
+   ],
+   "underTopBar": [
+    "countryintelligenceagencyview"
+   ],
+   "templateSprites": {
+    "right_vertical_slider": "zin_kit_vertical_slider",
+    "bottom_horizontal_slider": "zin_kit_horizontal_slider"
+   },
+   "insert": [
+    {
+     "container": "agency_branches",
+     "names": [
+      "zin_whisper_branches_band",
+      "zin_whisper_branches_band_bg"
+     ],
+     "lines": [
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_whisper_branches_band\"",
+      "\t\t\t\tposition = { x = 10 y = 4 }",
+      "\t\t\t\tsize = { width = 510 height = 32 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_whisper_branches_band_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_band\"",
+      "\t\t\t\t\talwaystransparent = yes",
+      "\t\t\t\t}",
+      "\t\t\t}"
+     ]
+    },
+    {
+     "container": "agency_agents",
+     "names": [
+      "zin_whisper_agents_band",
+      "zin_whisper_agents_band_bg"
+     ],
+     "lines": [
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_whisper_agents_band\"",
+      "\t\t\t\tposition = { x = 10 y = 4 }",
+      "\t\t\t\tsize = { width = 510 height = 32 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_whisper_agents_band_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_band\"",
+      "\t\t\t\t\talwaystransparent = yes",
+      "\t\t\t\t}",
+      "\t\t\t}"
+     ]
+    }
+   ],
+   "layout": {
+    "countryintelligenceagencyview/agency_branches/title_bg": {
+     "hide": "=yes"
+    },
+    "countryintelligenceagencyview/agency_agents/title_bg": {
+     "hide": "=yes"
+    },
+    "upgrade_button/background_button": {
+     "spriteType": null,
+     "quadTextureSprite": "GFX_zin_court_branch_card",
+     "size": "{ x = 96 y = 76 }"
+    },
+    "countryintelligenceagencyview/agency_branches/upgrades_before_agency/Background": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "countryintelligenceagencyview/agency_agents/operatives_before_agency/Background": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "countryintelligenceagencyview/agency_crypto/active_crypto_items/country_list_container/Background": {
+     "quadTextureSprite": "GFX_zin_cha_inset"
+    },
+    "operatives_before_agency/progressbar_days": {
+     "maxHeight": 36
+    },
+    "agency_crypto/crypto_not_active": {
+     "maxHeight": 40
+    },
+    "add_new_container/add_new_text": {
+     "maxHeight": 36
+    },
+    "spymaster/spymaster_button_name": {
+     "position": "{ x = -5 y = 58 }",
+     "maxWidth": 150,
+     "maxHeight": 36
+    },
+    "spymaster/spymaster_button_cost": {
+     "position": "{ x = 85 y = 67 }"
+    }
+   },
+   "kitSwaps": {
+    "GFX_agency_branch_upgrade_entry_bg": {
+     "piece": "row",
+     "size": [
+      1040,
+      136
+     ]
+    },
+    "GFX_agency_branch_upgrades_popup_bg": {
+     "piece": "well",
+     "size": [
+      1092,
+      91
+     ]
+    },
+    "GFX_button_221x34": {
+     "piece": "tablet",
+     "size": [
+      221,
+      36
+     ]
+    },
+    "GFX_closebutton": {
+     "piece": "close",
+     "size": [
+      32,
+      33
+     ]
+    },
+    "GFX_create_agency_bg": {
+     "sprite": "GFX_zin_court_tablet_508x99",
+     "size": [
+      508,
+      99
+     ]
+    },
+    "GFX_crypto_bar_bg": {
+     "piece": "well",
+     "size": [
+      271,
+      37
+     ]
+    },
+    "GFX_crypto_header": {
+     "piece": "band",
+     "size": [
+      518,
+      59
+     ]
+    },
+    "GFX_cryptology_country_entry_bg": {
+     "piece": "row",
+     "size": [
+      516,
+      87
+     ]
+    },
+    "GFX_cryptology_country_entry_selected_bg": {
+     "sprite": "GFX_zin_court_row_selected_516x87",
+     "size": [
+      516,
+      87
+     ]
+    },
+    "GFX_decrypt_button_bg": {
+     "piece": "tablet",
+     "size": [
+      111,
+      53
+     ]
+    },
+    "GFX_group_name_bg": {
+     "piece": "well",
+     "size": [
+      266,
+      25
+     ]
+    },
+    "GFX_header_bg": {
+     "piece": "band",
+     "size": [
+      543,
+      41
+     ]
+    },
+    "GFX_intel_header_bg": {
+     "piece": "band",
+     "size": [
+      530,
+      42
+     ]
+    },
+    "GFX_intelligence_agency_header": {
+     "piece": "well",
+     "size": [
+      519,
+      109
+     ]
+    },
+    "GFX_intelligence_agency_logo_bg": {
+     "piece": "well",
+     "size": [
+      90,
+      93
+     ]
+    },
+    "GFX_nf_close_button": {
+     "piece": "close",
+     "size": [
+      27,
+      27
+     ]
+    },
+    "GFX_operation_entry_bg": {
+     "sprite": "GFX_zin_court_row_519x89",
+     "size": [
+      519,
+      89
+     ]
+    },
+    "GFX_operatives_bg": {
+     "piece": "well",
+     "size": [
+      522,
+      76
+     ]
+    },
+    "GFX_scrollbar_vertical_bg": {
+     "piece": "well",
+     "size": [
+      18,
+      156
+     ]
+    },
+    "GFX_spymaster_button": {
+     "piece": "tablet",
+     "size": [
+      214,
+      44
+     ]
+    }
+   }
+  },
+  "interface/countryofficercorpview.gui": {
+   "min": 0,
+   "windows": [],
+   "note": "Council of Captains, restyled to the composition the lead approved on 15 November 2026 (docs/plans/interface_r3/court_windows.md) on the base game's geometry, because the engine moves its rows by code offsets (spirit_row_offset, no_taog_offset) that a re-laid window would break. The kit frame and title plate (gold title); the seats of the high command and the theorist on one vellum plate; each command (host, fleet, eyries, special forces) on a kit well under its own band with its name in hoi_22tech (linen), the commander and captain rosters in hoi_18mbs, and its figures on a dark well so the engine's light values read; every label of 16 px faces moves to hoi_18mbs. The base game's header strip, seat strip, bottom strip and command banners are hidden. The copy of the air force academy glow, the emptied placeholders and the blank technology template stay. Every vanilla element keeps its name and order. The window opens under the top bar at the kit's TOP_BAR_HEIGHT (`underTopBar`, K174), never at a written height.",
+   "copy": [
+    {
+     "container": "air_force_academy_spirit_entry",
+     "after": "button",
+     "from": "air_force_spirit_glow",
+     "name": "air_force_academy_spirit_glow"
+    }
+   ],
+   "placeholderTexts": [
+    "PlaceHolder",
+    "Placeholder",
+    "Name PlaceHolder"
+   ],
+   "templateSprites": {
+    "GFX_technology_medium": "GFX_zin_technology_blank",
+    "right_vertical_slider": "zin_kit_vertical_slider"
+   },
+   "setRaw": {
+    "army_header_bg": {
+     "hide": "yes"
+    },
+    "advisor_theorist_entry": {
+     "hide": "yes"
+    },
+    "overview_bottom": {
+     "hide": "yes"
+    },
+    "icon_banner": {
+     "hide": "yes"
+    },
+    "icon_banner#2": {
+     "hide": "yes"
+    },
+    "icon_banner#3": {
+     "hide": "yes"
+    },
+    "icon_banner#4": {
+     "hide": "yes"
+    },
+    "army_title": {
+     "fixedsize": "yes"
+    },
+    "icon_army": {
+     "hide": "yes"
+    },
+    "icon_navy": {
+     "hide": "yes"
+    },
+    "icon_air": {
+     "hide": "yes"
+    },
+    "icon_army#2": {
+     "hide": "yes"
+    },
+    "commander_roster_army": {
+     "size": "{ x = 128 y = 30 }"
+    },
+    "commander_roster_division": {
+     "size": "{ x = 128 y = 30 }"
+    },
+    "commander_roster_navy": {
+     "size": "{ x = 128 y = 30 }"
+    },
+    "commander_roster_ship": {
+     "size": "{ x = 128 y = 30 }"
+    }
+   },
+   "set": {
+    "army_title": {
+     "text_color_code": "Y"
+    },
+    "text": {
+     "text_color_code": "W"
+    },
+    "text#2": {
+     "text_color_code": "W"
+    },
+    "text#3": {
+     "text_color_code": "W"
+    },
+    "text#4": {
+     "text_color_code": "W"
+    }
+   },
+   "replace": {
+    "Background": {
+     "quadTextureSprite": "GFX_zin_kit_frame"
+    },
+    "close_button": {
+     "quadTextureSprite": "GFX_zin_kit_close"
+    },
+    "Background#3": {
+     "spriteType": "GFX_tiled_window_transparent"
+    },
+    "Background#4": {
+     "quadTextureSprite": "GFX_tiled_window_transparent"
+    },
+    "Background#9": {
+     "quadTextureSprite": "GFX_zin_kit_frame"
+    },
+    "switch": {
+     "font": "hoi_18mbs"
+    },
+    "button": {
+     "font": "hoi_18mbs"
+    },
+    "captured_generals_text": {
+     "font": "hoi_18mbs"
+    },
+    "commander_roster_army": {
+     "font": "hoi_18mbs",
+     "quadTextureSprite": "GFX_zin_kit_tablet"
+    },
+    "commander_roster_division": {
+     "font": "hoi_18mbs",
+     "quadTextureSprite": "GFX_zin_kit_tablet"
+    },
+    "commander_roster_navy": {
+     "font": "hoi_18mbs",
+     "quadTextureSprite": "GFX_zin_kit_tablet"
+    },
+    "commander_roster_ship": {
+     "font": "hoi_18mbs",
+     "quadTextureSprite": "GFX_zin_kit_tablet"
+    },
+    "traits": {
+     "font": "hoi_18mbs"
+    },
+    "cost": {
+     "font": "hoi_18mbs"
+    },
+    "stats": {
+     "font": "hoi_18mbs"
+    },
+    "traits#2": {
+     "font": "hoi_18mbs"
+    },
+    "cost#2": {
+     "font": "hoi_18mbs"
+    },
+    "stats#2": {
+     "font": "hoi_18mbs"
+    },
+    "traits#3": {
+     "font": "hoi_18mbs"
+    },
+    "cost#3": {
+     "font": "hoi_18mbs"
+    },
+    "stats#3": {
+     "font": "hoi_18mbs"
+    },
+    "traits#4": {
+     "font": "hoi_18mbs"
+    },
+    "cost#4": {
+     "font": "hoi_18mbs"
+    },
+    "stats#4": {
+     "font": "hoi_18mbs"
+    },
+    "traits#5": {
+     "font": "hoi_18mbs"
+    },
+    "cost#5": {
+     "font": "hoi_18mbs"
+    },
+    "stats#5": {
+     "font": "hoi_18mbs"
+    },
+    "traits#6": {
+     "font": "hoi_18mbs"
+    },
+    "cost#6": {
+     "font": "hoi_18mbs"
+    },
+    "stats#6": {
+     "font": "hoi_18mbs"
+    },
+    "traits#7": {
+     "font": "hoi_18mbs"
+    },
+    "cost#7": {
+     "font": "hoi_18mbs"
+    },
+    "stats#7": {
+     "font": "hoi_18mbs"
+    },
+    "traits#8": {
+     "font": "hoi_18mbs"
+    },
+    "cost#8": {
+     "font": "hoi_18mbs"
+    },
+    "stats#8": {
+     "font": "hoi_18mbs"
+    },
+    "traits#9": {
+     "font": "hoi_18mbs"
+    },
+    "cost#9": {
+     "font": "hoi_18mbs"
+    },
+    "stats#9": {
+     "font": "hoi_18mbs"
+    },
+    "traits#10": {
+     "font": "hoi_18mbs"
+    },
+    "cost#10": {
+     "font": "hoi_18mbs"
+    },
+    "stats#10": {
+     "font": "hoi_18mbs"
+    },
+    "deploy_time": {
+     "font": "hoi_18mbs"
+    },
+    "back": {
+     "font": "hoi_18mbs"
+    },
+    "default": {
+     "font": "hoi_18mbs"
+    },
+    "Background#5": {
+     "quadTextureSprite": "GFX_zin_kit_well"
+    },
+    "text": {
+     "font": "hoi_22tech"
+    },
+    "Background#6": {
+     "quadTextureSprite": "GFX_zin_kit_well"
+    },
+    "text#2": {
+     "font": "hoi_22tech"
+    },
+    "Background#7": {
+     "quadTextureSprite": "GFX_zin_kit_well"
+    },
+    "text#3": {
+     "font": "hoi_22tech"
+    },
+    "Background#8": {
+     "quadTextureSprite": "GFX_zin_kit_well"
+    },
+    "text#4": {
+     "font": "hoi_22tech"
+    },
+    "army_title": {
+     "font": "hoi_24header"
+    }
+   },
+   "raw": {
+    "countryofficercorpview": {
+     "position": "{ x = -556 y = 0 }",
+     "show_position": "{ x = 0 y = 0 }"
+    },
+    "army_title": {
+     "position": "{ x = 91 y = 16 }",
+     "maxHeight": "26",
+     "maxWidth": "368",
+     "format": "centre"
+    },
+    "close_button": {
+     "position": "{ x = -48 y = 12 }"
+    },
+    "high_command": {
+     "position": "{ x = -8 y = 6 }"
+    },
+    "theorist": {
+     "position": "{ x = 212 y = 6 }"
+    },
+    "switch": {
+     "position": "{ x = -194 y = 24 }",
+     "maxWidth": "388"
+    },
+    "modifiers_grid#2": {
+     "max_slots_horizontal": "5",
+     "slotsize": "{ width = 100 height = 33 }",
+     "position": "{ x = 20 y = -68 }"
+    },
+    "text": {
+     "position": "{ x = 2 y = 6 }",
+     "maxWidth": "508",
+     "format": "centre"
+    },
+    "text#2": {
+     "position": "{ x = 2 y = 6 }",
+     "maxWidth": "508",
+     "format": "centre"
+    },
+    "text#3": {
+     "position": "{ x = 2 y = 6 }",
+     "maxWidth": "508",
+     "format": "centre"
+    },
+    "text#4": {
+     "position": "{ x = 2 y = 6 }",
+     "maxWidth": "508",
+     "format": "centre"
+    },
+    "preferred_tactic_container": {
+     "position": "{ x = 400 y = -10 }"
+    },
+    "hq_ribbon": {
+     "position": "{ x = 13 y = 106 }"
+    },
+    "officer_core_view": {
+     "position": "{ x = 0 y = 163 }",
+     "size": "{ width = 100% height = -48 }"
+    }
+   },
+   "insertAfter": [
+    {
+     "after": "army_header_bg",
+     "names": [
+      "zin_cap_title",
+      "zin_cap_title_bg",
+      "zin_cap_seats",
+      "zin_cap_seats_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_cap_title\"",
+      "\t\t\tposition = { x = 75 y = 8 }",
+      "\t\t\tsize = { width = 400 height = 40 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_cap_title_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_title\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}",
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_cap_seats\"",
+      "\t\t\tposition = { x = 16 y = 58 }",
+      "\t\t\tsize = { width = 518 height = 66 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_cap_seats_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_vellum\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    }
+   ],
+   "insert": [
+    {
+     "container": "army_header",
+     "names": [
+      "zin_army_header_stats",
+      "zin_army_header_stats_bg",
+      "zin_cap_army_header_band",
+      "zin_cap_army_header_band_bg"
+     ],
+     "lines": [
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_army_header_stats\"",
+      "\t\t\t\tposition = { x = 2 y = -72 }",
+      "\t\t\t\torientation = lower_left",
+      "\t\t\t\tsize = { width = 508 height = 72 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_army_header_stats_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\t}",
+      "\t\t\t}",
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_cap_army_header_band\"",
+      "\t\t\t\tposition = { x = 2 y = 0 }",
+      "\t\t\t\tsize = { width = 508 height = 40 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_cap_army_header_band_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_band\"",
+      "\t\t\t\t\talwaystransparent = yes",
+      "\t\t\t\t}",
+      "\t\t\t}"
+     ]
+    },
+    {
+     "container": "navy_header",
+     "names": [
+      "zin_navy_header_stats",
+      "zin_navy_header_stats_bg",
+      "zin_cap_navy_header_band",
+      "zin_cap_navy_header_band_bg"
+     ],
+     "lines": [
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_navy_header_stats\"",
+      "\t\t\t\tposition = { x = 2 y = -72 }",
+      "\t\t\t\torientation = lower_left",
+      "\t\t\t\tsize = { width = 508 height = 72 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_navy_header_stats_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\t}",
+      "\t\t\t}",
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_cap_navy_header_band\"",
+      "\t\t\t\tposition = { x = 2 y = 0 }",
+      "\t\t\t\tsize = { width = 508 height = 40 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_cap_navy_header_band_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_band\"",
+      "\t\t\t\t\talwaystransparent = yes",
+      "\t\t\t\t}",
+      "\t\t\t}"
+     ]
+    },
+    {
+     "container": "air_header",
+     "names": [
+      "zin_air_header_stats",
+      "zin_air_header_stats_bg",
+      "zin_cap_air_header_band",
+      "zin_cap_air_header_band_bg"
+     ],
+     "lines": [
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_air_header_stats\"",
+      "\t\t\t\tposition = { x = 2 y = -72 }",
+      "\t\t\t\torientation = lower_left",
+      "\t\t\t\tsize = { width = 508 height = 72 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_air_header_stats_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\t}",
+      "\t\t\t}",
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_cap_air_header_band\"",
+      "\t\t\t\tposition = { x = 2 y = 0 }",
+      "\t\t\t\tsize = { width = 508 height = 40 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_cap_air_header_band_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_band\"",
+      "\t\t\t\t\talwaystransparent = yes",
+      "\t\t\t\t}",
+      "\t\t\t}"
+     ]
+    },
+    {
+     "container": "special_forces_header",
+     "names": [
+      "zin_special_forces_header_stats",
+      "zin_special_forces_header_stats_bg",
+      "zin_cap_special_forces_header_band",
+      "zin_cap_special_forces_header_band_bg"
+     ],
+     "lines": [
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_special_forces_header_stats\"",
+      "\t\t\t\tposition = { x = 2 y = -72 }",
+      "\t\t\t\torientation = lower_left",
+      "\t\t\t\tsize = { width = 508 height = 72 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_special_forces_header_stats_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\t}",
+      "\t\t\t}",
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_cap_special_forces_header_band\"",
+      "\t\t\t\tposition = { x = 2 y = 0 }",
+      "\t\t\t\tsize = { width = 508 height = 40 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_cap_special_forces_header_band_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_band\"",
+      "\t\t\t\t\talwaystransparent = yes",
+      "\t\t\t\t}",
+      "\t\t\t}"
+     ]
+    }
+   ],
+   "underTopBar": [
+    "countryofficercorpview"
+   ],
+   "layout": {
+    "preferred_tactic_container/button_prefered_tactic_selection": {
+     "spriteType": null,
+     "quadTextureSprite": "GFX_preferred_tactic_button",
+     "size": "{ x = 96 y = 46 }",
+     "position": "{ x = 20 y = 78 }",
+     "buttonText": "ZIN_CAPTAINS_TACTIC",
+     "buttonFont": "hoi_18mbs"
+    },
+    "division_command_spirit_entry/button": {
+     "spriteType": "GFX_zin_kit_slot"
+    },
+    "division_command_spirit_entry/icon_background": {
+     "hide": "=yes"
+    },
+    "army_spirit_entry/button": {
+     "spriteType": "GFX_zin_kit_slot"
+    },
+    "army_spirit_entry/icon_background": {
+     "hide": "=yes"
+    },
+    "academy_spirit_entry/button": {
+     "spriteType": "GFX_zin_kit_slot"
+    },
+    "academy_spirit_entry/icon_background": {
+     "hide": "=yes"
+    },
+    "naval_command_spirit_entry/button": {
+     "spriteType": "GFX_zin_kit_slot"
+    },
+    "naval_command_spirit_entry/icon_background": {
+     "hide": "=yes"
+    },
+    "navy_spirit_entry/button": {
+     "spriteType": "GFX_zin_kit_slot"
+    },
+    "navy_spirit_entry/icon_background": {
+     "hide": "=yes"
+    },
+    "naval_academy_spirit_entry/button": {
+     "spriteType": "GFX_zin_kit_slot"
+    },
+    "naval_academy_spirit_entry/icon_background": {
+     "hide": "=yes"
+    },
+    "air_force_command_spirit_entry/button": {
+     "spriteType": "GFX_zin_kit_slot"
+    },
+    "air_force_command_spirit_entry/icon_background": {
+     "hide": "=yes"
+    },
+    "air_force_spirit_entry/button": {
+     "spriteType": "GFX_zin_kit_slot"
+    },
+    "air_force_spirit_entry/icon_background": {
+     "hide": "=yes"
+    },
+    "air_force_academy_spirit_entry/button": {
+     "spriteType": "GFX_zin_kit_slot"
+    },
+    "air_force_academy_spirit_entry/icon_background": {
+     "hide": "=yes"
+    },
+    "division_command_spirit_entry/division_command_spirit_glow": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "division_command_spirit_entry/spirit_icon": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "army_spirit_entry/army_spirit_glow": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "army_spirit_entry/spirit_icon": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "academy_spirit_entry/academy_spirit_glow": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "academy_spirit_entry/spirit_icon": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "naval_command_spirit_entry/naval_command_spirit_glow": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "naval_command_spirit_entry/spirit_icon": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "navy_spirit_entry/navy_spirit_glow": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "navy_spirit_entry/spirit_icon": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "naval_academy_spirit_entry/naval_academy_spirit_glow": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "naval_academy_spirit_entry/spirit_icon": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "air_force_command_spirit_entry/air_force_command_spirit_glow": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "air_force_command_spirit_entry/spirit_icon": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "air_force_spirit_entry/air_force_spirit_glow": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "air_force_spirit_entry/spirit_icon": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "air_force_academy_spirit_entry/air_force_academy_spirit_glow": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "air_force_academy_spirit_entry/spirit_icon": {
+     "spriteType": "GFX_zin_technology_blank"
+    }
+   },
+   "kitSwaps": {
+    "GFX_army_hq_button": {
+     "piece": "tablet",
+     "size": [
+      200,
+      49
+     ]
+    },
+    "GFX_army_hq_template_bg": {
+     "piece": "well",
+     "size": [
+      341,
+      95
+     ]
+    },
+    "GFX_button_148x34": {
+     "piece": "tablet",
+     "size": [
+      148,
+      36
+     ]
+    },
+    "GFX_button_221x34": {
+     "piece": "tablet",
+     "size": [
+      221,
+      36
+     ]
+    },
+    "GFX_captured_commanders_button": {
+     "piece": "tablet",
+     "size": [
+      218,
+      62
+     ]
+    },
+    "GFX_closebutton": {
+     "piece": "close",
+     "size": [
+      32,
+      33
+     ]
+    },
+    "GFX_division_designer_button": {
+     "piece": "tablet",
+     "size": [
+      166,
+      33
+     ]
+    },
+    "GFX_doctrines_officer_corps_button_air": {
+     "piece": "tablet",
+     "size": [
+      89,
+      77
+     ]
+    },
+    "GFX_doctrines_officer_corps_button_land": {
+     "piece": "tablet",
+     "size": [
+      89,
+      77
+     ]
+    },
+    "GFX_doctrines_officer_corps_button_naval": {
+     "piece": "tablet",
+     "size": [
+      89,
+      77
+     ]
+    },
+    "GFX_doctrines_officer_corps_button_special_forces": {
+     "piece": "tablet",
+     "size": [
+      89,
+      77
+     ]
+    },
+    "GFX_header_bg": {
+     "piece": "band",
+     "size": [
+      543,
+      41
+     ]
+    },
+    "GFX_idea_entry_bg_2": {
+     "sprite": "GFX_zin_court_row_231x74",
+     "size": [
+      231,
+      74
+     ]
+    },
+    "GFX_officer_corp_army_hq_bg": {
+     "piece": "well",
+     "size": [
+      539,
+      59
+     ]
+    },
+    "GFX_small_button_71x26": {
+     "piece": "tablet_small",
+     "size": [
+      71,
+      26
+     ]
+    },
+    "GFX_subview_header_bg_375x101": {
+     "piece": "well",
+     "size": [
+      375,
+      101
+     ]
+    },
+    "GFX_tiled_window_1b_thin_border": {
+     "piece": "well",
+     "size": [
+      192,
+      192
+     ]
+    },
+    "GFX_tiled_window2_1b_border": {
+     "piece": "well",
+     "size": [
+      192,
+      192
+     ]
+    },
+    "GFX_trade_header": {
+     "piece": "band",
+     "size": [
+      516,
+      35
+     ]
+    }
+   }
+  },
+  "interface/international_market/countryinternationalmarketview.gui": {
+   "min": 0,
+   "windows": [],
+   "note": "The Great Fairs, rebuilt to the composition the lead approved on 15 November 2026 (docs/plans/interface_r3/court_windows.md), with one deviation: the painted fair stays the overview panel (GFX_zin_great_fair_panel, 540 x 140, a picture of data/ui/military_ui.json `pictures`) instead of lying in the contract well, as a picture at the well's size needs a crop the picture fitter does not have yet. A 550 px window under the bar, as tall as the screen leaves, as the base game's is (the lead, 18 November 2026: the Buy and Sell lists must not show fewer rows than the base; it was a fixed 606 px); the contract list takes the growth (its height is the window's less 376), and the Buy and Sell tabs' containers stand 8 px under the tabs (y 148, for the economy lane's panes): the kit frame and title plate (gold title); the pledged values and the craft surplus on one vellum line in ink; the Buy and Sell tabs; the painted fair with Fair charters and Fair options as kit tablets on its cloth; the Purchases and Sales filters; the contract list in a dark kit well with its notice on a vellum ribbon; Send Envoys as a kit tablet at the foot. Labels hoi_18mbs or larger. Every vanilla element keeps its name and order. The window opens under the top bar at the kit's TOP_BAR_HEIGHT (`underTopBar`, K174), never at a written height.",
+   "placeholderTexts": [
+    "Allocated: Placeholder 999",
+    "Bank: Placeholder 999",
+    "Contract efficiency: TODO"
+   ],
+   "templateSprites": {
+    "GFX_market_ui": "GFX_zin_great_fair_panel"
+   },
+   "setRaw": {
+    "production_header_bg": {
+     "hide": "yes"
+    },
+    "tabs_background": {
+     "hide": "yes"
+    },
+    "diplomacy_bottom": {
+     "hide": "yes"
+    },
+    "top_values": {
+     "size": "{ width = 510 height = 40 }"
+    },
+    "market_options_button": {
+     "size": "{ x = 176 y = 36 }"
+    },
+    "diplo_view_button": {
+     "size": "{ x = 250 y = 36 }"
+    },
+    "International_market_title": {
+     "fixedsize": "yes"
+    },
+    "top_bg": {
+     "hide": "yes"
+    }
+   },
+   "set": {
+    "International_market_title": {
+     "text_color_code": "Y"
+    },
+    "civ_convoy_allocation": {
+     "text_color_code": "W"
+    },
+    "cic_bank_value": {
+     "text_color_code": "W"
+    },
+    "no_ongoing_contracts_text": {
+     "text_color_code": "W"
+    },
+    "market_access_overview_text": {
+     "text_color_code": "W"
+    },
+    "market_options_text": {
+     "text_color_code": "W"
+    }
+   },
+   "replace": {
+    "Background": {
+     "spriteType": "GFX_zin_kit_frame"
+    },
+    "close_button": {
+     "quadTextureSprite": "GFX_zin_kit_close"
+    },
+    "top_bg": {
+     "quadTextureSprite": "GFX_zin_kit_vellum"
+    },
+    "background": {
+     "spriteType": "GFX_zin_kit_well"
+    },
+    "background_overlay": {
+     "quadTextureSprite": "GFX_tiled_window_transparent"
+    },
+    "market_access_overview_button": {
+     "quadTextureSprite": "GFX_zin_kit_tablet"
+    },
+    "market_options_button": {
+     "quadTextureSprite": "GFX_zin_kit_tablet"
+    },
+    "diplo_view_button": {
+     "font": "hoi_22tech"
+    },
+    "contracts_grid_container": {
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "no_ongoing_contracts_text": {
+     "font": "hoi_18mbs"
+    },
+    "market_access_overview_text": {
+     "font": "hoi_18mbs"
+    },
+    "market_options_text": {
+     "font": "hoi_18mbs"
+    },
+    "International_market_title": {
+     "font": "hoi_24header"
+    },
+    "buyer_tab_button": {
+     "quadTextureSprite": "GFX_zin_court_market_tab"
+    },
+    "seller_tab_button": {
+     "quadTextureSprite": "GFX_zin_court_market_tab"
+    }
+   },
+   "raw": {
+    "countryinternationalmarketview": {
+     "position": "{ x = -556 y = 0 }",
+     "show_position": "{ x = 0 y = 0 }",
+     "size": "{ width = 550 height = 100%% }"
+    },
+    "International_market_title": {
+     "position": "{ x = 91 y = 16 }",
+     "maxHeight": "26",
+     "maxWidth": "368",
+     "format": "centre"
+    },
+    "close_button": {
+     "position": "{ x = -48 y = 12 }"
+    },
+    "top_values": {
+     "position": "{ x = 20 y = 56 }"
+    },
+    "civ_convoy_allocation": {
+     "position": "{ x = 20 y = 11 }",
+     "maxWidth": "230"
+    },
+    "cic_bank_value": {
+     "position": "{ x = 260 y = 11 }",
+     "maxWidth": "236"
+    },
+    "filters": {
+     "position": "{ x = 15 y = 345 }"
+    },
+    "buyer_tab_button": {
+     "position": "{ x = 95 y = 114 }"
+    },
+    "seller_tab_button": {
+     "position": "{ x = 279 y = 114 }"
+    },
+    "Background#2": {
+     "position": "{ x = 5 y = 208 }"
+    },
+    "market_access_overview_button_container": {
+     "position": "{ x = 334 y = 172 }"
+    },
+    "market_access_overview_button": {
+     "size": "{ x = 176 y = 36 }"
+    },
+    "market_options_container": {
+     "position": "{ x = 334 y = 216 }"
+    },
+    "contracts_grid_container": {
+     "position": "{ x = 20 y = 286 }",
+     "size": "{ width = 510 height = -40 }"
+    },
+    "no_ongoing_contracts_text": {
+     "position": "{ x = 60 y = 16 }",
+     "maxWidth": "390"
+    },
+    "contracts_grid": {
+     "position": "{ x = 1 y = 0 }",
+     "slotsize": "{ width = 480 height = 130 }"
+    },
+    "diplo_view_button": {
+     "position": "{ x = 150 y = -52 }"
+    },
+    "active_purchase_contract_entry": {
+     "size": "{ width = 480 height = 130 }"
+    },
+    "subsidy_info_container": {
+     "position": "{ x = 380 y = 5 }"
+    },
+    "market_access_overview_icon": {
+     "position": "{ x = -38 y = 2 }"
+    },
+    "icon_market_options": {
+     "position": "{ x = -38 y = 2 }"
+    },
+    "market_access_overview_text": {
+     "position": "{ x = 28 y = 9 }",
+     "maxWidth": "120",
+     "format": "centre"
+    },
+    "market_options_text": {
+     "position": "{ x = 28 y = 9 }",
+     "maxWidth": "120",
+     "format": "centre"
+    }
+   },
+   "insertAfter": [
+    {
+     "after": "production_header_bg",
+     "names": [
+      "zin_fair_title",
+      "zin_fair_title_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_fair_title\"",
+      "\t\t\tposition = { x = 75 y = 8 }",
+      "\t\t\tsize = { width = 400 height = 40 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_fair_title_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_title\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    }
+   ],
+   "insert": [
+    {
+     "container": "top_values",
+     "names": [
+      "zin_fair_values_bg"
+     ],
+     "lines": [
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_fair_values_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}"
+     ]
+    },
+    {
+     "container": "market_access_overview_button_container",
+     "names": [
+      "zin_fair_emblem_seat_charters",
+      "zin_fair_emblem_seat_charters_bg"
+     ],
+     "lines": [
+      "\t\t\t\tcontainerWindowType = {",
+      "\t\t\t\t\tname = \"zin_fair_emblem_seat_charters\"",
+      "\t\t\t\t\tposition = { x = -40 y = 0 }",
+      "\t\t\t\t\tsize = { width = 36 height = 36 }",
+      "\t\t\t\t\tbackground = {",
+      "\t\t\t\t\t\tname = \"zin_fair_emblem_seat_charters_bg\"",
+      "\t\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\t\t\talwaystransparent = yes",
+      "\t\t\t\t\t}",
+      "\t\t\t\t}"
+     ]
+    },
+    {
+     "container": "market_options_container",
+     "names": [
+      "zin_fair_emblem_seat_options",
+      "zin_fair_emblem_seat_options_bg"
+     ],
+     "lines": [
+      "\t\t\t\tcontainerWindowType = {",
+      "\t\t\t\t\tname = \"zin_fair_emblem_seat_options\"",
+      "\t\t\t\t\tposition = { x = -40 y = 0 }",
+      "\t\t\t\t\tsize = { width = 36 height = 36 }",
+      "\t\t\t\t\tbackground = {",
+      "\t\t\t\t\t\tname = \"zin_fair_emblem_seat_options_bg\"",
+      "\t\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\t\t\talwaystransparent = yes",
+      "\t\t\t\t\t}",
+      "\t\t\t\t}"
+     ]
+    },
+    {
+     "container": "contracts_grid_container",
+     "names": [
+      "zin_fair_contracts_empty_picture"
+     ],
+     "lines": [
+      "\t\t\t\ticonType = {",
+      "\t\t\t\t\tname = \"zin_fair_contracts_empty_picture\"",
+      "\t\t\t\t\tposition = { x = 111 y = 56 }",
+      "\t\t\t\t\tspriteType = \"GFX_zin_empty_fairs\"",
+      "\t\t\t\t\talwaystransparent = yes",
+      "\t\t\t\t}"
+     ]
+    }
+   ],
+   "underTopBar": [
+    "countryinternationalmarketview"
+   ],
+   "layout": {
+    "countryinternationalmarketview/overview_specific_tab_window/Background": {
+     "position": "{ x = 25 y = 148 }"
+    },
+    "countryinternationalmarketview/market_ui_bottom/diplo_view_button": {
+     "quadTextureSprite": "kit:tablet",
+     "position": "{ x = 150 y = -76 }",
+     "font": "hoi_18mbs"
+    },
+    "countryinternationalmarketview/seller_specific_tab_window/market_stockpile_window_container": {
+     "position": "{ x = 0 y = 148 }"
+    },
+    "countryinternationalmarketview/buyer_specific_tab_window/purchase_equipment_window_container": {
+     "position": "{ x = 0 y = 148 }"
+    }
+   },
+   "kitSwaps": {
+    "GFX_header_bg": {
+     "piece": "band",
+     "size": [
+      543,
+      41
+     ]
+    },
+    "GFX_mini_bg": {
+     "piece": "well",
+     "size": [
+      32,
+      32
+     ]
+    },
+    "GFX_tiled_plain_bg": {
+     "piece": "well",
+     "size": [
+      192,
+      192
+     ]
+    }
+   }
+  },
+  "interface/countrydecisionview.gui": {
+   "min": 3,
+   "note": "Events and Decisions, rebuilt to the composition the lead approved on 15 November 2026 (docs/plans/interface_r3/court_windows.md): a 550 px list window under the bar, full height because it scrolls. The title on the kit's title plate; the event filters on one woad well in one row; each category a band with its name and its picture icon; each description in a woad well in the reading face vic_22 (12 px capitals) in linen, beside its picture (K205/K208: the herald's board of concept B, no pale pages; its cost figures stay as the engine writes them); each decision and event on its own row ground (the engine's state frames), name in hoi_18mbs, its cost right-aligned in one column ending at x 432 in every kind of decision. Every vanilla element keeps its name and order; the base game's header strip, event header and category header grounds are hidden under the kit plates, drawn first. The window opens under the top bar at the kit's TOP_BAR_HEIGHT (`underTopBar`, K174), never at a written height.",
+   "setRaw": {
+    "production_header_bg": {
+     "hide": "yes"
+    },
+    "icon_header_bg#2": {
+     "hide": "yes"
+    },
+    "icon_header_bg": {
+     "hide": "yes"
+    },
+    "decisionview_title": {
+     "fixedsize": "yes"
+    }
+   },
+   "set": {
+    "decisionview_title": {
+     "text_color_code": "Y"
+    },
+    "name_text#2": {
+     "text_color_code": "W"
+    },
+    "name_text": {
+     "text_color_code": "W"
+    },
+    "minor_events_popup_text": {
+     "text_color_code": "W"
+    },
+    "events_popup_text": {
+     "text_color_code": "W"
+    },
+    "news_popup_text": {
+     "text_color_code": "W"
+    },
+    "full_text": {
+     "text_color_code": "W"
+    },
+    "short_text": {
+     "text_color_code": "W"
+    },
+    "name_text#3": {
+     "text_color_code": "W"
+    },
+    "timer_text": {
+     "text_color_code": "W"
+    },
+    "name_text#4": {
+     "text_color_code": "W"
+    },
+    "cost_and_timer_text": {
+     "text_color_code": "W"
+    },
+    "name_text#5": {
+     "text_color_code": "W"
+    },
+    "timer_text#2": {
+     "text_color_code": "W"
+    },
+    "cost_and_timer_text#2": {
+     "text_color_code": "W"
+    },
+    "name_text#6": {
+     "text_color_code": "W"
+    },
+    "timer_text#3": {
+     "text_color_code": "W"
+    },
+    "cost_and_timer_text#3": {
+     "text_color_code": "W"
+    },
+    "name_text#7": {
+     "text_color_code": "W"
+    }
+   },
+   "replace": {
+    "Background": {
+     "quadTextureSprite": "GFX_zin_kit_frame"
+    },
+    "decision_grid_container": {
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "close_button": {
+     "quadTextureSprite": "GFX_zin_kit_close"
+    },
+    "Background#3": {
+     "quadTextureSprite": "GFX_zin_kit_well"
+    },
+    "popup_minor_events_checkbox": {
+     "quadTextureSprite": "GFX_zin_kit_check"
+    },
+    "popup_events_checkbox": {
+     "quadTextureSprite": "GFX_zin_kit_check"
+    },
+    "popup_news_checkbox": {
+     "quadTextureSprite": "GFX_zin_kit_check"
+    },
+    "track_decisions_checkbox": {
+     "quadTextureSprite": "GFX_zin_kit_check"
+    },
+    "name_text#2": {
+     "font": "hoi_18mbs"
+    },
+    "name_text": {
+     "font": "hoi_24header"
+    },
+    "minor_events_popup_text": {
+     "font": "hoi_18mbs"
+    },
+    "events_popup_text": {
+     "font": "hoi_18mbs"
+    },
+    "news_popup_text": {
+     "font": "hoi_18mbs"
+    },
+    "full_text": {
+     "font": "vic_22"
+    },
+    "short_text": {
+     "font": "vic_22"
+    },
+    "name_text#3": {
+     "font": "hoi_18mbs"
+    },
+    "timer_text": {
+     "font": "hoi_18mbs"
+    },
+    "name_text#4": {
+     "font": "hoi_18mbs"
+    },
+    "cost_and_timer_text": {
+     "font": "hoi_18mbs"
+    },
+    "name_text#5": {
+     "font": "hoi_18mbs"
+    },
+    "timer_text#2": {
+     "font": "hoi_18mbs"
+    },
+    "cost_and_timer_text#2": {
+     "font": "hoi_18mbs"
+    },
+    "name_text#6": {
+     "font": "hoi_18mbs"
+    },
+    "timer_text#3": {
+     "font": "hoi_18mbs"
+    },
+    "cost_and_timer_text#3": {
+     "font": "hoi_18mbs"
+    },
+    "name_text#7": {
+     "font": "hoi_18mbs"
+    },
+    "decisionview_title": {
+     "font": "hoi_24header"
+    }
+   },
+   "raw": {
+    "countrydecisionview": {
+     "position": "{ x = -556 y = 0 }",
+     "show_position": "{ x = 0 y = 0 }"
+    },
+    "decisionview_title": {
+     "position": "{ x = 91 y = 16 }",
+     "maxWidth": "368",
+     "maxHeight": "26",
+     "format": "centre"
+    },
+    "close_button": {
+     "position": "{ x = -48 y = 12 }"
+    },
+    "decision_grid_container": {
+     "position": "{ x = 16 y = 52 }",
+     "size": "{ width = -16 height = -64 }"
+    },
+    "decision_grid": {
+     "position": "{ x = 0 y = 0 }",
+     "size": "{ width = 500 height = 100%% }",
+     "slotsize": "{ width = 500 height = 1 }"
+    },
+    "event_header": {
+     "size": "{ width = 3 height = 70 }"
+    },
+    "name_text#2": {
+     "position": "{ x = 26 y = 26 }",
+     "maxWidth": "120",
+     "maxHeight": "18"
+    },
+    "minor_event_checkbox_window": {
+     "position": "{ x = 140 y = 32 }"
+    },
+    "event_checkbox_window": {
+     "position": "{ x = 268 y = 32 }"
+    },
+    "news_checkbox_window": {
+     "position": "{ x = 380 y = 32 }"
+    },
+    "popup_minor_events_checkbox": {
+     "position": "{ x = 0 y = -7 }"
+    },
+    "popup_events_checkbox": {
+     "position": "{ x = 0 y = -7 }"
+    },
+    "popup_news_checkbox": {
+     "position": "{ x = 0 y = -7 }"
+    },
+    "minor_events_popup_text": {
+     "position": "{ x = 32 y = -6 }",
+     "maxWidth": "92",
+     "maxHeight": "18"
+    },
+    "events_popup_text": {
+     "position": "{ x = 32 y = -6 }",
+     "maxWidth": "80",
+     "maxHeight": "18"
+    },
+    "news_popup_text": {
+     "position": "{ x = 32 y = -6 }",
+     "maxWidth": "72",
+     "maxHeight": "18"
+    },
+    "category_header": {
+     "size": "{ width = 3 height = 52 }"
+    },
+    "icon": {
+     "position": "{ x = 12 y = 8 }"
+    },
+    "name_text": {
+     "position": "{ x = 84 y = 18 }",
+     "maxWidth": "330",
+     "maxHeight": "24"
+    },
+    "track_decisions_checkbox": {
+     "position": "{ x = 424 y = 16 }"
+    },
+    "category_collapse_btn": {
+     "position": "{ x = 456 y = 16 }"
+    },
+    "decision_category_desc": {
+     "size": "{ width = 500 height = 24 }"
+    },
+    "picture": {
+     "position": "{ x = 10 y = 10 }"
+    },
+    "full_text": {
+     "position": "{ x = 16 y = 12 }",
+     "maxWidth": "468"
+    },
+    "short_text": {
+     "position": "{ x = 136 y = 12 }",
+     "maxWidth": "348"
+    },
+    "event_item": {
+     "size": "{ width = 3 height = 36 }"
+    },
+    "name_text#3": {
+     "position": "{ x = 50 y = 9 }",
+     "maxWidth": "280"
+    },
+    "timer_text": {
+     "position": "{ x = 332 y = 9 }",
+     "maxWidth": "100"
+    },
+    "name_text#4": {
+     "maxWidth": "248"
+    },
+    "cost_and_timer_text": {
+     "position": "{ x = 312 y = 9 }",
+     "maxWidth": "100"
+    },
+    "name_text#5": {
+     "maxWidth": "248"
+    },
+    "cost_and_timer_text#2": {
+     "position": "{ x = 312 y = 9 }",
+     "maxWidth": "100"
+    },
+    "name_text#6": {
+     "maxWidth": "248"
+    },
+    "cost_and_timer_text#3": {
+     "position": "{ x = 312 y = 9 }",
+     "maxWidth": "100"
+    },
+    "timer_text#2": {
+     "position": "{ x = 385 y = 9 }"
+    },
+    "timer_text#3": {
+     "position": "{ x = 385 y = 9 }"
+    },
+    "track_decision_checkbox": {
+     "position": "{ x = 414 y = 7 }"
+    },
+    "track_decision_checkbox#2": {
+     "position": "{ x = 414 y = 7 }"
+    },
+    "btn_select": {
+     "position": "{ x = 446 y = 6 }"
+    },
+    "btn_select#2": {
+     "position": "{ x = 446 y = 6 }"
+    },
+    "btn_select#3": {
+     "position": "{ x = 446 y = 6 }"
+    },
+    "timer_icon": {
+     "position": "{ x = 466 y = 15 }"
+    },
+    "timer_icon#2": {
+     "position": "{ x = 466 y = 15 }"
+    },
+    "zoom_icon": {
+     "position": "{ x = 442 y = 4 }"
+    },
+    "name_text#7": {
+     "maxWidth": "375"
+    }
+   },
+   "insertAfter": [
+    {
+     "after": "production_header_bg",
+     "names": [
+      "zin_dec_title",
+      "zin_dec_title_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_dec_title\"",
+      "\t\t\tposition = { x = 75 y = 8 }",
+      "\t\t\tsize = { width = 400 height = 40 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_dec_title_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_title\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    }
+   ],
+   "insert": [
+    {
+     "container": "event_header",
+     "names": [
+      "zin_dec_events",
+      "zin_dec_events_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_dec_events\"",
+      "\t\t\tposition = { x = 0 y = 4 }",
+      "\t\t\tsize = { width = 500 height = 62 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_dec_events_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    },
+    {
+     "container": "category_header",
+     "names": [
+      "zin_dec_category_band",
+      "zin_dec_category_band_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_dec_category_band\"",
+      "\t\t\tposition = { x = 4 y = 6 }",
+      "\t\t\tsize = { width = 496 height = 40 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_dec_category_band_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_band\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    }
+   ],
+   "underTopBar": [
+    "countrydecisionview"
+   ],
+   "templateSprites": {},
+   "layout": {
+    "decision_category_desc/full_text": {
+     "position": "{ x = 26 y = 16 }",
+     "maxWidth": 452
+    },
+    "decision_category_desc/short_text": {
+     "position": "{ x = 136 y = 16 }",
+     "maxWidth": 342
+    },
+    "category_header/zin_dec_category_band": {
+     "position": "{ x = 84 y = 6 }",
+     "size": "{ width = 416 height = 40 }"
+    },
+    "countrydecisionview/decision_grid_container/Background": {
+     "quadTextureSprite": "GFX_zin_cha_inset"
+    },
+    "minor_event_checkbox_window/minor_events_popup_text": {
+     "maxWidth": 96
+    }
+   },
+   "kitSwaps": {
+    "GFX_category_header_bg": {
+     "piece": "band",
+     "size": [
+      516,
+      53
+     ]
+    },
+    "GFX_checkbox_small4": {
+     "piece": "check",
+     "size": [
+      23,
+      23
+     ]
+    },
+    "GFX_event_header_bg": {
+     "piece": "band",
+     "size": [
+      515,
+      83
+     ]
+    },
+    "GFX_event_item_bg": {
+     "piece": "row",
+     "size": [
+      512,
+      33
+     ]
+    },
+    "GFX_header_bg": {
+     "piece": "band",
+     "size": [
+      543,
+      41
+     ]
+    }
+   }
+  },
+  "interface/countrypoliticsview.gui": {
+   "min": 12,
+   "note": "Crown and Council, rebuilt to the composition the lead approved on 15 November 2026 (docs/plans/interface_r3/court_windows.md): two columns in an 800 x 610 window under the top bar (its y is the kit TOP_BAR_HEIGHT, `underTopBar`), which ends inside 720 with the taller 92 px bar of K174. Left: the ruler's portrait in a well with the name in a well under it, one well with the ruling alignment, the pie and the four shares, the focus card, the league line and the three actions as full-width tablets. Right: the Realm Spirit band over its well, then the idea categories in wells, each under its own section band (the designer row is hidden by the idea category override, `ideaTags`, so two categories fill the column). Every vanilla element keeps its name and order; the base game's backdrop, header strip, bottom strip, leader frame, goal plate, category header and icon and the ruling-party bar are hidden, and the plates (zin_pol_*) are drawn first under them. Sprites are the kit's names (docs/plans/interface_r3/kit_names.md, each defined by modules/ui_kit.mjs, on a stand-in texture until its art is cut). Text: labels hoi_18mbs or larger, linen (W) on woad (K205/K208: the council table of concept B, woad wells on the walnut frame with no pale pages; ink (b) only where a vellum remains), the title in gold (Y) on its plate.",
+   "setRaw": {
+    "production_header_bg": {
+     "hide": "yes"
+    },
+    "pol_view_bg": {
+     "hide": "yes"
+    },
+    "politics_bottom": {
+     "hide": "yes"
+    },
+    "leader_frame2": {
+     "hide": "yes"
+    },
+    "leading_pol_party_bg": {
+     "hide": "yes"
+    },
+    "category_header": {
+     "hide": "yes"
+    },
+    "category_icon": {
+     "hide": "yes"
+    },
+    "pol_faction_icon": {
+     "scale": "0.7"
+    },
+    "manage_occupied_button": {
+     "size": "{ x = 324 y = 36 }"
+    },
+    "show_subjects_button": {
+     "size": "{ x = 324 y = 36 }"
+    },
+    "show_exiles_collaborations_button": {
+     "size": "{ x = 324 y = 36 }"
+    },
+    "name": {
+     "format": "center"
+    },
+    "manage_occupied_button_text": {
+     "maxHeight": "22",
+     "format": "centre"
+    },
+    "show_subjects_button_text": {
+     "maxHeight": "22"
+    },
+    "political_title": {
+     "format": "centre"
+    },
+    "title#2": {
+     "format": "centre",
+     "fixedsize": "yes"
+    },
+    "pol_view_bg#2": {
+     "hide": "yes"
+    },
+    "icon_occupied_territories": {
+     "hide": "yes"
+    },
+    "icon_exiled_collaborations_governments": {
+     "hide": "yes"
+    },
+    "icon_manage_subjects": {
+     "hide": "yes"
+    },
+    "idea_traits": {
+     "scale": "0.75"
+    }
+   },
+   "set": {
+    "political_title": {
+     "text_color_code": "Y"
+    },
+    "ideology": {
+     "text_color_code": "W"
+    },
+    "elections": {
+     "text_color_code": "W"
+    },
+    "name#4": {
+     "text_color_code": "W"
+    },
+    "leader_name": {
+     "text_color_code": "W"
+    },
+    "faction_name#2": {
+     "text_color_code": "W"
+    },
+    "faction_name": {
+     "text_color_code": "W"
+    },
+    "view_factions_text": {
+     "text_color_code": "W"
+    },
+    "title": {
+     "text_color_code": "W"
+    },
+    "title#2": {
+     "text_color_code": "W"
+    },
+    "name": {
+     "text_color_code": "W"
+    },
+    "manage_occupied_button_text": {
+     "text_color_code": "W"
+    },
+    "show_subjects_button_text": {
+     "text_color_code": "W"
+    },
+    "manage_exiled_collaborations_governments": {
+     "text_color_code": "W"
+    }
+   },
+   "replace": {
+    "ideology": {
+     "font": "hoi_24header"
+    },
+    "elections": {
+     "font": "hoi_18mbs"
+    },
+    "name#4": {
+     "font": "hoi_18mbs"
+    },
+    "leader_name": {
+     "font": "hoi_18mbs"
+    },
+    "faction_name#2": {
+     "font": "hoi_22tech"
+    },
+    "title": {
+     "font": "hoi_22tech"
+    },
+    "title#2": {
+     "font": "hoi_24header"
+    },
+    "name": {
+     "font": "hoi_22tech"
+    },
+    "manage_occupied_button_text": {
+     "font": "hoi_22tech"
+    },
+    "show_subjects_button_text": {
+     "font": "hoi_22tech"
+    },
+    "manage_exiled_collaborations_governments": {
+     "font": "hoi_22tech"
+    },
+    "manage_occupied_button": {
+     "quadTextureSprite": "GFX_zin_court_tablet_324x36"
+    },
+    "show_subjects_button": {
+     "quadTextureSprite": "GFX_zin_court_tablet_324x36"
+    },
+    "show_exiles_collaborations_button": {
+     "quadTextureSprite": "GFX_zin_court_tablet_324x36"
+    },
+    "close_button": {
+     "quadTextureSprite": "GFX_zin_kit_close"
+    },
+    "Background": {
+     "quadTextureSprite": "GFX_zin_kit_frame"
+    },
+    "Background#5": {
+     "quadTextureSprite": "GFX_zin_kit_well"
+    },
+    "Background#6": {
+     "quadTextureSprite": "GFX_zin_kit_well"
+    },
+    "Background#4": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "political_title": {
+     "font": "hoi_24header"
+    },
+    "chart": {
+     "spriteType": "GFX_zin_court_political_chart"
+    },
+    "leading_pol_party_bg": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "icon_occupied_territories": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "icon_exiled_collaborations_governments": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "icon_manage_subjects": {
+     "spriteType": "GFX_zin_technology_blank"
+    }
+   },
+   "raw": {
+    "countrypoliticsview": {
+     "position": "{ x = -846 y = 0 }",
+     "show_position": "{ x = 0 y = 0 }",
+     "size": "{ width = 840 height = 610 }"
+    },
+    "political_title": {
+     "position": "{ x = 260 y = 16 }",
+     "maxWidth": "320",
+     "maxHeight": "26",
+     "fixedsize": "yes"
+    },
+    "close_button": {
+     "position": "{ x = -48 y = 12 }"
+    },
+    "rules": {
+     "position": "{ x = 756 y = 8 }"
+    },
+    "leader": {
+     "position": "{ x = 48 y = 64 }"
+    },
+    "leader_name": {
+     "position": "{ x = 40 y = 286 }",
+     "maxWidth": "172",
+     "maxHeight": "36"
+    },
+    "pol_faction_icon": {
+     "position": "{ x = 228 y = 80 }"
+    },
+    "ruling_party_info": {
+     "position": "{ x = 273 y = 82 }",
+     "size": "{ width = 127 height = 60 }"
+    },
+    "ideology": {
+     "maxWidth": "120",
+     "maxHeight": "24"
+    },
+    "elections": {
+     "position": "{ x = 9 y = 32 }",
+     "maxWidth": "120",
+     "maxHeight": "18"
+    },
+    "political_pie_chart": {
+     "position": "{ x = 268 y = 146 }",
+     "size": "{ width = 84 height = 84 }"
+    },
+    "chart_explanation": {
+     "position": "{ x = 220 y = 56 }",
+     "size": "{ width = 180 height = 268 }"
+    },
+    "parties_grid": {
+     "position": "{ x = 14 y = 182 }",
+     "size": "{ width = 168 height = 76 }",
+     "slotsize": "{ width = 168 height = 18 }"
+    },
+    "political_party_info_entry": {
+     "size": "{ width = 168 height = 18 }"
+    },
+    "color_block_bg": {
+     "position": "{ x = 2 y = 2 }"
+    },
+    "color_block": {
+     "position": "{ x = 6 y = 6 }"
+    },
+    "name#4": {
+     "position": "{ x = 24 y = 0 }",
+     "maxWidth": "140"
+    },
+    "faction": {
+     "position": "{ x = -221 y = 351 }",
+     "size": "{ width = 300 height = 30 }"
+    },
+    "faction_name#2": {
+     "maxWidth": "250",
+     "maxHeight": "22"
+    },
+    "power_balance_button": {
+     "position": "{ x = 87 y = 346 }"
+    },
+    "active_goal": {
+     "position": "{ x = 40 y = 328 }",
+     "size": "{ width = 360 height = 72 }"
+    },
+    "add_national_goal_button": {
+     "position": "{ x = 96 y = 4 }"
+    },
+    "nat_spirit_glow_overlay": {
+     "position": "{ x = 101 y = 7 }"
+    },
+    "continuous_small_glow": {
+     "position": "{ x = 100 y = 9 }"
+    },
+    "goal_icon": {
+     "position": "{ x = 46 y = 36 }"
+    },
+    "continuous_glow#2": {
+     "position": "{ x = -20 y = -9 }"
+    },
+    "title": {
+     "position": "{ x = 104 y = 15 }",
+     "maxWidth": "212",
+     "maxHeight": "22",
+     "format": "centre"
+    },
+    "progress": {
+     "position": "{ x = 108 y = 69 }"
+    },
+    "progress_frame": {
+     "position": "{ x = 106 y = 69 }"
+    },
+    "pol_power_icon": {
+     "position": "{ x = 101 y = 52 }"
+    },
+    "focus_cost": {
+     "position": "{ x = 128 y = 57 }"
+    },
+    "drop_continuous_focus_button": {
+     "position": "{ x = 323 y = 9 }"
+    },
+    "drop_focus_button": {
+     "position": "{ x = 323 y = 9 }"
+    },
+    "national_spirit": {
+     "position": "{ x = 412 y = 56 }",
+     "size": "{ width = 388 height = 180 }"
+    },
+    "title#2": {
+     "position": "{ x = 0 y = 4 }",
+     "maxWidth": "388",
+     "maxHeight": "24"
+    },
+    "national_spirit_container": {
+     "position": "{ x = 0 y = 36 }",
+     "size": "{ width = 388 height = 144 }"
+    },
+    "spirit_grid": {
+     "position": "{ x = 2 y = 4 }",
+     "size": "{ width = 384 height = 272 }",
+     "slotsize": "{ width = 64 height = 68 }",
+     "max_slots": "{ x = 6 y = 4 }"
+    },
+    "spirit_grid_over_defined": {
+     "position": "{ x = 34 y = 18 }",
+     "size": "{ width = 320 height = 126 }",
+     "slotsize": "{ width = 40 height = 42 }",
+     "max_slots_horizontal": "8"
+    },
+    "ideas": {
+     "position": "{ x = 412 y = 240 }",
+     "size": "{ width = 388 height = 312 }"
+    },
+    "idea_categories_grid": {
+     "position": "{ x = 0 y = 0 }",
+     "slotsize": "{ width = 388 height = 156 }"
+    },
+    "country_politics_idea_category_entry": {
+     "size": "{ width = 388 height = 152 }"
+    },
+    "name": {
+     "position": "{ x = 14 y = 5 }",
+     "maxWidth": "360",
+     "maxHeight": "22"
+    },
+    "ideas_grid": {
+     "position": "{ x = 16 y = 52 }",
+     "slotsize": "{ width = 50 height = 72 }",
+     "max_slots": "{ x = 7 y = 1 }"
+    },
+    "autonomy_progress_view": {
+     "position": "{ x = 412 y = 496 }",
+     "size": "{ width = 388 height = 75 }"
+    },
+    "overlord_name": {
+     "position": "{ x = 60 y = 20 }",
+     "maxWidth": "80"
+    },
+    "autonomy_country_flag": {
+     "position": "{ x = 16 y = 21 }"
+    },
+    "country_flag_frame": {
+     "position": "{ x = 11 y = 17 }"
+    },
+    "backgroundwrapper": {
+     "position": "{ x = 150 y = 12 }"
+    },
+    "current_autonomy_name": {
+     "position": "{ x = 232 y = 17 }"
+    },
+    "prev_autonomy_level": {
+     "position": "{ x = 215 y = 18 }"
+    },
+    "prev_level_glow": {
+     "position": "{ x = 203 y = 11 }"
+    },
+    "prev_autonomy_level_icon": {
+     "position": "{ x = 200 y = 18 }"
+    },
+    "autonomy_progress": {
+     "position": "{ x = 235 y = 38 }"
+    },
+    "next_autonomy_level": {
+     "position": "{ x = 330 y = 14 }"
+    },
+    "next_level_glow": {
+     "position": "{ x = 319 y = 7 }"
+    },
+    "next_autonomy_level_icon": {
+     "position": "{ x = 335 y = 18 }"
+    },
+    "continuous_glow": {
+     "position": "{ x = 144 y = 12 }"
+    },
+    "current_autonomy_level_icon": {
+     "position": "{ x = 160 y = 19 }"
+    },
+    "manage_occupied_button": {
+     "position": "{ x = 76 y = 448 }"
+    },
+    "icon_occupied_territories": {
+     "position": "{ x = 50 y = 451 }"
+    },
+    "manage_occupied_button_text": {
+     "position": "{ x = 76 y = 455 }",
+     "maxWidth": "324"
+    },
+    "show_exiles_collaborations_button": {
+     "position": "{ x = 76 y = 484 }"
+    },
+    "icon_exiled_collaborations_governments": {
+     "position": "{ x = -200 y = 0 }"
+    },
+    "manage_exiled_collaborations_governments": {
+     "position": "{ x = 76 y = 491 }",
+     "maxWidth": "324",
+     "maxHeight": "22"
+    },
+    "subjects_button_container": {
+     "position": "{ x = 76 y = 520 }"
+    },
+    "show_subjects_button_text": {
+     "position": "{ x = 0 y = 7 }",
+     "maxWidth": "324"
+    },
+    "icon_manage_subjects": {
+     "position": "{ x = 10 y = 3 }"
+    },
+    "chart": {
+     "position": "{ x = 42 y = 0 }"
+    },
+    "idea_traits": {
+     "position": "{ x = 40 y = 40 }"
+    }
+   },
+   "underTopBar": [
+    "countrypoliticsview"
+   ],
+   "insertAfter": [
+    {
+     "after": "production_header_bg",
+     "names": [
+      "zin_pol_title",
+      "zin_pol_title_bg",
+      "zin_pol_portrait",
+      "zin_pol_portrait_bg",
+      "zin_pol_name",
+      "zin_pol_name_bg",
+      "zin_pol_rule",
+      "zin_pol_rule_bg",
+      "zin_pol_focus",
+      "zin_pol_focus_bg",
+      "zin_pol_league",
+      "zin_pol_league_bg",
+      "zin_pol_spirits_band",
+      "zin_pol_spirits_band_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_pol_title\"",
+      "\t\t\tposition = { x = 244 y = 8 }",
+      "\t\t\tsize = { width = 352 height = 40 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_pol_title_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_title\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}",
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_pol_portrait\"",
+      "\t\t\tposition = { x = 40 y = 56 }",
+      "\t\t\tsize = { width = 172 height = 226 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_pol_portrait_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}",
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_pol_name\"",
+      "\t\t\tposition = { x = 40 y = 284 }",
+      "\t\t\tsize = { width = 172 height = 40 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_pol_name_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}",
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_pol_rule\"",
+      "\t\t\tposition = { x = 220 y = 56 }",
+      "\t\t\tsize = { width = 180 height = 268 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_pol_rule_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}",
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_pol_focus\"",
+      "\t\t\tposition = { x = 40 y = 328 }",
+      "\t\t\tsize = { width = 360 height = 72 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_pol_focus_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}",
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_pol_league\"",
+      "\t\t\tposition = { x = 76 y = 404 }",
+      "\t\t\tsize = { width = 324 height = 44 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_pol_league_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_tablet\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}",
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_pol_spirits_band\"",
+      "\t\t\tposition = { x = 412 y = 56 }",
+      "\t\t\tsize = { width = 388 height = 32 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_pol_spirits_band_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_band\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    }
+   ],
+   "insert": [
+    {
+     "container": "country_politics_idea_category_entry",
+     "names": [
+      "zin_pol_category_band",
+      "zin_pol_category_band_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_pol_category_band\"",
+      "\t\t\tposition = { x = 14 y = 0 }",
+      "\t\t\tsize = { width = 360 height = 32 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_pol_category_band_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_band\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    }
+   ],
+   "layout": {
+    "countrypoliticsview/active_goal/add_national_goal_button": {
+     "spriteType": null,
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 244 y = 44 }",
+     "position": "{ x = 104 y = 4 }"
+    },
+    "countrypoliticsview/active_goal/nat_spirit_glow_overlay": {
+     "position": "{ x = 104 y = 4 }"
+    },
+    "countrypoliticsview/active_goal/continuous_small_glow": {
+     "position": "{ x = 104 y = 4 }"
+    },
+    "countrypoliticsview/active_goal/pol_power_icon": {
+     "position": "{ x = 104 y = 52 }"
+    },
+    "countrypoliticsview/active_goal/focus_cost": {
+     "position": "{ x = 134 y = 54 }",
+     "text_color_code": "W"
+    },
+    "countrypoliticsview/active_goal/progress": {
+     "spriteType": "GFX_zin_court_goal_progress",
+     "position": "{ x = 172 y = 56 }"
+    },
+    "countrypoliticsview/active_goal/progress_frame": {
+     "hide": "=yes",
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "countrypoliticsview/active_goal/drop_continuous_focus_button": {
+     "spriteType": "kit:close",
+     "position": "{ x = 314 y = 10 }",
+     "scale": null
+    },
+    "countrypoliticsview/active_goal/drop_focus_button": {
+     "spriteType": "kit:close",
+     "position": "{ x = 314 y = 10 }",
+     "scale": null
+    },
+    "countrypoliticsview/ruling_party_info/faction/in_faction/open_faction_button": {
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 324 y = 44 }",
+     "position": "{ x = -12 y = -7 }"
+    },
+    "countrypoliticsview/ruling_party_info/faction/no_faction/new_faction_button": {
+     "quadTextureSprite": "kit:tablet",
+     "size": "{ x = 324 y = 44 }",
+     "position": "{ x = -12 y = -7 }"
+    },
+    "countrypoliticsview/ruling_party_info/faction": {
+     "position": "{ x = -197 y = 322 }",
+     "size": "{ width = 324 height = 44 }"
+    },
+    "countrypoliticsview/ruling_party_info/faction/no_faction": {
+     "position": "{ x = 12 y = 7 }",
+     "clipping": "=no"
+    },
+    "countrypoliticsview/ruling_party_info/faction/in_faction": {
+     "position": "{ x = 12 y = 7 }",
+     "clipping": "=no"
+    },
+    "countrypoliticsview/ruling_party_info/faction/original_in_faction": {
+     "position": "{ x = 12 y = 7 }",
+     "clipping": "=no"
+    },
+    "countrypoliticsview/ruling_party_info/faction/view_factions_button": {
+     "quadTextureSprite": "kit:tablet_small",
+     "size": "{ x = 40 y = 32 }",
+     "position": "{ x = 276 y = 6 }"
+    },
+    "countrypoliticsview/ruling_party_info/faction/view_faction_icon": {
+     "position": "{ x = 280 y = 8 }"
+    },
+    "countrypoliticsview/ideas": {
+     "verticalScrollbar": null
+    }
+   },
+   "templateSprites": {
+    "right_vertical_slider": "zin_kit_vertical_slider"
+   },
+   "kitSwaps": {
+    "GFX_autonomy_level_button": {
+     "piece": "well",
+     "size": [
+      40,
+      36
+     ]
+    },
+    "GFX_category_header": {
+     "piece": "band",
+     "size": [
+      511,
+      44
+     ]
+    },
+    "GFX_closebutton": {
+     "piece": "close",
+     "size": [
+      32,
+      33
+     ]
+    },
+    "GFX_collaboration_bar_large_bg": {
+     "piece": "well",
+     "size": [
+      178,
+      31
+     ]
+    },
+    "GFX_collaboration_entry_bg": {
+     "piece": "row",
+     "size": [
+      506,
+      65
+     ]
+    },
+    "GFX_government_in_exile_entry_bg": {
+     "piece": "row",
+     "size": [
+      506,
+      96
+     ]
+    },
+    "GFX_government_in_exile_reinstate_button_bg": {
+     "piece": "tablet",
+     "size": [
+      131,
+      44
+     ]
+    },
+    "GFX_header_bg": {
+     "piece": "band",
+     "size": [
+      543,
+      41
+     ]
+    },
+    "GFX_idea_entry_bg_3": {
+     "sprite": "GFX_zin_court_row_462x75",
+     "size": [
+      462,
+      75
+     ]
+    },
+    "GFX_idea_group_header": {
+     "piece": "band",
+     "size": [
+      462,
+      55
+     ]
+    },
+    "GFX_mini_bg": {
+     "piece": "well",
+     "size": [
+      32,
+      32
+     ]
+    },
+    "GFX_occupation_policy_button": {
+     "piece": "tablet_small",
+     "size": [
+      46,
+      46
+     ]
+    },
+    "GFX_occupation_policy_button_selected": {
+     "piece": "tablet_small",
+     "size": [
+      46,
+      46
+     ]
+    },
+    "GFX_pol_piechart_bg": {
+     "piece": "well",
+     "size": [
+      362,
+      91
+     ]
+    },
+    "GFX_pol_view_bg": {
+     "piece": "well",
+     "size": [
+      550,
+      344
+     ]
+    },
+    "GFX_show_power_balance_button": {
+     "piece": "well",
+     "size": [
+      129,
+      57
+     ]
+    },
+    "GFX_sort_button_171x35": {
+     "piece": "tablet",
+     "size": [
+      171,
+      35
+     ]
+    },
+    "GFX_subjects_entry_bg": {
+     "piece": "row",
+     "size": [
+      508,
+      76
+     ]
+    },
+    "GFX_tiled_window_2b_border": {
+     "piece": "well",
+     "size": [
+      192,
+      192
+     ]
+    }
+   }
+  },
+  "interface/countrytechnologyview.gui": {
+   "min": 0,
+   "windows": [],
+   "note": "Study, rebuilt to the composition the lead approved on 15 November 2026 (docs/plans/interface_r3/court_windows.md); moved here from data/ui/research_ui.json so that every court window uses one override engine. A 550 x 616 window under the bar that ends at y 694. The title on the kit's title plate in gold; the two tabs draw the kit's engine-ordered tab (GFX_zin_kit_tab_engine: frame 1 selected, frame 2 normal), as the engine sets these tabs' frames itself (frame 1 for the open tab); one vellum plate with the scholars, the limited bonuses and the study speed in ink; the study slots as four kit vellum cards (concept A, K208: 486 x 82 in 90 px slots, four to the scroll area, standing 8 px apart on the woad) that end clear of the kit scrollbar, the scroll area narrowed so the bar closes on the vellum's right edge (K183): the art's picture in its slot seat at the left, its name in hoi_22tech in ink, the days right-aligned, the progress under the name. An empty slot keeps the engine's pulsing glow (475 x 78, two frames) over its tablet, so when nothing is studied the empty slots and their \"Choose an art to study\" are the strongest thing in the window. Every vanilla element keeps its name and order. The window opens under the top bar at the kit's TOP_BAR_HEIGHT (`underTopBar`, K174), never at a written height.",
+   "setRaw": {
+    "production_header_bg": {
+     "hide": "yes"
+    },
+    "research_win_bottom": {
+     "hide": "yes"
+    },
+    "research_title": {
+     "fixedsize": "yes"
+    }
+   },
+   "set": {
+    "research_title": {
+     "text_color_code": "Y"
+    },
+    "limited_research_bonus_text": {
+     "text_color_code": "b"
+    },
+    "limited_research_bonus_value": {
+     "text_color_code": "Y"
+    },
+    "research_speed_text": {
+     "text_color_code": "b"
+    },
+    "research_speed_value": {
+     "text_color_code": "Y"
+    },
+    "title": {
+     "text_color_code": "b"
+    },
+    "year": {
+     "text_color_code": "b"
+    },
+    "eta": {
+     "text_color_code": "b"
+    }
+   },
+   "replace": {
+    "Background#3": {
+     "quadTextureSprite": "GFX_zin_kit_frame"
+    },
+    "Background#4": {
+     "quadTextureSprite": "GFX_tiled_window_transparent"
+    },
+    "Background#5": {
+     "quadTextureSprite": "GFX_tiled_window_transparent"
+    },
+    "Background#7": {
+     "spriteType": "GFX_tiled_window_transparent"
+    },
+    "Background#9": {
+     "quadTextureSprite": "GFX_research_line_bg"
+    },
+    "close_button": {
+     "quadTextureSprite": "GFX_zin_kit_close"
+    },
+    "research_slots_tab": {
+     "quadTextureSprite": "GFX_zin_court_tab",
+     "buttonFont": "hoi_18mbs"
+    },
+    "facilities_tab": {
+     "quadTextureSprite": "GFX_zin_court_tab",
+     "buttonFont": "hoi_18mbs"
+    },
+    "slots_window": {
+     "verticalScrollbar": "zin_kit_vertical_slider"
+    },
+    "research_title": {
+     "font": "hoi_24header"
+    },
+    "limited_research_bonus_text": {
+     "font": "zin_ink_18mbs"
+    },
+    "limited_research_bonus_value": {
+     "font": "zin_ink_24header"
+    },
+    "research_speed_text": {
+     "font": "zin_ink_18mbs"
+    },
+    "research_speed_value": {
+     "font": "zin_ink_24header"
+    },
+    "title": {
+     "font": "hoi_22tech"
+    },
+    "year": {
+     "font": "hoi_18mbs"
+    },
+    "eta": {
+     "font": "hoi_18mbs"
+    },
+    "empty_research_slot_glow": {
+     "spriteType": "GFX_zin_technology_blank"
+    }
+   },
+   "raw": {
+    "countrytechnologyview": {
+     "position": "{ x = -556 y = 0 }",
+     "show_position": "{ x = 0 y = 0 }",
+     "size": "{ width = 550 height = 610 }"
+    },
+    "research_title": {
+     "position": "{ x = 91 y = 16 }",
+     "maxWidth": "368",
+     "maxHeight": "26",
+     "format": "centre"
+    },
+    "close_button": {
+     "position": "{ x = -48 y = 12 }"
+    },
+    "tabs": {
+     "position": "{ x = 0 y = 66 }",
+     "size": "{ width = 100%% height = 40 }"
+    },
+    "research_slots_tab": {
+     "position": "{ x = -180 y = -18 }"
+    },
+    "facilities_tab": {
+     "position": "{ x = 4 y = -18 }"
+    },
+    "research_slots": {
+     "position": "{ x = 0 y = 96 }",
+     "size": "{ width = 550 height = 460 }"
+    },
+    "facilities": {
+     "position": "{ x = 0 y = 96 }",
+     "size": "{ width = 550 height = 460 }"
+    },
+    "research_win_top": {
+     "position": "{ x = 20 y = 0 }",
+     "size": "{ width = 510 height = 92 }"
+    },
+    "research_groups_grid": {
+     "position": "{ x = 16 y = 12 }",
+     "size": "{ width = 80 height = 68 }",
+     "slotsize": "{ width = 64 height = 64 }",
+     "format": "\"UPPER_LEFT\""
+    },
+    "limited_research_bonus_text": {
+     "position": "{ x = 112 y = 14 }",
+     "maxWidth": "180"
+    },
+    "focus_bonuses": {
+     "position": "{ x = 112 y = 46 }"
+    },
+    "limited_research_bonus_value": {
+     "position": "{ x = 146 y = 46 }",
+     "maxWidth": "120",
+     "maxHeight": "24"
+    },
+    "research_speed_text": {
+     "position": "{ x = 316 y = 14 }",
+     "maxWidth": "180"
+    },
+    "research_speed_icon": {
+     "position": "{ x = 316 y = 46 }"
+    },
+    "research_speed_value": {
+     "position": "{ x = 350 y = 46 }",
+     "maxWidth": "140",
+     "maxHeight": "24"
+    },
+    "slots_window": {
+     "position": "{ x = 0 y = 100 }",
+     "size": "{ width = 535 height = 360 }"
+    },
+    "research_slots_grid": {
+     "position": "{ x = 20 y = 0 }",
+     "size": "{ width = 486 height = 100%% }",
+     "slotsize": "{ width = 486 height = 90 }",
+     "format": "\"UPPER_LEFT\""
+    },
+    "research_slot_entry": {
+     "size": "{ width = 486 height = 82 }"
+    },
+    "empty_research_slot_glow": {
+     "position": "{ x = 17 y = 7 }"
+    },
+    "technology": {
+     "position": "{ x = 45 y = 45 }"
+    },
+    "designer": {
+     "position": "{ x = 452 y = 60 }"
+    },
+    "equipment": {
+     "position": "{ x = 398 y = 62 }"
+    },
+    "carrier_fighter": {
+     "position": "{ x = 420 y = 64 }"
+    },
+    "title": {
+     "position": "{ x = 82 y = 16 }",
+     "maxWidth": "260",
+     "maxHeight": "22"
+    },
+    "year": {
+     "position": "{ x = 82 y = 62 }",
+     "maxWidth": "60",
+     "maxHeight": "18"
+    },
+    "eta": {
+     "position": "{ x = 350 y = 19 }",
+     "maxWidth": "116",
+     "maxHeight": "18"
+    },
+    "research_progressbar_frame_icon": {
+     "position": "{ x = 82 y = 48 }"
+    },
+    "research_progressbar": {
+     "position": "{ x = 82 y = 48 }"
+    }
+   },
+   "insertAfter": [
+    {
+     "after": "production_header_bg",
+     "names": [
+      "zin_study_title",
+      "zin_study_title_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_study_title\"",
+      "\t\t\tposition = { x = 75 y = 8 }",
+      "\t\t\tsize = { width = 400 height = 40 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_study_title_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_title\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    }
+   ],
+   "insert": [
+    {
+     "container": "research_win_top",
+     "names": [
+      "zin_study_summary",
+      "zin_study_summary_bg"
+     ],
+     "lines": [
+      "\t\t\t\tcontainerWindowType = {",
+      "\t\t\t\t\tname = \"zin_study_summary\"",
+      "\t\t\t\t\tposition = { x = 0 y = 0 }",
+      "\t\t\t\t\tsize = { width = 510 height = 92 }",
+      "\t\t\t\t\tbackground = {",
+      "\t\t\t\t\t\tname = \"zin_study_summary_bg\"",
+      "\t\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_vellum\"",
+      "\t\t\t\t\t\talwaystransparent = yes",
+      "\t\t\t\t\t}",
+      "\t\t\t\t}"
+     ]
+    },
+    {
+     "container": "research_slot_entry",
+     "names": [
+      "zin_study_slot_seat"
+     ],
+     "lines": [
+      "\t\ticonType = {",
+      "\t\t\tname = \"zin_study_slot_seat\"",
+      "\t\t\tposition = { x = 21 y = 21 }",
+      "\t\t\tspriteType = \"GFX_zin_kit_slot\"",
+      "\t\t\tframe = 1",
+      "\t\t\talwaystransparent = yes",
+      "\t\t}"
+     ]
+    }
+   ],
+   "underTopBar": [
+    "countrytechnologyview"
+   ],
+   "layout": {
+    "research_slot_entry/research_progressbar": {
+     "spriteType": "GFX_zin_court_research_progress",
+     "position": "{ x = 82 y = 48 }"
+    },
+    "research_slot_entry/research_progressbar_frame_icon": {
+     "hide": "=yes"
+    }
+   },
+   "templateSprites": {},
+   "kitSwaps": {
+    "GFX_header_bg": {
+     "piece": "band",
+     "size": [
+      543,
+      41
+     ]
+    }
+   }
+  },
+  "interface/factions/countryfactionview.gui": {
+   "min": 0,
+   "windows": [],
+   "note": "League, restyled to the composition the lead approved on 15 November 2026 (docs/plans/interface_r3/court_windows.md) on the base game's geometry, because the engine fills its sections (goals, rules, research, armed forces, intelligence) by tab and sizes their lists itself. A 550 x 596 window under the bar (ends at y 674): the kit frame and title plate (gold title); the league's identity, name, manifest and rank on its header; the council weight under its own band with the label in hoi_22tech (linen); the section tabs; the sections on a dark kit well so the engine's light text reads, scrolling within the window. Every label of the 16 px face moves to hoi_18mbs (one-digit badges excepted). The tab icons (GFX_faction_tabs_icon_*) are the court lane's to redraw when the image route is back (court_windows.md, art list). Every vanilla element keeps its name and order. The window opens under the top bar at the kit's TOP_BAR_HEIGHT (`underTopBar`, K174), never at a written height.",
+   "placeholderTexts": [
+    "GOAL_NAME",
+    "RULE_NAME",
+    "FPP"
+   ],
+   "templateSprites": {
+    "GFX_leader_unknown": "GFX_zin_technology_blank",
+    "right_vertical_slider": "zin_kit_vertical_slider"
+   },
+   "setRaw": {
+    "faction_header_bg": {
+     "hide": "yes"
+    },
+    "faction_title": {
+     "fixedsize": "yes"
+    },
+    "short_term_icon": {
+     "hide": "yes"
+    },
+    "medium_term_icon": {
+     "hide": "yes"
+    },
+    "long_term_icon": {
+     "hide": "yes"
+    },
+    "lock_icon_research": {
+     "scale": "0.5"
+    },
+    "lock_icon_military": {
+     "scale": "0.5"
+    }
+   },
+   "set": {
+    "faction_title": {
+     "text_color_code": "Y"
+    },
+    "label": {
+     "text_color_code": "W"
+    },
+    "faction_initiative_value": {
+     "text_color_code": "Y"
+    }
+   },
+   "replace": {
+    "Background": {
+     "quadTextureSprite": "GFX_zin_kit_frame"
+    },
+    "close_button": {
+     "quadTextureSprite": "GFX_zin_kit_close"
+    },
+    "Background#3": {
+     "spriteType": "GFX_zin_kit_well"
+    },
+    "background_overlay": {
+     "quadTextureSprite": "GFX_tiled_window_transparent"
+    },
+    "member_countries": {
+     "font": "hoi_18mbs"
+    },
+    "become_leader": {
+     "font": "hoi_18mbs"
+    },
+    "rules_button": {
+     "font": "hoi_18mbs"
+    },
+    "facility_count": {
+     "font": "hoi_18mbs"
+    },
+    "request_faction_manpower": {
+     "font": "hoi_18mbs"
+    },
+    "unlock_commander": {
+     "font": "hoi_18mbs"
+    },
+    "subdoctrine_count_text": {
+     "font": "hoi_18mbs"
+    },
+    "bonus": {
+     "font": "hoi_18mbs"
+    },
+    "intelligence_sharing_bonus": {
+     "font": "hoi_18mbs"
+    },
+    "edit_button": {
+     "font": "hoi_18mbs"
+    },
+    "label#7": {
+     "font": "hoi_18mbs"
+    },
+    "text": {
+     "font": "hoi_18mbs"
+    },
+    "rule_name": {
+     "font": "hoi_18mbs"
+    },
+    "cost": {
+     "font": "hoi_18mbs"
+    },
+    "rule_name#2": {
+     "font": "hoi_18mbs"
+    },
+    "cost#2": {
+     "font": "hoi_18mbs"
+    },
+    "filter_button#3": {
+     "font": "hoi_18mbs"
+    },
+    "ratio": {
+     "font": "hoi_18mbs"
+    },
+    "current_amount": {
+     "font": "hoi_18mbs"
+    },
+    "max_amount": {
+     "font": "hoi_18mbs"
+    },
+    "dismantle_facility": {
+     "font": "hoi_18mbs"
+    },
+    "dismantle_facility_progress": {
+     "font": "hoi_18mbs"
+    },
+    "supreme_leader_name": {
+     "font": "hoi_18mbs"
+    },
+    "leader_stat_mastery": {
+     "font": "hoi_18mbs"
+    },
+    "leader_stat_supply": {
+     "font": "hoi_18mbs"
+    },
+    "supply_navy_value": {
+     "font": "hoi_18mbs"
+    },
+    "assigned_countries": {
+     "font": "hoi_18mbs"
+    },
+    "assigned_regions": {
+     "font": "hoi_18mbs"
+    },
+    "unlock_button": {
+     "font": "hoi_18mbs"
+    },
+    "operative_skill": {
+     "font": "hoi_18mbs"
+    },
+    "unlock_button#2": {
+     "font": "hoi_18mbs"
+    },
+    "take_over_button": {
+     "font": "hoi_18mbs"
+    },
+    "operative_skill#2": {
+     "font": "hoi_18mbs"
+    },
+    "unlock_button#3": {
+     "font": "hoi_18mbs"
+    },
+    "take_over_button#2": {
+     "font": "hoi_18mbs"
+    },
+    "label": {
+     "font": "hoi_22tech"
+    },
+    "faction_title": {
+     "font": "hoi_24header"
+    }
+   },
+   "raw": {
+    "countryfactionview": {
+     "position": "{ x = -556 y = 0 }",
+     "show_position": "{ x = 0 y = 0 }",
+     "size": "{ width = 550 height = 596 }"
+    },
+    "faction_title": {
+     "position": "{ x = 91 y = 12 }",
+     "maxHeight": "26",
+     "maxWidth": "368",
+     "format": "centre"
+    },
+    "close_button": {
+     "position": "{ x = -48 y = 12 }"
+    },
+    "label": {
+     "maxWidth": "480",
+     "maxHeight": "22"
+    },
+    "tabs": {
+     "size": "{ width = -10 height = 46 }"
+    },
+    "become_leader": {
+     "position": "{ x=366 y=-116 }"
+    },
+    "member_countries": {
+     "position": "{ x=366 y=-81 }"
+    },
+    "leave_faction_button": {
+     "position": "{ x = -150 y = 65 }"
+    },
+    "countries_grid": {
+     "slotsize": "{ width = 52 height = 80 }"
+    },
+    "country_section": {
+     "position": "{ x = 20 y = 136 }"
+    },
+    "chart_explanation": {
+     "position": "{ x = -7 y = 42 }"
+    },
+    "power_projection_value": {
+     "position": "{ x = -184 y = 132 }"
+    },
+    "faction_initiative_icon": {
+     "position": "{ x= 8 y = 3 }"
+    },
+    "faction_initiative_value": {
+     "position": "{ x = 40 y = 6 }",
+     "maxWidth": "30"
+    },
+    "lock_icon_research": {
+     "position": "{ x = 225 y = 26 }"
+    },
+    "lock_icon_military": {
+     "position": "{ x = 325 y = 26 }"
+    },
+    "short_term_header": {
+     "position": "{ x = 32 y = 0 }",
+     "maxWidth": "150",
+     "format": "centre"
+    },
+    "medium_term_header": {
+     "position": "{ x = 199 y = 0 }",
+     "maxWidth": "150",
+     "format": "centre"
+    },
+    "long_term_header": {
+     "position": "{ x = 366 y = 0 }",
+     "maxWidth": "150",
+     "format": "centre"
+    },
+    "SHORT_TERM": {
+     "position": "{ x = 26 y = 32 }"
+    },
+    "MEDIUM_TERM": {
+     "position": "{ x = 193 y = 32 }"
+    },
+    "LONG_TERM": {
+     "position": "{ x = 360 y = 32 }"
+    },
+    "faction_name": {
+     "maxWidth": "270"
+    }
+   },
+   "insertAfter": [
+    {
+     "after": "faction_header_bg",
+     "names": [
+      "zin_league_title",
+      "zin_league_title_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_league_title\"",
+      "\t\t\tposition = { x = 75 y = 4 }",
+      "\t\t\tsize = { width = 400 height = 40 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_league_title_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_title\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    },
+    {
+     "after": "intelligence_tab_button_icon",
+     "names": [
+      "zin_league_tab_goals_emblem",
+      "zin_league_tab_goals",
+      "zin_league_tab_rules_emblem",
+      "zin_league_tab_rules",
+      "zin_league_tab_study_emblem",
+      "zin_league_tab_study",
+      "zin_league_tab_campaigns_emblem",
+      "zin_league_tab_campaigns",
+      "zin_league_tab_intrigue_emblem",
+      "zin_league_tab_intrigue"
+     ],
+     "lines": [
+      "\t\t\ticonType = {",
+      "\t\t\t\tname = \"zin_league_tab_goals_emblem\"",
+      "\t\t\t\tposition = { x = 22 y = 14 }",
+      "\t\t\t\tspriteType = \"GFX_zin_court_league_goals\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t\tinstantTextboxType = {",
+      "\t\t\t\tname = \"zin_league_tab_goals\"",
+      "\t\t\t\tposition = { x = 57 y = 21 }",
+      "\t\t\t\tfont = \"hoi_18mbs\"",
+      "\t\t\t\ttext_color_code = \"W\"",
+      "\t\t\t\ttext = \"zin_league_tab_goals\"",
+      "\t\t\t\tmaxWidth = 52",
+      "\t\t\t\tmaxHeight = 18",
+      "\t\t\t\tfixedsize = yes",
+      "\t\t\t\tformat = left",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t\ticonType = {",
+      "\t\t\t\tname = \"zin_league_tab_rules_emblem\"",
+      "\t\t\t\tposition = { x = 122 y = 14 }",
+      "\t\t\t\tspriteType = \"GFX_zin_court_league_rules\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t\tinstantTextboxType = {",
+      "\t\t\t\tname = \"zin_league_tab_rules\"",
+      "\t\t\t\tposition = { x = 157 y = 21 }",
+      "\t\t\t\tfont = \"hoi_18mbs\"",
+      "\t\t\t\ttext_color_code = \"W\"",
+      "\t\t\t\ttext = \"zin_league_tab_rules\"",
+      "\t\t\t\tmaxWidth = 52",
+      "\t\t\t\tmaxHeight = 18",
+      "\t\t\t\tfixedsize = yes",
+      "\t\t\t\tformat = left",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t\ticonType = {",
+      "\t\t\t\tname = \"zin_league_tab_study_emblem\"",
+      "\t\t\t\tposition = { x = 222 y = 14 }",
+      "\t\t\t\tspriteType = \"GFX_zin_court_league_study\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t\tinstantTextboxType = {",
+      "\t\t\t\tname = \"zin_league_tab_study\"",
+      "\t\t\t\tposition = { x = 257 y = 21 }",
+      "\t\t\t\tfont = \"hoi_18mbs\"",
+      "\t\t\t\ttext_color_code = \"W\"",
+      "\t\t\t\ttext = \"zin_league_tab_study\"",
+      "\t\t\t\tmaxWidth = 52",
+      "\t\t\t\tmaxHeight = 18",
+      "\t\t\t\tfixedsize = yes",
+      "\t\t\t\tformat = left",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t\ticonType = {",
+      "\t\t\t\tname = \"zin_league_tab_campaigns_emblem\"",
+      "\t\t\t\tposition = { x = 322 y = 14 }",
+      "\t\t\t\tspriteType = \"GFX_zin_court_league_campaigns\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t\tinstantTextboxType = {",
+      "\t\t\t\tname = \"zin_league_tab_campaigns\"",
+      "\t\t\t\tposition = { x = 357 y = 21 }",
+      "\t\t\t\tfont = \"hoi_18mbs\"",
+      "\t\t\t\ttext_color_code = \"W\"",
+      "\t\t\t\ttext = \"zin_league_tab_campaigns\"",
+      "\t\t\t\tmaxWidth = 52",
+      "\t\t\t\tmaxHeight = 18",
+      "\t\t\t\tfixedsize = yes",
+      "\t\t\t\tformat = left",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t\ticonType = {",
+      "\t\t\t\tname = \"zin_league_tab_intrigue_emblem\"",
+      "\t\t\t\tposition = { x = 424 y = 17 }",
+      "\t\t\t\tscale = 0.8",
+      "\t\t\t\tspriteType = \"GFX_zin_court_league_intrigue\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t\tinstantTextboxType = {",
+      "\t\t\t\tname = \"zin_league_tab_intrigue\"",
+      "\t\t\t\tposition = { x = 451 y = 21 }",
+      "\t\t\t\tfont = \"hoi_18mbs\"",
+      "\t\t\t\ttext_color_code = \"W\"",
+      "\t\t\t\ttext = \"zin_league_tab_intrigue\"",
+      "\t\t\t\tmaxWidth = 68",
+      "\t\t\t\tmaxHeight = 18",
+      "\t\t\t\tfixedsize = yes",
+      "\t\t\t\tformat = left",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}"
+     ]
+    }
+   ],
+   "insert": [
+    {
+     "container": "country_section",
+     "names": [
+      "zin_league_council_band",
+      "zin_league_council_band_bg"
+     ],
+     "lines": [
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_league_council_band\"",
+      "\t\t\t\tposition = { x = 0 y = 14 }",
+      "\t\t\t\tsize = { width = 510 height = 28 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_league_council_band_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_band\"",
+      "\t\t\t\t\talwaystransparent = yes",
+      "\t\t\t\t}",
+      "\t\t\t}"
+     ]
+    },
+    {
+     "container": "header_section",
+     "names": [
+      "zin_league_leave_seat",
+      "zin_league_leave_seat_bg"
+     ],
+     "lines": [
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_league_leave_seat\"",
+      "\t\t\t\tposition = { x = 396 y = 63 }",
+      "\t\t\t\tsize = { width = 40 height = 34 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_league_leave_seat_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\t\talwaystransparent = yes",
+      "\t\t\t\t}",
+      "\t\t\t}"
+     ]
+    }
+   ],
+   "underTopBar": [
+    "countryfactionview"
+   ],
+   "layout": {
+    "countryfactionview/country_section/label": {
+     "position": "{ x = 0 y = 17 }",
+     "maxWidth": 510,
+     "format": "=centre",
+     "fixedsize": "=yes"
+    },
+    "countryfactionview/country_section/become_leader": {
+     "quadTextureSprite": "GFX_zin_court_tablet_144x32",
+     "size": "{ x = 144 y = 32 }"
+    },
+    "countryfactionview/country_section/member_countries": {
+     "quadTextureSprite": "GFX_zin_court_tablet_144x32",
+     "size": "{ x = 144 y = 32 }"
+    },
+    "countryfactionview/tabs/goals_tab_button": {
+     "quadTextureSprite": "GFX_zin_court_league_tab",
+     "size": "{ x = 96 y = 40 }",
+     "position": "{ x = -248 y = -16 }",
+     "buttonFont": null
+    },
+    "countryfactionview/tabs/goals_tab_button_icon": {
+     "hide": "=yes"
+    },
+    "countryfactionview/tabs/rules_tab_button": {
+     "quadTextureSprite": "GFX_zin_court_league_tab",
+     "size": "{ x = 96 y = 40 }",
+     "position": "{ x = -148 y = -16 }",
+     "buttonFont": null
+    },
+    "countryfactionview/tabs/rules_tab_button_icon": {
+     "hide": "=yes"
+    },
+    "countryfactionview/tabs/research_tab_button": {
+     "quadTextureSprite": "GFX_zin_court_league_tab",
+     "size": "{ x = 96 y = 40 }",
+     "position": "{ x = -48 y = -16 }",
+     "buttonFont": null
+    },
+    "countryfactionview/tabs/research_tab_button_icon": {
+     "hide": "=yes"
+    },
+    "countryfactionview/tabs/army_tab_button": {
+     "quadTextureSprite": "GFX_zin_court_league_tab",
+     "size": "{ x = 96 y = 40 }",
+     "position": "{ x = 52 y = -16 }",
+     "buttonFont": null
+    },
+    "countryfactionview/tabs/army_tab_button_icon": {
+     "hide": "=yes"
+    },
+    "countryfactionview/tabs/intelligence_tab_button": {
+     "quadTextureSprite": "GFX_zin_court_league_tab",
+     "size": "{ x = 96 y = 40 }",
+     "position": "{ x = 152 y = -16 }",
+     "buttonFont": null
+    },
+    "countryfactionview/tabs/intelligence_tab_button_icon": {
+     "hide": "=yes"
+    },
+    "countryfactionview/tabs/lock_icon_research": {
+     "position": "{ x = 225 y = 26 }"
+    },
+    "countryfactionview/tabs/lock_icon_military": {
+     "position": "{ x = 325 y = 26 }"
+    },
+    "countryfactionview/header_section/faction_initiative": {
+     "size": "{ width = 76 height = 32 }",
+     "position": "{ x = 440 y = 64 }"
+    },
+    "countryfactionview/header_section/faction_initiative/faction_initiative_bg": {
+     "quadTextureSprite": "GFX_zin_kit_well"
+    },
+    "countryfactionview/tabs": {
+     "position": "{ x = 10 y = 271 }",
+     "size": "{ width = -10 height = 52 }"
+    },
+    "sliderwindow/current_amount": {
+     "text": ""
+    },
+    "research_section/opacity_window/explain_text": {
+     "position": "{ x = 42 y = 120 }",
+     "maxWidth": 440,
+     "maxHeight": 72
+    },
+    "army_section/opacity_window/explain_text": {
+     "position": "{ x = 42 y = 120 }",
+     "maxWidth": 440,
+     "maxHeight": 72
+    },
+    "intelligence_advisor_slot/operative_name": {
+     "maxWidth": 260
+    },
+    "intelligence_advisor_slot/operative_skill": {
+     "maxWidth": 260
+    },
+    "intelligence_advisor_slot_spymaster/operative_title": {
+     "maxWidth": 300
+    }
+   },
+   "copy": [],
+   "kitSwaps": {
+    "GFX_build_slot_bg": {
+     "piece": "well",
+     "size": [
+      56,
+      46
+     ]
+    },
+    "GFX_button_123x34": {
+     "piece": "tablet",
+     "size": [
+      123,
+      36
+     ]
+    },
+    "GFX_button_148x34": {
+     "piece": "tablet",
+     "size": [
+      148,
+      36
+     ]
+    },
+    "GFX_button_221x34": {
+     "piece": "tablet",
+     "size": [
+      221,
+      36
+     ]
+    },
+    "GFX_category_header": {
+     "piece": "band",
+     "size": [
+      511,
+      44
+     ]
+    },
+    "GFX_checkbox_small_red": {
+     "piece": "check"
+    },
+    "GFX_closebutton": {
+     "piece": "close",
+     "size": [
+      32,
+      33
+     ]
+    },
+    "GFX_diplo_action_request_forces_bg": {
+     "piece": "well",
+     "size": [
+      527,
+      315
+     ]
+    },
+    "GFX_faction_edit_rule_button": {
+     "piece": "tablet",
+     "size": [
+      71,
+      26
+     ]
+    },
+    "GFX_faction_goals_bg": {
+     "piece": "well",
+     "size": [
+      512,
+      630
+     ]
+    },
+    "GFX_faction_header": {
+     "piece": "band",
+     "size": [
+      530,
+      42
+     ]
+    },
+    "GFX_faction_manpower_header": {
+     "piece": "band",
+     "size": [
+      530,
+      46
+     ]
+    },
+    "GFX_faction_sp_background_tab": {
+     "piece": "tab",
+     "size": [
+      221,
+      45
+     ]
+    },
+    "GFX_faction_sp_facility_card_bg": {
+     "piece": "well",
+     "size": [
+      479,
+      147
+     ]
+    },
+    "GFX_factions_button_collect_extra_long": {
+     "piece": "tablet",
+     "size": [
+      221,
+      36
+     ]
+    },
+    "GFX_generic_checkbox": {
+     "piece": "check",
+     "size": [
+      34,
+      30
+     ]
+    },
+    "GFX_generic_checkbox3_orange": {
+     "piece": "check",
+     "size": [
+      28,
+      23
+     ]
+    },
+    "GFX_goal_group_header": {
+     "piece": "band",
+     "size": [
+      483,
+      44
+     ]
+    },
+    "GFX_header_bg": {
+     "piece": "band",
+     "size": [
+      543,
+      41
+     ]
+    },
+    "GFX_idea_entry_bg_2": {
+     "sprite": "GFX_zin_court_row_231x74",
+     "size": [
+      231,
+      74
+     ]
+    },
+    "GFX_land_battle_leader_skill_bg": {
+     "piece": "well",
+     "size": [
+      35,
+      50
+     ]
+    },
+    "GFX_mini_bg": {
+     "piece": "well",
+     "size": [
+      32,
+      32
+     ]
+    },
+    "GFX_mini_tooltip": {
+     "piece": "vellum",
+     "size": [
+      32,
+      32
+     ]
+    },
+    "GFX_select_faction_goal_button": {
+     "piece": "tablet",
+     "size": [
+      240,
+      92
+     ]
+    },
+    "GFX_slider_bg": {
+     "piece": "well",
+     "size": [
+      404,
+      42
+     ]
+    },
+    "GFX_sort_up_down_button_83x29": {
+     "piece": "tablet_small",
+     "size": [
+      83,
+      29
+     ]
+    },
+    "GFX_sp_facility_card_bg": {
+     "piece": "well",
+     "size": [
+      517,
+      207
+     ]
+    },
+    "GFX_spymaster_button": {
+     "piece": "tablet",
+     "size": [
+      214,
+      28
+     ]
+    },
+    "GFX_tiled_plain_bg": {
+     "piece": "well",
+     "size": [
+      192,
+      192
+     ]
+    },
+    "GFX_tiled_window_w_close": {
+     "piece": "well",
+     "size": [
+      192,
+      192
+     ]
+    },
+    "GFX_tiled_window2_1b_border": {
+     "piece": "well",
+     "size": [
+      192,
+      192
+     ]
+    }
+   }
+  },
+  "interface/popupwindow.gui": {
+   "min": 1,
+   "windows": [
+    "diplomacy_standard_popup_window"
+   ],
+   "note": "The diplomatic popups (the court lane, docs/plans/interface_r3/court_windows.md section \"The diplomatic popups and the peace conference\"): moved here from data/ui/chancery.json on 17 November 2026 with its Chancery sprite swaps unchanged, so that one entry writes the file. The court lane writes this entry; the kit lane gives its generic popups as data in data/ui/popups_kit.json (loadCourtWindows merges it and stops on any element both name). Built on the kit on 17 November 2026 after the lead accepted the compositions with points 1 to 4: the war declaration, release a realm (the war popup's form) and the peace summary. The standard diplomatic popup waits on the lead's look.",
+   "owns": [
+    "diplomacy_standard_popup_window",
+    "confirmation_popup_window",
+    "release_country_dialog",
+    "peace_summary_popup_window"
+   ],
+   "layout": {
+    "confirmation_popup_window": {
+     "size": "{ width = 500 height = 278 }",
+     "position": "{ x = -250 y = -139 }"
+    },
+    "confirmation_popup_window/Background": {
+     "quadTextureSprite": "GFX_zin_kit_frame"
+    },
+    "confirmation_popup_window/diplo_popup_header_bg": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "confirmation_popup_window/diplo_popup_bottom": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "confirmation_popup_window/diplo_war_large_icon": {
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "confirmation_popup_window/diplo_war_large_icon2": {
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "confirmation_popup_window/sender_flag_frame": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "confirmation_popup_window/receiver_flag_frame": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "confirmation_popup_window/sender_flag": {
+     "quadTextureSprite": "GFX_shield_medium",
+     "position": "{ x = 34 y = 104 }"
+    },
+    "confirmation_popup_window/receiver_flag": {
+     "quadTextureSprite": "GFX_shield_medium",
+     "position": "{ x = 384 y = 104 }"
+    },
+    "confirmation_popup_window/title": {
+     "position": "{ x = 120 y = 18 }",
+     "font": "hoi_24header",
+     "maxWidth": 260,
+     "maxHeight": 26,
+     "text_color_code": "Y"
+    },
+    "confirmation_popup_window/message": {
+     "position": "{ x = 150 y = 76 }",
+     "maxWidth": 200,
+     "maxHeight": 112,
+     "text_color_code": "b"
+    },
+    "confirmation_popup_window/ok_button": {
+     "quadTextureSprite": "GFX_zin_court_tablet_180x36",
+     "size": "{ x = 180 y = 36 }",
+     "position": "{ x = 160 y = 214 }",
+     "buttonFont": "hoi_18mbs"
+    },
+    "release_country_dialog": {
+     "size": "{ width = 480 height = 380 }"
+    },
+    "release_country_dialog/Background": {
+     "quadTextureSprite": "GFX_zin_kit_frame"
+    },
+    "release_country_dialog/title": {
+     "position": "{ x = 80 y = 10 }",
+     "maxWidth": 320,
+     "text_color_code": "Y"
+    },
+    "release_country_dialog/description": {
+     "position": "{ x = 42 y = 74 }",
+     "maxWidth": 396,
+     "maxHeight": 88,
+     "text_color_code": "b"
+    },
+    "release_country_dialog/release_puppet_checkbox": {
+     "quadTextureSprite": "GFX_zin_kit_check",
+     "position": "{ x = 121 y = 196 }"
+    },
+    "release_country_dialog/release_puppet_label": {
+     "position": "{ x = 159 y = 201 }",
+     "maxWidth": 200,
+     "text_color_code": "W"
+    },
+    "release_country_dialog/play_as_checkbox": {
+     "quadTextureSprite": "GFX_zin_kit_check",
+     "position": "{ x = 121 y = 230 }"
+    },
+    "release_country_dialog/play_as_label": {
+     "position": "{ x = 159 y = 235 }",
+     "maxWidth": 200,
+     "text_color_code": "W"
+    },
+    "release_country_dialog/retain_cores_checkbox": {
+     "quadTextureSprite": "GFX_zin_kit_check",
+     "position": "{ x = 121 y = 264 }"
+    },
+    "release_country_dialog/retain_cores_label": {
+     "position": "{ x = 159 y = 269 }",
+     "maxWidth": 200,
+     "text_color_code": "W"
+    },
+    "release_country_dialog/decline_button": {
+     "quadTextureSprite": "GFX_zin_court_tablet_160x36",
+     "size": "{ x = 160 y = 36 }",
+     "position": "{ x = 60 y = 316 }",
+     "buttonFont": "hoi_18mbs"
+    },
+    "release_country_dialog/accept_button": {
+     "quadTextureSprite": "GFX_zin_court_tablet_160x36",
+     "size": "{ x = 160 y = 36 }",
+     "position": "{ x = 260 y = 316 }",
+     "buttonFont": "hoi_18mbs"
+    },
+    "peace_summary_popup_window/Background": {
+     "quadTextureSprite": "GFX_zin_kit_frame"
+    },
+    "peace_summary_popup_window/pc_decoration_top_left": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "peace_summary_popup_window/pc_decoration_top_right": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "peace_summary_popup_window/title": {
+     "position": "{ x = 60 y = 17 }",
+     "font": "hoi_24header",
+     "maxWidth": 360,
+     "maxHeight": 26,
+     "text_color_code": "Y"
+    },
+    "peace_summary_popup_window/description": {
+     "position": "{ x = 42 y = 80 }",
+     "font": "vic_22",
+     "maxWidth": 396,
+     "maxHeight": 190,
+     "text_color_code": "b"
+    },
+    "peace_summary_popup_window/ok_button": {
+     "quadTextureSprite": "GFX_zin_court_tablet_180x36",
+     "size": "{ x = 180 y = 36 }",
+     "position": "{ x = 150 y = 318 }",
+     "buttonFont": "hoi_18mbs"
+    }
+   },
+   "insert": [
+    {
+     "container": "confirmation_popup_window",
+     "names": [
+      "zin_war_title",
+      "zin_war_title_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_war_title\"",
+      "\t\t\tposition = { x = 100 y = 10 }",
+      "\t\t\tsize = { width = 300 height = 40 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_war_title_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_title\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    },
+    {
+     "container": "confirmation_popup_window",
+     "names": [
+      "zin_war_sender",
+      "zin_war_sender_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_war_sender\"",
+      "\t\t\tposition = { x = 22 y = 62 }",
+      "\t\t\tsize = { width = 106 height = 136 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_war_sender_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    },
+    {
+     "container": "confirmation_popup_window",
+     "names": [
+      "zin_war_receiver",
+      "zin_war_receiver_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_war_receiver\"",
+      "\t\t\tposition = { x = 372 y = 62 }",
+      "\t\t\tsize = { width = 106 height = 136 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_war_receiver_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    },
+    {
+     "container": "confirmation_popup_window",
+     "names": [
+      "zin_war_message",
+      "zin_war_message_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_war_message\"",
+      "\t\t\tposition = { x = 136 y = 62 }",
+      "\t\t\tsize = { width = 228 height = 136 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_war_message_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_vellum\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    },
+    {
+     "container": "release_country_dialog",
+     "names": [
+      "zin_release_title",
+      "zin_release_title_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_release_title\"",
+      "\t\t\tposition = { x = 60 y = 10 }",
+      "\t\t\tsize = { width = 360 height = 40 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_release_title_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_title\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    },
+    {
+     "container": "release_country_dialog",
+     "names": [
+      "zin_release_terms",
+      "zin_release_terms_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_release_terms\"",
+      "\t\t\tposition = { x = 22 y = 62 }",
+      "\t\t\tsize = { width = 436 height = 112 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_release_terms_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_vellum\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    },
+    {
+     "container": "release_country_dialog",
+     "names": [
+      "zin_release_choices",
+      "zin_release_choices_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_release_choices\"",
+      "\t\t\tposition = { x = 22 y = 184 }",
+      "\t\t\tsize = { width = 436 height = 114 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_release_choices_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_well\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    },
+    {
+     "container": "peace_summary_popup_window",
+     "names": [
+      "zin_peace_title",
+      "zin_peace_title_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_peace_title\"",
+      "\t\t\tposition = { x = 40 y = 10 }",
+      "\t\t\tsize = { width = 400 height = 40 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_peace_title_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_title\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    },
+    {
+     "container": "peace_summary_popup_window",
+     "names": [
+      "zin_peace_terms",
+      "zin_peace_terms_bg"
+     ],
+     "lines": [
+      "\t\tcontainerWindowType = {",
+      "\t\t\tname = \"zin_peace_terms\"",
+      "\t\t\tposition = { x = 22 y = 62 }",
+      "\t\t\tsize = { width = 436 height = 222 }",
+      "\t\t\tbackground = {",
+      "\t\t\t\tname = \"zin_peace_terms_bg\"",
+      "\t\t\t\tquadTextureSprite = \"GFX_zin_kit_vellum\"",
+      "\t\t\t\talwaystransparent = yes",
+      "\t\t\t}",
+      "\t\t}"
+     ]
+    }
+   ]
+  },
+  "interface/peaceconferencewindow.gui": {
+   "min": 12,
+   "note": "The peace conference (the court lane, docs/plans/interface_r3/court_windows.md section \"The diplomatic popups and the peace conference\"): moved here from data/ui/chancery.json on 17 November 2026 with its Chancery sprite swaps unchanged, so that one entry writes the file. Built on the kit on 17 November 2026 after the lead accepted the composition with points 5 to 8 (court_windows.md, section \"The diplomatic popups and the peace conference\").",
+   "kitSwaps": {
+    "GFX_tiled_peace_upper_bar": {
+     "piece": "well",
+     "size": [
+      1600,
+      96
+     ]
+    },
+    "GFX_zin_cha_window": {
+     "piece": "well",
+     "size": [
+      332,
+      400
+     ]
+    },
+    "GFX_zin_cha_section": {
+     "piece": "well",
+     "size": [
+      324,
+      150
+     ]
+    },
+    "GFX_tiled_window_small_small": {
+     "piece": "vellum",
+     "size": [
+      324,
+      76
+     ]
+    },
+    "GFX_peace_turn_bg": {
+     "piece": "vellum",
+     "size": [
+      515,
+      65
+     ]
+    },
+    "GFX_tiled_window_small": {
+     "piece": "band",
+     "size": [
+      400,
+      40
+     ]
+    },
+    "GFX_zin_cha_peace_header": {
+     "piece": "well",
+     "size": [
+      305,
+      54
+     ]
+    },
+    "GFX_conference_action_entry_bg": {
+     "piece": "row",
+     "size": [
+      305,
+      29
+     ]
+    },
+    "GFX_peace_conference_victory_entry": {
+     "piece": "well",
+     "size": [
+      305,
+      84
+     ]
+    },
+    "GFX_conference_action_delimiter_entry": {
+     "piece": "band",
+     "size": [
+      301,
+      26
+     ]
+    },
+    "GFX_conference_country_delimiter_entry": {
+     "piece": "band",
+     "size": [
+      301,
+      26
+     ]
+    },
+    "GFX_conference_action_turn_entry": {
+     "piece": "band",
+     "size": [
+      296,
+      29
+     ]
+    },
+    "GFX_peace_conference_pop_up_entry": {
+     "piece": "row",
+     "size": [
+      449,
+      41
+     ]
+    },
+    "GFX_zin_cha_peace_panel": {
+     "piece": "frame",
+     "size": [
+      527,
+      534
+     ]
+    },
+    "GFX_zin_cha_peace_lobby": {
+     "piece": "tablet_small",
+     "size": [
+      105,
+      24
+     ]
+    },
+    "GFX_icon_button_46x46": {
+     "sprite": "GFX_zin_court_pc_action",
+     "size": [
+      46,
+      46
+     ]
+    },
+    "GFX_sort_button_140x29": {
+     "sprite": "GFX_zin_court_pc_tab",
+     "size": [
+      150,
+      34
+     ]
+    },
+    "GFX_button_261x34": {
+     "sprite": "GFX_zin_court_tablet_260x40",
+     "size": [
+      260,
+      40
+     ]
+    },
+    "GFX_main_lobby_button": {
+     "sprite": "GFX_zin_court_tablet_260x40",
+     "size": [
+      260,
+      40
+     ]
+    },
+    "GFX_button_148x34": {
+     "sprite": "GFX_zin_court_tablet_160x36",
+     "size": [
+      160,
+      36
+     ]
+    },
+    "GFX_button_123x34": {
+     "sprite": "GFX_zin_court_tablet_140x36",
+     "size": [
+      140,
+      36
+     ]
+    }
+   },
+   "templateSprites": {
+    "right_vertical_slider": "zin_kit_vertical_slider"
+   },
+   "layout": {
+    "peaceconference_full_window/peaceconference_top_window": {
+     "position": "{ x = 0 y = -3 }",
+     "size": "{ width = 100%% height = $window_top+4 }"
+    },
+    "peaceconference_full_window/peaceconference_top_window/peace_conference_top_art": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "peaceconference_full_window/peaceconference_top_window/title": {
+     "position": "{ x = 64 y = 36 }",
+     "maxWidth": 340,
+     "maxHeight": 26,
+     "format": "=centre",
+     "text_color_code": "Y"
+    },
+    "peaceconference_full_window/peaceconference_top_window/done_button": {
+     "position": "{ x = -284 y = 28 }"
+    },
+    "peaceconference_full_window/peaceconference_select_action_window": {
+     "position": "{ x = -372 y = $window_top+1 }",
+     "show_position": "{ x = 0 y = $window_top+1 }",
+     "size": "{ width = 372 height = -$window_top+1 }"
+    },
+    "peaceconference_full_window/peaceconference_select_action_window/Background": {
+     "spriteType": null,
+     "quadTextureSprite": "GFX_zin_kit_frame"
+    },
+    "peaceconference_full_window/peaceconference_select_action_window/peaceconference_actions_window": {
+     "position": "{ x = 36 y = 14 }"
+    },
+    "peaceconference_full_window/peaceconference_select_action_window/peaceconference_actions_window/conference_action_header": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "peaceconference_full_window/peaceconference_select_action_window/peaceconference_actions_window/make_demands_label": {
+     "position": "{ x = 0 y = 7 }",
+     "maxWidth": 300,
+     "text_color_code": "Y"
+    },
+    "peaceconference_full_window/peaceconference_select_action_window/make_demands_description": {
+     "position": "{ x = 24 y = 62 }",
+     "size": "{ width = 324 height = 76 }"
+    },
+    "peaceconference_full_window/peaceconference_select_action_window/make_demands_description/make_demands_filter_description": {
+     "position": "{ x = 16 y = 12 }",
+     "maxWidth": 292,
+     "maxHeight": 52,
+     "text_color_code": "b"
+    },
+    "peaceconference_full_window/peaceconference_select_action_window/bid_actions": {
+     "position": "{ x = 24 y = 146 }",
+     "size": "{ width = 324 height = 150 }"
+    },
+    "peaceconference_full_window/peaceconference_select_action_window/bid_actions/take_state_action_window": {
+     "position": "{ x = 32 y = 20 }"
+    },
+    "peaceconference_full_window/peaceconference_select_action_window/bid_actions/liberate_action_window": {
+     "position": "{ x = 78 y = 20 }"
+    },
+    "peaceconference_full_window/peaceconference_select_action_window/bid_actions/puppet_action_window": {
+     "position": "{ x = 124 y = 20 }"
+    },
+    "peaceconference_full_window/peaceconference_select_action_window/bid_actions/force_government_action_window": {
+     "position": "{ x = 170 y = 20 }"
+    },
+    "peaceconference_full_window/peaceconference_select_action_window/bid_actions/take_navy_action_window": {
+     "position": "{ x = 216 y = 20 }"
+    },
+    "peaceconference_full_window/peaceconference_select_action_window/bid_actions/demilitarize_zone_action_window": {
+     "position": "{ x = 32 y = 85 }"
+    },
+    "peaceconference_full_window/peaceconference_select_action_window/bid_actions/resource_rights_action_window": {
+     "position": "{ x = 78 y = 85 }"
+    },
+    "peaceconference_full_window/peaceconference_select_action_window/bid_actions/war_reparation_action_window": {
+     "position": "{ x = 124 y = 85 }"
+    },
+    "peaceconference_full_window/peaceconference_select_action_window/bid_actions/dismantle_industry_action_window": {
+     "position": "{ x = 170 y = 85 }"
+    },
+    "peaceconference_full_window/peaceconference_select_action_window/bid_actions/bid_actions_description": {
+     "text_color_code": "W"
+    },
+    "peaceconference_full_window/peaceconference_select_action_window/bid_actions/stackable_bid_actions_description": {
+     "text_color_code": "W"
+    },
+    "peaceconference_full_window/peaceconference_actions_window#2": {
+     "position": "{ x = -372 y = $window_top+214 }",
+     "show_position": "{ x = 0 y = $window_top+214 }",
+     "size": "{ width = 372 height = -$window_top+1 }"
+    },
+    "peaceconference_full_window/peaceconference_actions_window#2/available_actions": {
+     "position": "{ x = 20 y = 0 }",
+     "size": "{ width = 332 height = -74 }"
+    },
+    "peaceconference_full_window/peaceconference_actions_window#2/available_actions/Background#2": {
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "peaceconference_full_window/peaceconference_right_window/current_and_history_actions/Background#2": {
+     "quadTextureSprite": "GFX_zin_technology_blank"
+    },
+    "peaceconference_full_window/reset_container": {
+     "position": "{ x = -372 y = 0 }",
+     "show_position": "{ x = 0 y = 0 }"
+    },
+    "peaceconference_full_window/reset_container/reset_action_background": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "peaceconference_full_window/reset_container/tutorial_peace_conference_glow_1": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "peaceconference_full_window/reset_container/reset_button": {
+     "position": "{ x = 106 y = -64 }"
+    },
+    "peaceconference_full_window/peaceconference_main_window/current_participant_window": {
+     "position": "{ x = 0 y = $window_top+12 }"
+    },
+    "peaceconference_full_window/peaceconference_main_window/current_participant_window/generic_text_bg": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "peaceconference_full_window/peaceconference_main_window/current_participant_window/current_player": {
+     "text_color_code": "b"
+    },
+    "peaceconference_full_window/peaceconference_main_window/current_participant_window/current_score": {
+     "text_color_code": "b"
+    },
+    "peaceconference_full_window/peaceconference_main_window/current_participant_window/tension": {
+     "text_color_code": "b"
+    },
+    "peaceconference_full_window/peaceconference_main_window/bidphase_panel": {
+     "position": "{ x = 0 y = $window_top+84 }"
+    },
+    "peaceconference_full_window/peaceconference_right_window": {
+     "position": "{ x = 0 y = $window_top+1 }",
+     "show_position": "{ x = -372 y = $window_top+1 }",
+     "size": "{ width = 372 height = -$window_top+1 }"
+    },
+    "peaceconference_full_window/peaceconference_right_window/Background": {
+     "spriteType": null,
+     "quadTextureSprite": "GFX_zin_kit_frame"
+    },
+    "peaceconference_full_window/peaceconference_right_window/title_header": {
+     "position": "{ x = 0 y = 14 }"
+    },
+    "peaceconference_full_window/peaceconference_right_window/title_header/conference_action_header": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "peaceconference_full_window/peaceconference_right_window/title_header/current_demands_label": {
+     "position": "{ x = 36 y = 7 }",
+     "maxWidth": 300,
+     "text_color_code": "Y"
+    },
+    "peaceconference_full_window/peaceconference_right_window/taker_tabs": {
+     "position": "{ x = 0 y = 62 }"
+    },
+    "peaceconference_full_window/peaceconference_right_window/taker_tabs/victors_tab": {
+     "position": "{ x = 31 y = 0 }"
+    },
+    "peaceconference_full_window/peaceconference_right_window/taker_tabs/beneficiaries_tab": {
+     "position": "{ x = 191 y = 0 }"
+    },
+    "peaceconference_full_window/peaceconference_right_window/current_and_history_actions": {
+     "position": "{ x = 20 y = 104 }",
+     "size": "{ width = 332 height = -88 }"
+    },
+    "peaceconference_full_window/peaceconference_right_window/peaceconference_buttons/submit_action_bottom": {
+     "spriteType": "GFX_zin_technology_blank"
+    },
+    "peaceconference_full_window/peaceconference_right_window/peaceconference_buttons/end_turn_button": {
+     "position": "{ x = 56 y = -68 }"
+    },
+    "aggregated_action_item": {
+     "size": "{ width = 302 height = 54 }"
+    },
+    "aggregated_action_item/aggregated_action_header": {
+     "size": "{ width = 302 height = 54 }"
+    },
+    "available_action_item": {
+     "size": "{ width = 302 height = 29 }"
+    },
+    "conference_winner_biddings/conference_country_biddings_header": {
+     "size": "{ width = 302 height = 84 }"
+    },
+    "conference_winner_biddings/conference_country_biddings_header/score": {
+     "position": "{ x = 240 y = 18 }",
+     "maxWidth": 56
+    },
+    "conference_beneficiary_biddings": {
+     "size": "{ width = 302 height = 80 }"
+    },
+    "conference_beneficiary_biddings/conference_country_biddings_header": {
+     "size": "{ width = 302 height = 84 }"
+    },
+    "biddings_popup_window/Background": {
+     "quadTextureSprite": "GFX_zin_kit_frame"
+    },
+    "available_actions/instructions": {
+     "maxHeight": 36
+    }
+   },
+   "insert": [
+    {
+     "container": "peaceconference_select_action_window",
+     "names": [
+      "zin_pc_demands_title",
+      "zin_pc_demands_title_bg"
+     ],
+     "lines": [
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_pc_demands_title\"",
+      "\t\t\t\tposition = { x = 36 y = 14 }",
+      "\t\t\t\tsize = { width = 300 height = 40 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_pc_demands_title_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_title\"",
+      "\t\t\t\t\talwaystransparent = yes",
+      "\t\t\t\t}",
+      "\t\t\t}"
+     ]
+    },
+    {
+     "container": "peaceconference_right_window",
+     "names": [
+      "zin_pc_table_title",
+      "zin_pc_table_title_bg"
+     ],
+     "lines": [
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_pc_table_title\"",
+      "\t\t\t\tposition = { x = 36 y = 14 }",
+      "\t\t\t\tsize = { width = 300 height = 40 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_pc_table_title_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_title\"",
+      "\t\t\t\t\talwaystransparent = yes",
+      "\t\t\t\t}",
+      "\t\t\t}"
+     ]
+    },
+    {
+     "container": "peaceconference_top_window",
+     "names": [
+      "zin_pc_title",
+      "zin_pc_title_bg"
+     ],
+     "lines": [
+      "\t\t\tcontainerWindowType = {",
+      "\t\t\t\tname = \"zin_pc_title\"",
+      "\t\t\t\tposition = { x = 24 y = 28 }",
+      "\t\t\t\tsize = { width = 420 height = 40 }",
+      "\t\t\t\tbackground = {",
+      "\t\t\t\t\tname = \"zin_pc_title_bg\"",
+      "\t\t\t\t\tquadTextureSprite = \"GFX_zin_kit_title\"",
+      "\t\t\t\t\talwaystransparent = yes",
+      "\t\t\t\t}",
+      "\t\t\t}"
+     ]
+    }
+   ]
+  }
+ },
+ "ideaTags": {
+  "reason": "Crown and Council shows only the slot groups ZIN fills (the lead's decision of 15 November 2026, docs/plans/interface_r3/court_windows.md): research_production is hidden, as ZIN defines no designer or concern ideas, and its theorist seat, which ZIN's chiefs fill, joins government.",
+  "hide": [
+   "research_production"
+  ],
+  "move": [
+   {
+    "line": "character_slot = theorist",
+    "from": "research_production",
+    "to": "government"
+   }
+  ]
+ },
+ "loc": {
+  "about": "Labels the court windows show that ZIN's text sweep does not reach: the League window's unlock, doctrine sharing and garrison buttons (written in the base game's factions_l_english.yml without the leading space the build's checks read) and its two theatre buttons (no English text in the base game). Also the names of the two designer seats the hidden research_production category still lists (industrial_concern, tank_manufacturer): the idea tags override carries their slot lines, so the text scan reaches them, and the base game's words for them are not ZIN's (lead, 16 November 2026). Staged by modules/ui_chancery.mjs as the replace file localisation/replace/00_zin_court_windows_l_english.yml, as they take over base game keys.",
+  "entries": {
+   "FACTION_UNLOCK_BUTTON": "Open for £faction_initiative_texticon£ $VALUE$",
+   "FACTION_UPGRADE_DOCTRINE": "Shared Arts of War",
+   "REQUEST_FACTION_MANPOWER": "Ask the League for Garrisons",
+   "REQUEST_FACTION_MANPOWER_BUTTON": "Ask for Garrisons",
+   "ADD_FACTION_THEATER_BUTTON": "Raise a League Theatre",
+   "FACTION_CREATE_THEATER_BUTTON": "Raise a League Theatre",
+   "industrial_concern": "Guild Patron",
+   "tank_manufacturer": "Wainwright of the Host",
+   "zin_league_tab_goals": "Goals",
+   "zin_league_tab_rules": "Rules",
+   "zin_league_tab_study": "Study",
+   "zin_league_tab_campaigns": "War",
+   "zin_league_tab_intrigue": "Intrigue",
+   "ZIN_CAPTAINS_TACTIC": "Tactics"
+  }
+ }
+}

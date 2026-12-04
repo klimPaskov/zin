@@ -1,0 +1,721 @@
+{
+  "asset_id": "flags_v3.TOL_crown",
+  "family": "flag",
+  "generated_at": "2026-11-28T12:16:10Z",
+  "last_install": {
+    "approval_id": "apr-c1b57635ae82c7da",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/TOL_crown.tga",
+        "pixels_sha256": "93d1a1066ea3538862c12f6cedf85f3aea183c70e9e93d9eb959fdfc30dbfde3",
+        "sha256": "8f4ede20d3034c98f5a64e1e0619130f340385f0596aef93bbb593ace8a4f7de"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/TOL_crown.tga",
+        "pixels_sha256": "a2120750a2fe4ddc81dc68d4f543640ac4422ab394e0bad2084869752630d153",
+        "sha256": "9811a7679ab0648bee58212752410309e51c793e82188651a2cb8fb044e60273"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/TOL_crown.tga",
+        "pixels_sha256": "5a73b31f86e10cea5861b0aa5b1ceb283c669e15fd66043a0a1ba7d918926e45",
+        "sha256": "dd05297eeecf8e746af7b55d2ac0e36da2dd10cbc836b949a0beefbbef875417"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.TOL_fascism-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.TOL_crown",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "1f92157801319223f6b5aed40f176b03502c31c0196f1a6ad34c9d1f7eab77ba",
+        "plan_id": "plan-1f92157801319223",
+        "provider": "chatgpt_login"
+      },
+      "hash": "bfbbce57a0ebfd1c4bb5704c9a41ee79219306db4c46a34d7d31f44bd40eb1a7",
+      "kind": "plan_created",
+      "prev": "75e3f571347b52e3caac746576e242c3e556dceea67d9b601004cbe3b1cb16a1",
+      "seq": 30488,
+      "ts": "2026-11-27T17:09:23Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.TOL_crown",
+      "data": {
+        "asset_id": "flags_v3.TOL_crown",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-TOL_fascism-v1",
+        "job_id": "job-9174168234df",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Dominion flag of Tolhon, a realm of Leren sea-kings and the free crowns of the North, painted in the manner of Norse and Danish banners and carved prows (Urnes style, 11th-14th century). Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. The flag: A dark-blue banner; one large sea-cream crown set over a large litany-red round shield..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "2436395f0a29c22a86ec69d739b2df15f3e343d77240f9b0406329d0a18e4a3e",
+        "template": {
+          "asset": "TOL_crown",
+          "asset_id": "flags_v3.TOL_crown",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-TOL_fascism-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "1f92157801319223f6b5aed40f176b03502c31c0196f1a6ad34c9d1f7eab77ba",
+          "plan_id": "plan-1f92157801319223",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "ced8b4ab628372b2a63793c794dca090d67c4d06939f36f0a945ef5c46543ea4",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/scottish_lion_banner_manuscript.jpg",
+              "role": "style_anchor",
+              "sha256": "e304ac6166fe2d14c7fed7fc3f01ff4e4d5b7264ae1b9e4c32d66c3ce94afc3d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/jelling_stone_1.jpg",
+              "role": "style_anchor",
+              "sha256": "8fb47a03bf1fc8560edc7c9868ba6b70097dea3e4a9296dd3285b2173d48d485"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/jelling_stone_2.jpg",
+              "role": "style_anchor",
+              "sha256": "75ba7532023bac1b559fee9abb3e7fc617e425c8738bc0908f38e237c318d5aa"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/urnes_carving_portal.jpg",
+              "role": "style_anchor",
+              "sha256": "d818beec012eae6b40f683822185798bfe8957fcc540f2a5d150a01f5363cb3a"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/urnes_relief.jpg",
+              "role": "style_anchor",
+              "sha256": "9e0951f5def36a3c570b36c1e20e30eb0e13a6456cac8337d2e665d60554165d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/bayeux_norse_ship_scene06.png",
+              "role": "style_anchor",
+              "sha256": "3dc28590a7cf2015c0b732566955cccb93fda5460ac24b5864a9892748eee4ce"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/oseberg_textile_fragment.jpg",
+              "role": "style_anchor",
+              "sha256": "c5325f4fa22ec748cfa6d87650644ffe2e32830da3db17325d938ac5581350e5"
+            }
+          ],
+          "request_hash": "2436395f0a29c22a86ec69d739b2df15f3e343d77240f9b0406329d0a18e4a3e",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "03b6c1fe713bc2e99508e4193121de7ae05ff29078bf30cd8795e7622274c08c",
+      "kind": "job_intent",
+      "prev": "4df5f2baa6c2cb0715fa51b73b1072c38f775b2cc3f38c1f1fff1cd47f947426",
+      "seq": 30492,
+      "ts": "2026-11-27T17:09:27Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_fascism-v1",
+      "asset_id": "flags_v3.TOL_crown",
+      "data": {
+        "asset": "TOL_crown",
+        "asset_id": "flags_v3.TOL_crown",
+        "candidate_id": "flags_v3.TOL_fascism-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-TOL_fascism-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: low; image background: opaque; image output_format: png; revised prompt: Create exactly one HOI4-style national flag image, wide 3:2 horizontal full-bleed rectangle, viewed perfectly flat and straight on, edge to edge. Entire field is a rich deep dark sea-blue, absolutely uniform with no texture, no folds, no border, no pole, no shadow, no margins, no scene. Center a single large heraldic round shield in litany/crimson red, about 43% of flag height, with bold simple silhouette and a thin darker red hand-drawn outline. Set directly above and slightly overlapping its upper edge a large sea-cream medieval crown, broad and highly readable, around 35% of flag width: open circlet with three tall fleur-de-lis-like prongs and two smaller points, outlined in dark blue/brown, restrained ornamental Urnes-style interlacing curls and carved-prow flowing curves on the crown and shield, kept bold enough to read tiny. Crown must sit over shield, both clearly distinct and large. Medieval Norse/Danish banner and manuscript heraldry, lively varying hand-drawn contours, flat rich colors, only slight painted modeling, crisp clean forms, authentic 11th-14th century Scandinavian decorative stylization, not modern vector clip art. No birds, fish, crescents, letters, numbers, extra symbols, other objects, cloth texture, parchment, weathering, grey, or aged colors.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/TOL_fascism-v1.png",
+        "pixels_sha256": "548e6215c897187d79bc3be74d7e42b997fd4f4114cd6ecca6b0e0f8b4e042fe",
+        "plan_hash": "1f92157801319223f6b5aed40f176b03502c31c0196f1a6ad34c9d1f7eab77ba",
+        "plan_id": "plan-1f92157801319223",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "ced8b4ab628372b2a63793c794dca090d67c4d06939f36f0a945ef5c46543ea4",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_0240a7e30dd68d5f016b09b948d0cc87d2bd263a27dcd888ee",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/scottish_lion_banner_manuscript.jpg",
+            "role": "style_anchor",
+            "sha256": "e304ac6166fe2d14c7fed7fc3f01ff4e4d5b7264ae1b9e4c32d66c3ce94afc3d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/jelling_stone_1.jpg",
+            "role": "style_anchor",
+            "sha256": "8fb47a03bf1fc8560edc7c9868ba6b70097dea3e4a9296dd3285b2173d48d485"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/jelling_stone_2.jpg",
+            "role": "style_anchor",
+            "sha256": "75ba7532023bac1b559fee9abb3e7fc617e425c8738bc0908f38e237c318d5aa"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/urnes_carving_portal.jpg",
+            "role": "style_anchor",
+            "sha256": "d818beec012eae6b40f683822185798bfe8957fcc540f2a5d150a01f5363cb3a"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/urnes_relief.jpg",
+            "role": "style_anchor",
+            "sha256": "9e0951f5def36a3c570b36c1e20e30eb0e13a6456cac8337d2e665d60554165d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/bayeux_norse_ship_scene06.png",
+            "role": "style_anchor",
+            "sha256": "3dc28590a7cf2015c0b732566955cccb93fda5460ac24b5864a9892748eee4ce"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/oseberg_textile_fragment.jpg",
+            "role": "style_anchor",
+            "sha256": "c5325f4fa22ec748cfa6d87650644ffe2e32830da3db17325d938ac5581350e5"
+          }
+        ],
+        "request_hash": "2436395f0a29c22a86ec69d739b2df15f3e343d77240f9b0406329d0a18e4a3e",
+        "sha256": "a0920a6ee27ea11d5895087b1092385af2a124df6f09a0cb2822d70a4f9826ee",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 9772,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 301,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 10073
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "0a0db921b9e1d0afe9c280099e921761c18cd3522ee489bb59b07e1b7889bf82",
+      "kind": "generated",
+      "prev": "ea156336a5b3a9d1723c86ef0fad64cd2b605d2712196355ed1d36392067ea9d",
+      "seq": 30541,
+      "ts": "2026-11-27T17:11:19Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_fascism-v1",
+      "asset_id": "flags_v3.TOL_crown",
+      "data": {
+        "candidate_id": "flags_v3.TOL_fascism-v1",
+        "job_id": "job-9174168234df",
+        "outcome": "completed"
+      },
+      "hash": "9ce0b44a2f82ac406b8b5a80904706d2a4563287bfb79dec6d1734fba3f83300",
+      "kind": "job_ended",
+      "prev": "0a0db921b9e1d0afe9c280099e921761c18cd3522ee489bb59b07e1b7889bf82",
+      "seq": 30542,
+      "ts": "2026-11-27T17:11:19Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_fascism-v1-p1",
+      "asset_id": "flags_v3.TOL_crown",
+      "data": {
+        "artifact_id": "flags_v3.TOL_fascism-v1-p1",
+        "asset_id": "flags_v3.TOL_crown",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/TOL_fascism-v1-p1_medium.png",
+            "pixels_sha256": "a2120750a2fe4ddc81dc68d4f543640ac4422ab394e0bad2084869752630d153",
+            "sha256": "1846e17cc04668ddefb11efc535f47ceb2dd20d1d6d94d5594b79b77cdcb4796",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/TOL_fascism-v1-p1_small.png",
+            "pixels_sha256": "5a73b31f86e10cea5861b0aa5b1ceb283c669e15fd66043a0a1ba7d918926e45",
+            "sha256": "23c4ea75a8888fd170fbc79c6bfd2d7a51e8512d0039e8bcbad280524e80b534",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/TOL_fascism-v1-p1.png",
+        "pixels_sha256": "93d1a1066ea3538862c12f6cedf85f3aea183c70e9e93d9eb959fdfc30dbfde3",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "548e6215c897187d79bc3be74d7e42b997fd4f4114cd6ecca6b0e0f8b4e042fe",
+              "name": "flag_ladder",
+              "output_sha256": "93d1a1066ea3538862c12f6cedf85f3aea183c70e9e93d9eb959fdfc30dbfde3"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "0f03a36dda35343e952220f4b3b6dbe28565fc00b2e34dfedcc75541c4d2c81d",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.TOL_fascism-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "548e6215c897187d79bc3be74d7e42b997fd4f4114cd6ecca6b0e0f8b4e042fe",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "548e6215c897187d79bc3be74d7e42b997fd4f4114cd6ecca6b0e0f8b4e042fe",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "649d3cc44e5f902f4ab23aa26828dab0fc164663eaa66fd1f1759bc20f70c597",
+      "kind": "processed",
+      "prev": "8edd99f396e926caa32131037f372d02024942998d82143f02a16fa2cdd8addb",
+      "seq": 30546,
+      "ts": "2026-11-27T17:11:20Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_fascism-v1-p1",
+      "asset_id": "flags_v3.TOL_crown",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "hue_blue",
+                  "z": 2.194
+                },
+                {
+                  "dimension": "lab_l_mean",
+                  "z": -1.618
+                },
+                {
+                  "dimension": "outline_presence",
+                  "z": 1.556
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 0.966
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 0.97, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "2ef21d6d316ed49e40e4c2d6baa13c6318ed1ece306ae7a594afd7b0447265a7",
+        "status": "pass",
+        "target": "flags_v3.TOL_fascism-v1-p1",
+        "warnings": 0
+      },
+      "hash": "79b80a7fe6464cb932533faf34e517b9bc6329f3033335038d6329e6d322cfb8",
+      "kind": "validated",
+      "prev": "737988c5a9d47cf039b704b610d407887e8f674f12b98d579ac7d3e352687791",
+      "seq": 30550,
+      "ts": "2026-11-27T17:11:26Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_fascism-v1-p1",
+      "asset_id": "flags_v3.TOL_crown",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "2ef21d6d316ed49e40e4c2d6baa13c6318ed1ece306ae7a594afd7b0447265a7",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_TOL_fascism-v1-p1-preview-v1.png",
+        "sheet_sha256": "ca9a71fb77826b1e14c0e8eb71fb0f0c89cfee8388f48b8d85a858351d55adbb",
+        "target": "flags_v3.TOL_fascism-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "7e0d15092a02dc16363f82521183d84f35e3925609a864540a635e7a3b7f3884",
+      "kind": "previewed",
+      "prev": "8a86c1548a5f1d7bab91b3cf84dbfe0b011f3eb2978c40c0d9fe03091b1d2762",
+      "seq": 52057,
+      "ts": "2026-11-28T09:07:51Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_fascism-v1-p1",
+      "asset_id": "flags_v3.TOL_crown",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-6f86393bbdf397f7",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "2ef21d6d316ed49e40e4c2d6baa13c6318ed1ece306ae7a594afd7b0447265a7",
+        "target": "flags_v3.TOL_fascism-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "cbd56b10c183dfe33b6f992886679616d46581de459f1d263bb0a762da909e1d",
+      "kind": "reviewed",
+      "prev": "7e0d15092a02dc16363f82521183d84f35e3925609a864540a635e7a3b7f3884",
+      "seq": 52058,
+      "ts": "2026-11-28T09:07:54Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_fascism-v1-p1",
+      "asset_id": "flags_v3.TOL_crown",
+      "data": {
+        "approval_id": "apr-6f86393bbdf397f7",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/TOL_crown.tga",
+            "pixels_sha256": "93d1a1066ea3538862c12f6cedf85f3aea183c70e9e93d9eb959fdfc30dbfde3",
+            "sha256": "8f4ede20d3034c98f5a64e1e0619130f340385f0596aef93bbb593ace8a4f7de"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/TOL_crown.tga",
+            "pixels_sha256": "a2120750a2fe4ddc81dc68d4f543640ac4422ab394e0bad2084869752630d153",
+            "sha256": "9811a7679ab0648bee58212752410309e51c793e82188651a2cb8fb044e60273"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/TOL_crown.tga",
+            "pixels_sha256": "5a73b31f86e10cea5861b0aa5b1ceb283c669e15fd66043a0a1ba7d918926e45",
+            "sha256": "dd05297eeecf8e746af7b55d2ac0e36da2dd10cbc836b949a0beefbbef875417"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.TOL_fascism-v1-p1"
+      },
+      "hash": "17ea6844db1b61956e4b4eccbcd7db9d4f88ae995a36e380eaa45c16460bf3fc",
+      "kind": "installed",
+      "prev": "6183aa85fc89fb0bb48957c35ee1b17302adf0f3ff464bd0c7b7b1cca04c2432",
+      "seq": 52077,
+      "ts": "2026-11-28T09:13:50Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_fascism-v1-p1",
+      "asset_id": "flags_v3.TOL_crown",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "2ef21d6d316ed49e40e4c2d6baa13c6318ed1ece306ae7a594afd7b0447265a7",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_TOL_fascism-v1-p1-preview-v2.png",
+        "sheet_sha256": "ca9a71fb77826b1e14c0e8eb71fb0f0c89cfee8388f48b8d85a858351d55adbb",
+        "target": "flags_v3.TOL_fascism-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "9ac53c047218645c6f5c1115abc0eede1f418bf1c8ccec867d43f3a24deaff24",
+      "kind": "previewed",
+      "prev": "698ad104399a7070f3462a17df2ccde0fa2fb835abc3c4c8fc4f09817b35526e",
+      "seq": 52175,
+      "ts": "2026-11-28T12:12:38Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_fascism-v1-p1",
+      "asset_id": "flags_v3.TOL_crown",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-c1b57635ae82c7da",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "2ef21d6d316ed49e40e4c2d6baa13c6318ed1ece306ae7a594afd7b0447265a7",
+        "target": "flags_v3.TOL_fascism-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "738697f6d491a48cec76a6cdb68a95dcbd2a38d00e3042f3a386b7e5e70ef924",
+      "kind": "reviewed",
+      "prev": "9ac53c047218645c6f5c1115abc0eede1f418bf1c8ccec867d43f3a24deaff24",
+      "seq": 52176,
+      "ts": "2026-11-28T12:12:41Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_fascism-v1-p1",
+      "asset_id": "flags_v3.TOL_crown",
+      "data": {
+        "approval_id": "apr-c1b57635ae82c7da",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/TOL_crown.tga",
+            "pixels_sha256": "93d1a1066ea3538862c12f6cedf85f3aea183c70e9e93d9eb959fdfc30dbfde3",
+            "sha256": "8f4ede20d3034c98f5a64e1e0619130f340385f0596aef93bbb593ace8a4f7de"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/TOL_crown.tga",
+            "pixels_sha256": "a2120750a2fe4ddc81dc68d4f543640ac4422ab394e0bad2084869752630d153",
+            "sha256": "9811a7679ab0648bee58212752410309e51c793e82188651a2cb8fb044e60273"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/TOL_crown.tga",
+            "pixels_sha256": "5a73b31f86e10cea5861b0aa5b1ceb283c669e15fd66043a0a1ba7d918926e45",
+            "sha256": "dd05297eeecf8e746af7b55d2ac0e36da2dd10cbc836b949a0beefbbef875417"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.TOL_fascism-v1-p1"
+      },
+      "hash": "6cd4177f1df718bd258a9119b118ea5a93fe8f510dba965df3b72b9d42cca306",
+      "kind": "installed",
+      "prev": "7667a616e812071e09e2905d3e2fe417b499cf6d158557c2cae3650d2791c52f",
+      "seq": 52192,
+      "ts": "2026-11-28T12:16:09Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

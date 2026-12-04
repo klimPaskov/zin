@@ -1,0 +1,232 @@
+{
+ "id": "k82-05",
+ "grid": [
+  5,
+  5
+ ],
+ "model": "gpt-6-luna",
+ "provider": "chatgpt_login",
+ "candidate": "interface_pictograms.sheet_k82_05-v1",
+ "artifact": "interface_pictograms.sheet_k82_05-v1-p1",
+ "processed": "docs/assets/interface_pictograms/processed_png/sheet_k82_05-v1-p1.png",
+ "sha256": "220338399883784be2cf1d68fdc7908054e55e749633fea2e48ffdb4beb25ac0",
+ "providerRequest": "resp_02f3057e2fa7990c016aeda560716887d2bb1471f78272bdfd",
+ "idempotencyKey": "k82-sheet-05",
+ "anchors": [
+  "art/source/ui/reskin/icons-w4-war.png",
+  "art/source/ui/reskin/icons-w4-host.png",
+  "art/source/ui/reskin/ui-chrome-chancery.png",
+  "art/source/ui/pictograms/sheets/k82-02.png",
+  "art/source/ui/pictograms/sheets/k82-04.png"
+ ],
+ "approval": "apr-f249d1e52b8d8e04",
+ "reviewer": "claude-k82-pictograms",
+ "reviewedAt": "2026-11-06T10:09:39.000Z",
+ "cells": [
+  {
+   "key": "order_fallback",
+   "subject": "a bold bronze arrow bending back in a tight U-turn, open-ended"
+  },
+  {
+   "key": "reach_far",
+   "subject": "a war banner with three bold bronze chevrons behind it pointing back"
+  },
+  {
+   "key": "reach_medium",
+   "subject": "a war banner with two bold bronze chevrons behind it pointing back"
+  },
+  {
+   "key": "tablets_copy",
+   "subject": "two stacked wax writing tablets"
+  },
+  {
+   "key": "sky_new_wing",
+   "subject": "a winged beast with a small green plus mark"
+  },
+  {
+   "key": "merge_arrows",
+   "subject": "two bronze arrows meeting point to point from both sides at one spot"
+  },
+  {
+   "key": "tablets_shuffle",
+   "subject": "three wax tablets fanned out like a shuffled hand"
+  },
+  {
+   "key": "tablet_split",
+   "subject": "a wax tablet cut in two by a diagonal stroke"
+  },
+  {
+   "key": "arrow_pair",
+   "subject": "a pair of broad bronze arrows side by side, one pointing left and one pointing right"
+  },
+  {
+   "key": "sky_red",
+   "subject": "a winged beast in flight drawn in red"
+  },
+  {
+   "key": "sky_amber",
+   "subject": "a winged beast in flight drawn in amber"
+  },
+  {
+   "key": "sky_green",
+   "subject": "a winged beast in flight drawn in green"
+  },
+  {
+   "key": "arrow_up",
+   "subject": "a broad bronze arrow pointing up"
+  },
+  {
+   "key": "sky_groom",
+   "subject": "a groom leading a winged beast by its bridle"
+  },
+  {
+   "key": "repair_off",
+   "subject": "an anchor with a mallet, struck through by a broad red bar"
+  },
+  {
+   "key": "repair_low",
+   "subject": "an anchor with a mallet and a small red pennant"
+  },
+  {
+   "key": "repair_mid",
+   "subject": "an anchor with a mallet and a small amber pennant"
+  },
+  {
+   "key": "repair_high",
+   "subject": "an anchor with a mallet and a small green pennant"
+  },
+  {
+   "key": "air_doctrine_quill",
+   "subject": "a winged beast above a long feather quill"
+  },
+  {
+   "key": "corps_air_rider",
+   "subject": "a winged beast with a rider in flight, side view"
+  },
+  {
+   "key": "corps_air_doctrine",
+   "subject": "a winged beast beside a carved wooden war-table marker"
+  },
+  {
+   "key": "spirit_air_massed",
+   "subject": "five winged beasts flying in a wedge"
+  },
+  {
+   "key": "spirit_air_reach",
+   "subject": "a winged beast soaring over a mountain peak"
+  },
+  {
+   "key": "spirit_air_theory",
+   "subject": "an open tome with a winged beast drawn on its page"
+  },
+  {
+   "key": "spirit_air_veterans",
+   "subject": "a scarred old winged beast resting, its rider beside it"
+  }
+ ],
+ "reject": [
+  "reach_medium"
+ ],
+ "textures": {
+  "gfx/interface/unitcontrol/order_draw_fallback_btn.dds": [
+   "order_fallback",
+   [
+    "plate_select",
+    "order_fallback"
+   ]
+  ],
+  "gfx/interface/unitcontrol/proximity_far.dds": [
+   [
+    "plate_select",
+    "reach_far"
+   ],
+   "reach_far"
+  ],
+  "gfx/interface/air_base_copy_btn.dds": [
+   "tablets_copy"
+  ],
+  "gfx/interface/air_base_create_new_btn.dds": [
+   "sky_new_wing"
+  ],
+  "gfx/interface/airview/add_new_air_group.dds": [
+   "sky_new_wing"
+  ],
+  "gfx/interface/air_base_merge_btn.dds": [
+   "merge_arrows"
+  ],
+  "gfx/interface/air_base_reorganize_btn.dds": [
+   "tablets_shuffle"
+  ],
+  "gfx/interface/air_base_split_btn.dds": [
+   "tablet_split"
+  ],
+  "gfx/interface/strategicair/split_btn.dds": [
+   "tablet_split"
+  ],
+  "gfx/interface/unitcontrol/arrows.dds": [
+   "arrow_pair"
+  ],
+  "gfx/interface/air_detection_strip.dds": [
+   "sky_red",
+   "sky_amber",
+   "sky_green"
+  ],
+  "gfx/interface/air_mission_efficiency_strip.dds": [
+   "sky_red",
+   "sky_amber",
+   "sky_green",
+   "sky_red",
+   "sky_amber",
+   "sky_green"
+  ],
+  "gfx/interface/mapicons/mapicon_air_mission_icon_more_ground_crews.dds": [
+   "sky_groom"
+  ],
+  "gfx/interface/navalrepairview/btn_dockyard_repair_states.dds": [
+   "repair_off",
+   "repair_low",
+   "repair_mid",
+   "repair_high"
+  ],
+  "gfx/interface/navalrepairview/btn_ally_dockyard_repair_states.dds": [
+   "repair_off",
+   "repair_high"
+  ],
+  "gfx/interface/officer_corp/air_doctrine.dds": [
+   "air_doctrine_quill"
+  ],
+  "gfx/interface/officer_corp/officer_corp_air_banner_icon.dds": [
+   "corps_air_rider"
+  ],
+  "gfx/interface/officer_corp/officer_corp_air_doctrine_banner_icon.dds": [
+   "corps_air_doctrine"
+  ],
+  "gfx/interface/officer_corp/spirits/spirit_idea_air_massed_strike.dds": [
+   "spirit_air_massed"
+  ],
+  "gfx/interface/officer_corp/spirits/spirit_idea_air_power_projection.dds": [
+   "spirit_air_reach"
+  ],
+  "gfx/interface/officer_corp/spirits/spirit_idea_air_theory.dds": [
+   "spirit_air_theory"
+  ],
+  "gfx/interface/officer_corp/spirits/spirit_idea_air_xp_reduction.dds": [
+   "spirit_air_veterans"
+  ],
+  "gfx/interface/mapicons/mapicon_air_training.dds": [
+   "mapicon_air_training"
+  ],
+  "gfx/interface/mapicons/mapicon_supply_airdrop.dds": [
+   "mapicon_supply_airdrop"
+  ],
+  "gfx/interface/operatives/departments/agency_airforce_department.dds": [
+   "agency_airforce_department"
+  ],
+  "gfx/interface/category_fighter.dds": [
+   "category_fighter"
+  ],
+  "gfx/interface/warning_icon_l.dds": [
+   "warning_icon_l"
+  ]
+ }
+}

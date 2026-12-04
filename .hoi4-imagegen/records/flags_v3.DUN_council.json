@@ -1,0 +1,721 @@
+{
+  "asset_id": "flags_v3.DUN_council",
+  "family": "flag",
+  "generated_at": "2026-11-28T12:49:49Z",
+  "last_install": {
+    "approval_id": "apr-d7af17a88a2062cd",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/DUN_council.tga",
+        "pixels_sha256": "0a4b07165980f42a666bccf18ea179200a30dd734e1bc7bc0c3b08a3062eea54",
+        "sha256": "3e07f49013b6af756d35d100e9efada34a8b25edf7071ef9c79abde384b5d88a"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/DUN_council.tga",
+        "pixels_sha256": "defec49ae02aafb2c1c0f7a06e89d6109fef64c969d362b985e46a924d305c85",
+        "sha256": "529ddb33f66c1f27dae24287525250d12f35597478ac6bfa82fb51c6d413c3b4"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/DUN_council.tga",
+        "pixels_sha256": "f621a4db683ac7ddcbc3f56a59b9116e20b7412651fb12afded59d851e0d0acd",
+        "sha256": "2c74484dd2f56505784dfb893f35170a2a1131c8b0fd475e0cb503a405fbfd88"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.DUN_democratic-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.DUN_council",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "00f05243a80730b332b7811afcad6685f176202fe0557578675b0b27c1cb5ab5",
+        "plan_id": "plan-00f05243a80730b3",
+        "provider": "chatgpt_login"
+      },
+      "hash": "71f6c12b27f3fc34fba9b4d85c63bebb1b4190ce9cc1e01d9ae8a5df6f4bdc2e",
+      "kind": "plan_created",
+      "prev": "82d50a9ebd2bb7db97f43796d18ea964776de8dab97c062473d4092502d1edcf",
+      "seq": 28020,
+      "ts": "2026-11-27T16:09:27Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.DUN_council",
+      "data": {
+        "asset_id": "flags_v3.DUN_council",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-DUN_democratic-v1",
+        "job_id": "job-62f0f723af2e",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Light flag of Dun, a realm of The orc clans, painted in the manner of Scythian and Hunnic steppe animal art. Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. The flag: A bone-cream field with a broad volcano-red border of black Scythian scroll-coils. Two large black keys crossed over a red sea-gate tower..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "a6e356b38876e7f9fad0c39a997ab45fd6e9dda78c3559dd9a64dc2212bbd1e3",
+        "template": {
+          "asset": "DUN_council",
+          "asset_id": "flags_v3.DUN_council",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-DUN_democratic-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "00f05243a80730b332b7811afcad6685f176202fe0557578675b0b27c1cb5ab5",
+          "plan_id": "plan-00f05243a80730b3",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "85053c4a52fcffd92955c23c7219592676184f599373843e693205e0c79c351a",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/zafarnama_1436_china_campaign.jpg",
+              "role": "style_anchor",
+              "sha256": "2d9fb5f1d60f975f884c2c47a97a7412ba9910c0ddf04b6edb0bdbad62e0f862"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/zafarnama_1533_amlu_khan.jpg",
+              "role": "style_anchor",
+              "sha256": "1d44235123bcce9d399f43552ff24948ae295b315c9d1f941419a9740df4e2bc"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/mongol_banner_redraw_c1310.png",
+              "role": "style_anchor",
+              "sha256": "d5408fd94d45ed253a80999ec61e6449eb713244cdedd791c54ee94bacd87a95"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f022.jpg",
+              "role": "style_anchor",
+              "sha256": "947fb8c49de5ccb776300644b24c4560b43386429293f315d7ffb92b0c315adf"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f053.jpg",
+              "role": "style_anchor",
+              "sha256": "60fcb3c1bbbb3f793f9817eaeca7af53df1b359c2bc86a3bedce8a4461b7a0e1"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_flag_c1490_1701_redraw.png",
+              "role": "style_anchor",
+              "sha256": "aa2dbcb3ab8c0426892ee38f16f139824fcd93a2ea811d3d5653ff37497c640d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/golden_horde_catalan_1375.png",
+              "role": "style_anchor",
+              "sha256": "9a60b92828ca782f74ca99117544cfced8f94909c611be33f3fb1aeb059b98c1"
+            }
+          ],
+          "request_hash": "a6e356b38876e7f9fad0c39a997ab45fd6e9dda78c3559dd9a64dc2212bbd1e3",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "13d3ae6166ff5a7844d258d117a8a52acdbe91e517ca94ba73d1019dffeca162",
+      "kind": "job_intent",
+      "prev": "9d4a18204ef40f0b5f2b40460f967f393e03e6c5285b206fedd90c12a908e265",
+      "seq": 28025,
+      "ts": "2026-11-27T16:09:33Z"
+    },
+    {
+      "artifact_id": "flags_v3.DUN_democratic-v1",
+      "asset_id": "flags_v3.DUN_council",
+      "data": {
+        "asset": "DUN_council",
+        "asset_id": "flags_v3.DUN_council",
+        "candidate_id": "flags_v3.DUN_democratic-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": true,
+        "idempotency_key": "flags_v3-DUN_democratic-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1575x999; image quality: medium; image background: transparent; image output_format: png; revised prompt: Create exactly one Hearts of Iron IV style national flag, a flat straight-on full wide rectangle occupying the entire canvas edge-to-edge, no setting, margins, poles, folds, framing, shadow, cloth texture or perspective. Flag of the Light of Dun, realm of orc clans, in lively Scythian and Hunnic steppe animal-art manner, manuscript heraldic painting: confident hand-drawn outlines of varied weight, elegant stylized forms, flat rich color, tiny restrained painted modeling only. The complete field is bone-cream. A broad volcano-red border runs along all four edges; inside this red border, bold black Scythian scroll-coils and curled animal-like geometric steppe motifs, clearly visible but not cluttered. Centered composition: a large red sea-gate tower, stylized as a compact fortified harbor gate with two sturdy red towers and a central arched opening, distinctly readable, filled red with dark hand-inked contours and simple cream/black architectural details. Across it, two large black antique keys crossed diagonally in a clear X, bold unmistakable silhouettes with simple round bows and toothed shafts, foreground and spanning most of the central charge. The red tower and crossed keys both large and legible at tiny flag size. Keep all surfaces fully filled with named flag colors: bone-cream, volcano-red, black; no gray, no transparent holes/gaps, no other ground color. Strong simple heraldic contrast, centered balanced layout, excellent legibility at 41x26 and silhouette at 10x7 pixels. No letters, numbers, text, watermark, signature, birds, fish, crescents, scene, landscape, modern vector icon, clip-art, uniform heavy outline, damage, aging or parchment.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/DUN_democratic-v1.png",
+        "pixels_sha256": "7ae00fb4eefbc62552b2b5e827a920d105ecd135aa3569d025a6a9c7c7148b49",
+        "plan_hash": "00f05243a80730b332b7811afcad6685f176202fe0557578675b0b27c1cb5ab5",
+        "plan_id": "plan-00f05243a80730b3",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "85053c4a52fcffd92955c23c7219592676184f599373843e693205e0c79c351a",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_02aed14073703bba016b09ab4b08c887d2b95679282afa8dcb",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/zafarnama_1436_china_campaign.jpg",
+            "role": "style_anchor",
+            "sha256": "2d9fb5f1d60f975f884c2c47a97a7412ba9910c0ddf04b6edb0bdbad62e0f862"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/zafarnama_1533_amlu_khan.jpg",
+            "role": "style_anchor",
+            "sha256": "1d44235123bcce9d399f43552ff24948ae295b315c9d1f941419a9740df4e2bc"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/mongol_banner_redraw_c1310.png",
+            "role": "style_anchor",
+            "sha256": "d5408fd94d45ed253a80999ec61e6449eb713244cdedd791c54ee94bacd87a95"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f022.jpg",
+            "role": "style_anchor",
+            "sha256": "947fb8c49de5ccb776300644b24c4560b43386429293f315d7ffb92b0c315adf"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f053.jpg",
+            "role": "style_anchor",
+            "sha256": "60fcb3c1bbbb3f793f9817eaeca7af53df1b359c2bc86a3bedce8a4461b7a0e1"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_flag_c1490_1701_redraw.png",
+            "role": "style_anchor",
+            "sha256": "aa2dbcb3ab8c0426892ee38f16f139824fcd93a2ea811d3d5653ff37497c640d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/golden_horde_catalan_1375.png",
+            "role": "style_anchor",
+            "sha256": "9a60b92828ca782f74ca99117544cfced8f94909c611be33f3fb1aeb059b98c1"
+          }
+        ],
+        "request_hash": "a6e356b38876e7f9fad0c39a997ab45fd6e9dda78c3559dd9a64dc2212bbd1e3",
+        "sha256": "cbcbb88775b5fbc96a292300da4484667ced96fc9755e61d9f79487594bf2b56",
+        "size": [
+          1575,
+          999
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 12254,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 373,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 12627
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "5b0ef8ac548dbdb0f420aff6001bbacba25e4308cf822377585981a39aa6203b",
+      "kind": "generated",
+      "prev": "32dc830b869c6e3eab6c593f9ff3418ddf1d37844f7c6c727fa3dfb89252c703",
+      "seq": 28183,
+      "ts": "2026-11-27T16:13:09Z"
+    },
+    {
+      "artifact_id": "flags_v3.DUN_democratic-v1",
+      "asset_id": "flags_v3.DUN_council",
+      "data": {
+        "candidate_id": "flags_v3.DUN_democratic-v1",
+        "job_id": "job-62f0f723af2e",
+        "outcome": "completed"
+      },
+      "hash": "be6aca780d20435fe3155cfdc4d9c15798ff5b04cf788a939bf7918023f9df35",
+      "kind": "job_ended",
+      "prev": "5b0ef8ac548dbdb0f420aff6001bbacba25e4308cf822377585981a39aa6203b",
+      "seq": 28184,
+      "ts": "2026-11-27T16:13:09Z"
+    },
+    {
+      "artifact_id": "flags_v3.DUN_democratic-v1-p1",
+      "asset_id": "flags_v3.DUN_council",
+      "data": {
+        "artifact_id": "flags_v3.DUN_democratic-v1-p1",
+        "asset_id": "flags_v3.DUN_council",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/DUN_democratic-v1-p1_medium.png",
+            "pixels_sha256": "defec49ae02aafb2c1c0f7a06e89d6109fef64c969d362b985e46a924d305c85",
+            "sha256": "43166f3b9a05f6089e50099f14d0468989cdb1ce481f11ca15eb8a3c3f131552",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/DUN_democratic-v1-p1_small.png",
+            "pixels_sha256": "f621a4db683ac7ddcbc3f56a59b9116e20b7412651fb12afded59d851e0d0acd",
+            "sha256": "dd0dc77af4987c5a690a5cfbeba0522bfef35adcf3fa26fda3fceaa6c9475265",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/DUN_democratic-v1-p1.png",
+        "pixels_sha256": "0a4b07165980f42a666bccf18ea179200a30dd734e1bc7bc0c3b08a3062eea54",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "a3a42e4729c20d7a858fe3b054699c0be46900632e2bb1a50401edb9647af0e1",
+              "name": "flag_ladder",
+              "output_sha256": "0a4b07165980f42a666bccf18ea179200a30dd734e1bc7bc0c3b08a3062eea54"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "9a3f2b749446dbf9b3123d05026bef8dcc8632fcbb1043461750374c60902d1f",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.DUN_democratic-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "7ae00fb4eefbc62552b2b5e827a920d105ecd135aa3569d025a6a9c7c7148b49",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "a3a42e4729c20d7a858fe3b054699c0be46900632e2bb1a50401edb9647af0e1",
+            "output_size": [
+              1575,
+              999
+            ]
+          }
+        ]
+      },
+      "hash": "dbc778593e6834c368d620b4970d79273f2f74026d427d57bea8e9e06b0091bb",
+      "kind": "processed",
+      "prev": "0316ec8f04ad1eef8ed1395a38da9e0a30f417e09382a0a38914d4b21316aaa2",
+      "seq": 30202,
+      "ts": "2026-11-27T17:04:12Z"
+    },
+    {
+      "artifact_id": "flags_v3.DUN_democratic-v1-p1",
+      "asset_id": "flags_v3.DUN_council",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "edge_density",
+                  "z": 4.364
+                },
+                {
+                  "dimension": "hue_red",
+                  "z": 1.293
+                },
+                {
+                  "dimension": "hue_yellow",
+                  "z": 1.097
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.229
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.23, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "f715448d9ee9d771b1cd9b95e1fda4858e42b36ec72a0c92cf49d071eb093103",
+        "status": "pass",
+        "target": "flags_v3.DUN_democratic-v1-p1",
+        "warnings": 0
+      },
+      "hash": "3dbd51637cf4eb32f1778e62523f2d21d55198a2b2aa9c2c5ee6921c9245c92e",
+      "kind": "validated",
+      "prev": "6295909692da96ba137fe41fbdb2d7b272472ba59827d601a8c5da029c6737d1",
+      "seq": 30207,
+      "ts": "2026-11-27T17:04:17Z"
+    },
+    {
+      "artifact_id": "flags_v3.DUN_democratic-v1-p1",
+      "asset_id": "flags_v3.DUN_council",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "f715448d9ee9d771b1cd9b95e1fda4858e42b36ec72a0c92cf49d071eb093103",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_DUN_democratic-v1-p1-preview-v1.png",
+        "sheet_sha256": "139d0a9716043e752695e79830406e08351c0d9cf96f4e654e68a28e10f0f398",
+        "target": "flags_v3.DUN_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "f84de6e5899f5608383205a4a8473eb0b641f112a49bb4206f66d3160f517989",
+      "kind": "previewed",
+      "prev": "c259a9037bbdd9bacff083208b0e1ed7a6fc6f6878999d11507442f596379ec3",
+      "seq": 39519,
+      "ts": "2026-11-27T20:49:21Z"
+    },
+    {
+      "artifact_id": "flags_v3.DUN_democratic-v1-p1",
+      "asset_id": "flags_v3.DUN_council",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-0e8cae2c4bfc54f2",
+        "family": "flag",
+        "notes": "flags v3, page check passed",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "f715448d9ee9d771b1cd9b95e1fda4858e42b36ec72a0c92cf49d071eb093103",
+        "target": "flags_v3.DUN_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "a7650243b25902becef0695346ea8297efb822a2592e8fafec59ee058cbfd7a7",
+      "kind": "reviewed",
+      "prev": "20e7150db4e4f5a5ac211e84d92de414ca3493637830ca7ab335a357b53c419a",
+      "seq": 39522,
+      "ts": "2026-11-27T20:49:25Z"
+    },
+    {
+      "artifact_id": "flags_v3.DUN_democratic-v1-p1",
+      "asset_id": "flags_v3.DUN_council",
+      "data": {
+        "approval_id": "apr-0e8cae2c4bfc54f2",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/DUN_council.tga",
+            "pixels_sha256": "0a4b07165980f42a666bccf18ea179200a30dd734e1bc7bc0c3b08a3062eea54",
+            "sha256": "3e07f49013b6af756d35d100e9efada34a8b25edf7071ef9c79abde384b5d88a"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/DUN_council.tga",
+            "pixels_sha256": "defec49ae02aafb2c1c0f7a06e89d6109fef64c969d362b985e46a924d305c85",
+            "sha256": "529ddb33f66c1f27dae24287525250d12f35597478ac6bfa82fb51c6d413c3b4"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/DUN_council.tga",
+            "pixels_sha256": "f621a4db683ac7ddcbc3f56a59b9116e20b7412651fb12afded59d851e0d0acd",
+            "sha256": "2c74484dd2f56505784dfb893f35170a2a1131c8b0fd475e0cb503a405fbfd88"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.DUN_democratic-v1-p1"
+      },
+      "hash": "d3f77b69a63238ddfdfc04f8653795f1cf124928553286a27484922ab3fea690",
+      "kind": "installed",
+      "prev": "66adbd9dc7e49c6bad58089991eb82fcb86fb81a883f50978593ada92bd7dc53",
+      "seq": 39577,
+      "ts": "2026-11-27T20:50:46Z"
+    },
+    {
+      "artifact_id": "flags_v3.DUN_democratic-v1-p1",
+      "asset_id": "flags_v3.DUN_council",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "f715448d9ee9d771b1cd9b95e1fda4858e42b36ec72a0c92cf49d071eb093103",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_DUN_democratic-v1-p1-preview-v2.png",
+        "sheet_sha256": "139d0a9716043e752695e79830406e08351c0d9cf96f4e654e68a28e10f0f398",
+        "target": "flags_v3.DUN_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "bb6be4de9db408047974aec10bc4761beb7e33b7cd3db315ed87024910c5421f",
+      "kind": "previewed",
+      "prev": "02068bf876ae333170a6df237291b6eeabde4e33d760fe344005978dc84ae38f",
+      "seq": 52346,
+      "ts": "2026-11-28T12:46:12Z"
+    },
+    {
+      "artifact_id": "flags_v3.DUN_democratic-v1-p1",
+      "asset_id": "flags_v3.DUN_council",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-d7af17a88a2062cd",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "f715448d9ee9d771b1cd9b95e1fda4858e42b36ec72a0c92cf49d071eb093103",
+        "target": "flags_v3.DUN_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "4002ccf77983c899cd9f975baa5c4844503cd724dd1a248713e1d7719e663ce7",
+      "kind": "reviewed",
+      "prev": "bb6be4de9db408047974aec10bc4761beb7e33b7cd3db315ed87024910c5421f",
+      "seq": 52347,
+      "ts": "2026-11-28T12:46:15Z"
+    },
+    {
+      "artifact_id": "flags_v3.DUN_democratic-v1-p1",
+      "asset_id": "flags_v3.DUN_council",
+      "data": {
+        "approval_id": "apr-d7af17a88a2062cd",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/DUN_council.tga",
+            "pixels_sha256": "0a4b07165980f42a666bccf18ea179200a30dd734e1bc7bc0c3b08a3062eea54",
+            "sha256": "3e07f49013b6af756d35d100e9efada34a8b25edf7071ef9c79abde384b5d88a"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/DUN_council.tga",
+            "pixels_sha256": "defec49ae02aafb2c1c0f7a06e89d6109fef64c969d362b985e46a924d305c85",
+            "sha256": "529ddb33f66c1f27dae24287525250d12f35597478ac6bfa82fb51c6d413c3b4"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/DUN_council.tga",
+            "pixels_sha256": "f621a4db683ac7ddcbc3f56a59b9116e20b7412651fb12afded59d851e0d0acd",
+            "sha256": "2c74484dd2f56505784dfb893f35170a2a1131c8b0fd475e0cb503a405fbfd88"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.DUN_democratic-v1-p1"
+      },
+      "hash": "76bb6f10880ac0efd4109ed2da0c3822dbebdf9d6b06a4180f1373a82a6a3862",
+      "kind": "installed",
+      "prev": "913e09a3dc195398f4acd6b53f7ad02d05b59be969c4020c47358f858ce7b6dd",
+      "seq": 52363,
+      "ts": "2026-11-28T12:49:48Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

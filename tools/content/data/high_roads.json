@@ -1,0 +1,52 @@
+{
+ "version": 1,
+ "spec": "docs/design/high_roads.md",
+ "decision": "K100 (docs/specs/INTEGRATION_DECISIONS.md): there are no trains in Aoaz; the engine's railways are the High Roads and are drawn as roads.",
+ "unseenEntity": "zin_high_road_unseen_entity",
+ "hiddenBuildingModels": [
+  { "building": "supply_node", "why": "the supply hub's station model (vanilla entity building_supply_node, supply_station_mesh). ZIN's override of gfx/entities/buildings.asset (modules/vanilla_removal.mjs) puts that entity on the engine's empty mesh. The building keeps its show_on_map: without it the engine reads every map/buildings.txt row as a spawn point and logs 'mesh entity doesn't exist: supply_node' once per row (12,139 lines on the 1.20.1 boot of 27 November 2026). A second entity of vanilla's name only logged 'Duplicate of building_supply_node added to entity system'." }
+ ],
+ "graphicsDefines": [
+  { "key": "RAILWAY_BRIDGE_ENTITY", "value": "$UNSEEN", "why": "the vanilla railway bridge model carries rails; the road crosses the river unseen" },
+  { "key": "RAILWAY_BRIDGE_LARGE_ENTITY", "value": "$UNSEEN", "why": "the same for the large bridge" }
+ ],
+ "levels": 5,
+ "tile": { "width": 64, "bandHeight": 64 },
+ "mipLevels": 9,
+ "roadTextures": [
+  { "file": "gfx/models/supply/railroad.dds", "label": "intact", "tiles": ["art/source/high_roads/road_intact_1.png", "art/source/high_roads/road_intact_2.png", "art/source/high_roads/road_intact_3.png", "art/source/high_roads/road_intact_4.png", "art/source/high_roads/road_intact_5.png"] },
+  { "file": "gfx/models/supply/railroad_damaged.dds", "label": "broken", "tiles": ["art/source/high_roads/road_broken_1.png", "art/source/high_roads/road_broken_2.png", "art/source/high_roads/road_broken_3.png", "art/source/high_roads/road_broken_4.png", "art/source/high_roads/road_broken_5.png"] }
+ ],
+ "manifest": "art/source/high_roads_manifest.json",
+ "acceptance": {
+  "note": "Each generated tile is a magenta-keyed strip that the prompt asks to repeat seamlessly along its length. Nothing blends a seam: a tile that fails is regenerated (three tries a level, then stop and report). Seam excess is the mean absolute RGB difference between the last and the first column minus the mean difference between neighbouring columns, in 8-bit levels.",
+  "keyDistance": 100,
+  "roadRowShare": 0.02,
+  "maxLeak": 0.002,
+  "seamExcessSource": 10,
+  "seamExcessFinal": 12,
+  "maskRows": 1,
+  "maskShare": 0.03,
+  "heightRange": [[10, 24], [16, 32], [22, 40], [30, 44], [38, 54]],
+  "maxKeyResidue": 0.002,
+  "centreTolerance": 2
+ },
+ "keyColour": [255, 0, 255],
+ "cursors": [
+  { "name": "build_railway_line", "source": "art/source/ui/pictograms/road_up.png", "why": "the cursor that lays a High Road: a stone road with an upward arrow (approved pictogram, K82)" },
+  { "name": "paint_railway", "source": "art/source/ui/pictograms/garrison_high_road.png", "why": "the cursor that paints a route of High Roads: a paved road with its milestone (approved pictogram, K82)" }
+ ],
+ "cursorSize": 32,
+ "arrowPatterns": {
+  "size": 128,
+  "mipLevels": 8,
+  "gain": 2.4,
+  "intact": { "thin": 1, "normal": 3, "thick": 5 },
+  "broken": { "thin": 1, "normal": 3, "thick": 5 },
+  "files": {
+   "intact": { "thin": "gfx/maparrows/railway_pattern_thin.dds", "normal": "gfx/maparrows/railway_pattern.dds", "thick": "gfx/maparrows/railway_pattern_thick.dds" },
+   "broken": { "thin": "gfx/maparrows/railway_pattern_damaged_thin.dds", "normal": "gfx/maparrows/railway_pattern_damaged.dds", "thick": "gfx/maparrows/railway_pattern_damaged_thick.dds" }
+  }
+ },
+ "inventory": "docs/plans/high_roads/plan.md"
+}

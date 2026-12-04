@@ -1,0 +1,4023 @@
+{
+ "id": "shared_baazir",
+ "tier": "shared",
+ "countries": [],
+ "kinds": [
+  "baazir"
+ ],
+ "summary": "Roc riders (Baazir) of the high eyries: the Brood of eggs and bonded rocs, the Great Eyries that hold it, the Riders of the Wind, the Sky-Scouts for Hire fork and the Egg Wars between the eyries. Proposed lore.",
+ "spirits": {
+  "small_eyrie": {
+   "name": "The Small Eyrie",
+   "desc": "[ROOT.GetName] keeps more ledges than birds. A rider is rare, a bonded pair is precious, and every roc that fails to come home leaves a hole in the eyrie that takes a season to fill.",
+   "modifier": {
+    "recruitable_population_factor": -0.1,
+    "army_speed_factor": 0.1
+   }
+  },
+  "flying_eyrie": {
+   "name": "The Soaring Eyrie",
+   "desc": "The young birds of [ROOT.GetName] ride the thermals over the passes in strings of twenty. Its scouts see farther than any lord can ride in a week, and its wings are never where an enemy has planned for them to be.",
+   "modifier": {
+    "army_speed_factor": 0.15,
+    "army_org_factor": 0.1,
+    "max_planning_factor": 0.1
+   }
+  },
+  "great_brood": {
+   "name": "The Great Brood",
+   "desc": "Fifty pairs and more fly from the eyries of [ROOT.GetName] at the same dawn. The brood is fast and fierce, and it eats a valley of flocks in a season, so that the herd-reeves are the most important men of the realm.",
+   "modifier": {
+    "army_speed_factor": 0.2,
+    "army_attack_factor": 0.1,
+    "army_org_factor": 0.1,
+    "supply_consumption_factor": 0.1
+   }
+  },
+  "empty_perches": {
+   "name": "The Empty Perches",
+   "desc": "The perches of [ROOT.GetName] stand bare, and riders who have no birds sit on the ledges and watch the sky. The realm is slow, the young ones ask what they are for, and the eggs are counted every morning and are never enough.",
+   "icon": "cliff_edge",
+   "modifier": {
+    "army_speed_factor": -0.1,
+    "army_org_factor": -0.15,
+    "political_power_gain": -0.1
+   }
+  },
+  "sworn_wings": {
+   "name": "The Sworn Wings",
+   "desc": "The riders of [ROOT.GetName] have sold the day to buyers so often that the buyers have begun to think of the eyrie as a part of their own households. The coin is good, the letters are many, and the eyrie belongs a little to whoever paid last.",
+   "modifier": {
+    "political_power_gain": 0.1,
+    "trade_opinion_factor": 0.2,
+    "army_morale_factor": -0.05
+   }
+  },
+  "free_wings": {
+   "name": "The Free Wings",
+   "desc": "No steward can hire the riders of [ROOT.GetName], and the riders are proud of it. They fly where they like, fight when they like and come home hungry, and the lords of the plain have learned to leave them alone.",
+   "modifier": {
+    "army_attack_factor": 0.1,
+    "army_morale_factor": 0.1,
+    "political_power_gain": -0.05
+   }
+  },
+  "egg_feud": {
+   "name": "The Egg Feud",
+   "desc": "An egg is owed to [ROOT.GetName], and the eyrie has said so in the voice it uses for the weather. Every rider is angry and every rider is certain, and the lowland lords are advised not to ask which way the birds will fly.",
+   "modifier": {
+    "war_support_factor": 0.15,
+    "army_attack_factor": 0.1,
+    "stability_factor": -0.1
+   }
+  },
+  "egg_moot": {
+   "name": "The Egg Moot",
+   "desc": "The eyries of [ROOT.GetName] have sat down in a ring with their saddle-poles before them and agreed on a count. A moot is slow and it is dull, and nobody in the realm remembers a feud that was easier to live with.",
+   "modifier": {
+    "stability_factor": 0.1,
+    "army_core_defence_factor": 0.1,
+    "land_reinforce_rate": 0.1
+   }
+  }
+ },
+ "events": {
+  "the_brood_eats": {
+   "n": 1,
+   "title": "The Brood Eats",
+   "picture": "generic_wilds",
+   "desc": "Every roc that has left the egg eats a lamb a day, and the flocks on the slopes below the eyries have started to count themselves. The herd-reeves come up the stair and ask what the eyrie means to do about it.",
+   "options": [
+    {
+     "name": "Let the herds thin.",
+     "effects": [
+      {
+       "if": {
+        "limit": [
+         {
+          "check": "zin_shared_baazir_rocs_fledged"
+         },
+         {
+          "raw": "NOT = { has_country_flag = zin_baazir_herds_driven }"
+         },
+         {
+          "not_flag": "zin_baazir_far_grazing"
+         }
+        ],
+        "then": [
+         {
+          "stability": -0.1
+         },
+         {
+          "war_support": -0.05
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "check": "zin_shared_baazir_rocs_fledged"
+         },
+         {
+          "raw": "NOT = { has_country_flag = zin_baazir_herds_driven }"
+         },
+         {
+          "flag": "zin_baazir_far_grazing"
+         }
+        ],
+        "then": [
+         {
+          "stability": -0.05
+         }
+        ]
+       }
+      },
+      {
+       "event": {
+        "key": "the_brood_eats",
+        "days": 140
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_baazir_rocs_great"
+         }
+        ]
+       },
+       {
+        "add": 40,
+        "if": [
+         {
+          "not": [
+           {
+            "check": "zin_shared_baazir_rocs_fledged"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "add": 20,
+        "if": [
+         {
+          "flag": "zin_baazir_far_grazing"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cull the weakest fledglings.",
+     "effects": [
+      {
+       "if": {
+        "limit": [
+         {
+          "check": "zin_shared_baazir_rocs_fledged"
+         }
+        ],
+        "then": [
+         {
+          "call": "zin_shared_baazir_rocs_lose",
+          "args": {
+           "number": 1
+          }
+         },
+         {
+          "political_power": 25
+         }
+        ]
+       }
+      },
+      {
+       "event": {
+        "key": "the_brood_eats",
+        "days": 140
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "add": 30,
+        "if": [
+         {
+          "variable": {
+           "name": "zin_baazir_rocs",
+           "above": 40
+          }
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_baazir_rocs_thin"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Pay the reeves for every lost lamb.",
+     "effects": [
+      {
+       "if": {
+        "limit": [
+         {
+          "check": "zin_shared_baazir_rocs_fledged"
+         }
+        ],
+        "then": [
+         {
+          "political_power": -75
+         },
+         {
+          "stability": 0.05
+         }
+        ]
+       }
+      },
+      {
+       "event": {
+        "key": "the_brood_eats",
+        "days": 140
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "raw": "has_political_power < 75"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "egg_thieves": {
+   "n": 2,
+   "title": "An Egg Gone From the Nest",
+   "picture": "mirolon_passes",
+   "desc": "The count at dawn is one short and the straw of the nest is trodden by claws that are not the eyrie's. Every rider knows what an egg is worth, and none will say aloud who might have taken it.",
+   "options": [
+    {
+     "name": "Count the loss and say nothing.",
+     "effects": [
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_baazir_night_watch"
+         }
+        ],
+        "then": [
+         {
+          "call": "zin_shared_baazir_eggs_change",
+          "args": {
+           "number": -5
+          }
+         }
+        ],
+        "else": [
+         {
+          "call": "zin_shared_baazir_eggs_change",
+          "args": {
+           "number": -10
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "flag": "zin_baazir_moot_sworn"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Set a night watch on every ledge.",
+     "effects": [
+      {
+       "call": "zin_shared_baazir_eggs_change",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "political_power": -25
+      },
+      {
+       "flag": {
+        "name": "zin_baazir_watched",
+        "days": 140
+       }
+      },
+      {
+       "tooltip": "A second thief will find the ledges watched for 140 days."
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "flag": "zin_baazir_night_watch"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Name the other eyrie as the thief.",
+     "effects": [
+      {
+       "call": "zin_shared_baazir_eggs_change",
+       "args": {
+        "number": -10
+       }
+      },
+      {
+       "war_support": 0.05
+      },
+      {
+       "flag": "zin_baazir_thief_named"
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "country": "Khaarbaaz"
+         },
+         {
+          "exists": "Selbaaz"
+         }
+        ],
+        "then": [
+         {
+          "opinion": {
+           "target": "Selbaaz",
+           "modifier": "egg_grudge",
+           "both_ways": true
+          }
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "country": "Selbaaz"
+         },
+         {
+          "exists": "Khaarbaaz"
+         }
+        ],
+        "then": [
+         {
+          "opinion": {
+           "target": "Khaarbaaz",
+           "modifier": "egg_grudge",
+           "both_ways": true
+          }
+         }
+        ]
+       }
+      },
+      {
+       "tooltip": "The rival eyrie hears the accusation, and the realm may call the Egg Feud on it more readily."
+      }
+     ],
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "add": 30,
+        "if": [
+         {
+          "country": "Khaarbaaz"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "flag": "zin_baazir_moot_sworn"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "not": [
+           {
+            "check": "zin_shared_baazir_has_rival"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "empty_perches": {
+   "n": 3,
+   "title": "The Perches Stand Bare",
+   "picture": "hermitage",
+   "desc": "A morning comes when more ledges are empty than full. Riders with no birds sit on them with their poles across their knees, and the young ones who ask what to do are told to wait for the eggs.",
+   "options": [
+    {
+     "name": "Let the perches stand empty.",
+     "effects": [
+      {
+       "if": {
+        "limit": [
+         {
+          "spirit": "great_brood"
+         }
+        ],
+        "then": [
+         {
+          "swap_spirit": [
+           "great_brood",
+           "empty_perches"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "spirit": "flying_eyrie"
+         }
+        ],
+        "then": [
+         {
+          "swap_spirit": [
+           "flying_eyrie",
+           "empty_perches"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "spirit": "small_eyrie"
+         }
+        ],
+        "then": [
+         {
+          "swap_spirit": [
+           "small_eyrie",
+           "empty_perches"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "tooltip": "The Empty Perches replace the current form of the Brood spirit until the perches fill again."
+      }
+     ],
+     "ai_chance": {
+      "base": 10
+     }
+    },
+    {
+     "name": "Call every lent wing home.",
+     "effects": [
+      {
+       "call": "zin_shared_baazir_rocs_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "political_power": -50
+      },
+      {
+       "clear_flag": "zin_baazir_perches_empty"
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "raw": "has_political_power < 50"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Put the old birds back in harness.",
+     "effects": [
+      {
+       "call": "zin_shared_baazir_rocs_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "call": "zin_shared_baazir_nests_change",
+       "args": {
+        "number": -10
+       }
+      },
+      {
+       "clear_flag": "zin_baazir_perches_empty"
+      }
+     ],
+     "ai_chance": {
+      "base": 20
+     }
+    }
+   ]
+  },
+  "a_buyer_for_the_eyes": {
+   "n": 4,
+   "title": "A Buyer for the Eyes",
+   "picture": "generic_court",
+   "desc": "A steward in a borrowed cloak stands on the lowest ledge and asks the price of one day of a rider's sight. The riders sell sight and never an egg, and the steward has been told so twice already.",
+   "options": [
+    {
+     "name": "Sell the day and nothing more.",
+     "effects": [
+      {
+       "political_power": 50
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    },
+    {
+     "name": "Sell the season: a wing goes abroad.",
+     "effects": [
+      {
+       "call": "zin_shared_baazir_rocs_lose",
+       "args": {
+        "number": 1
+       }
+      },
+      {
+       "political_power": 125
+      },
+      {
+       "event": {
+        "key": "the_wing_returns",
+        "days": 105
+       }
+      },
+      {
+       "tooltip": "The wing is lent for 105 days. The rocs come home then, with the buyer's coin."
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "not": [
+           {
+            "check": "zin_shared_baazir_rocs_fledged"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_baazir_rocs_soaring"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "at_war": true
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Send him down on foot.",
+     "effects": [
+      {
+       "stability": 0.05
+      },
+      {
+       "political_power": -25
+      }
+     ],
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "country": "Alangsol"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "the_wing_returns": {
+   "n": 5,
+   "title": "The Lent Wing Comes Home",
+   "picture": "generic_peace",
+   "desc": "The wing comes home over the pass at dusk, thinner and better fed than it left, with a steward's coin in the saddlebags and tales of lands that none of the eyrie had seen.",
+   "options": [
+    {
+     "name": "Count the wing back in.",
+     "effects": [
+      {
+       "call": "zin_shared_baazir_rocs_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "political_power": 25
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Let the birds winter on the ledges.",
+     "effects": [
+      {
+       "call": "zin_shared_baazir_rocs_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "call": "zin_shared_baazir_eggs_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "political_power": -25
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_baazir_eggs_low"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "the_moot_sits": {
+   "n": 6,
+   "title": "The Eyries Sit Together",
+   "picture": "concord_council",
+   "desc": "Riders of two eyries come down to the same flat rock and sit in a ring with their poles planted before them. Nobody has called a moot over an egg since the last bad winter, and the old riders are not sure how it is done.",
+   "options": [
+    {
+     "name": "Hear the count of every nest and say nothing.",
+     "effects": [
+      {
+       "stability": 0.05
+      },
+      {
+       "call": "zin_shared_baazir_eggs_change",
+       "args": {
+        "number": 5
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    },
+    {
+     "name": "Offer to foster a clutch of theirs.",
+     "effects": [
+      {
+       "call": "zin_shared_baazir_eggs_change",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "political_power": -25
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "country": "Khaarbaaz"
+         },
+         {
+          "exists": "Selbaaz"
+         }
+        ],
+        "then": [
+         {
+          "opinion": {
+           "target": "Selbaaz",
+           "modifier": "egg_pledge",
+           "both_ways": true
+          }
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "country": "Selbaaz"
+         },
+         {
+          "exists": "Khaarbaaz"
+         }
+        ],
+        "then": [
+         {
+          "opinion": {
+           "target": "Khaarbaaz",
+           "modifier": "egg_pledge",
+           "both_ways": true
+          }
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "country": "Alangsol"
+         },
+         {
+          "exists": "Khaarbaaz"
+         }
+        ],
+        "then": [
+         {
+          "opinion": {
+           "target": "Khaarbaaz",
+           "modifier": "egg_pledge",
+           "both_ways": true
+          }
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "country": "Alangsol"
+         },
+         {
+          "exists": "Selbaaz"
+         },
+         {
+          "not": [
+           {
+            "exists": "Khaarbaaz"
+           }
+          ]
+         }
+        ],
+        "then": [
+         {
+          "opinion": {
+           "target": "Selbaaz",
+           "modifier": "egg_pledge",
+           "both_ways": true
+          }
+         }
+        ]
+       }
+      },
+      {
+       "tooltip": "The fostered eggs join the nests, and the rival eyrie owes a favour."
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "country": "Selbaaz"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Ask for the old thefts to be read aloud.",
+     "effects": [
+      {
+       "political_power": 50
+      },
+      {
+       "stability": -0.05
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "country": "Khaarbaaz"
+         },
+         {
+          "exists": "Selbaaz"
+         }
+        ],
+        "then": [
+         {
+          "opinion": {
+           "target": "Selbaaz",
+           "modifier": "egg_grudge",
+           "both_ways": true
+          }
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "country": "Selbaaz"
+         },
+         {
+          "exists": "Khaarbaaz"
+         }
+        ],
+        "then": [
+         {
+          "opinion": {
+           "target": "Khaarbaaz",
+           "modifier": "egg_grudge",
+           "both_ways": true
+          }
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "country": "Alangsol"
+         },
+         {
+          "exists": "Khaarbaaz"
+         }
+        ],
+        "then": [
+         {
+          "opinion": {
+           "target": "Khaarbaaz",
+           "modifier": "egg_grudge",
+           "both_ways": true
+          }
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "country": "Alangsol"
+         },
+         {
+          "exists": "Selbaaz"
+         },
+         {
+          "not": [
+           {
+            "exists": "Khaarbaaz"
+           }
+          ]
+         }
+        ],
+        "then": [
+         {
+          "opinion": {
+           "target": "Selbaaz",
+           "modifier": "egg_grudge",
+           "both_ways": true
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "country": "Khaarbaaz"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "scripted_effects": {
+  "zin_shared_baazir_eggs_change": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Changes the eggs in the nests by zin_arg_number and keeps them between 0 and the nests the eyries hold (zin_baazir_nests).\nadd_to_variable = { zin_baazir_eggs = zin_arg_number }\nif = {\n\tlimit = { check_variable = { zin_baazir_eggs < 0 } }\n\tset_variable = { zin_baazir_eggs = 0 }\n}\nif = {\n\tlimit = { check_variable = { zin_baazir_eggs > zin_baazir_nests } }\n\tset_variable = { zin_baazir_eggs = zin_baazir_nests }\n}"
+    }
+   ]
+  },
+  "zin_shared_baazir_rocs_change": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Changes the bonded rocs on the perches by zin_arg_number and keeps them between 0 and the perches the eyries hold (zin_baazir_perches).\n# The first time the brood reaches the fledged threshold the realm remembers it, and a brood that falls below the empty threshold afterwards fires event 3 once.\nadd_to_variable = { zin_baazir_rocs = zin_arg_number }\nif = {\n\tlimit = { check_variable = { zin_baazir_rocs < 0 } }\n\tset_variable = { zin_baazir_rocs = 0 }\n}\nif = {\n\tlimit = { check_variable = { zin_baazir_rocs > zin_baazir_perches } }\n\tset_variable = { zin_baazir_rocs = zin_baazir_perches }\n}\nif = {\n\tlimit = {\n\t\tzin_shared_baazir_rocs_fledged = yes\n\t\tNOT = { has_country_flag = zin_baazir_ever_fledged }\n\t}\n\tset_country_flag = zin_baazir_ever_fledged\n}\nif = {\n\tlimit = {\n\t\thas_country_flag = zin_baazir_ever_fledged\n\t\tzin_shared_baazir_rocs_empty = yes\n\t\tNOT = { has_country_flag = zin_baazir_perches_empty }\n\t}\n\tset_country_flag = zin_baazir_perches_empty\n\tcountry_event = { id = zin_shared_baazir.3 }\n}\nzin_shared_baazir_restore_form = yes"
+    }
+   ]
+  },
+  "zin_shared_baazir_rocs_lose": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Takes zin_arg_number times the rocs a hunger, a lent wing or a hunt costs (zin_baazir_loss) off the perches.\nset_temp_variable = { zin_baazir_t = zin_baazir_loss }\nmultiply_temp_variable = { zin_baazir_t = zin_arg_number }\nmultiply_temp_variable = { zin_baazir_t = -1 }\nset_temp_variable = { zin_arg_number = zin_baazir_t }\nzin_shared_baazir_rocs_change = yes"
+    }
+   ]
+  },
+  "zin_shared_baazir_nests_change": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Changes the nests (the egg capacity of the eyries) by zin_arg_number, between 10 and 40, and brings the eggs down to the new capacity.\nadd_to_variable = { zin_baazir_nests = zin_arg_number }\nif = {\n\tlimit = { check_variable = { zin_baazir_nests < 10 } }\n\tset_variable = { zin_baazir_nests = 10 }\n}\nif = {\n\tlimit = { check_variable = { zin_baazir_nests > 40 } }\n\tset_variable = { zin_baazir_nests = 40 }\n}\nif = {\n\tlimit = { check_variable = { zin_baazir_eggs > zin_baazir_nests } }\n\tset_variable = { zin_baazir_eggs = zin_baazir_nests }\n}"
+    }
+   ]
+  },
+  "zin_shared_baazir_perches_change": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Changes the perches (the roc capacity of the eyries) by zin_arg_number, between 10 and 60, and brings the rocs down to the new capacity.\nadd_to_variable = { zin_baazir_perches = zin_arg_number }\nif = {\n\tlimit = { check_variable = { zin_baazir_perches < 10 } }\n\tset_variable = { zin_baazir_perches = 10 }\n}\nif = {\n\tlimit = { check_variable = { zin_baazir_perches > 60 } }\n\tset_variable = { zin_baazir_perches = 60 }\n}\nif = {\n\tlimit = { check_variable = { zin_baazir_rocs > zin_baazir_perches } }\n\tset_variable = { zin_baazir_rocs = zin_baazir_perches }\n}"
+    }
+   ]
+  },
+  "zin_shared_baazir_hatch": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# zin_arg_number hatches: each spends zin_baazir_hatch_eggs eggs and brings zin_baazir_hatch_rocs young rocs to the perches.\nset_temp_variable = { zin_baazir_t = zin_baazir_hatch_eggs }\nmultiply_temp_variable = { zin_baazir_t = zin_arg_number }\nmultiply_temp_variable = { zin_baazir_t = -1 }\nset_temp_variable = { zin_baazir_r = zin_baazir_hatch_rocs }\nmultiply_temp_variable = { zin_baazir_r = zin_arg_number }\nset_temp_variable = { zin_arg_number = zin_baazir_t }\nzin_shared_baazir_eggs_change = yes\nset_temp_variable = { zin_arg_number = zin_baazir_r }\nzin_shared_baazir_rocs_change = yes"
+    }
+   ]
+  },
+  "zin_shared_baazir_restore_form": {
+   "effects": [
+    {
+     "raw": "# When the perches fill again after standing empty, the highest form of the Brood spirit that the realm earned comes back.\nif = {\n\tlimit = {\n\t\thas_country_flag = zin_baazir_perches_empty\n\t\tzin_shared_baazir_rocs_fledged = yes\n\t}\n\tclr_country_flag = zin_baazir_perches_empty\n\tremove_ideas = zin_shared_baazir_empty_perches\n\tif = {\n\t\tlimit = { has_country_flag = zin_baazir_form_great }\n\t\tadd_ideas = zin_shared_baazir_great_brood\n\t}\n\telse_if = {\n\t\tlimit = { has_country_flag = zin_baazir_form_flying }\n\t\tadd_ideas = zin_shared_baazir_flying_eyrie\n\t}\n\telse = {\n\t\tadd_ideas = zin_shared_baazir_small_eyrie\n\t}\n}"
+    }
+   ]
+  }
+ },
+ "scripted_triggers": {
+  "zin_shared_baazir_eggs_hatchable": {
+   "conditions": [
+    {
+     "raw": "# A hatch can be paid for: eggs at least zin_baazir_hatch_eggs.\ncheck_variable = { var = zin_baazir_eggs value = zin_baazir_hatch_eggs compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_baazir_eggs_low": {
+   "conditions": [
+    {
+     "raw": "# Too few eggs for a hatch.\ncheck_variable = { var = zin_baazir_eggs value = zin_baazir_hatch_eggs compare = less_than }"
+    }
+   ]
+  },
+  "zin_shared_baazir_eggs_room": {
+   "conditions": [
+    {
+     "raw": "# The nests have room for more eggs.\ncheck_variable = { var = zin_baazir_eggs value = zin_baazir_nests compare = less_than }"
+    }
+   ]
+  },
+  "zin_shared_baazir_rocs_room": {
+   "conditions": [
+    {
+     "raw": "# The perches have room for more rocs.\ncheck_variable = { var = zin_baazir_rocs value = zin_baazir_perches compare = less_than }"
+    }
+   ]
+  },
+  "zin_shared_baazir_rocs_empty": {
+   "conditions": [
+    {
+     "raw": "# The perches stand nearly bare: fewer than 5 rocs.\ncheck_variable = { var = zin_baazir_rocs value = 5 compare = less_than }"
+    }
+   ]
+  },
+  "zin_shared_baazir_rocs_thin": {
+   "conditions": [
+    {
+     "raw": "# Fewer than 10 rocs: the brood is not yet fledged.\ncheck_variable = { var = zin_baazir_rocs value = 10 compare = less_than }"
+    }
+   ]
+  },
+  "zin_shared_baazir_rocs_fledged": {
+   "conditions": [
+    {
+     "raw": "# A fledged brood: at least 10 rocs.\ncheck_variable = { var = zin_baazir_rocs value = 10 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_baazir_rocs_soaring": {
+   "conditions": [
+    {
+     "raw": "# A soaring brood: at least 25 rocs.\ncheck_variable = { var = zin_baazir_rocs value = 25 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_baazir_rocs_great": {
+   "conditions": [
+    {
+     "raw": "# A great brood: at least 45 rocs.\ncheck_variable = { var = zin_baazir_rocs value = 45 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_baazir_has_rival": {
+   "conditions": [
+    {
+     "or": [
+      {
+       "and": [
+        {
+         "country": "Khaarbaaz"
+        },
+        {
+         "exists": "Selbaaz"
+        }
+       ]
+      },
+      {
+       "and": [
+        {
+         "country": "Selbaaz"
+        },
+        {
+         "exists": "Khaarbaaz"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "opinion_modifiers": {
+  "eyes_lent": {
+   "value": 20,
+   "decay": 0.5,
+   "name": "Eyes Lent"
+  },
+  "egg_pledge": {
+   "value": 20,
+   "decay": 0.5,
+   "name": "An Egg Pledged"
+  },
+  "egg_grudge": {
+   "value": -20,
+   "decay": 0.5,
+   "name": "An Egg Owed"
+  }
+ },
+ "ai_strategies": [
+  {
+   "country": "Khaarbaaz",
+   "type": "antagonize",
+   "target": "Selbaaz",
+   "value": 30,
+   "if": [
+    {
+     "flag": "zin_baazir_feud_sworn"
+    }
+   ]
+  },
+  {
+   "country": "Selbaaz",
+   "type": "antagonize",
+   "target": "Khaarbaaz",
+   "value": 30,
+   "if": [
+    {
+     "flag": "zin_baazir_feud_sworn"
+    }
+   ]
+  },
+  {
+   "country": "Khaarbaaz",
+   "type": "prepare_for_war",
+   "target": "Selbaaz",
+   "value": 20,
+   "if": [
+    {
+     "flag": "zin_baazir_feud_sworn"
+    },
+    {
+     "check": "zin_shared_baazir_rocs_fledged"
+    },
+    {
+     "not": [
+      {
+       "check": "zin_shared_baazir_rocs_empty"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "country": "Selbaaz",
+   "type": "befriend",
+   "target": "Khaarbaaz",
+   "value": 20,
+   "if": [
+    {
+     "flag": "zin_baazir_moot_sworn"
+    }
+   ]
+  },
+  {
+   "country": "Khaarbaaz",
+   "type": "befriend",
+   "target": "Selbaaz",
+   "value": 20,
+   "if": [
+    {
+     "flag": "zin_baazir_moot_sworn"
+    }
+   ]
+  },
+  {
+   "country": "Alangsol",
+   "type": "befriend",
+   "target": "Gala",
+   "value": 30,
+   "if": [
+    {
+     "flag": "zin_baazir_hired"
+    }
+   ]
+  }
+ ],
+ "focuses": [
+  {
+   "key": "the_egg_oath",
+   "name": "The Egg-Oath",
+   "icon": "snow_peak",
+   "x": 11,
+   "y": 0,
+   "days": 35,
+   "desc": "A rider swears on the egg before it hatches and keeps the oath for the bird's whole life. [ROOT.GetName] begins with a few warm eggs, a few young birds and a great many ledges that nobody has yet filled.",
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "raw": "hidden_effect = {\n\tset_variable = { zin_baazir_eggs = 10 }\n\tset_variable = { zin_baazir_rocs = 5 }\n\tset_variable = { zin_baazir_nests = 20 }\n\tset_variable = { zin_baazir_perches = 30 }\n\tset_variable = { zin_baazir_clutch = 10 }\n\tset_variable = { zin_baazir_hatch_eggs = 10 }\n\tset_variable = { zin_baazir_hatch_rocs = 5 }\n\tset_variable = { zin_baazir_loss = 5 }\n}"
+    },
+    {
+     "add_spirit": "small_eyrie"
+    },
+    {
+     "flag": "zin_baazir_decisions_open"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "event": {
+      "key": "the_brood_eats",
+      "days": 210
+     }
+    },
+    {
+     "tooltip": "The Brood is kept from now on in the decision list: eggs in the nests and rocs on the perches, with the room each has. A hatch turns eggs into rocs. Every 140 days the brood must be fed, thieves take eggs, and a brood that falls too low leaves the perches empty."
+    }
+   ]
+  },
+  {
+   "key": "warm_the_first_eggs",
+   "name": "Warm the First Eggs",
+   "icon": "birth_rolls",
+   "x": 5,
+   "y": 2,
+   "days": 35,
+   "desc": "The riders carry the eggs inside their cloaks against the cold of the high ledges, one clutch at a time. A realm that wants a great brood begins with a great many warm cloaks and a rider who will not sleep.",
+   "prerequisite": [
+    [
+     "the_egg_oath"
+    ]
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "country": "Alangsol"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "country": "Selbaaz"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "manpower"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_baazir_nests_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "call": "zin_shared_baazir_eggs_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_baazir_warm_start"
+    },
+    {
+     "tooltip": "Nests +10 and eggs +10: a fuller nest hatches more."
+    }
+   ]
+  },
+  {
+   "key": "the_first_flight",
+   "name": "The First Flight",
+   "icon": "griffin_rider",
+   "x": 11,
+   "y": 2,
+   "days": 35,
+   "desc": "A rider leaves the eyrie on a bird that was an egg last spring. The ledges below fill with watchers, and the herds in the valley begin to count their lambs.",
+   "prerequisite": [
+    [
+     "the_egg_oath"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_eggs_hatch\n\tzin_shared_baazir_eggs_hatchable = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "country": "Khaarbaaz"
+       }
+      ]
+     },
+     {
+      "factor": 0,
+      "if": [
+       {
+        "not": [
+         {
+          "check": "zin_shared_baazir_eggs_hatchable"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_baazir_hatch",
+     "args": {
+      "number": 1
+     }
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "equipment": {
+      "type": "zin_mounts_equipment",
+      "amount": 100
+     }
+    },
+    {
+     "flag": "zin_baazir_first_flown"
+    },
+    {
+     "tooltip": "A hatch spends [?zin_baazir_hatch_eggs|0] eggs and brings [?zin_baazir_hatch_rocs|0] young rocs to the perches."
+    }
+   ]
+  },
+  {
+   "key": "the_far_look",
+   "name": "The Far Look",
+   "icon": "heir_rolls",
+   "x": 17,
+   "y": 2,
+   "days": 35,
+   "desc": "A rider climbs until the valleys are creases in a cloth and stays there from dawn to dusk. What he sees, the roads, the smoke and the rival perches, goes into the count of the eyrie.",
+   "prerequisite": [
+    [
+     "the_egg_oath"
+    ]
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "country": "Selbaaz"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "country": "Alangsol"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_mounts"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_baazir_far_look"
+    },
+    {
+     "tooltip": "The scouts' count of roads and rival perches opens the Sky-Scouts and Egg Wars families."
+    }
+   ]
+  },
+  {
+   "key": "the_stone_perches",
+   "name": "The Stone Perches",
+   "icon": "quarry_stone",
+   "x": 2,
+   "y": 4,
+   "days": 70,
+   "desc": "The ledges are cut wider and lined with fleece, so that a young roc has a perch of its own and not a shelf to share with its fellows.",
+   "prerequisite": [
+    [
+     "warm_the_first_eggs"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "variable": {
+         "name": "zin_baazir_rocs",
+         "above": 8
+        }
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "country": "Alangsol"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_baazir_perches_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "tooltip": "Perches +10: the realm can bear ten more bonded rocs."
+    }
+   ]
+  },
+  {
+   "key": "the_hatch_wardens",
+   "name": "The Hatch-Wardens",
+   "icon": "healer_herbs",
+   "x": 0,
+   "y": 6,
+   "days": 35,
+   "desc": "Old riders whose birds have died sit the eggs now, and an egg under their cloaks hatches whole more often than not. They are quiet, and they are never short of company.",
+   "prerequisite": [
+    [
+     "the_stone_perches"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "check": "zin_shared_baazir_eggs_hatchable"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "country": "Alangsol"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "manpower"
+   ],
+   "effects": [
+    {
+     "raw": "hidden_effect = {\n\tadd_to_variable = { zin_baazir_hatch_rocs = 5 }\n}"
+    },
+    {
+     "flag": "zin_baazir_wardens"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "Every hatch brings 5 more young rocs to the perches."
+    }
+   ]
+  },
+  {
+   "key": "the_deep_roost",
+   "name": "The Deep Roost",
+   "icon": "cliff_edge",
+   "x": 2,
+   "y": 6,
+   "days": 70,
+   "desc": "A second eyrie is cut into the rock behind the first, with ledges that no wind reaches and a door that a roc must learn to fold itself through. The clutches are safe there and the riders say so loudly.",
+   "prerequisite": [
+    [
+     "the_stone_perches"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "not": [
+         {
+          "check": "zin_shared_baazir_eggs_room"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "country": "Khaarbaaz"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_baazir_nests_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "tooltip": "Nests +10: the eyries can warm ten more eggs."
+    }
+   ]
+  },
+  {
+   "key": "the_herd_reeves",
+   "name": "The Herd-Reeves",
+   "icon": "herds",
+   "x": 4,
+   "y": 6,
+   "days": 35,
+   "desc": "The valley shepherds are given a rider's name and a rider's rations to drive the flocks up before the birds come down on them. A reeve who loses a flock to a roc is paid for it, and the eyries find this cheaper than a feud.",
+   "prerequisite": [
+    [
+     "the_stone_perches"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "check": "zin_shared_baazir_rocs_fledged"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "country": "Selbaaz"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_baazir_herd_reeves"
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "tooltip": "Opens Drive the Herds Up in the decision list: it holds off the Brood's hunger for 140 days."
+    }
+   ]
+  },
+  {
+   "key": "the_eyrie_lords_seat",
+   "name": "The Eyrie-Lord's Seat",
+   "icon": "warden_crown",
+   "x": 0,
+   "y": 7,
+   "days": 70,
+   "desc": "The riders of an eyrie choose their Eyrie-Lord from the oldest bonded pairs, and the seat is kept for him in the highest hall. A lord who sits there speaks for every nest in the realm, and an egg-count that he has read out is not argued with.",
+   "prerequisite": [
+    [
+     "the_hatch_wardens"
+    ]
+   ],
+   "ai": {
+    "base": 35,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "country": "Alangsol"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "check": "zin_shared_baazir_eggs_room"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_baazir_lords_seat"
+    },
+    {
+     "raw": "hidden_effect = {\n\tadd_to_variable = { zin_baazir_clutch = 5 }\n}"
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "tooltip": "A warmed clutch brings 5 more eggs."
+    }
+   ]
+  },
+  {
+   "key": "the_soaring_eyrie",
+   "name": "The Soaring Eyrie",
+   "icon": "dragon_wing",
+   "x": 2,
+   "y": 7,
+   "days": 105,
+   "desc": "The young birds ride the thermals above the passes in strings of twenty, and the eyrie stops being a place where rocs are kept and becomes a place where they live. The old riders stop counting the empty ledges.",
+   "prerequisite": [
+    [
+     "the_deep_roost"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_rocs_soaring\n\tzin_shared_baazir_rocs_soaring = yes\n}"
+    },
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_not_empty\n\tNOT = { has_idea = zin_shared_baazir_empty_perches }\n}"
+    }
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "check": "zin_shared_baazir_rocs_soaring"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "swap_spirit": [
+      "small_eyrie",
+      "flying_eyrie"
+     ]
+    },
+    {
+     "flag": "zin_baazir_form_flying"
+    },
+    {
+     "call": "zin_shared_baazir_perches_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "tooltip": "The Soaring Eyrie replaces the Small Eyrie. Perches +10."
+    }
+   ]
+  },
+  {
+   "key": "the_far_grazing",
+   "name": "The Far Grazing",
+   "icon": "caravan",
+   "x": 4,
+   "y": 7,
+   "days": 70,
+   "desc": "Summer herds are sent over the passes to grass that no roc has yet found, and the reeves ride after them with fires and horns. A brood that eats at the far pastures leaves the near ones alone.",
+   "prerequisite": [
+    [
+     "the_herd_reeves"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 25,
+      "if": [
+       {
+        "check": "zin_shared_baazir_rocs_fledged"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "country": "Khaarbaaz"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_baazir_far_grazing"
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "tooltip": "The hunger of the Brood costs the realm half as much each season."
+    }
+   ]
+  },
+  {
+   "key": "the_great_brood",
+   "name": "The Great Brood",
+   "icon": "crown_radiant",
+   "x": 2,
+   "y": 10,
+   "days": 140,
+   "desc": "Fifty pairs and more fly out of the eyries at the same dawn, and the valleys below shut their doors and watch. Nothing like it has been seen since the first bonded pair, and the old riders weep openly and say it is the wind.",
+   "prerequisite": [
+    [
+     "the_soaring_eyrie"
+    ],
+    [
+     "the_eyrie_lords_seat",
+     "the_far_grazing"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_rocs_great\n\tzin_shared_baazir_rocs_great = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "check": "zin_shared_baazir_rocs_great"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "swap_spirit": [
+      "flying_eyrie",
+      "great_brood"
+     ]
+    },
+    {
+     "flag": "zin_baazir_form_great"
+    },
+    {
+     "raw": "hidden_effect = {\n\tadd_to_variable = { zin_baazir_hatch_rocs = 5 }\n}"
+    },
+    {
+     "call": "zin_shared_baazir_perches_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "call": "zin_shared_baazir_nests_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "army_experience": 50
+    },
+    {
+     "tooltip": "The Great Brood replaces the Soaring Eyrie. Every hatch brings 5 more young rocs, and the eyries hold ten more nests and ten more perches."
+    }
+   ]
+  },
+  {
+   "key": "the_saddle_pole",
+   "name": "The Saddle-Pole",
+   "icon": "workshop_tools",
+   "x": 8,
+   "y": 4,
+   "days": 70,
+   "desc": "Every rider cuts his own pole from the wood of the lowest eyrie and learns it by falling off it. The realm sets up workshops for girth, harness and the long hooks that hold a rider to a bird that dislikes him.",
+   "prerequisite": [
+    [
+     "warm_the_first_eggs",
+     "the_first_flight"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "country": "Khaarbaaz"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "variable": {
+         "name": "zin_baazir_rocs",
+         "above": 8
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "arms_factory",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "equipment": {
+      "type": "zin_mounts_equipment",
+      "amount": 100
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_mounts"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_riders_hall",
+   "name": "The Riders' Hall",
+   "icon": "levy_muster",
+   "x": 8,
+   "y": 5,
+   "days": 70,
+   "desc": "A long hall is raised under the first eyrie where the riders eat, drill and listen to the walkers, the riders who lost their birds and now keep the doors. A bird in the air is the strength of the realm, and a walker in the hall is its memory.",
+   "prerequisite": [
+    [
+     "the_saddle_pole"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "country": "Khaarbaaz"
+       }
+      ]
+     },
+     {
+      "add": 15,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "manpower"
+   ],
+   "effects": [
+    {
+     "flag": "zin_baazir_riders_hall"
+    },
+    {
+     "manpower": 5000
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "tooltip": "Opens Saddle the Wing in the decision list: a wing of riders is sent to the front."
+    }
+   ]
+  },
+  {
+   "key": "the_lance_wing",
+   "name": "The Lance Wing",
+   "icon": "knight_lance",
+   "x": 6,
+   "y": 7,
+   "days": 35,
+   "desc": "A wing is trained to fold and drop on a column at the speed of a stone, with a lance couched under the arm and nothing to stop it but the ground. It is the oldest way to win a morning and the quickest way to lose a bird.",
+   "prerequisite": [
+    [
+     "the_riders_hall"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_bow_wing"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "country": "Khaarbaaz"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Selbaaz"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_baazir_lance_wing"
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 100
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_arms"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "tooltip": "Saddle the Wing sends the lances: a larger host and more arms, at the price of [?zin_baazir_loss|0] rocs."
+    }
+   ]
+  },
+  {
+   "key": "the_bow_wing",
+   "name": "The Bow Wing",
+   "icon": "bow_archers",
+   "x": 10,
+   "y": 7,
+   "days": 35,
+   "desc": "A wing is trained to circle out of reach and loose arrows into a column until it forgets why it came. The birds seldom die and the enemy seldom sleeps, and the lancers say it is no kind of fighting.",
+   "prerequisite": [
+    [
+     "the_riders_hall"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_lance_wing"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "country": "Selbaaz"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "country": "Alangsol"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_baazir_bow_wing"
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_bows"
+      ],
+      "bonus": 0.5,
+      "uses": 2
+     }
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "tooltip": "Saddle the Wing sends the bows: a smaller host, but no rocs are lost."
+    }
+   ]
+  },
+  {
+   "key": "the_walkers_of_the_eyrie",
+   "name": "The Walkers",
+   "icon": "lone_sword",
+   "x": 8,
+   "y": 7,
+   "days": 70,
+   "desc": "A rider who loses the bird walks for the rest of his life. The eyries do not let the walkers walk out of the door: they hold the lower ledges, keep the stair and teach the young ones that a fall is a lesson with a price.",
+   "prerequisite": [
+    [
+     "the_riders_hall"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_wardens\n\thas_country_flag = zin_baazir_wardens\n}"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "check": "zin_shared_baazir_rocs_fledged"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "country": "Alangsol"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_baazir_walkers"
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "tooltip": "Saddle the Wing no longer costs the realm any support at home."
+    }
+   ]
+  },
+  {
+   "key": "the_stooping_lances",
+   "name": "The Stooping Lances",
+   "icon": "spear_levy",
+   "x": 6,
+   "y": 8,
+   "days": 70,
+   "desc": "The lancers learn the stoop in three seasons, folding in at the height of the cloud and opening only for the strike. The smiths of the realm learn a new kind of hook, and a hook that holds is worth a bird.",
+   "prerequisite": [
+    [
+     "the_lance_wing"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "country": "Khaarbaaz"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "arms_factory",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "flag": "zin_baazir_stoop_lances"
+    }
+   ]
+  },
+  {
+   "key": "the_arrow_clouds",
+   "name": "The Arrow Clouds",
+   "icon": "elven_bow",
+   "x": 10,
+   "y": 8,
+   "days": 70,
+   "desc": "The bow wings circle in strings of six, each loosing by turns so that the air over a column is never empty. The fletchers of the realm are paid by the sheaf and are rich, and the cloud-shooters are shy of being stood a drink.",
+   "prerequisite": [
+    [
+     "the_bow_wing"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "country": "Selbaaz"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "research"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_bows"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_baazir_arrow_clouds"
+    }
+   ]
+  },
+  {
+   "key": "the_sky_guard",
+   "name": "The Sky-Guard",
+   "icon": "pass_fort",
+   "x": 8,
+   "y": 8,
+   "days": 70,
+   "desc": "The walkers give the eyries a shape of defence: a lookout on every ledge and a signal-horn in every wind-hole, so that nobody lands unseen on a perch that a rider is minding.",
+   "prerequisite": [
+    [
+     "the_walkers_of_the_eyrie"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "check": "zin_shared_baazir_rocs_fledged"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_walls"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_baazir_sky_guard"
+    }
+   ]
+  },
+  {
+   "key": "the_host_of_the_wind",
+   "name": "The Host of the Wind",
+   "icon": "war_drums",
+   "x": 8,
+   "y": 10,
+   "days": 140,
+   "desc": "Every wing, lance and bow, flies out of the eyries on the same morning, and behind them the walkers raise the horns. The riders call it the Host because there is no other word, and the lords on the plain stop calling them scouts.",
+   "prerequisite": [
+    [
+     "the_stooping_lances",
+     "the_arrow_clouds"
+    ],
+    [
+     "the_sky_guard"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_rocs_soaring\n\tzin_shared_baazir_rocs_soaring = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "check": "zin_shared_baazir_rocs_soaring"
+       }
+      ]
+     },
+     {
+      "add": 15,
+      "if": [
+       {
+        "country": "Khaarbaaz"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "manpower"
+   ],
+   "effects": [
+    {
+     "flag": "zin_baazir_host_raised"
+    },
+    {
+     "manpower": 10000
+    },
+    {
+     "equipment": {
+      "type": "zin_mounts_equipment",
+      "amount": 200
+     }
+    },
+    {
+     "army_experience": 50
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "tooltip": "Saddle the Wing now sends the whole host: the largest muster the decision gives."
+    }
+   ]
+  },
+  {
+   "key": "the_eye_above_the_pass",
+   "name": "The Eye Above the Pass",
+   "icon": "eye_watchful",
+   "x": 14,
+   "y": 4,
+   "days": 70,
+   "desc": "A rider holds a pass-lord's road from dawn to dusk without once being seen, and goes home with a drawing of every wagon on it. The lord does not know he has been watched until the eyrie names a price.",
+   "prerequisite": [
+    [
+     "the_first_flight",
+     "the_far_look"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "country": "Selbaaz"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "country": "Alangsol"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "research",
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_baazir_scouts_open"
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_beacons"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "tooltip": "Opens Send the Scouts in the decision list: a wing goes out over the roads for a season."
+    }
+   ]
+  },
+  {
+   "key": "the_perch_posts",
+   "name": "The Perch Posts",
+   "icon": "lighthouse",
+   "x": 14,
+   "y": 5,
+   "days": 70,
+   "desc": "Pole-houses are raised along the roads under the flight lines, with a rope bed, a grain bin and a flag, so that a scout can rest his bird without asking a lord's leave. The roads below are watched by their own sky.",
+   "prerequisite": [
+    [
+     "the_eye_above_the_pass"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "country": "Selbaaz"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "check": "zin_shared_baazir_rocs_fledged"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "supply_node",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_baazir_perch_posts"
+    },
+    {
+     "tooltip": "Send the Scouts returns more from every wing."
+    }
+   ]
+  },
+  {
+   "key": "the_eye_for_hire",
+   "name": "The Eye for Hire",
+   "icon": "coin_chest",
+   "x": 12,
+   "y": 7,
+   "days": 35,
+   "desc": "The eyrie hangs a gold eye over its door and says that the day's sight is for sale to anyone who pays in advance. The riders swear the eye never lies, because a lie loses the bird.",
+   "prerequisite": [
+    [
+     "the_perch_posts"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_eye_unsold"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 40,
+      "if": [
+       {
+        "country": "Selbaaz"
+       }
+      ]
+     },
+     {
+      "add": 40,
+      "if": [
+       {
+        "country": "Alangsol"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Khaarbaaz"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "add_spirit": "sworn_wings"
+    },
+    {
+     "flag": "zin_baazir_hired"
+    },
+    {
+     "event": {
+      "key": "a_buyer_for_the_eyes",
+      "days": 35
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Alangsol"
+       },
+       {
+        "is_subject": true
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "OVERLORD",
+         "modifier": "eyes_lent",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "The Sworn Wings replace nothing: buyers come to the eyrie, and Send the Scouts sells the sight."
+    }
+   ]
+  },
+  {
+   "key": "the_eye_unsold",
+   "name": "The Eye Unsold",
+   "icon": "banner_plain",
+   "x": 16,
+   "y": 7,
+   "days": 35,
+   "desc": "The eyrie takes down the gold eye and says that its sight is not for sale at any price. What the riders see belongs to the eyrie, and they are not sorry to be hard to hire.",
+   "prerequisite": [
+    [
+     "the_perch_posts"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_eye_for_hire"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 40,
+      "if": [
+       {
+        "country": "Khaarbaaz"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Selbaaz"
+       }
+      ]
+     },
+     {
+      "factor": 0,
+      "if": [
+       {
+        "country": "Alangsol"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "add_spirit": "free_wings"
+    },
+    {
+     "flag": "zin_baazir_free"
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "tooltip": "The Free Wings: no buyer can call the riders, and Send the Scouts keeps its sight for the eyrie."
+    }
+   ]
+  },
+  {
+   "key": "the_standing_contract",
+   "name": "The Standing Contract",
+   "icon": "scroll_treaty",
+   "x": 12,
+   "y": 8,
+   "days": 70,
+   "desc": "A steward gives the eyrie a seal for a year and a day, and a rider is posted at his gate on a bird of his own. The coin comes at the turn of every season, and the steward's letters come between them.",
+   "prerequisite": [
+    [
+     "the_eye_for_hire"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "country": "Selbaaz"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "country": "Alangsol"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 100
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 100
+     }
+    },
+    {
+     "flag": "zin_baazir_standing_contract"
+    }
+   ]
+  },
+  {
+   "key": "the_wing_for_hire",
+   "name": "The Wing for Hire",
+   "icon": "bracelet_seal",
+   "x": 12,
+   "y": 9,
+   "days": 70,
+   "desc": "A buyer who wants more than a day of sight can have a whole wing of riders, with their birds and their quarrels, for a season. They go out in good order and come back thinner, and the eyrie keeps a ledger of both.",
+   "prerequisite": [
+    [
+     "the_standing_contract"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_riders_hall\n\thas_country_flag = zin_baazir_riders_hall\n}"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "country": "Selbaaz"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "check": "zin_shared_baazir_rocs_soaring"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political",
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_baazir_lend_wings"
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "tooltip": "Send the Scouts also hires out the whole wing: 50 more for every season."
+    }
+   ]
+  },
+  {
+   "key": "the_sealed_letters",
+   "name": "The Sealed Letters",
+   "icon": "courier_pilgrim",
+   "x": 12,
+   "y": 10,
+   "days": 70,
+   "desc": "The riders carry a lord's letters over ranges no road crosses, in a bag sewn shut with the eyrie's thread. A seal that arrives whole is worth a day's pay, and a letter that arrives opened is a quarrel with every eyrie.",
+   "prerequisite": [
+    [
+     "the_wing_for_hire"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "country": "Alangsol"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "country": "Selbaaz"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political",
+    "research"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_seals"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "flag": "zin_baazir_sealed_letters"
+    }
+   ]
+  },
+  {
+   "key": "the_open_sky",
+   "name": "The Open Sky",
+   "icon": "lake_town",
+   "x": 16,
+   "y": 8,
+   "days": 70,
+   "desc": "Every rider is free to fly where he likes between the first frost and the last, and a good many of them do. They come home with the maps of three realms in their heads and no notion of which of them is theirs.",
+   "prerequisite": [
+    [
+     "the_eye_unsold"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "country": "Khaarbaaz"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "research",
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "supply_node",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_mounts"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_baazir_open_sky"
+    }
+   ]
+  },
+  {
+   "key": "the_unlooked_watch",
+   "name": "The Unlooked Watch",
+   "icon": "scout_lantern",
+   "x": 16,
+   "y": 9,
+   "days": 70,
+   "desc": "A rider is posted on every ridge that overlooks a way into the eyries, with nothing to sell and nobody to report to. The eyrie sleeps better, and the lords on the plain begin to wonder what is hiding in the hills.",
+   "prerequisite": [
+    [
+     "the_open_sky"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_far_grazing\n\thas_country_flag = zin_baazir_far_grazing\n}"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "country": "Khaarbaaz"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "check": "zin_shared_baazir_rocs_fledged"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "stability"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "flag": "zin_baazir_unlooked_watch"
+    }
+   ]
+  },
+  {
+   "key": "the_closed_pass",
+   "name": "The Closed Pass",
+   "icon": "mountain_pass",
+   "x": 16,
+   "y": 10,
+   "days": 70,
+   "desc": "The eyrie shuts a pass for a season to everyone but those it likes, and finds that a closed pass makes friends of those who need it open. The riders say they have never been so popular.",
+   "prerequisite": [
+    [
+     "the_unlooked_watch"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "country": "Khaarbaaz"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 75
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_baazir_closed_pass"
+    }
+   ]
+  },
+  {
+   "key": "the_far_flying_eyes",
+   "name": "The Far-Flying Eyes",
+   "icon": "beacon",
+   "x": 14,
+   "y": 11,
+   "days": 140,
+   "desc": "By the end of the year no valley within four hundred miles has gone unwatched, undrawn or unpriced. The riders say they see everything, and the lords below have stopped arguing.",
+   "prerequisite": [
+    [
+     "the_sealed_letters",
+     "the_closed_pass"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_rocs_soaring\n\tzin_shared_baazir_rocs_soaring = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "check": "zin_shared_baazir_rocs_soaring"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "flag": "zin_baazir_far_eyes"
+    },
+    {
+     "building": {
+      "type": "supply_node",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "army_experience": 50
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_beacons"
+      ],
+      "bonus": 0.5,
+      "uses": 2
+     }
+    },
+    {
+     "tooltip": "Send the Scouts reaches its furthest: the sight of the whole wing is added to every season."
+    }
+   ]
+  },
+  {
+   "key": "the_missing_egg",
+   "name": "The Missing Egg",
+   "icon": "footprints_snow",
+   "x": 20,
+   "y": 4,
+   "days": 35,
+   "desc": "At dawn the count is one short, and the straw of the nest is trodden by claws that are not the eyrie's. Every rider knows what an egg is worth, and none will say aloud who might have taken it.",
+   "prerequisite": [
+    [
+     "the_far_look"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "country": "Khaarbaaz"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 25
+    },
+    {
+     "event": {
+      "key": "egg_thieves",
+      "days": 14
+     }
+    },
+    {
+     "tooltip": "An egg is gone from the nests, and the eyrie will have to say who took it."
+    }
+   ]
+  },
+  {
+   "key": "the_night_watch",
+   "name": "The Night Watch",
+   "icon": "ward_circle",
+   "x": 20,
+   "y": 5,
+   "days": 70,
+   "desc": "A rider sits on every ledge from dusk to dawn with a horn and a short spear, and a nest is counted twice before the first light. A watch that nobody enjoys is the cheapest thing an eyrie has ever bought.",
+   "prerequisite": [
+    [
+     "the_missing_egg"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "check": "zin_shared_baazir_eggs_hatchable"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "country": "Selbaaz"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_baazir_night_watch"
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "tooltip": "A stolen egg costs half as many eggs."
+    }
+   ]
+  },
+  {
+   "key": "the_eggs_are_owed",
+   "name": "The Eggs Are Owed",
+   "icon": "sword_shield",
+   "x": 18,
+   "y": 7,
+   "days": 35,
+   "desc": "The Egg-Oath says a stolen egg is owed back, and an eyrie that cannot name its thief names the nearest neighbour. The riders go to the rival eyrie's door and say what is owed in the same voice they use to say the weather.",
+   "prerequisite": [
+    [
+     "the_night_watch"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_moot_of_the_eyries"
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_has_rival\n\tzin_shared_baazir_has_rival = yes\n}"
+    },
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_rocs_fledged\n\tzin_shared_baazir_rocs_fledged = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 40,
+      "if": [
+       {
+        "country": "Khaarbaaz"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Selbaaz"
+       }
+      ]
+     },
+     {
+      "factor": 0,
+      "if": [
+       {
+        "not": [
+         {
+          "check": "zin_shared_baazir_has_rival"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 0,
+      "if": [
+       {
+        "country": "Alangsol"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political",
+    "annexation"
+   ],
+   "effects": [
+    {
+     "add_spirit": "egg_feud"
+    },
+    {
+     "flag": "zin_baazir_feud_sworn"
+    },
+    {
+     "flag": "zin_baazir_egg_claim_open"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Khaarbaaz"
+       },
+       {
+        "exists": "Selbaaz"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Selbaaz"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Selbaaz"
+       },
+       {
+        "exists": "Khaarbaaz"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Khaarbaaz"
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "Opens Call the Egg Feud in the decision list: a war goal against the rival eyrie, and its claims are already held."
+    }
+   ]
+  },
+  {
+   "key": "the_moot_of_the_eyries",
+   "name": "The Moot of the Eyries",
+   "icon": "concord_circle",
+   "x": 22,
+   "y": 7,
+   "days": 35,
+   "desc": "A rider carries a bare saddle-pole to the rival eyrie and plants it in the ground at their door, which means nothing in any language but theirs and is the oldest invitation there is. The riders of two eyries sit down together and count.",
+   "prerequisite": [
+    [
+     "the_night_watch"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_eggs_are_owed"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 40,
+      "if": [
+       {
+        "country": "Selbaaz"
+       }
+      ]
+     },
+     {
+      "add": 40,
+      "if": [
+       {
+        "country": "Alangsol"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Khaarbaaz"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "add_spirit": "egg_moot"
+    },
+    {
+     "flag": "zin_baazir_moot_sworn"
+    },
+    {
+     "event": {
+      "key": "the_moot_sits",
+      "days": 35
+     }
+    },
+    {
+     "raw": "hidden_effect = {\n\tadd_to_variable = { zin_baazir_clutch = 5 }\n}"
+    },
+    {
+     "tooltip": "Shared nests: a warmed clutch brings 5 more eggs."
+    }
+   ]
+  },
+  {
+   "key": "the_night_flights",
+   "name": "The Night Flights",
+   "icon": "ranger_cloak",
+   "x": 18,
+   "y": 8,
+   "days": 70,
+   "desc": "Wings fly out at moonrise to every rival perch within a night's flight and sit above it in silence until dawn. Nobody is hurt, and nobody is allowed to forget that the eyrie knows where every ledge is.",
+   "prerequisite": [
+    [
+     "the_eggs_are_owed"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_riders_hall\n\thas_country_flag = zin_baazir_riders_hall\n}"
+    }
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "country": "Khaarbaaz"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "army_experience": 25
+    },
+    {
+     "equipment": {
+      "type": "zin_mounts_equipment",
+      "amount": 100
+     }
+    },
+    {
+     "flag": "zin_baazir_night_flights"
+    },
+    {
+     "tooltip": "Call the Egg Feud also drills the host: 25 more army experience."
+    }
+   ]
+  },
+  {
+   "key": "the_hunted_eyrie",
+   "name": "The Hunted Eyrie",
+   "icon": "war_council_map",
+   "x": 18,
+   "y": 9,
+   "days": 70,
+   "desc": "The scouts name the thief's perches one by one: the high ledge, the old roost, the cleft where the nest is kept. A feud that knows where its nests are is fought on a map that the other side has not seen.",
+   "prerequisite": [
+    [
+     "the_night_flights"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_perch_posts\n\thas_country_flag = zin_baazir_perch_posts\n}"
+    }
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "country": "Khaarbaaz"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "supply_node",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "flag": "zin_baazir_hunted_eyrie"
+    },
+    {
+     "tooltip": "Call the Egg Feud also lifts the realm's will to fight."
+    }
+   ]
+  },
+  {
+   "key": "the_hunt_of_every_bird",
+   "name": "The Hunt of Every Bird",
+   "icon": "wild_hunt",
+   "x": 18,
+   "y": 10,
+   "days": 70,
+   "desc": "Every bird that ever hatched from the wronged eyrie is called, and the eyrie says it will fly until the egg is found. The call is answered in part by birds that have not flown in years and will not fly again.",
+   "prerequisite": [
+    [
+     "the_hunted_eyrie"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     },
+     {
+      "factor": 0,
+      "if": [
+       {
+        "not": [
+         {
+          "check": "zin_shared_baazir_rocs_fledged"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "war_support"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_baazir_rocs_lose",
+     "args": {
+      "number": 1
+     }
+    },
+    {
+     "army_experience": 50
+    },
+    {
+     "war_support": 0.1
+    },
+    {
+     "flag": "zin_baazir_hunt_called"
+    },
+    {
+     "tooltip": "The call costs [?zin_baazir_loss|0] rocs, and Call the Egg Feud strikes harder for it."
+    }
+   ]
+  },
+  {
+   "key": "the_oath_stones",
+   "name": "The Oath Stones",
+   "icon": "rune_stone",
+   "x": 22,
+   "y": 8,
+   "days": 70,
+   "desc": "A stone is set at every border ledge with a feather cut into its face, and the riders of both eyries swear never to land beyond it without leave. A stone is not a wall, and the riders have never been fond of walls.",
+   "prerequisite": [
+    [
+     "the_moot_of_the_eyries"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "country": "Selbaaz"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "country": "Alangsol"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "stability",
+    "political"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Khaarbaaz"
+       },
+       {
+        "exists": "Selbaaz"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Selbaaz",
+         "modifier": "egg_pledge",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Selbaaz"
+       },
+       {
+        "exists": "Khaarbaaz"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Khaarbaaz",
+         "modifier": "egg_pledge",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Alangsol"
+       },
+       {
+        "exists": "Khaarbaaz"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Khaarbaaz",
+         "modifier": "egg_pledge",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Alangsol"
+       },
+       {
+        "exists": "Selbaaz"
+       },
+       {
+        "not": [
+         {
+          "exists": "Khaarbaaz"
+         }
+        ]
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Selbaaz",
+         "modifier": "egg_pledge",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "flag": "zin_baazir_oath_stones"
+    }
+   ]
+  },
+  {
+   "key": "the_fostered_clutch",
+   "name": "The Fostered Clutch",
+   "icon": "granary",
+   "x": 22,
+   "y": 9,
+   "days": 70,
+   "desc": "An egg is carried from one eyrie to the other and sat on by strangers, and a rider who hatches a bird from a foreign egg swears to the stranger as well as to his own. It is the strangest thing the Oath allows and the one most often done.",
+   "prerequisite": [
+    [
+     "the_oath_stones"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "check": "zin_shared_baazir_eggs_room"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "manpower"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_baazir_eggs_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "call": "zin_shared_baazir_nests_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_baazir_fostering"
+    },
+    {
+     "tooltip": "Eggs +10 and nests +10."
+    }
+   ]
+  },
+  {
+   "key": "the_guest_perches",
+   "name": "The Guest Perches",
+   "icon": "olive_branch",
+   "x": 22,
+   "y": 10,
+   "days": 70,
+   "desc": "A rival rider may rest on your ledge for a night, and the rival's bird may eat from your herds, and the reeves are told not to count. A guest is not a vassal, and the riders have no word for a vassal, so they have a very long word for a guest.",
+   "prerequisite": [
+    [
+     "the_fostered_clutch"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "country": "Selbaaz"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "country": "Alangsol"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political",
+    "annexation"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Khaarbaaz"
+       },
+       {
+        "exists": "Selbaaz"
+       }
+      ],
+      "then": [
+       {
+        "guarantee": "Selbaaz"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Selbaaz"
+       },
+       {
+        "exists": "Khaarbaaz"
+       }
+      ],
+      "then": [
+       {
+        "guarantee": "Khaarbaaz"
+       }
+      ]
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_baazir_guest_perches"
+    },
+    {
+     "tooltip": "The realm stands guarantor for the rival eyrie, if one still keeps its perches."
+    }
+   ]
+  },
+  {
+   "key": "the_law_of_the_egg",
+   "name": "The Law of the Egg",
+   "icon": "charter_old",
+   "x": 20,
+   "y": 11,
+   "days": 140,
+   "desc": "At the end of the long quarrel the eyries write one law on one feather and give copies to the wind: an egg is the one thing that is not sold, not stolen, not fought for and not forgotten. How the law is kept is left to the birds.",
+   "prerequisite": [
+    [
+     "the_hunt_of_every_bird",
+     "the_guest_perches"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_baazir_tip_rocs_soaring\n\tzin_shared_baazir_rocs_soaring = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "check": "zin_shared_baazir_rocs_soaring"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_baazir_egg_law"
+    },
+    {
+     "call": "zin_shared_baazir_nests_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "call": "zin_shared_baazir_perches_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_baazir_feud_sworn"
+       }
+      ],
+      "then": [
+       {
+        "army_experience": 50
+       },
+       {
+        "war_support": 0.1
+       },
+       {
+        "if": {
+         "limit": [
+          {
+           "country": "Khaarbaaz"
+          },
+          {
+           "exists": "Selbaaz"
+          }
+         ],
+         "then": [
+          {
+           "cores_on": "Selbaaz"
+          }
+         ]
+        }
+       },
+       {
+        "if": {
+         "limit": [
+          {
+           "country": "Selbaaz"
+          },
+          {
+           "exists": "Khaarbaaz"
+          }
+         ],
+         "then": [
+          {
+           "cores_on": "Khaarbaaz"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_baazir_moot_sworn"
+       }
+      ],
+      "then": [
+       {
+        "stability": 0.1
+       },
+       {
+        "political_power": 100
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "The Law of the Egg: the eyrie that swore the feud holds its rival's eyries as cores, and the eyrie that sat at the moot is trusted by every rider."
+    }
+   ]
+  }
+ ]
+}

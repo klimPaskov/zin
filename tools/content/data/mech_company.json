@@ -1,0 +1,461 @@
+{
+ "schema": "zin.mech_company.v1",
+ "spec": "docs/plans/einar_watch/k133_addendum.md (A. The Company, G. State plan; accepted by the lead 14 November 2026, tranche C1)",
+ "note": "The Company: the companions who walk with the heir. A companion is a roster entry, not a character, unless the journey already has one. Every name is a working label for the owner (K133). ids are the roster's join-order keys for arrays and frames; never reorder them. partsAt and waitsFor.stop name stops of mech_watch.json by key (K134: the stop list grows, ids move).",
+ "constants": {
+  "ward_guide": 3,
+  "ward_blade": 6,
+  "ward_wizard": 10,
+  "envoy_ward": 3,
+  "crew_survivors": 2,
+  "band_cap": 10,
+  "band_ward": 2,
+  "band_exposure": 10,
+  "band_delay_step": 180,
+  "band_held_days": 90,
+  "promise_cost": 25,
+  "promise_manpower": 2000,
+  "promise_arms": 200,
+  "sworn_regard": 25,
+  "oath_lived": 2,
+  "oath_fell": 1,
+  "oath_parted": 1,
+  "fell_regard": 15,
+  "promise_broken_regard": -50,
+  "survivors_named": 4,
+  "envoy_cap": 3,
+  "remembered_days": 365,
+  "oath_envoy_lived": 2
+ },
+ "parts": {
+  "guide": "ward_guide",
+  "blade": "ward_blade",
+  "wizard": "ward_wizard"
+ },
+ "roster": [
+  {
+   "id": 1,
+   "key": "alorid",
+   "name": "Alorid",
+   "people": "Reindeer-clan hunter of Kvittumm",
+   "status": "group canon; the person is proposed",
+   "part": "guide",
+   "partsAt": "bridge",
+   "joins": "zin_einar.12 (Give him furs)",
+   "tip": "A hunter of the ice clans, granddaughter of Old Siula, who knows every way through the snow."
+  },
+  {
+   "id": 2,
+   "key": "nubix",
+   "name": "Nubix",
+   "people": "Goblin lamp-keeper of Glimkit",
+   "status": "proposed",
+   "part": "guide",
+   "partsAt": "winter_ford",
+   "joins": "C2: zin_einar.201",
+   "tip": "A lamp-keeper of the spring warrens, who carries light through the Neridor Gap."
+  },
+  {
+   "id": 3,
+   "key": "oslic",
+   "name": "Oslic",
+   "people": "Caravan master of the guild towns",
+   "status": "group canon; the person is proposed",
+   "part": "guide",
+   "partsAt": "storm",
+   "joins": "zin_einar.152 (Let him pass)",
+   "tip": "A caravan master of the western guilds, who knows the price of every road and every ship."
+  },
+  {
+   "id": 4,
+   "key": "werorn",
+   "name": "Werorn",
+   "people": "Girdon warden",
+   "status": "group canon; the person is proposed",
+   "part": "blade",
+   "crew": true,
+   "survivor": true,
+   "character": "zin_einar_companion_1",
+   "joins": "zin_einar.21 (Hold the ford open), else zin_einar.34 (Release him with honour)",
+   "tip": "A warden of Girdon's ford, who stood in the water beside him."
+  },
+  {
+   "id": 5,
+   "key": "garid",
+   "name": "Garid",
+   "people": "Gunwyn champion",
+   "status": "the deed is canon-proposed; the person is proposed",
+   "part": "blade",
+   "partsAt": "storm",
+   "joins": "zin_einar.22 (Try him fairly, or Pardon him)",
+   "tip": "The champion he beat before the trial at Bulligon, now his standard-bearer."
+  },
+  {
+   "id": 6,
+   "key": "panyo",
+   "name": "Panyo",
+   "people": "Island navigator",
+   "status": "group canon; the person is proposed",
+   "part": "guide",
+   "crew": true,
+   "survivor": true,
+   "character": "zin_einar_companion_2",
+   "joins": "zin_einar.159 (Lend him the guide), else zin_einar.45",
+   "tip": "A navigator of the southern islands, who reads the sea by its colour."
+  },
+  {
+   "id": 7,
+   "key": "tolmai",
+   "name": "Tolmai",
+   "people": "Tide-dweller pilot (Streimai)",
+   "status": "proposed",
+   "part": "guide",
+   "partsAt": "gala",
+   "joins": "C2: zin_einar.202",
+   "tip": "A tide-dweller who steers through deep southern water and keeps to it."
+  },
+  {
+   "id": 8,
+   "key": "lisiano",
+   "name": "Lisiano",
+   "people": "Gala elf wardsinger",
+   "status": "group canon; the person is proposed",
+   "part": "guide",
+   "crew": true,
+   "joins": "zin_einar.54 (Equip him generously)",
+   "tip": "A wardsinger of Gala, sent by the High Lord with the ship."
+  },
+  {
+   "id": 9,
+   "key": "hesios",
+   "name": "Hesios",
+   "people": "Chart-keeper of Maelwen's Isles",
+   "status": "proposed",
+   "part": "guide",
+   "crew": true,
+   "joins": "zin_einar.61 (Resupply the ship) at a realm of Maelwen's Isles",
+   "tip": "A chart-keeper of Maelwen's Isles, who knows the northern lanes."
+  },
+  {
+   "id": 10,
+   "key": "hendok",
+   "name": "Hendok",
+   "people": "Shepherd of the Black-Faced Ram, Pertolor",
+   "status": "proposed; the custom is canon",
+   "part": "guide",
+   "partsAt": "sonargur",
+   "joins": "zin_einar.72 (Send the shepherd after him): he joins once the stranger has come down from the hall (stop yeldenne)",
+   "tip": "A shepherd of the vale, who walks on with the stranger out of the snow.",
+   "waitsFor": {
+    "flag": "zin_co_hendok_promised",
+    "stop": "yeldenne"
+   }
+  },
+  {
+   "id": 11,
+   "key": "varner",
+   "name": "Varner",
+   "people": "Lesser Spirit wizard",
+   "status": "canon; walks him to the gates of the Wall and goes no farther (owner K149), and comes to the Return on Sulvar's back",
+   "part": "wizard",
+   "safeUntilStage": 9,
+   "joins": "zin_einar.87",
+   "tip": "The wizard of the Unbinding, who can undo the curse on the dead.",
+   "partsAt": "kingson_gate",
+   "rejoinsAtStage": 9
+  },
+  {
+   "id": 12,
+   "key": "golbran",
+   "name": "Golbran",
+   "people": "Small slate-grey being of unknown kind",
+   "status": "canon",
+   "part": "guide",
+   "safeUntilStage": 11,
+   "joins": "zin_einar.87",
+   "tip": "A small slate-grey being of no known kind, who goes everywhere the wizard goes.",
+   "partsAt": "kingson_gate",
+   "rejoinsAtStage": 9
+  },
+  {
+   "id": 13,
+   "key": "meskyss",
+   "name": "Meskyss",
+   "people": "Reed-serpent ferry-healer of Zilmora (Gwyrrith)",
+   "status": "proposed",
+   "part": "guide",
+   "joins": "C2: zin_einar.205",
+   "tip": "A ferry-healer of the reed paths of Zilmora."
+  },
+  {
+   "id": 14,
+   "key": "hadric",
+   "name": "Hadric Thorne",
+   "people": "Mirolon's Scout-Master",
+   "status": "existing proposed character",
+   "part": "guide",
+   "joins": "C2: the deed at Mirolon",
+   "tip": "Mirolon's Scout-Master, who has watched the passes for years."
+  },
+  {
+   "id": 15,
+   "key": "luisa",
+   "name": "Luisa of Selen",
+   "people": "Selen ranger",
+   "status": "canon in the palace; with him from Selen through the mountains, the Magical Lands and the East (owner K148)",
+   "part": "blade",
+   "safeUntilStage": 11,
+   "joins": "zin_einar.81 (Shelter him in secret)",
+   "tip": "A ranger of Selen, who found him on the shore, hid him and walked on with him. She loves him, and he is no longer wholly mortal."
+  },
+  {
+   "id": 16,
+   "key": "dragon",
+   "name": "Sulvar",
+   "people": "Dragon",
+   "status": "canon; the pact is a proposed explanation",
+   "part": "token",
+   "safeUntilStage": 99,
+   "joins": "zin_einar_make_dragon_pact",
+   "tip": "Sulvar of the high roosts, who took the bearer's saddle at Dragon Mountain."
+  },
+  {
+   "id": 17,
+   "key": "eskvar",
+   "name": "Eskvar of the Grave-Watch",
+   "people": "Leren captain of the grave-watch",
+   "status": "proposed (K134 itinerary E4)",
+   "part": "blade",
+   "partsAt": "notbuton",
+   "joins": "zin_einar.210 (Set him the test)",
+   "tip": "A captain of the Leren grave-watch, who has sailed the dead shore and come back."
+  },
+  {
+   "id": 18,
+   "key": "shaedun",
+   "name": "Shaedun",
+   "people": "Nuril weir-watcher",
+   "status": "proposed (K134 itinerary E4; owner question F5, working answer)",
+   "part": "guide",
+   "partsAt": "magical_lands",
+   "joins": "zin_einar.219 (Let him pass with a weir-watcher)",
+   "tip": "A weir-watcher of the Still Court, who walks with him as far as the forest's edge."
+  },
+  {
+   "id": 19,
+   "key": "kersal",
+   "name": "Kersal of the Stair",
+   "people": "Alerhian scribe",
+   "status": "proposed (K134 itinerary E4)",
+   "part": "guide",
+   "partsAt": "dragon_mountain",
+   "joins": "zin_einar.221 (Write it and keep the river companies home)",
+   "tip": "A scribe of the stair at Porrenva, who wrote down every word the stranger said, in two hands."
+  },
+  {
+   "id": 20,
+   "key": "bastian",
+   "name": "Bastian",
+   "people": "Human wizard of the Middle Lands",
+   "status": "canon (owner K148, K149: he knew of the stranger's coming and broke the ambush beyond the Wall; what he does afterwards is not recorded)",
+   "part": "wizard",
+   "safeUntilStage": 11,
+   "joins": "zin_einar.240",
+   "tip": "The famous wizard of the Middle Lands, who knew the stranger was coming and broke the ambush that waited beyond the Wall."
+  }
+ ],
+ "loc": {
+  "zin_company_with": "With him",
+  "zin_company_behind": "The road behind",
+  "zin_company_alone": "He walks alone, they say.",
+  "zin_company_others": "Others walk with him, they say.",
+  "zin_following_promise_spears": "Promise Him Spears",
+  "zin_following_promise_spears_desc": "The stranger has no army and asks for none. We can promise him one: our levies will stand with him on the day he comes back to claim what is his, and he will remember who promised.",
+  "zin_following_tt_promise": "We are sworn to him: our promise of spears is kept for the day he returns, and broken at a price.",
+  "zin_following_tt_never_struck": "We have never struck at him.",
+  "zin_following_tt_road_stage": "He is on his road, between the West and his return.",
+  "zin_following_promise_cost": "£pol_power 25 (12.5 if we heeded his warning)",
+  "zin_following_promise_cost_blocked": "§R£pol_power 25 (12.5 if we heeded his warning)§!",
+  "zin_following_promise_cost_tooltip": "£pol_power 25 (12.5 if we heeded his warning)",
+  "zin_band_sledge_riders": "The Sledge-Riders of the Moot",
+  "zin_band_rime_shell": "The Rime-Shell Debt",
+  "zin_band_bread_sharers": "The Bread-Sharers",
+  "zin_band_well_village": "The Well-Village",
+  "zin_band_ford_captains": "The Grey Ford Captains",
+  "zin_band_reef_fishers": "The Reef-Fishers",
+  "zin_band_pass_watchers": "The Watchers of the Passes",
+  "zin_band_turned_cloaks": "The Turned Cloaks",
+  "zin_band_pass_watchers_exile": "The Exiles of the Lake",
+  "zin_following_promise_broken": "Broke the promise of spears",
+  "zin_company_survivors_0": " None of those who walked with him from the ice lived to see it.",
+  "zin_company_survivors_1": " Beside him stands [zin_company_survivor_1], who walked with him most of the way.",
+  "zin_company_survivors_2": " Beside him stand [zin_company_survivor_1] and [zin_company_survivor_2], who walked with him most of the way.",
+  "zin_company_survivors_3": " Beside him stand [zin_company_survivor_1], [zin_company_survivor_2] and [zin_company_survivor_3], who walked with him most of the way.",
+  "zin_company_survivors_4": " Beside him stand [zin_company_survivor_1], [zin_company_survivor_2], [zin_company_survivor_3] and [zin_company_survivor_4], who walked with him most of the way.",
+  "zin_band_grave_watch": "The Grave-Watch",
+  "zin_band_stair_companies": "The Stair Companies",
+  "zin_company_recall_envoy": "Recall Our Envoy",
+  "zin_company_recall_envoy_desc": "Our envoy has walked the stranger's road long enough. We call him home.",
+  "zin_company_tt_recall": "Our envoy comes home and takes his chair at court again, and Walks with the Stranger ends. The stranger loses a companion.",
+  "zin_company_tt_free_member": "A member of our court is free to go: an advisor we have not hired, who neither rules nor leads an army.",
+  "zin_company_tt_envoy_room": "There is still room on his road for another envoy."
+ },
+ "following": {
+  "note": "K133 addendum B (C4): the Following. Bands come only from deeds; their home realm is the realm that felt the deed (the event's recipient), except the trolls (Tinton). Working names for the owner.",
+  "bands": [
+   {
+    "id": 1,
+    "key": "sledge_riders",
+    "name": "The Sledge-Riders of the Moot",
+    "people": "Reindeer clans",
+    "from": "zin_einar.10 (Nurse the stranger)",
+    "unit": "zin_men_rangers",
+    "divisions": 1
+   },
+   {
+    "id": 2,
+    "key": "rime_shell",
+    "name": "The Rime-Shell Debt",
+    "people": "Ice trolls of Tinton",
+    "from": "zin_einar.200 (Let them go), home Tinton",
+    "unit": "zin_trolls_brute",
+    "divisions": 1
+   },
+   {
+    "id": 3,
+    "key": "bread_sharers",
+    "name": "The Bread-Sharers",
+    "people": "Western lordships",
+    "from": "zin_einar.153 (Remember the stranger)",
+    "unit": "zin_men_levy",
+    "divisions": 1
+   },
+   {
+    "id": 4,
+    "key": "well_village",
+    "name": "The Well-Village",
+    "people": "Girdon's refugees",
+    "from": "zin_einar.154 (Let the name stand)",
+    "unit": "zin_men_infantry",
+    "divisions": 1
+   },
+   {
+    "id": 5,
+    "key": "ford_captains",
+    "name": "The Grey Ford Captains",
+    "people": "Confederation men",
+    "from": "zin_einar.156 (Send our captains)",
+    "unit": "zin_men_infantry",
+    "divisions": 2
+   },
+   {
+    "id": 6,
+    "key": "reef_fishers",
+    "name": "The Reef-Fishers",
+    "people": "Islanders",
+    "from": "zin_einar.42 (The sea went silent)",
+    "unit": "zin_men_sea_soldiers",
+    "divisions": 1
+   },
+   {
+    "id": 7,
+    "key": "pass_watchers",
+    "name": "The Watchers of the Passes",
+    "exileName": "The Exiles of the Lake",
+    "people": "Mirolonese",
+    "from": "zin_einar.171 (Send Hadric north with him)",
+    "unit": "zin_men_rangers",
+    "divisions": 1
+   },
+   {
+    "id": 8,
+    "key": "turned_cloaks",
+    "name": "The Turned Cloaks",
+    "people": "Golden Cause frontier companies",
+    "from": "zin_einar.167 (Let them listen)",
+    "unit": "zin_men_infantry",
+    "divisions": 2
+   },
+   {
+    "id": 9,
+    "key": "grave_watch",
+    "name": "The Grave-Watch",
+    "people": "Leren grave-watch sailors",
+    "from": "zin_einar.213 (either choice)",
+    "unit": "zin_men_infantry",
+    "divisions": 1
+   },
+   {
+    "id": 10,
+    "key": "stair_companies",
+    "name": "The Stair Companies",
+    "people": "Alerhian river companies",
+    "from": "zin_einar.221 (Write it and keep the river companies home)",
+    "unit": "zin_men_infantry",
+    "divisions": 2
+   }
+  ],
+  "ai": {
+   "promise": 5
+  },
+  "promiseBrokenOpinion": -50
+ },
+ "art": {
+  "note": "Registered before their art; interim catalog textures until the image turn (pending list in docs/einar_watch.md).",
+  "sprites": {
+   "GFX_decision_zin_following_promise_spears": "gfx/interface/ideas/zin/spear_levy.dds",
+   "GFX_decision_zin_company_recall_envoy": "gfx/interface/ideas/zin/envoy.dds",
+   "GFX_idea_zin_company_walks_with_him": "gfx/interface/ideas/zin/envoy.dds",
+   "GFX_idea_zin_company_remembered_dead": "gfx/interface/ideas/zin/grave_host.dds"
+  }
+ },
+ "musterFallbackTag": "MAG",
+ "musterFallbackNote": "The Magical Forest (roster tag MAG): a court in exile musters there, as the journey's own survivors do.",
+ "returnCommanders": [
+  {
+   "key": "werorn",
+   "character": "zin_einar_companion_1",
+   "skill": 3,
+   "attack_skill": 3,
+   "defense_skill": 3,
+   "planning_skill": 2,
+   "logistics_skill": 2
+  },
+  {
+   "key": "panyo",
+   "character": "zin_einar_companion_2",
+   "skill": 3,
+   "attack_skill": 2,
+   "defense_skill": 2,
+   "planning_skill": 3,
+   "logistics_skill": 3
+  }
+ ],
+ "returnCommandersNote": "K133 addendum A: a companion of these who is still with him at the Return joins the Host as a corps commander (the journey's existing characters). Alorid and Garid wait for their own portraits and character definitions (addendum H).",
+ "envoys": {
+  "note": "K133 addendum A (C3): realm-sent companions. A friend sends a court member: an advisor it has not hired (the addendum's fallback; the characters builder's gate on hired advisors is left to its owner), who is neither its leader nor a unit leader. While he is away the sender takes Walks with the Stranger; if he falls he is retired and the spirit becomes Remembered Dead; he comes home at the crown (with Oath-marks) or when recalled.",
+  "ideas": {
+   "zin_company_walks_with_him": {
+    "picture": "company_walks_with_him",
+    "name": "Walks with the Stranger",
+    "desc": "One of our court walks the stranger's road. His work at home waits for him, and the court feels the empty chair.",
+    "modifier": {
+     "political_power_gain": -0.1,
+     "stability_factor": -0.02
+    }
+   },
+   "zin_company_remembered_dead": {
+    "picture": "company_remembered_dead",
+    "name": "Remembered Dead",
+    "desc": "One of our court fell on the stranger's road. The court remembers him, and so does the stranger.",
+    "modifier": {
+     "stability_factor": 0.03,
+     "war_support_factor": 0.03
+    }
+   }
+  },
+  "ai": {
+   "recall": 0
+  }
+ }
+}

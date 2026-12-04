@@ -1,0 +1,24 @@
+# Raises the Aoaz landmark buildings once when a new game starts (tools/content/modules/landmarks3d.mjs).
+# on_startup runs on no country and not on a loaded save.
+on_actions = {
+	on_startup = {
+		effect = {
+			2519 = {
+				set_building_level = {
+					type = zin_landmark_castle_yeldenne
+					level = 1
+					province = 1000
+					instant_build = yes
+				}
+			}
+			1011 = {
+				set_building_level = {
+					type = zin_landmark_parim_palace
+					level = 1
+					province = 8577
+					instant_build = yes
+				}
+			}
+		}
+	}
+}

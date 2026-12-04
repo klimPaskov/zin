@@ -1,0 +1,47 @@
+{
+ "on": false,
+ "about": "The top bar K218 'stepped' (the owner's choice of 19 November 2026 among the from-scratch concepts of K216: docs/assets/interface_r3/source_png/topbar_k215_fresh_1_stepped-v1.png, read by K202: layout from it, style from the kit, its flag and signs placeholders). Layout data only (modules/ui_topbar_k218.mjs k218Places), behind its own switch, off; nothing reaches the build yet. Measured at 1600 x 900 (the concept is drawn 1672 wide: every measure times 1600/1672) and held to the engine: the bar's depth stays 92 px (beam 46, tier 46) so no window moves; x from the screen's left unless an element names its anchor ('right' counts from the right edge, 'centre' from the screen's centre). Spec: docs/plans/interface_r3/topbar_k218_layout.md.",
+ "screen": { "reference": [1600, 900], "narrow": [1280, 720], "windowTop": 92 },
+ "beam": { "y": 0, "height": 46, "from": 132, "toRight": 300, "about": "one slim beam across the top, from the flag housing to the corner; the concept's 54 px held to 46 so beam and tier together are the bar's 92" },
+ "housing": { "x": 0, "y": 0, "w": 140, "h": 92, "opening": { "x": 29, "y": 20, "w": 82, "h": 52 }, "about": "the flag in a carved housing taller than the beam (the whole 92), the engine's flat flag at its own 82 x 52" },
+ "values": {
+  "about": "the seven watched values far apart on the beam, each a pale label with a dark figure (x10's ink faces) and its sign overlapping the label's left edge. Each value is anchored on its own: two from the left, three from the centre, two from the right, so at 1280 the values stand evenly 122 px apart (centre to centre) and at 1600 the two gaps between the clusters open to 282.",
+  "sign": 28, "signY": 9, "overlap": 10, "label": { "y": 8, "height": 30 }, "textPad": 3, "padRight": 6, "face": "zin_ink_30",
+  "items": [
+   { "key": "pol_power", "anchor": "left", "centre": 200, "figure": 46 },
+   { "key": "stability", "anchor": "left", "centre": 322, "figure": 48 },
+   { "key": "war_support", "anchor": "centre", "centre": -196, "figure": 48 },
+   { "key": "manpower", "anchor": "centre", "centre": -74, "figure": 78 },
+   { "key": "industrial_capacity", "anchor": "centre", "centre": 48, "figure": 46 },
+   { "key": "fuel_value", "anchor": "right", "centre": -470, "figure": 59 },
+   { "key": "supply_value", "anchor": "right", "centre": -348, "figure": 48 }
+  ]
+ },
+ "tier": {
+  "about": "under the beam's left part only, a shorter tier of seats for the fourteen window buttons in the mod's four groups (realm, study and envoys, craft, host), ending in a carved scroll with open map to its right. Seats at a 35 px pitch (33 x 38), so at 1280 the tier ends 6 px before the hanging plate; the concept's 46 px seats would run into it there.",
+  "x": 140, "y": 46, "height": 46, "seat": [33, 38], "seatY": 50, "pitch": 35, "groupGap": 10, "padLeft": 10, "scroll": 30,
+  "groups": [["faction", "decisions", "intelligence"], ["technology", "diplomacy", "trade"], ["construction", "production", "deployment", "logistics"], ["officer_corp", "army", "navy", "air"]]
+ },
+ "plate": {
+  "about": "the five lesser values on a slim plate hanging under the beam beside the corner (right-anchored), each sign beside its figure on a pale label in dark ink (14 px digits)",
+  "right": 308, "y": 50, "height": 28, "pad": 6, "sign": 18, "textPad": 2, "padRight": 2, "gap": 4, "label": { "height": 20 }, "face": "zin_ink_18",
+  "items": [{ "key": "convoys_count", "figure": 32 }, { "key": "command_power_value", "figure": 24 }, { "key": "experience_value", "figure": 24 }, { "key": "navy_experience_value", "figure": 24 }, { "key": "air_experience_value", "figure": 24 }]
+ },
+ "corner": {
+  "about": "the richer corner at the right, reaching lower than the beam (172 at its right edge): the lantern in its niche, the date on a woad plate, the speed control (down, five candles, up), the age and the mood, and below them what the concept leaves out but the mod needs: the two other meters, the realm sign, the panel key and the five small buttons. x from the corner's own left edge, which stands 300 px from the screen's right.",
+  "width": 300, "height": 172,
+  "parts": [
+   { "what": "lantern niche (the Gathering Dark; the engine's tension button)", "at": [30, 12, 52, 88] },
+   { "what": "lantern figure plate", "at": [34, 104, 44, 20] },
+   { "what": "date plate (woad well, the pause band behind)", "at": [94, 12, 190, 28] },
+   { "what": "speed: down, five candles, up", "at": [94, 48, 190, 40] },
+   { "what": "age plate (the Chronicle's button), the realm sign over its left end", "at": [94, 100, 82, 24] },
+   { "what": "mood plate (the third meter)", "at": [184, 100, 100, 24] },
+   { "what": "first meter", "at": [94, 132, 92, 20] },
+   { "what": "second meter", "at": [192, 132, 92, 20] },
+   { "what": "panel key", "at": [262, 104, 22, 22], "note": "over the mood plate's right end when a realm has a panel; to be placed with the art" },
+   { "what": "five small buttons (menu, help, dismissed alerts, music, deeds)", "at": [150, 152, 134, 18] }
+  ]
+ },
+ "alerts": { "x": 172, "y": 95, "endFromRight": 316, "about": "the alert row under the bar from the beam's first value to 8 px before the corner's left edge; an open window covers it, as in the base game" }
+}

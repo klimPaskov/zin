@@ -1,0 +1,241 @@
+{
+  "tree": "shared_orc_warbands",
+  "category": {
+    "id": "zin_kind_orc_warbands_the_moot_fire",
+    "icon": "GFX_idea_zin_banner_league",
+    "priority": 5,
+    "name": "The Moot Fire",
+    "desc": "The chiefs' goodwill stands at [?zin_shared_orc_warbands_loyalty|0] of a hundred and the spoils in the fire-pots at [?zin_shared_orc_warbands_spoils|0]. [?zin_shared_orc_warbands_hired|0] ogre bands sit at the fire, and the contracts allow [?zin_shared_orc_warbands_hire_cap|0]. A moot below thirty sulks, a moot from seventy roars, and below twenty-five somebody walks into the ring.",
+    "visible": [
+      "OR = {\n\thas_country_flag = zin_shared_orc_warbands_moot_open\n\thas_country_flag = zin_shared_orc_warbands_hire_open\n\thas_country_flag = zin_shared_orc_warbands_pits_open\n\thas_country_flag = zin_shared_orc_warbands_raid_open\n}"
+    ]
+  },
+  "loc": {
+    "zin_kind_orc_warbands_tip_feast_pots": "The moot fire is lit and the pots hold twenty spoils.",
+    "zin_kind_orc_warbands_tip_feast_room": "The moot is not yet shouting for more.",
+    "zin_kind_orc_warbands_tip_feast": "Spends 20 spoils. The chiefs' goodwill rises by 20 under the tally, 10 under the ring and 15 under neither.",
+    "zin_kind_orc_warbands_tip_feast_hall": "The feast is held under the roof of the Hall of Black Timber: the chiefs' goodwill rises by 5 more, and the banners gain 5 army experience.",
+    "zin_kind_orc_warbands_tip_hire_room": "The contracts allow another band and the pots hold the price of the bargain.",
+    "zin_kind_orc_warbands_tip_hire_cooldown": "No band has been taken on in the last three months.",
+    "zin_kind_orc_warbands_tip_hire": "One more band comes under contract with 50 ogre gear. The bargain costs 15 spoils by the season, 25 by the guest-right and 20 otherwise, and the contracts allow [?zin_shared_orc_warbands_hire_cap|0] bands in all.",
+    "zin_kind_orc_warbands_tip_meat_due": "The meat is owed and twenty spoils can pay it, or a band stands at the fire that could be sent home.",
+    "zin_kind_orc_warbands_tip_meat_paid": "The meat is paid: 20 spoils are spent and the debt is cleared.",
+    "zin_kind_orc_warbands_tip_meat_home": "A band goes home: one fewer band is under contract.",
+    "zin_kind_orc_warbands_tip_pits_ready": "The pits are open and the pots hold twenty spoils.",
+    "zin_kind_orc_warbands_tip_pits": "Spends 20 spoils and casts 200 arms and 5 goodwill with the banner blades, 100 ogre gear for the big iron, or 100 arms before the choice is made; the deep cast and the ogres' hauling add more.",
+    "zin_kind_orc_warbands_tip_iron_stock": "At least three hundred arms lie in the stores.",
+    "zin_kind_orc_warbands_tip_iron_room": "The fire-pots have room for more spoils.",
+    "zin_kind_orc_warbands_tip_iron": "Sends 300 arms down the mountain and brings 10 spoils back.",
+    "zin_kind_orc_warbands_tip_season_turn": "The season may be opened, a month after the last tally, with fifty authority or the moot's vote to pay for it, or its tally is due now that the season has run out.",
+    "zin_kind_orc_warbands_tip_tally": "The season is closed at the tally: the meat-price of the bands is paid, the throne takes its share where the oath is kept, and the bonuses of the realm's deeds are counted. The fire-speakers will not open another season for a month.",
+    "zin_kind_orc_warbands_tip_open": "The season is opened for 60, 90 or 120 days by the shape of the realm's choice. It costs 50 authority, or 5 of the chiefs' goodwill when the moot votes it, and nothing in a roaring moot. While the Gulmogh holds the banners the season gives no spirit of its own.",
+    "zin_kind_orc_warbands_tip_raid_season": "The raiding season is open.",
+    "zin_kind_orc_warbands_tip_raid_target": "A neighbour lies within reach that is neither the realm's overlord nor sworn to the same banner.",
+    "zin_kind_orc_warbands_tip_raid": "The banners ride out. They win six times in ten: less far from home, more in a roaring moot or with ogres at the fire, less in a sullen one. A win brings the spoils of the season and the chiefs' goodwill, and far from home 20 spoils more; a failure costs goodwill and 5 spoils.",
+    "zin_kind_orc_warbands_tip_coin_season": "The raiding season is open.",
+    "zin_kind_orc_warbands_tip_coin_toll": "The toll-fires are lit above the Rift Road: 15 spoils, and Mostok and Stabilo think the worse of the realm.",
+    "zin_kind_orc_warbands_tip_coin_hire": "A banner is hired out for the season: 20 spoils, and the chiefs' goodwill falls by 5."
+  },
+  "dynamic_modifiers": [
+    {
+      "id": "zin_kind_orc_warbands_lent_banners",
+      "name": "Banners of the Volcano Clans",
+      "desc": "The clans of the Fire-Mountain have lent their bands for the summer, and are reminding everybody about it.",
+      "modifier": {
+        "army_attack_factor": 0.05,
+        "army_org_factor": 0.05
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "id": "zin_kind_orc_warbands_feast_at_the_moot_fire",
+      "icon": "GFX_idea_zin_council_table",
+      "name": "Feast at the Moot Fire",
+      "cost": 0,
+      "desc": "The pots are filled from the raiders' share and the chiefs sit round the fire until every one of them has said what he would do with the rest. A moot that has eaten well is slow to find fault, which is the whole of the craft.",
+      "visible": [
+        "has_country_flag = zin_shared_orc_warbands_moot_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_orc_warbands_tip_feast_pots\n\tzin_shared_orc_warbands_can_feast = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_orc_warbands_tip_feast_room\n\tcheck_variable = { zin_shared_orc_warbands_loyalty < 85 }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_orc_warbands_feast = yes",
+        "custom_effect_tooltip = zin_kind_orc_warbands_tip_feast",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_orc_warbands_moot_hall }\n\tset_temp_variable = { zin_arg_amount = 5 }\n\tzin_shared_orc_warbands_loyalty_up = yes\n\tarmy_experience = 5\n\tcustom_effect_tooltip = zin_kind_orc_warbands_tip_feast_hall\n}"
+      ],
+      "days_remove": 60,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tcheck_variable = { zin_shared_orc_warbands_loyalty < 50 }\n\tcheck_variable = { zin_shared_orc_warbands_spoils > 39 }\n}",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_shared_orc_warbands_loyalty < 30 }\n}",
+        "modifier = {\n\tfactor = 0.5\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_orc_warbands_hire_an_ogre_band",
+      "icon": "GFX_idea_zin_troll_club",
+      "name": "Hire an Ogre Band",
+      "cost": 0,
+      "desc": "A band of ogres comes up the slope behind its own cook-pot and stays for as long as the meat holds out. They fight better than anyone can afford to be fought against, and they eat like it too.",
+      "visible": [
+        "has_country_flag = zin_shared_orc_warbands_hire_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_orc_warbands_tip_hire_room\n\tzin_shared_orc_warbands_can_hire = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_orc_warbands_tip_hire_cooldown\n\tNOT = { has_country_flag = zin_kind_orc_warbands_hire_recent }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_orc_warbands_hire_band = yes",
+        "set_country_flag = { flag = zin_kind_orc_warbands_hire_recent days = 90 }",
+        "custom_effect_tooltip = zin_kind_orc_warbands_tip_hire"
+      ],
+      "days_remove": 30,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tcheck_variable = { zin_shared_orc_warbands_hired < 2 }\n\tcheck_variable = { zin_shared_orc_warbands_spoils > 39 }\n}",
+        "modifier = {\n\tadd = 25\n\thas_country_flag = zin_shared_orc_warbands_season_on\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_orc_warbands_see_to_the_ogres_meat",
+      "icon": "GFX_idea_zin_granary",
+      "name": "See to the Ogres' Meat",
+      "cost": 0,
+      "desc": "When the meat is owed, the pens are filled and the ogres stop looking at the chiefs' dinner. When it is not, a band that has outstayed its welcome is thanked, fed once more and sent home down the mountain.",
+      "visible": [
+        "has_country_flag = zin_shared_orc_warbands_hire_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_orc_warbands_tip_meat_due\n\tOR = {\n\t\tAND = {\n\t\t\thas_country_flag = zin_shared_orc_warbands_meat_owed\n\t\t\tcheck_variable = { zin_shared_orc_warbands_spoils > 19 }\n\t\t}\n\t\tAND = {\n\t\t\tNOT = { has_country_flag = zin_shared_orc_warbands_meat_owed }\n\t\t\tcheck_variable = { zin_shared_orc_warbands_hired > 0 }\n\t\t}\n\t}\n}"
+      ],
+      "complete_effect": [
+        "if = {\n\tlimit = { has_country_flag = zin_shared_orc_warbands_meat_owed }\n\tset_temp_variable = { zin_arg_amount = 20 }\n\tzin_shared_orc_warbands_spoils_down = yes\n\tclr_country_flag = zin_shared_orc_warbands_meat_owed\n\tcustom_effect_tooltip = zin_kind_orc_warbands_tip_meat_paid\n}\nelse = {\n\tzin_shared_orc_warbands_dismiss_band = yes\n\tcustom_effect_tooltip = zin_kind_orc_warbands_tip_meat_home\n}"
+      ],
+      "days_remove": 15,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 50\n\thas_country_flag = zin_shared_orc_warbands_meat_owed\n\tcheck_variable = { zin_shared_orc_warbands_spoils > 24 }\n}",
+        "modifier = {\n\tadd = 30\n\tzin_shared_orc_warbands_tally_ready = yes\n\tNOT = { has_country_flag = zin_shared_orc_warbands_meat_owed }\n\tcheck_variable = { zin_shared_orc_warbands_spoils < 15 }\n\tcheck_variable = { zin_shared_orc_warbands_hired > 0 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_orc_warbands_fire_the_pits",
+      "icon": "GFX_idea_zin_forge_anvil",
+      "name": "Fire the Pits",
+      "cost": 50,
+      "desc": "The pits are fed with charcoal and spoils until the rock glows, and the smiths cast whatever the realm has decided to be: blades for every banner, clubs for the big folk, or a little of both while it makes up its mind.",
+      "visible": [
+        "has_country_flag = zin_shared_orc_warbands_pits_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_orc_warbands_tip_pits_ready\n\tzin_shared_orc_warbands_can_cast = yes\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_orc_warbands_fire_the_pits = yes",
+        "custom_effect_tooltip = zin_kind_orc_warbands_tip_pits"
+      ],
+      "days_remove": 60,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tcheck_variable = { zin_shared_orc_warbands_spoils > 39 }\n\tOR = {\n\t\thas_country_flag = zin_shared_orc_warbands_season_on\n\t\thas_war = yes\n\t}\n}",
+        "modifier = {\n\tadd = 15\n\tcheck_variable = { zin_shared_orc_warbands_spoils > 59 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_orc_warbands_sell_iron_by_the_load",
+      "icon": "GFX_idea_zin_coin_chest",
+      "name": "Sell Iron by the Load",
+      "cost": 0,
+      "desc": "Three hundred blades are loaded on ogre-drawn sledges and taken down to a buyer who asks no questions and pays in full. The smiths do not like to see them go, but the moot likes the spoils a good deal better.",
+      "visible": [
+        "has_completed_focus = zin_shared_orc_warbands_iron_by_the_load"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_orc_warbands_tip_iron_stock\n\thas_equipment = { zin_arms_equipment > 299 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_orc_warbands_tip_iron_room\n\tcheck_variable = { zin_shared_orc_warbands_spoils < 100 }\n}"
+      ],
+      "complete_effect": [
+        "add_equipment_to_stockpile = {\n\ttype = zin_arms_equipment\n\tamount = -300\n}\nset_temp_variable = { zin_arg_amount = 10 }\nzin_shared_orc_warbands_spoils_up = yes",
+        "custom_effect_tooltip = zin_kind_orc_warbands_tip_iron"
+      ],
+      "days_remove": 90,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_shared_orc_warbands_spoils < 40 }\n\thas_equipment = { zin_arms_equipment > 599 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_orc_warbands_turn_the_season",
+      "icon": "GFX_idea_zin_war_drums",
+      "name": "Turn the Season",
+      "cost": 0,
+      "desc": "The horn is blown to open the raiding season, and blown again when it has run out to call the chiefs to the tally. The ogres are paid for the one and the throne is paid for the other, and the moot is told that both were worth it.",
+      "visible": [
+        "has_country_flag = zin_shared_orc_warbands_raid_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_orc_warbands_tip_season_turn\n\tOR = {\n\t\tzin_shared_orc_warbands_tally_ready = yes\n\t\tAND = {\n\t\t\tzin_shared_orc_warbands_season_ready = yes\n\t\t\tNOT = { has_country_flag = zin_shared_orc_warbands_turn_rest }\n\t\t\tOR = {\n\t\t\t\thas_country_flag = zin_shared_orc_warbands_moot_votes\n\t\t\t\thas_political_power > 49\n\t\t\t}\n\t\t}\n\t}\n}"
+      ],
+      "complete_effect": [
+        "if = {\n\tlimit = { zin_shared_orc_warbands_tally_ready = yes }\n\tzin_shared_orc_warbands_settle_tally = yes\n\tset_country_flag = { flag = zin_shared_orc_warbands_turn_rest days = 30 }\n\tcustom_effect_tooltip = zin_kind_orc_warbands_tip_tally\n}\nelse = {\n\tzin_shared_orc_warbands_open_season = yes\n\tcustom_effect_tooltip = zin_kind_orc_warbands_tip_open\n}"
+      ],
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 50\n\tzin_shared_orc_warbands_tally_ready = yes\n}",
+        "modifier = {\n\tadd = 40\n\tzin_shared_orc_warbands_season_ready = yes\n\tcheck_variable = { zin_shared_orc_warbands_loyalty > 29 }\n\tOR = {\n\t\tis_subject = no\n\t\tcheck_variable = { zin_shared_orc_warbands_loyalty > 49 }\n\t\tAND = {\n\t\t\tis_subject = yes\n\t\t\tOVERLORD = { has_war = yes }\n\t\t}\n\t}\n}",
+        "modifier = {\n\tadd = 15\n\tzin_shared_orc_warbands_season_ready = yes\n\thas_idea = zin_shared_orc_warbands_gulmogh\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_orc_warbands_raid_the_slopes",
+      "icon": "GFX_idea_zin_orc_axe",
+      "name": "Raid the Slopes",
+      "cost": 0,
+      "desc": "The banners go down the slopes by night and come back by morning, with sheep, grain and iron if the neighbours were careless, and with a few fewer men if they were not. Past the last smoke the raids go further, pay better and fail more often.",
+      "visible": [
+        "has_country_flag = zin_shared_orc_warbands_raid_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_orc_warbands_tip_raid_season\n\thas_country_flag = zin_shared_orc_warbands_season_on\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_orc_warbands_tip_raid_target\n\tany_neighbor_country = {\n\t\tNOT = { is_subject_of = ROOT }\n\t\tNOT = { is_in_faction_with = ROOT }\n\t\tNOT = { ROOT = { is_subject_of = PREV } }\n\t}\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tset_temp_variable = { zin_kd_win = 60 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_orc_warbands_far_targets }\n\t\tset_temp_variable = { zin_kd_win = 40 }\n\t}\n\tif = {\n\t\tlimit = { zin_shared_orc_warbands_moot_roaring = yes }\n\t\tadd_to_temp_variable = { zin_kd_win = 20 }\n\t}\n\tif = {\n\t\tlimit = { zin_shared_orc_warbands_moot_sullen = yes }\n\t\tsubtract_from_temp_variable = { zin_kd_win = 20 }\n\t}\n\tset_temp_variable = { zin_kd_bands = zin_shared_orc_warbands_hired }\n\tmultiply_temp_variable = { zin_kd_bands = 5 }\n\tclamp_temp_variable = {\n\t\tvar = zin_kd_bands\n\t\tmax = 15\n\t}\n\tadd_to_temp_variable = { zin_kd_win = zin_kd_bands }\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_orc_warbands_luck_stones }\n\t\tadd_to_temp_variable = { zin_kd_win = 5 }\n\t}\n\tclamp_temp_variable = {\n\t\tvar = zin_kd_win\n\t\tmin = 10\n\t\tmax = 90\n\t}\n\tset_temp_variable = { zin_kd_lose = 100 }\n\tsubtract_from_temp_variable = { zin_kd_lose = zin_kd_win }\n\trandom_list = {\n\t\tzin_kd_win = {\n\t\t\tzin_shared_orc_warbands_raid_won = yes\n\t\t\tif = {\n\t\t\t\tlimit = { has_country_flag = zin_shared_orc_warbands_far_targets }\n\t\t\t\tset_temp_variable = { zin_arg_amount = 20 }\n\t\t\t\tzin_shared_orc_warbands_spoils_up = yes\n\t\t\t}\n\t\t}\n\t\tzin_kd_lose = {\n\t\t\tzin_shared_orc_warbands_raid_failed = yes\n\t\t}\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_orc_warbands_tip_raid"
+      ],
+      "days_remove": 40,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\thas_country_flag = zin_shared_orc_warbands_season_on\n}",
+        "modifier = {\n\tadd = 10\n\tzin_shared_orc_warbands_moot_roaring = yes\n}",
+        "modifier = {\n\tfactor = 0.5\n\tzin_shared_orc_warbands_moot_sullen = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_orc_warbands_take_coin_on_the_road",
+      "icon": "GFX_idea_zin_caravan",
+      "name": "Take Coin on the Road",
+      "cost": 0,
+      "desc": "A banner is lent to whoever will pay for it, or a fire is lit above the road where the caravans must pass. The chiefs call it a toll, the caravan princes call it robbery, and the account books of both agree about the sum.",
+      "visible": [
+        "OR = {\n\thas_country_flag = zin_shared_orc_warbands_coin_taken\n\thas_country_flag = zin_shared_orc_warbands_rift_tolls\n}"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_orc_warbands_tip_coin_season\n\thas_country_flag = zin_shared_orc_warbands_season_on\n}"
+      ],
+      "complete_effect": [
+        "if = {\n\tlimit = { has_country_flag = zin_shared_orc_warbands_rift_tolls }\n\tset_temp_variable = { zin_arg_amount = 15 }\n\tzin_shared_orc_warbands_spoils_up = yes\n\tif = {\n\t\tlimit = { country_exists = MOS }\n\t\tMOS = {\n\t\t\tadd_opinion_modifier = {\n\t\t\t\ttarget = ROOT\n\t\t\t\tmodifier = zin_shared_orc_warbands_road_robbed\n\t\t\t}\n\t\t}\n\t}\n\tif = {\n\t\tlimit = { country_exists = STA }\n\t\tSTA = {\n\t\t\tadd_opinion_modifier = {\n\t\t\t\ttarget = ROOT\n\t\t\t\tmodifier = zin_shared_orc_warbands_road_robbed\n\t\t\t}\n\t\t}\n\t}\n\tcustom_effect_tooltip = zin_kind_orc_warbands_tip_coin_toll\n}",
+        "if = {\n\tlimit = {\n\t\thas_country_flag = zin_shared_orc_warbands_coin_taken\n\t\tNOT = { has_country_flag = zin_shared_orc_warbands_no_coin }\n\t}\n\tset_temp_variable = { zin_arg_amount = 20 }\n\tzin_shared_orc_warbands_spoils_up = yes\n\tset_temp_variable = { zin_arg_amount = 5 }\n\tzin_shared_orc_warbands_loyalty_down = yes\n\tcustom_effect_tooltip = zin_kind_orc_warbands_tip_coin_hire\n}"
+      ],
+      "days_remove": 90,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\thas_country_flag = zin_shared_orc_warbands_rift_tolls\n}",
+        "modifier = {\n\tadd = 30\n\thas_country_flag = zin_shared_orc_warbands_coin_taken\n\tcheck_variable = { zin_shared_orc_warbands_spoils < 20 }\n}"
+      ]
+    }
+  ]
+}

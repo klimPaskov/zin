@@ -1,0 +1,22 @@
+schema = 1
+name = "zin_picture_sheets"
+description = "ZIN picture sheets (owner answers 169 and 170): full-bleed painted pictures in an exact grid on flat black, cut to the family's canvas by tools/content/assets_bulk/icon_sheets.mjs. The brief carries the family's form, grid and subjects."
+
+[families.gui_texture]
+look = "cinematic realistic fantasy painting, natural light from one source, rich but muted colour, deep shadow, painterly detail"
+form = [
+    "An asset sheet of separate full-bleed painted pictures in the exact grid the brief names on a perfectly flat pure black (#000000) background that fills the whole {w}x{h} canvas, with wide black gutters and a black margin at every edge.",
+    "Every picture fills its own rectangle with square corners; nothing crosses a gutter and nothing is drawn on the black.",
+    "The black is a flat ground only: no frame, border, caption, glow, gradient or texture on it.",
+]
+negative = [
+    "text, letters, numbers, runes or writing of any kind",
+    "watermark or signature",
+    "frames or borders around the pictures",
+    "rounded corners",
+    "a picture crossing a gutter",
+    "a drawn checkerboard pattern",
+]
+
+[families.gui_texture.processing]
+fill_canvas = true

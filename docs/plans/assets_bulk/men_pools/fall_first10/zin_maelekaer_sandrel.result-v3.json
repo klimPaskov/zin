@@ -1,0 +1,83 @@
+{
+  "candidates": [
+    {
+      "alpha": {
+        "fully_transparent_pixels": 0,
+        "has_transparency": false
+      },
+      "asset": "zin_maelekaer_sandrel",
+      "asset_id": "k285_aenor_fall.zin_maelekaer_sandrel",
+      "candidate_id": "k285_aenor_fall.zin_maelekaer_sandrel-v3",
+      "canvas": [
+        156,
+        210
+      ],
+      "cost": {
+        "actual_usd": null,
+        "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+        "estimated_usd": 0.0,
+        "funding": "plan_quota",
+        "reserved_usd": 0.0,
+        "usage_unknown": true
+      },
+      "family": "leader_portrait",
+      "feature_slug": "k285_aenor_fall",
+      "has_transparency": false,
+      "idempotency_key": "k285_aenor_fall_zin_maelekaer_sandrel-edit-v1",
+      "model": "gpt-6-luna",
+      "needs_processing": true,
+      "note": "edit: close the mouth into a grave, level line with no smile; keep everything else exactly.; ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1081x1455; image quality: medium; image background: opaque; image output_format: png; revised prompt: Edit the provided image with a tightly localized change: close the man's mouth into a grave, level, neutral line with no smile. Keep his existing face, mustache and beard, eyes, expression elsewhere, hair, clothing, pose, crop, painterly style, colors, lighting, and the entire background exactly as in the source image. Preserve the teeth no longer visible; naturally reshape only lips and adjacent mouth area to a closed straight line, with a stern neutral bearing. Do not alter anything else.",
+      "parent": "k285_aenor_fall.zin_maelekaer_sandrel-v2",
+      "path": "docs/assets/k285_aenor_fall/source_png/zin_maelekaer_sandrel-v3.png",
+      "pixels_sha256": "fb300e1fe8e34730cbe37a95201ef6b71a64e3c53d86669e7abb256466d08611",
+      "plan_hash": "89dd3c03d3a5b05c0ee49d583611592f8286b463b55bcde1ef556b6197fcb72f",
+      "plan_id": "plan-89dd3c03d3a5b05c",
+      "profile": {
+        "hash": "fc22d7945820c2cdb80dd49a32d43945f23619cb2d869a7525b381cda94c7c74",
+        "id": "leader_portrait",
+        "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d"
+      },
+      "prompt_sha256": "4c66f3c9d93abba618c3cd478a25743b002ac0ef5ed5f33ff7f399a51738c4aa",
+      "provider": "chatgpt_login",
+      "provider_request_id": "resp_0989301efec9c9b7016b12ab6c49fc87d2837cf7967106dc03",
+      "references": [
+        {
+          "origin": "previous_candidate",
+          "path": "docs/assets/k285_aenor_fall/source_png/zin_maelekaer_sandrel-v2.png",
+          "role": "edit_target",
+          "sha256": "c0b1aa3e79dea23afdf8b1cee4aff96f634286fd7d1b217caf1a89d81410c17b"
+        }
+      ],
+      "replayed": false,
+      "request_hash": "f634045222d4e4531ca0506145e68d1ff45f6bac3858f33de114f310514f6a9c",
+      "sha256": "c756b5e0bae5314ece29fad8cf9da817614f4b2f253872f5b0a7ccfa1a3f82ac",
+      "size": [
+        1081,
+        1455
+      ],
+      "usage": {
+        "backend_usage": {
+          "input_tokens": 4536,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 0
+            },
+            "cached_tokens": 0
+          },
+          "output_tokens": 120,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 4656
+        },
+        "reasoning_effort": "high",
+        "refused_efforts": [],
+        "reported_effort": "high"
+      },
+      "version": 3
+    }
+  ],
+  "next": "Process the new candidate, then validate, preview, review and install."
+}

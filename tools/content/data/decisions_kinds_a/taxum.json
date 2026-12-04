@@ -1,0 +1,247 @@
+{
+  "tree": "shared_taxum",
+  "category": {
+    "id": "zin_kind_taxum_the_house",
+    "icon": "GFX_idea_zin_university_hall",
+    "priority": 5,
+    "name": "The House of Scholars",
+    "desc": "Cover stands at [?zin_shared_taxum_cover|0] of a hundred: the house is found out below 5 and loses its good name below 25. It holds [?zin_shared_taxum_roots|0] roots of the [?zin_shared_taxum_roots_cap|0] it can bear, the Book holds [?zin_shared_taxum_names|0] names of [?zin_shared_taxum_names_cap|0], and [?zin_shared_taxum_hosts|0] levies stand at the roots.",
+    "visible": [
+      "has_country_flag = zin_shared_taxum_house_open"
+    ]
+  },
+  "loc": {
+    "zin_kind_taxum_tip_passes": "The house still passes for a school: its mask is on, or the Crown has warranted it.",
+    "zin_kind_taxum_tip_cover_good": "The house stands well with the town: its Cover is above 59, or the Honoured Chair is held.",
+    "zin_kind_taxum_tip_in_reach": "A patron or a neighbouring court is within reach and not at war with the house.",
+    "zin_kind_taxum_tip_root_room": "The house has room for another root: it holds [?zin_shared_taxum_roots|0] of the [?zin_shared_taxum_roots_cap|0] it can bear.",
+    "zin_kind_taxum_tip_cover_over_twenty": "The house has Cover to spare: it stands above 20.",
+    "zin_kind_taxum_tip_names_for_root": "The Book holds the names a root takes: 10, or 5 with roots in the burial fields.",
+    "zin_kind_taxum_tip_has_root": "The house keeps at least one root.",
+    "zin_kind_taxum_tip_levy_ready": "A root stands free of levies and the Book holds at least 5 names.",
+    "zin_kind_taxum_tip_names_for_levy": "The Book holds the names a levy takes: 15, less 5 for grave-names and less 5 for a name for every levy.",
+    "zin_kind_taxum_tip_names_room": "The Book has room for more names: it stands below its cap.",
+    "zin_kind_taxum_tip_names_to_strike": "The Book holds at least 10 names to strike.",
+    "zin_kind_taxum_tip_lecture": "Cover rises by 5, or by 10 once the school has its pupils.",
+    "zin_kind_taxum_tip_feast": "Cover rises by 15, and the patron thinks the better of the house if it has one.",
+    "zin_kind_taxum_tip_physician": "A court or neighbour thinks the better of the house. Cover rises by 5 if the physician goes to the patron and falls by 5 if he goes elsewhere, and a physician for every court adds 5 names.",
+    "zin_kind_taxum_tip_fee": "The grateful household pays a fee of 25 authority.",
+    "zin_kind_taxum_tip_root": "The Book spends 10 names, or 5 with roots in the burial fields, and the roots rise by 1. Cover falls by 10, or by 5 in the living ground.",
+    "zin_kind_taxum_tip_cut": "The roots fall by 1, Cover rises by 5 and the Book takes back 5 names.",
+    "zin_kind_taxum_tip_levy": "A host stands at a root and the levies standing rise by 1. The Book spends 15 names, less 5 for grave-names and less 5 for a name for every levy, and a house that still wears its mask loses 5 Cover.",
+    "zin_kind_taxum_tip_copy": "The Book gains 5 names, or 10 if the names are hearth-names, and Cover falls by 5.",
+    "zin_kind_taxum_tip_strike": "The Book loses 10 names and Cover rises by 10."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_taxum_give_a_public_lecture",
+      "icon": "GFX_idea_zin_book_lore",
+      "name": "Give a Public Lecture",
+      "cost": 25,
+      "desc": "The school opens its lecture hall on market day, and a reader holds forth on grain-rot or the stars to a hall of farmers who came in out of the rain. They go home having learnt nothing alarming, which is the whole of the lesson.",
+      "visible": [
+        "has_country_flag = zin_shared_taxum_cover_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_taxum_tip_passes\n\tOR = {\n\t\tzin_shared_taxum_is_masked = yes\n\t\thas_country_flag = zin_shared_taxum_warranted\n\t}\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_value = 5 }\nif = {\n\tlimit = { has_country_flag = zin_shared_taxum_pupils }\n\tset_temp_variable = { zin_arg_value = 10 }\n}\nzin_shared_taxum_add_cover = yes",
+        "custom_effect_tooltip = zin_kind_taxum_tip_lecture"
+      ],
+      "days_remove": 60,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tcheck_variable = { zin_shared_taxum_cover < 70 }\n}",
+        "modifier = {\n\tadd = 20\n\tcheck_variable = { zin_shared_taxum_cover < 35 }\n}",
+        "modifier = {\n\tfactor = 0\n\tcheck_variable = { zin_shared_taxum_cover > 89 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_taxum_hold_the_term_feast",
+      "icon": "GFX_idea_zin_feast_table",
+      "name": "Hold the Term Feast",
+      "cost": 75,
+      "desc": "At the end of term the school gives a feast to the magistrates, the provost's clerks and anyone who might one day ask what the cellars are for. By the second course the cellars have very nearly been forgotten.",
+      "visible": [
+        "has_country_flag = zin_shared_taxum_cover_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_taxum_tip_passes\n\tOR = {\n\t\tzin_shared_taxum_is_masked = yes\n\t\thas_country_flag = zin_shared_taxum_warranted\n\t}\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_taxum_tip_cover_good\n\tOR = {\n\t\tzin_shared_taxum_cover_high = yes\n\t\thas_country_flag = zin_shared_taxum_honoured\n\t}\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_value = 15 }\nzin_shared_taxum_add_cover = yes",
+        "if = {\n\tlimit = { is_subject = yes }\n\tOVERLORD = {\n\t\treverse_add_opinion_modifier = {\n\t\t\ttarget = PREV\n\t\t\tmodifier = zin_shared_taxum_charter_kept\n\t\t}\n\t\tadd_opinion_modifier = {\n\t\t\ttarget = PREV\n\t\t\tmodifier = zin_shared_taxum_charter_kept\n\t\t}\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_taxum_tip_feast"
+      ],
+      "days_remove": 180,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_shared_taxum_cover < 60 }\n}",
+        "modifier = {\n\tadd = 10\n\thas_country_flag = zin_shared_taxum_charter_paid\n}",
+        "modifier = {\n\tfactor = 0\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_taxum_send_a_quiet_physician",
+      "icon": "GFX_idea_zin_healer_herbs",
+      "name": "Send a Quiet Physician",
+      "cost": 25,
+      "desc": "A physician of the school goes out with a bag of herbs and a good name and sits up with a fever in somebody else's realm, for nothing. It is remembered kindly, and the school likes to be remembered kindly.",
+      "visible": [
+        "has_country_flag = zin_shared_taxum_physician_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_taxum_tip_in_reach\n\tOR = {\n\t\tis_subject = yes\n\t\tany_neighbor_country = {\n\t\t\tNOT = { has_war_with = ROOT }\n\t\t}\n\t}\n}"
+      ],
+      "complete_effect": [
+        "add_political_power = 25\ncustom_effect_tooltip = zin_kind_taxum_tip_fee",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_taxum_physician_court }\n\tset_temp_variable = { zin_arg_value = 5 }\n\tzin_shared_taxum_add_names = yes\n}",
+        "if = {\n\tlimit = { is_subject = yes }\n\tOVERLORD = {\n\t\tadd_opinion_modifier = {\n\t\t\ttarget = PREV\n\t\t\tmodifier = zin_shared_taxum_physician_thanks\n\t\t}\n\t}\n\tset_temp_variable = { zin_arg_value = 5 }\n\tzin_shared_taxum_add_cover = yes\n}\nelse = {\n\trandom_neighbor_country = {\n\t\tlimit = {\n\t\t\tNOT = { has_war_with = ROOT }\n\t\t}\n\t\tadd_opinion_modifier = {\n\t\t\ttarget = ROOT\n\t\t\tmodifier = zin_shared_taxum_physician_thanks\n\t\t}\n\t}\n\tset_temp_variable = { zin_arg_value = -5 }\n\tzin_shared_taxum_add_cover = yes\n}",
+        "custom_effect_tooltip = zin_kind_taxum_tip_physician"
+      ],
+      "days_remove": 90,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_shared_taxum_cover > 40 }\n}",
+        "modifier = {\n\tadd = 10\n\tis_subject = yes\n}",
+        "modifier = {\n\tfactor = 0.2\n\tcheck_variable = { zin_shared_taxum_cover < 30 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_taxum_set_a_root",
+      "icon": "GFX_idea_zin_rune_stone",
+      "name": "Set a Root",
+      "cost": 50,
+      "desc": "A stake of old bone and a little ink go into the ground by night, in a field the school has been quietly buying, and the grass above it is a shade greener by spring. The school's gardener has been told not to remark on it.",
+      "visible": [
+        "has_country_flag = zin_shared_taxum_roots_open",
+        "NOT = { has_country_flag = zin_shared_taxum_craft_closed }"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_taxum_tip_root_room\n\tcheck_variable = { zin_shared_taxum_roots < zin_shared_taxum_roots_cap }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_taxum_tip_cover_over_twenty\n\tcheck_variable = { zin_shared_taxum_cover > 20 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_taxum_tip_names_for_root\n\tOR = {\n\t\tAND = {\n\t\t\thas_country_flag = zin_shared_taxum_roots_graves\n\t\t\tcheck_variable = { zin_shared_taxum_names > 4 }\n\t\t}\n\t\tcheck_variable = { zin_shared_taxum_names > 9 }\n\t}\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_value = -10 }\nif = {\n\tlimit = { has_country_flag = zin_shared_taxum_roots_graves }\n\tset_temp_variable = { zin_arg_value = -5 }\n}\nzin_shared_taxum_add_names = yes",
+        "set_temp_variable = { zin_arg_value = 1 }\nzin_shared_taxum_add_roots = yes",
+        "set_temp_variable = { zin_arg_value = -10 }\nif = {\n\tlimit = { has_country_flag = zin_shared_taxum_roots_living }\n\tset_temp_variable = { zin_arg_value = -5 }\n}\nzin_shared_taxum_add_cover = yes",
+        "custom_effect_tooltip = zin_kind_taxum_tip_root"
+      ],
+      "days_remove": 90,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tcheck_variable = { zin_shared_taxum_cover > 49 }\n}",
+        "modifier = {\n\tadd = 20\n\thas_country_flag = zin_shared_taxum_chain_open\n}",
+        "modifier = {\n\tfactor = 0\n\tcheck_variable = { zin_shared_taxum_cover < 35 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_taxum_cut_a_failing_root",
+      "icon": "GFX_idea_zin_chain_broken",
+      "name": "Cut a Failing Root",
+      "cost": 0,
+      "desc": "A root that is drawing eyes is dug up and burned before the neighbours' dogs make anything of it. The school replants the field with beans and is very sorry about the smell.",
+      "visible": [
+        "has_country_flag = zin_shared_taxum_roots_open",
+        "NOT = { has_country_flag = zin_shared_taxum_craft_closed }"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_taxum_tip_has_root\n\tcheck_variable = { zin_shared_taxum_roots > 0 }\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_value = -1 }\nzin_shared_taxum_add_roots = yes",
+        "set_temp_variable = { zin_arg_value = 5 }\nzin_shared_taxum_add_cover = yes",
+        "set_temp_variable = { zin_arg_value = 5 }\nzin_shared_taxum_add_names = yes",
+        "custom_effect_tooltip = zin_kind_taxum_tip_cut"
+      ],
+      "days_remove": 30,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 50\n\tcheck_variable = { zin_shared_taxum_cover < 25 }\n}",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_shared_taxum_cover < 10 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_taxum_raise_a_levy",
+      "icon": "GFX_idea_zin_levy_muster",
+      "name": "Raise a Levy",
+      "cost": 25,
+      "desc": "Two hundred sleepers get up out of a field of the school's and stand in ranks at the root, answering to the names in the Book. The school keeps a tight hold on them and a good account of where it was that night.",
+      "visible": [
+        "has_country_flag = zin_shared_taxum_levies_open",
+        "NOT = { has_country_flag = zin_shared_taxum_craft_closed }"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_taxum_tip_levy_ready\n\tzin_shared_taxum_may_raise_levy = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_taxum_tip_names_for_levy\n\tOR = {\n\t\tcheck_variable = { zin_shared_taxum_names > 14 }\n\t\tAND = {\n\t\t\tcheck_variable = { zin_shared_taxum_names > 9 }\n\t\t\tOR = {\n\t\t\t\thas_country_flag = zin_shared_taxum_names_dead\n\t\t\t\thas_country_flag = zin_shared_taxum_levies_named\n\t\t\t}\n\t\t}\n\t\tAND = {\n\t\t\tcheck_variable = { zin_shared_taxum_names > 4 }\n\t\t\thas_country_flag = zin_shared_taxum_names_dead\n\t\t\thas_country_flag = zin_shared_taxum_levies_named\n\t\t}\n\t}\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_value = -15 }\nif = {\n\tlimit = { has_country_flag = zin_shared_taxum_names_dead }\n\tadd_to_temp_variable = { zin_arg_value = 5 }\n}\nif = {\n\tlimit = { has_country_flag = zin_shared_taxum_levies_named }\n\tadd_to_temp_variable = { zin_arg_value = 5 }\n}\nzin_shared_taxum_add_names = yes",
+        "add_to_variable = { zin_shared_taxum_hosts = 1 }\nadd_manpower = 200",
+        "if = {\n\tlimit = { zin_shared_taxum_is_masked = yes }\n\tset_temp_variable = { zin_arg_value = -5 }\n\tzin_shared_taxum_add_cover = yes\n}",
+        "custom_effect_tooltip = zin_kind_taxum_tip_levy"
+      ],
+      "days_remove": 180,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\thas_war = yes\n}",
+        "modifier = {\n\tadd = 10\n\thas_country_flag = zin_shared_taxum_unmasked\n}",
+        "modifier = {\n\tfactor = 0.1\n\thas_war = no\n}",
+        "modifier = {\n\tfactor = 0\n\tcheck_variable = { zin_shared_taxum_cover < 20 }\n\tNOT = { has_country_flag = zin_shared_taxum_unmasked }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_taxum_copy_a_name",
+      "icon": "GFX_idea_zin_scroll_sealed",
+      "name": "Copy a Name",
+      "cost": 0,
+      "desc": "A reader copies one more name into the Book, in a hand kept for the purpose, and leaves the original where it was found. The Book grows by a line and the school by a degree of nervousness.",
+      "visible": [
+        "has_country_flag = zin_shared_taxum_names_open",
+        "NOT = { has_country_flag = zin_shared_taxum_craft_closed }"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_taxum_tip_names_room\n\tcheck_variable = { zin_shared_taxum_names < zin_shared_taxum_names_cap }\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_value = 5 }\nif = {\n\tlimit = { has_country_flag = zin_shared_taxum_names_living }\n\tset_temp_variable = { zin_arg_value = 10 }\n}\nzin_shared_taxum_add_names = yes",
+        "set_temp_variable = { zin_arg_value = -5 }\nzin_shared_taxum_add_cover = yes",
+        "custom_effect_tooltip = zin_kind_taxum_tip_copy"
+      ],
+      "days_remove": 30,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_shared_taxum_names < 20 }\n\tcheck_variable = { zin_shared_taxum_cover > 49 }\n}",
+        "modifier = {\n\tfactor = 0.2\n\tcheck_variable = { zin_shared_taxum_cover < 40 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_taxum_strike_a_name_from_the_book",
+      "icon": "GFX_idea_zin_seal_wax",
+      "name": "Strike a Name from the Book",
+      "cost": 0,
+      "desc": "A name is struck out with a ruler and a clear conscience, and the house goes back to looking like a house of scholars. The ink is scraped from the page so thoroughly that the page is the thinner for it.",
+      "visible": [
+        "has_country_flag = zin_shared_taxum_names_open",
+        "NOT = { has_country_flag = zin_shared_taxum_craft_closed }"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_taxum_tip_names_to_strike\n\tcheck_variable = { zin_shared_taxum_names > 9 }\n}"
+      ],
+      "complete_effect": [
+        "set_temp_variable = { zin_arg_value = -10 }\nzin_shared_taxum_add_names = yes",
+        "set_temp_variable = { zin_arg_value = 10 }\nzin_shared_taxum_add_cover = yes",
+        "custom_effect_tooltip = zin_kind_taxum_tip_strike"
+      ],
+      "days_remove": 60,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tcheck_variable = { zin_shared_taxum_cover < 30 }\n}",
+        "modifier = {\n\tadd = 20\n\tcheck_variable = { zin_shared_taxum_cover < 15 }\n}"
+      ]
+    }
+  ]
+}

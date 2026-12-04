@@ -1,0 +1,125 @@
+{
+ "schema": 1,
+ "groups": [
+  {
+   "tree": "shared_tzorrin",
+   "category": {
+    "id": "zin_kind_tzorrin_hill",
+    "icon": "GFX_idea_zin_sun_veiled",
+    "priority": 5,
+    "name": "The Hill of the Mothers",
+    "desc": "The mothers keep their year in stillness: the eyes turned or lowered, the gardens planted, the veils sent abroad and the old roll read aloud. Each deed is open once its focus is taken, and each one adds to the mastery of the gaze.",
+    "visible": [
+     "has_country_flag = zin_shared_tzorrin_still"
+    ]
+   },
+   "loc": {
+    "zin_kind_tzorrin_gaze_rested_tt": "The gaze has not been turned in the last six months.",
+    "zin_kind_tzorrin_garden_rested_tt": "No garden has been planted in the last six months.",
+    "zin_kind_tzorrin_envoy_rested_tt": "No veiled envoy has been sent in the last six months.",
+    "zin_kind_tzorrin_roll_rested_tt": "The roll has not been read in the last six months.",
+    "zin_kind_tzorrin_mastery_tt": "The mastery of the gaze stands above twenty."
+   },
+   "decisions": [
+    {
+     "id": "zin_kind_tzorrin_turn_the_gaze",
+     "icon": "GFX_idea_zin_eye_watchful",
+     "name": "Turn the Gaze",
+     "desc": "A mother lifts her veil at the head of the pass and looks along the road, and the column that was marching up it finds that it has stopped. In an hour or two it finds that it has turned round.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_tzorrin_gaze_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_tzorrin_gaze_rested_tt\n\tNOT = { has_country_flag = zin_kind_tzorrin_gaze_turned }\n}",
+      "has_war = yes"
+     ],
+     "complete_effect": [
+      "army_experience = 10",
+      "add_war_support = 0.05",
+      "add_to_variable = { zin_tzorrin_gaze = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_tzorrin_withheld_gaze }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_tzorrin_loosed_gaze }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_tzorrin_gaze_mastered }\n\tadd_to_variable = { zin_tzorrin_gaze = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_tzorrin_gaze_turned\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 0",
+      "modifier = {\n\tadd = 25\n\thas_war = yes\n}"
+     ]
+    },
+    {
+     "id": "zin_kind_tzorrin_plant_a_garden",
+     "icon": "GFX_idea_zin_quarry_stone",
+     "name": "Plant a Garden",
+     "desc": "A new yard is walled on the hillside and the first figures set in it with great care, and the daughters come to see where they will be sitting for the next few feast-days.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_tzorrin_gardens_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_tzorrin_garden_rested_tt\n\tNOT = { has_country_flag = zin_kind_tzorrin_garden_planted }\n}"
+     ],
+     "complete_effect": [
+      "random_owned_state = {\n\tadd_building_construction = {\n\t\ttype = infrastructure\n\t\tlevel = 1\n\t\tinstant_build = no\n\t}\n}",
+      "add_stability = 0.05",
+      "add_to_variable = { zin_tzorrin_gaze = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_tzorrin_warning_gardens }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_tzorrin_remembrance_gardens }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_tzorrin_walled_gardens }\n\tadd_to_variable = { zin_tzorrin_gaze = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_tzorrin_garden_planted\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8"
+     ]
+    },
+    {
+     "id": "zin_kind_tzorrin_send_a_veiled_envoy",
+     "icon": "GFX_idea_zin_envoy",
+     "name": "Send a Veiled Envoy",
+     "desc": "A mother of good temper is sent down the road to the nearest court with a letter and a pale bead. She is received with great politeness and a table set for one, and the letter is read aloud before she has finished her soup.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_tzorrin_veils_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_tzorrin_envoy_rested_tt\n\tNOT = { has_country_flag = zin_kind_tzorrin_envoy_sent }\n}"
+     ],
+     "complete_effect": [
+      "add_to_variable = { zin_tzorrin_gaze = 5 }",
+      "add_stability = 0.05",
+      "if = {\n\tlimit = { has_idea = zin_shared_tzorrin_veils_always }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_tzorrin_veils_by_rank }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_tzorrin_veils_known }\n\tadd_to_variable = { zin_tzorrin_gaze = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_tzorrin_envoy_sent\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 6"
+     ]
+    },
+    {
+     "id": "zin_kind_tzorrin_read_the_roll",
+     "icon": "GFX_idea_zin_charter_old",
+     "name": "Read the Mothers' Roll",
+     "desc": "The oldest mother reads the names of the Moot of Mothers aloud, from the first to the last she knew, and the daughters repeat each one after her. It takes the whole of a long evening and nobody leaves early.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_tzorrin_memory_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_tzorrin_roll_rested_tt\n\tNOT = { has_country_flag = zin_kind_tzorrin_roll_read }\n}",
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_tzorrin_mastery_tt\n\tcheck_variable = { zin_tzorrin_gaze > 20 }\n}"
+     ],
+     "complete_effect": [
+      "add_stability = 0.05",
+      "add_to_variable = { zin_tzorrin_gaze = 5 }",
+      "set_country_flag = {\n\tflag = zin_kind_tzorrin_roll_read\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 5"
+     ]
+    }
+   ]
+  }
+ ]
+}

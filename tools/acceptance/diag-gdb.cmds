@@ -1,0 +1,42 @@
+set pagination off
+set confirm off
+set breakpoint pending on
+handle SIGPIPE nostop noprint pass
+handle SIGUSR1 nostop noprint pass
+handle SIGUSR2 nostop noprint pass
+handle SIG32 nostop noprint pass
+handle SIG33 nostop noprint pass
+handle SIG34 nostop noprint pass
+handle SIGABRT stop print nopass
+python
+import gdb
+N = [0]
+class Thrown(gdb.Breakpoint):
+    def stop(self):
+        N[0] += 1
+        if N[0] > 400:
+            return False
+        try:
+            t = gdb.execute("info symbol $rsi", to_string=True).strip()
+        except Exception as e:
+            t = "?"
+        try:
+            m = gdb.execute("x/s *(char**)($rdi+8)", to_string=True).strip()
+        except Exception as e:
+            m = "(no message)"
+        try:
+            bt = gdb.execute("bt 7", to_string=True)
+        except Exception as e:
+            bt = ""
+        print("THROW #%d type=%s | %s" % (N[0], t, m[:400]))
+        print(bt)
+        return False
+Thrown("__cxa_throw")
+end
+run
+echo \n=== STOPPED ===\n
+info program
+bt 30
+python print("throws seen:", N[0])
+kill
+quit

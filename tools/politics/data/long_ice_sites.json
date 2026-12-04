@@ -1,0 +1,257 @@
+{
+ "schema": 1,
+ "owner": "tools/politics/realm_contiguity.mjs; regenerate with node tools/politics/realm_contiguity.mjs --record after every map write, never by hand",
+ "note": "The Long Ice on the map in the mod (K113, K115; state ids renumber with every write): the states of each bank that touch the river, the crossing states (a railway from bank to bank, which the engine draws as a bridge) with the proposed dams, and candidate states for Coldor's holds. Each state carries its sector along the river (west, middle, east).",
+ "southBank": [
+  {
+   "id": 83,
+   "name": "Tawraskarr",
+   "owner": "WRL",
+   "sector": "middle",
+   "x": 987,
+   "bankProvinces": [
+    2769
+   ]
+  },
+  {
+   "id": 84,
+   "name": "Suddjokul",
+   "owner": "WRL",
+   "sector": "middle",
+   "x": 1042,
+   "bankProvinces": [
+    2749
+   ]
+  },
+  {
+   "id": 80,
+   "name": "Kvitvindgard",
+   "owner": "WRL",
+   "sector": "middle",
+   "x": 1134,
+   "bankProvinces": [
+    2579
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Saennpelzak",
+   "owner": "WRL",
+   "sector": "east",
+   "x": 1362,
+   "bankProvinces": [
+    2861
+   ]
+  },
+  {
+   "id": 156,
+   "name": "Oltbraenn",
+   "owner": "WRL",
+   "sector": "east",
+   "x": 1406,
+   "bankProvinces": [
+    2970
+   ]
+  }
+ ],
+ "northBank": [
+  {
+   "id": 71,
+   "name": "Garhumahum",
+   "owner": "YEI",
+   "sector": "west",
+   "x": 842,
+   "bankProvinces": [
+    2554,
+    2560
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Huuyugarhi",
+   "owner": "YEI",
+   "sector": "middle",
+   "x": 946,
+   "bankProvinces": [
+    2702
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Askdor",
+   "owner": "HOR",
+   "sector": "middle",
+   "x": 985,
+   "bankProvinces": [
+    2547
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Halgtarv",
+   "owner": "HOR",
+   "sector": "middle",
+   "x": 1081,
+   "bankProvinces": [
+    2509,
+    2585
+   ]
+  },
+  {
+   "id": 19,
+   "name": "Gaelsirabur",
+   "owner": "PLT",
+   "sector": "east",
+   "x": 1389,
+   "bankProvinces": [
+    2887
+   ]
+  }
+ ],
+ "crossings": [
+  {
+   "id": 53,
+   "name": "Vesttumm",
+   "owner": "HLD",
+   "bank": "south",
+   "sector": "west",
+   "dam": false,
+   "x": 731
+  },
+  {
+   "id": 70,
+   "name": "Riktwikkit",
+   "owner": "GLI",
+   "bank": "north",
+   "sector": "west",
+   "dam": false,
+   "x": 773
+  },
+  {
+   "id": 56,
+   "name": "Sigrvait",
+   "owner": "HLD",
+   "bank": "south",
+   "sector": "west",
+   "dam": false,
+   "x": 794
+  },
+  {
+   "id": 71,
+   "name": "Garhumahum",
+   "owner": "YEI",
+   "bank": "north",
+   "sector": "west",
+   "dam": false,
+   "x": 794
+  },
+  {
+   "id": 52,
+   "name": "Skribblot",
+   "owner": "GLI",
+   "bank": "north",
+   "sector": "middle",
+   "dam": true,
+   "x": 971
+  },
+  {
+   "id": 83,
+   "name": "Tawraskarr",
+   "owner": "WRL",
+   "bank": "south",
+   "sector": "middle",
+   "dam": true,
+   "x": 971
+  },
+  {
+   "id": 13,
+   "name": "Halgtarv",
+   "owner": "HOR",
+   "bank": "north",
+   "sector": "middle",
+   "dam": false,
+   "x": 1036
+  },
+  {
+   "id": 81,
+   "name": "Novslakom",
+   "owner": "WRL",
+   "bank": "south",
+   "sector": "middle",
+   "dam": false,
+   "x": 1052
+  },
+  {
+   "id": 84,
+   "name": "Suddjokul",
+   "owner": "WRL",
+   "bank": "north",
+   "sector": "middle",
+   "dam": false,
+   "x": 1052
+  },
+  {
+   "id": 16,
+   "name": "Vaestidor",
+   "owner": "HOR",
+   "bank": "north",
+   "sector": "middle",
+   "dam": false,
+   "x": 1134
+  },
+  {
+   "id": 80,
+   "name": "Kvitvindgard",
+   "owner": "WRL",
+   "bank": "north",
+   "sector": "middle",
+   "dam": true,
+   "x": 1155
+  },
+  {
+   "id": 19,
+   "name": "Gaelsirabur",
+   "owner": "PLT",
+   "bank": "north",
+   "sector": "east",
+   "dam": false,
+   "x": 1401
+  },
+  {
+   "id": 156,
+   "name": "Oltbraenn",
+   "owner": "WRL",
+   "bank": "south",
+   "sector": "east",
+   "dam": false,
+   "x": 1401
+  }
+ ],
+ "holds": {
+  "mine": [
+   {
+    "id": 5,
+    "name": "Albakragot",
+    "why": "steel 21"
+   },
+   {
+    "id": 1324,
+    "name": "Morukhuz",
+    "why": "steel 14"
+   }
+  ],
+  "timber": [],
+  "road": [
+   {
+    "id": 51,
+    "name": "Dranemosedor",
+    "why": "176 px from the river, south of the capital"
+   },
+   {
+    "id": 5,
+    "name": "Albakragot",
+    "why": "200 px from the river, south of the capital"
+   }
+  ]
+ }
+}

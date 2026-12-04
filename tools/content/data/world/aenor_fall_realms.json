@@ -1,0 +1,1605 @@
+{
+ "note": "The accepted working layout of Aenor's fall (K162, lead 15 November 2026): the small realms that Aenor shatters into, from the map lane. Numbers only; the peoples lane names and tags them. State ids are those of the map in the mod; regenerate after a map write that renumbers.",
+ "source": "map lane: k162_design.json and the K166 border rules, checked against the written map (no exclave at any stage or in any release order)",
+ "start": {
+  "aenor": "Aenor holds its own land and the four members Leimon, Arcedor, Infous and Eronola (K143); Perlona is a free faction member (K150).",
+  "members": {
+   "LEI": [
+    707,
+    744,
+    745,
+    746,
+    751,
+    2579
+   ],
+   "ARO": [
+    651,
+    652,
+    891,
+    892,
+    895,
+    897,
+    2581
+   ],
+   "IFO": [
+    655,
+    656,
+    857,
+    875
+   ],
+   "ERO": [
+    900,
+    905,
+    906,
+    907,
+    908,
+    910,
+    934,
+    935,
+    936,
+    937,
+    938,
+    939,
+    940,
+    941,
+    942,
+    948,
+    2594,
+    2606
+   ]
+  }
+ },
+ "rules": {
+  "order": "Realms break away from the outer ring inwards: a realm of ring k may break away once every realm of a higher ring is free; any order inside a ring keeps Aenor one body.",
+  "middleRing": 4,
+  "seizure": "An older realm takes a state only while it borders it; Konori takes 890 only with or after 706."
+ },
+ "middleSeizures": [
+  {
+   "state": 706,
+   "name": "Talizar",
+   "taker": "KON",
+   "why": "drawn Konori 100%"
+  },
+  {
+   "state": 887,
+   "name": "Otizen",
+   "taker": "KIL",
+   "why": "drawn Klinti Forests 45%"
+  },
+  {
+   "state": 888,
+   "name": "Slatewold",
+   "taker": "KIL",
+   "why": "drawn Klinti Forests 47%"
+  },
+  {
+   "state": 890,
+   "name": "Tireseletume",
+   "taker": "KON",
+   "why": "drawn Konori 76%"
+  },
+  {
+   "state": 1135,
+   "name": "Albemosoro",
+   "taker": "TLS",
+   "why": "old claim (wraps Talsel's single state)"
+  },
+  {
+   "state": 2588,
+   "name": "Rekhrolam",
+   "taker": "KUN",
+   "why": "old claim (Owlmead borders Kunhrim)"
+  },
+  {
+   "state": 2593,
+   "name": "Nailitetume",
+   "taker": "KIL",
+   "why": "drawn Klinti Forests 74%"
+  }
+ ],
+ "aenorEnd": {
+  "state": 1011,
+  "name": "Parim"
+ },
+ "realms": [
+  {
+   "number": 1,
+   "states": [
+    {
+     "id": 940,
+     "name": "Kauratholen"
+    },
+    {
+     "id": 941,
+     "name": "Dumizedun"
+    }
+   ],
+   "capitalState": 941,
+   "ring": 9,
+   "released": "middle",
+   "neighboursAtEnd": [
+    4,
+    5,
+    6
+   ],
+   "oldMemberSeat": null,
+   "people": 146680
+  },
+  {
+   "number": 2,
+   "states": [
+    {
+     "id": 944,
+     "name": "Saelozumur"
+    },
+    {
+     "id": 945,
+     "name": "Bullhurst"
+    }
+   ],
+   "capitalState": 945,
+   "ring": 9,
+   "released": "middle",
+   "neighboursAtEnd": [
+    3,
+    7,
+    8,
+    "UKA"
+   ],
+   "oldMemberSeat": null,
+   "people": 205590
+  },
+  {
+   "number": 3,
+   "states": [
+    {
+     "id": 943,
+     "name": "Saelulandun"
+    },
+    {
+     "id": 2567,
+     "name": "Nailitim"
+    }
+   ],
+   "capitalState": 943,
+   "ring": 9,
+   "released": "middle",
+   "neighboursAtEnd": [
+    10,
+    13,
+    2,
+    8,
+    9,
+    "SEL"
+   ],
+   "oldMemberSeat": null,
+   "people": 254420
+  },
+  {
+   "number": 4,
+   "states": [
+    {
+     "id": 942,
+     "name": "Lorizetur"
+    },
+    {
+     "id": 948,
+     "name": "Naivesetume"
+    }
+   ],
+   "capitalState": 942,
+   "ring": 9,
+   "released": "middle",
+   "neighboursAtEnd": [
+    1,
+    5,
+    6,
+    "ORH"
+   ],
+   "oldMemberSeat": null,
+   "people": 98140
+  },
+  {
+   "number": 5,
+   "states": [
+    {
+     "id": 938,
+     "name": "Tirelitetume"
+    },
+    {
+     "id": 939,
+     "name": "Estahil"
+    }
+   ],
+   "capitalState": 939,
+   "ring": 8,
+   "released": "middle",
+   "neighboursAtEnd": [
+    1,
+    12,
+    20,
+    4,
+    6,
+    "TIR"
+   ],
+   "oldMemberSeat": "ERO",
+   "people": 1046220
+  },
+  {
+   "number": 6,
+   "states": [
+    {
+     "id": 935,
+     "name": "Brownridge"
+    },
+    {
+     "id": 936,
+     "name": "Otehunetume"
+    }
+   ],
+   "capitalState": 935,
+   "ring": 8,
+   "released": "middle",
+   "neighboursAtEnd": [
+    1,
+    12,
+    4,
+    5,
+    7,
+    "UKA"
+   ],
+   "oldMemberSeat": null,
+   "people": 155170
+  },
+  {
+   "number": 7,
+   "states": [
+    {
+     "id": 906,
+     "name": "Dumevenedor"
+    },
+    {
+     "id": 2594,
+     "name": "Verdizard"
+    }
+   ],
+   "capitalState": 906,
+   "ring": 8,
+   "released": "middle",
+   "neighboursAtEnd": [
+    12,
+    2,
+    22,
+    6,
+    8,
+    "UKA"
+   ],
+   "oldMemberSeat": null,
+   "people": 192720
+  },
+  {
+   "number": 8,
+   "states": [
+    {
+     "id": 896,
+     "name": "Izefasen"
+    },
+    {
+     "id": 911,
+     "name": "Izetalim"
+    }
+   ],
+   "capitalState": 911,
+   "ring": 8,
+   "released": "middle",
+   "neighboursAtEnd": [
+    13,
+    2,
+    22,
+    3,
+    7
+   ],
+   "oldMemberSeat": null,
+   "people": 143120
+  },
+  {
+   "number": 9,
+   "states": [
+    {
+     "id": 2568,
+     "name": "Verdeshetume"
+    }
+   ],
+   "capitalState": 2568,
+   "ring": 8,
+   "released": "middle",
+   "neighboursAtEnd": [
+    10,
+    13,
+    3
+   ],
+   "oldMemberSeat": null,
+   "people": 18500
+  },
+  {
+   "number": 10,
+   "states": [
+    {
+     "id": 651,
+     "name": "Dolathol"
+    },
+    {
+     "id": 652,
+     "name": "Izekarun"
+    }
+   ],
+   "capitalState": 652,
+   "ring": 8,
+   "released": "middle",
+   "neighboursAtEnd": [
+    13,
+    14,
+    3,
+    9,
+    "SEL"
+   ],
+   "oldMemberSeat": null,
+   "people": 330490
+  },
+  {
+   "number": 11,
+   "states": [
+    {
+     "id": 655,
+     "name": "Sandholm"
+    },
+    {
+     "id": 857,
+     "name": "Clayridge"
+    }
+   ],
+   "capitalState": 857,
+   "ring": 8,
+   "released": "middle",
+   "neighboursAtEnd": [
+    18,
+    19,
+    "KON"
+   ],
+   "oldMemberSeat": null,
+   "people": 147120
+  },
+  {
+   "number": 12,
+   "states": [
+    {
+     "id": 907,
+     "name": "Saeletelemur"
+    },
+    {
+     "id": 934,
+     "name": "Dumetumia"
+    }
+   ],
+   "capitalState": 934,
+   "ring": 7,
+   "released": "middle",
+   "neighboursAtEnd": [
+    20,
+    21,
+    22,
+    5,
+    6,
+    7
+   ],
+   "oldMemberSeat": null,
+   "people": 206070
+  },
+  {
+   "number": 13,
+   "states": [
+    {
+     "id": 893,
+     "name": "Rusizehaf"
+    },
+    {
+     "id": 894,
+     "name": "Gildanizim"
+    }
+   ],
+   "capitalState": 893,
+   "ring": 7,
+   "released": "middle",
+   "neighboursAtEnd": [
+    10,
+    14,
+    22,
+    23,
+    3,
+    8,
+    9
+   ],
+   "oldMemberSeat": null,
+   "people": 214240
+  },
+  {
+   "number": 14,
+   "states": [
+    {
+     "id": 891,
+     "name": "Wrenridge"
+    },
+    {
+     "id": 892,
+     "name": "Sheafhill"
+    }
+   ],
+   "capitalState": 892,
+   "ring": 7,
+   "released": "middle",
+   "neighboursAtEnd": [
+    10,
+    13,
+    15,
+    16,
+    23,
+    24,
+    25,
+    "SEL"
+   ],
+   "oldMemberSeat": "ARO",
+   "people": 1165660
+  },
+  {
+   "number": 15,
+   "states": [
+    {
+     "id": 746,
+     "name": "Albesuledael"
+    },
+    {
+     "id": 2581,
+     "name": "Parelan"
+    }
+   ],
+   "capitalState": 2581,
+   "ring": 7,
+   "released": "middle",
+   "neighboursAtEnd": [
+    14,
+    16,
+    25
+   ],
+   "oldMemberSeat": null,
+   "people": 90360
+  },
+  {
+   "number": 16,
+   "states": [
+    {
+     "id": 744,
+     "name": "Izekarunar"
+    },
+    {
+     "id": 745,
+     "name": "Dumizim"
+    }
+   ],
+   "capitalState": 745,
+   "ring": 7,
+   "released": "middle",
+   "neighboursAtEnd": [
+    14,
+    15,
+    17,
+    25,
+    "SEL"
+   ],
+   "oldMemberSeat": "LEI",
+   "people": 853300
+  },
+  {
+   "number": 17,
+   "states": [
+    {
+     "id": 748,
+     "name": "Albulanetume"
+    },
+    {
+     "id": 2579,
+     "name": "Otizor"
+    }
+   ],
+   "capitalState": 748,
+   "ring": 7,
+   "released": "middle",
+   "neighboursAtEnd": [
+    16,
+    25,
+    26,
+    27,
+    36,
+    "SEL"
+   ],
+   "oldMemberSeat": null,
+   "people": 240150
+  },
+  {
+   "number": 18,
+   "states": [
+    {
+     "id": 656,
+     "name": "Naozukaer"
+    },
+    {
+     "id": 2570,
+     "name": "Cloverlea"
+    }
+   ],
+   "capitalState": 656,
+   "ring": 7,
+   "released": "middle",
+   "neighboursAtEnd": [
+    11,
+    19,
+    30,
+    "KON"
+   ],
+   "oldMemberSeat": "IFO",
+   "people": 929310
+  },
+  {
+   "number": 19,
+   "states": [
+    {
+     "id": 859,
+     "name": "Thornfield"
+    },
+    {
+     "id": 860,
+     "name": "Bramble Marsh"
+    }
+   ],
+   "capitalState": 860,
+   "ring": 7,
+   "released": "middle",
+   "neighboursAtEnd": [
+    11,
+    18,
+    30,
+    31,
+    "KON",
+    "KUN"
+   ],
+   "oldMemberSeat": null,
+   "people": 755930
+  },
+  {
+   "number": 20,
+   "states": [
+    {
+     "id": 910,
+     "name": "Flintcombe"
+    },
+    {
+     "id": 937,
+     "name": "Otedaelor"
+    }
+   ],
+   "capitalState": 910,
+   "ring": 6,
+   "released": "middle",
+   "neighboursAtEnd": [
+    12,
+    21,
+    32,
+    33,
+    5,
+    "HIR",
+    "TIR"
+   ],
+   "oldMemberSeat": null,
+   "people": 263980
+  },
+  {
+   "number": 21,
+   "states": [
+    {
+     "id": 905,
+     "name": "Lororotume"
+    },
+    {
+     "id": 908,
+     "name": "Tirozufas"
+    }
+   ],
+   "capitalState": 908,
+   "ring": 6,
+   "released": "middle",
+   "neighboursAtEnd": [
+    12,
+    20,
+    22,
+    33,
+    34
+   ],
+   "oldMemberSeat": null,
+   "people": 236920
+  },
+  {
+   "number": 22,
+   "states": [
+    {
+     "id": 898,
+     "name": "Sorrelcombe"
+    },
+    {
+     "id": 899,
+     "name": "Otevesetume"
+    }
+   ],
+   "capitalState": 899,
+   "ring": 6,
+   "released": "middle",
+   "neighboursAtEnd": [
+    12,
+    13,
+    21,
+    23,
+    34,
+    7,
+    8
+   ],
+   "oldMemberSeat": null,
+   "people": 134100
+  },
+  {
+   "number": 23,
+   "states": [
+    {
+     "id": 895,
+     "name": "Aspen Downs"
+    },
+    {
+     "id": 897,
+     "name": "Loretehil"
+    }
+   ],
+   "capitalState": 897,
+   "ring": 6,
+   "released": "middle",
+   "neighboursAtEnd": [
+    13,
+    14,
+    22,
+    24,
+    34
+   ],
+   "oldMemberSeat": null,
+   "people": 168370
+  },
+  {
+   "number": 24,
+   "states": [
+    {
+     "id": 902,
+     "name": "Saellithadun"
+    },
+    {
+     "id": 912,
+     "name": "Tirehiletume"
+    }
+   ],
+   "capitalState": 912,
+   "ring": 6,
+   "released": "middle",
+   "neighboursAtEnd": [
+    14,
+    23,
+    25,
+    34,
+    35
+   ],
+   "oldMemberSeat": null,
+   "people": 242510
+  },
+  {
+   "number": 25,
+   "states": [
+    {
+     "id": 751,
+     "name": "Dranizesul"
+    },
+    {
+     "id": 755,
+     "name": "Nimetalor"
+    }
+   ],
+   "capitalState": 755,
+   "ring": 6,
+   "released": "middle",
+   "neighboursAtEnd": [
+    14,
+    15,
+    16,
+    17,
+    24,
+    26,
+    35,
+    37
+   ],
+   "oldMemberSeat": null,
+   "people": 306870
+  },
+  {
+   "number": 26,
+   "states": [
+    {
+     "id": 753,
+     "name": "Izebaelon"
+    },
+    {
+     "id": 2582,
+     "name": "Ulanakrag"
+    }
+   ],
+   "capitalState": 753,
+   "ring": 6,
+   "released": "middle",
+   "neighboursAtEnd": [
+    17,
+    25,
+    36,
+    37
+   ],
+   "oldMemberSeat": null,
+   "people": 86630
+  },
+  {
+   "number": 27,
+   "states": [
+    {
+     "id": 707,
+     "name": "Verdalith"
+    },
+    {
+     "id": 2573,
+     "name": "Avim"
+    }
+   ],
+   "capitalState": 2573,
+   "ring": 6,
+   "released": "middle",
+   "neighboursAtEnd": [
+    17,
+    36,
+    38,
+    "SEL",
+    "VRD"
+   ],
+   "oldMemberSeat": null,
+   "people": 132760
+  },
+  {
+   "number": 28,
+   "states": [
+    {
+     "id": 712,
+     "name": "Verdizan"
+    },
+    {
+     "id": 880,
+     "name": "Fasdor"
+    }
+   ],
+   "capitalState": 880,
+   "ring": 6,
+   "released": "middle",
+   "neighboursAtEnd": [
+    38,
+    39,
+    40,
+    "KON",
+    "VRD"
+   ],
+   "oldMemberSeat": null,
+   "people": 165170
+  },
+  {
+   "number": 29,
+   "states": [
+    {
+     "id": 875,
+     "name": "Masishetume"
+    },
+    {
+     "id": 2591,
+     "name": "Drakefield"
+    }
+   ],
+   "capitalState": 2591,
+   "ring": 6,
+   "released": "middle",
+   "neighboursAtEnd": [
+    30,
+    40,
+    "KON"
+   ],
+   "oldMemberSeat": null,
+   "people": 92370
+  },
+  {
+   "number": 30,
+   "states": [
+    {
+     "id": 872,
+     "name": "Izedaren"
+    },
+    {
+     "id": 876,
+     "name": "Ox Marsh"
+    }
+   ],
+   "capitalState": 872,
+   "ring": 6,
+   "released": "middle",
+   "neighboursAtEnd": [
+    18,
+    19,
+    29,
+    31,
+    40,
+    "KON"
+   ],
+   "oldMemberSeat": null,
+   "people": 107330
+  },
+  {
+   "number": 31,
+   "states": [
+    {
+     "id": 877,
+     "name": "Bulldale"
+    },
+    {
+     "id": 878,
+     "name": "Gaeletanon"
+    }
+   ],
+   "capitalState": 878,
+   "ring": 6,
+   "released": "middle",
+   "neighboursAtEnd": [
+    19,
+    30,
+    40,
+    "KIL",
+    "KUN"
+   ],
+   "oldMemberSeat": null,
+   "people": 248400
+  },
+  {
+   "number": 32,
+   "states": [
+    {
+     "id": 1126,
+     "name": "Sirizim"
+    },
+    {
+     "id": 1128,
+     "name": "Falcon Leas"
+    }
+   ],
+   "capitalState": 1128,
+   "ring": 5,
+   "released": "middle",
+   "neighboursAtEnd": [
+    20,
+    33,
+    41,
+    42,
+    46,
+    "HIR"
+   ],
+   "oldMemberSeat": null,
+   "people": 292610
+  },
+  {
+   "number": 33,
+   "states": [
+    {
+     "id": 900,
+     "name": "Masemuretume"
+    },
+    {
+     "id": 2606,
+     "name": "Naizepar"
+    }
+   ],
+   "capitalState": 900,
+   "ring": 5,
+   "released": "middle",
+   "neighboursAtEnd": [
+    20,
+    21,
+    32,
+    34,
+    42
+   ],
+   "oldMemberSeat": null,
+   "people": 250730
+  },
+  {
+   "number": 34,
+   "states": [
+    {
+     "id": 903,
+     "name": "Albizepael"
+    },
+    {
+     "id": 904,
+     "name": "Dranemurehaf"
+    }
+   ],
+   "capitalState": 904,
+   "ring": 5,
+   "released": "middle",
+   "neighboursAtEnd": [
+    21,
+    22,
+    23,
+    24,
+    33,
+    35,
+    42
+   ],
+   "oldMemberSeat": null,
+   "people": 227890
+  },
+  {
+   "number": 35,
+   "states": [
+    {
+     "id": 757,
+     "name": "Drandor"
+    },
+    {
+     "id": 760,
+     "name": "Nimizetume"
+    }
+   ],
+   "capitalState": 757,
+   "ring": 5,
+   "released": "middle",
+   "neighboursAtEnd": [
+    24,
+    25,
+    34,
+    37,
+    42,
+    43,
+    48
+   ],
+   "oldMemberSeat": null,
+   "people": 234600
+  },
+  {
+   "number": 36,
+   "states": [
+    {
+     "id": 749,
+     "name": "Dranetetume"
+    },
+    {
+     "id": 750,
+     "name": "Maselitetume"
+    }
+   ],
+   "capitalState": 750,
+   "ring": 5,
+   "released": "middle",
+   "neighboursAtEnd": [
+    17,
+    26,
+    27,
+    37,
+    38,
+    44
+   ],
+   "oldMemberSeat": null,
+   "people": 324870
+  },
+  {
+   "number": 37,
+   "states": [
+    {
+     "id": 754,
+     "name": "Kauraretume"
+    },
+    {
+     "id": 758,
+     "name": "Dranetolimor"
+    }
+   ],
+   "capitalState": 754,
+   "ring": 5,
+   "released": "middle",
+   "neighboursAtEnd": [
+    25,
+    26,
+    35,
+    36,
+    43,
+    44
+   ],
+   "oldMemberSeat": null,
+   "people": 215830
+  },
+  {
+   "number": 38,
+   "states": [
+    {
+     "id": 708,
+     "name": "Karunmos"
+    },
+    {
+     "id": 882,
+     "name": "Masozumur"
+    }
+   ],
+   "capitalState": 882,
+   "ring": 5,
+   "released": "middle",
+   "neighboursAtEnd": [
+    27,
+    28,
+    36,
+    39,
+    44,
+    50,
+    "VRD"
+   ],
+   "oldMemberSeat": null,
+   "people": 419750
+  },
+  {
+   "number": 39,
+   "states": [
+    {
+     "id": 881,
+     "name": "Sirelitim"
+    },
+    {
+     "id": 885,
+     "name": "Lorelan"
+    }
+   ],
+   "capitalState": 881,
+   "ring": 5,
+   "released": "middle",
+   "neighboursAtEnd": [
+    28,
+    38,
+    40,
+    50,
+    51
+   ],
+   "oldMemberSeat": null,
+   "people": 245140
+  },
+  {
+   "number": 40,
+   "states": [
+    {
+     "id": 870,
+     "name": "Nimevenetume"
+    },
+    {
+     "id": 883,
+     "name": "Oakhurst"
+    }
+   ],
+   "capitalState": 870,
+   "ring": 5,
+   "released": "middle",
+   "neighboursAtEnd": [
+    28,
+    29,
+    30,
+    31,
+    39,
+    51,
+    "KIL",
+    "KON"
+   ],
+   "oldMemberSeat": null,
+   "people": 281430
+  },
+  {
+   "number": 41,
+   "states": [
+    {
+     "id": 1125,
+     "name": "Dumishoro"
+    },
+    {
+     "id": 1129,
+     "name": "Naizen"
+    }
+   ],
+   "capitalState": 1125,
+   "ring": 4,
+   "released": "end",
+   "neighboursAtEnd": [
+    32,
+    42,
+    46,
+    47,
+    48
+   ],
+   "oldMemberSeat": null,
+   "people": 321890
+  },
+  {
+   "number": 42,
+   "states": [
+    {
+     "id": 1123,
+     "name": "Lorathol"
+    },
+    {
+     "id": 1124,
+     "name": "Gaelebaelor"
+    }
+   ],
+   "capitalState": 1123,
+   "ring": 4,
+   "released": "end",
+   "neighboursAtEnd": [
+    32,
+    33,
+    34,
+    35,
+    41,
+    48
+   ],
+   "oldMemberSeat": null,
+   "people": 323930
+  },
+  {
+   "number": 43,
+   "states": [
+    {
+     "id": 759,
+     "name": "Wendador"
+    },
+    {
+     "id": 761,
+     "name": "Lorerudetume"
+    }
+   ],
+   "capitalState": 761,
+   "ring": 4,
+   "released": "end",
+   "neighboursAtEnd": [
+    35,
+    37,
+    44,
+    48,
+    49,
+    52
+   ],
+   "oldMemberSeat": null,
+   "people": 164490
+  },
+  {
+   "number": 44,
+   "states": [
+    {
+     "id": 741,
+     "name": "Kuthathol"
+    },
+    {
+     "id": 756,
+     "name": "Clovermoor"
+    }
+   ],
+   "capitalState": 756,
+   "ring": 4,
+   "released": "end",
+   "neighboursAtEnd": [
+    36,
+    37,
+    38,
+    43,
+    49,
+    50
+   ],
+   "oldMemberSeat": null,
+   "people": 244220
+  },
+  {
+   "number": 45,
+   "states": [
+    {
+     "id": 1008,
+     "name": "Dumefasetume"
+    },
+    {
+     "id": 1122,
+     "name": "Nairard"
+    }
+   ],
+   "capitalState": 1122,
+   "ring": 4,
+   "released": "end",
+   "neighboursAtEnd": [
+    46,
+    47,
+    "HIR",
+    "OLO",
+    "SRR",
+    "TLS"
+   ],
+   "oldMemberSeat": null,
+   "people": 25900
+  },
+  {
+   "number": 46,
+   "states": [
+    {
+     "id": 1130,
+     "name": "Edor"
+    },
+    {
+     "id": 1131,
+     "name": "Borekaer"
+    }
+   ],
+   "capitalState": 1130,
+   "ring": 4,
+   "released": "end",
+   "neighboursAtEnd": [
+    32,
+    41,
+    45,
+    47,
+    "HIR"
+   ],
+   "oldMemberSeat": null,
+   "people": 200550
+  },
+  {
+   "number": 47,
+   "states": [
+    {
+     "id": 1127,
+     "name": "Dranizetur"
+    },
+    {
+     "id": 1134,
+     "name": "Verdizeham"
+    }
+   ],
+   "capitalState": 1127,
+   "ring": 3,
+   "released": "end",
+   "neighboursAtEnd": [
+    41,
+    45,
+    46,
+    48,
+    52,
+    "TLS"
+   ],
+   "oldMemberSeat": null,
+   "people": 392330
+  },
+  {
+   "number": 48,
+   "states": [
+    {
+     "id": 1136,
+     "name": "Nimauretume"
+    },
+    {
+     "id": 1138,
+     "name": "Gaelizefas"
+    }
+   ],
+   "capitalState": 1138,
+   "ring": 3,
+   "released": "end",
+   "neighboursAtEnd": [
+    35,
+    41,
+    42,
+    43,
+    47,
+    52
+   ],
+   "oldMemberSeat": null,
+   "people": 411570
+  },
+  {
+   "number": 49,
+   "states": [
+    {
+     "id": 1005,
+     "name": "Ramwood"
+    },
+    {
+     "id": 1019,
+     "name": "Izenolkon"
+    }
+   ],
+   "capitalState": 1019,
+   "ring": 3,
+   "released": "end",
+   "neighboursAtEnd": [
+    43,
+    44,
+    50,
+    52,
+    53
+   ],
+   "oldMemberSeat": null,
+   "people": 393730
+  },
+  {
+   "number": 50,
+   "states": [
+    {
+     "id": 1004,
+     "name": "Tirizesul"
+    },
+    {
+     "id": 1006,
+     "name": "Nainolkepael"
+    }
+   ],
+   "capitalState": 1004,
+   "ring": 3,
+   "released": "end",
+   "neighboursAtEnd": [
+    38,
+    39,
+    44,
+    49,
+    51,
+    53
+   ],
+   "oldMemberSeat": null,
+   "people": 293840
+  },
+  {
+   "number": 51,
+   "states": [
+    {
+     "id": 873,
+     "name": "Lorizaul"
+    },
+    {
+     "id": 886,
+     "name": "Gooseley"
+    }
+   ],
+   "capitalState": 873,
+   "ring": 3,
+   "released": "end",
+   "neighboursAtEnd": [
+    39,
+    40,
+    50,
+    53,
+    56,
+    "KIL"
+   ],
+   "oldMemberSeat": null,
+   "people": 260500
+  },
+  {
+   "number": 52,
+   "states": [
+    {
+     "id": 1137,
+     "name": "Saeleparan"
+    },
+    {
+     "id": 2609,
+     "name": "Thistletor"
+    }
+   ],
+   "capitalState": 1137,
+   "ring": 2,
+   "released": "end",
+   "neighboursAtEnd": [
+    43,
+    47,
+    48,
+    49,
+    53,
+    55,
+    "TLS"
+   ],
+   "oldMemberSeat": null,
+   "people": 154180
+  },
+  {
+   "number": 53,
+   "states": [
+    {
+     "id": 1007,
+     "name": "Nailitaul"
+    },
+    {
+     "id": 1121,
+     "name": "Estathol"
+    }
+   ],
+   "capitalState": 1007,
+   "ring": 2,
+   "released": "end",
+   "neighboursAtEnd": [
+    49,
+    50,
+    51,
+    52,
+    55,
+    56
+   ],
+   "oldMemberSeat": null,
+   "people": 250790
+  },
+  {
+   "number": 54,
+   "states": [
+    {
+     "id": 1014,
+     "name": "Maplehill"
+    },
+    {
+     "id": 2607,
+     "name": "Naimosetume"
+    }
+   ],
+   "capitalState": 1014,
+   "ring": 2,
+   "released": "end",
+   "neighboursAtEnd": [
+    59,
+    "DLD",
+    "OLO",
+    "TLS"
+   ],
+   "oldMemberSeat": null,
+   "people": 365070
+  },
+  {
+   "number": 55,
+   "states": [
+    {
+     "id": 241,
+     "name": "Parim's Lake Shore"
+    },
+    {
+     "id": 1133,
+     "name": "Flintfell"
+    }
+   ],
+   "capitalState": 1133,
+   "ring": 1,
+   "released": "end",
+   "neighboursAtEnd": [
+    52,
+    53,
+    56,
+    59,
+    "AEN",
+    "TLS"
+   ],
+   "oldMemberSeat": null,
+   "people": 59370
+  },
+  {
+   "number": 56,
+   "states": [
+    {
+     "id": 1009,
+     "name": "Dumlithaul"
+    },
+    {
+     "id": 1016,
+     "name": "Rusetoletume"
+    }
+   ],
+   "capitalState": 1016,
+   "ring": 1,
+   "released": "end",
+   "neighboursAtEnd": [
+    51,
+    53,
+    55,
+    57,
+    "AEN",
+    "KIL"
+   ],
+   "oldMemberSeat": null,
+   "people": 404180
+  },
+  {
+   "number": 57,
+   "states": [
+    {
+     "id": 1010,
+     "name": "Dranekarunia"
+    },
+    {
+     "id": 2603,
+     "name": "Fashaf"
+    }
+   ],
+   "capitalState": 1010,
+   "ring": 1,
+   "released": "end",
+   "neighboursAtEnd": [
+    56,
+    "AEN",
+    "KIL"
+   ],
+   "oldMemberSeat": null,
+   "people": 51890
+  },
+  {
+   "number": 58,
+   "states": [
+    {
+     "id": 1013,
+     "name": "Tirizetume"
+    },
+    {
+     "id": 2615,
+     "name": "Iror"
+    }
+   ],
+   "capitalState": 1013,
+   "ring": 1,
+   "released": "end",
+   "neighboursAtEnd": [
+    59,
+    "AEN",
+    "HNH",
+    "KIL"
+   ],
+   "oldMemberSeat": null,
+   "people": 283600
+  },
+  {
+   "number": 59,
+   "states": [
+    {
+     "id": 449,
+     "name": "Parim's Lake Bluff"
+    },
+    {
+     "id": 1012,
+     "name": "Bearley"
+    }
+   ],
+   "capitalState": 1012,
+   "ring": 1,
+   "released": "end",
+   "neighboursAtEnd": [
+    54,
+    55,
+    58,
+    "AEN",
+    "TLS"
+   ],
+   "oldMemberSeat": null,
+   "people": 159270
+  }
+ ]
+}

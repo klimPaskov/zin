@@ -1,0 +1,4379 @@
+{
+ "id": "shared_nurioth",
+ "tier": "shared",
+ "countries": [],
+ "kinds": [
+  "nurioth"
+ ],
+ "summary": "The salamander folk, the Nurioth (creature_realms.md, K94; proposed): five realms on the fire belt that keep to their vents until the belt wakes and then spread along it up to a cap. Branches: Fire Moults, Cinder Cloth, Lava Paths and The Spreading Fire; the standing values are the Heat of the skins (zin_nurioth_heat) and the Spread of vent-holds (zin_nurioth_spread).",
+ "spirits": {
+  "bare_skin": {
+   "icon": "ashen_waste",
+   "name": "The Bare Hide",
+   "desc": "The young of [ROOT.GetName] are born pale and soft, and every one of them waits for the first moult on a bed of warm ash. Until it comes they feel the cold in every joint and the fire in none.",
+   "modifier": {
+    "army_defence_factor": -0.05,
+    "winter_attrition_factor": 0.25,
+    "heat_attrition_factor": -0.25
+   }
+  },
+  "moulted_skin": {
+   "icon": "mask_veiled",
+   "name": "The First Skin",
+   "desc": "The hide has split once along the spine and come away whole, and the elders of [ROOT.GetName] keep the old one in the loom-hall as proof. The young who wear the new one stand a little straighter and talk a little louder.",
+   "modifier": {
+    "army_defence_factor": 0.05,
+    "army_core_defence_factor": 0.05,
+    "winter_attrition_factor": 0.2,
+    "heat_attrition_factor": -0.25
+   }
+  },
+  "ash_skin": {
+   "icon": "ward_circle",
+   "name": "The Ash Skin",
+   "desc": "The hearth-halls moult slowly and in ash, and the hide that comes away is grey, thick and slow to scorch. It is a poor skin to run in and a very good one to be found standing in.",
+   "modifier": {
+    "army_core_defence_factor": 0.15,
+    "stability_factor": 0.1,
+    "army_speed_factor": -0.1,
+    "heat_attrition_factor": -0.25
+   }
+  },
+  "fire_skin": {
+   "icon": "foundry_fire",
+   "name": "The Fire Skin",
+   "desc": "The walkers moult hot and fast, and the hide that comes away is dark red and curls at the edges. It takes a charge better than any cloth and a chill much worse.",
+   "modifier": {
+    "army_attack_factor": 0.15,
+    "army_org_factor": 0.05,
+    "heat_attrition_factor": -0.5,
+    "winter_attrition_factor": 0.3,
+    "stability_factor": -0.05
+   }
+  },
+  "split_skin": {
+   "icon": "glyph_fading",
+   "name": "The Split Skin",
+   "desc": "The hides of [ROOT.GetName] split before their season, in the halls and on the road, and the healers are carrying more than they can count. It will be a year before the folk trust the heat again.",
+   "modifier": {
+    "army_defence_factor": -0.1,
+    "army_org_factor": -0.1,
+    "stability_factor": -0.1,
+    "political_power_gain": -0.1
+   }
+  },
+  "cinder_looms": {
+   "icon": "workshop_tools",
+   "name": "The Cinder Looms",
+   "desc": "Looms of ash-fibre stand beside the warmest vents of [ROOT.GetName], and the black cloth that comes off them will not burn, tear or take a stain. The weavers have not yet decided who is to be allowed to buy it.",
+   "modifier": {
+    "trade_opinion_factor": 0.1,
+    "production_speed_buildings_factor": 0.1
+   }
+  },
+  "looms_open": {
+   "icon": "market_stalls",
+   "name": "The Open Looms",
+   "desc": "The loom-halls of [ROOT.GetName] sell to every buyer with a purse, and the strangers who come to haggle stay to look at the vents. The price is good and the hall is never quite closed again.",
+   "modifier": {
+    "trade_opinion_factor": 0.2,
+    "production_speed_buildings_factor": 0.1,
+    "political_power_gain": 0.1,
+    "drift_defence_factor": -0.1
+   }
+  },
+  "cloth_mail": {
+   "icon": "sword_shield",
+   "name": "The Cinder Mail",
+   "desc": "Every warrior of [ROOT.GetName] goes to the border in a cloak of the black cloth, and a spear that meets it slides off like rain off a roof. The looms have no bolts to spare for strangers.",
+   "modifier": {
+    "army_defence_factor": 0.1,
+    "army_org_factor": 0.05,
+    "heat_attrition_factor": -0.25,
+    "trade_opinion_factor": -0.1
+   }
+  },
+  "crust_roads": {
+   "icon": "mountain_pass",
+   "name": "The Crust Roads",
+   "desc": "The walkers of [ROOT.GetName] know the cooled crust well enough to mark paths across it, and carts will follow a marked path where they would not follow a guess.",
+   "modifier": {
+    "army_speed_factor": 0.1,
+    "supply_consumption_factor": -0.1
+   }
+  },
+  "lava_roads": {
+   "icon": "roads_paved",
+   "name": "The Lava Roads",
+   "desc": "A salamander can leave one side of a lava field at dawn and eat supper on the other, and the roads that make this possible are the best-kept secret of [ROOT.GetName]. Every neighbour that has seen them wants to know how they are paid for.",
+   "modifier": {
+    "army_speed_factor": 0.2,
+    "supply_consumption_factor": -0.15,
+    "breakthrough_factor": 0.1
+   }
+  }
+ },
+ "events": {
+  "the_belt_wakes": {
+   "n": 1,
+   "title": "The Belt Wakes",
+   "picture": "ember_lands_storm",
+   "desc": "A hum has gone through the black rock from end to end of the fire belt, and every vent of [ROOT.GetName] is breathing a little deeper. The elders say the belt has not hummed so since their grandmothers were small, and the young are already packing.",
+   "options": [
+    {
+     "name": "Keep to the home vents until the hum settles.",
+     "effects": [
+      {
+       "political_power": 25
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "country": "Rongayaso"
+         }
+        ]
+       },
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "country": "Nurathis"
+         }
+        ]
+       },
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "country": "Nuurkhaar"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Send the young down the belt at once.",
+     "effects": [
+      {
+       "manpower": -2000
+      },
+      {
+       "call": "zin_shared_nurioth_cap",
+       "args": {
+        "number": 1
+       }
+      },
+      {
+       "call": "zin_shared_nurioth_heat",
+       "args": {
+        "number": 15
+       }
+      },
+      {
+       "flag": "zin_nurioth_young_sent"
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Nurathis"
+         }
+        ]
+       },
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Nuurkhaar"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "country": "Rongayaso"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "country": "Hailasang"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Raise ash-walls round the halls and wait out the waking.",
+     "effects": [
+      {
+       "political_power": -25
+      },
+      {
+       "building": {
+        "type": "bunker",
+        "level": 1,
+        "where": "random_owned"
+       }
+      },
+      {
+       "call": "zin_shared_nurioth_heat",
+       "args": {
+        "number": -10
+       }
+      },
+      {
+       "stability": 0.05
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "country": "Rongayaso"
+         }
+        ]
+       },
+       {
+        "add": 10,
+        "if": [
+         {
+          "country": "Hailasang"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "the_skin_splits": {
+   "n": 2,
+   "title": "The Skins Split Early",
+   "picture": "generic_wilds",
+   "desc": "A white heat has gone through the ash-halls of [ROOT.GetName], and the oldest hides have begun to split before their season. The healers are asking what is to be done, and nobody is asking it calmly.",
+   "options": [
+    {
+     "name": "Let the old skins split where they stand.",
+     "effects": [
+      {
+       "call": "zin_shared_nurioth_heat",
+       "args": {
+        "number": -30
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "spirit": "bare_skin"
+         }
+        ],
+        "then": [
+         {
+          "swap_spirit": [
+           "bare_skin",
+           "split_skin"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "spirit": "moulted_skin"
+         }
+        ],
+        "then": [
+         {
+          "swap_spirit": [
+           "moulted_skin",
+           "split_skin"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "spirit": "ash_skin"
+         }
+        ],
+        "then": [
+         {
+          "swap_spirit": [
+           "ash_skin",
+           "split_skin"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "spirit": "fire_skin"
+         }
+        ],
+        "then": [
+         {
+          "swap_spirit": [
+           "fire_skin",
+           "split_skin"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "stability": -0.05
+      }
+     ],
+     "ai_chance": {
+      "base": 10
+     }
+    },
+    {
+     "name": "Pay the ash-nurses to cool the halls.",
+     "effects": [
+      {
+       "political_power": -50
+      },
+      {
+       "call": "zin_shared_nurioth_heat",
+       "args": {
+        "number": -40
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 60
+     }
+    },
+    {
+     "name": "Drive the hottest into the high cold.",
+     "effects": [
+      {
+       "manpower": -2000
+      },
+      {
+       "call": "zin_shared_nurioth_heat",
+       "args": {
+        "number": -50
+       }
+      },
+      {
+       "army_experience": 10
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "add": 10,
+        "if": [
+         {
+          "at_war": true
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "a_buyer_at_the_kiln": {
+   "n": 3,
+   "title": "A Buyer at the Kiln",
+   "picture": "generic_court",
+   "desc": "A factor from beyond the belt has walked up to the kilns of [ROOT.GetName] with a mule and a purse, and he has been looking at the black cloth like a man who has just seen his own fortune. He says he will take all of it, and he does not say what for.",
+   "options": [
+    {
+     "name": "Sell him the first bolts at the posted price.",
+     "effects": [
+      {
+       "call": "zin_shared_nurioth_cloth",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "political_power": 50
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Ask what he means to do with it, and take his answer to the elders.",
+     "effects": [
+      {
+       "political_power": 25
+      },
+      {
+       "opinion": {
+        "target": "Dunorum",
+        "modifier": "cinder_cloth_bought",
+        "both_ways": true
+       }
+      },
+      {
+       "flag": "zin_nurioth_buyer_known"
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "add": 10,
+        "if": [
+         {
+          "country": "Hailasang"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Refuse him and hang the bolts in the ash-halls.",
+     "effects": [
+      {
+       "call": "zin_shared_nurioth_cloth",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "army_experience": 10
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "add": 15,
+        "if": [
+         {
+          "country": "Ashnuur"
+         }
+        ]
+       },
+       {
+        "add": 10,
+        "if": [
+         {
+          "at_war": true
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "a_road_gives_way": {
+   "n": 4,
+   "title": "The Crust Gives Way",
+   "picture": "mirolon_passes",
+   "desc": "A string of porters was halfway across the cooled flow when the crust broke under the lead mule. The carters are shouting from the far side, and the heat is coming up through the crack faster than anyone expected.",
+   "options": [
+    {
+     "name": "Send the stone-layers with long poles.",
+     "effects": [
+      {
+       "manpower": -1000
+      },
+      {
+       "call": "zin_shared_nurioth_heat",
+       "args": {
+        "number": -10
+       }
+      },
+      {
+       "political_power": 25
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Close the road until the crust has set.",
+     "effects": [
+      {
+       "political_power": -25
+      },
+      {
+       "building": {
+        "type": "infrastructure",
+        "level": 1,
+        "where": "random_owned"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    },
+    {
+     "name": "Charge the carters for the rescue.",
+     "effects": [
+      {
+       "political_power": 75
+      },
+      {
+       "opinion": {
+        "target": "Dunorum",
+        "modifier": "rescue_toll_resented",
+        "both_ways": true
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "add": 10,
+        "if": [
+         {
+          "country": "Ashnuur"
+         }
+        ]
+       },
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "country": "Hailasang"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "neighbours_at_the_vent": {
+   "n": 5,
+   "title": "Smoke at the Border",
+   "picture": "generic_war",
+   "desc": "The hold-masters of a neighbouring realm have walked out to the new vent-holds of [ROOT.GetName] and counted the smoke. Their speaker says the ground was theirs, and that he would like it back before the cinders cool.",
+   "options": [
+    {
+     "name": "Send cloth and say nothing about the ground.",
+     "effects": [
+      {
+       "call": "zin_shared_nurioth_cloth",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "political_power": 25
+      },
+      {
+       "stability": 0.05
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "add": 10,
+        "if": [
+         {
+          "country": "Hailasang"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Man the vent-walls and let him count.",
+     "effects": [
+      {
+       "war_support": 0.05
+      },
+      {
+       "call": "zin_shared_nurioth_heat",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "army_experience": 25
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "add": 15,
+        "if": [
+         {
+          "country": "Ashnuur"
+         }
+        ]
+       },
+       {
+        "add": 10,
+        "if": [
+         {
+          "country": "Nurathis"
+         }
+        ]
+       },
+       {
+        "add": 10,
+        "if": [
+         {
+          "country": "Nuurkhaar"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Pull the youngest brood back from the vent.",
+     "effects": [
+      {
+       "call": "zin_shared_nurioth_spread",
+       "args": {
+        "number": -1
+       }
+      },
+      {
+       "call": "zin_shared_nurioth_heat",
+       "args": {
+        "number": -10
+       }
+      },
+      {
+       "political_power": 50
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "add": 15,
+        "if": [
+         {
+          "country": "Rongayaso"
+         }
+        ]
+       },
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "country": "Nuurkhaar"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "the_elders_quarrel": {
+   "n": 6,
+   "title": "Two Elders, One White Skin",
+   "picture": "houses",
+   "desc": "Two elders of [ROOT.GetName] have each sat by the hottest vent for a week, and each now claims the right to be first to moult white. The ash-halls have divided into two camps, and both camps are sharpening something.",
+   "options": [
+    {
+     "name": "Let the hotter hide win.",
+     "effects": [
+      {
+       "call": "zin_shared_nurioth_heat",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "army_experience": 25
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "add": 10,
+        "if": [
+         {
+          "flag": "zin_nurioth_ember"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Split the vent between them and draw lots for the hall.",
+     "effects": [
+      {
+       "political_power": -25
+      },
+      {
+       "stability": 0.05
+      },
+      {
+       "call": "zin_shared_nurioth_cloth",
+       "args": {
+        "number": 5
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "add": 15,
+        "if": [
+         {
+          "flag": "zin_nurioth_hearth"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Send both to the cold shore to cool their heads.",
+     "effects": [
+      {
+       "call": "zin_shared_nurioth_heat",
+       "args": {
+        "number": -15
+       }
+      },
+      {
+       "political_power": 25
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    }
+   ]
+  }
+ },
+ "scripted_effects": {
+  "zin_shared_nurioth_heat": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = {\n\t\thas_country_flag = zin_nurioth_hearth\n\t\tcheck_variable = { zin_arg_number < 0 }\n\t}\n\tmultiply_temp_variable = { zin_arg_number = 2 }\n}\nif = {\n\tlimit = {\n\t\thas_country_flag = zin_nurioth_ember\n\t\tcheck_variable = { zin_arg_number > 0 }\n\t}\n\tadd_to_temp_variable = { zin_arg_number = 5 }\n}\nadd_to_variable = { zin_nurioth_heat = zin_arg_number }\nclamp_variable = {\n\tvar = zin_nurioth_heat\n\tmin = 0\n\tmax = zin_nurioth_heat_max\n}"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "check": "zin_shared_nurioth_scorching"
+       },
+       {
+        "not_flag": "zin_nurioth_scorch_cooldown"
+       },
+       {
+        "not_flag": "zin_nurioth_unsplit"
+       }
+      ],
+      "then": [
+       {
+        "flag": {
+         "name": "zin_nurioth_scorch_cooldown",
+         "days": 70
+        }
+       },
+       {
+        "event": "the_skin_splits"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_nurioth_cloth": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "add_to_variable = { zin_nurioth_cloth = zin_arg_number }\nclamp_variable = {\n\tvar = zin_nurioth_cloth\n\tmin = 0\n\tmax = zin_nurioth_cloth_max\n}"
+    }
+   ]
+  },
+  "zin_shared_nurioth_cap": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "add_to_variable = { zin_nurioth_spread_cap = zin_arg_number }\nclamp_variable = {\n\tvar = zin_nurioth_spread_cap\n\tmin = 0\n\tmax = zin_nurioth_spread_max\n}"
+    }
+   ]
+  },
+  "zin_shared_nurioth_spread": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "add_to_variable = { zin_nurioth_spread = zin_arg_number }\nclamp_variable = {\n\tvar = zin_nurioth_spread\n\tmin = 0\n\tmax = zin_nurioth_spread_cap\n}\nif = {\n\tlimit = {\n\t\thas_country_flag = zin_nurioth_open_fire\n\t\tcheck_variable = { zin_arg_number > 0 }\n\t}\n\tset_temp_variable = { zin_arg_number = 10 }\n\tzin_shared_nurioth_heat = yes\n}"
+    }
+   ]
+  },
+  "zin_shared_nurioth_wake_halls": {
+   "effects": [
+    {
+     "raw": "every_country = {\n\tlimit = { zin_shared_nurioth_is_hall = yes }\n\tzin_behaviour_x_awaken = yes\n}"
+    }
+   ]
+  }
+ },
+ "scripted_triggers": {
+  "zin_shared_nurioth_warm": {
+   "conditions": [
+    {
+     "variable": {
+      "name": "zin_nurioth_heat",
+      "above": 25
+     }
+    }
+   ]
+  },
+  "zin_shared_nurioth_hot": {
+   "conditions": [
+    {
+     "variable": {
+      "name": "zin_nurioth_heat",
+      "above": 50
+     }
+    }
+   ]
+  },
+  "zin_shared_nurioth_white": {
+   "conditions": [
+    {
+     "variable": {
+      "name": "zin_nurioth_heat",
+      "above": 75
+     }
+    }
+   ]
+  },
+  "zin_shared_nurioth_scorching": {
+   "conditions": [
+    {
+     "variable": {
+      "name": "zin_nurioth_heat",
+      "above": 90
+     }
+    }
+   ]
+  },
+  "zin_shared_nurioth_has_bolts": {
+   "conditions": [
+    {
+     "raw": "check_variable = {\n\tvar = zin_nurioth_cloth\n\tvalue = 5\n\tcompare = greater_than_or_equals\n}"
+    }
+   ]
+  },
+  "zin_shared_nurioth_has_ten_bolts": {
+   "conditions": [
+    {
+     "raw": "check_variable = {\n\tvar = zin_nurioth_cloth\n\tvalue = 10\n\tcompare = greater_than_or_equals\n}"
+    }
+   ]
+  },
+  "zin_shared_nurioth_skins_two": {
+   "conditions": [
+    {
+     "variable": {
+      "name": "zin_nurioth_skins",
+      "above": 1
+     }
+    }
+   ]
+  },
+  "zin_shared_nurioth_spread_room": {
+   "conditions": [
+    {
+     "raw": "check_variable = {\n\tvar = zin_nurioth_spread\n\tvalue = zin_nurioth_spread_cap\n\tcompare = less_than\n}"
+    }
+   ]
+  },
+  "zin_shared_nurioth_two_holds": {
+   "conditions": [
+    {
+     "variable": {
+      "name": "zin_nurioth_spread",
+      "above": 1
+     }
+    }
+   ]
+  },
+  "zin_shared_nurioth_three_holds": {
+   "conditions": [
+    {
+     "variable": {
+      "name": "zin_nurioth_spread",
+      "above": 2
+     }
+    }
+   ]
+  },
+  "zin_shared_nurioth_belt_may_wake": {
+   "conditions": [
+    {
+     "or": [
+      {
+       "after": "1760.1.1"
+      },
+      {
+       "global_flag": "zin_nurioth_awake"
+      }
+     ]
+    }
+   ]
+  },
+  "zin_shared_nurioth_is_hall": {
+   "conditions": [
+    {
+     "kind": "nurioth"
+    }
+   ]
+  }
+ },
+ "opinion_modifiers": {
+  "cinder_cloth_bought": {
+   "value": 15,
+   "decay": 0.5,
+   "name": "Cinder Cloth Bought"
+  },
+  "rescue_toll_resented": {
+   "value": -10,
+   "decay": 0.5,
+   "name": "Rescue Toll Resented"
+  },
+  "vent_claims_pressed": {
+   "value": -15,
+   "decay": 0.5,
+   "name": "Vent Claims Pressed"
+  }
+ },
+ "ai_strategies": [
+  {
+   "country": "Nurathis",
+   "type": "antagonize",
+   "target": "Sheekhadar",
+   "value": 20,
+   "if": [
+    {
+     "global_flag": "zin_nurioth_awake"
+    }
+   ]
+  },
+  {
+   "country": "Nuurkhaar",
+   "type": "antagonize",
+   "target": "Ghurgorak",
+   "value": 20,
+   "if": [
+    {
+     "global_flag": "zin_nurioth_awake"
+    }
+   ]
+  },
+  {
+   "country": "Ashnuur",
+   "type": "antagonize",
+   "target": "Zaahduum",
+   "value": 15,
+   "if": [
+    {
+     "global_flag": "zin_nurioth_awake"
+    }
+   ]
+  },
+  {
+   "country": "Hailasang",
+   "type": "befriend",
+   "target": "Gala",
+   "value": 30
+  },
+  {
+   "country": "Rongayaso",
+   "type": "dont_join_wars_with",
+   "target": "Gala",
+   "value": 100
+  }
+ ],
+ "focuses": [
+  {
+   "key": "the_warm_stone",
+   "name": "The Warm Stone",
+   "desc": "Under the vent-halls of [ROOT.GetName] the floor is never cold, and the elders hold that a people which forgets how warm its floor should be will soon forget its own name. The first task is to take the measure of the heat the skins carry.",
+   "icon": "giant_hammer",
+   "x": 11,
+   "y": 0,
+   "days": 35,
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "variable": {
+      "name": "zin_nurioth_heat",
+      "set": 20
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_nurioth_heat_max",
+      "set": 100
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_nurioth_skins",
+      "set": 0
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_nurioth_cloth",
+      "set": 0
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_nurioth_cloth_max",
+      "set": 20
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_nurioth_spread",
+      "set": 0
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_nurioth_spread_cap",
+      "set": 0
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_nurioth_spread_max",
+      "set": 6
+     }
+    },
+    {
+     "add_spirit": "bare_skin"
+    },
+    {
+     "flag": "zin_nurioth_decisions_open"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "The Heat of the skins runs from 0 to 100. Stoking the vents raises it and resting in the ash lowers it. A moult needs the skins warm, and above 90 they begin to split."
+    }
+   ]
+  },
+  {
+   "key": "the_slow_heat",
+   "name": "The Slow Heat",
+   "desc": "The elders sit with their backs to the vent-wall and count how long the stone takes to cool after a stoking. The count is written on the wall in soot, and every young salamander learns it before they learn to weave.",
+   "icon": "ashen_waste",
+   "x": 2,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_warm_stone"
+    ]
+   ],
+   "ai": {
+    "base": 90
+   },
+   "filters": [
+    "research",
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_nurioth_heat",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_armour"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "tooltip": "The first moult is within reach once the Heat stands above 25."
+    }
+   ]
+  },
+  {
+   "key": "hearth_keepers",
+   "name": "The Hearth-Keepers",
+   "desc": "Some halls of [ROOT.GetName] keep the old fires small and the old floors warm, and let the world come to them if it must. They bank their vents at night, and they have never yet lost a hall to a fire of their own making.",
+   "icon": "house_first_light",
+   "x": 1,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_slow_heat"
+    ]
+   ],
+   "mutually_exclusive": [
+    "ember_walkers"
+   ],
+   "ai": {
+    "base": 35,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "country": "Rongayaso"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Ashnuur"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Nurathis"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Nuurkhaar"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_nurioth_hearth"
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "tooltip": "Resting in the ash cools the skins twice as far. The folk keep to their own ground, and the Ash Skin waits at the second moult."
+    }
+   ]
+  },
+  {
+   "key": "ember_walkers",
+   "name": "The Ember-Walkers",
+   "desc": "Other halls send their young out along the warm ground to learn where the stone still hums, and they come back with darkened hides and improbable stories. The elders disapprove, and most of them have a cousin who went.",
+   "icon": "ranger_cloak",
+   "x": 3,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_slow_heat"
+    ]
+   ],
+   "mutually_exclusive": [
+    "hearth_keepers"
+   ],
+   "ai": {
+    "base": 35,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Nurathis"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Nuurkhaar"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Ashnuur"
+       }
+      ]
+     },
+     {
+      "factor": 0,
+      "if": [
+       {
+        "country": "Rongayaso"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_nurioth_ember"
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "call": "zin_shared_nurioth_cap",
+     "args": {
+      "number": 1
+     }
+    },
+    {
+     "tooltip": "Stoking the vents warms the skins faster, and once the belt wakes the realm may seat one more vent-hold. The Fire Skin waits at the second moult."
+    }
+   ]
+  },
+  {
+   "key": "the_first_moult",
+   "name": "The First Moult",
+   "desc": "A skin that has soaked in enough heat splits along the spine, and the young salamander steps out of it pale, damp and entirely certain that something important has happened. The old hide is hung in the loom-hall, where it is worth more than the child would believe.",
+   "icon": "mask_veiled",
+   "x": 2,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "hearth_keepers",
+     "ember_walkers"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_warm\n\tzin_shared_nurioth_warm = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 80
+   },
+   "filters": [
+    "political",
+    "stability"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_nurioth_heat",
+     "args": {
+      "number": -20
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_nurioth_skins",
+      "add": 1
+     }
+    },
+    {
+     "swap_spirit": [
+      "bare_skin",
+      "moulted_skin"
+     ]
+    },
+    {
+     "flag": "zin_nurioth_shed_open"
+    },
+    {
+     "call": "zin_shared_nurioth_cloth",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "The skin stage rises to 1 and five bolts of cloth are stored from the shed hide. The Shed the Skin and Rouse the Belt decisions are opened."
+    }
+   ]
+  },
+  {
+   "key": "ash_baths",
+   "name": "The Ash-Baths",
+   "desc": "Long troughs are cut beside the vents and filled with sifted ash, and a moulting salamander lies in one until the shrinking skin has cooled to the touch. The ash is washed afterwards and sold as a scouring powder to people who ask no questions about it.",
+   "icon": "healer_herbs",
+   "x": 1,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_first_moult"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "flag": "zin_nurioth_hearth"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "call": "zin_shared_nurioth_heat",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "political_power": 25
+    }
+   ]
+  },
+  {
+   "key": "fire_drill",
+   "name": "The Fire-Drill",
+   "desc": "The young march barefoot across the cooling edge of a flow until they can stand on warm stone without noticing it. Those who flinch are sent back to the ash-baths, and nobody remembers whether this is a punishment.",
+   "icon": "spear_levy",
+   "x": 3,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_first_moult"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "flag": "zin_nurioth_ember"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Ashnuur"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "research"
+   ],
+   "effects": [
+    {
+     "army_experience": 25
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_arms"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "call": "zin_shared_nurioth_heat",
+     "args": {
+      "number": 10
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_second_moult",
+   "name": "The Second Moult",
+   "desc": "The second skin comes away harder than the first, and it comes away dark. The hall that has seen it lines its elders along the wall, and the elders look at the ground, remembering their own.",
+   "icon": "bracelet_seal",
+   "x": 2,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "ash_baths",
+     "fire_drill"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_hot\n\tzin_shared_nurioth_hot = yes\n}"
+    },
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_skin_1\n\tcheck_variable = { zin_nurioth_skins = 1 }\n}"
+    }
+   ],
+   "ai": {
+    "base": 75
+   },
+   "filters": [
+    "political",
+    "stability"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_nurioth_heat",
+     "args": {
+      "number": -30
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_nurioth_skins",
+      "add": 1
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nurioth_hearth"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "moulted_skin",
+         "ash_skin"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nurioth_ember"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "moulted_skin",
+         "fire_skin"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "call": "zin_shared_nurioth_cloth",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "event": {
+      "key": "the_elders_quarrel",
+      "days": 35
+     }
+    },
+    {
+     "tooltip": "The skin stage rises to 2. The Hearth-Keepers take the Ash Skin and the Ember-Walkers take the Fire Skin."
+    }
+   ]
+  },
+  {
+   "key": "the_ring_of_ash",
+   "name": "The Ring of Ash",
+   "desc": "A ring of ash a pace thick is laid around the ash-halls and raked smooth each dawn, so that anything crossing it leaves a footprint and a story. The hall-masters sleep better, and the raiders of three neighbouring realms sleep somewhat worse.",
+   "icon": "ward_circle",
+   "x": 1,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_second_moult"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_hearth\n\thas_country_flag = zin_nurioth_hearth\n}"
+    }
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "not_flag": "zin_nurioth_hearth"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Rongayaso"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "research"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_walls"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "call": "zin_shared_nurioth_heat",
+     "args": {
+      "number": -10
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_running_flame",
+   "name": "The Running Flame",
+   "desc": "The Ember-Walkers learn to run with the heat held high, a hand short of the split, and to drop into a march that a cooler people cannot keep up. The hall-masters stand at the finish and write down who fell.",
+   "icon": "sunhot_spear",
+   "x": 3,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_second_moult"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_ember\n\thas_country_flag = zin_nurioth_ember\n}"
+    }
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "not_flag": "zin_nurioth_ember"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Ashnuur"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nurathis"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nuurkhaar"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "research"
+   ],
+   "effects": [
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 150
+     }
+    },
+    {
+     "army_experience": 50
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_arms"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "call": "zin_shared_nurioth_heat",
+     "args": {
+      "number": 15
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_white_moult",
+   "name": "The White Moult",
+   "desc": "A skin that comes off white has been so thoroughly heated that it keeps the shape of the one who wore it, and the elder who steps out of it is led to the high vent to be looked at. Halls that have seen a white moult are listened to afterwards, even by the people who do not like them.",
+   "icon": "miracle_light",
+   "x": 2,
+   "y": 7,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_ring_of_ash",
+     "the_running_flame"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_white\n\tzin_shared_nurioth_white = yes\n}"
+    },
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_skin_2\n\tcheck_variable = { zin_nurioth_skins = 2 }\n}"
+    }
+   ],
+   "ai": {
+    "base": 70
+   },
+   "filters": [
+    "political",
+    "army"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_nurioth_heat",
+     "args": {
+      "number": -40
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_nurioth_skins",
+      "add": 1
+     }
+    },
+    {
+     "flag": "zin_nurioth_white_skin"
+    },
+    {
+     "army_experience": 50
+    },
+    {
+     "call": "zin_shared_nurioth_cap",
+     "args": {
+      "number": 1
+     }
+    },
+    {
+     "tooltip": "The skin stage rises to 3. Stoking adds twenty Heat instead of fifteen, shedding yields ten bolts instead of five, and the belt may seat one more vent-hold."
+    }
+   ]
+  },
+  {
+   "key": "the_crown_of_embers",
+   "name": "The Crown of Embers",
+   "desc": "The fourth skin is the last the elders speak of, and they speak of it quietly. A salamander who wears it can sit in a vent for a day and walk out smiling, and the halls give such a one a seat that no council wrote.",
+   "icon": "crown_radiant",
+   "x": 2,
+   "y": 8,
+   "days": 140,
+   "prerequisite": [
+    [
+     "the_white_moult"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_white\n\tzin_shared_nurioth_white = yes\n}"
+    },
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_skin_3\n\tcheck_variable = { zin_nurioth_skins = 3 }\n}"
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political",
+    "research"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_nurioth_heat",
+     "args": {
+      "number": -50
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_nurioth_skins",
+      "add": 1
+     }
+    },
+    {
+     "flag": "zin_nurioth_unsplit"
+    },
+    {
+     "political_power": 100
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_armour"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "tooltip": "The skin stage rises to 4. The skins no longer split from heat: the Heat may stand at any height without harm."
+    }
+   ]
+  },
+  {
+   "key": "the_first_loom",
+   "name": "The First Loom",
+   "desc": "A loom is set up beside the warmest vent of [ROOT.GetName], and a sulky weaver is told to see what thread of ash-fibre will do when it is fed on heat. It takes a season to learn that the cloth does not burn, and a second to learn that it does not tear.",
+   "icon": "workshop_tools",
+   "x": 8,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_warm_stone"
+    ]
+   ],
+   "ai": {
+    "base": 80,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Rongayaso"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "add_spirit": "cinder_looms"
+    },
+    {
+     "flag": "zin_nurioth_looms_open"
+    },
+    {
+     "call": "zin_shared_nurioth_cloth",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "Cinder cloth is counted in bolts. The Work the Looms decision is opened."
+    }
+   ]
+  },
+  {
+   "key": "ash_dyes",
+   "name": "Ash-Dyes",
+   "desc": "The ash of different vents dyes differently: grey from the high chimneys, plum from the sulphur flats, and a red that has never been matched from the pit where the first moult was held. A dyer who knows the vents is worth three who do not.",
+   "icon": "crystal_green",
+   "x": 7,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_first_loom"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "call": "zin_shared_nurioth_cloth",
+     "args": {
+      "number": 5
+     }
+    }
+   ]
+  },
+  {
+   "key": "cinder_spinners",
+   "name": "The Cinder-Spinners",
+   "desc": "The spinners work in shifts of a single day, because the thread only holds its fibre while the wheel is warm, and they come out of the spinning-hall with eyes like polished copper. Their guild has already begun to quarrel about who may teach the young.",
+   "icon": "timber_mill",
+   "x": 9,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_first_loom"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_nurioth_cloth",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "political_power": 25
+    }
+   ]
+  },
+  {
+   "key": "the_kiln_road",
+   "name": "The Kiln Road",
+   "desc": "The cloth is carried down a road of cooled slag to the nearest market, where a factor from beyond the belt is generally waiting with a mule and a purse. He has been told that the black cloth is the best in the world, and he is trying very hard to look as if he does not believe it.",
+   "icon": "camel_rider",
+   "x": 8,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "ash_dyes",
+     "cinder_spinners"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_shed_open\n\thas_country_flag = zin_nurioth_shed_open\n}"
+    },
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_has_bolts\n\tzin_shared_nurioth_has_bolts = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 70
+   },
+   "filters": [
+    "industry",
+    "political"
+   ],
+   "effects": [
+    {
+     "event": "a_buyer_at_the_kiln"
+    },
+    {
+     "political_power": 25
+    }
+   ]
+  },
+  {
+   "key": "sell_to_all_comers",
+   "name": "Sell to All Comers",
+   "desc": "The looms are opened to every buyer who will pay, and the posted price is chalked on the kiln wall for anyone to read. The weavers grumble that the best bolts go to strangers, and then count what the strangers paid.",
+   "icon": "market_stalls",
+   "x": 7,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_kiln_road"
+    ]
+   ],
+   "mutually_exclusive": [
+    "cloth_for_the_folk"
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Ashnuur"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Rongayaso"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nurathis"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "flag": "zin_nurioth_buyer_known"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry",
+    "political"
+   ],
+   "effects": [
+    {
+     "swap_spirit": [
+      "cinder_looms",
+      "looms_open"
+     ]
+    },
+    {
+     "flag": "zin_nurioth_cloth_market"
+    },
+    {
+     "opinion": {
+      "target": "Dunorum",
+      "modifier": "cinder_cloth_bought",
+      "both_ways": true
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "tooltip": "Work the Looms now sells cloth for gold. An open loom-hall draws strangers, and they weaken its own defence."
+    }
+   ]
+  },
+  {
+   "key": "cloth_for_the_folk",
+   "name": "Cloth for the Folk",
+   "desc": "The best bolts are cut into cloaks and hung in the ash-halls instead of being sold, and any young salamander sent to the border is wrapped in one. Strangers are told the looms are very busy.",
+   "icon": "sword_shield",
+   "x": 9,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_kiln_road"
+    ]
+   ],
+   "mutually_exclusive": [
+    "sell_to_all_comers"
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Ashnuur"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Rongayaso"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nuurkhaar"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "industry"
+   ],
+   "effects": [
+    {
+     "swap_spirit": [
+      "cinder_looms",
+      "cloth_mail"
+     ]
+    },
+    {
+     "flag": "zin_nurioth_cloth_mail"
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 200
+     }
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "tooltip": "Work the Looms now yields twice the arms, and the trade in cloth is closed to strangers."
+    }
+   ]
+  },
+  {
+   "key": "the_dyers_hall",
+   "name": "The Dyers' Hall",
+   "desc": "A hall of red brick goes up beside the kiln road with a long counter and a ledger as thick as a door, and the dyers' guild is given the right to keep it. Within a year it is the place where every buyer from beyond the belt asks for directions.",
+   "icon": "guild_hall",
+   "x": 7,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "sell_to_all_comers"
+    ]
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry",
+    "research"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "industry"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 75
+    }
+   ]
+  },
+  {
+   "key": "the_wardens_looms",
+   "name": "The Wardens' Looms",
+   "desc": "A second hall of looms is raised behind the wall of the first, where the thread is spun finer and the cloth is cut to fit. The border wardens come in person to be measured, and leave looking taller.",
+   "icon": "forge_anvil",
+   "x": 9,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "cloth_for_the_folk"
+    ]
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Ashnuur"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Rongayaso"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "arms_factory",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_armour"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 150
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_cinder_caravans",
+   "name": "The Cinder Caravans",
+   "desc": "With a causeway under the carts the cloth travels in long strings across the black flows, wrapped in its own cloth against the heat. The drovers charge by the day, and a caravan that arrives on the day it promised is talked about for a month.",
+   "icon": "caravan",
+   "x": 8,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_dyers_hall",
+     "the_wardens_looms"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_crust_road\n\thas_country_flag = zin_nurioth_crust_road\n}"
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_nurioth_cloth",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_nurioth_cloth_max",
+      "add": 10
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "tooltip": "The store of cinder cloth may now hold thirty bolts."
+    }
+   ]
+  },
+  {
+   "key": "the_cloth_that_does_not_burn",
+   "name": "The Cloth That Does Not Burn",
+   "desc": "A bolt is hung over a vent for a full day in front of a hundred witnesses, and it is taken down unmarked. The guild stamps its seal on the next bolt and asks twice the price, and nobody in the market haggles.",
+   "icon": "sun_veiled",
+   "x": 8,
+   "y": 7,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_cinder_caravans"
+    ]
+   ],
+   "ai": {
+    "base": 55
+   },
+   "filters": [
+    "industry",
+    "research"
+   ],
+   "effects": [
+    {
+     "flag": "zin_nurioth_cloth_guild"
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_armour"
+      ],
+      "bonus": 1,
+      "uses": 2
+     }
+    },
+    {
+     "political_power": 100
+    },
+    {
+     "tooltip": "Work the Looms yields half as much again, and the guild's seal is known in every market on the belt."
+    }
+   ]
+  },
+  {
+   "key": "the_crust_walkers",
+   "name": "The Crust-Walkers",
+   "desc": "Where the flows have cooled to a skin of black glass, the folk of [ROOT.GetName] learn to walk on it as a heron walks on a pond: slowly, with great attention and a long stick. A path that the walkers have marked is a path that carts will trust.",
+   "icon": "mountain_pass",
+   "x": 14,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_warm_stone"
+    ]
+   ],
+   "ai": {
+    "base": 75,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nurathis"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nuurkhaar"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "add_spirit": "crust_roads"
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "political_power": 25
+    }
+   ]
+  },
+  {
+   "key": "cooling_stones",
+   "name": "The Cooling Stones",
+   "desc": "Slabs quarried from the older flows are laid across the new ones, and water is poured on them each dusk to stop them from remembering the heat underneath. The stone-layers wear leather to their elbows and are paid in cinder cloth.",
+   "icon": "quarry_stone",
+   "x": 13,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_crust_walkers"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "flag": "zin_nurioth_hearth"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry",
+    "research"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "construction_tech"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "call": "zin_shared_nurioth_heat",
+     "args": {
+      "number": -5
+     }
+    }
+   ]
+  },
+  {
+   "key": "vent_scouts",
+   "name": "The Vent-Scouts",
+   "desc": "Light-footed scouts are sent along the black ground with a drum and a bag of coloured ash to mark every vent, hot spring and sink-hole they find. The map they bring back is wrong in forty places and invaluable in the other hundred.",
+   "icon": "scout_lantern",
+   "x": 15,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_crust_walkers"
+    ]
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "flag": "zin_nurioth_ember"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Ashnuur"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "research"
+   ],
+   "effects": [
+    {
+     "army_experience": 25
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_camp"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 25
+    }
+   ]
+  },
+  {
+   "key": "the_first_causeway",
+   "name": "The First Causeway",
+   "desc": "A road of slabs is carried across the first great flow, lined with wicker wrapped in cinder cloth against the heat. It takes four seasons and two lives, and the elder who cuts the ribbon reminds everyone of both.",
+   "icon": "roads_paved",
+   "x": 14,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "cooling_stones",
+     "vent_scouts"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_has_bolts\n\tzin_shared_nurioth_has_bolts = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 70
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_nurioth_crust_road"
+    },
+    {
+     "call": "zin_shared_nurioth_cloth",
+     "args": {
+      "number": -5
+     }
+    },
+    {
+     "event": "a_road_gives_way"
+    }
+   ]
+  },
+  {
+   "key": "toll_posts",
+   "name": "Toll Posts",
+   "desc": "A post is set up at each end of the causeway with a slate, a scale and a salamander who has been chosen for the quality of her stare. The toll is posted in cinder cloth or silver, and it has never once been paid in good humour.",
+   "icon": "ring_doors",
+   "x": 13,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_first_causeway"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Rongayaso"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Ashnuur"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry",
+    "political"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "call": "zin_shared_nurioth_cloth",
+     "args": {
+      "number": 5
+     }
+    }
+   ]
+  },
+  {
+   "key": "hidden_ways",
+   "name": "The Hidden Ways",
+   "desc": "Not every path across the black ground is shown to carts. A few are kept in the heads of the walkers alone, narrow and crooked, and a company that knows them can be on the far side of a flow before an army has found the first marker.",
+   "icon": "cliff_edge",
+   "x": 15,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_first_causeway"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Rongayaso"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Ashnuur"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_walls"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_long_crossing",
+   "name": "The Long Crossing",
+   "desc": "The road is carried the whole way across the lava field, and a walker who sets out at dawn on the near side can eat supper on the far. The heat the walkers carry in their skins is the toll they pay, and the elders have decided the price is worth it.",
+   "icon": "river_ford",
+   "x": 14,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "toll_posts",
+     "hidden_ways"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_hot\n\tzin_shared_nurioth_hot = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 65
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "swap_spirit": [
+      "crust_roads",
+      "lava_roads"
+     ]
+    },
+    {
+     "call": "zin_shared_nurioth_heat",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "tooltip": "The Crust Roads become the Lava Roads."
+    }
+   ]
+  },
+  {
+   "key": "the_ash_post_relays",
+   "name": "The Ash-Post Relays",
+   "desc": "A line of stone posts, each topped with a bowl of fine ash, is built along the causeway so that a smoke-signal can cross the field in the time it takes to boil water. The relay-keepers have a code of nine puffs that nobody else has yet cracked.",
+   "icon": "beacon",
+   "x": 13,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_long_crossing"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_beacons"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "political_power": 50
+    }
+   ]
+  },
+  {
+   "key": "roads_to_the_vents",
+   "name": "Roads to the Vents",
+   "desc": "Branch roads are cut from the causeway to each vent of the belt that a salamander hall might one day want, and the road-gangs are told to build them wide enough for a brood in marching order. The neighbours watch the surveyors with a polite and growing interest.",
+   "icon": "lake_town",
+   "x": 15,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_long_crossing"
+    ]
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nurathis"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nuurkhaar"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Rongayaso"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry",
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_nurioth_vent_roads"
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "tooltip": "The first vent-hold may be seated once the belt wakes."
+    }
+   ]
+  },
+  {
+   "key": "the_belt_road",
+   "name": "The Belt Road",
+   "desc": "A single road now runs from the Reeto spur to the Good Volcanoes without once leaving warm ground. Carts, brood and cloth all travel on it, and the realms that charge a toll for lesser roads have begun to ask what this one costs.",
+   "icon": "heir_rolls",
+   "x": 14,
+   "y": 7,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_ash_post_relays",
+     "roads_to_the_vents"
+    ]
+   ],
+   "ai": {
+    "base": 55
+   },
+   "filters": [
+    "industry",
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_nurioth_cap",
+     "args": {
+      "number": 1
+     }
+    },
+    {
+     "flag": "zin_nurioth_belt_road"
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "political_power": 100
+    },
+    {
+     "tooltip": "The belt may seat one more vent-hold."
+    }
+   ]
+  },
+  {
+   "key": "the_vents_answer",
+   "name": "The Vents Answer",
+   "desc": "The hum in the rock rises, and every vent along the belt breathes out at once. Whether the folk of [ROOT.GetName] have woken the fire or the fire has woken them is a question the elders are happy to debate for years, and none of them wants to be the one who keeps the folk at home.",
+   "icon": "ember_desert",
+   "x": 20,
+   "y": 1,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_warm_stone"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_may_wake\n\tzin_shared_nurioth_belt_may_wake = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Nurathis"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Nuurkhaar"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Ashnuur"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Rongayaso"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political",
+    "army"
+   ],
+   "effects": [
+    {
+     "global_flag": "zin_nurioth_awake"
+    },
+    {
+     "call": "zin_shared_nurioth_wake_halls"
+    },
+    {
+     "flag": "zin_nurioth_woken"
+    },
+    {
+     "call": "zin_shared_nurioth_cap",
+     "args": {
+      "number": 2
+     }
+    },
+    {
+     "call": "zin_shared_nurioth_heat",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "event": "the_belt_wakes"
+    },
+    {
+     "tooltip": "The belt is awake for every hall of the kind. The realm may now seat vent-holds up to its cap, and the focuses of this branch are open."
+    }
+   ]
+  },
+  {
+   "key": "the_first_vent_hold",
+   "name": "The First Vent-Hold",
+   "desc": "A brood is marched down the new road to the nearest vent outside the realm's own ground, with a cart of cloth, a drum and an elder to speak for them. They build a hall of black stone round the vent before anyone has quite decided whether to object.",
+   "icon": "pass_fort",
+   "x": 19,
+   "y": 2,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_vents_answer"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_vent_roads\n\thas_country_flag = zin_nurioth_vent_roads\n}"
+    },
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_spread_room\n\tzin_shared_nurioth_spread_room = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 70,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Nurathis"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Nuurkhaar"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Ashnuur"
+       }
+      ]
+     },
+     {
+      "factor": 0,
+      "if": [
+       {
+        "country": "Rongayaso"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "flag": "zin_nurioth_young_sent"
+       }
+      ]
+     },
+     {
+      "factor": 0,
+      "if": [
+       {
+        "flag": "zin_nurioth_long_hearth"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "annexation",
+    "army"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_nurioth_spread",
+     "args": {
+      "number": 1
+     }
+    },
+    {
+     "call": "zin_shared_nurioth_heat",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Nurathis"
+       },
+       {
+        "exists": "Burndrik"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Burndrik"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Nuurkhaar"
+       },
+       {
+        "exists": "Ghurgorak"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Ghurgorak"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Ashnuur"
+       },
+       {
+        "exists": "Zaahduum"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Zaahduum"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Hailasang"
+       },
+       {
+        "exists": "The Lunts"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "The Lunts"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Rongayaso"
+       },
+       {
+        "exists": "Tamoyyan"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Tamoyyan"
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "A vent-hold is seated: the Spread rises by one and the realm claims the hold's ground."
+    }
+   ]
+  },
+  {
+   "key": "the_brood_road",
+   "name": "The Brood Road",
+   "desc": "The young who are too old for the nursery vents and too young for the halls are gathered on the causeway in marching order, and a drummer is told to set a pace they can keep. It is the first time in living memory that [ROOT.GetName] has sent its children anywhere on purpose.",
+   "icon": "levy_muster",
+   "x": 21,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_vents_answer"
+    ]
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Nurathis"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Nuurkhaar"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Ashnuur"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Rongayaso"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "manpower",
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_nurioth_brood_open"
+    },
+    {
+     "manpower": 2000
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "tooltip": "The Seat a Brood decision is opened."
+    }
+   ]
+  },
+  {
+   "key": "the_second_vent_hold",
+   "name": "The Second Vent-Hold",
+   "desc": "The second hold is built where the first hold's smoke can be seen from its wall, which is the rule the elders have set, and the neighbours are beginning to see how the rule works. A string of smoke along a border is something that people notice.",
+   "icon": "fort_wall",
+   "x": 19,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_first_vent_hold"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_spread_room\n\tzin_shared_nurioth_spread_room = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Nurathis"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Nuurkhaar"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Ashnuur"
+       }
+      ]
+     },
+     {
+      "factor": 0,
+      "if": [
+       {
+        "country": "Rongayaso"
+       },
+       {
+        "not_flag": "zin_behaviour_x_awake"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     },
+     {
+      "factor": 0,
+      "if": [
+       {
+        "flag": "zin_nurioth_long_hearth"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "annexation"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_nurioth_spread",
+     "args": {
+      "number": 1
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Nurathis"
+       },
+       {
+        "exists": "Dunorum"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Dunorum"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Nuurkhaar"
+       },
+       {
+        "exists": "Bruunar"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Bruunar"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Ashnuur"
+       },
+       {
+        "exists": "Shachihata"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Shachihata"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Hailasang"
+       },
+       {
+        "exists": "Laisura"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Laisura"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Rongayaso"
+       },
+       {
+        "exists": "Nipalawun"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Nipalawun"
+       }
+      ]
+     }
+    },
+    {
+     "event": "neighbours_at_the_vent"
+    },
+    {
+     "tooltip": "A second vent-hold is seated: the Spread rises by one and the realm claims the hold's ground."
+    }
+   ]
+  },
+  {
+   "key": "the_ember_raid",
+   "name": "The Ember Raid",
+   "desc": "A company of the oldest brood is sent over the border at night with torches in their teeth and orders to take nothing that does not belong to a vent. They come back at dawn smelling of smoke, and the other side of the border is told what to expect next.",
+   "icon": "war_drums",
+   "x": 21,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_brood_road"
+    ]
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Ashnuur"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nurathis"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nuurkhaar"
+       }
+      ]
+     },
+     {
+      "factor": 0,
+      "if": [
+       {
+        "country": "Rongayaso"
+       },
+       {
+        "not_flag": "zin_behaviour_x_awake"
+       }
+      ]
+     },
+     {
+      "factor": 0,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     },
+     {
+      "factor": 0,
+      "if": [
+       {
+        "flag": "zin_nurioth_long_hearth"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "annexation"
+   ],
+   "effects": [
+    {
+     "army_experience": 50
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "call": "zin_shared_nurioth_heat",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Nurathis"
+       },
+       {
+        "exists": "Burndrik"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Burndrik"
+       },
+       {
+        "wargoal": {
+         "target": "Burndrik",
+         "type": "take_claimed_state"
+        }
+       },
+       {
+        "opinion": {
+         "target": "Burndrik",
+         "modifier": "vent_claims_pressed",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Nuurkhaar"
+       },
+       {
+        "exists": "Ghurgorak"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Ghurgorak"
+       },
+       {
+        "wargoal": {
+         "target": "Ghurgorak",
+         "type": "take_claimed_state"
+        }
+       },
+       {
+        "opinion": {
+         "target": "Ghurgorak",
+         "modifier": "vent_claims_pressed",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Ashnuur"
+       },
+       {
+        "exists": "Zaahduum"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Zaahduum"
+       },
+       {
+        "wargoal": {
+         "target": "Zaahduum",
+         "type": "take_claimed_state"
+        }
+       },
+       {
+        "opinion": {
+         "target": "Zaahduum",
+         "modifier": "vent_claims_pressed",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "The raiders' target is claimed and a war goal is made against it. Only the realms of the belt that border a rival take a target."
+    }
+   ]
+  },
+  {
+   "key": "the_belt_council",
+   "name": "The Belt Council",
+   "desc": "The hall-masters of every vent-hold along the belt are summoned to one great vent-hall and asked, politely, how far the fire is to go. The answers are loud, and most of them are the same answer in different words.",
+   "icon": "council_table",
+   "x": 20,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_second_vent_hold",
+     "the_ember_raid"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_skins_two\n\tzin_shared_nurioth_skins_two = yes\n}"
+    },
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_two_holds\n\tzin_shared_nurioth_two_holds = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 70
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 75
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "tooltip": "The council divides the belt between the Long Hearth and the Open Fire."
+    }
+   ]
+  },
+  {
+   "key": "the_long_hearth",
+   "name": "The Long Hearth",
+   "desc": "The council agrees that a hall which keeps its vent for a hundred years is worth more than ten which burn out in one. The holds are given walls, wells and a school, and the brood is told to stay where it is and learn how to be slow.",
+   "icon": "feast_table",
+   "x": 19,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_belt_council"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_open_fire"
+   ],
+   "ai": {
+    "base": 35,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "country": "Rongayaso"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Nurathis"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Nuurkhaar"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Ashnuur"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "flag": "zin_nurioth_hearth"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political",
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_nurioth_long_hearth"
+    },
+    {
+     "call": "zin_shared_nurioth_heat",
+     "args": {
+      "number": -20
+     }
+    },
+    {
+     "stability": 0.1
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Nurathis"
+       }
+      ],
+      "then": [
+       {
+        "if": {
+         "limit": [
+          {
+           "exists": "Burndrik"
+          }
+         ],
+         "then": [
+          {
+           "cores_on": "Burndrik"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Nuurkhaar"
+       }
+      ],
+      "then": [
+       {
+        "if": {
+         "limit": [
+          {
+           "exists": "Ghurgorak"
+          }
+         ],
+         "then": [
+          {
+           "cores_on": "Ghurgorak"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Ashnuur"
+       }
+      ],
+      "then": [
+       {
+        "if": {
+         "limit": [
+          {
+           "exists": "Zaahduum"
+          }
+         ],
+         "then": [
+          {
+           "cores_on": "Zaahduum"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Hailasang"
+       }
+      ],
+      "then": [
+       {
+        "if": {
+         "limit": [
+          {
+           "exists": "The Lunts"
+          }
+         ],
+         "then": [
+          {
+           "cores_on": "The Lunts"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "No further brood is seated and the first hold's ground becomes core ground. The Heat falls by twenty."
+    }
+   ]
+  },
+  {
+   "key": "the_open_fire",
+   "name": "The Open Fire",
+   "desc": "The council agrees that a fire which does not spread has already gone out, and the hall-masters are told to take every vent the brood can reach. The elders add a warning about what happens to a fire that has been fed too well, and nobody writes it down.",
+   "icon": "wild_hunt",
+   "x": 21,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_belt_council"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_long_hearth"
+   ],
+   "ai": {
+    "base": 35,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Nurathis"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Nuurkhaar"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Ashnuur"
+       }
+      ]
+     },
+     {
+      "factor": 0,
+      "if": [
+       {
+        "country": "Rongayaso"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     },
+     {
+      "add": 10,
+      "if": [
+       {
+        "flag": "zin_nurioth_ember"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "war_support"
+   ],
+   "effects": [
+    {
+     "flag": "zin_nurioth_open_fire"
+    },
+    {
+     "call": "zin_shared_nurioth_cap",
+     "args": {
+      "number": 1
+     }
+    },
+    {
+     "call": "zin_shared_nurioth_heat",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "war_support": 0.1
+    },
+    {
+     "tooltip": "The belt may seat one more vent-hold, and every hold seated adds ten Heat."
+    }
+   ]
+  },
+  {
+   "key": "the_hearth_stones",
+   "name": "The Hearth-Stones",
+   "desc": "Each hold lays a hearth-stone from the home vent in its own floor, so that the fire in the new hall is the same fire as in the old one. The stones are carried in cloth, and the bearers are not permitted to sing.",
+   "icon": "reliquary",
+   "x": 19,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_long_hearth"
+    ]
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Rongayaso"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry",
+    "research"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_walls"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 75
+    }
+   ]
+  },
+  {
+   "key": "the_wildfire_march",
+   "name": "The Wildfire March",
+   "desc": "The brood marches in columns down the belt, hall by hall, and wherever it stops a vent is claimed and a drum is beaten. The elders at home keep a tally on the wall and are aware that it is rising faster than the heat can be explained.",
+   "icon": "siege_trebuchet",
+   "x": 21,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_open_fire"
+    ]
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Ashnuur"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nurathis"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Nuurkhaar"
+       }
+      ]
+     },
+     {
+      "factor": 0,
+      "if": [
+       {
+        "country": "Rongayaso"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Hailasang"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "annexation"
+   ],
+   "effects": [
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 300
+     }
+    },
+    {
+     "army_experience": 50
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Nurathis"
+       },
+       {
+        "exists": "Nurolena"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Nurolena"
+       },
+       {
+        "wargoal": {
+         "target": "Nurolena",
+         "type": "take_claimed_state"
+        }
+       },
+       {
+        "opinion": {
+         "target": "Nurolena",
+         "modifier": "vent_claims_pressed",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Nuurkhaar"
+       },
+       {
+        "exists": "Melmeq"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Melmeq"
+       },
+       {
+        "wargoal": {
+         "target": "Melmeq",
+         "type": "take_claimed_state"
+        }
+       },
+       {
+        "opinion": {
+         "target": "Melmeq",
+         "modifier": "vent_claims_pressed",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Ashnuur"
+       },
+       {
+        "exists": "Yaalkhoor"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Yaalkhoor"
+       },
+       {
+        "wargoal": {
+         "target": "Yaalkhoor",
+         "type": "take_claimed_state"
+        }
+       },
+       {
+        "opinion": {
+         "target": "Yaalkhoor",
+         "modifier": "vent_claims_pressed",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Hailasang"
+       },
+       {
+        "exists": "Sukro"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Sukro"
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "The marchers claim the next vents down the belt, and the realms of the belt that border a rival make a war goal against it."
+    }
+   ]
+  },
+  {
+   "key": "the_unbroken_belt",
+   "name": "The Unbroken Belt",
+   "desc": "From the first vent to the last the belt now answers to one drum, and a salamander can cross it without once stepping on cold ground. Whether it is a realm or a road or a single long fire is a question the elders prefer not to settle.",
+   "icon": "crown_witnesses",
+   "x": 20,
+   "y": 7,
+   "days": 140,
+   "prerequisite": [
+    [
+     "the_hearth_stones",
+     "the_wildfire_march"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nurioth_tip_three_holds\n\tzin_shared_nurioth_three_holds = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political",
+    "army"
+   ],
+   "effects": [
+    {
+     "political_power": 100
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nurioth_long_hearth"
+       }
+      ],
+      "then": [
+       {
+        "stability": 0.1
+       },
+       {
+        "call": "zin_shared_nurioth_heat",
+        "args": {
+         "number": -20
+        }
+       },
+       {
+        "research": {
+         "categories": [
+          "zin_cat_walls"
+         ],
+         "bonus": 1,
+         "uses": 1
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_nurioth_open_fire"
+       }
+      ],
+      "then": [
+       {
+        "war_support": 0.1
+       },
+       {
+        "army_experience": 75
+       },
+       {
+        "equipment": {
+         "type": "zin_arms_equipment",
+         "amount": 300
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "The Long Hearth steadies the belt and the Open Fire arms it."
+    }
+   ]
+  }
+ ]
+}

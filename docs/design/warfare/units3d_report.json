@@ -1,0 +1,457 @@
+{
+ "entities": {
+  "zin_men_levy": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_men_infantry": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": true,
+   "note": null
+  },
+  "zin_men_archers": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_men_heavy_infantry": {
+   "asset": "zin_men_infantry",
+   "height": 1.05,
+   "scale": 0.84,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_men_hill_companies": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_men_sea_soldiers": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_men_rangers": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_men_cavalry": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": "the rider's mount model is missing"
+  },
+  "zin_men_horse_archers": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": "the rider's mount model is missing"
+  },
+  "zin_men_knights": {
+   "asset": "zin_men_knights",
+   "height": 1.1,
+   "scale": 0.8,
+   "ownModel": true,
+   "note": "the horse carries the knight at its Saddle_Node, as vanilla units_cavalry.asset does; native 1.1 keeps the 3D job calibrated entity scale of 0.8"
+  },
+  "zin_men_camel_riders": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": "the rider's mount model is missing"
+  },
+  "zin_men_war_elephants": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": "the elephant model is missing"
+  },
+  "zin_men_temple_wardens": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_elves_warden": {
+   "asset": "zin_elves_warden",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": true,
+   "note": null
+  },
+  "zin_elves_archers": {
+   "asset": "zin_elves_archers",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": true,
+   "note": null
+  },
+  "zin_elves_riders": {
+   "asset": "zin_elves_riders",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": true,
+   "note": "the steed carries the rider at its Saddle_Node, as the knights do; the steed mesh is sized to vanilla cavalry_horse on the map at entity scale 0.8"
+  },
+  "zin_elves_rangers": {
+   "asset": "zin_elves_warden",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_sun_elves_guard": {
+   "asset": "zin_elves_warden",
+   "height": 1.5,
+   "scale": 1.2,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_sun_elves_bowmen": {
+   "asset": "zin_elves_warden",
+   "height": 1.5,
+   "scale": 1.2,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_orcs_warrior": {
+   "asset": "zin_orcs_warrior",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": true,
+   "note": null
+  },
+  "zin_orcs_goblins": {
+   "asset": "zin_orcs_warrior",
+   "height": 0.75,
+   "scale": 0.6,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_orcs_raiders": {
+   "asset": "zin_orcs_warrior",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": "the rider's mount model is missing"
+  },
+  "zin_ogres_brutes": {
+   "asset": "zin_trolls_brute",
+   "height": 1.8,
+   "scale": 0.9,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_abyss_folk": {
+   "asset": "zin_trolls_brute",
+   "height": 1.8,
+   "scale": 0.9,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_trolls_brute": {
+   "asset": "zin_trolls_brute",
+   "height": 1.6,
+   "scale": 0.8,
+   "ownModel": true,
+   "note": null
+  },
+  "zin_giants_host": {
+   "asset": "zin_giants_host",
+   "height": 2.2,
+   "scale": 0.8,
+   "ownModel": true,
+   "note": "the 3D job authors the giant at 2.2 times the vanilla infantry height, so native 2.2 keeps its calibrated entity scale of 0.8"
+  },
+  "zin_giants_hurlers": {
+   "asset": "zin_giants_host",
+   "height": 2.2,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_ents_grove": {
+   "asset": "zin_ents_grove",
+   "height": 2.5,
+   "scale": 0.8,
+   "ownModel": true,
+   "note": "the 3D job authors the ent at 2.5 times the vanilla infantry height, so native 2.5 keeps its calibrated entity scale of 0.8"
+  },
+  "zin_yeti_band": {
+   "asset": "zin_yeti_band",
+   "height": 1.4,
+   "scale": 0.862,
+   "ownModel": true,
+   "note": "the 3D job authors the yeti at 1.3 times the vanilla infantry height; the design height of 1.4 sets its entity scale a little above the calibrated 0.8"
+  },
+  "zin_demons_netherborn": {
+   "asset": "zin_the_dead_revenant",
+   "height": 1.2,
+   "scale": 0.96,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_demons_shachihata": {
+   "asset": "zin_the_dead_revenant",
+   "height": 2.2,
+   "scale": 1.76,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_demons_bound": {
+   "asset": "zin_the_dead_revenant",
+   "height": 1.2,
+   "scale": 0.96,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_the_dead_revenant": {
+   "asset": "zin_the_dead_revenant",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": true,
+   "note": null
+  },
+  "zin_dead_grave_riders": {
+   "asset": "zin_dead_grave_riders",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": true,
+   "note": "the dead horse carries the grave rider at its Saddle_Node, as the knights do; the horse mesh is sized to vanilla cavalry_horse on the map at entity scale 0.8"
+  },
+  "zin_dead_necromancers": {
+   "asset": "zin_the_dead_revenant",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_siege_catapult": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": "the engine model is missing; the crew shows"
+  },
+  "zin_siege_trebuchet": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": "the engine model is missing; the crew shows"
+  },
+  "zin_support_catapults": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_support_ballistae": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_support_scorpions": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_support_scouts": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_support_sappers": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_support_healers": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_support_heralds": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_support_quartermasters": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_support_provosts": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_support_armourers": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_support_wardens": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_elves_wardsingers": {
+   "asset": "zin_elves_warden",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_support_pack_train": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_glo_bearer": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_volgan_presence": {
+   "asset": "zin_the_dead_revenant",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_great_spirit": {
+   "asset": "zin_the_dead_revenant",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  },
+  "zin_men_handgunners": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": "the hand-gun has no model yet; the foot model shows (art debt, pending_from_integration.md)"
+  },
+  "zin_siege_bombard": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": "the bombard model is missing; the crew shows"
+  },
+  "zin_support_bombards": {
+   "asset": "zin_men_infantry",
+   "height": 1,
+   "scale": 0.8,
+   "ownModel": false,
+   "note": null
+  }
+ },
+ "noModel": {
+  "zin_zol_deathless": "Zol's dead get their own model; they never reuse the grave host (spec 14.1).",
+  "zin_zol_deathless_crews": "Zol's dead get their own model; they never reuse the grave host (spec 14.1).",
+  "zin_ship_galley": "Its own model, the galley of Aenor, is staged by landmarks3d.mjs.",
+  "zin_ship_warship": "No ZIN ship model yet: the stopgap entity of the ships section shows the base game's heavy cruiser (answer 176).",
+  "zin_ship_great_warship": "No ZIN ship model yet: the stopgap entity shows the base game's battleship (answer 176).",
+  "zin_ship_raider": "No ZIN ship model yet: the stopgap entity shows the base game's submarine (answer 176).",
+  "zin_air_griffin_riders": "No griffin model exists (WE-076).",
+  "zin_air_dragon_flight": "No dragon model exists (WE-076)."
+ },
+ "borrowed": [
+  "zin_men_levy",
+  "zin_men_archers",
+  "zin_men_heavy_infantry",
+  "zin_men_hill_companies",
+  "zin_men_sea_soldiers",
+  "zin_men_rangers",
+  "zin_men_cavalry",
+  "zin_men_horse_archers",
+  "zin_men_camel_riders",
+  "zin_men_war_elephants",
+  "zin_men_temple_wardens",
+  "zin_elves_rangers",
+  "zin_sun_elves_guard",
+  "zin_sun_elves_bowmen",
+  "zin_orcs_goblins",
+  "zin_orcs_raiders",
+  "zin_ogres_brutes",
+  "zin_abyss_folk",
+  "zin_giants_hurlers",
+  "zin_demons_netherborn",
+  "zin_demons_shachihata",
+  "zin_demons_bound",
+  "zin_dead_necromancers",
+  "zin_siege_catapult",
+  "zin_siege_trebuchet",
+  "zin_support_catapults",
+  "zin_support_ballistae",
+  "zin_support_scorpions",
+  "zin_support_scouts",
+  "zin_support_sappers",
+  "zin_support_healers",
+  "zin_support_heralds",
+  "zin_support_quartermasters",
+  "zin_support_provosts",
+  "zin_support_armourers",
+  "zin_support_wardens",
+  "zin_elves_wardsingers",
+  "zin_support_pack_train",
+  "zin_glo_bearer",
+  "zin_volgan_presence",
+  "zin_great_spirit",
+  "zin_men_handgunners",
+  "zin_siege_bombard",
+  "zin_support_bombards"
+ ],
+ "stopgaps": {
+  "zin_ship_warship": "heavy_cruiser_entity",
+  "zin_ship_great_warship": "battleship_entity",
+  "zin_ship_raider": "submarine_entity"
+ }
+}

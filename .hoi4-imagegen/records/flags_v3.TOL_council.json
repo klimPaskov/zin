@@ -1,0 +1,721 @@
+{
+  "asset_id": "flags_v3.TOL_council",
+  "family": "flag",
+  "generated_at": "2026-11-28T12:15:00Z",
+  "last_install": {
+    "approval_id": "apr-020fd5205fd53560",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/TOL_council.tga",
+        "pixels_sha256": "3f260d1dda47304e4969014baea2725eb6a79b75c2b4eba9264cc091908fef29",
+        "sha256": "5259b2084295850a071eaaaa3be3f1b0225bd9fb5a3e38b4142dc6632ac69bcd"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/TOL_council.tga",
+        "pixels_sha256": "d5fa19f0c522d9404eed38828f33a52c89be6e9592ec7025c88f2440bfc280f5",
+        "sha256": "129146b377ab3807e9128f30f409ae63965c5f7b2d3447ea0009d26df510466e"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/TOL_council.tga",
+        "pixels_sha256": "cb4fb5d613227de26be050ba1123bc3caa06c8f2a850f1c46a2dd462ea0d4291",
+        "sha256": "1bab9fd03d163a8c4163f2b5b349eabc0de8817ee44dcefd1d015ee0293b56be"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.TOL_democratic-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.TOL_council",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "319fa9f55b9eae7390996d7b94a664e496ab64dff572a0499798146cdcf4ffa6",
+        "plan_id": "plan-319fa9f55b9eae73",
+        "provider": "chatgpt_login"
+      },
+      "hash": "a6746f96969347406308840a8d5c47120b2c3b5b6bf5cab5730974dab694a4a1",
+      "kind": "plan_created",
+      "prev": "ba103a6bb92b3be7d7721c3f68deda34f51a21d0d98bf8de3bbd0f28352f2dbc",
+      "seq": 30454,
+      "ts": "2026-11-27T17:08:42Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.TOL_council",
+      "data": {
+        "asset_id": "flags_v3.TOL_council",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-TOL_democratic-v1",
+        "job_id": "job-b8df16121098",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Light flag of Tolhon, a realm of Leren sea-kings and the free crowns of the North, painted in the manner of Norse and Danish banners and carved prows (Urnes style, 11th-14th century). Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. The flag: A sea-cream banner; one large dark-blue cross whose arms end in Urnes knots, within a broad dark-blue border..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "561d0b732284f0eb1297045aa5643ff81064deaf79949887d81b189aa4dfd55c",
+        "template": {
+          "asset": "TOL_council",
+          "asset_id": "flags_v3.TOL_council",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-TOL_democratic-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "319fa9f55b9eae7390996d7b94a664e496ab64dff572a0499798146cdcf4ffa6",
+          "plan_id": "plan-319fa9f55b9eae73",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "f69f4f24b73ac100626efb79964588ad82897c661e99902405b8ad69daadc58b",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/scottish_lion_banner_manuscript.jpg",
+              "role": "style_anchor",
+              "sha256": "e304ac6166fe2d14c7fed7fc3f01ff4e4d5b7264ae1b9e4c32d66c3ce94afc3d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/jelling_stone_1.jpg",
+              "role": "style_anchor",
+              "sha256": "8fb47a03bf1fc8560edc7c9868ba6b70097dea3e4a9296dd3285b2173d48d485"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/jelling_stone_2.jpg",
+              "role": "style_anchor",
+              "sha256": "75ba7532023bac1b559fee9abb3e7fc617e425c8738bc0908f38e237c318d5aa"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/urnes_carving_portal.jpg",
+              "role": "style_anchor",
+              "sha256": "d818beec012eae6b40f683822185798bfe8957fcc540f2a5d150a01f5363cb3a"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/urnes_relief.jpg",
+              "role": "style_anchor",
+              "sha256": "9e0951f5def36a3c570b36c1e20e30eb0e13a6456cac8337d2e665d60554165d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/bayeux_norse_ship_scene06.png",
+              "role": "style_anchor",
+              "sha256": "3dc28590a7cf2015c0b732566955cccb93fda5460ac24b5864a9892748eee4ce"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/oseberg_textile_fragment.jpg",
+              "role": "style_anchor",
+              "sha256": "c5325f4fa22ec748cfa6d87650644ffe2e32830da3db17325d938ac5581350e5"
+            }
+          ],
+          "request_hash": "561d0b732284f0eb1297045aa5643ff81064deaf79949887d81b189aa4dfd55c",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "f1f4f068d3510af55aaf860e47e75cf580847bd5f7a8c54beebc3675f1a25d5f",
+      "kind": "job_intent",
+      "prev": "2fbe778f324b799413c4eef2250f8f15cadd9b44c98437613afe8de3644806cc",
+      "seq": 30459,
+      "ts": "2026-11-27T17:08:47Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_democratic-v1",
+      "asset_id": "flags_v3.TOL_council",
+      "data": {
+        "asset": "TOL_council",
+        "asset_id": "flags_v3.TOL_council",
+        "candidate_id": "flags_v3.TOL_democratic-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": true,
+        "idempotency_key": "flags_v3-TOL_democratic-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: medium; image background: transparent; image output_format: png; revised prompt: Create exactly one Hearts of Iron IV-style national flag icon for the fictional medieval-fantasy realm Tolhon. Full wide rectangular flag, roughly 3:2 landscape proportion, flat straight-on front view, cloth silhouette fills image edge-to-edge with no margin, no ground, no pole, no folds, no shadow, no frame. Entire flag field is a uniform warm sea-cream / pale ivory color. A broad dark navy-blue border runs continuously around all four edges, about 1/12 of flag width thick. Center a large dark navy-blue Nordic cross, its vertical bar shifted slightly toward the hoist/left in Scandinavian flag fashion, broad and clearly legible; the four outer ends of the cross arms terminate in elegant but bold Urnes-style interlaced knotwork, curling ribbon-like serpent forms, integrated into the cross silhouette, not fine fussy detail. Keep the cross and border as the two main large graphic elements, crisp and readable even at tiny icon size. Inspired by 11th–14th century Norse/Danish heraldic banners and Urnes carved prow ornament: lively hand-drawn variable-weight ink outlines, heraldic stylization, flat rich color with only minimal painted modeling; refined medieval manuscript roll-of-arms appearance, clean saturated cream and deep blue, high contrast. No extra figures, no symbols, no birds, fish, crescents, letters, numbers, texture, aging, damage, fabric weave, or background. Uniform cream field with absolutely no grey, gaps, or holes.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/TOL_democratic-v1.png",
+        "pixels_sha256": "aa1c341667c88d911297f9c33e3cee3719108851ddde543fab05d6cf63cd7dfb",
+        "plan_hash": "319fa9f55b9eae7390996d7b94a664e496ab64dff572a0499798146cdcf4ffa6",
+        "plan_id": "plan-319fa9f55b9eae73",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "f69f4f24b73ac100626efb79964588ad82897c661e99902405b8ad69daadc58b",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_06dcbc023c26ba58016b09b920ce5087d2b95965914c7dce8c",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/scottish_lion_banner_manuscript.jpg",
+            "role": "style_anchor",
+            "sha256": "e304ac6166fe2d14c7fed7fc3f01ff4e4d5b7264ae1b9e4c32d66c3ce94afc3d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/jelling_stone_1.jpg",
+            "role": "style_anchor",
+            "sha256": "8fb47a03bf1fc8560edc7c9868ba6b70097dea3e4a9296dd3285b2173d48d485"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/jelling_stone_2.jpg",
+            "role": "style_anchor",
+            "sha256": "75ba7532023bac1b559fee9abb3e7fc617e425c8738bc0908f38e237c318d5aa"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/urnes_carving_portal.jpg",
+            "role": "style_anchor",
+            "sha256": "d818beec012eae6b40f683822185798bfe8957fcc540f2a5d150a01f5363cb3a"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/urnes_relief.jpg",
+            "role": "style_anchor",
+            "sha256": "9e0951f5def36a3c570b36c1e20e30eb0e13a6456cac8337d2e665d60554165d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/bayeux_norse_ship_scene06.png",
+            "role": "style_anchor",
+            "sha256": "3dc28590a7cf2015c0b732566955cccb93fda5460ac24b5864a9892748eee4ce"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/oseberg_textile_fragment.jpg",
+            "role": "style_anchor",
+            "sha256": "c5325f4fa22ec748cfa6d87650644ffe2e32830da3db17325d938ac5581350e5"
+          }
+        ],
+        "request_hash": "561d0b732284f0eb1297045aa5643ff81064deaf79949887d81b189aa4dfd55c",
+        "sha256": "ffc57b444d232a039eca9ea98fde69d454c702b8ca1a2384670f1d896a4df535",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 9802,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 326,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 10128
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "9819c0f18620803d0871f286ac4771258fb2f647b9a77f92b4833639cfd99478",
+      "kind": "generated",
+      "prev": "e64f6ef7f750be49fda6fbb5f3bba2cc0745ccda7576f38e28b44d14bdfaf155",
+      "seq": 30558,
+      "ts": "2026-11-27T17:11:37Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_democratic-v1",
+      "asset_id": "flags_v3.TOL_council",
+      "data": {
+        "candidate_id": "flags_v3.TOL_democratic-v1",
+        "job_id": "job-b8df16121098",
+        "outcome": "completed"
+      },
+      "hash": "8ea8962db2306022726c8bc83c0c26961df79caca5e47a13bbf9c178fb2eb0ec",
+      "kind": "job_ended",
+      "prev": "9819c0f18620803d0871f286ac4771258fb2f647b9a77f92b4833639cfd99478",
+      "seq": 30559,
+      "ts": "2026-11-27T17:11:37Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_democratic-v1-p1",
+      "asset_id": "flags_v3.TOL_council",
+      "data": {
+        "artifact_id": "flags_v3.TOL_democratic-v1-p1",
+        "asset_id": "flags_v3.TOL_council",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/TOL_democratic-v1-p1_medium.png",
+            "pixels_sha256": "d5fa19f0c522d9404eed38828f33a52c89be6e9592ec7025c88f2440bfc280f5",
+            "sha256": "fb3063c87906340324960f05c7ea84dcb4f69a5fb696426c9b132b12953d46ed",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/TOL_democratic-v1-p1_small.png",
+            "pixels_sha256": "cb4fb5d613227de26be050ba1123bc3caa06c8f2a850f1c46a2dd462ea0d4291",
+            "sha256": "80ad4d9d5fffc5cd2a8118b0f052e1f6339f89eff2790548879be7a88082356b",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/TOL_democratic-v1-p1.png",
+        "pixels_sha256": "3f260d1dda47304e4969014baea2725eb6a79b75c2b4eba9264cc091908fef29",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "791c14aea2d4c636b3a7234269e80928c30734c85eedb9f2a2076812ef0de4fc",
+              "name": "flag_ladder",
+              "output_sha256": "3f260d1dda47304e4969014baea2725eb6a79b75c2b4eba9264cc091908fef29"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "392aae44c8703c9fb382b353114395439dcad73408807baea71ebaf0719b28d8",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.TOL_democratic-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "aa1c341667c88d911297f9c33e3cee3719108851ddde543fab05d6cf63cd7dfb",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "791c14aea2d4c636b3a7234269e80928c30734c85eedb9f2a2076812ef0de4fc",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "75b5531f8bc3133b35dbbc80422a5df78ea907f4bee1dee7fb130a4ea3279f94",
+      "kind": "processed",
+      "prev": "837ede14d047d7e3df8e6652f19af90bed58bcfef90c251d8d536c4ad016d2c9",
+      "seq": 30564,
+      "ts": "2026-11-27T17:11:39Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_democratic-v1-p1",
+      "asset_id": "flags_v3.TOL_council",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "hue_yellow",
+                  "z": 3.164
+                },
+                {
+                  "dimension": "edge_density",
+                  "z": 2.034
+                },
+                {
+                  "dimension": "saturation_mean",
+                  "z": -1.55
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.242
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.24, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "c6d7ffd6f161c2bf52574b44382b1527524a4842b714df85efe7bb0c42c1bfcf",
+        "status": "pass",
+        "target": "flags_v3.TOL_democratic-v1-p1",
+        "warnings": 0
+      },
+      "hash": "32aea07cde47a44e2820595c74d9ec6aab270de411afe21fb18536aa3483b8e6",
+      "kind": "validated",
+      "prev": "14d2b1a1f61287ce635261aa369977f24d82eec5c3494060b50f188fe73335c9",
+      "seq": 30576,
+      "ts": "2026-11-27T17:11:44Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_democratic-v1-p1",
+      "asset_id": "flags_v3.TOL_council",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "c6d7ffd6f161c2bf52574b44382b1527524a4842b714df85efe7bb0c42c1bfcf",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_TOL_democratic-v1-p1-preview-v1.png",
+        "sheet_sha256": "05906f13e5e864c676242adb2827e99cf94bad05f52354b50e0d152bb944cb66",
+        "target": "flags_v3.TOL_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "070e23b3cdd49ed9e189931fb9327a35e3020c96bca3f0d305c323d8d5c8edef",
+      "kind": "previewed",
+      "prev": "bd072ebfd867fa590f410ee6b07f5f6351b55221ba57db0f3092402528636413",
+      "seq": 52051,
+      "ts": "2026-11-28T09:06:05Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_democratic-v1-p1",
+      "asset_id": "flags_v3.TOL_council",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-da1a961b1481a0ef",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "c6d7ffd6f161c2bf52574b44382b1527524a4842b714df85efe7bb0c42c1bfcf",
+        "target": "flags_v3.TOL_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "aa8549d6f86c9917a157bbeec9f30f04487a103a5ed24a85e134d518224c5a1b",
+      "kind": "reviewed",
+      "prev": "070e23b3cdd49ed9e189931fb9327a35e3020c96bca3f0d305c323d8d5c8edef",
+      "seq": 52052,
+      "ts": "2026-11-28T09:06:10Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_democratic-v1-p1",
+      "asset_id": "flags_v3.TOL_council",
+      "data": {
+        "approval_id": "apr-da1a961b1481a0ef",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/TOL_council.tga",
+            "pixels_sha256": "3f260d1dda47304e4969014baea2725eb6a79b75c2b4eba9264cc091908fef29",
+            "sha256": "5259b2084295850a071eaaaa3be3f1b0225bd9fb5a3e38b4142dc6632ac69bcd"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/TOL_council.tga",
+            "pixels_sha256": "d5fa19f0c522d9404eed38828f33a52c89be6e9592ec7025c88f2440bfc280f5",
+            "sha256": "129146b377ab3807e9128f30f409ae63965c5f7b2d3447ea0009d26df510466e"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/TOL_council.tga",
+            "pixels_sha256": "cb4fb5d613227de26be050ba1123bc3caa06c8f2a850f1c46a2dd462ea0d4291",
+            "sha256": "1bab9fd03d163a8c4163f2b5b349eabc0de8817ee44dcefd1d015ee0293b56be"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.TOL_democratic-v1-p1"
+      },
+      "hash": "3537feebfc10bf4ec65095d35da74e03d084a553f2f89bfbb8324d666bd603df",
+      "kind": "installed",
+      "prev": "d8b60c39383eb8aee5eb767a296904d9599f5dfc0a8b4de258750bfdaabb5532",
+      "seq": 52071,
+      "ts": "2026-11-28T09:12:20Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_democratic-v1-p1",
+      "asset_id": "flags_v3.TOL_council",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "c6d7ffd6f161c2bf52574b44382b1527524a4842b714df85efe7bb0c42c1bfcf",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_TOL_democratic-v1-p1-preview-v2.png",
+        "sheet_sha256": "05906f13e5e864c676242adb2827e99cf94bad05f52354b50e0d152bb944cb66",
+        "target": "flags_v3.TOL_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "420d1f2ad47d81d47a3bc9f8fd94ac484a30bf175c483090e2e6ee166e366170",
+      "kind": "previewed",
+      "prev": "00237c0d445af7dbeee12853cb8f1c2b9074ea3e02948af914033d93858dbdf1",
+      "seq": 52169,
+      "ts": "2026-11-28T12:09:40Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_democratic-v1-p1",
+      "asset_id": "flags_v3.TOL_council",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-020fd5205fd53560",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "c6d7ffd6f161c2bf52574b44382b1527524a4842b714df85efe7bb0c42c1bfcf",
+        "target": "flags_v3.TOL_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "87168058658d2deebd86b555197f1af36de5c14a046a97f3b7d5368980626ec8",
+      "kind": "reviewed",
+      "prev": "420d1f2ad47d81d47a3bc9f8fd94ac484a30bf175c483090e2e6ee166e366170",
+      "seq": 52170,
+      "ts": "2026-11-28T12:09:44Z"
+    },
+    {
+      "artifact_id": "flags_v3.TOL_democratic-v1-p1",
+      "asset_id": "flags_v3.TOL_council",
+      "data": {
+        "approval_id": "apr-020fd5205fd53560",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/TOL_council.tga",
+            "pixels_sha256": "3f260d1dda47304e4969014baea2725eb6a79b75c2b4eba9264cc091908fef29",
+            "sha256": "5259b2084295850a071eaaaa3be3f1b0225bd9fb5a3e38b4142dc6632ac69bcd"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/TOL_council.tga",
+            "pixels_sha256": "d5fa19f0c522d9404eed38828f33a52c89be6e9592ec7025c88f2440bfc280f5",
+            "sha256": "129146b377ab3807e9128f30f409ae63965c5f7b2d3447ea0009d26df510466e"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/TOL_council.tga",
+            "pixels_sha256": "cb4fb5d613227de26be050ba1123bc3caa06c8f2a850f1c46a2dd462ea0d4291",
+            "sha256": "1bab9fd03d163a8c4163f2b5b349eabc0de8817ee44dcefd1d015ee0293b56be"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.TOL_democratic-v1-p1"
+      },
+      "hash": "b6eef222a10a03f70108542d167b3d65ffdf2204e98436743524174cfe6ea87d",
+      "kind": "installed",
+      "prev": "86d531bf5ebb1f96f94a812fbc8a8794f550d3f20964d166a837b41af43cbad7",
+      "seq": 52186,
+      "ts": "2026-11-28T12:14:59Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

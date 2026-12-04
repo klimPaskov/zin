@@ -1,0 +1,382 @@
+{
+ "generatedBy": "tools/content/geography/convert_for_import.mjs (deterministic; regenerate, do not edit by hand)",
+ "inputs": {
+  "model": {
+   "path": "tools/content/data/geography/aoaz.repaired.json",
+   "sha256": "e16de0b512db8def7a4edc731f455dda39151503e787110d36f0e13fdcf41d7f"
+  },
+  "design": {
+   "path": "tools/content/data/geography/aoaz.json",
+   "sha256": "0e91660902c044cf24fbb1ca4bd3af3bcf3a956c8e15c244426f84b2db87441a"
+  },
+  "coast": {
+   "path": "tools/content/data/geography/coast_features.json",
+   "sha256": "210997d7a8177518b9679d1ed1fc52bf084ab8fb3fee64d5c9e8d53021a3154a"
+  },
+  "names": {
+   "path": "tools/content/data/geography/name_table.json",
+   "sha256": "0765a8710f52a498d7b81bb4a0f8807599527e37f769fa54e52c3698c3f27994"
+  },
+  "palette": {
+   "path": "tools/content/data/geography/import/aoaz.palette.json",
+   "sha256": "67c9c8ded38553082210a62e8f44f28c1f7ff2da5bd0967b0128bcf65a9b5297"
+  },
+  "surface": {
+   "path": "tools/content/data/geography/import/feature_surface.json",
+   "sha256": "c94b621998dae867cb4caa282cab769148230703962bcdddc9b738a2a42ae5fb"
+  },
+  "drawn": {
+   "path": "tools/content/data/geography/import/drawing_surface.json",
+   "sha256": "aac66c685b73c77aa1c3f0f75a1696c1cdd8b42ae35bb1228399254e75a256f8"
+  },
+  "fixes": {
+   "path": "tools/content/data/geography/import/surface_fixes.json",
+   "sha256": "fd05db22a8e11a903decac525df48a706271c9e682b99bd810e29976952647d6"
+  },
+  "overrides": {
+   "path": "tools/content/geography/surface_overrides.json",
+   "sha256": "4735e5a14cf2df0c70f8ee36a731770b9dd3d8cdc5cb4e26cadfa4c86ee288f0"
+  },
+  "roster": {
+   "path": "tools/content/data/world/roster.json",
+   "sha256": "008970e424308f34291f5624c89133a3655be21e29fd724a89174c55c8edefe5"
+  }
+ },
+ "outputs": {
+  "aoaz.geography.json": "2c4d1eefd27f238293e3f1f9757a95e0c645e829ec659f71f008c151a8549ef5",
+  "aoaz.sheets.json": "7b742191cd3fe35bfa17acce37dac5893c9e8d34b50555092efc440d45168337",
+  "aoaz.annotations.json": "78494002d581bb1f5bdb8050800b8d85b7295d46881d8dad85594304e03509cc",
+  "aoaz.names.json": "4e11e70339bed2659f7630b18c675ff739a350c6d7183e8b5887b7d32de80100",
+  "aoaz.held_back.json": "5a506a9ff7cdf5980fae4460e096d00ce751238f2a1c4ac524e43ce35d141c0b",
+  "preview_call.json": "045c4744370d68dd4835bf9b47cd47d37d32b7deaaa147ec2b74a499a35abc72",
+  "preview_call_palette.json": "65cbf1f3553237391a922353f0e37954b18a52f9321eba7ee65d0e0e2593725c"
+ },
+ "counts": {
+  "seas": 58,
+  "lands": 89,
+  "regions": 16,
+  "ranges": 63,
+  "passes": 21,
+  "volcanoes": 16,
+  "rivers": 30,
+  "lakes": 10,
+  "straits": 33,
+  "sites": 86,
+  "roads": 5,
+  "places": 30
+ },
+ "heldBack": {
+  "lakes": [
+   "lake_soun",
+   "lake_mirolon"
+  ],
+  "terrainAreas": 88,
+  "zones": [
+   "zone_great_wall",
+   "zone_kingson_vale",
+   "zone_narrow_strait",
+   "zone_rift"
+  ],
+  "rivers": [
+   "river_mora",
+   "river_noris_wadi"
+  ],
+  "straits": [
+   "strait_coldor_channel: both shores are one land; the schema refuses a strait from a land to itself",
+   "strait_mirolon_neck: both shores are one land; the schema refuses a strait from a land to itself"
+  ],
+  "seaIce": 0,
+  "regionTerrain": 16,
+  "edges": [
+   "edge_west",
+   "edge_north",
+   "edge_east",
+   "edge_south"
+  ]
+ },
+ "edgeBandLand": [],
+ "edgeRemoval": [
+  {
+   "id": "land_eastern_mainland",
+   "designName": "Eastern Mainland",
+   "name": "Eastern Mainland",
+   "designPx": 1884864,
+   "inBandsPx": 328000,
+   "repairedPx": 1460592
+  },
+  {
+   "id": "land_western_mainland",
+   "designName": "Western Mainland",
+   "name": "Western Mainland",
+   "designPx": 1444736,
+   "inBandsPx": 119936,
+   "repairedPx": 1283200
+  },
+  {
+   "id": "land_northern_wastes",
+   "designName": "Northern Wastes",
+   "name": "Northern Wastes",
+   "designPx": 556784,
+   "inBandsPx": 88128,
+   "repairedPx": 436416
+  },
+  {
+   "id": "land_island_001",
+   "designName": "Island 1 (windwaith)",
+   "name": "Vindael",
+   "designPx": 80976,
+   "inBandsPx": 37920,
+   "repairedPx": 36944
+  },
+  {
+   "id": "land_lands_of_the_sun",
+   "designName": "Lands of the Sun",
+   "name": "Lands of the Sun",
+   "designPx": 73664,
+   "inBandsPx": 34304,
+   "repairedPx": 74000,
+   "movedBy": [
+    0.053269,
+    -0.043837
+   ]
+  },
+  {
+   "id": "land_island_014",
+   "designName": "Island 14 (tritons_islands)",
+   "name": "Kitodolwai",
+   "designPx": 3056,
+   "inBandsPx": 3056,
+   "repairedPx": 3056,
+   "movedBy": [
+    0.033985,
+    0
+   ]
+  },
+  {
+   "id": "land_island_019",
+   "designName": "Island 19 (lands_sun)",
+   "name": "Nailia",
+   "designPx": 2704,
+   "inBandsPx": 1808,
+   "repairedPx": 2672,
+   "movedBy": [
+    0.053269,
+    -0.043837
+   ]
+  },
+  {
+   "id": "land_island_009",
+   "designName": "Island 9 (tritons_islands)",
+   "name": "Benan",
+   "designPx": 4080,
+   "inBandsPx": 1504,
+   "repairedPx": 4112,
+   "movedBy": [
+    0.069076,
+    0
+   ]
+  },
+  {
+   "id": "land_island_029",
+   "designName": "Island 29 (tritons_islands)",
+   "name": "Sterrotumai",
+   "designPx": 1168,
+   "inBandsPx": 1168,
+   "repairedPx": 1168,
+   "movedBy": [
+    0.064835,
+    0
+   ]
+  },
+  {
+   "id": "land_island_032",
+   "designName": "Island 32 (tritons_islands)",
+   "name": "Austoklevo",
+   "designPx": 1104,
+   "inBandsPx": 1104,
+   "repairedPx": 960,
+   "movedBy": [
+    0.058924,
+    0
+   ]
+  },
+  {
+   "id": "land_island_028",
+   "designName": "Island 28 (cold_lands)",
+   "name": "Lochvait",
+   "designPx": 1648,
+   "inBandsPx": 736,
+   "repairedPx": 640
+  },
+  {
+   "id": "land_island_037",
+   "designName": "Island 37 (cold_lands)",
+   "name": "Vestfaaenn",
+   "designPx": 800,
+   "inBandsPx": 464,
+   "repairedPx": 96
+  },
+  {
+   "id": "land_island_059",
+   "designName": "Island 59 (lands_sun)",
+   "name": "Sang Tilu",
+   "designPx": 240,
+   "inBandsPx": 240,
+   "repairedPx": 240,
+   "movedBy": [
+    0.053269,
+    -0.043837
+   ]
+  },
+  {
+   "id": "land_island_006",
+   "designName": "Island 6 (tritons_islands)",
+   "name": "Adel",
+   "designPx": 9760,
+   "inBandsPx": 64,
+   "repairedPx": 7920
+  },
+  {
+   "id": "land_island_056",
+   "designName": "Island 56 (tritons_islands)",
+   "name": "Sudowaitos",
+   "designPx": 336,
+   "inBandsPx": 64,
+   "repairedPx": 336,
+   "movedBy": [
+    0.01917,
+    0
+   ]
+  },
+  {
+   "id": "land_island_066",
+   "designName": "Island 66 (tritons_islands)",
+   "name": "Kim",
+   "designPx": 208,
+   "inBandsPx": 64,
+   "repairedPx": 192,
+   "movedBy": [
+    0.028856,
+    0
+   ]
+  }
+ ],
+ "sheets": [
+  {
+   "id": "risle",
+   "order": 12,
+   "clipVertices": 33
+  },
+  {
+   "id": "dead",
+   "order": 11,
+   "clipVertices": 54
+  },
+  {
+   "id": "dark",
+   "order": 10,
+   "clipVertices": 45
+  },
+  {
+   "id": "tritons",
+   "order": 9,
+   "clipVertices": 113
+  },
+  {
+   "id": "sun",
+   "order": 8,
+   "clipVertices": 60
+  },
+  {
+   "id": "edv",
+   "order": 7,
+   "clipVertices": 127
+  },
+  {
+   "id": "north",
+   "order": 6,
+   "clipVertices": 114
+  },
+  {
+   "id": "middle",
+   "order": 5,
+   "clipVertices": 132
+  },
+  {
+   "id": "mag",
+   "order": 4,
+   "clipVertices": 88
+  },
+  {
+   "id": "west",
+   "order": 3,
+   "clipVertices": 197
+  },
+  {
+   "id": "cold",
+   "order": 2,
+   "clipVertices": 249
+  },
+  {
+   "id": "east",
+   "order": 1,
+   "clipVertices": 291
+  }
+ ],
+ "annotations": {
+  "polygons": 14,
+  "points": 10931,
+  "dropped": []
+ },
+ "palette": 50,
+ "issues": [
+  {
+   "id": "sea_sun_ocean",
+   "issue": "named Veleeda (was Naam-Maqr): its old name went to the sea its drawn label lies in"
+  },
+  {
+   "id": "sea_dead_sea",
+   "issue": "named Naam-Maqr (was Veleeda): the drawn label Ocean of the Sun lies in it"
+  },
+  {
+   "id": "sea_monsters_sea",
+   "issue": "named Sea of Dobudo (was Sea of Monsters): its old name went to the sea its drawn label lies in"
+  },
+  {
+   "id": "sea_dun_sea",
+   "issue": "named The Sea of Monsters (was Sea of Dobudo): the drawn label The Sea of Monsters lies in it"
+  },
+  {
+   "id": "range_corogon_hills",
+   "issue": "spine untangled: 2 vertices of a loop dropped"
+  },
+  {
+   "id": "range_adel",
+   "issue": "spine untangled: 3 vertices of a loop dropped"
+  },
+  {
+   "id": "river_fandan",
+   "issue": "mouth moved 9 px from the shore into the water"
+  },
+  {
+   "id": "river_orewell",
+   "issue": "mouth moved 10 px from the shore into the water"
+  },
+  {
+   "id": "river_leren",
+   "issue": "5 via points inside a lake dropped (the river crosses it)"
+  },
+  {
+   "id": "river_great",
+   "issue": "mouth moved 16 px from the shore into the water"
+  },
+  {
+   "id": "river_hilorn",
+   "issue": "mouth moved 0 px from the shore into the water"
+  },
+  {
+   "id": "river_adel_stream",
+   "issue": "mouth moved 1 px from the shore into the water"
+  }
+ ]
+}

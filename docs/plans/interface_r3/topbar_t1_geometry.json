@@ -1,0 +1,162 @@
+{
+ "about": "Top bar tranche 1 under K156 (14 November 2026): the values unframed on the band in four groups, icon then number, left-aligned. Positions are in the topbar window (vanilla origin -4, -1). Offline only: rendered with tools/content/ui_review.mjs on a scratch copy (C:/zr3/pv_top), same diagnostics as the unchanged bar. Not wired into data/ui/military_ui.json until the 132 px band of the next image turn lands, because the ratio bars at y 30 hang into the button rail of today's 87 px band. When wired: positions and format as raw, the cells off-screen by the base game's own idiom (x -9000, as topbar.gui parks its unused second flag), the container grounds as GFX_tiled_window_transparent (vanilla uses it 79 times).",
+ "groups": {
+  "realm": [
+   "pol_power",
+   "stability",
+   "war_support"
+  ],
+  "strength": [
+   "manpower",
+   "industrial_capacity"
+  ],
+  "supply": [
+   "fuel_value",
+   "supply_value",
+   "convoys_count"
+  ],
+  "experience": [
+   "cp",
+   "land",
+   "navy",
+   "air"
+  ]
+ },
+ "dividers": {
+  "x": [
+   448,
+   663,
+   949
+  ],
+  "note": "one divider between groups, from the next image turn (k156_button_light_and_pips row 4)"
+ },
+ "positions": {
+  "pol_power_icon": [
+   160,
+   10
+  ],
+  "pol_power": [
+   190,
+   12
+  ],
+  "stability_icon": [
+   252,
+   10
+  ],
+  "stability": [
+   282,
+   12
+  ],
+  "war_support_icon": [
+   348,
+   10
+  ],
+  "war_support": [
+   378,
+   12
+  ],
+  "manpower_icon": [
+   462,
+   10
+  ],
+  "manpower": [
+   492,
+   12
+  ],
+  "industrial_capacity_icon": [
+   566,
+   10
+  ],
+  "industrial_capacity": [
+   596,
+   8
+  ],
+  "industrial_ratio_bar": [
+   596,
+   30
+  ],
+  "fuel_icon": [
+   680,
+   10
+  ],
+  "fuel_value": [
+   708,
+   8
+  ],
+  "fuel_ratio_bar": [
+   708,
+   30
+  ],
+  "supply_icon": [
+   772,
+   10
+  ],
+  "supply_value": [
+   800,
+   8
+  ],
+  "supply_ratio_bar": [
+   800,
+   30
+  ],
+  "convoys_icon": [
+   864,
+   12
+  ],
+  "convoys_count": [
+   892,
+   8
+  ],
+  "convoys_ratio_bar": [
+   892,
+   30
+  ],
+  "cp": [
+   962,
+   10
+  ],
+  "land": [
+   1032,
+   10
+  ],
+  "navy": [
+   1096,
+   10
+  ],
+  "air": [
+   1160,
+   10
+  ]
+ },
+ "formatLeft": [
+  "pol_power",
+  "stability",
+  "war_support",
+  "manpower",
+  "industrial_capacity",
+  "fuel_value",
+  "supply_value",
+  "convoys_count"
+ ],
+ "offScreen": [
+  "nukes",
+  "pol_power_value_bg",
+  "sability_value_bg",
+  "war_support_value_bg",
+  "manpower_value_bg",
+  "industrial_capacity_bg",
+  "convoy_text_bg",
+  "fuel_value_bg",
+  "supply_value_bg"
+ ],
+ "transparentGrounds": [
+  "land_xp_bg",
+  "navy_xp_bg",
+  "air_xp_bg",
+  "cp_bg"
+ ],
+ "evidence": {
+  "sheet": "k156_topbar_geometry_t1.png in the lead's notes folder",
+  "render": "hoi4.gui_render 4.17.0, topbar at 1920 x 1080: 23 texts, contrast 0 fail, ground 5 fail (wood grain, both before and after), overflow 0, diagnostics CONFLICTING_CLICK_REGIONS 7, MISSING_LOCALISATION 6, REFERENCE_UNRESOLVED 6 as on the unchanged bar"
+ }
+}

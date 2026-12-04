@@ -1,0 +1,57 @@
+--- a/docs/plans/world_build/scripts/world_recut.py
++++ b/docs/plans/world_build/scripts/world_recut.py
+@@ -836,6 +836,8 @@
+ # a cut-off piece goes to the holder it touches most (a point-ruled state stays where the owner put it)
+ point_sids = {state_map[l] for l in point_labels if l in state_map}
+ state_repairs = []
++PAREA = np.bincount(ids_new.ravel())
++SLIVER_PX = int(os.environ.get('WB_SLIVER_PX', '300'))   # the largest cut-off piece the sliver step redraws pixel by pixel   # each province's pixels, so a province cut by a window is never moved in part
+ for _ in range(4):
+     HR = holder_raster(); OBJH = ndi.find_objects(HR); changed = False
+     for k in sorted(set(np.unique(HR).tolist()) - {0, RK.get('wild')}):
+@@ -848,7 +850,44 @@
+                 ms = SN[sl] == sid
+                 # a state joined across a strait (a tiny state's merge) can reach into the cut-off piece with a small part only; moving it
+                 # would move the realm's main body with it (round 7 lost Ashnuur, Gala and Kennhrim so): only a state mostly in the piece moves
+-                if int((ms & pm).sum()) * 2 < int(ms.sum()): continue
++                if int((ms & pm).sum()) * 2 < int(ms.sum()):
++                    # its cut-off part goes instead, province by province, to the neighbouring state it touches most (round 12 left 148
++                    # such pieces: Mirolon's strip west of Mohelin, Girdon's speck in Gunwyn); a province cut by the window stays
++                    part = ms & pm
++                    ring = ndi.binary_dilation(part, np.ones((3, 3))) & ~part & land[sl]
++                    ns = SN[sl][ring]; ns = ns[(ns > 0) & (ns != sid)]
++                    ns = np.array([v for v in ns.tolist() if v in states_out and states_out[v]['holder'] != RKINV[k] and v not in point_sids])
++                    if not len(ns): continue
++                    vv_, cc_ = np.unique(ns, return_counts=True)
++                    tame_ = [(c2, v2) for v2, c2 in zip(vv_, cc_) if states_out[int(v2)]['holder'] != 'wild']
++                    tsid = int(max(tame_)[1]) if tame_ else int(vv_[cc_.argmax()])
++                    idw = ids_new[sl]; moved_ = []
++                    for p in np.unique(idw[part]).tolist():
++                        pm_ = idw == p
++                        # a whole province only, cut by no window, and mostly in the piece (a province can straddle the cut: Mirolon's 11404)
++                        if int(pm_.sum()) != int(PAREA[p]) or int((pm_ & part).sum()) * 10 < 6 * int(pm_.sum()): continue
++                        SN[sl][pm_] = tsid; RA[sl][pm_] = RK.get(states_out[tsid]['holder'], 0)
++                        states_out[sid]['provinces'].remove(p); states_out[tsid]['provinces'].append(p)
++                        states_out[sid]['area'] -= int(pm_.sum()); states_out[tsid]['area'] += int(pm_.sum()); moved_.append(p)
++                    # a small sliver still left (part of a province that straddles the cut, under SLIVER_PX) goes pixel by pixel to the
++                    # nearest province of another realm, so no realm keeps a scrap cut off by a border on its own land (the lead, 29 Nov)
++                    rest_ = part & (SN[sl] == sid)
++                    sliver_ = 0
++                    if rest_.any() and int(pm.sum()) <= SLIVER_PX:
++                        other_ = (SN[sl] > 0) & (RA[sl] != k) & land[sl] & ~rest_
++                        if other_.any():
++                            _, (iy_, ix_) = ndi.distance_transform_edt(~other_, return_indices=True)
++                            ry_, rx_ = np.nonzero(rest_)
++                            ids_new[sl][ry_, rx_] = idw[iy_[ry_, rx_], ix_[ry_, rx_]]
++                            tgt_s = SN[sl][iy_[ry_, rx_], ix_[ry_, rx_]]
++                            SN[sl][ry_, rx_] = tgt_s; RA[sl][ry_, rx_] = RA[sl][iy_[ry_, rx_], ix_[ry_, rx_]]
++                            for s2, n2 in zip(*np.unique(tgt_s, return_counts=True)):
++                                states_out[int(s2)]['area'] += int(n2)
++                            states_out[sid]['area'] -= int(len(ry_)); sliver_ = int(len(ry_))
++                    if moved_ or sliver_:
++                        changed = True
++                        state_repairs.append(dict(state=sid, realm=RKINV[k], provinces=moved_, sliver_px=sliver_, to_state=tsid, to=states_out[tsid]['holder']))
++                    continue
+                 ring = ndi.binary_dilation(ms, np.ones((3, 3))) & ~ms & land[sl]
+                 hs = HR[sl][ring]; hs = hs[(hs != k) & (hs > 0)]
+                 if not len(hs): continue

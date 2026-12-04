@@ -1,0 +1,998 @@
+{
+  "asset_id": "flags_v3.GNW_council",
+  "family": "flag",
+  "generated_at": "2026-11-28T02:14:01Z",
+  "last_install": {
+    "approval_id": "apr-3aceebb035575a96",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/GNW_council.tga",
+        "pixels_sha256": "8f93fba7062639de1f76bc5c895998de9aa813c3a23905a5a11f0bf2408d73c1",
+        "sha256": "847f85f23ff1a4acf257c121c0c4d3f91169aa5b5f18605accd83a9f66dc4b07"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/GNW_council.tga",
+        "pixels_sha256": "a37ae4a2638c015912484b6f43fb1c7b994831501f320ce0e359221ceb16f71c",
+        "sha256": "6db11a7789e8d6dda9ac9ba84086917c8afad3c610dea7d7f504f7d4368da3b4"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/GNW_council.tga",
+        "pixels_sha256": "39550b0cf75763849c44841055ccbcc35d1fe7e233b3852d03ee122f577426d3",
+        "sha256": "16d278992b25684ff4701c8ed1ebbabfe16bf3fa8e3af9b8e2862b4d0e0d19c4"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.GNW_democratic-v2-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.GNW_council",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "7f68a46fa21acaeae348b80a37c203aff584f3777d2756187bd3cc526de89246",
+        "plan_id": "plan-7f68a46fa21acaea",
+        "provider": "chatgpt_login"
+      },
+      "hash": "0af918bda6ebdb027364dc077f974558ee057446b04d52a1db15c3d2c27ceb92",
+      "kind": "plan_created",
+      "prev": "67448a921a025df725f87c5f17137413036cbe0761942e405bc5a475fffbec83",
+      "seq": 27507,
+      "ts": "2026-11-27T15:56:46Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.GNW_council",
+      "data": {
+        "asset_id": "flags_v3.GNW_council",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-GNW_democratic-v1",
+        "job_id": "job-cfb1c974c48a",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Light flag of Gunwyn, a realm of Gunwyn clans of the West, painted in the manner of Iron Age Celtic art: the carnyx, torcs and the Gundestrup cauldron. Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. The flag: A clan-madder banner; one large torc-gold Lawspeaker standing in a long robe with a staff of law upright, drawn as a Gundestrup cauldron figure, within a broad downs-green border of plaid in broad squares..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "ba5367cb60c84208d3a685628b378ef4e6db34fffbf6b7c05b32fbe37a263a94",
+        "template": {
+          "asset": "GNW_council",
+          "asset_id": "flags_v3.GNW_council",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-GNW_democratic-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "7f68a46fa21acaeae348b80a37c203aff584f3777d2756187bd3cc526de89246",
+          "plan_id": "plan-7f68a46fa21acaea",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "1495c90e9295a29bcc0f57e49ba8debfd2c6b70399022e9d140977dc8756f2fc",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dondor/bayeux_harold_death_scene57.jpg",
+              "role": "style_anchor",
+              "sha256": "2c9efa1aca3244bad1a74eab763ac7abd465abd28a269434edb7cc775abaf9e6"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/gunwyn/uther_dragon_manuscript_strip.jpg",
+              "role": "style_anchor",
+              "sha256": "39f3b7d7833295def26010e6d6cc24f125d7213c9b8c114348e9c67142a555ad"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/gunwyn/gundestrup_carnyx_scene.jpg",
+              "role": "style_anchor",
+              "sha256": "28638e6a4bea73454ca95d7c221fe7d5c1cb4a8a34a8180c5473fc6f98edc662"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/gunwyn/gundestrup_horned_serpent.jpg",
+              "role": "style_anchor",
+              "sha256": "0c05aaf910b1604f03ba60441416a201b8e761a19a11861e0af6a8bfcbae192e"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/gunwyn/la_tene_bronze_torcs.jpg",
+              "role": "style_anchor",
+              "sha256": "6a3c239e6b39e449b7069f6ae0bf27323651fcf334de2e8e944724e19a6f061e"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/gunwyn/battersea_shield.jpg",
+              "role": "style_anchor",
+              "sha256": "dce817cd72ed6f8fa4f8d148bdb153727cc4bed201d2f6eefb9ccedbdbc0506d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/gunwyn/deskford_carnyx_mouth.jpg",
+              "role": "style_anchor",
+              "sha256": "1bd319af09a965281d7b5a8acb74e2e514951bb075aed1f0a75384a9d63f496e"
+            }
+          ],
+          "request_hash": "ba5367cb60c84208d3a685628b378ef4e6db34fffbf6b7c05b32fbe37a263a94",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "7ccc053e843e317dfbf6486a921f9eb6c5f01216ece07f762d73a5aa4c9ba48c",
+      "kind": "job_intent",
+      "prev": "bb1d86bdedc076054e3470125e3a38ea9fb8648d04333ee5ebf8bdc83b29c7d7",
+      "seq": 27512,
+      "ts": "2026-11-27T15:56:53Z"
+    },
+    {
+      "artifact_id": "flags_v3.GNW_democratic-v1",
+      "asset_id": "flags_v3.GNW_council",
+      "data": {
+        "asset": "GNW_council",
+        "asset_id": "flags_v3.GNW_council",
+        "candidate_id": "flags_v3.GNW_democratic-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": true,
+        "idempotency_key": "flags_v3-GNW_democratic-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: medium; image background: transparent; image output_format: png; revised prompt: Create exactly one national flag design, wide horizontal rectangle 3:2-ish, filling image edge-to-edge with no surroundings, no margins, no pole, no folds, no shadow. Flat front-facing flag. Field is solid deep clan-madder red, rich saturated red throughout. A broad downs-green border of plaid in broad squares runs continuously along all four edges, composed of chunky dark green and lighter green blocks, simple large check pattern, clearly visible thickness about 13% of flag height; keep all flag area filled with these colors. In the central red field, one large upright full-length Lawspeaker figure, occupying most of the central height, frontal and symmetrical but lively stylized, drawn as an Iron Age Celtic / Gundestrup cauldron inspired figure in medieval roll-of-arms manuscript painting. Figure is torc-gold: gold face and limbs, large curling gold torc, long robe in golden ochre with elegant dark red and green ornament, stern wise bearded face, simple strong silhouette and elongated proportions, robe flaring slightly to read at tiny size. He holds one tall straight law-staff upright in one hand, staff golden with a simple finial, extending near top of figure. Emphasize heraldic legibility, clear chunky shapes, clean negative spaces, boldly readable at icon size. Lively hand-drawn outlines of varied weight, stylized Celtic spirals and simple engraved lines inspired by cauldron relief and period manuscript / roll of arms, flat rich colors with only very slight painted modeling. No text, no letters, no symbols unrelated to brief, no extra figures, no scenery, no texture, no parchment, no weathering, no realism, no gradients, no grey.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/GNW_democratic-v1.png",
+        "pixels_sha256": "e8c47aa635f3312a2de8675379f148283a8b12e1b96a5bc66b7e7a98f8ad4bd2",
+        "plan_hash": "7f68a46fa21acaeae348b80a37c203aff584f3777d2756187bd3cc526de89246",
+        "plan_id": "plan-7f68a46fa21acaea",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "1495c90e9295a29bcc0f57e49ba8debfd2c6b70399022e9d140977dc8756f2fc",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_063e9558e7e747ef016b09a846b3b487d2acdc046b628c7380",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dondor/bayeux_harold_death_scene57.jpg",
+            "role": "style_anchor",
+            "sha256": "2c9efa1aca3244bad1a74eab763ac7abd465abd28a269434edb7cc775abaf9e6"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/gunwyn/uther_dragon_manuscript_strip.jpg",
+            "role": "style_anchor",
+            "sha256": "39f3b7d7833295def26010e6d6cc24f125d7213c9b8c114348e9c67142a555ad"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/gunwyn/gundestrup_carnyx_scene.jpg",
+            "role": "style_anchor",
+            "sha256": "28638e6a4bea73454ca95d7c221fe7d5c1cb4a8a34a8180c5473fc6f98edc662"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/gunwyn/gundestrup_horned_serpent.jpg",
+            "role": "style_anchor",
+            "sha256": "0c05aaf910b1604f03ba60441416a201b8e761a19a11861e0af6a8bfcbae192e"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/gunwyn/la_tene_bronze_torcs.jpg",
+            "role": "style_anchor",
+            "sha256": "6a3c239e6b39e449b7069f6ae0bf27323651fcf334de2e8e944724e19a6f061e"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/gunwyn/battersea_shield.jpg",
+            "role": "style_anchor",
+            "sha256": "dce817cd72ed6f8fa4f8d148bdb153727cc4bed201d2f6eefb9ccedbdbc0506d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/gunwyn/deskford_carnyx_mouth.jpg",
+            "role": "style_anchor",
+            "sha256": "1bd319af09a965281d7b5a8acb74e2e514951bb075aed1f0a75384a9d63f496e"
+          }
+        ],
+        "request_hash": "ba5367cb60c84208d3a685628b378ef4e6db34fffbf6b7c05b32fbe37a263a94",
+        "sha256": "e8e0717835e0759fb752cfb70e46baeeabe31d05021a418c05f58580021371c9",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 9714,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 366,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 10080
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "a3db5413aa0c0704b9dc0374deb6f695054748d30b8140998c27ecfcbcb2a940",
+      "kind": "generated",
+      "prev": "5fc3463fd67b5b59ed09b972801b2c7506cecff1895bfcfc0691fd16c8ba1447",
+      "seq": 27630,
+      "ts": "2026-11-27T15:59:36Z"
+    },
+    {
+      "artifact_id": "flags_v3.GNW_democratic-v1",
+      "asset_id": "flags_v3.GNW_council",
+      "data": {
+        "candidate_id": "flags_v3.GNW_democratic-v1",
+        "job_id": "job-cfb1c974c48a",
+        "outcome": "completed"
+      },
+      "hash": "a75dfbbf165930a04b3da67777631af71d5884ca920172ef232dc50b0bc1ec77",
+      "kind": "job_ended",
+      "prev": "a3db5413aa0c0704b9dc0374deb6f695054748d30b8140998c27ecfcbcb2a940",
+      "seq": 27631,
+      "ts": "2026-11-27T15:59:36Z"
+    },
+    {
+      "artifact_id": "flags_v3.GNW_democratic-v1-p1",
+      "asset_id": "flags_v3.GNW_council",
+      "data": {
+        "artifact_id": "flags_v3.GNW_democratic-v1-p1",
+        "asset_id": "flags_v3.GNW_council",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/GNW_democratic-v1-p1_medium.png",
+            "pixels_sha256": "75a9c2031c03c82f89f94e038956769aba6b7e0bda2ebe3e1f5a282b5bd2f9e1",
+            "sha256": "b4f34cd8afa753031616dc9e13d93efe15594f01d6cf862a141d7494a642748b",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/GNW_democratic-v1-p1_small.png",
+            "pixels_sha256": "976815f9bf8e0486690beb83ca0177300fde7151941508d3fd3021df3a646e85",
+            "sha256": "825b4e93ff4ecc9d1740a9ee2f15c7aa2250e507d56751260be3563cb8d4b085",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/GNW_democratic-v1-p1.png",
+        "pixels_sha256": "6999b647624df16faf3e7dffa844b914e37fd119e18a829a2adf102a132cf6c1",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "a8bc439f18a269637ae80c35021a970b95560b0db2cc67842f10157195313528",
+              "name": "flag_ladder",
+              "output_sha256": "6999b647624df16faf3e7dffa844b914e37fd119e18a829a2adf102a132cf6c1"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "d87e3a4af2e1a8ba8c23ad41809814ab337f38e00c9a780e0e67f97d58076366",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.GNW_democratic-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "e8c47aa635f3312a2de8675379f148283a8b12e1b96a5bc66b7e7a98f8ad4bd2",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "a8bc439f18a269637ae80c35021a970b95560b0db2cc67842f10157195313528",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "4d43356b11e2a49bcf56fd229454ae58f1eb7b12c7eb808ee9a7a8c0fe72baaf",
+      "kind": "processed",
+      "prev": "a75dfbbf165930a04b3da67777631af71d5884ca920172ef232dc50b0bc1ec77",
+      "seq": 27632,
+      "ts": "2026-11-27T15:59:38Z"
+    },
+    {
+      "artifact_id": "flags_v3.GNW_democratic-v1-p1",
+      "asset_id": "flags_v3.GNW_council",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "edge_density",
+                  "z": 2.031
+                },
+                {
+                  "dimension": "lab_l_mean",
+                  "z": -1.778
+                },
+                {
+                  "dimension": "outline_presence",
+                  "z": -1.232
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 0.828
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 0.83, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "adaca14874177e2817e750dc84241d0ecd8dd1a3c5469e4db4db7fc1e2f4e15c",
+        "status": "pass",
+        "target": "flags_v3.GNW_democratic-v1-p1",
+        "warnings": 0
+      },
+      "hash": "76ad60633e836b8bb7daf5167c322e8f1efbd80f2de02a3eff54d08641dff7e6",
+      "kind": "validated",
+      "prev": "aa73eabc0074b89e3742f0089af356c07166c5572ebd39f1792e7d02b7c52909",
+      "seq": 27639,
+      "ts": "2026-11-27T15:59:47Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.GNW_council",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "c55ba42ff06b8f19772759b4da767a57c68050d9c472f355676cd218c877f459",
+        "plan_id": "plan-c55ba42ff06b8f19",
+        "provider": "chatgpt_login"
+      },
+      "hash": "8035adc951a5d61cc52db01ec1074a1ea6a086318810dd0e9bcfcf6e2879bdc8",
+      "kind": "plan_created",
+      "prev": "1db342882af6328a47215c1da805a1823776407a2db3a252360678df77f02927",
+      "seq": 31501,
+      "ts": "2026-11-27T17:32:51Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.GNW_council",
+      "data": {
+        "asset_id": "flags_v3.GNW_council",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-GNW_democratic-v2",
+        "job_id": "job-837433cf9436",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Light flag of Gunwyn, a realm of Gunwyn clans of the West, painted in the manner of Iron Age Celtic art: the carnyx, torcs and the Gundestrup cauldron. Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. Paint flat, even colours exactly as named, edge to edge: no glow, halo, light rays or vignette, no darkening toward the edges, and no black where the flag names another colour. The flag:A clan-madder banner; one large torc-gold Lawspeaker standing in a long robe with a staff of law upright, drawn as a Gundestrup cauldron figure, within a broad downs-green border of plaid in broad squares..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "79b0342d5f6c3604d91cd3f43c90e75932007226204b8461e0bab7c3526a6318",
+        "template": {
+          "asset": "GNW_council",
+          "asset_id": "flags_v3.GNW_council",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-GNW_democratic-v2",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "c55ba42ff06b8f19772759b4da767a57c68050d9c472f355676cd218c877f459",
+          "plan_id": "plan-c55ba42ff06b8f19",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "b61ea7fe61dcbf1c67cb3c1ac29421fe7167f0b3e94e76e3f468678c240fa6ba",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/dondor/bayeux_harold_death_scene57.jpg",
+              "role": "style_anchor",
+              "sha256": "2c9efa1aca3244bad1a74eab763ac7abd465abd28a269434edb7cc775abaf9e6"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/gunwyn/uther_dragon_manuscript_strip.jpg",
+              "role": "style_anchor",
+              "sha256": "39f3b7d7833295def26010e6d6cc24f125d7213c9b8c114348e9c67142a555ad"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/gunwyn/gundestrup_carnyx_scene.jpg",
+              "role": "style_anchor",
+              "sha256": "28638e6a4bea73454ca95d7c221fe7d5c1cb4a8a34a8180c5473fc6f98edc662"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/gunwyn/gundestrup_horned_serpent.jpg",
+              "role": "style_anchor",
+              "sha256": "0c05aaf910b1604f03ba60441416a201b8e761a19a11861e0af6a8bfcbae192e"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/gunwyn/la_tene_bronze_torcs.jpg",
+              "role": "style_anchor",
+              "sha256": "6a3c239e6b39e449b7069f6ae0bf27323651fcf334de2e8e944724e19a6f061e"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/gunwyn/battersea_shield.jpg",
+              "role": "style_anchor",
+              "sha256": "dce817cd72ed6f8fa4f8d148bdb153727cc4bed201d2f6eefb9ccedbdbc0506d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/gunwyn/deskford_carnyx_mouth.jpg",
+              "role": "style_anchor",
+              "sha256": "1bd319af09a965281d7b5a8acb74e2e514951bb075aed1f0a75384a9d63f496e"
+            }
+          ],
+          "request_hash": "79b0342d5f6c3604d91cd3f43c90e75932007226204b8461e0bab7c3526a6318",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "6cc2c536809be6ff8e080c58a5b5fed93c9c156a593d195c485e7feecd989bdb",
+      "kind": "job_intent",
+      "prev": "8c1edabfc55f40721ce65d32388239bc7a8e612f5417f5ba5b3fd9eada53a38a",
+      "seq": 31504,
+      "ts": "2026-11-27T17:32:54Z"
+    },
+    {
+      "artifact_id": "flags_v3.GNW_democratic-v2",
+      "asset_id": "flags_v3.GNW_council",
+      "data": {
+        "asset": "GNW_council",
+        "asset_id": "flags_v3.GNW_council",
+        "candidate_id": "flags_v3.GNW_democratic-v2",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-GNW_democratic-v2",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: low; image background: opaque; image output_format: png; revised prompt: Create exactly one image: a Hearts of Iron IV national flag, full wide 3:2 rectangle, straight-on and flat, filling edge-to-edge with no outer margin, no pole, folds, shadows or setting. Entire field is rich clan-madder red. At the edges, a broad even downs-green border of interlocking broad plaid squares, visibly green with alternating slightly lighter and darker green blocks; border thick enough to read at tiny flag size. Center a very large upright Lawspeaker, near full height, rendered as a dignified Iron Age Celtic / Gundestrup cauldron-inspired stylized figure: frontal standing clan elder, long robe, simplified geometric folds, crowned/bound head, prominent circular gold torc, holds a straight upright staff of law. Charge colored warm torc-gold with controlled small red/green details, strongly legible silhouette. Celtic repoussé-inspired curled lines, spirals and small patterned details, but clean flat heraldic paint. Manuscript and roll-of-arms hand-painted style: lively delicate varying dark reddish-brown outlines, stylized anatomy and ornament, rich saturated flat even colors, slight hand-drawn irregularity, crisp readable forms. Figure is large and composition balanced within red central field, clear contrast. No lettering, no extra symbols, no gray, no black areas; do not imitate a photographed banner or any specific historic arms. Solid color edge-to-edge, no vignette, glow, texture, aging, fabric weave, or gradients.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/GNW_democratic-v2.png",
+        "pixels_sha256": "f1e11f05f1d778767ada6ab0c547ce3037779193b2a7f676f433e10d4af028b2",
+        "plan_hash": "c55ba42ff06b8f19772759b4da767a57c68050d9c472f355676cd218c877f459",
+        "plan_id": "plan-c55ba42ff06b8f19",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "b61ea7fe61dcbf1c67cb3c1ac29421fe7167f0b3e94e76e3f468678c240fa6ba",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_03596c31d47e09b0016b09bec8026487d2b9f2c455dbff7d5b",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/dondor/bayeux_harold_death_scene57.jpg",
+            "role": "style_anchor",
+            "sha256": "2c9efa1aca3244bad1a74eab763ac7abd465abd28a269434edb7cc775abaf9e6"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/gunwyn/uther_dragon_manuscript_strip.jpg",
+            "role": "style_anchor",
+            "sha256": "39f3b7d7833295def26010e6d6cc24f125d7213c9b8c114348e9c67142a555ad"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/gunwyn/gundestrup_carnyx_scene.jpg",
+            "role": "style_anchor",
+            "sha256": "28638e6a4bea73454ca95d7c221fe7d5c1cb4a8a34a8180c5473fc6f98edc662"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/gunwyn/gundestrup_horned_serpent.jpg",
+            "role": "style_anchor",
+            "sha256": "0c05aaf910b1604f03ba60441416a201b8e761a19a11861e0af6a8bfcbae192e"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/gunwyn/la_tene_bronze_torcs.jpg",
+            "role": "style_anchor",
+            "sha256": "6a3c239e6b39e449b7069f6ae0bf27323651fcf334de2e8e944724e19a6f061e"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/gunwyn/battersea_shield.jpg",
+            "role": "style_anchor",
+            "sha256": "dce817cd72ed6f8fa4f8d148bdb153727cc4bed201d2f6eefb9ccedbdbc0506d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/gunwyn/deskford_carnyx_mouth.jpg",
+            "role": "style_anchor",
+            "sha256": "1bd319af09a965281d7b5a8acb74e2e514951bb075aed1f0a75384a9d63f496e"
+          }
+        ],
+        "request_hash": "79b0342d5f6c3604d91cd3f43c90e75932007226204b8461e0bab7c3526a6318",
+        "sha256": "fa3e97b59a8d6b188f5a40bda127d43b2279c9bd6199915e63dda9040541fd2d",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 9707,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 319,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 10026
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 2
+      },
+      "hash": "8ae66c7944a497f568c54747389b26c62565f76ad358937dae94d1d84701a5da",
+      "kind": "generated",
+      "prev": "6e32e13d8fb3c852c1fce19245f2546dac5360f74037e23ff69ebb0fbbc3c6d1",
+      "seq": 31594,
+      "ts": "2026-11-27T17:34:44Z"
+    },
+    {
+      "artifact_id": "flags_v3.GNW_democratic-v2",
+      "asset_id": "flags_v3.GNW_council",
+      "data": {
+        "candidate_id": "flags_v3.GNW_democratic-v2",
+        "job_id": "job-837433cf9436",
+        "outcome": "completed"
+      },
+      "hash": "56bc624c49fc5f573d63a95ca8b2c3352d5d2244ce5406494489758dc47a62ea",
+      "kind": "job_ended",
+      "prev": "8ae66c7944a497f568c54747389b26c62565f76ad358937dae94d1d84701a5da",
+      "seq": 31595,
+      "ts": "2026-11-27T17:34:44Z"
+    },
+    {
+      "artifact_id": "flags_v3.GNW_democratic-v2-p1",
+      "asset_id": "flags_v3.GNW_council",
+      "data": {
+        "artifact_id": "flags_v3.GNW_democratic-v2-p1",
+        "asset_id": "flags_v3.GNW_council",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/GNW_democratic-v2-p1_medium.png",
+            "pixels_sha256": "a37ae4a2638c015912484b6f43fb1c7b994831501f320ce0e359221ceb16f71c",
+            "sha256": "aaefa049cfda07a69af8e834720b5fb9d573e1985848a660ee3a37c618f6b209",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/GNW_democratic-v2-p1_small.png",
+            "pixels_sha256": "39550b0cf75763849c44841055ccbcc35d1fe7e233b3852d03ee122f577426d3",
+            "sha256": "435a5078324cdb30302ee0c65f432b1ed3ca756e4ea3d1236ae166f72c71a722",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/GNW_democratic-v2-p1.png",
+        "pixels_sha256": "8f93fba7062639de1f76bc5c895998de9aa813c3a23905a5a11f0bf2408d73c1",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "f1e11f05f1d778767ada6ab0c547ce3037779193b2a7f676f433e10d4af028b2",
+              "name": "flag_ladder",
+              "output_sha256": "8f93fba7062639de1f76bc5c895998de9aa813c3a23905a5a11f0bf2408d73c1"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "84cbb2ba9846e7d6b92a390e0a633b09bfb6d65fc1fa98fa5f1840f7b1c88b55",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.GNW_democratic-v2",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "f1e11f05f1d778767ada6ab0c547ce3037779193b2a7f676f433e10d4af028b2",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "f1e11f05f1d778767ada6ab0c547ce3037779193b2a7f676f433e10d4af028b2",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "6e8d0a32fe5234689ef636cb1387cafd65dcd79c2384f43ead82893f6dcfe801",
+      "kind": "processed",
+      "prev": "9d246d70b05e7312854acd69934041e1c60c35dc673e9b5fd5ce892eefe9ec53",
+      "seq": 31597,
+      "ts": "2026-11-27T17:34:45Z"
+    },
+    {
+      "artifact_id": "flags_v3.GNW_democratic-v2-p1",
+      "asset_id": "flags_v3.GNW_council",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "lab_l_std",
+                  "z": -1.556
+                },
+                {
+                  "dimension": "lab_b_std",
+                  "z": -1.395
+                },
+                {
+                  "dimension": "hue_red",
+                  "z": 1.373
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 0.895
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 0.89, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "588e74f47ac099c09cebbb1f77ee9ece7db0dc97f6ffcb928d1e8d2fa303f8d2",
+        "status": "pass",
+        "target": "flags_v3.GNW_democratic-v2-p1",
+        "warnings": 0
+      },
+      "hash": "8977fd1d9a6d839443e2a23596764cbc2c49cde750ca8a336d52360e40753d99",
+      "kind": "validated",
+      "prev": "3cfcd0af5238810eae228204e808dc8f1dd76091ae05d6ed4af053f63de79e46",
+      "seq": 31602,
+      "ts": "2026-11-27T17:34:51Z"
+    },
+    {
+      "artifact_id": "flags_v3.GNW_democratic-v2-p1",
+      "asset_id": "flags_v3.GNW_council",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "588e74f47ac099c09cebbb1f77ee9ece7db0dc97f6ffcb928d1e8d2fa303f8d2",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_GNW_democratic-v2-p1-preview-v1.png",
+        "sheet_sha256": "67e815590ae114097b7fa85946bfa7d181309da87533dcd70f61de35bdaa399f",
+        "target": "flags_v3.GNW_democratic-v2-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "20b86844c203c471d2f295aa5a5ada28c51c9bc524adc91a9617acc86c4bc19a",
+      "kind": "previewed",
+      "prev": "4d6304c54b7f89a416fddf053fc7f15e034e47557ee082c46eb139b3e57b390b",
+      "seq": 51449,
+      "ts": "2026-11-28T02:10:45Z"
+    },
+    {
+      "artifact_id": "flags_v3.GNW_democratic-v2-p1",
+      "asset_id": "flags_v3.GNW_council",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-3aceebb035575a96",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "588e74f47ac099c09cebbb1f77ee9ece7db0dc97f6ffcb928d1e8d2fa303f8d2",
+        "target": "flags_v3.GNW_democratic-v2-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "2ef129fc6524e9a2ce655759f9d7fafdec788698a2aa7b1684189d1d4c15c655",
+      "kind": "reviewed",
+      "prev": "01a14992474c03492f71f05e5af1a1113c278fd3c1223e6fe309defe4078516e",
+      "seq": 51451,
+      "ts": "2026-11-28T02:10:48Z"
+    },
+    {
+      "artifact_id": "flags_v3.GNW_democratic-v2-p1",
+      "asset_id": "flags_v3.GNW_council",
+      "data": {
+        "approval_id": "apr-3aceebb035575a96",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/GNW_council.tga",
+            "pixels_sha256": "8f93fba7062639de1f76bc5c895998de9aa813c3a23905a5a11f0bf2408d73c1",
+            "sha256": "847f85f23ff1a4acf257c121c0c4d3f91169aa5b5f18605accd83a9f66dc4b07"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/GNW_council.tga",
+            "pixels_sha256": "a37ae4a2638c015912484b6f43fb1c7b994831501f320ce0e359221ceb16f71c",
+            "sha256": "6db11a7789e8d6dda9ac9ba84086917c8afad3c610dea7d7f504f7d4368da3b4"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/GNW_council.tga",
+            "pixels_sha256": "39550b0cf75763849c44841055ccbcc35d1fe7e233b3852d03ee122f577426d3",
+            "sha256": "16d278992b25684ff4701c8ed1ebbabfe16bf3fa8e3af9b8e2862b4d0e0d19c4"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.GNW_democratic-v2-p1"
+      },
+      "hash": "ea95d9783b70edf9a10bf69a3374dc8b307bb54e38a6d39171554b5ee6d1fa2b",
+      "kind": "installed",
+      "prev": "5456762af022995603616c7e1f5ee9d490894922a765a628e1438b1075b110e6",
+      "seq": 51531,
+      "ts": "2026-11-28T02:14:00Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

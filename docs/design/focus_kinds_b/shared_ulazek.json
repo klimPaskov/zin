@@ -1,0 +1,4195 @@
+{
+ "id": "shared_ulazek",
+ "tier": "shared",
+ "countries": [],
+ "kinds": [
+  "ulazek"
+ ],
+ "summary": "The bog witches of Etzurrin, Morwelc, Mosgul and Austoklevo (proposed lore): the Cord-Reckoning of favours and debts held, the Coven Ring (a High Mother or a ring of equals), Cures and Curses (the hand that heals or the hand that cuts), the Cord-Reckoning lane itself (collect, forgive or sell cords) and The Bog's Hunger (feed it or starve it), tied together by The Last Knot.",
+ "spirits": {
+  "scattered_covens": {
+   "name": "The Scattered Covens",
+   "desc": "Every coven of [ROOT.GetName] keeps its own cords and answers to its own mothers, and the realm is a loose bundle that holds only because nobody has pulled. The ground is hard to cross and the council is hard to gather, and the mothers are used to both.",
+   "modifier": {
+    "political_power_gain": -0.1,
+    "army_core_defence_factor": 0.1
+   }
+  },
+  "high_mother_seat": {
+   "name": "The High Mother's Seat",
+   "desc": "One mother speaks and every hut hears her before the heron has landed, and the realm decides in a week what it used to decide in a season. A seat that one woman holds is a seat that someone else wants, and the ring has noticed.",
+   "modifier": {
+    "political_power_gain": 0.15,
+    "stability_factor": -0.05,
+    "army_core_defence_factor": 0.1
+   }
+  },
+  "ring_of_equals": {
+   "name": "The Ring of Equals",
+   "desc": "Nothing is decided at the stones until the last mother has spoken, and nothing decided that way has ever been undone. The realm is slow, steady and very hard to hurry, and visitors are advised to bring a chair.",
+   "modifier": {
+    "stability_factor": 0.1,
+    "army_core_defence_factor": 0.1
+   }
+  },
+  "cut_cords": {
+   "name": "The Cut Cords",
+   "desc": "A cord was cut in the night, and the ring has been listening for the next one ever since. Nobody in [ROOT.GetName] pays on time, nobody is sure who is owed, and the mothers keep their hands in their sleeves.",
+   "icon": "chain_broken",
+   "modifier": {
+    "stability_factor": -0.15,
+    "political_power_gain": -0.1,
+    "army_core_defence_factor": 0.05
+   }
+  },
+  "whole_cord": {
+   "name": "The Whole Cord",
+   "desc": "The seat, the shelves, the ledger and the water have been tied into one cord, and the cord holds. [ROOT.GetName] does not say how long it is, and the mothers have stopped being asked.",
+   "modifier": {
+    "stability_factor": 0.1,
+    "political_power_gain": 0.15,
+    "army_core_defence_factor": 0.15
+   }
+  },
+  "healing_hand": {
+   "name": "The Healing Hand",
+   "desc": "The realm's cures go out under the left hand and no price is named at the door. A household that has been cured remembers it, and children are born that would otherwise have been mourned.",
+   "modifier": {
+    "recruitable_population_factor": 0.1,
+    "stability_factor": 0.05
+   }
+  },
+  "healing_hand_2": {
+   "name": "The Healers' Fame",
+   "desc": "A cure from [ROOT.GetName] is asked for by name three valleys away, and the mothers have started to refuse the ones that arrive without a gift. The halls are never empty and the roots never run out, which is a thing nobody has asked about.",
+   "modifier": {
+    "recruitable_population_factor": 0.15,
+    "stability_factor": 0.1,
+    "political_power_gain": 0.05
+   }
+  },
+  "cutting_hand": {
+   "name": "The Cutting Hand",
+   "desc": "A debt in [ROOT.GetName] is paid on the day it falls due, because the household knows which hand will come if it is not. The mothers are polite, and the polite ones are the ones people avoid.",
+   "modifier": {
+    "army_morale_factor": 0.1,
+    "army_defence_factor": 0.05,
+    "stability_factor": -0.05
+   }
+  },
+  "cutting_hand_2": {
+   "name": "The Hexed Line",
+   "desc": "The edge of the dry ground has been told the names of its enemies, and the cords round the stakes are renewed every spring. An army that stops at the line to ask what it is looking at has usually already lost the answer.",
+   "modifier": {
+    "army_morale_factor": 0.15,
+    "army_defence_factor": 0.1,
+    "stability_factor": -0.05
+   }
+  },
+  "bog_tithe": {
+   "name": "The Bog's Tithe",
+   "desc": "The bowl is set out at the water's edge each season and the bog takes it politely. A bog that is paid on time does not mind the planks laid across it, and the realm builds a little faster than it has any right to.",
+   "modifier": {
+    "production_speed_infrastructure_factor": 0.15,
+    "stability_factor": 0.05
+   }
+  },
+  "bog_tithe_2": {
+   "name": "The Bog's Gift",
+   "desc": "The causeway of black planks floats on water that has agreed to hold it, and the peat comes in on sledges as regular as the tide. The mothers say the bog is pleased, and the bog has not corrected them.",
+   "modifier": {
+    "production_speed_infrastructure_factor": 0.25,
+    "stability_factor": 0.1
+   }
+  },
+  "hungry_bog": {
+   "name": "The Hungry Bog",
+   "desc": "Nobody in [ROOT.GetName] sets out the bowl any more, and everything that walks into the reeds finds the ground has been told about it. The people are harder to feed than they were, and an invader is harder still.",
+   "modifier": {
+    "army_core_defence_factor": 0.15,
+    "recruitable_population_factor": -0.05,
+    "stability_factor": -0.05
+   }
+  },
+  "hungry_bog_2": {
+   "name": "The Waiting Water",
+   "desc": "The water stands at the foot of every road into the realm and does not move, and a column that halts to look at it has lost the day. The mothers keep well away from it and send other people to check.",
+   "modifier": {
+    "army_core_defence_factor": 0.2,
+    "dig_in_speed_factor": 0.2,
+    "stability_factor": -0.05
+   }
+  }
+ },
+ "events": {
+  "bog_asks": {
+   "n": 1,
+   "title": "The Bog Asks",
+   "picture": "generic_wilds",
+   "desc": "The water has drawn back from the reeds, which is how the mothers know that it wants something. Every coven has an opinion about what, and none of them agree.",
+   "options": [
+    {
+     "name": "Leave the mothers' gift at the water's edge.",
+     "effects": [
+      {
+       "political_power": -25
+      },
+      {
+       "call": "zin_shared_ulazek_hunger_change",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_ulazek_bog_fed"
+         }
+        ],
+        "then": [
+         {
+          "call": "zin_shared_ulazek_hunger_change",
+          "args": {
+           "number": -20
+          }
+         },
+         {
+          "tooltip": "A bog that is fed on time takes the gift gladly: its hunger falls by 10 in all."
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_ulazek_bog_bargain"
+         }
+        ],
+        "then": [
+         {
+          "event": {
+           "key": "bog_asks",
+           "days": 210
+          }
+         }
+        ],
+        "else": [
+         {
+          "event": {
+           "key": "bog_asks",
+           "days": 140
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "flag": "zin_ulazek_bog_starved"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Send a cord to the water.",
+     "effects": [
+      {
+       "call": "zin_shared_ulazek_cord_change",
+       "args": {
+        "number": -10
+       }
+      },
+      {
+       "call": "zin_shared_ulazek_hunger_change",
+       "args": {
+        "number": -20
+       }
+      },
+      {
+       "tooltip": "Ten cords go into the bog and its hunger falls by 20."
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_ulazek_bog_bargain"
+         }
+        ],
+        "then": [
+         {
+          "event": {
+           "key": "bog_asks",
+           "days": 210
+          }
+         }
+        ],
+        "else": [
+         {
+          "event": {
+           "key": "bog_asks",
+           "days": 140
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_ulazek_cords_slack"
+         }
+        ]
+       },
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_ulazek_cords_strained"
+         }
+        ]
+       },
+       {
+        "add": 30,
+        "if": [
+         {
+          "check": "zin_shared_ulazek_bog_ravenous"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Say nothing and keep the gift.",
+     "effects": [
+      {
+       "political_power": 25
+      },
+      {
+       "call": "zin_shared_ulazek_hunger_change",
+       "args": {
+        "number": 30
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_ulazek_bog_starved"
+         }
+        ],
+        "then": [
+         {
+          "war_support": 0.05
+         }
+        ]
+       }
+      },
+      {
+       "tooltip": "The bog's hunger rises by 30."
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_ulazek_bog_bargain"
+         }
+        ],
+        "then": [
+         {
+          "event": {
+           "key": "bog_asks",
+           "days": 210
+          }
+         }
+        ],
+        "else": [
+         {
+          "event": {
+           "key": "bog_asks",
+           "days": 140
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_ulazek_bog_ravenous"
+         }
+        ]
+       },
+       {
+        "add": 30,
+        "if": [
+         {
+          "flag": "zin_ulazek_bog_starved"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "cord_snaps": {
+   "n": 2,
+   "title": "A Cord Cut in the Night",
+   "picture": "generic_peace",
+   "desc": "Somewhere on the plain a debtor has cut his cord in the dark, and the loop it hung from has gone loose in the hut. A cut cord is the one thing the covens cannot cure, and every mother in the ring has stopped speaking to listen.",
+   "options": [
+    {
+     "name": "Tie it again and say nothing.",
+     "effects": [
+      {
+       "variable": {
+        "name": "zin_ulazek_cords",
+        "set": 80
+       }
+      },
+      {
+       "political_power": -25
+      },
+      {
+       "tooltip": "The ring holds 80 cords."
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Burn the debtor's cords and forgive the valley.",
+     "effects": [
+      {
+       "variable": {
+        "name": "zin_ulazek_cords",
+        "set": 50
+       }
+      },
+      {
+       "stability": 0.05
+      },
+      {
+       "tooltip": "The ring holds 50 cords, and a valley that was forgiven remembers it."
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "flag": "zin_ulazek_slack_loop"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cut every cord of that valley in return.",
+     "effects": [
+      {
+       "variable": {
+        "name": "zin_ulazek_cords",
+        "set": 60
+       }
+      },
+      {
+       "war_support": 0.05
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "spirit": "scattered_covens"
+         }
+        ],
+        "then": [
+         {
+          "swap_spirit": [
+           "scattered_covens",
+           "cut_cords"
+          ]
+         },
+         {
+          "flag": "zin_ulazek_was_scattered"
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "spirit": "high_mother_seat"
+         }
+        ],
+        "then": [
+         {
+          "swap_spirit": [
+           "high_mother_seat",
+           "cut_cords"
+          ]
+         },
+         {
+          "flag": "zin_ulazek_was_high"
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "spirit": "ring_of_equals"
+         }
+        ],
+        "then": [
+         {
+          "swap_spirit": [
+           "ring_of_equals",
+           "cut_cords"
+          ]
+         },
+         {
+          "flag": "zin_ulazek_was_ring"
+         }
+        ]
+       }
+      },
+      {
+       "tooltip": "The ring holds 60 cords. A seat of the ring that does this takes the Cut Cords until the cords are burned."
+      }
+     ],
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "add": 30,
+        "if": [
+         {
+          "flag": "zin_ulazek_cutting_hand"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "flag": "zin_ulazek_healing_hand"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "bog_takes": {
+   "n": 3,
+   "title": "The Bog Takes Its Own",
+   "picture": "generic_wilds",
+   "desc": "The reeds have gone grey and the water has risen over the steps of the cord-hut. The bog is asking for itself now, and the mothers can hear it counting.",
+   "options": [
+    {
+     "name": "Let it take a hut.",
+     "effects": [
+      {
+       "variable": {
+        "name": "zin_ulazek_hunger",
+        "set": 60
+       }
+      },
+      {
+       "manpower": -2000
+      },
+      {
+       "stability": -0.05
+      },
+      {
+       "tooltip": "The bog's hunger falls to 60. A hut goes under and its people with it."
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    },
+    {
+     "name": "Pay it in cords.",
+     "effects": [
+      {
+       "call": "zin_shared_ulazek_cord_change",
+       "args": {
+        "number": -30
+       }
+      },
+      {
+       "variable": {
+        "name": "zin_ulazek_hunger",
+        "set": 50
+       }
+      },
+      {
+       "tooltip": "Thirty cords go into the bog and its hunger falls to 50."
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "not": [
+           {
+            "check": "zin_shared_ulazek_cords_30"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_ulazek_cords_strained"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Give it an elder.",
+     "effects": [
+      {
+       "political_power": -75
+      },
+      {
+       "variable": {
+        "name": "zin_ulazek_hunger",
+        "set": 30
+       }
+      },
+      {
+       "flag": "zin_ulazek_bog_has_an_elder"
+      },
+      {
+       "tooltip": "The bog's hunger falls to 30. A mother walks into the water, and the ring does not speak of it."
+      }
+     ],
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "not": [
+           {
+            "flag": "zin_ulazek_bog_asked"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "fever_year": {
+   "n": 4,
+   "title": "The Fever Year",
+   "picture": "hermitage",
+   "desc": "A fever comes up the river with the spring boats, and by the third day every cord in the hut is a cure that somebody needs by morning. The mothers have the roots, the bog-moss and a month, and they have to decide what the fever is worth.",
+   "options": [
+    {
+     "name": "Sell the cures at the usual price.",
+     "effects": [
+      {
+       "call": "zin_shared_ulazek_cord_change",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "political_power": 25
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Give a cure to every door.",
+     "effects": [
+      {
+       "call": "zin_shared_ulazek_cord_change",
+       "args": {
+        "number": 15
+       }
+      },
+      {
+       "political_power": -25
+      },
+      {
+       "manpower": 5000
+      },
+      {
+       "tooltip": "Fifteen cords are tied in gratitude and five thousand who would have died are up and working by autumn."
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "flag": "zin_ulazek_healing_hand"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Keep the best roots back until the cords are tied.",
+     "effects": [
+      {
+       "call": "zin_shared_ulazek_cord_change",
+       "args": {
+        "number": 25
+       }
+      },
+      {
+       "stability": -0.05
+      },
+      {
+       "tooltip": "Twenty-five cords are tied at once, and the households do not forget the wait."
+      }
+     ],
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "flag": "zin_ulazek_cutting_hand"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_ulazek_cords_strained"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "mothers_dispute": {
+   "n": 5,
+   "title": "A Quarrel at the Seat",
+   "picture": "generic_court",
+   "desc": "Two mothers of two covens have each tied a cord for the same household, and each swears that hers was tied first. The household has stopped paying either, and the quarrel has started to reach the other huts.",
+   "options": [
+    {
+     "name": "Let the household pay neither.",
+     "effects": [
+      {
+       "call": "zin_shared_ulazek_cord_change",
+       "args": {
+        "number": -5
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Put it to the seat.",
+     "effects": [
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_ulazek_high_mother"
+         }
+        ],
+        "then": [
+         {
+          "political_power": 50
+         },
+         {
+          "stability": -0.05
+         },
+         {
+          "tooltip": "The High Mother names the first cord. Her word settles it and the loser remembers it."
+         }
+        ],
+        "else": [
+         {
+          "stability": 0.05
+         },
+         {
+          "political_power": -25
+         },
+         {
+          "tooltip": "The ring goes round seven times and the matter is settled. It costs the mothers a month."
+         }
+        ]
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    },
+    {
+     "name": "Cut both cords and begin again.",
+     "effects": [
+      {
+       "call": "zin_shared_ulazek_cord_change",
+       "args": {
+        "number": -15
+       }
+      },
+      {
+       "stability": 0.05
+      },
+      {
+       "tooltip": "Fifteen cords are cut and the household is tied afresh."
+      }
+     ],
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_ulazek_cords_strained"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_ulazek_cords_slack"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "last_binding_decided": {
+   "n": 6,
+   "title": "The Last Binding",
+   "picture": "concord_council",
+   "desc": "The ring, the shelves, the ledger and the water are tied into one cord, and the mothers have carried it to the stones to see whether it holds. It holds, and now the ring has to decide what to do with a thing that long.",
+   "options": [
+    {
+     "name": "Hang the ledger in the ring.",
+     "effects": [
+      {
+       "flag": "zin_ulazek_ledger_hung"
+      },
+      {
+       "variable": {
+        "name": "zin_ulazek_cords",
+        "set": 60
+       }
+      },
+      {
+       "political_power": 100
+      },
+      {
+       "stability": 0.05
+      },
+      {
+       "tooltip": "The ring keeps its cords, and the Whole Cord is the realm's own."
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Sell the ledger entire to the great realm.",
+     "effects": [
+      {
+       "flag": "zin_ulazek_ledger_sold"
+      },
+      {
+       "variable": {
+        "name": "zin_ulazek_cords",
+        "set": 0
+       }
+      },
+      {
+       "building": {
+        "type": "industrial_complex",
+        "level": 2,
+        "where": "capital"
+       }
+      },
+      {
+       "equipment": {
+        "type": "zin_arms_equipment",
+        "amount": 500
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "country": "Etzurrin"
+         }
+        ],
+        "then": [
+         {
+          "non_aggression": "Aenor"
+         },
+         {
+          "opinion": {
+           "target": "Aenor",
+           "modifier": "ring_envoy",
+           "both_ways": true
+          }
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "country": "Morwelc"
+         }
+        ],
+        "then": [
+         {
+          "non_aggression": "Corogon"
+         },
+         {
+          "opinion": {
+           "target": "Corogon",
+           "modifier": "ring_envoy",
+           "both_ways": true
+          }
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "country": "Mosgul"
+         }
+        ],
+        "then": [
+         {
+          "non_aggression": "Dondor"
+         },
+         {
+          "opinion": {
+           "target": "Dondor",
+           "modifier": "ring_envoy",
+           "both_ways": true
+          }
+         }
+        ]
+       }
+      },
+      {
+       "tooltip": "The great realm takes every cord, and the ring keeps the coin and a pact of no aggression."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "country": "Austoklevo"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Burn the cords on the water.",
+     "effects": [
+      {
+       "flag": "zin_ulazek_cords_burned"
+      },
+      {
+       "variable": {
+        "name": "zin_ulazek_cords",
+        "set": 20
+       }
+      },
+      {
+       "variable": {
+        "name": "zin_ulazek_hunger",
+        "set": 0
+       }
+      },
+      {
+       "stability": 0.1
+      },
+      {
+       "tooltip": "The ring holds 20 cords and the bog is quiet, and a realm that has burned its debts is believed."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_ulazek_cords_strained"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "scripted_effects": {
+  "zin_shared_ulazek_cord_change": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Changes the cords held by zin_arg_number and keeps them between 0 and 100. A rise past the tearing point (100 cords, or 90 once the Long Cords are tied) cuts a cord in the night (event 2) once per 35 days.\nadd_to_variable = { zin_ulazek_cords = zin_arg_number }\nset_temp_variable = { zin_ulazek_snap_at = 100 }\nif = {\n\tlimit = { has_country_flag = zin_ulazek_long_cords }\n\tset_temp_variable = { zin_ulazek_snap_at = 90 }\n}\nset_temp_variable = { zin_ulazek_torn = 0 }\nif = {\n\tlimit = { check_variable = { zin_ulazek_cords > zin_ulazek_snap_at } }\n\tset_temp_variable = { zin_ulazek_torn = 1 }\n}\nif = {\n\tlimit = { check_variable = { zin_ulazek_cords < 0 } }\n\tset_variable = { zin_ulazek_cords = 0 }\n}\nif = {\n\tlimit = { check_variable = { zin_ulazek_cords > 100 } }\n\tset_variable = { zin_ulazek_cords = 100 }\n}\nif = {\n\tlimit = {\n\t\tcheck_variable = { zin_ulazek_torn = 1 }\n\t\tNOT = { has_country_flag = zin_ulazek_cord_tearing }\n\t}\n\tset_country_flag = { flag = zin_ulazek_cord_tearing days = 35 }\n\tcountry_event = zin_shared_ulazek.2\n}"
+    }
+   ]
+  },
+  "zin_shared_ulazek_hunger_change": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Changes the bog's hunger by zin_arg_number and keeps it between 0 and 100. A rise to 100 sends the bog for its own (event 3) once per 35 days.\nadd_to_variable = { zin_ulazek_hunger = zin_arg_number }\nif = {\n\tlimit = { check_variable = { zin_ulazek_hunger < 0 } }\n\tset_variable = { zin_ulazek_hunger = 0 }\n}\nif = {\n\tlimit = { check_variable = { zin_ulazek_hunger > 100 } }\n\tset_variable = { zin_ulazek_hunger = 100 }\n\tif = {\n\t\tlimit = { NOT = { has_country_flag = zin_ulazek_bog_taking } }\n\t\tset_country_flag = { flag = zin_ulazek_bog_taking days = 35 }\n\t\tcountry_event = zin_shared_ulazek.3\n\t}\n}"
+    }
+   ]
+  },
+  "zin_shared_ulazek_knot": {
+   "effects": [
+    {
+     "call": "zin_shared_ulazek_cord_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_ulazek_heron_posts"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_ulazek_cord_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_ulazek_healers_doors"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_ulazek_cord_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_ulazek_doorstep_toll"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_ulazek_cord_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_ulazek_forgive": {
+   "effects": [
+    {
+     "call": "zin_shared_ulazek_cord_change",
+     "args": {
+      "number": -20
+     }
+    }
+   ]
+  },
+  "zin_shared_ulazek_pay_bog": {
+   "effects": [
+    {
+     "call": "zin_shared_ulazek_hunger_change",
+     "args": {
+      "number": -30
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_ulazek_bog_fed"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_ulazek_hunger_change",
+        "args": {
+         "number": -10
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_ulazek_stone_circuit"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_ulazek_hunger_change",
+        "args": {
+         "number": -10
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_ulazek_work_hand": {
+   "effects": [
+    {
+     "call": "zin_shared_ulazek_cord_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_ulazek_hand_mastered"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_ulazek_cord_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_ulazek_cut_cord_rite"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_ulazek_cord_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_ulazek_call_due": {
+   "effects": [
+    {
+     "call": "zin_shared_ulazek_cord_change",
+     "args": {
+      "number": -30
+     }
+    }
+   ]
+  },
+  "zin_shared_ulazek_sell": {
+   "effects": [
+    {
+     "call": "zin_shared_ulazek_cord_change",
+     "args": {
+      "number": -25
+     }
+    },
+    {
+     "call": "zin_shared_ulazek_hunger_change",
+     "args": {
+      "number": 5
+     }
+    }
+   ]
+  }
+ },
+ "scripted_triggers": {
+  "zin_shared_ulazek_cords_30": {
+   "conditions": [
+    {
+     "raw": "# Enough cords to call on: at least 30.\ncheck_variable = { var = zin_ulazek_cords value = 30 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_ulazek_cords_60": {
+   "conditions": [
+    {
+     "raw": "# A ring that can carry a great ledger: at least 60 cords.\ncheck_variable = { var = zin_ulazek_cords value = 60 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_ulazek_cords_strained": {
+   "conditions": [
+    {
+     "raw": "# The ties are thin and the next cord may tear: at least 80 cords.\ncheck_variable = { var = zin_ulazek_cords value = 80 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_ulazek_cords_slack": {
+   "conditions": [
+    {
+     "raw": "# The hut is nearly bare: fewer than 20 cords.\ncheck_variable = { var = zin_ulazek_cords value = 20 compare = less_than }"
+    }
+   ]
+  },
+  "zin_shared_ulazek_bog_hungry": {
+   "conditions": [
+    {
+     "raw": "# The bog is asking in earnest: hunger at 60 or more.\ncheck_variable = { var = zin_ulazek_hunger value = 60 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_ulazek_bog_ravenous": {
+   "conditions": [
+    {
+     "raw": "# The bog is about to take its own: hunger at 85 or more.\ncheck_variable = { var = zin_ulazek_hunger value = 85 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_ulazek_bog_sated": {
+   "conditions": [
+    {
+     "raw": "# The bog is quiet: hunger below 30.\ncheck_variable = { var = zin_ulazek_hunger value = 30 compare = less_than }"
+    }
+   ]
+  }
+ },
+ "opinion_modifiers": {
+  "cures_at_the_door": {
+   "value": 15,
+   "decay": 0.5,
+   "name": "Cures at the Door"
+  },
+  "cord_forgiven": {
+   "value": 20,
+   "decay": 0.5,
+   "name": "A Cord Forgiven"
+  },
+  "ring_envoy": {
+   "value": 20,
+   "decay": 0.5,
+   "name": "The Ring's Envoy"
+  }
+ },
+ "ai_strategies": [
+  {
+   "country": "Etzurrin",
+   "type": "befriend",
+   "target": "Aenor",
+   "value": 40
+  },
+  {
+   "country": "Morwelc",
+   "type": "befriend",
+   "target": "Corogon",
+   "value": 40
+  },
+  {
+   "country": "Mosgul",
+   "type": "befriend",
+   "target": "Dondor",
+   "value": 40
+  },
+  {
+   "country": "Etzurrin",
+   "type": "influence",
+   "target": "Aenor",
+   "value": 20,
+   "if": [
+    {
+     "flag": "zin_ulazek_ring_closed"
+    }
+   ]
+  },
+  {
+   "country": "Morwelc",
+   "type": "influence",
+   "target": "Corogon",
+   "value": 20,
+   "if": [
+    {
+     "flag": "zin_ulazek_ring_closed"
+    }
+   ]
+  },
+  {
+   "country": "Mosgul",
+   "type": "influence",
+   "target": "Dondor",
+   "value": 20,
+   "if": [
+    {
+     "flag": "zin_ulazek_ring_closed"
+    }
+   ]
+  }
+ ],
+ "focuses": [
+  {
+   "key": "first_cord",
+   "name": "The First Cord",
+   "desc": "Every coven of [ROOT.GetName] keeps a cord for each household it serves, tied at every birth, cure and death. The mothers have never added the cords up, and a coven that does so for the first time finds that it holds more of the neighbourhood than it meant to.",
+   "icon": "necklace_deep",
+   "x": 11,
+   "y": 0,
+   "days": 35,
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "variable": {
+      "name": "zin_ulazek_cords",
+      "set": 20
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_ulazek_hunger",
+      "set": 20
+     }
+    },
+    {
+     "add_spirit": "scattered_covens"
+    },
+    {
+     "flag": "zin_ulazek_decisions_open"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "Opens the Cord-Reckoning in the decision list. Cords held (0 to 100) are favours and debts owed to the covens, and past 100 a cord is cut in the night. The bog's hunger (0 to 100) climbs with every season, and a bog at 100 takes its own."
+    }
+   ]
+  },
+  {
+   "key": "the_ring_is_called",
+   "name": "The Ring Is Called",
+   "desc": "The covens meet when the bog demands, and the bog has never kept a calendar. The mothers send a heron to every coven, which is the only summons that has ever brought them all to one place.",
+   "icon": "ring_doors",
+   "x": 2,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "first_cord"
+    ]
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Austoklevo"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "flag": "zin_ulazek_ring_called"
+    }
+   ]
+  },
+  {
+   "key": "the_doorstep_round",
+   "name": "The Doorstep Round",
+   "desc": "The mothers walk the dry paths from door to door with their bags of roots and their cords, and no door shuts on them. A cure given at a doorstep is paid in whatever the house has, and a cord is tied for the rest.",
+   "icon": "alms_bread",
+   "x": 11,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "first_cord"
+    ]
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Austoklevo"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_ulazek_cord_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_ulazek_doorstep_round"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Etzurrin"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Aenor",
+         "modifier": "cures_at_the_door",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Morwelc"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Corogon",
+         "modifier": "cures_at_the_door",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Mosgul"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Dondor",
+         "modifier": "cures_at_the_door",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Austoklevo"
+       }
+      ],
+      "then": [
+       {
+        "building": {
+         "type": "coastal_bunker",
+         "level": 1,
+         "where": "random_coastal"
+        }
+       },
+       {
+        "building": {
+         "type": "bunker",
+         "level": 1,
+         "where": "capital"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "Ten households take a cure on credit. A trading realm is spoken well of by the nearest great realm, and the isle keeps its cures at home."
+    }
+   ]
+  },
+  {
+   "key": "the_first_season",
+   "name": "The First Season",
+   "desc": "The water has drawn back from the reeds, which is how the mothers know that the bog wants something. They have always given it something, and nobody has ever written down what.",
+   "icon": "mushroom_grove",
+   "x": 20,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "first_cord"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_ulazek_bog_asked"
+    },
+    {
+     "event": {
+      "key": "bog_asks",
+      "days": 35
+     }
+    },
+    {
+     "tooltip": "The bog asks each season and the mothers answer. Opens Pay the Bog its Due in the decision list."
+    }
+   ]
+  },
+  {
+   "key": "seven_stones_set",
+   "name": "The Seven Stones",
+   "desc": "Seven black stones stand in the bog where the first seven mothers sat, and the covens now meet there by the turn of the season instead of by the bog's mood. Each stone has a name and a coven that is rude about it.",
+   "icon": "rune_stone",
+   "x": 2,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_ring_is_called"
+    ]
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Austoklevo"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "flag": "zin_ulazek_stones_set"
+    }
+   ]
+  },
+  {
+   "key": "one_mother_speaks",
+   "name": "One Mother Speaks",
+   "desc": "The ring names a High Mother, the eldest cord-keeper of the oldest coven, and her word goes to every hut without being debated first. The other mothers keep their cords and give up the quarrels, which they miss.",
+   "icon": "crown_witnesses",
+   "x": 0,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "seven_stones_set"
+    ]
+   ],
+   "mutually_exclusive": [
+    "every_mother_sits"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Mosgul"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Austoklevo"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Etzurrin"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "swap_spirit": [
+      "scattered_covens",
+      "high_mother_seat"
+     ]
+    },
+    {
+     "flag": "zin_ulazek_high_mother"
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "tooltip": "The High Mother speaks for the ring and the realm decides quickly, but a disputed seat stops every cord in the ring. The High Mother's Seat replaces the Scattered Covens."
+    }
+   ]
+  },
+  {
+   "key": "every_mother_sits",
+   "name": "Every Mother Sits",
+   "desc": "Every coven sends its eldest to the stones and none of them speaks first. Nothing is decided before the last mother has had her say, which can take until the next season, and nothing decided that way has ever been broken.",
+   "icon": "council_table",
+   "x": 4,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "seven_stones_set"
+    ]
+   ],
+   "mutually_exclusive": [
+    "one_mother_speaks"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Etzurrin"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Morwelc"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Mosgul"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "swap_spirit": [
+      "scattered_covens",
+      "ring_of_equals"
+     ]
+    },
+    {
+     "flag": "zin_ulazek_ring_equals"
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "tooltip": "Every coven keeps its voice: the realm is steadier and slower. The Ring of Equals replaces the Scattered Covens."
+    }
+   ]
+  },
+  {
+   "key": "the_bone_seat",
+   "name": "The Bone Seat",
+   "desc": "The High Mother's seat is cut from the long bones of the mothers before her, and no mother may sit on it who has not outlived her own daughters. It was finished in a month and has been argued over ever since.",
+   "icon": "silent_throne",
+   "x": 0,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "one_mother_speaks"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "event": {
+      "key": "mothers_dispute",
+      "days": 35
+     }
+    },
+    {
+     "flag": "zin_ulazek_bone_seat"
+    },
+    {
+     "tooltip": "A quarrel at the seat follows within the month."
+    }
+   ]
+  },
+  {
+   "key": "the_daughters_levy",
+   "name": "The Daughters' Levy",
+   "desc": "Every household that owes a cord sends a daughter or a son to the High Mother's hut for a season and comes home with a staff and a stiff back. The levy is called in the order of the cords, which is also the order of the debts.",
+   "icon": "levy_muster",
+   "x": 0,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_bone_seat"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_cords_30\n\tzin_shared_ulazek_cords_30 = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "add": 10,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "manpower"
+   ],
+   "effects": [
+    {
+     "manpower": 5000
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 500
+     }
+    },
+    {
+     "army_experience": 15
+    },
+    {
+     "call": "zin_shared_ulazek_cord_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "flag": "zin_ulazek_daughters_levy"
+    },
+    {
+     "tooltip": "Ten cords are paid off in service."
+    }
+   ]
+  },
+  {
+   "key": "the_heron_posts",
+   "name": "The Heron Posts",
+   "desc": "A white heron is kept at the end of every causeway, and a feather tied to its leg is the High Mother's word on its way to the next hut. A knock at a door is answered faster when the door knows who sent it.",
+   "icon": "courier_pilgrim",
+   "x": 0,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_daughters_levy"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "supply_node",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "flag": "zin_ulazek_heron_posts"
+    },
+    {
+     "tooltip": "Knock at a Door brings 5 more cords."
+    }
+   ]
+  },
+  {
+   "key": "the_round_of_voices",
+   "name": "The Round of Voices",
+   "desc": "Each mother speaks once at each stone, in the order the stones were set, and the speaking goes round seven times before a cord is cut or forgiven. It is slow, and a debtor who has been spoken for by seven mothers does not run.",
+   "icon": "hymn_choir",
+   "x": 4,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "every_mother_sits"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "stability": 0.05
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "event": {
+      "key": "mothers_dispute",
+      "days": 35
+     }
+    },
+    {
+     "flag": "zin_ulazek_round_of_voices"
+    },
+    {
+     "tooltip": "Forgive a Household also steadies the realm. A quarrel at the seat follows within the month."
+    }
+   ]
+  },
+  {
+   "key": "the_coven_hosts",
+   "name": "The Coven Hosts",
+   "desc": "Every coven keeps a host of its own under its own mother's bone-bead banner, and the hosts muster at the stones in the order the stones were set. They are slow to gather and slower to leave, and an enemy that has met one has usually met them all.",
+   "icon": "spear_levy",
+   "x": 4,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_round_of_voices"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_bog_calm\n\tNOT = { zin_shared_ulazek_bog_ravenous = yes }\n}"
+    }
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "add": 10,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 500
+     }
+    },
+    {
+     "army_experience": 15
+    },
+    {
+     "flag": "zin_ulazek_coven_hosts"
+    }
+   ]
+  },
+  {
+   "key": "the_stone_circuit",
+   "name": "The Stone Circuit",
+   "desc": "Each season every coven walks the seven stones in turn with a bowl of the first reeds, and the bog has learned to expect it. A circuit walked on time quiets the water for a month.",
+   "icon": "ward_circle",
+   "x": 4,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_coven_hosts"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_ulazek_hunger_change",
+     "args": {
+      "number": -15
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_wards"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_ulazek_stone_circuit"
+    },
+    {
+     "tooltip": "The bog's hunger falls by 15, and Pay the Bog its Due takes 10 more hunger away."
+    }
+   ]
+  },
+  {
+   "key": "the_ring_closed",
+   "name": "The Ring Closed",
+   "desc": "The seven stones are walked, the seven mothers have spoken and the last cord of the last hut is tied into the ring. [ROOT.GetName] sends its first envoy beyond the reeds, carrying a cord, and the great realm over the water has to decide whether to take it.",
+   "icon": "concord_circle",
+   "x": 2,
+   "y": 7,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_heron_posts",
+     "the_stone_circuit"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_bog_calm\n\tNOT = { zin_shared_ulazek_bog_ravenous = yes }\n}"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Austoklevo"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 75
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_wards"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_ulazek_ring_closed"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Etzurrin"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Aenor"
+       },
+       {
+        "opinion": {
+         "target": "Aenor",
+         "modifier": "ring_envoy",
+         "both_ways": true
+        }
+       },
+       {
+        "tooltip": "The envoy of the ring is received: a pact of no aggression with the nearest great realm."
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Morwelc"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Corogon"
+       },
+       {
+        "opinion": {
+         "target": "Corogon",
+         "modifier": "ring_envoy",
+         "both_ways": true
+        }
+       },
+       {
+        "tooltip": "The envoy of the ring is received: a pact of no aggression with the nearest great realm."
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Mosgul"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Dondor"
+       },
+       {
+        "opinion": {
+         "target": "Dondor",
+         "modifier": "ring_envoy",
+         "both_ways": true
+        }
+       },
+       {
+        "tooltip": "The envoy of the ring is received: a pact of no aggression with the nearest great realm."
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Austoklevo"
+       }
+      ],
+      "then": [
+       {
+        "building": {
+         "type": "coastal_bunker",
+         "level": 2,
+         "where": "random_coastal"
+        }
+       },
+       {
+        "building": {
+         "type": "bunker",
+         "level": 2,
+         "where": "capital"
+        }
+       },
+       {
+        "tooltip": "The isle receives no envoys and sends none: its causeways are walled instead."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_cure_shelf",
+   "name": "The Cure-Shelf",
+   "desc": "Every hut keeps a shelf of dried roots, bone-dust and bog-moss in jars with a string round each neck, and the string tells the mother what the jar is for. The shelves were never written down, and the mothers are beginning to see that this was a mistake.",
+   "icon": "healer_herbs",
+   "x": 8,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_doorstep_round"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "call": "zin_shared_ulazek_cord_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "flag": "zin_ulazek_cure_shelf"
+    },
+    {
+     "tooltip": "Ten more households owe a cord for a jar taken home."
+    }
+   ]
+  },
+  {
+   "key": "the_healing_hand",
+   "name": "The Hand That Heals",
+   "desc": "The mothers choose which of their two hands to lift first, and the realm's cures go out under the left one: no price named, no cord cut, and a household that has been cured remembers who stood in the door.",
+   "icon": "miracle_light",
+   "x": 6,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_cure_shelf"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_cutting_hand"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Morwelc"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Etzurrin"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Austoklevo"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "add_spirit": "healing_hand"
+    },
+    {
+     "flag": "zin_ulazek_healing_hand"
+    },
+    {
+     "flag": "zin_ulazek_hand_chosen"
+    },
+    {
+     "call": "zin_shared_ulazek_cord_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "Work the Hand in the decision list heals: recruits come back to the realm and every cured household owes a cord. The Healing Hand is added."
+    }
+   ]
+  },
+  {
+   "key": "the_cutting_hand",
+   "name": "The Hand That Cuts",
+   "desc": "A mother who can tie a cord can cut one, and a household that knows she will does not need to be told twice. The realm's cures go out under the right hand, and every debt in the ring is paid on the day it falls due.",
+   "icon": "potent_blade",
+   "x": 10,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_cure_shelf"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_healing_hand"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "country": "Austoklevo"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Mosgul"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Morwelc"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "add_spirit": "cutting_hand"
+    },
+    {
+     "flag": "zin_ulazek_cutting_hand"
+    },
+    {
+     "flag": "zin_ulazek_hand_chosen"
+    },
+    {
+     "call": "zin_shared_ulazek_cord_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "Work the Hand in the decision list cuts: the realm gains experience and fear, and every threatened household owes a cord. The Cutting Hand is added."
+    }
+   ]
+  },
+  {
+   "key": "doorstep_healers",
+   "name": "Healers at Every Door",
+   "desc": "A healer is posted at the end of every causeway with a bag of roots and a bell, and a household that rings the bell is attended before the cord is spoken of. The first winter of it cost the covens a great deal of root and bought them a long memory.",
+   "icon": "birth_rolls",
+   "x": 6,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_healing_hand"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "manpower"
+   ],
+   "effects": [
+    {
+     "manpower": 5000
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_ulazek_healers_doors"
+    },
+    {
+     "tooltip": "Knock at a Door brings 5 more cords."
+    }
+   ]
+  },
+  {
+   "key": "the_fever_year",
+   "name": "The Fever Year",
+   "desc": "A fever comes up the river with the spring boats, and by the third day every cord in the hut is a cure that somebody needs by morning. The mothers have a month to decide what the fever is worth.",
+   "icon": "censer",
+   "x": 6,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "doorstep_healers"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_cords_30\n\tzin_shared_ulazek_cords_30 = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event": "fever_year"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_granaries"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_ulazek_fever_year_known"
+    }
+   ]
+  },
+  {
+   "key": "the_drying_halls",
+   "name": "The Drying Halls",
+   "desc": "Long halls of reed and peat-brick stand over the water, hung with roots and moss in rows and tended in shifts, so that the realm has a cure on the shelf when the fever comes instead of after.",
+   "icon": "granary",
+   "x": 6,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_fever_year"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "swap_spirit": [
+      "healing_hand",
+      "healing_hand_2"
+     ]
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_granaries"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_ulazek_drying_halls"
+    },
+    {
+     "tooltip": "The Healers' Fame replaces the Healing Hand."
+    }
+   ]
+  },
+  {
+   "key": "the_red_thread",
+   "name": "A Red Thread in Every Hut",
+   "desc": "A red thread is tied beside the debt-cord in every hut, so that a household can see at a glance what comes next. Few have ever needed to look twice.",
+   "icon": "eye_watchful",
+   "x": 10,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_cutting_hand"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_ulazek_cord_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "army_experience": 15
+    },
+    {
+     "flag": "zin_ulazek_red_thread"
+    },
+    {
+     "tooltip": "Fifteen households pay early, and every neighbour has heard why."
+    }
+   ]
+  },
+  {
+   "key": "the_cut_cord_rite",
+   "name": "The Rite of the Cut Cord",
+   "desc": "The mothers cut one cord in front of the whole ring, so that nobody in the ring has to be told what a cut cord does. The cord was the rope of a man who had been warned three times, and nothing has been said about what happened to him.",
+   "icon": "glyph_fading",
+   "x": 10,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_red_thread"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_cords_30\n\tzin_shared_ulazek_cords_30 = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_wards"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 500
+     }
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "call": "zin_shared_ulazek_cord_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "flag": "zin_ulazek_cut_cord_rite"
+    },
+    {
+     "tooltip": "Ten cords are cut before the ring, and Work the Hand brings 5 more cords."
+    }
+   ]
+  },
+  {
+   "key": "the_hexed_ground",
+   "name": "Hexed Ground",
+   "desc": "Along the edge of the dry ground the mothers wind black cords round stakes and say a name over each, and an army that crosses the line finds that the ground has been told about it. The line holds until the cords rot, and the cords are renewed every spring.",
+   "icon": "storm_veil",
+   "x": 10,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_cut_cord_rite"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "add": 10,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "swap_spirit": [
+      "cutting_hand",
+      "cutting_hand_2"
+     ]
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "coastal_bunker",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "flag": "zin_ulazek_hexed_ground"
+    },
+    {
+     "tooltip": "The Hexed Line replaces the Cutting Hand."
+    }
+   ]
+  },
+  {
+   "key": "the_doorstep_court",
+   "name": "The Doorstep Court",
+   "desc": "A realm that has learned to heal and to cut is sent for by every house within a week's wade, and the mothers now sit on the doorstep to hear who is owed what. A court of old women with cord-bags is slower than a king's bench and has never once been bribed.",
+   "icon": "scroll_sealed",
+   "x": 8,
+   "y": 7,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_drying_halls",
+     "the_hexed_ground"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_cords_60\n\tzin_shared_ulazek_cords_60 = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 75
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 500
+     }
+    },
+    {
+     "flag": "zin_ulazek_hand_mastered"
+    },
+    {
+     "tooltip": "Work the Hand brings 5 more cords and 25 more authority: a hand that has healed or cut for years is believed."
+    }
+   ]
+  },
+  {
+   "key": "the_cord_hut",
+   "name": "The Cord-Hut",
+   "desc": "A low hut on stilts where the cords of every household hang from the rafters in bundles, one bundle to a hearth, and the old woman who keeps it can find any of them in the dark. Nobody has ever asked her what they are worth.",
+   "icon": "ledger_coins",
+   "x": 14,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_doorstep_round"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_ulazek_cord_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "flag": "zin_ulazek_cord_hut"
+    }
+   ]
+  },
+  {
+   "key": "the_first_count",
+   "name": "The First Count",
+   "desc": "For the first time the bundles are taken down, counted and laid out on the floor by hearth and by debt, and the mothers stand round and look at what they hold. It is a good deal more than they thought, and what to do about it is the question the Reckoning exists to ask.",
+   "icon": "book_lore",
+   "x": 14,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_cord_hut"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "call": "zin_shared_ulazek_cord_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "Opens the three ways of the Reckoning: collecting cords, forgiving them and selling them."
+    }
+   ]
+  },
+  {
+   "key": "the_doorstep_toll",
+   "name": "The Doorstep Toll",
+   "desc": "Every cure now carries a toll, tied into the cord at the door and read out when the cord is collected. The mothers say that a toll tells a household what a cure is worth, and the households say what they think.",
+   "icon": "charter_wall",
+   "x": 12,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_first_count"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Mosgul"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Austoklevo"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_ulazek_cord_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "call": "zin_shared_ulazek_hunger_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "flag": "zin_ulazek_doorstep_toll"
+    },
+    {
+     "tooltip": "Knock at a Door brings 5 more cords. The bog is jealous of tolls: its hunger rises by 5."
+    }
+   ]
+  },
+  {
+   "key": "the_long_cords",
+   "name": "The Long Cords",
+   "desc": "A cord is tied a second time at its far end and handed to a household in the next valley, which now owes the first valley's debt as well as its own. The ring holds more than it ever has, and the ties are growing thin where they cross.",
+   "icon": "lantern_chain",
+   "x": 12,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_doorstep_toll"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_cords_30\n\tzin_shared_ulazek_cords_30 = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Mosgul"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "check": "zin_shared_ulazek_cords_strained"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_ulazek_cord_change",
+     "args": {
+      "number": 20
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_ulazek_long_cords"
+    },
+    {
+     "tooltip": "A ring of long cords tears at 90 cords instead of 100."
+    }
+   ]
+  },
+  {
+   "key": "the_slack_loop",
+   "name": "The Slack Loop",
+   "desc": "A cord tied slack gives way before it breaks, and a debtor who knows that sleeps well and pays on time. The mothers hand a slack loop to every household that has paid twice, and are surprised how little it costs them.",
+   "icon": "olive_branch",
+   "x": 14,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_first_count"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "check": "zin_shared_ulazek_cords_strained"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Morwelc"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_ulazek_cord_change",
+     "args": {
+      "number": -15
+     }
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Etzurrin"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Aenor",
+         "modifier": "cord_forgiven",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Morwelc"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Corogon",
+         "modifier": "cord_forgiven",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Mosgul"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Dondor",
+         "modifier": "cord_forgiven",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "flag": "zin_ulazek_slack_loop"
+    },
+    {
+     "tooltip": "Forgive a Household also brings authority to the ring."
+    }
+   ]
+  },
+  {
+   "key": "the_jubilee_of_cords",
+   "name": "The Jubilee of Cords",
+   "desc": "Once in a long while the mothers take down a whole season's cords and burn them at the stones, and every household walks home owing nothing. It is the only day of the year when a mother is thanked, and she is advised not to expect it twice.",
+   "icon": "sun_flowers",
+   "x": 14,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_slack_loop"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "spirit": "cut_cords"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_ulazek_cord_change",
+     "args": {
+      "number": -30
+     }
+    },
+    {
+     "stability": 0.1
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "cut_cords"
+       },
+       {
+        "flag": "zin_ulazek_was_scattered"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "cut_cords",
+         "scattered_covens"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "cut_cords"
+       },
+       {
+        "flag": "zin_ulazek_was_high"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "cut_cords",
+         "high_mother_seat"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "cut_cords"
+       },
+       {
+        "flag": "zin_ulazek_was_ring"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "cut_cords",
+         "ring_of_equals"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "flag": "zin_ulazek_jubilee"
+    },
+    {
+     "tooltip": "A burned season mends a cut cord: the Cut Cords are replaced by the seat the ring held before."
+    }
+   ]
+  },
+  {
+   "key": "the_cord_fair",
+   "name": "The Cord Fair",
+   "desc": "Once a year on the shore the covens lay cords out on trestles beside the dried fish, and strangers come to buy a debt they will never have to collect. The cords sell better with a name tied to them, and the mothers have learned to tie a name that sounds frightening.",
+   "icon": "market_stalls",
+   "x": 16,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_first_count"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_hand_chosen\n\thas_country_flag = zin_ulazek_hand_chosen\n}"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "country": "Austoklevo"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Etzurrin"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 75
+    },
+    {
+     "call": "zin_shared_ulazek_cord_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "flag": "zin_ulazek_cord_fair"
+    },
+    {
+     "tooltip": "Opens Sell a Cord in the decision list."
+    }
+   ]
+  },
+  {
+   "key": "the_bought_debts",
+   "name": "Debts Bought and Sold",
+   "desc": "A buyer who has bought one cord comes back for ten, and the buyer's buyer writes to ask who holds the rest. The coin pays for an armoury behind the cord-hut and for a great many roots.",
+   "icon": "coin_chest",
+   "x": 16,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_cord_fair"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "country": "Austoklevo"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_ulazek_bought_debts"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Austoklevo"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_ulazek_cord_change",
+        "args": {
+         "number": 15
+        }
+       },
+       {
+        "building": {
+         "type": "bunker",
+         "level": 1,
+         "where": "capital"
+        }
+       },
+       {
+        "tooltip": "The isle sells nothing abroad: fifteen households more are tied at home."
+       }
+      ],
+      "else": [
+       {
+        "building": {
+         "type": "arms_factory",
+         "level": 1,
+         "where": "capital"
+        }
+       },
+       {
+        "equipment": {
+         "type": "zin_arms_equipment",
+         "amount": 500
+        }
+       },
+       {
+        "political_power": 50
+       },
+       {
+        "tooltip": "Sell a Cord brings in 25 more authority."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_ledger_read",
+   "name": "The Ledger Read",
+   "desc": "The mothers read the whole Reckoning aloud at the stones, hearth by hearth, from the first cord to the latest, and nobody leaves until it is done. It takes nine days and tells everyone present exactly who owes whom.",
+   "icon": "scroll_treaty",
+   "x": 14,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_long_cords",
+     "the_jubilee_of_cords",
+     "the_bought_debts"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_cords_30\n\tzin_shared_ulazek_cords_30 = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 50
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_ulazek_ledger_open"
+    },
+    {
+     "tooltip": "Opens Call a Cord Due in the decision list."
+    }
+   ]
+  },
+  {
+   "key": "the_whole_ledger",
+   "name": "The Whole Ledger",
+   "desc": "Every hearth of [ROOT.GetName] and a good many beyond its reeds are now on a cord in the hut, and the Reckoning is read once a year before anyone who cares to listen. A realm that has been counted this closely has stopped being surprised by itself.",
+   "icon": "seal_royal",
+   "x": 14,
+   "y": 7,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_ledger_read"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_cords_calm\n\tNOT = { zin_shared_ulazek_cords_strained = yes }\n}"
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 100
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_ulazek_whole_ledger"
+    },
+    {
+     "tooltip": "Call a Cord Due also brings 25 authority and 5000 more recruits."
+    }
+   ]
+  },
+  {
+   "key": "the_water_line",
+   "name": "The Water Line",
+   "desc": "The mothers drive a row of reed stakes along the edge of the dry ground and note which stakes the water reaches in which season. A bog that comes to the same stake twice can be asked for less than it asks.",
+   "icon": "harbour_lake",
+   "x": 20,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_first_season"
+    ]
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Austoklevo"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_granaries"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "call": "zin_shared_ulazek_hunger_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "flag": "zin_ulazek_water_line"
+    },
+    {
+     "tooltip": "The bog's hunger falls by 10 as the mothers learn where it reaches."
+    }
+   ]
+  },
+  {
+   "key": "feed_the_bog",
+   "name": "Feed the Bog",
+   "desc": "The mothers agree on a tithe: a bowl of the first reed, a sack of dried root and one name, each season, set out at the water's edge by the youngest of the ring. The bog has never accepted less than the tithe and has never once asked for more when it was paid on time.",
+   "icon": "feast_table",
+   "x": 18,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_water_line"
+    ]
+   ],
+   "mutually_exclusive": [
+    "starve_the_bog"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Etzurrin"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Morwelc"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Austoklevo"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "add_spirit": "bog_tithe"
+    },
+    {
+     "flag": "zin_ulazek_bog_fed"
+    },
+    {
+     "call": "zin_shared_ulazek_hunger_change",
+     "args": {
+      "number": -15
+     }
+    },
+    {
+     "tooltip": "Pay the Bog its Due takes 10 more hunger away. The Bog's Tithe is added."
+    }
+   ]
+  },
+  {
+   "key": "starve_the_bog",
+   "name": "Starve the Bog",
+   "desc": "A mother who has fed the water for forty years announces that it will have nothing, and sits down on the bank to see what happens. What happens is that the bog gets hungry, and everything that walks into it gets hungrier still.",
+   "icon": "ashen_waste",
+   "x": 22,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_water_line"
+    ]
+   ],
+   "mutually_exclusive": [
+    "feed_the_bog"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "country": "Austoklevo"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Mosgul"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Etzurrin"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "add_spirit": "hungry_bog"
+    },
+    {
+     "flag": "zin_ulazek_bog_starved"
+    },
+    {
+     "call": "zin_shared_ulazek_hunger_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "tooltip": "The bog is no longer paid and no longer polite, and Pay the Bog its Due leaves the decision list. The Hungry Bog is added."
+    }
+   ]
+  },
+  {
+   "key": "the_dues_roll",
+   "name": "The Dues Roll",
+   "desc": "The ring writes down which coven gives what, and in which season, so that no mother can say that the bog's due was somebody else's turn. The roll is cut into a bone and hung at the stones where the bog can read it.",
+   "icon": "heir_rolls",
+   "x": 18,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "feed_the_bog"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_seat_named\n\tOR = {\n\t\thas_country_flag = zin_ulazek_high_mother\n\t\thas_country_flag = zin_ulazek_ring_equals\n\t}\n}"
+    }
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_ulazek_hunger_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_granaries"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_ulazek_dues_roll"
+    },
+    {
+     "tooltip": "The roll is shared out: Pay the Bog its Due no longer costs a name."
+    }
+   ]
+  },
+  {
+   "key": "peat_and_reed",
+   "name": "Peat and Reed",
+   "desc": "A bog that is fed lets its peat be cut and its reeds be gathered in a ring round the dry ground, and a ring that is paid on time gives a great deal more than it takes. The covens have started to sell what the bog gives them to people who do not ask how it was paid for.",
+   "icon": "timber_mill",
+   "x": 18,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_dues_roll"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_granaries"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "flag": "zin_ulazek_peat_reed"
+    }
+   ]
+  },
+  {
+   "key": "the_bog_road",
+   "name": "The Bog Road",
+   "desc": "A road of black planks floats on the bog from the stones to the first dry ground, and the water has been asked and has agreed to let it stay. It carries peat out and the mothers in, and nothing else is allowed on it.",
+   "icon": "roads_paved",
+   "x": 18,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "peat_and_reed"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "swap_spirit": [
+      "bog_tithe",
+      "bog_tithe_2"
+     ]
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "supply_node",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "flag": "zin_ulazek_bog_road"
+    },
+    {
+     "tooltip": "The Bog's Gift replaces the Bog's Tithe."
+    }
+   ]
+  },
+  {
+   "key": "the_dry_bowl",
+   "name": "The Dry Bowl",
+   "desc": "The bowl at the water's edge stays empty through a whole season, and the mothers say nothing about it at the stones. Children are told not to walk to the water in the evening, and most of them have stopped asking why.",
+   "icon": "lone_sword",
+   "x": 22,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "starve_the_bog"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_ulazek_hunger_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "flag": "zin_ulazek_dry_bowl"
+    },
+    {
+     "tooltip": "The bog's hunger rises by 15."
+    }
+   ]
+  },
+  {
+   "key": "the_drowned_ground",
+   "name": "The Drowned Ground",
+   "desc": "A hungry bog takes back the ground it lent. A causeway goes first, then a field, then the water laps at the third day's march, and the mothers watch the line and say that the stakes are being moved by something that is not them.",
+   "icon": "shipwreck",
+   "x": 22,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_dry_bowl"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_bog_hungry\n\tzin_shared_ulazek_bog_hungry = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "add": 10,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_ulazek_hunger_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "coastal_bunker",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 500
+     }
+    },
+    {
+     "flag": "zin_ulazek_drowned_ground"
+    },
+    {
+     "tooltip": "The bog takes back ground and its hunger rises by 10."
+    }
+   ]
+  },
+  {
+   "key": "the_waiting_water",
+   "name": "The Waiting Water",
+   "desc": "The water now stands at the foot of every road into the realm and does not move, and an army that stops to look at it has already lost a day. The mothers do not go near it themselves; they send other people's daughters.",
+   "icon": "fort_wall",
+   "x": 22,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_drowned_ground"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "add": 10,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "swap_spirit": [
+      "hungry_bog",
+      "hungry_bog_2"
+     ]
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_walls"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_ulazek_waiting_water"
+    },
+    {
+     "tooltip": "The Waiting Water replaces the Hungry Bog. A bog at 100 hunger still takes its own."
+    }
+   ]
+  },
+  {
+   "key": "the_bogs_bargain",
+   "name": "The Bog's Bargain",
+   "desc": "After a hundred seasons of asking, the bog is asked what it wants, and for the first time in the memory of the covens it answers. What it says is written on a bone and hung where only the mothers can reach it, and nobody on the bank has been told the price.",
+   "icon": "black_compact",
+   "x": 20,
+   "y": 7,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_bog_road",
+     "the_waiting_water"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_bog_calm\n\tNOT = { zin_shared_ulazek_bog_ravenous = yes }\n}"
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_ulazek_bog_bargain"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_ulazek_bog_fed"
+       }
+      ],
+      "then": [
+       {
+        "variable": {
+         "name": "zin_ulazek_hunger",
+         "set": 20
+        }
+       },
+       {
+        "research": {
+         "categories": [
+          "zin_cat_granaries"
+         ],
+         "bonus": 1,
+         "uses": 1
+        }
+       },
+       {
+        "building": {
+         "type": "industrial_complex",
+         "level": 1,
+         "where": "capital"
+        }
+       },
+       {
+        "political_power": 75
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_ulazek_bog_starved"
+       }
+      ],
+      "then": [
+       {
+        "variable": {
+         "name": "zin_ulazek_hunger",
+         "set": 50
+        }
+       },
+       {
+        "building": {
+         "type": "bunker",
+         "level": 2,
+         "where": "capital"
+        }
+       },
+       {
+        "army_experience": 25
+       },
+       {
+        "political_power": 50
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "The bog asks every 210 days instead of 140, and it has named what it wants."
+    }
+   ]
+  },
+  {
+   "key": "the_last_binding",
+   "name": "The Last Binding",
+   "desc": "The ring, the shelves, the ledger and the bog are tied into one cord, and the mothers carry it to the stones to see whether it holds. Nothing so long has been tied before, and the mothers have asked that nobody be told what it is for.",
+   "icon": "alliance_rings",
+   "x": 11,
+   "y": 8,
+   "days": 140,
+   "prerequisite": [
+    [
+     "the_doorstep_court"
+    ],
+    [
+     "the_whole_ledger"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_ring_closed\n\thas_country_flag = zin_ulazek_ring_closed\n}"
+    },
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_bog_bargain\n\thas_country_flag = zin_ulazek_bog_bargain\n}"
+    },
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ulazek_tip_cords_60\n\tzin_shared_ulazek_cords_60 = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "high_mother_seat"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "high_mother_seat",
+         "whole_cord"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "ring_of_equals"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "ring_of_equals",
+         "whole_cord"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "cut_cords"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "cut_cords",
+         "whole_cord"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "scattered_covens"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "scattered_covens",
+         "whole_cord"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "event": {
+      "key": "last_binding_decided",
+      "days": 35
+     }
+    },
+    {
+     "flag": "zin_ulazek_last_binding"
+    },
+    {
+     "tooltip": "The Whole Cord replaces the realm's ring spirit, and the mothers decide what becomes of the Reckoning."
+    }
+   ]
+  }
+ ]
+}

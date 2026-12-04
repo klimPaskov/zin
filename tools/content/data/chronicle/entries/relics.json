@@ -1,0 +1,912 @@
+{
+  "category": "relics",
+  "entries": [
+    {
+      "id": 1101,
+      "key": "glo",
+      "title": "Glo",
+      "short": null,
+      "title_after": null,
+      "subtitle": "Fourth Age · Relic",
+      "plate": {
+        "subject": "a green crystal glowing before a dark throne"
+      },
+      "unlock": "start",
+      "parts": [
+        {
+          "when": "start",
+          "paragraphs": [
+            {
+              "text": "In the far north of the Cold Lands, in the Castle of Yeldenne by the small town of that name, the Great Spirit Horos keeps Glo, a crystal of old and holy power. He has guarded it through the ages, and it is said to hold part of the power of Glernaen, the New God of Power and Wisdom and the mightiest of the twelve main New Gods.",
+              "status": "established",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Castle of Yeldenne and Glo.md",
+                  "section": "Castle Yeldenne and Glo",
+                  "sha256": "f3b43d95a1687d46ccfbe3964bd9fc892e106bb19d655ecef4a267587e2376b8"
+                },
+                {
+                  "note": "03 - Figures/Glernaen.md",
+                  "section": "Glernaen",
+                  "sha256": "3812b1397daba6116ff3ae4668c3c14382c9ec1e02c77de909408a00e72fde31"
+                }
+              ]
+            },
+            {
+              "text": "The green crystal shines before the throne of Horos in his cold hall. Horos is an enormous knight in yellow-green armour, with branching points on his helm, blue eyes that glow in the shadow and a great blue sword. Beneath the castle lie old halls whose name the chronicles of men do not record.",
+              "status": "established",
+              "sources": [
+                {
+                  "note": "03 - Figures/Horos.md",
+                  "section": "Horos",
+                  "sha256": "d15bfa3ff4f536dff4002b7e194b2260e73b2a88cdafa999fc99f510bcdb1197"
+                },
+                {
+                  "note": "08 - Artifacts/Castle of Yeldenne and Glo.md",
+                  "section": "Castle Yeldenne and Glo",
+                  "sha256": "f3b43d95a1687d46ccfbe3964bd9fc892e106bb19d655ecef4a267587e2376b8"
+                }
+              ]
+            },
+            {
+              "text": "The tales say that Glo is entrusted only to the worthy and cannot be taken merely by holding the castle, and that Horos has turned away every claimant who sought it for conquest. It is wanted all the same: Volgan desires it, and the Golden Cause holds that it must be kept safe. No chronicle tells where Glo came from or how far its power reaches.",
+              "status": "mixed",
+              "note": "Glo’s guardian and the rival desires for it are established; the rule that only a worthy bearer may hold it is a working rule.",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Castle of Yeldenne and Glo.md",
+                  "section": "Castle Yeldenne and Glo",
+                  "sha256": "f3b43d95a1687d46ccfbe3964bd9fc892e106bb19d655ecef4a267587e2376b8"
+                },
+                {
+                  "note": "06 - Politics/Kingdoms Factions and Conflicts.md",
+                  "section": "The artifact conflict",
+                  "sha256": "1c527af4dbc9400806524d26fc6259d4dfa8fea75c9f318e2ca4e6312bd78580"
+                },
+                {
+                  "note": "07 - History/The Campaign of 4A 1748.md",
+                  "section": "Where history can turn",
+                  "sha256": "f966406e49cf9c07c43ee6b5e58d421f9cba5bd818a63f0bbbefecd68dddbb7d"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "when": "F:zin_horos_dead, S>=8",
+          "paragraphs": [
+            {
+              "text": "Glo was never an ornament of the throne. It was the heart of Horos himself, the living crystal at the core of the guardian’s existence, and the power of Glernaen that it carried was a power entrusted to him. When Horos died, his form crumbled to dust.",
+              "status": "established",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Castle of Yeldenne and Glo.md",
+                  "section": "Castle Yeldenne and Glo",
+                  "sha256": "f3b43d95a1687d46ccfbe3964bd9fc892e106bb19d655ecef4a267587e2376b8"
+                },
+                {
+                  "note": "03 - Figures/Horos.md",
+                  "section": "Horos",
+                  "sha256": "d15bfa3ff4f536dff4002b7e194b2260e73b2a88cdafa999fc99f510bcdb1197"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "when": "F:zin_horos_dead, S>=8, heir, F:zin_glo_with_einar",
+          "paragraphs": [
+            {
+              "text": "Glo passed to Einar, the first claimant whom the guardian’s power would willingly trust with it. Freed from its old bond to the castle, the crystal goes where its bearer goes, and part of Glernaen’s power goes with him.",
+              "status": "established",
+              "sources": [
+                {
+                  "note": "03 - Figures/Horos.md",
+                  "section": "Horos",
+                  "sha256": "d15bfa3ff4f536dff4002b7e194b2260e73b2a88cdafa999fc99f510bcdb1197"
+                },
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "VII. The hall of Horos",
+                  "sha256": "01eb3a27d00939c4a1d36c26f55e1abb6fda6dff205d217b55c8028afafad5c3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "when": "F:zin_einar_restored, F:zin_horos_dead, S>=8, heir",
+          "paragraphs": [
+            {
+              "text": "When Einar fell before Volgan in the last war, Glo became the bridge of the gods. Through the heart of Horos, which already carried Glernaen’s power, the New Gods each offered a measured part of their own, and they restored Einar to life. The chronicles hold that this was a gift the gods could not simply repeat.",
+              "status": "mixed",
+              "note": "Glo as the bridge through which the New Gods restored Einar is established; that the gift cannot be repeated is proposed.",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Castle of Yeldenne and Glo.md",
+                  "section": "Castle Yeldenne and Glo",
+                  "sha256": "f3b43d95a1687d46ccfbe3964bd9fc892e106bb19d655ecef4a267587e2376b8"
+                },
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "XI. The gathering of the New Gods",
+                  "sha256": "687d4c47882d4faa9e3a5b2a59e43a0367306e250337366b0dca343fb3be8eab"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "when": "F:zin_horos_sword_broken, F:zin_horos_dead, S>=8, heir",
+          "paragraphs": [
+            {
+              "text": "When the Great Spirit Kusven, Zol’s most loyal servant, crushed the blue sword of Horos, Glo’s power did not leave the shards, and one fragment that still carried it wounded the servant. How much of Glo’s power remains after the breaking of the sword is not known.",
+              "status": "established",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Castle of Yeldenne and Glo.md",
+                  "section": "Castle Yeldenne and Glo",
+                  "sha256": "f3b43d95a1687d46ccfbe3964bd9fc892e106bb19d655ecef4a267587e2376b8"
+                },
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "Follow-up decisions and potential improvements",
+                  "sha256": "73f4db68611de753c26e502cb9eebfe839eb9d0c9fe4ca3bac4555648be7f12c"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "when": "F:zin_glo_sealed",
+          "paragraphs": [
+            {
+              "text": "Horos was slain in his hall before a worthy bearer came. Dying, he bound Glo to the empty hall, and the crystal stays there under his last seal, which no unworthy hand can open.",
+              "status": "proposed",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Castle of Yeldenne and Glo.md",
+                  "section": "Castle Yeldenne and Glo",
+                  "sha256": "f3b43d95a1687d46ccfbe3964bd9fc892e106bb19d655ecef4a267587e2376b8"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "when": "F:zin_glo_dimmed",
+          "paragraphs": [
+            {
+              "text": "A dark power that held the sealed hall defiled the seal, and the light of Glo went out. The crystal still lies in the Castle of Yeldenne, but nobody can use it now, and no one who sought it for conquest ever held it.",
+              "status": "proposed",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Castle of Yeldenne and Glo.md",
+                  "section": "Castle Yeldenne and Glo",
+                  "sha256": "f3b43d95a1687d46ccfbe3964bd9fc892e106bb19d655ecef4a267587e2376b8"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "horos",
+        "glernaen",
+        "castle_yeldenne",
+        "blue_sword"
+      ],
+      "secrets": [
+        "glo",
+        "heir",
+        "story"
+      ]
+    },
+    {
+      "id": 1102,
+      "key": "blue_sword",
+      "title": "The Blue Sword of Horos",
+      "short": "The Blue Sword",
+      "title_after": null,
+      "subtitle": "Fourth Age · Relic",
+      "plate": {
+        "subject": "a huge blue blade across a stone table"
+      },
+      "unlock": "start",
+      "parts": [
+        {
+          "when": "start",
+          "paragraphs": [
+            {
+              "text": "Horos, the Great Spirit who keeps the Castle of Yeldenne in the Cold Lands, carries a large blue magical sword. Those who have seen him describe an enormous knight in yellow-green armour holding a blade too great for any man to wield.",
+              "status": "established",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Horos Sword.md",
+                  "section": "Horos's Blue Sword",
+                  "sha256": "7d6fba6d976cd7c37f06605730d68fcad8096e557390787868f839b85f0995f9"
+                },
+                {
+                  "note": "03 - Figures/Horos.md",
+                  "section": "Horos",
+                  "sha256": "d15bfa3ff4f536dff4002b7e194b2260e73b2a88cdafa999fc99f510bcdb1197"
+                }
+              ]
+            },
+            {
+              "text": "No chronicle records how the sword was made. The tales of the Cold Lands hold that Glernaen’s power runs in the blade as it runs in the crystal that Horos keeps.",
+              "status": "mixed",
+              "note": "The sword carrying Glernaen’s power is established; the Cold Lands tale is proposed framing.",
+              "sources": [
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "VII. The hall of Horos",
+                  "sha256": "01eb3a27d00939c4a1d36c26f55e1abb6fda6dff205d217b55c8028afafad5c3"
+                },
+                {
+                  "note": "03 - Figures/Glernaen.md",
+                  "section": "Glernaen",
+                  "sha256": "3812b1397daba6116ff3ae4668c3c14382c9ec1e02c77de909408a00e72fde31"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "when": "F:zin_einar_returned, F:zin_glo_with_einar, heir",
+          "paragraphs": [
+            {
+              "text": "The sword of Horos passed to Einar with Glo. In the last war Einar came down from a dragon’s back and drove it into the earth, and a wave of Glernaen’s power broke the magic that sustained a whole front of Zol’s dead. Unlike ordinary weapons, the blade could end them for good.",
+              "status": "established",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Horos Sword.md",
+                  "section": "Horos's Blue Sword",
+                  "sha256": "7d6fba6d976cd7c37f06605730d68fcad8096e557390787868f839b85f0995f9"
+                },
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "X. The return of the king without a kingdom",
+                  "sha256": "2000241f74401d724b5983877cf5034ae3acfc7fcf97f3c576c405bf3faa38f9"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "when": "F:zin_volgan_body_destroyed, F:zin_einar_restored, heir",
+          "paragraphs": [
+            {
+              "text": "After the New Gods restored Einar, he drove the blue sword through Volgan, and the manifested body of the Great Spirit broke apart.",
+              "status": "established",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Horos Sword.md",
+                  "section": "Horos's Blue Sword",
+                  "sha256": "7d6fba6d976cd7c37f06605730d68fcad8096e557390787868f839b85f0995f9"
+                },
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "XII. The destruction of Volgan",
+                  "sha256": "b45824100322aa24476a5de5396f2b1260ca62bf89a2cc52318de10f93a0dcc1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "when": "F:zin_horos_sword_broken, heir",
+          "paragraphs": [
+            {
+              "text": "Kusven, the Great Spirit who is Zol’s most loyal servant, stopped Einar, took the sword and crushed it into shards. Einar drove one shard into the servant, and the divine magic still in it wounded the servant. No whole blade of Horos remains.",
+              "status": "established",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Horos Sword.md",
+                  "section": "Horos's Blue Sword",
+                  "sha256": "7d6fba6d976cd7c37f06605730d68fcad8096e557390787868f839b85f0995f9"
+                },
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "XIII. The servant beneath the black sky",
+                  "sha256": "bc0eaf3cd1be66eeb42c4df15da29129d5315c10395f2c856bf845d4230ebf21"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "horos",
+        "glo",
+        "castle_yeldenne",
+        "dragon_return"
+      ],
+      "secrets": [
+        "heir",
+        "story"
+      ]
+    },
+    {
+      "id": 1103,
+      "key": "necklace",
+      "title": "The Necklace of the Abyss",
+      "short": null,
+      "title_after": null,
+      "subtitle": "Fourth Age · Relic",
+      "plate": {
+        "subject": "a heavy dark necklace on black stone"
+      },
+      "unlock": "start",
+      "parts": [
+        {
+          "when": "start",
+          "paragraphs": [
+            {
+              "text": "The Necklace of the Abyss is a powerful artifact of the Abyss in the far south of the Ember Lands. The old tales tie it to Roka, a huge being of the rhinoceros-headed people of the Abyss, whose name, history and ways are not known.",
+              "status": "established",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Necklace of the Abyss.md",
+                  "section": "Necklace of the Abyss",
+                  "sha256": "aa49a0b779d9e714d5683314e4d87108f84a69811c813edec888605569eeb76a"
+                },
+                {
+                  "note": "03 - Figures/Roka.md",
+                  "section": "Roka",
+                  "sha256": "07223f6c35ef5bab4b31ee60a41ea1ff95b58f6c392af0d24b31a9bc51e9b417"
+                }
+              ]
+            },
+            {
+              "text": "No chronicle tells how the necklace was made, what its true powers are, or why it holds such strength. The scholars of Parim and Selen know it as the greatest relic of the Abyss, and they know the Abyss as a place where few go and fewer come back.",
+              "status": "established",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Necklace of the Abyss.md",
+                  "section": "Necklace of the Abyss",
+                  "sha256": "aa49a0b779d9e714d5683314e4d87108f84a69811c813edec888605569eeb76a"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "when": "rev | hub",
+          "paragraphs": [
+            {
+              "text": "The Necklace of the Abyss is Afrit’s greatest relic. His master thief took it from Roka’s domain, and Afrit used its power to grant the thief the eternal life he had promised. It greatly amplifies Afrit’s abilities and helps to sustain his supernatural power and his demonic form, most of all in the prepared centre of Aenor.",
+              "status": "established",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Necklace of the Abyss.md",
+                  "section": "Necklace of the Abyss",
+                  "sha256": "aa49a0b779d9e714d5683314e4d87108f84a69811c813edec888605569eeb76a"
+                }
+              ]
+            },
+            {
+              "text": "With his other artifacts it lets him wield strength like that which ordinary people expect of a god. Whether it grants him true divine order is not known.",
+              "status": "established",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Necklace of the Abyss.md",
+                  "section": "Necklace of the Abyss",
+                  "sha256": "aa49a0b779d9e714d5683314e4d87108f84a69811c813edec888605569eeb76a"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "when": "F:zin_afrit_lost_necklace, rev",
+          "paragraphs": [
+            {
+              "text": "In the palace the necklace was torn from Afrit’s neck. Without it his gathered power and supernatural protection collapsed, and the once-human Afrit stood exposed as a mortal man who could die.",
+              "status": "established",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Necklace of the Abyss.md",
+                  "section": "Necklace of the Abyss",
+                  "sha256": "aa49a0b779d9e714d5683314e4d87108f84a69811c813edec888605569eeb76a"
+                },
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "XV. The palace of the false god",
+                  "sha256": "11e42ab6a850b4b5811083c8b4a8e6c1197a90c638217c770ed09e9ad997ca62"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "when": "F:zin_einar_wears_necklace, heir",
+          "paragraphs": [
+            {
+              "text": "Einar took the Necklace of the Abyss and put it around his own neck, and he wore it when he returned to the royal palace. That he took it does not mean that it is harmless, or that he accepted the ways of the one who wore it before him. What price it carries is not known.",
+              "status": "established",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Necklace of the Abyss.md",
+                  "section": "Necklace of the Abyss",
+                  "sha256": "aa49a0b779d9e714d5683314e4d87108f84a69811c813edec888605569eeb76a"
+                },
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "XV. The palace of the false god",
+                  "sha256": "11e42ab6a850b4b5811083c8b4a8e6c1197a90c638217c770ed09e9ad997ca62"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "roka",
+        "abyss",
+        "theft_of_necklace",
+        "abyss_folk"
+      ],
+      "secrets": [
+        "afrit",
+        "heir",
+        "story"
+      ]
+    },
+    {
+      "id": 1104,
+      "key": "ring_of_doors",
+      "title": "The Ring of Doors",
+      "short": null,
+      "title_after": null,
+      "subtitle": "Fourth Age · Relic",
+      "plate": null,
+      "unlock": "rev | hub",
+      "parts": [
+        {
+          "when": "rev | hub",
+          "paragraphs": [
+            {
+              "text": "The Ring of Doors is one of the lesser artifacts that Afrit gathered after the theft of the Necklace of the Abyss, between 4A 1611 and 4A 1700, through trade, theft, excavation and bargains with servants across Aoaz. The temples call such things the Graces of the Deliverer.",
+              "status": "proposed",
+              "sources": [
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "II. Roka's necklace and the gathering of powers",
+                  "sha256": "aaa5ae3ea5832430c9f7c9ea27bf1e29f1b26c1d76acab42f476ad5b9877e351"
+                },
+                {
+                  "note": "07 - History/Fourth Age Chronology.md",
+                  "section": "III. The Kingdom Behind the Throne, 4A 1000 to 4A 1729",
+                  "sha256": "4e54e84006351354410bbcfd52777186bed40ecfc7b627f6c684060c36021206"
+                }
+              ]
+            },
+            {
+              "text": "The ring helps him cross between places and reach his private refuge, a realm of his own beyond the world, so that he can pass behind an enemy in a moment or slip out of a closing trap. The full number of his artifacts and all their powers are not known.",
+              "status": "mixed",
+              "note": "Afrit’s ring is established; its name and powers are proposed.",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Afrits Collected Artifacts.md",
+                  "section": "Afrit's Collected Artifacts",
+                  "sha256": "5daef3dda661445feecba6dfe452644d599fe57193fd5b19638dba536b31e462"
+                },
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "VII. The hall of Horos",
+                  "sha256": "01eb3a27d00939c4a1d36c26f55e1abb6fda6dff205d217b55c8028afafad5c3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "when": "(rev | hub), F:zin_afrit_lost_ring",
+          "paragraphs": [
+            {
+              "text": "In the palace the ring was taken from Afrit together with the finger that wore it, and the easiest of his escapes was closed to him.",
+              "status": "mixed",
+              "note": "A ring cut away with Afrit’s finger is established; its name is proposed.",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Afrits Collected Artifacts.md",
+                  "section": "Afrit's Collected Artifacts",
+                  "sha256": "5daef3dda661445feecba6dfe452644d599fe57193fd5b19638dba536b31e462"
+                },
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "XV. The palace of the false god",
+                  "sha256": "11e42ab6a850b4b5811083c8b4a8e6c1197a90c638217c770ed09e9ad997ca62"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "crown_witnesses",
+        "bracelet_seal",
+        "necklace",
+        "afrit"
+      ],
+      "secrets": [
+        "afrit",
+        "story"
+      ]
+    },
+    {
+      "id": 1105,
+      "key": "crown_witnesses",
+      "title": "The Crown of Witnesses",
+      "short": null,
+      "title_after": null,
+      "subtitle": "Fourth Age · Relic",
+      "plate": null,
+      "unlock": "rev | hub",
+      "parts": [
+        {
+          "when": "rev | hub",
+          "paragraphs": [
+            {
+              "text": "The Crown of Witnesses is one of the lesser artifacts that Afrit gathered between 4A 1611 and 4A 1700. It magnifies his public authority by drawing power from oaths and courts that have been prepared for it, so that every royal oath sworn in its presence and every office sworn to his service adds to his strength.",
+              "status": "proposed",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Afrits Collected Artifacts.md",
+                  "section": "Afrit's Collected Artifacts",
+                  "sha256": "5daef3dda661445feecba6dfe452644d599fe57193fd5b19638dba536b31e462"
+                },
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "II. Roka's necklace and the gathering of powers",
+                  "sha256": "aaa5ae3ea5832430c9f7c9ea27bf1e29f1b26c1d76acab42f476ad5b9877e351"
+                }
+              ]
+            },
+            {
+              "text": "Its strength is greatest in chambers prepared with seals for it. How it was made, and where Afrit found it, is not known.",
+              "status": "proposed",
+              "sources": [
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "XV. The palace of the false god",
+                  "sha256": "11e42ab6a850b4b5811083c8b4a8e6c1197a90c638217c770ed09e9ad997ca62"
+                },
+                {
+                  "note": "08 - Artifacts/Afrits Collected Artifacts.md",
+                  "section": "Afrit's Collected Artifacts",
+                  "sha256": "5daef3dda661445feecba6dfe452644d599fe57193fd5b19638dba536b31e462"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "when": "(rev | hub), F:zin_afrit_lost_crown",
+          "paragraphs": [
+            {
+              "text": "In the palace the seals that let the Crown of Witnesses draw strength from the chamber were destroyed and the crown was broken, and the oaths it had fed on no longer fed Afrit.",
+              "status": "proposed",
+              "sources": [
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "XV. The palace of the false god",
+                  "sha256": "11e42ab6a850b4b5811083c8b4a8e6c1197a90c638217c770ed09e9ad997ca62"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "ring_of_doors",
+        "bracelet_seal",
+        "necklace",
+        "afrit"
+      ],
+      "secrets": [
+        "afrit",
+        "story"
+      ]
+    },
+    {
+      "id": 1106,
+      "key": "bracelet_seal",
+      "title": "The Bracelet of the First Seal",
+      "short": "Bracelet of the First Seal",
+      "title_after": null,
+      "subtitle": "Fourth Age · Relic",
+      "plate": null,
+      "unlock": "rev | hub",
+      "parts": [
+        {
+          "when": "rev | hub",
+          "paragraphs": [
+            {
+              "text": "The Bracelet of the First Seal is one of the lesser artifacts that Afrit gathered between 4A 1611 and 4A 1700. It keeps part of his personal shield, the magical defence that turns aside blows and spells that would wound a mortal man.",
+              "status": "proposed",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Afrits Collected Artifacts.md",
+                  "section": "Afrit's Collected Artifacts",
+                  "sha256": "5daef3dda661445feecba6dfe452644d599fe57193fd5b19638dba536b31e462"
+                },
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "II. Roka's necklace and the gathering of powers",
+                  "sha256": "aaa5ae3ea5832430c9f7c9ea27bf1e29f1b26c1d76acab42f476ad5b9877e351"
+                }
+              ]
+            },
+            {
+              "text": "Afrit was once a man, and stripped of his sustaining magic and enchanted objects he can still bleed, suffer and die. The bracelet is one of the things that stand between him and that weakness.",
+              "status": "mixed",
+              "note": "Afrit’s mortality without his artifacts is established; the bracelet’s name and function are proposed.",
+              "sources": [
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "I. The hidden birthright of Afrit",
+                  "sha256": "6b5df8a3626deaeb54bffcb87967fd170cdebe7cb4fdb50730f646226fd73a55"
+                },
+                {
+                  "note": "08 - Artifacts/Afrits Collected Artifacts.md",
+                  "section": "Afrit's Collected Artifacts",
+                  "sha256": "5daef3dda661445feecba6dfe452644d599fe57193fd5b19638dba536b31e462"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "when": "(rev | hub), F:zin_afrit_lost_bracelet",
+          "paragraphs": [
+            {
+              "text": "In the palace the bracelet was turned: Afrit’s own spell was forced back against it, and the part of his shield that it kept failed him.",
+              "status": "proposed",
+              "sources": [
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "XV. The palace of the false god",
+                  "sha256": "11e42ab6a850b4b5811083c8b4a8e6c1197a90c638217c770ed09e9ad997ca62"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "ring_of_doors",
+        "crown_witnesses",
+        "necklace",
+        "afrit"
+      ],
+      "secrets": [
+        "afrit",
+        "story"
+      ]
+    },
+    {
+      "id": 1107,
+      "key": "mirror",
+      "title": "The Mirror of First Rain",
+      "short": null,
+      "title_after": null,
+      "subtitle": "Fourth Age · Wonder",
+      "plate": {
+        "subject": "a moonlit spring in an elven courtyard"
+      },
+      "unlock": "start",
+      "parts": [
+        {
+          "when": "start",
+          "paragraphs": [
+            {
+              "text": "The Mirror of First Rain is a spring enclosed in an old elven courtyard in the realm of the Gala elves, under the guardianship of High Lord Lerion. Its water does not show a sure future. It shows true traces of the past and a series of possible futures to those who have the courage to look without demanding certainty.",
+              "status": "proposed",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Mirror of First Rain (proposed).md",
+                  "section": "Mirror of First Rain",
+                  "sha256": "ad1067148629fd196410ff8c33bb2f67c0de08a92d699d51c986b128073da27c"
+                },
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "V. Lerion and the Mirror of First Rain",
+                  "sha256": "8d79657e23044cb17a4156714bad28c913ce912456c41bf852bd9508370e9c45"
+                }
+              ]
+            },
+            {
+              "text": "The Mirror need not show every secret plainly. It may show bloodlines and images that Lerion reads through his long memory, and Lerion warns that prophecies can be used to frighten people into committing the very deeds they foretell.",
+              "status": "proposed",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Mirror of First Rain (proposed).md",
+                  "section": "Mirror of First Rain",
+                  "sha256": "ad1067148629fd196410ff8c33bb2f67c0de08a92d699d51c986b128073da27c"
+                },
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "V. Lerion and the Mirror of First Rain",
+                  "sha256": "8d79657e23044cb17a4156714bad28c913ce912456c41bf852bd9508370e9c45"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "when": "heir",
+          "paragraphs": [
+            {
+              "text": "When the stranger came to Gala, Lerion led him to the Mirror. In the vision Lerion saw the old royal line and knew him as Einar, son of Ein, son of Aen. Einar saw a burning capital, armies from west and east, death moving from the north and Volgan’s renewed strength, and the vision sent him north to Horos in the Castle of Yeldenne.",
+              "status": "mixed",
+              "note": "Lerion revealing Einar’s ancestry and a vision of coming dangers that sent him to Horos is established; the Mirror as the means is proposed.",
+              "sources": [
+                {
+                  "note": "07 - History/The Fourth Age of Aoaz.md",
+                  "section": "V. Lerion and the Mirror of First Rain",
+                  "sha256": "8d79657e23044cb17a4156714bad28c913ce912456c41bf852bd9508370e9c45"
+                },
+                {
+                  "note": "08 - Artifacts/Mirror of First Rain (proposed).md",
+                  "section": "Mirror of First Rain",
+                  "sha256": "ad1067148629fd196410ff8c33bb2f67c0de08a92d699d51c986b128073da27c"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "when": "F:zin_mirror_stilled",
+          "paragraphs": [
+            {
+              "text": "The Mirror of First Rain is still. Since Gala passed into the hands of a realm that is neither of the elves nor of the Sunhot folk, the spring has given no visions, and its water shows nothing but the sky.",
+              "status": "proposed",
+              "sources": [
+                {
+                  "note": "08 - Artifacts/Mirror of First Rain (proposed).md",
+                  "section": "Mirror of First Rain",
+                  "sha256": "ad1067148629fd196410ff8c33bb2f67c0de08a92d699d51c986b128073da27c"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "lorien",
+        "gala_elves",
+        "naming_at_gala",
+        "lands_of_sun"
+      ],
+      "secrets": [
+        "heir",
+        "story"
+      ]
+    },
+    {
+      "id": 1108,
+      "key": "magic_in_aenor",
+      "title": "Magic in Aenor",
+      "short": null,
+      "title_after": null,
+      "subtitle": "Fourth Age · Magic",
+      "plate": null,
+      "unlock": "start",
+      "parts": [
+        {
+          "when": "start",
+          "paragraphs": [
+            {
+              "text": "Varner, a Lesser Spirit in the shape of an old wizard, taught magic to many followers in the Third Age, and they passed it on; those traditions helped people resist Elzon and his curses. The Lantern Chain was that teaching’s road: healers and wardens in the villages, each lamp lit from another, who broke curses on the grave-fields. After Elzon’s death the Chain broke up in Aenor into village healers and wardens.",
+              "status": "established",
+              "sources": [
+                {
+                  "note": "World/regions/aenor_history.md",
+                  "section": "Magic in Aenor and the Great Hunt",
+                  "sha256": "9cd6a437be99a9d92d3b9a1cf3390b091887b1c954ddde5a03c6147e451be2d4"
+                },
+                {
+                  "note": "06 - Politics/Lantern Chain.md",
+                  "section": "Lantern Chain (proposed)",
+                  "sha256": "1dba8fc5600d623de3bc6e666a532b4089453cccc40536d3bb2b558187e0722d"
+                }
+              ]
+            },
+            {
+              "text": "In the Fourth Age magic is feared in Aenor. Much of the old knowledge is lost, the rulers tie it to the dark, and since the Great Hunt no one may work it without the licence of the Houses of the First Light. Very few practise it openly. The Deliverer’s magic, his followers hold, is pure, and the healing of the Houses is welcomed in every town.",
+              "status": "established",
+              "sources": [
+                {
+                  "note": "World/regions/aenor_history.md",
+                  "section": "Magic in Aenor and the Great Hunt",
+                  "sha256": "9cd6a437be99a9d92d3b9a1cf3390b091887b1c954ddde5a03c6147e451be2d4"
+                }
+              ]
+            },
+            {
+              "text": "Bastian, a living human wizard and Varner’s contemporary, is famous throughout the Middle Lands. Many despise him, others admire him, and some seek him out in secret for the old knowledge. Over the Great Wall the teaching stayed alive, and the hill towns of Ondelor keep the largest library of magic left to men.",
+              "status": "established",
+              "sources": [
+                {
+                  "note": "World/regions/aenor_history.md",
+                  "section": "Magic in Aenor and the Great Hunt",
+                  "sha256": "9cd6a437be99a9d92d3b9a1cf3390b091887b1c954ddde5a03c6147e451be2d4"
+                },
+                {
+                  "note": "03 - Figures/Bastian.md",
+                  "section": "Bastian",
+                  "sha256": "136b5ac6bccf4b929aa5e95cdcd2da0d85381cfe43c474c816eb8bc701913e81"
+                },
+                {
+                  "note": "World/regions/magical_lands.md",
+                  "section": "Varner's school and the Lantern Chain",
+                  "sha256": "87700d52d4bfe3f0213eda3f9622b92d5527d3e2082e0ed4d52c59c61f739390"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "great_hunt",
+        "magic_of_aoaz",
+        "varner",
+        "lantern_chain"
+      ],
+      "secrets": []
+    },
+    {
+      "id": 1109,
+      "key": "gektor",
+      "title": "Gektor",
+      "short": null,
+      "title_after": null,
+      "subtitle": "Fourth Age · Sorcerer",
+      "plate": null,
+      "unlock": "start",
+      "parts": [
+        {
+          "when": "start",
+          "paragraphs": [
+            {
+              "text": "Gektor is a sorcerer-chief who traps lesser spirits, bleeds them, and sells their power to the highest bidder. He lives in the Magical Lands and rules no realm. His boast that he has killed Great Spirits is only a boast.",
+              "status": "established",
+              "sources": [
+                {
+                  "note": "World/regions/magical_lands.md",
+                  "section": "What the owner fixed",
+                  "sha256": "09bb0c4428a4244ceae36aa43dcb69c1d0d0b34b8c5e5827614eef89329e3684"
+                },
+                {
+                  "note": "02 - Spirits/Spirits and Their Ranks.md",
+                  "section": "Spirits and Their Ranks",
+                  "sha256": "d610c27ba7de6c2376d1647c623da71e6596552b2a7c901739bc1fb19c5cb373"
+                }
+              ]
+            },
+            {
+              "text": "He has no realm. His household is a camp of hired trappers that moves through the hills of the Magical Lands’ heart round Braghratz, the iron clans’ hold, where the lesser spirits of springs, winds and groves are thickest. His factors sell the bled stones in the market of Vaenrana at the Rift Narrows, and from there to anyone, east or west. Varner’s pupils free what he binds, and the elves let him pass only because no house will touch him.",
+              "status": "proposed",
+              "sources": [
+                {
+                  "note": "World/regions/magical_lands.md",
+                  "section": "Gektor in the Magical Lands",
+                  "sha256": "f03bc87880b55b5d171012503a5060c276aaa3e60940d7317482b572c16dbf16"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "magic_in_aenor",
+        "spirits",
+        "magical_lands",
+        "bastian"
+      ],
+      "secrets": []
+    }
+  ]
+}

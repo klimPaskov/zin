@@ -1,0 +1,47 @@
+{
+  "schema": "zin-map-colours/1",
+  "status": "Accepted rule for the map colours of the realms (owner review, 5 November 2026).",
+  "generator": "tools/content/lib/map_colours.mjs (assignMapColours), called by tools/content/build.mjs",
+  "rule": "Each realm starts from the dominant field tincture of its banner (heraldry.json countries[].field.tinctures[0].hex). Its lightness is clamped to the band below. Realms are then placed in a fixed order (most land neighbours first, then tag) and each takes the nearest colour to its banner that is at least neighbour_delta_e from every realm it shares a land border with and at least distinct_delta_e from every other realm. Overrides fix a realm's colour before the others are placed. A ground without colour (white, grey or black: chroma under min_chroma) would read as snow or bare stone, so such a realm starts from the first tincture of its field that has colour, and no candidate under min_chroma or over the lightness ceiling is taken (owner, 15 November 2026: the map is a main priority). A second pass then repairs three faults and moves only the realms at fault: a realm whose colour lies within water_delta_e of the sea, lake or river as the game draws them (water.colours) would read as water, so it is placed again clear of all three; of two bordering realms whose colours read as one (CIEDE2000 below neighbour_twin_delta_e2000, which corrects Delta E 1976 for saturated colours), the one placed later is placed again; and a realm named in starts is placed from that tincture of its culture's palette instead of its banner ground, together with the realms whose colour clashes with it. The second pass searches the finer repair_grid_step grid, ranked with lightness counting repair_lightness_weight of hue and chroma, so a lifted realm grows lighter or darker before it changes hue (owner, 14 November 2026: Lerendor's lands read as lakes).",
+  "thresholds": {
+    "neighbour_delta_e": 25,
+    "neighbour_twin_delta_e2000": 12,
+    "distinct_delta_e": 8,
+    "lightness": { "min": 25, "max": 72 },
+    "min_chroma": 16,
+    "water_delta_e": 20,
+    "grid_step": 10,
+    "repair_grid_step": 5,
+    "repair_lightness_weight": 0.5,
+    "ui_min_lightness": 45
+  },
+  "water": {
+    "source": "map/terrain/colormap_water_0.dds, the median colour over the sea and lake provinces (definition.csv types) and the river pixels (rivers.bmp indices 0 to 11), sampled every 3 pixels; map_colours.test.mjs measures the map again and fails when these drift.",
+    "colours": {
+      "sea": [37, 78, 114],
+      "lake": [56, 113, 152],
+      "river": [60, 104, 140]
+    }
+  },
+  "starts": {
+    "LER": {
+      "tincture": "kelp green",
+      "reason": "Lerendor's banner ground, strait blue, is the colour of the map's lakes and sea, so its southern lands read as water between the real lakes (owner, 14 November 2026). It starts from the kelp green of the Leren palette instead: a sea-kings' realm need not be blue on the map."
+    }
+  },
+  "overrides": {
+    "AEN": {
+      "rgb": [236, 178, 28],
+      "reason": "Aenor is gold on the map (owner, 15 November 2026, K167), the Golden King's realm. The lamp gold of its crown (heraldry.json, #d4ad45) read as sand under the map's shading on the Linux capture of 278aae927, so the map colour is the same hue at full strength."
+    },
+    "ZOL": {
+      "rgb": [10, 10, 12],
+      "reason": "Umbravel is near-black by lore and by owner decision (review of 5 November 2026); its banner void black is the same colour."
+    }
+  },
+  "notes": {
+    "delta_e": "CIE 1976 Delta E (Euclidean distance in CIELAB, D65, sRGB).",
+    "ui": "color_ui is the map colour with lightness raised to ui_min_lightness, so a dark realm stays readable in the interface.",
+    "neighbours": "Two realms are neighbours when a land province of one shares an edge with a land province of the other (provinces.bmp, definition.csv, history/states owners). Sea and lake borders do not count."
+  }
+}

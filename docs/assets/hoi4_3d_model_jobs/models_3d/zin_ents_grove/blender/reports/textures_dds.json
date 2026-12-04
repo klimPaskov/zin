@@ -1,0 +1,465 @@
+{
+  "backend": "repository convert_to_dds.py",
+  "conversions": [
+    {
+      "dds": "textures/dds/texture_0.dds",
+      "height": 1024,
+      "image": "texture_0",
+      "log": "logs/adapter/dds_000.log",
+      "png": "textures/processed/texture_0.png",
+      "size_cap": {
+        "check": "texture_max_dimension",
+        "exception": null,
+        "height": 1024,
+        "max_dimension": 1024,
+        "source_height": 2048,
+        "source_width": 2048,
+        "status": "resize",
+        "width": 1024
+      },
+      "width": 1024
+    },
+    {
+      "dds": "textures/dds/texture_normal.dds",
+      "height": 1024,
+      "image": "texture_normal",
+      "layout": {
+        "alpha": "source_normal_green_tangent_y",
+        "blue": "unused_zero",
+        "green": "source_normal_red_tangent_x",
+        "red": "unused_zero"
+      },
+      "log": "logs/adapter/dds_001.log",
+      "png": "textures/processed/texture_normal.png",
+      "size_cap": {
+        "check": "texture_max_dimension",
+        "exception": null,
+        "height": 1024,
+        "max_dimension": 1024,
+        "source_height": 2048,
+        "source_width": 2048,
+        "status": "resize",
+        "width": 1024
+      },
+      "width": 1024
+    },
+    {
+      "dds": "textures/dds/texture_specular.dds",
+      "height": 1024,
+      "image": "texture_specular",
+      "layout": {
+        "alpha": "roughness",
+        "blue": "metallic",
+        "green": "specular_level_32",
+        "red": "unused_mask_zero"
+      },
+      "log": "logs/adapter/dds_002.log",
+      "png": "textures/processed/texture_specular.png",
+      "size_cap": {
+        "check": "texture_max_dimension",
+        "exception": null,
+        "height": 1024,
+        "max_dimension": 1024,
+        "source_height": 2048,
+        "source_width": 2048,
+        "status": "resize",
+        "width": 1024
+      },
+      "width": 1024
+    }
+  ],
+  "dds_headers": {
+    "textures/dds/texture_0.dds": {
+      "expected_full_chain_mips": 11,
+      "format": "DXT5",
+      "height": 1024,
+      "mip_chain_present": true,
+      "mip_count": 11,
+      "width": 1024
+    },
+    "textures/dds/texture_normal.dds": {
+      "expected_full_chain_mips": 11,
+      "format": "DXT5",
+      "height": 1024,
+      "mip_chain_present": true,
+      "mip_count": 11,
+      "width": 1024
+    },
+    "textures/dds/texture_specular.dds": {
+      "expected_full_chain_mips": 11,
+      "format": "DXT5",
+      "height": 1024,
+      "mip_chain_present": true,
+      "mip_count": 11,
+      "width": 1024
+    }
+  },
+  "extracted": {
+    "adapter": {
+      "id": "hoi4_blender_adapter",
+      "request_id": "80f7c4e0a8a14deda7073eb21628e389",
+      "version": "1.6.1",
+      "worker_log": "logs/adapter/80f7c4e0a8a14deda7073eb21628e389.result.json"
+    },
+    "blend": "blender/checkpoints/05_pre_export.blend",
+    "textures": [
+      {
+        "bytes": 5299402,
+        "image": "texture_0",
+        "material": "BakedMaterial",
+        "processed_png": "textures/processed/texture_0.png"
+      },
+      {
+        "bytes": 8060168,
+        "image": "texture_normal",
+        "material": "BakedMaterial",
+        "processed_png": "textures/processed/texture_normal.png"
+      },
+      {
+        "bytes": 1223455,
+        "image": "texture_specular",
+        "material": "BakedMaterial",
+        "processed_png": "textures/processed/texture_specular.png"
+      }
+    ]
+  },
+  "pdx_normal_pack": {
+    "channel_stats": {
+      "A": {
+        "max": 254,
+        "mean": 126.3593,
+        "min": 0
+      },
+      "B": {
+        "max": 0,
+        "mean": 0.0,
+        "min": 0
+      },
+      "G": {
+        "max": 254,
+        "mean": 126.692,
+        "min": 0
+      },
+      "R": {
+        "max": 0,
+        "mean": 0.0,
+        "min": 0
+      }
+    },
+    "dimensions": [
+      2048,
+      2048
+    ],
+    "layout": {
+      "alpha": "source_normal_green_tangent_y",
+      "blue": "unused_zero",
+      "green": "source_normal_red_tangent_x",
+      "red": "unused_zero"
+    },
+    "output": {
+      "bytes": 7219354,
+      "path": "provider/downloads/remesh_model_textures/pdx_normal.png",
+      "sha256": "6e6b1ceab74826f0eae78686ae8303d5c11e6600496e75f1c6edc6b68b1fe75b"
+    },
+    "source": {
+      "bytes": 8060168,
+      "path": "provider/downloads/remesh_model_textures/normal.png",
+      "sha256": "0f807d0642e77dee726fb3415fcea83420f4971a751a619052904976d2043c2f"
+    },
+    "status": "packed"
+  },
+  "pdx_specular_pack": {
+    "channel_stats": {
+      "A": {
+        "max": 166,
+        "mean": 49.284,
+        "min": 36
+      },
+      "B": {
+        "max": 16,
+        "mean": 0.0304,
+        "min": 0
+      },
+      "G": {
+        "max": 32,
+        "mean": 32.0,
+        "min": 32
+      },
+      "R": {
+        "max": 0,
+        "mean": 0.0,
+        "min": 0
+      }
+    },
+    "dimensions": [
+      2048,
+      2048
+    ],
+    "layout": {
+      "alpha": "glossiness_255_minus_roughness",
+      "blue": "metallic",
+      "green": "specular_level_32",
+      "red": "unused_mask_zero"
+    },
+    "output": {
+      "bytes": 1377648,
+      "path": "provider/downloads/remesh_model_textures/pdx_specular.png",
+      "sha256": "37a5bbd68d7026060a14533bc27ab424cffb7e94912542d03163d0b1aeb09e85"
+    },
+    "source": {
+      "glTF_packed_map": {
+        "bytes": 3307742,
+        "path": "provider/downloads/remesh_model_textures/metallic_roughness.png",
+        "sha256": "de51f05ccbed43b244025bbfa537031cea5e5773146850c8f3a85eea4c42fb8d"
+      },
+      "metallic": {
+        "bytes": 627633,
+        "path": "provider/downloads/remesh_model_textures/metallic.png",
+        "sha256": "ab2896d726de2f0d9715fe0c90645184f358e385e45d11f24f03930d57931a50"
+      },
+      "roughness": {
+        "bytes": 1223455,
+        "path": "provider/downloads/remesh_model_textures/roughness.png",
+        "sha256": "362478ff266a7f048e3fd4cfed187e5be56617a1ac8bbcd16495310578b7e456"
+      }
+    },
+    "status": "packed"
+  },
+  "relinked": {
+    "adapter": {
+      "id": "hoi4_blender_adapter",
+      "request_id": "72702cbd025d419d83c547cb7c314172",
+      "version": "1.6.1",
+      "worker_log": "logs/adapter/72702cbd025d419d83c547cb7c314172.result.json"
+    },
+    "blend": "blender/checkpoints/05_pre_export.blend",
+    "textures": []
+  },
+  "runtime_diffuse_grade": {
+    "dds": "textures/dds/texture_0.dds",
+    "gamma": 0.72,
+    "policy": "provider_source_rebuilt_each_run_with_single_gamma_lift",
+    "processed": "textures/processed/texture_0.png",
+    "source": "provider/downloads/remesh_model_textures/base_color.png"
+  },
+  "runtime_texture_format": {
+    "files": {
+      "textures/dds/texture_0.dds": {
+        "compressed": true,
+        "format": "DXT5",
+        "height": 1024,
+        "mips": 11,
+        "width": 1024
+      },
+      "textures/dds/texture_normal.dds": {
+        "compressed": true,
+        "format": "DXT5",
+        "height": 1024,
+        "mips": 11,
+        "width": 1024
+      },
+      "textures/dds/texture_specular.dds": {
+        "compressed": true,
+        "format": "DXT5",
+        "height": 1024,
+        "mips": 11,
+        "width": 1024
+      }
+    },
+    "format": "DXT5",
+    "mips": "full chain"
+  },
+  "runtime_texture_sources": {
+    "diffuse": "provider/downloads/remesh_model_textures/base_color.png",
+    "normal": "provider/downloads/remesh_model_textures/normal.png",
+    "specular": "provider/downloads/remesh_model_textures/metallic_roughness.png"
+  },
+  "texture_lineage": {
+    "animation_attack_provider": {
+      "geometry_source_rel": "provider/downloads/animation_attack_provider.glb",
+      "geometry_source_sha256": "3e4fb952179d40a06ad0c2a9b2a7be4d521426b62572fc94c39a0e3133f29d42",
+      "roles": {
+        "diffuse": {
+          "bound_sha256": "2c7525d5f4a53f6210e788681141378722774dbd64cd5acf20dab0c8a75d279b",
+          "geometry_downloaded_sha256": null,
+          "geometry_embedded_sha256": [
+            "2c7525d5f4a53f6210e788681141378722774dbd64cd5acf20dab0c8a75d279b"
+          ],
+          "matched_via": "embedded_bytes"
+        },
+        "normal": {
+          "bound_sha256": "0f807d0642e77dee726fb3415fcea83420f4971a751a619052904976d2043c2f",
+          "geometry_downloaded_sha256": null,
+          "geometry_embedded_sha256": [
+            "0f807d0642e77dee726fb3415fcea83420f4971a751a619052904976d2043c2f"
+          ],
+          "matched_via": "embedded_bytes"
+        },
+        "specular": {
+          "bound_sha256": "de51f05ccbed43b244025bbfa537031cea5e5773146850c8f3a85eea4c42fb8d",
+          "geometry_downloaded_sha256": null,
+          "geometry_embedded_sha256": [
+            "de51f05ccbed43b244025bbfa537031cea5e5773146850c8f3a85eea4c42fb8d"
+          ],
+          "matched_via": "embedded_bytes"
+        }
+      },
+      "status": "pass"
+    },
+    "animation_death_provider": {
+      "geometry_source_rel": "provider/downloads/animation_death_provider.glb",
+      "geometry_source_sha256": "73a6b62fba009f332eec443f5763bf2e1f0e1aca76a4a24178a33a8aee7e4551",
+      "roles": {
+        "diffuse": {
+          "bound_sha256": "2c7525d5f4a53f6210e788681141378722774dbd64cd5acf20dab0c8a75d279b",
+          "geometry_downloaded_sha256": null,
+          "geometry_embedded_sha256": [
+            "2c7525d5f4a53f6210e788681141378722774dbd64cd5acf20dab0c8a75d279b"
+          ],
+          "matched_via": "embedded_bytes"
+        },
+        "normal": {
+          "bound_sha256": "0f807d0642e77dee726fb3415fcea83420f4971a751a619052904976d2043c2f",
+          "geometry_downloaded_sha256": null,
+          "geometry_embedded_sha256": [
+            "0f807d0642e77dee726fb3415fcea83420f4971a751a619052904976d2043c2f"
+          ],
+          "matched_via": "embedded_bytes"
+        },
+        "specular": {
+          "bound_sha256": "de51f05ccbed43b244025bbfa537031cea5e5773146850c8f3a85eea4c42fb8d",
+          "geometry_downloaded_sha256": null,
+          "geometry_embedded_sha256": [
+            "de51f05ccbed43b244025bbfa537031cea5e5773146850c8f3a85eea4c42fb8d"
+          ],
+          "matched_via": "embedded_bytes"
+        }
+      },
+      "status": "pass"
+    },
+    "animation_defend_provider": {
+      "geometry_source_rel": "provider/downloads/animation_defend_provider.glb",
+      "geometry_source_sha256": "4ff575851d9788a4fad7e9146b54bee518612cd745489f96029d21f51d3b9550",
+      "roles": {
+        "diffuse": {
+          "bound_sha256": "2c7525d5f4a53f6210e788681141378722774dbd64cd5acf20dab0c8a75d279b",
+          "geometry_downloaded_sha256": null,
+          "geometry_embedded_sha256": [
+            "2c7525d5f4a53f6210e788681141378722774dbd64cd5acf20dab0c8a75d279b"
+          ],
+          "matched_via": "embedded_bytes"
+        },
+        "normal": {
+          "bound_sha256": "0f807d0642e77dee726fb3415fcea83420f4971a751a619052904976d2043c2f",
+          "geometry_downloaded_sha256": null,
+          "geometry_embedded_sha256": [
+            "0f807d0642e77dee726fb3415fcea83420f4971a751a619052904976d2043c2f"
+          ],
+          "matched_via": "embedded_bytes"
+        },
+        "specular": {
+          "bound_sha256": "de51f05ccbed43b244025bbfa537031cea5e5773146850c8f3a85eea4c42fb8d",
+          "geometry_downloaded_sha256": null,
+          "geometry_embedded_sha256": [
+            "de51f05ccbed43b244025bbfa537031cea5e5773146850c8f3a85eea4c42fb8d"
+          ],
+          "matched_via": "embedded_bytes"
+        }
+      },
+      "status": "pass"
+    },
+    "animation_idle_provider": {
+      "geometry_source_rel": "provider/downloads/animation_idle_provider.glb",
+      "geometry_source_sha256": "9428b426c3e0220edf4b6f143e274e3996af570f4a96cf4a1aca82e690462f86",
+      "roles": {
+        "diffuse": {
+          "bound_sha256": "2c7525d5f4a53f6210e788681141378722774dbd64cd5acf20dab0c8a75d279b",
+          "geometry_downloaded_sha256": null,
+          "geometry_embedded_sha256": [
+            "2c7525d5f4a53f6210e788681141378722774dbd64cd5acf20dab0c8a75d279b"
+          ],
+          "matched_via": "embedded_bytes"
+        },
+        "normal": {
+          "bound_sha256": "0f807d0642e77dee726fb3415fcea83420f4971a751a619052904976d2043c2f",
+          "geometry_downloaded_sha256": null,
+          "geometry_embedded_sha256": [
+            "0f807d0642e77dee726fb3415fcea83420f4971a751a619052904976d2043c2f"
+          ],
+          "matched_via": "embedded_bytes"
+        },
+        "specular": {
+          "bound_sha256": "de51f05ccbed43b244025bbfa537031cea5e5773146850c8f3a85eea4c42fb8d",
+          "geometry_downloaded_sha256": null,
+          "geometry_embedded_sha256": [
+            "de51f05ccbed43b244025bbfa537031cea5e5773146850c8f3a85eea4c42fb8d"
+          ],
+          "matched_via": "embedded_bytes"
+        }
+      },
+      "status": "pass"
+    },
+    "animation_move_provider": {
+      "geometry_source_rel": "provider/downloads/animation_move_provider.glb",
+      "geometry_source_sha256": "bb9ece6634f8d964a1194d4772100a992ec8e5024c4a8f6a53a747ee45f82b47",
+      "roles": {
+        "diffuse": {
+          "bound_sha256": "2c7525d5f4a53f6210e788681141378722774dbd64cd5acf20dab0c8a75d279b",
+          "geometry_downloaded_sha256": null,
+          "geometry_embedded_sha256": [
+            "2c7525d5f4a53f6210e788681141378722774dbd64cd5acf20dab0c8a75d279b"
+          ],
+          "matched_via": "embedded_bytes"
+        },
+        "normal": {
+          "bound_sha256": "0f807d0642e77dee726fb3415fcea83420f4971a751a619052904976d2043c2f",
+          "geometry_downloaded_sha256": null,
+          "geometry_embedded_sha256": [
+            "0f807d0642e77dee726fb3415fcea83420f4971a751a619052904976d2043c2f"
+          ],
+          "matched_via": "embedded_bytes"
+        },
+        "specular": {
+          "bound_sha256": "de51f05ccbed43b244025bbfa537031cea5e5773146850c8f3a85eea4c42fb8d",
+          "geometry_downloaded_sha256": null,
+          "geometry_embedded_sha256": [
+            "de51f05ccbed43b244025bbfa537031cea5e5773146850c8f3a85eea4c42fb8d"
+          ],
+          "matched_via": "embedded_bytes"
+        }
+      },
+      "status": "pass"
+    },
+    "animation_retreat_provider": {
+      "geometry_source_rel": "provider/downloads/animation_retreat_provider.glb",
+      "geometry_source_sha256": "3b75b160715eb0fdc6a4834bf9d8309f65aeb1155d68824567a230e8eb6de055",
+      "roles": {
+        "diffuse": {
+          "bound_sha256": "2c7525d5f4a53f6210e788681141378722774dbd64cd5acf20dab0c8a75d279b",
+          "geometry_downloaded_sha256": null,
+          "geometry_embedded_sha256": [
+            "2c7525d5f4a53f6210e788681141378722774dbd64cd5acf20dab0c8a75d279b"
+          ],
+          "matched_via": "embedded_bytes"
+        },
+        "normal": {
+          "bound_sha256": "0f807d0642e77dee726fb3415fcea83420f4971a751a619052904976d2043c2f",
+          "geometry_downloaded_sha256": null,
+          "geometry_embedded_sha256": [
+            "0f807d0642e77dee726fb3415fcea83420f4971a751a619052904976d2043c2f"
+          ],
+          "matched_via": "embedded_bytes"
+        },
+        "specular": {
+          "bound_sha256": "de51f05ccbed43b244025bbfa537031cea5e5773146850c8f3a85eea4c42fb8d",
+          "geometry_downloaded_sha256": null,
+          "geometry_embedded_sha256": [
+            "de51f05ccbed43b244025bbfa537031cea5e5773146850c8f3a85eea4c42fb8d"
+          ],
+          "matched_via": "embedded_bytes"
+        }
+      },
+      "status": "pass"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+schema = 1
+name = "zin_event_sheets"
+description = "ZIN event picture sheets (owner answers 169, 204 and 221): four 6:5 painted event scenes on flat black in a 2 by 2 grid, cut into the event window's 420 x 352 picture by tools/content/assets_bulk/event_sheets.mjs, which also gates their light, colour, sheen and variety against the mod's own event art and the approved first ten. The brief carries the style, layout, scenes, the canon look of named figures and the portrait look of every people."
+
+[families.gui_texture]
+look = "weathered, gritty fantasy painting with visible brushwork like the mod's own event art and the approved first ten (answer 221): earthy colour, deep shadow, and light true to each scene, overcast, dusk, firelight or moonlight as often as day"
+form = [
+    "An asset sheet of four separate full-bleed painted scenes in an exact 2 by 2 grid on a perfectly flat pure black (#000000) background that fills the whole {w}x{h} canvas, with wide black gutters and a black margin at every edge.",
+    "Every scene fills its own rectangle of the same size, a little wider than tall (6 wide to 5 tall), with square corners; nothing crosses a gutter and nothing is drawn on the black.",
+    "The black is a flat ground only: no frame, border, caption, glow, gradient or texture on it.",
+]
+negative = [
+    "text, letters, numbers, runes or writing of any kind",
+    "watermark or signature",
+    "frames or borders around the scenes",
+    "rounded corners",
+    "a scene crossing a gutter",
+    "a drawn checkerboard pattern",
+    "a glossy, bright, polished costume-drama render: gleaming gold, shining marble, sunlit halls and clean new finery (answer 221)",
+    "pretty young humans with pointed ears or horns standing in for elves, demons or other peoples; handsome generic court folk",
+    "four pictures in the same light, palette or composition",
+    "lanterns other than horn, pierced tin or candle cages",
+    "a glass-globe oil lantern",
+    "a priest breaking bread for a kneeling crowd, monks in habits, or a robed choir in stalls",
+    "a church bell tower, belfry, steeple or campanile, or church bells hung in a tower (K126)",
+    "a draped altar table with an offering bowl, or a chalice raised at a long feast table (the communion)",
+    "a figure raising both arms over a kneeling or praying crowd",
+    "fleur-de-lis patterns on cloth, banners, hangings or tapestries",
+    "binoculars, a spyglass or a telescope held to the eye (scouts watch with the naked eye, a hand shading their brow)",
+    "monks in saffron or orange robes (a real-world faith)",
+    "a halo, nimbus or ring of light behind a head, or a radiant saint-like giver over a kneeling figure (K126: the gods never have halos)",
+    "a scallop shell carved over a door or arch",
+    "a built wall with watch-towers running along a mountain ridge (the Great Wall of Aenor is a natural mountain range, K2)",
+    "elven spires, a white tree or a flaming eye",
+    "a basin of water gazed into as a mirror",
+    "colossal statues flanking a road or river",
+    "a band of small curly-haired youths as the heroes",
+    "a generic robed old man with a staff standing in for a named figure",
+    "a grey pointed hat with long grey robes, a long grey beard and a staff together",
+    "elves with long braided hair and leaf-trimmed grey-green cloaks",
+    "a Great Spirit shown as an ordinary-looking person",
+]
+
+[families.gui_texture.processing]
+fill_canvas = true

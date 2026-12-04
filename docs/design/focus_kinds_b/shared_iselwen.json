@@ -1,0 +1,3757 @@
+{
+ "id": "shared_iselwen",
+ "tier": "shared",
+ "countries": [],
+ "kinds": [
+  "iselwen"
+ ],
+ "summary": "The Iselwen, the Orveil of Isdun, Sterr-Chalwe, Isemkei and Modhi Rodirik (proposed lore): the Hoard of volumes kept and counsel owed, the Night Library (keeping and copying), Star-Reading (forecasts that are right, wrong or sold wrong), and a fork between Counsel Sold and Silence Kept. A trading people that courts its nearest great realm and fights only when its ledger or its boundary forces it.",
+ "spirits": {
+  "reading_hour": {
+   "name": "The Reading Hour",
+   "desc": "The sages of [ROOT.GetName] sell counsel to any court that comes at dusk, and they remember every answer they have given. They are slow to hurry and slower to fight, and they would sooner be asked than obeyed.",
+   "modifier": {
+    "research_speed_factor": 0.1,
+    "army_attack_factor": -0.05
+   }
+  },
+  "open_hollows": {
+   "name": "The Open Hollows",
+   "desc": "The hollows of [ROOT.GetName] stand open from dusk to the third hour, and a stranger may ask anything for a price. The realm is rich in friends and poor in secrets, and every friend suspects the others of having paid less.",
+   "modifier": {
+    "political_power_gain": 0.1,
+    "research_speed_factor": 0.05,
+    "stability_factor": -0.05
+   }
+  },
+  "closed_hollows": {
+   "name": "The Closed Hollows",
+   "desc": "The doors of the hollows of [ROOT.GetName] are shut and the knockers taken off. What the sages know stays in the trunks, and the realm is quiet the way a deep well is quiet.",
+   "modifier": {
+    "research_speed_factor": 0.15,
+    "army_defence_factor": 0.1,
+    "political_power_gain": -0.05
+   }
+  },
+  "blamed_counsel": {
+   "name": "Counsel Blamed",
+   "desc": "A court has read the readers' ledger aloud at supper and found the readers guilty of everything in it. The shutters of [ROOT.GetName] are down for the winter and nobody will say the word counsel at table.",
+   "icon": "crown_broken",
+   "modifier": {
+    "stability_factor": -0.1,
+    "political_power_gain": -0.1,
+    "research_speed_factor": -0.05
+   }
+  },
+  "deep_shelves": {
+   "name": "The Deep Shelves",
+   "desc": "Shelf above shelf runs up the inside of the great trunk, and a sage of [ROOT.GetName] can find any volume by the smell of its binding. A realm that knows where everything is wastes little of what it has learned.",
+   "modifier": {
+    "research_speed_factor": 0.05,
+    "planning_speed": 0.1
+   }
+  },
+  "star_tables": {
+   "name": "The Star Tables",
+   "desc": "The tables of [ROOT.GetName] named the night before it came, and the court has begun to ask the sages what to do about it. A season of right readings makes a realm bold in small things and careful in large ones.",
+   "icon": "sun_veiled",
+   "modifier": {
+    "army_defence_factor": 0.1,
+    "political_power_gain": 0.05
+   }
+  }
+ },
+ "events": {
+  "the_first_caller": {
+   "n": 1,
+   "title": "A Caller at the Lit Window",
+   "picture": "generic_court",
+   "desc": "Someone has seen the light in the hollow and climbed the roots to ask what the readers know about their harvest, their marriage or their neighbour. The sages have never been asked before for anything but their silence.",
+   "options": [
+    {
+     "name": "Say the hollow is shut this hour.",
+     "effects": [
+      {
+       "call": "zin_shared_iselwen_volumes_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "tooltip": "The caller goes away without an answer, and five volumes are copied in the quiet."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 3,
+        "if": [
+         {
+          "country": "Modhi Rodirik"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Answer freely and ask them to remember it.",
+     "effects": [
+      {
+       "call": "zin_shared_iselwen_owed_change",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "tooltip": "Ten owed are written in the ledger: a favour to be called in later."
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Isemkei"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Answer, and name a price.",
+     "effects": [
+      {
+       "political_power": 50
+      },
+      {
+       "tooltip": "The sages are paid on the spot and nobody owes them anything."
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Isdun"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "damp_in_the_stacks": {
+   "n": 2,
+   "title": "Damp in the Stacks",
+   "picture": "hermitage",
+   "desc": "The thaw has found its way into the heart of the great trunk, and the lower shelves smell of mushroom. The keepers stand on the stairs with a lamp and cannot agree which volumes to carry up first.",
+   "options": [
+    {
+     "name": "Carry the lower shelves up to the dry hollows.",
+     "effects": [
+      {
+       "call": "zin_shared_iselwen_volumes_change",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "tooltip": "The carrying costs five volumes: some do not survive the stairs."
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Dry what can be dried and let the rest rot.",
+     "effects": [
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_iselwen_originals_chained"
+         }
+        ],
+        "then": [
+         {
+          "call": "zin_shared_iselwen_volumes_change",
+          "args": {
+           "number": -5
+          }
+         }
+        ],
+        "else": [
+         {
+          "call": "zin_shared_iselwen_volumes_change",
+          "args": {
+           "number": -15
+          }
+         }
+        ]
+       }
+      },
+      {
+       "research": {
+        "categories": [
+         "zin_cat_scholarship"
+        ],
+        "bonus": 0.5,
+        "uses": 1
+       }
+      },
+      {
+       "tooltip": "Fifteen volumes are lost (five if the originals are chained), and the keepers learn which bindings last."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "flag": "zin_iselwen_originals_chained"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Pay the carpenters to caulk the trunk.",
+     "effects": [
+      {
+       "political_power": -50
+      },
+      {
+       "call": "zin_shared_iselwen_volumes_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "tooltip": "The trunk is sealed against the thaw and five lost volumes are found behind a board."
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    }
+   ]
+  },
+  "star_reading": {
+   "n": 3,
+   "title": "The Night Reading",
+   "picture": "generic_wilds",
+   "desc": "The tables are open on the ledge and the readers have found the same sign three nights running. A reading can be given plain, or shaped for the buyer who is waiting at the foot of the tree.",
+   "options": [
+    {
+     "name": "Leave the tables unread this season.",
+     "effects": [
+      {
+       "call": "zin_shared_iselwen_volumes_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "tooltip": "Five volumes are copied while the sky goes unread."
+      }
+     ],
+     "ai_chance": {
+      "base": 10
+     }
+    },
+    {
+     "name": "Read the sky plain, as it stands.",
+     "effects": [
+      {
+       "raw": "random_list = {\n\t60 = {\n\t\tmodifier = { add = 10 has_country_flag = zin_iselwen_honest_tables }\n\t\tmodifier = { add = 10 zin_shared_iselwen_volumes_deep = yes }\n\t\tzin_shared_iselwen_reading_right = yes\n\t}\n\t40 = {\n\t\tzin_shared_iselwen_reading_wrong = yes\n\t}\n}"
+      },
+      {
+       "tooltip": "Right more often than not: a foretold season (The Star Tables) and five volumes. Wrong: five volumes lost and the court mutters."
+      }
+     ],
+     "ai_chance": {
+      "base": 50,
+      "modifiers": [
+       {
+        "factor": 1.5,
+        "if": [
+         {
+          "flag": "zin_iselwen_honest_tables"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Read it for the buyer who asked.",
+     "effects": [
+      {
+       "raw": "random_list = {\n\t50 = {\n\t\tzin_shared_iselwen_reading_sold_right = yes\n\t}\n\t50 = {\n\t\tmodifier = { add = 10 has_country_flag = zin_iselwen_kind_tables }\n\t\tzin_shared_iselwen_reading_sold_wrong = yes\n\t}\n}"
+      },
+      {
+       "tooltip": "Paid and owed if the buyer is pleased. If the reading is wrong the buyer is angry, the debts are forgotten and the nearest great realm thinks less of the sages."
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_iselwen_owed_heavy"
+         }
+        ]
+       },
+       {
+        "factor": 2,
+        "if": [
+         {
+          "flag": "zin_iselwen_kind_tables"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "the_long_ledger": {
+   "n": 4,
+   "title": "The Ledger Read Aloud",
+   "picture": "generic_court",
+   "desc": "A court that owes the sages more than it can pay has begun to read the debt aloud at supper and to say whose fault it is that it came to this. A courier brings the news and will not meet anyone's eyes.",
+   "options": [
+    {
+     "name": "Say nothing and wait for the supper to end.",
+     "effects": [
+      {
+       "stability": -0.05
+      },
+      {
+       "tooltip": "The court mutters and the debt stays where it is."
+      }
+     ],
+     "ai_chance": {
+      "base": 20
+     }
+    },
+    {
+     "name": "Forgive the oldest debts.",
+     "effects": [
+      {
+       "call": "zin_shared_iselwen_owed_change",
+       "args": {
+        "number": -30
+       }
+      },
+      {
+       "stability": 0.05
+      },
+      {
+       "tooltip": "Thirty owed are struck from the ledger and the courts breathe again."
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "check": "zin_shared_iselwen_owed_breaking"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Name the reader who made the mistake.",
+     "effects": [
+      {
+       "call": "zin_shared_iselwen_owed_change",
+       "args": {
+        "number": -20
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "not_flag": "zin_iselwen_reader_named"
+         }
+        ],
+        "then": [
+         {
+          "call": "zin_shared_iselwen_volumes_change",
+          "args": {
+           "number": -10
+          }
+         }
+        ]
+       }
+      },
+      {
+       "tooltip": "Twenty owed are struck. Without a reader named beforehand the sages also lose ten volumes: the reader takes his shelves with him."
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "flag": "zin_iselwen_reader_named"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "favour_called": {
+   "n": 5,
+   "title": "The Favour Called",
+   "picture": "gala_court",
+   "desc": "The sages ask the court that owes them to pay. The court has been dreading the day, and the envoy answers each question twice, as if to be sure the sages have heard.",
+   "options": [
+    {
+     "name": "Take their coin.",
+     "effects": [
+      {
+       "political_power": 75
+      },
+      {
+       "tooltip": "The debt is paid in coin and nobody has to like anybody."
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Take their good word.",
+     "effects": [
+      {
+       "call": "zin_shared_iselwen_warm_crown"
+      },
+      {
+       "political_power": 25
+      },
+      {
+       "tooltip": "The nearest great realm speaks well of the sages in court, and means it."
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Isemkei"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Take their books.",
+     "effects": [
+      {
+       "call": "zin_shared_iselwen_volumes_change",
+       "args": {
+        "number": 15
+       }
+      },
+      {
+       "research": {
+        "categories": [
+         "zin_cat_scholarship"
+        ],
+        "bonus": 0.5,
+        "uses": 1
+       }
+      },
+      {
+       "tooltip": "Fifteen volumes join the hoard and the scribes get a head start on the next."
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "check": "zin_shared_iselwen_volumes_thin"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "the_quiet_question": {
+   "n": 6,
+   "title": "The Unasked Question",
+   "picture": "hermitage",
+   "desc": "A courier from a great realm asks a question that no court has put to the sages in living memory, and sets a chest at the foot of the tree. The readers know the answer. The Kept Silence says that what is known need not be said.",
+   "options": [
+    {
+     "name": "Say nothing, and leave the chest unopened.",
+     "effects": [
+      {
+       "call": "zin_shared_iselwen_volumes_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "call": "zin_shared_iselwen_quiet_crown"
+      },
+      {
+       "tooltip": "The nearest great realm respects a hollow that cannot be bought, and five volumes are copied in the quiet."
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "country": "Modhi Rodirik"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Answer in a single word.",
+     "effects": [
+      {
+       "political_power": 75
+      },
+      {
+       "call": "zin_shared_iselwen_owed_change",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "call": "zin_shared_iselwen_volumes_change",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "tooltip": "The word is paid for, ten owed are written and five volumes are quietly lent out."
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    },
+    {
+     "name": "Answer in full and cite the volume.",
+     "effects": [
+      {
+       "political_power": 100
+      },
+      {
+       "call": "zin_shared_iselwen_owed_change",
+       "args": {
+        "number": 20
+       }
+      },
+      {
+       "call": "zin_shared_iselwen_volumes_change",
+       "args": {
+        "number": -15
+       }
+      },
+      {
+       "tooltip": "A long answer is a long debt: twenty owed and fifteen volumes lent out."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_iselwen_owed_heavy"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "scripted_effects": {
+  "zin_shared_iselwen_volumes_change": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Changes the volumes kept by zin_arg_number and keeps them between 0 and the cap (zin_iselwen_volume_cap), then reads the ledger.\nhidden_effect = {\n\tadd_to_variable = { zin_iselwen_volumes = zin_arg_number }\n\tif = {\n\t\tlimit = { check_variable = { zin_iselwen_volumes > zin_iselwen_volume_cap } }\n\t\tset_variable = { zin_iselwen_volumes = zin_iselwen_volume_cap }\n\t}\n\tif = {\n\t\tlimit = { check_variable = { zin_iselwen_volumes < 0 } }\n\t\tset_variable = { zin_iselwen_volumes = 0 }\n\t}\n\tzin_shared_iselwen_ledger_check = yes\n}"
+    }
+   ]
+  },
+  "zin_shared_iselwen_owed_change": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Changes the counsel owed by zin_arg_number and keeps it between 0 and 100, then reads the ledger.\nhidden_effect = {\n\tadd_to_variable = { zin_iselwen_owed = zin_arg_number }\n\tif = {\n\t\tlimit = { check_variable = { zin_iselwen_owed > 100 } }\n\t\tset_variable = { zin_iselwen_owed = 100 }\n\t}\n\tif = {\n\t\tlimit = { check_variable = { zin_iselwen_owed < 0 } }\n\t\tset_variable = { zin_iselwen_owed = 0 }\n\t}\n\tzin_shared_iselwen_ledger_check = yes\n}"
+    }
+   ]
+  },
+  "zin_shared_iselwen_ledger_check": {
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "reading_hour"
+       },
+       {
+        "check": "zin_shared_iselwen_owed_breaking"
+       },
+       {
+        "not_flag": "zin_iselwen_sealed"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "reading_hour",
+         "blamed_counsel"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "open_hollows"
+       },
+       {
+        "check": "zin_shared_iselwen_owed_breaking"
+       },
+       {
+        "not_flag": "zin_iselwen_sealed"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "open_hollows",
+         "blamed_counsel"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "closed_hollows"
+       },
+       {
+        "check": "zin_shared_iselwen_owed_breaking"
+       },
+       {
+        "not_flag": "zin_iselwen_sealed"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "closed_hollows",
+         "blamed_counsel"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "blamed_counsel"
+       },
+       {
+        "check": "zin_shared_iselwen_owed_mended"
+       },
+       {
+        "flag": "zin_iselwen_rule_open"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "blamed_counsel",
+         "open_hollows"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "blamed_counsel"
+       },
+       {
+        "check": "zin_shared_iselwen_owed_mended"
+       },
+       {
+        "flag": "zin_iselwen_rule_closed"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "blamed_counsel",
+         "closed_hollows"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "blamed_counsel"
+       },
+       {
+        "check": "zin_shared_iselwen_owed_mended"
+       },
+       {
+        "not_flag": "zin_iselwen_rule_open"
+       },
+       {
+        "not_flag": "zin_iselwen_rule_closed"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "blamed_counsel",
+         "reading_hour"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "deep_shelves"
+       },
+       {
+        "check": "zin_shared_iselwen_volumes_thin"
+       }
+      ],
+      "then": [
+       {
+        "remove_spirit": "deep_shelves"
+       },
+       {
+        "flag": "zin_iselwen_shelves_bare"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_iselwen_shelves_bare"
+       },
+       {
+        "check": "zin_shared_iselwen_volumes_shelved"
+       }
+      ],
+      "then": [
+       {
+        "add_spirit": "deep_shelves"
+       },
+       {
+        "clear_flag": "zin_iselwen_shelves_bare"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "check": "zin_shared_iselwen_owed_heavy"
+       },
+       {
+        "not_flag": "zin_iselwen_ledger_read"
+       },
+       {
+        "not_flag": "zin_iselwen_sealed"
+       }
+      ],
+      "then": [
+       {
+        "flag": {
+         "name": "zin_iselwen_ledger_read",
+         "days": 91
+        }
+       },
+       {
+        "event": "the_long_ledger"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_iselwen_copy": {
+   "effects": [
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_iselwen_copying_room"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_iselwen_volumes_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_iselwen_catalogue"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_iselwen_volumes_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_iselwen_copies_scattered"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_iselwen_volumes_change",
+        "args": {
+         "number": 5
+        }
+       },
+       {
+        "call": "zin_shared_iselwen_owed_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_iselwen_sell": {
+   "effects": [
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": -5
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_owed_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_iselwen_costly_answer"
+       }
+      ],
+      "then": [
+       {
+        "political_power": 25
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_iselwen_circle"
+       }
+      ],
+      "then": [
+       {
+        "political_power": 25
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_iselwen_seal": {
+   "effects": [
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_iselwen_sealed_stacks"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_iselwen_volumes_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_owed_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_iselwen_sealed_stacks"
+       }
+      ],
+      "then": [
+       {
+        "flag": {
+         "name": "zin_iselwen_sealed",
+         "days": 210
+        }
+       }
+      ],
+      "else": [
+       {
+        "flag": {
+         "name": "zin_iselwen_sealed",
+         "days": 140
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_iselwen_break_silence": {
+   "effects": [
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": -30
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_owed_change",
+     "args": {
+      "number": 30
+     }
+    },
+    {
+     "political_power": 200
+    },
+    {
+     "clear_flag": "zin_iselwen_sealed"
+    },
+    {
+     "call": "zin_shared_iselwen_warm_crown"
+    }
+   ]
+  },
+  "zin_shared_iselwen_reading_right": {
+   "effects": [
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_iselwen_long_tables"
+       }
+      ],
+      "then": [
+       {
+        "timed_spirit": {
+         "key": "star_tables",
+         "days": 210
+        }
+       }
+      ],
+      "else": [
+       {
+        "timed_spirit": {
+         "key": "star_tables",
+         "days": 140
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_iselwen_year_book"
+       }
+      ],
+      "then": [
+       {
+        "political_power": 50
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_iselwen_reading_wrong": {
+   "effects": [
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": -5
+     }
+    },
+    {
+     "stability": -0.05
+    }
+   ]
+  },
+  "zin_shared_iselwen_reading_sold_right": {
+   "effects": [
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": -5
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_owed_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_iselwen_kind_tables"
+       }
+      ],
+      "then": [
+       {
+        "political_power": 25
+       },
+       {
+        "call": "zin_shared_iselwen_owed_change",
+        "args": {
+         "number": 10
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_iselwen_reading_sold_wrong": {
+   "effects": [
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": -5
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_owed_change",
+     "args": {
+      "number": -15
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_sour_crown"
+    }
+   ]
+  },
+  "zin_shared_iselwen_warm_crown": {
+   "effects": [
+    {
+     "raw": "hidden_effect = {\n\tif = {\n\t\tlimit = { original_tag = ISD }\n\t\tadd_opinion_modifier = { target = LER modifier = zin_shared_iselwen_counsel_valued }\n\t\treverse_add_opinion_modifier = { target = LER modifier = zin_shared_iselwen_counsel_valued }\n\t}\n\tif = {\n\t\tlimit = { original_tag = STE }\n\t\tadd_opinion_modifier = { target = BLD modifier = zin_shared_iselwen_counsel_valued }\n\t\treverse_add_opinion_modifier = { target = BLD modifier = zin_shared_iselwen_counsel_valued }\n\t}\n\tif = {\n\t\tlimit = { original_tag = ISM }\n\t\tadd_opinion_modifier = { target = MAG modifier = zin_shared_iselwen_counsel_valued }\n\t\treverse_add_opinion_modifier = { target = MAG modifier = zin_shared_iselwen_counsel_valued }\n\t}\n\tif = {\n\t\tlimit = { original_tag = MDH }\n\t\tadd_opinion_modifier = { target = AEN modifier = zin_shared_iselwen_counsel_valued }\n\t\treverse_add_opinion_modifier = { target = AEN modifier = zin_shared_iselwen_counsel_valued }\n\t}\n}"
+    }
+   ]
+  },
+  "zin_shared_iselwen_quiet_crown": {
+   "effects": [
+    {
+     "raw": "hidden_effect = {\n\tif = {\n\t\tlimit = { original_tag = ISD }\n\t\tadd_opinion_modifier = { target = LER modifier = zin_shared_iselwen_silence_respected }\n\t\treverse_add_opinion_modifier = { target = LER modifier = zin_shared_iselwen_silence_respected }\n\t}\n\tif = {\n\t\tlimit = { original_tag = STE }\n\t\tadd_opinion_modifier = { target = BLD modifier = zin_shared_iselwen_silence_respected }\n\t\treverse_add_opinion_modifier = { target = BLD modifier = zin_shared_iselwen_silence_respected }\n\t}\n\tif = {\n\t\tlimit = { original_tag = ISM }\n\t\tadd_opinion_modifier = { target = MAG modifier = zin_shared_iselwen_silence_respected }\n\t\treverse_add_opinion_modifier = { target = MAG modifier = zin_shared_iselwen_silence_respected }\n\t}\n\tif = {\n\t\tlimit = { original_tag = MDH }\n\t\tadd_opinion_modifier = { target = AEN modifier = zin_shared_iselwen_silence_respected }\n\t\treverse_add_opinion_modifier = { target = AEN modifier = zin_shared_iselwen_silence_respected }\n\t}\n}"
+    }
+   ]
+  },
+  "zin_shared_iselwen_sour_crown": {
+   "effects": [
+    {
+     "raw": "hidden_effect = {\n\tif = {\n\t\tlimit = { original_tag = ISD }\n\t\tadd_opinion_modifier = { target = LER modifier = zin_shared_iselwen_counsel_blamed }\n\t\treverse_add_opinion_modifier = { target = LER modifier = zin_shared_iselwen_counsel_blamed }\n\t}\n\tif = {\n\t\tlimit = { original_tag = STE }\n\t\tadd_opinion_modifier = { target = BLD modifier = zin_shared_iselwen_counsel_blamed }\n\t\treverse_add_opinion_modifier = { target = BLD modifier = zin_shared_iselwen_counsel_blamed }\n\t}\n\tif = {\n\t\tlimit = { original_tag = ISM }\n\t\tadd_opinion_modifier = { target = MAG modifier = zin_shared_iselwen_counsel_blamed }\n\t\treverse_add_opinion_modifier = { target = MAG modifier = zin_shared_iselwen_counsel_blamed }\n\t}\n\tif = {\n\t\tlimit = { original_tag = MDH }\n\t\tadd_opinion_modifier = { target = AEN modifier = zin_shared_iselwen_counsel_blamed }\n\t\treverse_add_opinion_modifier = { target = AEN modifier = zin_shared_iselwen_counsel_blamed }\n\t}\n}"
+    }
+   ]
+  }
+ },
+ "scripted_triggers": {
+  "zin_shared_iselwen_volumes_thin": {
+   "conditions": [
+    {
+     "raw": "# Fewer than 15 volumes on the shelves.\ncheck_variable = { var = zin_iselwen_volumes value = 15 compare = less_than }"
+    }
+   ]
+  },
+  "zin_shared_iselwen_volumes_shelved": {
+   "conditions": [
+    {
+     "raw": "# Enough on the shelves to lend and read from: at least 30.\ncheck_variable = { var = zin_iselwen_volumes value = 30 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_iselwen_volumes_deep": {
+   "conditions": [
+    {
+     "raw": "# A deep library: at least 60 volumes.\ncheck_variable = { var = zin_iselwen_volumes value = 60 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_iselwen_owed_held": {
+   "conditions": [
+    {
+     "raw": "# Something to call in: at least 20 owed.\ncheck_variable = { var = zin_iselwen_owed value = 20 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_iselwen_owed_standing": {
+   "conditions": [
+    {
+     "raw": "# Enough owed to press a claim: at least 40.\ncheck_variable = { var = zin_iselwen_owed value = 40 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_iselwen_owed_heavy": {
+   "conditions": [
+    {
+     "raw": "# A ledger long enough to be read aloud against the sages: at least 70.\ncheck_variable = { var = zin_iselwen_owed value = 70 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_iselwen_owed_breaking": {
+   "conditions": [
+    {
+     "raw": "# A ledger that has turned the courts: at least 85.\ncheck_variable = { var = zin_iselwen_owed value = 85 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_iselwen_owed_mended": {
+   "conditions": [
+    {
+     "raw": "# The ledger is short enough to be forgiven: fewer than 50.\ncheck_variable = { var = zin_iselwen_owed value = 50 compare = less_than }"
+    }
+   ]
+  }
+ },
+ "opinion_modifiers": {
+  "counsel_valued": {
+   "value": 20,
+   "name": "Counsel Well Sold"
+  },
+  "silence_respected": {
+   "value": 10,
+   "name": "A Quiet Hollow"
+  },
+  "counsel_blamed": {
+   "value": -20,
+   "name": "A Blamed Reading"
+  }
+ },
+ "ai_strategies": [
+  {
+   "country": "Isdun",
+   "type": "befriend",
+   "target": "Lerendor",
+   "value": 30
+  },
+  {
+   "country": "Sterr-Chalwe",
+   "type": "befriend",
+   "target": "Buldor",
+   "value": 30
+  },
+  {
+   "country": "Isemkei",
+   "type": "befriend",
+   "target": "Magical Forest",
+   "value": 50
+  },
+  {
+   "country": "Modhi Rodirik",
+   "type": "befriend",
+   "target": "Aenor",
+   "value": 20
+  },
+  {
+   "country": "Modhi Rodirik",
+   "type": "antagonize",
+   "target": "Dunelaeth",
+   "value": 30,
+   "if": [
+    {
+     "or": [
+      {
+       "focus_done": "claim_by_counsel"
+      },
+      {
+       "focus_done": "the_unsaid_claims"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "country": "Sterr-Chalwe",
+   "type": "antagonize",
+   "target": "Murth-Doun",
+   "value": 20,
+   "if": [
+    {
+     "or": [
+      {
+       "focus_done": "claim_by_counsel"
+      },
+      {
+       "focus_done": "the_unsaid_claims"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "focuses": [
+  {
+   "key": "the_first_hollow",
+   "name": "The First Hollow",
+   "icon": "forest_ancient",
+   "x": 10,
+   "y": 0,
+   "days": 35,
+   "desc": "The oldest tree of [ROOT.GetName] was hollow before anyone counted, and the first sages put a shelf in it, then another. Twenty volumes, a stool and a tallow dip are the whole of the realm's wealth, and the sages do not mean to waste any of it.",
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "variable": {
+      "name": "zin_iselwen_volumes",
+      "set": 20
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_iselwen_volume_cap",
+      "set": 100
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_iselwen_owed",
+      "set": 0
+     }
+    },
+    {
+     "add_spirit": "reading_hour"
+    },
+    {
+     "flag": "zin_iselwen_decisions_open"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "Opens the Hoard in the decision list: the volumes kept on the shelves (they grow slowly and are lent out) and the counsel owed (favours that sold counsel leaves behind). A ledger grown too long is read aloud against the sages."
+    }
+   ]
+  },
+  {
+   "key": "the_copying_room",
+   "name": "The Copying Room",
+   "icon": "scroll_sealed",
+   "x": 2,
+   "y": 1,
+   "days": 35,
+   "desc": "A dry nook of the great tree is cleared for the scribes, who sit in a ring with their quills and copy by one lamp so that nothing is read twice. A copy is worth as much as the original to anyone who has not seen the original.",
+   "prerequisite": [
+    [
+     "the_first_hollow"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Isemkei"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "flag": "zin_iselwen_copying_room"
+    },
+    {
+     "tooltip": "Every Copy a Volume adds 5 more volumes."
+    }
+   ]
+  },
+  {
+   "key": "the_first_reading",
+   "name": "The First Reading",
+   "icon": "lake_town",
+   "x": 8,
+   "y": 1,
+   "days": 35,
+   "desc": "The readers climb the ledge on the first clear night, open the tables to the sky and read what is there. Whether the sign is given plain or shaped for the buyer is for the court of [ROOT.GetName] to decide, once, before the whole realm has learned what the readings are worth.",
+   "prerequisite": [
+    [
+     "the_first_hollow"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Isemkei"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_iselwen_sky_open"
+    },
+    {
+     "event": "star_reading"
+    },
+    {
+     "tooltip": "Opens Read the Sky in the decision list: a reading of the stars given plain or sold, with a right or a wrong answer."
+    }
+   ]
+  },
+  {
+   "key": "the_lit_window",
+   "name": "The Lit Window",
+   "icon": "scout_lantern",
+   "x": 17,
+   "y": 1,
+   "days": 35,
+   "desc": "A lamp is hung in a window of the great tree, where a stranger can see it from the road. Somebody will climb the roots to ask a question, and the sages have not yet decided what an answer is worth.",
+   "prerequisite": [
+    [
+     "the_first_hollow"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Isdun"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_iselwen_window_lit"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "event": "the_first_caller"
+    },
+    {
+     "tooltip": "A caller comes to the window at once, and the sages choose how to answer: a refusal, a favour or a sale."
+    }
+   ]
+  },
+  {
+   "key": "hollow_stacks",
+   "name": "Stacks in the Hollow",
+   "icon": "book_lore",
+   "x": 2,
+   "y": 2,
+   "days": 70,
+   "desc": "The sages climb into the trunk with ladders and rope and cut a stair around the inside of the hollow, one shelf to a step. A library that is all stairs is hard to rob and harder to dust.",
+   "prerequisite": [
+    [
+     "the_copying_room"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "variable": {
+      "name": "zin_iselwen_volume_cap",
+      "add": 20
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "add_spirit": "deep_shelves"
+    },
+    {
+     "flag": "zin_iselwen_stacks_built"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "event": {
+      "key": "damp_in_the_stacks",
+      "days": 60
+     }
+    },
+    {
+     "tooltip": "The shelves hold 20 more volumes (a cap of 120). The thaw will reach the lower shelves within two months."
+    }
+   ]
+  },
+  {
+   "key": "chained_originals",
+   "name": "Chained Originals",
+   "icon": "reliquary",
+   "x": 0,
+   "y": 3,
+   "days": 35,
+   "desc": "The oldest volumes are chained to their shelves with fine silver links, and no sage may carry one past the third stair. Whoever wants to read them must climb to them, and the sages find that is a very good test of a question.",
+   "prerequisite": [
+    [
+     "hollow_stacks"
+    ]
+   ],
+   "mutually_exclusive": [
+    "scattered_copies"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Sterr-Chalwe"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Modhi Rodirik"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Isdun"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "variable": {
+      "name": "zin_iselwen_volume_cap",
+      "add": 20
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_iselwen_originals_chained"
+    },
+    {
+     "tooltip": "The shelves hold 20 more volumes (a cap of 140) and the damp or a fire takes far less from chained shelves. Copy a Volume adds no more than its base and a scribe's extra: nothing goes out the door."
+    }
+   ]
+  },
+  {
+   "key": "scattered_copies",
+   "name": "Scattered Copies",
+   "icon": "courier_pilgrim",
+   "x": 4,
+   "y": 3,
+   "days": 35,
+   "desc": "A fair copy of every volume is sent to a hollow tree in another forest, where a borrower is bound to keep it dry. If the great tree burns the library goes on, and every borrower is the sages' debtor for as long as the copy stays on the shelf.",
+   "prerequisite": [
+    [
+     "hollow_stacks"
+    ]
+   ],
+   "mutually_exclusive": [
+    "chained_originals"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Isdun"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Isemkei"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Sterr-Chalwe"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Modhi Rodirik"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_iselwen_owed_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_iselwen_copies_scattered"
+    },
+    {
+     "tooltip": "Ten owed are written. Every Copy a Volume adds 5 more volumes and 5 more owed."
+    }
+   ]
+  },
+  {
+   "key": "the_vault_below",
+   "name": "The Vault Below",
+   "icon": "quarry_stone",
+   "x": 0,
+   "y": 4,
+   "days": 70,
+   "desc": "Under the roots the sages cut a room in the living stone and line it with dry sand. What goes down the stair does not come up again without three keys and a good reason, and the keys are kept by three sages who do not like one another.",
+   "prerequisite": [
+    [
+     "chained_originals"
+    ]
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Modhi Rodirik"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "flag": "zin_iselwen_vault_below"
+    },
+    {
+     "tooltip": "Ten volumes are carried down into the vault below the shelves."
+    }
+   ]
+  },
+  {
+   "key": "the_lending_ring",
+   "name": "The Lending Ring",
+   "icon": "ring_doors",
+   "x": 4,
+   "y": 4,
+   "days": 70,
+   "desc": "Nine hollows in nine forests agree to lend one another a volume a season, by a ring that passes each book from hand to hand and back to its shelf. The sages learn what every neighbour reads and the neighbours learn how much they owe.",
+   "prerequisite": [
+    [
+     "scattered_copies"
+    ]
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Isdun"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_owed_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_warm_crown"
+    },
+    {
+     "flag": "zin_iselwen_lending_ring"
+    },
+    {
+     "tooltip": "The nearest great realm has borrowed from the ring and thinks well of it (an opinion gain in both directions)."
+    }
+   ]
+  },
+  {
+   "key": "the_unread_shelves",
+   "name": "The Unread Shelves",
+   "icon": "glyph_fading",
+   "x": 0,
+   "y": 5,
+   "days": 70,
+   "desc": "Some shelves are not for reading. They hold what the sages copied and never opened, in case a reader is born who can bear it, and a reader of that kind has not been born yet.",
+   "prerequisite": [
+    [
+     "the_vault_below"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_volumes_shelved\n\tzin_shared_iselwen_volumes_shelved = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_seals"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_iselwen_unread_shelves"
+    },
+    {
+     "flag": "zin_iselwen_deep_line"
+    },
+    {
+     "tooltip": "Ten volumes are added to the shelves no one has read."
+    }
+   ]
+  },
+  {
+   "key": "the_walking_library",
+   "name": "The Walking Library",
+   "icon": "caravan",
+   "x": 4,
+   "y": 5,
+   "days": 70,
+   "desc": "Forty volumes ride on the back of an old mule with a lantern on every second pannier, and the sages lead it from court to court so that no scholar need travel. The mule is called the Dean, and nobody argues with it.",
+   "prerequisite": [
+    [
+     "the_lending_ring"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_volumes_shelved\n\tzin_shared_iselwen_volumes_shelved = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Isdun"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_camp"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_owed_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_iselwen_walking_library"
+    },
+    {
+     "flag": "zin_iselwen_deep_line"
+    },
+    {
+     "tooltip": "Ten owed are written as the books go out along the road."
+    }
+   ]
+  },
+  {
+   "key": "the_night_catalogue",
+   "name": "The Night Catalogue",
+   "icon": "university_hall",
+   "x": 2,
+   "y": 6,
+   "days": 105,
+   "desc": "Every volume, shelf and stair is written into a single catalogue that three scribes keep in step with the three keys. After the catalogue is finished the sages stop losing books, and begin, to their quiet alarm, to be found by them.",
+   "prerequisite": [
+    [
+     "the_unread_shelves",
+     "the_walking_library"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_volumes_deep\n\tzin_shared_iselwen_volumes_deep = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "not": [
+         {
+          "check": "zin_shared_iselwen_volumes_deep"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "variable": {
+      "name": "zin_iselwen_volume_cap",
+      "add": 20
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 1,
+      "uses": 2
+     }
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "flag": "zin_iselwen_catalogue"
+    },
+    {
+     "tooltip": "The shelves hold 20 more volumes. Every Copy a Volume adds 5 more volumes, and the three branches of the Library open below."
+    }
+   ]
+  },
+  {
+   "key": "the_reading_college",
+   "name": "The Reading College",
+   "icon": "wizard_tower",
+   "x": 0,
+   "y": 7,
+   "days": 70,
+   "desc": "The catalogue lets the sages teach, and teaching lets them be paid for it. A reader who has passed all three stairs is given a lamp and a stool and is then, by common agreement, insufferable for a year.",
+   "prerequisite": [
+    [
+     "the_night_catalogue"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_essence_craft"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_iselwen_college"
+    }
+   ]
+  },
+  {
+   "key": "the_night_school",
+   "name": "The Night School",
+   "icon": "bow_archers",
+   "x": 2,
+   "y": 7,
+   "days": 70,
+   "desc": "The best readers are taught to read a field as well as a page, and are sent out with the watchers to say where the enemy will be before he has chosen. A host that knows what the sages know has fewer surprises than it deserves.",
+   "prerequisite": [
+    [
+     "the_night_catalogue"
+    ]
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "add": 10,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "army_experience": 25
+    },
+    {
+     "equipment": {
+      "type": "zin_elven_arms_equipment",
+      "amount": 500
+     }
+    },
+    {
+     "manpower": 3000
+    },
+    {
+     "flag": "zin_iselwen_night_school"
+    }
+   ]
+  },
+  {
+   "key": "the_scribe_roads",
+   "name": "The Scribe Roads",
+   "icon": "roads_paved",
+   "x": 4,
+   "y": 7,
+   "days": 70,
+   "desc": "The couriers of the lending ring and the mule of the walking library wear a track between the hollows, and the sages at last pay a mason to make it a road. A road for books is a road for everything else, and the sages choose not to think about that.",
+   "prerequisite": [
+    [
+     "the_night_catalogue"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_door\n\tOR = {\n\t\thas_country_flag = zin_iselwen_rule_open\n\t\thas_country_flag = zin_iselwen_rule_closed\n\t}\n}"
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_iselwen_scribe_roads"
+    },
+    {
+     "tooltip": "Ten volumes travel the new roads to the scribes."
+    }
+   ]
+  },
+  {
+   "key": "the_star_roost",
+   "name": "The Star Ledge",
+   "icon": "eye_watchful",
+   "x": 8,
+   "y": 2,
+   "days": 70,
+   "desc": "The sages cut a platform into the crown of the tallest tree, roofless, with a ring of seats facing the four quarters. An orveil on the ledge sees what a sage on the ground only guesses, and the sages have long since stopped being ashamed of that.",
+   "prerequisite": [
+    [
+     "the_first_reading"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_skies"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "flag": "zin_iselwen_roost"
+    },
+    {
+     "tooltip": "Five volumes are copied from the star tables."
+    }
+   ]
+  },
+  {
+   "key": "honest_tables",
+   "name": "The Honest Tables",
+   "icon": "mirror_rain",
+   "x": 6,
+   "y": 3,
+   "days": 35,
+   "desc": "The sages swear to write down what the sky shows and nothing else, and to read it out in the same words to the poor and to the proud. It is bad for business and very good for the next reading, because nobody has ever caught the honest tables out.",
+   "prerequisite": [
+    [
+     "the_star_roost"
+    ]
+   ],
+   "mutually_exclusive": [
+    "kind_tables"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Modhi Rodirik"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Sterr-Chalwe"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Isdun"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Isemkei"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "flag": "zin_iselwen_honest_tables"
+    },
+    {
+     "tooltip": "A plain reading is right 10 points more often. A sold reading pays no extra."
+    }
+   ]
+  },
+  {
+   "key": "kind_tables",
+   "name": "The Kind Tables",
+   "icon": "mask_veiled",
+   "x": 10,
+   "y": 3,
+   "days": 35,
+   "desc": "A reading that frightens a buyer is a reading that is not bought twice. The sages learn to give the sign in the shape that pleases, with a doubtful clause for the courtier who asks them later what they meant.",
+   "prerequisite": [
+    [
+     "the_star_roost"
+    ]
+   ],
+   "mutually_exclusive": [
+    "honest_tables"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Isdun"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Isemkei"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Modhi Rodirik"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Sterr-Chalwe"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_iselwen_kind_tables"
+    },
+    {
+     "tooltip": "A sold reading pays 25 more and adds 10 more owed, and is wrong 10 points more often."
+    }
+   ]
+  },
+  {
+   "key": "the_long_tables",
+   "name": "The Long Tables",
+   "icon": "sea_charts",
+   "x": 6,
+   "y": 4,
+   "days": 70,
+   "desc": "The honest sages set out to read every year of the sky against every year of the harvest, and the work is so long that the tables must be copied before the first is finished. A realm that remembers many generations of weather is a very hard realm to surprise.",
+   "prerequisite": [
+    [
+     "honest_tables"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_skies"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_iselwen_long_tables"
+    },
+    {
+     "flag": "zin_iselwen_tables_kept"
+    },
+    {
+     "tooltip": "A foretold season lasts 70 days longer (210 in all)."
+    }
+   ]
+  },
+  {
+   "key": "the_courtiers_almanac",
+   "name": "The Courtier's Almanac",
+   "icon": "gala_sun",
+   "x": 10,
+   "y": 4,
+   "days": 70,
+   "desc": "A small, handsome almanac is copied out for the court by the hundred: feast days, fair weather and a page of warnings that nobody will be able to quote back. It sells at once and costs the sages nothing but their reputation, which they find easy to mend.",
+   "prerequisite": [
+    [
+     "kind_tables"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 75
+    },
+    {
+     "call": "zin_shared_iselwen_owed_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_warm_crown"
+    },
+    {
+     "flag": "zin_iselwen_almanac"
+    },
+    {
+     "flag": "zin_iselwen_tables_kept"
+    },
+    {
+     "tooltip": "The nearest great realm buys the almanac and thinks well of the sages (an opinion gain in both directions)."
+    }
+   ]
+  },
+  {
+   "key": "the_eclipse_watch",
+   "name": "The Eclipse Watch",
+   "icon": "sun_veiled",
+   "x": 6,
+   "y": 5,
+   "days": 70,
+   "desc": "The sages have written down every dark of the sun for as long as the tables have been kept, and the next is eleven days off. A realm that knows when the day will go out can be at its walls, or at its harvest, when it does.",
+   "prerequisite": [
+    [
+     "the_long_tables"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_volumes_shelved\n\tzin_shared_iselwen_volumes_shelved = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "timed_spirit": {
+      "key": "star_tables",
+      "days": 140
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_seals"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "army_experience": 15
+    },
+    {
+     "flag": "zin_iselwen_eclipse_watch"
+    },
+    {
+     "tooltip": "The Star Tables stand for 140 days at once. It can be had again by right readings."
+    }
+   ]
+  },
+  {
+   "key": "the_sold_season",
+   "name": "The Sold Season",
+   "icon": "tribute_chest",
+   "x": 10,
+   "y": 5,
+   "days": 70,
+   "desc": "A great realm buys a whole season of readings at a price the sages cannot refuse, with the weather for every month set down in a sealed book. If the book is right, it is the best sale of the century. If it is wrong, it is a matter for the envoys.",
+   "prerequisite": [
+    [
+     "the_courtiers_almanac"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_owed_or_desk\n\tOR = {\n\t\tzin_shared_iselwen_owed_held = yes\n\t\thas_country_flag = zin_iselwen_desk_open\n\t}\n}"
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 100
+    },
+    {
+     "call": "zin_shared_iselwen_owed_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_warm_crown"
+    },
+    {
+     "flag": "zin_iselwen_sold_season"
+    },
+    {
+     "tooltip": "Fifteen owed are written at the close of the sale."
+    }
+   ]
+  },
+  {
+   "key": "the_year_book",
+   "name": "The Year Book",
+   "icon": "heir_rolls",
+   "x": 8,
+   "y": 6,
+   "days": 105,
+   "desc": "One book now holds the whole turning of the sky, every sale, every warning, every reading that came true and every one that did not. The sages bind it in grey and put it on a lectern, and no court may read it without asking at the foot of the tree.",
+   "prerequisite": [
+    [
+     "the_eclipse_watch",
+     "the_sold_season"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_volumes_deep\n\tzin_shared_iselwen_volumes_deep = yes\n}"
+    },
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_deep_line\n\thas_country_flag = zin_iselwen_deep_line\n}"
+    }
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "timed_spirit": {
+      "key": "star_tables",
+      "days": 210
+     }
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "flag": "zin_iselwen_year_book"
+    },
+    {
+     "tooltip": "Every right reading adds a fee of 50 on top of the foretold season."
+    }
+   ]
+  },
+  {
+   "key": "the_dusk_hour",
+   "name": "The Dusk Hour",
+   "icon": "envoy",
+   "x": 14,
+   "y": 2,
+   "days": 35,
+   "desc": "The sages open the hollows at dusk to any court that will pay for the hour. Counsel is sold by the question and remembered by the answer, and the sages mean to be remembered.",
+   "prerequisite": [
+    [
+     "the_lit_window"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_closed_door"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Isdun"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Isemkei"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Modhi Rodirik"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "reading_hour"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "reading_hour",
+         "open_hollows"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "flag": "zin_iselwen_rule_open"
+    },
+    {
+     "flag": "zin_iselwen_desk_open"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "Opens Sell Counsel in the decision list: a volume is lent, a fee is paid and a favour is owed. The staged spirit becomes The Open Hollows."
+    }
+   ]
+  },
+  {
+   "key": "a_chair_at_court",
+   "name": "A Chair at Court",
+   "icon": "council_table",
+   "x": 12,
+   "y": 3,
+   "days": 70,
+   "desc": "The nearest great realm sets a chair at its high table for the sages, to the left of the cup-bearer and well below the salt. A sage in that chair hears every quarrel before the quarrellers have decided to have it.",
+   "prerequisite": [
+    [
+     "the_dusk_hour"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Isdun"
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Sterr-Chalwe"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political",
+    "annexation"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_iselwen_warm_crown"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Isdun"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Lerendor"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Sterr-Chalwe"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Buldor"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Modhi Rodirik"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Aenor"
+       }
+      ]
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_iselwen_chair_at_court"
+    },
+    {
+     "tooltip": "The nearest great realm thinks well of the sages (an opinion gain in both directions), and a pact of no attack is offered where the realm is free to make one."
+    }
+   ]
+  },
+  {
+   "key": "the_dusk_embassies",
+   "name": "The Dusk Embassies",
+   "icon": "handshake_oath",
+   "x": 14,
+   "y": 3,
+   "days": 70,
+   "desc": "A sage is sent to every court within a week of the tree, with a lamp, a stool and a list of what the court has already asked. The courts learn that the readers can be reached at any hour of the dusk, which is a thing the readers will charge for.",
+   "prerequisite": [
+    [
+     "the_dusk_hour"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 50
+    },
+    {
+     "call": "zin_shared_iselwen_owed_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_iselwen_embassies"
+    },
+    {
+     "tooltip": "Sell Counsel can be used every 35 days instead of every 70."
+    }
+   ]
+  },
+  {
+   "key": "the_ledger_of_favours",
+   "name": "The Ledger of Favours",
+   "icon": "ledger_coins",
+   "x": 16,
+   "y": 3,
+   "days": 70,
+   "desc": "Every answer is entered in a long grey book with the name of the asker, the day, and what was said in return. The sages cannot be hurried, and the book is the reason: nobody is more patient than a creditor.",
+   "prerequisite": [
+    [
+     "the_dusk_hour"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_iselwen_favours_open"
+    },
+    {
+     "call": "zin_shared_iselwen_owed_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "Opens Call in a Favour in the decision list: it spends 20 owed and brings home coin, a good word or books."
+    }
+   ]
+  },
+  {
+   "key": "the_costly_answer",
+   "name": "The Costly Answer",
+   "icon": "coin_chest",
+   "x": 12,
+   "y": 4,
+   "days": 70,
+   "desc": "The sages post a price list at the foot of the stair, from a single word to a full opinion, and the list is not discussed. A court that pays the full price is thought to have bought better counsel, and generally does.",
+   "prerequisite": [
+    [
+     "a_chair_at_court"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_iselwen_costly_answer"
+    },
+    {
+     "tooltip": "Every Sell Counsel brings 25 more."
+    }
+   ]
+  },
+  {
+   "key": "the_hired_readers",
+   "name": "The Hired Readers",
+   "icon": "war_council_map",
+   "x": 14,
+   "y": 4,
+   "days": 70,
+   "desc": "A reader who can say where the enemy will stand is hired out to a host by the season, with a night-sighted guard and a chest for the fee. A host that has paid for the reading owes the sages for it, and the sages keep count of that too.",
+   "prerequisite": [
+    [
+     "the_dusk_embassies"
+    ]
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 10,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "army_experience": 25
+    },
+    {
+     "equipment": {
+      "type": "zin_elven_arms_equipment",
+      "amount": 500
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_owed_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_iselwen_hired_readers"
+    },
+    {
+     "tooltip": "Ten owed are written against the readers' keep."
+    }
+   ]
+  },
+  {
+   "key": "the_blamed_reader",
+   "name": "The Blamed Reader",
+   "icon": "confessional",
+   "x": 16,
+   "y": 4,
+   "days": 35,
+   "desc": "A sage of good family and no talent is given a grey robe and a seat at the end of the table, and told that it is a great honour. When a court comes looking for someone to blame for a bad reading, there will be someone to give it.",
+   "prerequisite": [
+    [
+     "the_ledger_of_favours"
+    ]
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "check": "zin_shared_iselwen_owed_heavy"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_iselwen_reader_named"
+    },
+    {
+     "call": "zin_shared_iselwen_owed_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "tooltip": "When the courts read the ledger aloud, one answer costs nothing: the named reader takes the blame."
+    }
+   ]
+  },
+  {
+   "key": "claim_by_counsel",
+   "name": "Claim by Counsel",
+   "icon": "charter_old",
+   "x": 13,
+   "y": 5,
+   "days": 70,
+   "desc": "The sages have been asked about every boundary stone in the neighbourhood, and the ledger says who owes what for each answer. A realm that owes enough can be reminded which hill it was told was not its own.",
+   "prerequisite": [
+    [
+     "the_costly_answer"
+    ],
+    [
+     "the_hired_readers"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_owed_standing\n\tzin_shared_iselwen_owed_standing = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 10,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "annexation"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Isdun"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Dransel"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Sterr-Chalwe"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Murth-Doun"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Modhi Rodirik"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Dunelaeth"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Isemkei"
+       }
+      ],
+      "then": [
+       {
+        "political_power": 75
+       },
+       {
+        "call": "zin_shared_iselwen_warm_crown"
+       }
+      ]
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_owed_change",
+     "args": {
+      "number": -20
+     }
+    },
+    {
+     "flag": "zin_iselwen_counsel_claims"
+    },
+    {
+     "tooltip": "Claims on the nearest realm whose boundary the ledger knows best (the sages of Isemkei collect a fee and a good word instead). Twenty owed are spent."
+    }
+   ]
+  },
+  {
+   "key": "the_creditor_court",
+   "name": "The Creditor Court",
+   "icon": "guild_hall",
+   "x": 15,
+   "y": 5,
+   "days": 70,
+   "desc": "On the first day of each season the sages sit in the great hollow to hear who owes what, and nobody is allowed to speak twice. Those who owe go home to find the debt smaller than they feared, and are not at all comforted.",
+   "prerequisite": [
+    [
+     "the_hired_readers"
+    ],
+    [
+     "the_blamed_reader"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_owed_held\n\tzin_shared_iselwen_owed_held = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 75
+    },
+    {
+     "flag": "zin_iselwen_creditor_court"
+    },
+    {
+     "tooltip": "Call in a Favour spends only 10 owed instead of 20."
+    }
+   ]
+  },
+  {
+   "key": "the_circle_of_readers",
+   "name": "The Circle of Readers",
+   "icon": "crown_witnesses",
+   "x": 14,
+   "y": 6,
+   "days": 105,
+   "desc": "The sages sit in a ring in the great hollow, and the one who has given the most true counsel is put in the middle chair, which is also the lowest. Every court that has ever bought an answer finds it can no longer manage without one.",
+   "prerequisite": [
+    [
+     "claim_by_counsel",
+     "the_creditor_court"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_owed_standing\n\tzin_shared_iselwen_owed_standing = yes\n}"
+    },
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_tables_kept\n\thas_country_flag = zin_iselwen_tables_kept\n}"
+    }
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "check": "zin_shared_iselwen_owed_breaking"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 100
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "call": "zin_shared_iselwen_warm_crown"
+    },
+    {
+     "flag": "zin_iselwen_circle"
+    },
+    {
+     "tooltip": "Every Sell Counsel brings 25 more. The nearest great realm thinks well of the sages (an opinion gain in both directions)."
+    }
+   ]
+  },
+  {
+   "key": "the_closed_door",
+   "name": "The Closed Door",
+   "icon": "hermitage_hills",
+   "x": 20,
+   "y": 2,
+   "days": 35,
+   "desc": "The sages take the lamp out of the window, the knocker off the door and the stool from beside the stair. What the sages know has a use, they say, and the use is to know it. The Kept Silence is older than any price.",
+   "prerequisite": [
+    [
+     "the_lit_window"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_dusk_hour"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "country": "Modhi Rodirik"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Isdun"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Isemkei"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "reading_hour"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "reading_hour",
+         "closed_hollows"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "flag": "zin_iselwen_rule_closed"
+    },
+    {
+     "flag": "zin_iselwen_seal_open"
+    },
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "Opens Seal a Hollow in the decision list: volumes are kept, debts fall and for a season no reading is given. The staged spirit becomes The Closed Hollows."
+    }
+   ]
+  },
+  {
+   "key": "the_unlit_windows",
+   "name": "The Unlit Windows",
+   "icon": "fort_wall",
+   "x": 18,
+   "y": 3,
+   "days": 70,
+   "desc": "The windows of the great tree are filled with grey bark and the stairs are cut so that a stranger must pass three turns in the dark. A raider who has climbed once is generally content not to climb again.",
+   "prerequisite": [
+    [
+     "the_closed_door"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_walls"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "flag": "zin_iselwen_unlit_windows"
+    }
+   ]
+  },
+  {
+   "key": "the_night_watchers",
+   "name": "The Night Watchers",
+   "icon": "ranger_cloak",
+   "x": 22,
+   "y": 3,
+   "days": 70,
+   "desc": "The young sages who cannot sit still are given a grey cloak and a bow and sent to sit in the high branches, where they see everything and say nothing. It is the only watch in the realm that has never needed to be woken.",
+   "prerequisite": [
+    [
+     "the_closed_door"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 10,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army",
+    "manpower"
+   ],
+   "effects": [
+    {
+     "army_experience": 25
+    },
+    {
+     "equipment": {
+      "type": "zin_elven_arms_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "manpower": 3000
+    },
+    {
+     "flag": "zin_iselwen_night_watchers"
+    }
+   ]
+  },
+  {
+   "key": "what_is_not_said",
+   "name": "What Is Not Said",
+   "icon": "bracelet_seal",
+   "x": 18,
+   "y": 4,
+   "days": 70,
+   "desc": "The sages set down, in a book that has no name on the spine, every thing they have been asked and refused to answer. The book is read once a year to the whole circle, and the circle is then sworn to forget it.",
+   "prerequisite": [
+    [
+     "the_unlit_windows"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_volumes_shelved\n\tzin_shared_iselwen_volumes_shelved = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_seals"
+      ],
+      "bonus": 1,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_iselwen_unsaid"
+    },
+    {
+     "tooltip": "Fifteen volumes are kept back in the shut shelves."
+    }
+   ]
+  },
+  {
+   "key": "the_quiet_answer",
+   "name": "The Quiet Answer",
+   "icon": "censer",
+   "x": 22,
+   "y": 4,
+   "days": 35,
+   "desc": "A great realm sends a courier with a question the sages have always refused. This time the Kept Silence will be tested: one answer, or none, or a single word that the whole circle will be asked about afterwards.",
+   "prerequisite": [
+    [
+     "the_night_watchers"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event": "the_quiet_question"
+    },
+    {
+     "tooltip": "A courier brings a question and a chest, and the sages choose how little to say."
+    }
+   ]
+  },
+  {
+   "key": "the_sealed_stacks",
+   "name": "The Sealed Stacks",
+   "icon": "charter_wall",
+   "x": 20,
+   "y": 5,
+   "days": 70,
+   "desc": "The lower shelves are closed with a wax seal and a word that is changed on the first day of every month. A sage who breaks the seal will be asked to read the whole shelf aloud, and none has ever been asked twice.",
+   "prerequisite": [
+    [
+     "what_is_not_said"
+    ],
+    [
+     "the_quiet_answer"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_volumes_shelved\n\tzin_shared_iselwen_volumes_shelved = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "variable": {
+      "name": "zin_iselwen_volume_cap",
+      "add": 20
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_iselwen_sealed_stacks"
+    },
+    {
+     "tooltip": "The shelves hold 20 more volumes. Seal a Hollow adds 5 more volumes and lasts 210 days instead of 140."
+    }
+   ]
+  },
+  {
+   "key": "the_hollow_wardens",
+   "name": "The Hollow Wardens",
+   "icon": "warden_crown",
+   "x": 18,
+   "y": 6,
+   "days": 70,
+   "desc": "A warden is chosen for every great tree in the realm, with a grey cloak and a standing order never to say who is inside. The wardens are the only soldiers in the world whose rank is a secret from their own officers.",
+   "prerequisite": [
+    [
+     "the_sealed_stacks"
+    ]
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 10,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "manpower": 3000
+    },
+    {
+     "flag": "zin_iselwen_hollow_wardens"
+    }
+   ]
+  },
+  {
+   "key": "the_hollow_oath",
+   "name": "The Hollow Oath",
+   "icon": "hymn_choir",
+   "x": 20,
+   "y": 6,
+   "days": 70,
+   "desc": "Every sage swears on the first night of the year to answer none but their own court, and to answer their own court in full. The oath is not very old, and the sages have already forgotten who first thought of it.",
+   "prerequisite": [
+    [
+     "the_sealed_stacks"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_sky\n\thas_country_flag = zin_iselwen_sky_open\n}"
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "stability": 0.1
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "flag": "zin_iselwen_hollow_oath"
+    },
+    {
+     "tooltip": "A sealed hollow may still read the sky for its own court: Read the Sky can be used while the hollows are sealed."
+    }
+   ]
+  },
+  {
+   "key": "the_unsaid_claims",
+   "name": "The Unsaid Claims",
+   "icon": "charter_shield",
+   "x": 22,
+   "y": 6,
+   "days": 70,
+   "desc": "The sages know whose boundary stone was moved, in which year and by whom. They tell no one, and the neighbouring court is told only that the sages know, which has so far been enough.",
+   "prerequisite": [
+    [
+     "the_sealed_stacks"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_volumes_deep\n\tzin_shared_iselwen_volumes_deep = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 10,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "annexation"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Isdun"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Dransel"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Sterr-Chalwe"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Murth-Doun"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Modhi Rodirik"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Dunelaeth"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Isemkei"
+       }
+      ],
+      "then": [
+       {
+        "political_power": 75
+       },
+       {
+        "call": "zin_shared_iselwen_quiet_crown"
+       }
+      ]
+     }
+    },
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": -20
+     }
+    },
+    {
+     "flag": "zin_iselwen_unsaid_claims"
+    },
+    {
+     "tooltip": "Claims on the nearest realm whose boundary the sages know best (the sages of Isemkei keep their knowledge and gain a quiet respect instead). Twenty volumes are spent."
+    }
+   ]
+  },
+  {
+   "key": "the_unspoken_library",
+   "name": "The Unspoken Library",
+   "icon": "ward_circle",
+   "x": 20,
+   "y": 7,
+   "days": 105,
+   "desc": "The whole of the great tree is sealed, shelf and stair, and the sages move through it by touch alone. Every secret of the realm is kept there, and when a court has a question it cannot afford to ask, it is allowed to ask it once.",
+   "prerequisite": [
+    [
+     "the_hollow_wardens",
+     "the_hollow_oath",
+     "the_unsaid_claims"
+    ]
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_volumes_deep\n\tzin_shared_iselwen_volumes_deep = yes\n}"
+    },
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_iselwen_tip_deep_line\n\thas_country_flag = zin_iselwen_deep_line\n}"
+    }
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_iselwen_volumes_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 1,
+      "uses": 2
+     }
+    },
+    {
+     "flag": "zin_iselwen_unspoken_library"
+    },
+    {
+     "flag": "zin_iselwen_speak_open"
+    },
+    {
+     "tooltip": "Opens Break the Silence in the decision list: one great answer, paid for with thirty volumes."
+    }
+   ]
+  }
+ ]
+}

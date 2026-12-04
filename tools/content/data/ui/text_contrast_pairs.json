@@ -1,0 +1,36 @@
+{
+  "about": "Known text-on-ground pairs of the interface, checked by text_contrast.test.mjs against the colours the build writes (data/ui/textcolors.json resolved through data/ui/design_system.json: a face's own textcolors block, else the global block). The minimum is 5.0:1 by the WCAG formula on the flat colours, not 4.5: glyph edges are antialiased, and the audit's glyph-core measurements came out about a fifth below the flat ratio (Craft's -33: 4.1 flat, 3.48 measured). Owner's brief of 21 November 2026 section 11; docs/plans/ui_fixes/README.md section 3.",
+  "minimum": 5.0,
+  "grounds": {
+    "craft navy": { "rgb": [1, 28, 44], "from": "docs/plans/zin-lead/captures/17fc500b3/d8.png, median of 300..330 x 160..175 (the Craft header's well)" },
+    "decision row": { "rgb": [5, 26, 39], "from": "17fc500b3/d15.png, median of 400..440 x 460..470 (a decision's row)" },
+    "aoaz bar": { "rgb": [11, 35, 58], "from": "8781ec09c/d00.png, median of 1490..1540 x 100..108 (the Aoaz bar's cloth)" },
+    "study vellum": { "rgb": [241, 213, 176], "from": "17fc500b3/d4.png, median of 400..480 x 240..250 (the Study header's vellum plate)" },
+    "peace vellum": { "rgb": [243, 216, 178], "from": "C:/zlongrun/t2-hist/drive/d6.png (long run t2-hist, 1748.5.1), median of 640..960 x 430..500 (the peace result window's vellum)" },
+    "walnut deep": { "rgb": [28, 22, 18], "from": "the darkest walnut of the kit frame (chancery surface.inset, rounded down)" }
+  },
+  "audit": [
+    { "where": "Peace result window, the realms' names (the text colours them Y; long-run fault L5, d6 of t2-hist: glyph core 235, 202, 128 on 243, 216, 178)", "font": "zin_ink_22", "code": "Y", "ground": "peace vellum", "measuredBefore": 1.15 },
+    { "where": "Study header, 'Limited bonuses' value (engine colours it Y)", "font": "zin_ink_24header", "code": "Y", "ground": "study vellum", "measuredBefore": 1.55 },
+    { "where": "Study header, study speed '+24%' (engine colours it G)", "font": "zin_ink_24header", "code": "G", "ground": "study vellum", "measuredBefore": 2.29 },
+    { "where": "Craft header, '-33' (R)", "font": "hoi_16mbs", "code": "R", "ground": "craft navy", "measuredBefore": 3.48 },
+    { "where": "Craft header, '0/10' (R)", "font": "hoi_16mbs", "code": "R", "ground": "craft navy" },
+    { "where": "Aoaz bar, 'Defiant' (R)", "font": null, "code": "R", "ground": "aoaz bar", "measuredBefore": 3.85 },
+    { "where": "Decisions, cost '25 or 50' (R)", "font": "hoi_18mbs", "code": "R", "ground": "decision row", "measuredBefore": 4.23 },
+    { "where": "Craft header, '68%' (G)", "font": "hoi_16mbs", "code": "G", "ground": "craft navy", "measuredBefore": 6.41 }
+  ],
+  "matrix": {
+    "dark": {
+      "fonts": [null, "hoi_16mbs", "hoi_18mbs", "hoi_24header", "vic_22", "hoi4_typewriter16_inverted"],
+      "codes": ["G", "R", "O", "Y", "H", "g", "W"],
+      "grounds": ["banner_hall.surface.window", "banner_hall.surface.section", "banner_hall.surface.inset", "chancery.surface.window", "chancery.surface.section", "chancery.surface.inset",
+        "chronicle.surface.window", "chronicle.surface.section", "chronicle.surface.inset", "neutral.button.face", "craft navy", "decision row", "aoaz bar", "walnut deep"]
+    },
+    "light": {
+      "fonts": ["zin_ink_16mbs", "zin_ink_18mbs", "zin_ink_22", "zin_ink_22tech", "zin_ink_24header", "hoi4_typewriter16", "hoi4_typewriter22"],
+      "codes": ["G", "R", "Y", "H", "T"],
+      "inkCodes": ["O", "g", "C", "W", "b"],
+      "grounds": ["banner_hall.surface.reading", "chancery.surface.reading", "chronicle.surface.reading", "study vellum", "peace vellum"]
+    }
+  }
+}

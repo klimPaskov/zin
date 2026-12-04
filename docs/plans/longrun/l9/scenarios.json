@@ -1,0 +1,66 @@
+{
+  "schema": "declared-peace-ai-scenarios/v1",
+  "status": "closest declared form; hoi4_probability_inspect and analyze expose no peace-desire adapter on the installed server (see baseline.md route gap)",
+  "surface": {
+    "path": "common/peace_conference/ai_peace/zin_peace.txt",
+    "preEditCopy": "C:/zlongrun/wer-preedit/ai_peace",
+    "preEditSha256": "d54fad78ca34ae4f2b2d48864b05397897d389e6587801f52e7877e1bc40d2b6",
+    "headCommit": "f34d067e3",
+    "afterPath": "common/peace_conference/ai_peace",
+    "plannedNewFile": "common/peace_conference/ai_peace/zin_first_wars.txt"
+  },
+  "compareContract": {
+    "analysis": "compare",
+    "before": { "path": "C:/zlongrun/wer-preedit/ai_peace" },
+    "after": { "path": "common/peace_conference/ai_peace" },
+    "note": "Run only after the owner integrates the patch. Never compare the current file to itself. Pass the identical scenarioSet to both."
+  },
+  "scenarioSet": [
+    {
+      "id": "S1_wer_surrender_1748_7_1_state_432",
+      "scenarios": [
+        { "id": "S1a_historical_take_432", "actor": "GNW", "date": "1748.7.1", "state": { "rule.zin_rule_historical_path": "HISTORICAL", "global.zin_path_cp18": 0, "peace.action": "take_states", "peace.negotiator": "GNW", "peace.taker": "GNW", "peace.giver": "WER", "peace.state": 432, "peace.state_is_capital_of_giver": true, "war.first_day_flag": "zin_first_war_grey_ford", "war.first_day_flag_set": true }, "flags": ["zin_region_west_lands"] }
+      ]
+    },
+    {
+      "id": "S1_wer_surrender_1748_7_1_state_308",
+      "scenarios": [
+        { "id": "S1b_historical_take_308", "actor": "GNW", "date": "1748.7.1", "state": { "rule.zin_rule_historical_path": "HISTORICAL", "global.zin_path_cp18": 0, "peace.action": "take_states", "peace.negotiator": "GNW", "peace.taker": "THN", "peace.giver": "WER", "peace.state": 308, "peace.state_is_capital_of_giver": false, "war.first_day_flag": "zin_first_war_grey_ford", "war.first_day_flag_set": true }, "flags": ["zin_region_west_lands"] }
+      ]
+    },
+    {
+      "id": "S2_plausible_same_peace",
+      "scenarios": [
+        { "id": "S2a_plausible_take_432", "actor": "GNW", "date": "1748.7.1", "state": { "rule.zin_rule_historical_path": "PLAUSIBLE", "global.zin_path_cp18": 0, "peace.action": "take_states", "peace.negotiator": "GNW", "peace.taker": "GNW", "peace.giver": "WER", "peace.state": 432, "peace.state_is_capital_of_giver": true, "war.first_day_flag_set": true }, "flags": ["zin_region_west_lands"] },
+        { "id": "S2b_plausible_take_308", "actor": "GNW", "date": "1748.7.1", "state": { "rule.zin_rule_historical_path": "PLAUSIBLE", "global.zin_path_cp18": 0, "peace.action": "take_states", "peace.negotiator": "GNW", "peace.taker": "THN", "peace.giver": "WER", "peace.state": 308, "peace.state_is_capital_of_giver": false, "war.first_day_flag_set": true }, "flags": ["zin_region_west_lands"] }
+      ]
+    },
+    {
+      "id": "S3_free_same_peace",
+      "scenarios": [
+        { "id": "S3a_free_take_432", "actor": "GNW", "date": "1748.7.1", "state": { "rule.zin_rule_historical_path": "FREE", "global.zin_path_cp18": 0, "peace.action": "take_states", "peace.negotiator": "GNW", "peace.taker": "GNW", "peace.giver": "WER", "peace.state": 432, "peace.state_is_capital_of_giver": true, "war.first_day_flag_set": true }, "flags": ["zin_region_west_lands"] },
+        { "id": "S3b_free_take_308", "actor": "GNW", "date": "1748.7.1", "state": { "rule.zin_rule_historical_path": "FREE", "global.zin_path_cp18": 0, "peace.action": "take_states", "peace.negotiator": "GNW", "peace.taker": "THN", "peace.giver": "WER", "peace.state": 308, "peace.state_is_capital_of_giver": false, "war.first_day_flag_set": true }, "flags": ["zin_region_west_lands"] }
+      ]
+    },
+    {
+      "id": "S4_western_crown_before_cp18",
+      "scenarios": [
+        { "id": "S4_historical_LAB_state_434_to_GRO", "actor": "GRO", "date": "1748.7.1", "state": { "rule.zin_rule_historical_path": "HISTORICAL", "global.zin_path_cp18": 0, "peace.action": "take_states", "peace.negotiator": "GRO", "peace.taker": "GRO", "peace.giver": "LAB", "peace.state": 434, "peace.state_is_capital_of_giver": false, "war.first_day_flag_set": false }, "flags": ["zin_region_west_lands"] }
+      ]
+    },
+    {
+      "id": "S5_western_crown_after_cp18",
+      "scenarios": [
+        { "id": "S5_historical_LAB_state_434_to_GRO_after_cp18", "actor": "GRO", "date": "1748.7.1", "state": { "rule.zin_rule_historical_path": "HISTORICAL", "global.zin_path_cp18": 1, "peace.action": "take_states", "peace.negotiator": "GRO", "peace.taker": "GRO", "peace.giver": "LAB", "peace.state": 434, "peace.state_is_capital_of_giver": false, "war.first_day_flag_set": false }, "flags": ["zin_region_west_lands"] }
+      ]
+    }
+  ],
+  "unresolvedInputs": [
+    "pc_is_winner for the negotiator (conference-only trigger)",
+    "pc_is_state_outside_influence_for_winner (conference-only)",
+    "is_major of GNW, THN and GRO (not stated in the country files read)",
+    "is_coastal and neighbor ownership of states 432, 308 and 434 (adjacency not read)",
+    "claims by THN, GRO on states 308 and 434 (none found in history/states or the country files read)",
+    "controller of each state at the conference moment"
+  ]
+}

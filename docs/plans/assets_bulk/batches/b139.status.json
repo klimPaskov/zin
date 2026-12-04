@@ -1,0 +1,36 @@
+{
+ "batch": "b139",
+ "sheets": {
+  "operation-icon-01": {
+   "raw": "docs/assets/assets_bulk/source_png/operation_icon_01-v1.png",
+   "dir": "docs/assets/assets_bulk/batches/b139/operation-icon-01",
+   "gate": "fail",
+   "fails": [
+    "operation_collaboration_government: style: saturation 0.79 is over the first ten's 0.79",
+    "operation_collaboration_government: style: near-white sheen 0.04 is over the first ten's 0.04",
+    "operation_steal_tech_airforce: style: brightness 152 is over the first ten's 138",
+    "operation_steal_tech_navy: style: brightness 155 is over the first ten's 138"
+   ],
+   "reviewed": {
+    "by": "assets-lead",
+    "form": "icon (answer 179 first ten)",
+    "result": "pass with holds",
+    "note": "read at full size beside the approved first-ten page"
+   },
+   "hold": [
+    {
+     "key": "operation_collaboration_government",
+     "reason": "gate: style: saturation 0.79 is over the first ten's 0.79; gate: style: near-white sheen 0.04 is over the first ten's 0.04"
+    },
+    {
+     "key": "operation_steal_tech_airforce",
+     "reason": "gate: style: brightness 152 is over the first ten's 138"
+    },
+    {
+     "key": "operation_steal_tech_navy",
+     "reason": "gate: style: brightness 155 is over the first ten's 138"
+    }
+   ]
+  }
+ }
+}

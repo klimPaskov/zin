@@ -1,0 +1,74 @@
+{
+ "about": "Layout mockups for the windows still on vanilla geometry (interface round 3; owner decision K130; docs/plans/interface_r3/vanilla_remnants_interface.md rows 8 and 9). Prepared for the lead's image turn: each job is one hoi4.image_interface call (family gui_texture, texture_kind background, provider chatgpt_login, model gpt-6-luna, approve true, the idempotency key below). Geometry anchors are offline hoi4.gui_render captures of the applied mod at 1920 x 1080 (13 November 2026), cropped to the window; their fixture fills no engine list, so the briefs name the content. Stop at the first sign-in or rate-limit error. After generation: resize the raw candidate to the window size (lanczos) into docs/plans/ui_overhaul/renders/assembled/windows/<window>_mockup-v1.png and record provenance (generation and review lines) only inside a Linux window. The navy list and the unit leader window rendered empty offline: their anchors come from the round's Linux captures, so their jobs follow the window.",
+ "jobs": [
+  {
+   "window": "politics",
+   "asset": "layout_politics",
+   "idempotency_key": "zin-ui-layout-politics-20261113-v1",
+   "canvas": [544, 808],
+   "references": [
+    { "path": "docs/assets/ui_windows/layout/anchors/politics.png", "role": "geometry_anchor" },
+    { "path": "docs/plans/ui_overhaul/renders/assembled/windows/events_decisions_mockup-v1.png", "role": "style_anchor" },
+    { "path": "docs/plans/ui_overhaul/renders/assembled/windows/court_of_whispers_mockup-v1.png", "role": "style_anchor" },
+    { "path": "art/source/ui/reskin/ui-chrome-chancery.png", "role": "style_anchor" }
+   ],
+   "brief": "A design mockup of the Realm (politics) window of a medieval fantasy grand-strategy game, 544x808, flat and straight on, in exactly the Chancery material of the style references (dark oiled walnut, one cast-bronze moulding with small gilt corner leaves, cream vellum reading panels, round bronze bezels). One grid, 12 px margins, 8 px gutters, every element on its fitted plate, nothing floating, no empty area, laid over the geometry of the first reference. Top: a walnut title band 'The Realm' with a close button. Beneath it, side by side: a painted portrait card of the ruler in a bronze frame with the ruler's name and title on a vellum label under it; beside the card, a plate with the realm's round emblem in a bronze bezel, its alignment ('Light') and stance on two short lines, and a vellum plate 'Current Path' showing one focus picture, its name and a thin progress bar. Then a section band 'Spirits of the Realm' over a grid of square painted spirit icons in bronze bezels, six to a row, two rows. Then a section band 'Laws' over three wide plates side by side (Levies, Trade, Coin), each with a small painted icon and its current law. Then a section band 'Council' over six advisor seats in two rows, each a small painted portrait or an empty seat with a plus. At the foot, one row of three bronze buttons (Occupied Lands, Courts in Exile, Vassals) and a league button with its emblem. Readable text, quiet chrome, loud content, aligned edges, no overlaps, no modern elements."
+  },
+  {
+   "window": "diplomacy",
+   "asset": "layout_diplomacy",
+   "idempotency_key": "zin-ui-layout-diplomacy-20261113-v1",
+   "canvas": [544, 808],
+   "references": [
+    { "path": "docs/assets/ui_windows/layout/anchors/diplomacy.png", "role": "geometry_anchor" },
+    { "path": "docs/plans/ui_overhaul/renders/assembled/windows/events_decisions_mockup-v1.png", "role": "style_anchor" },
+    { "path": "docs/plans/ui_overhaul/renders/assembled/windows/commerce_mockup-v1.png", "role": "style_anchor" },
+    { "path": "art/source/ui/reskin/ui-chrome-chancery.png", "role": "style_anchor" }
+   ],
+   "brief": "A design mockup of the Diplomacy window of a medieval fantasy grand-strategy game, 544x808, flat and straight on, in exactly the Chancery material of the style references (dark oiled walnut, cast-bronze moulding with gilt corner leaves, cream vellum panels, round bronze bezels). One grid, 12 px margins, 8 px gutters, every element on its fitted plate, nothing floating, no empty area, laid over the geometry of the first reference. Top: a walnut title band 'Diplomacy' with a search field and a close button. Then the chosen realm's plate: its hand-made cloth banner in a bronze frame, the realm's name, its ruler and alignment on two short lines, and its opinion of us as a number with a small seal. Then a section band 'Envoys' over a grid of diplomatic action buttons, two columns of five, each a bronze-edged plate with a small painted pictogram and a short label (Send Envoy, Offer Truce, Pledge Protection, Ask Passage, Offer a Match, Raise a Claim, Join League, Send Gifts, Demand Tribute, Declare War). Then a header band with columns (Realm, Opinion, Bonds) over the list of realms filling the window to its bottom frame: eight rows on alternating walnut and vellum plates, each a small cloth banner, the realm name, an opinion number and two or three small bond pictograms. Readable text, quiet chrome, loud content, aligned edges, no overlaps, no modern elements."
+  },
+  {
+   "window": "army_overview",
+   "asset": "layout_army_overview",
+   "idempotency_key": "zin-ui-layout-army-overview-20261113-v1",
+   "canvas": [541, 808],
+   "references": [
+    { "path": "docs/assets/ui_windows/layout/anchors/army_overview.png", "role": "geometry_anchor" },
+    { "path": "docs/plans/ui_overhaul/renders/assembled/windows/raise_and_muster_mockup-v1.png", "role": "style_anchor" },
+    { "path": "docs/plans/ui_overhaul/renders/assembled/windows/council_of_captains_mockup-v1.png", "role": "style_anchor" },
+    { "path": "art/source/ui/reskin/ui-chrome-banner-hall.png", "role": "style_anchor" }
+   ],
+   "brief": "A design mockup of the Host Overview window (the list of every host and wing a realm fields) of a medieval fantasy grand-strategy game, 541x808, flat and straight on, in exactly the Banner Hall material of the style references (woad-black and woad-blue wool plates, couched gold cord edges, a madder-red title cloth, cream small capitals). One grid, 12 px margins, 8 px gutters, every element on its fitted plate, nothing floating, no empty area, laid over the geometry of the first reference. Top: a madder title cloth 'Host Overview' with three small filter pictograms (foot, fleet, wings) and a close button. Then a plate with the count of companies and a filter field. Then a section band 'Hosts' with a header band of columns (Kind, Name, Region, Strength) over six host rows on alternating wool plates, each a small painted host pictogram, the host's name, its region and a slim strength bar. Then a section band 'Wings' with columns (Kind, Name, Eyrie, Region) over four wing rows in the same form with winged-beast pictograms. The lists fill the window to its bottom frame. Readable text, quiet chrome, loud content, aligned edges, no overlaps, no modern elements."
+  },
+  {
+   "window": "air_overview",
+   "asset": "layout_air_overview",
+   "idempotency_key": "zin-ui-layout-air-overview-20261113-v1",
+   "canvas": [1048, 507],
+   "references": [
+    { "path": "docs/assets/ui_windows/layout/anchors/air_overview.png", "role": "geometry_anchor" },
+    { "path": "docs/plans/ui_overhaul/renders/assembled/windows/council_of_captains_mockup-v1.png", "role": "style_anchor" },
+    { "path": "docs/plans/ui_overhaul/renders/assembled/windows/carriage_mockup-v1.png", "role": "style_anchor" },
+    { "path": "art/source/ui/reskin/ui-chrome-banner-hall.png", "role": "style_anchor" }
+   ],
+   "brief": "A design mockup of the Skies window (the war in the air over one region: our wings against theirs) of a medieval fantasy grand-strategy game, 1048x507, flat and straight on, in exactly the Banner Hall material of the style references (woad wool plates, couched gold cord edges, madder title cloth, linen reading plates). One grid, 12 px margins, 8 px gutters, every element on its fitted plate, nothing floating, no empty area, laid over the geometry of the first reference. Left half: two facing columns 'Our Wings' and 'Their Wings', each with three small winged-beast pictograms and counts, a mastery-of-the-skies bar in madder and woad between them, then 'Our Tasks' and 'Their Tasks' as rows of small round task pictograms (scouting, harrying the hosts, striking the walls, guarding the sky) with days left. Right half: a linen chart plate with a thin line of losses over thirty days and three small tabs (Days, Months, Years) under it; beneath it a two-column ledger of losses, ours on the left and theirs on the right, eight short lines each on alternating plates (riders fallen, beasts lost, hosts struck, walls struck, ships struck, wagons burned, stores burned, eyries struck). Readable text, quiet chrome, loud content, aligned edges, no overlaps, no modern elements."
+  },
+  {
+   "window": "state_view",
+   "asset": "layout_state_view",
+   "idempotency_key": "zin-ui-layout-state-view-20261113-v1",
+   "canvas": [462, 650],
+   "references": [
+    { "path": "docs/assets/ui_windows/layout/anchors/state_view.png", "role": "geometry_anchor" },
+    { "path": "docs/plans/ui_overhaul/renders/assembled/windows/craft_mockup-v1.png", "role": "style_anchor" },
+    { "path": "docs/plans/ui_overhaul/renders/assembled/windows/great_fairs_mockup-v1.png", "role": "style_anchor" },
+    { "path": "art/source/ui/reskin/ui-chrome-banner-hall.png", "role": "style_anchor" }
+   ],
+   "brief": "A design mockup of the State window (one region of a realm: its name, buildings, resources and holdings) of a medieval fantasy grand-strategy game, 462x650, flat and straight on, in exactly the Banner Hall material of the style references (woad wool plates, couched gold cord edges, madder title cloth, linen reading plates, painted pictograms). One grid, 12 px margins, 8 px gutters, every element on its fitted plate, nothing floating, no empty area, laid over the geometry of the first reference. Top: a madder title cloth with the state's name in cream small capitals and a close button. Then a painted landscape strip of the state's terrain (rolling hills and a river) in a gold-cord frame, with the owner's small cloth banner and a 'Core of the Realm' seal at its corner. Then a plate of four stats in a row (Levies, Calm, Workshops, Roads) each with a small pictogram and a number. Then a section band 'Building Slots' over two rows of square building slots, six to a row, filled slots with painted building pictograms (workshop, armoury, keep, granary, harbour, beacon tower) and empty slots as plain wool sockets with a plus. Then a section band 'Resources' over a row of five resource pictograms with amounts (timber, iron, stone, horses, essence). At the foot a section band 'State Modifiers' over three small square modifier icons. Readable text, quiet chrome, loud content, aligned edges, no overlaps, no modern elements."
+  }
+ ],
+ "after_window": [
+  { "window": "navy_overview", "why": "the naviesview window renders as a 490 x 42 strip offline; its anchor is the Linux capture of the navy shortcut (p)" },
+  { "window": "unit_leader", "why": "the unit leader window renders empty offline; its anchor is a Linux capture with a commander selected" }
+ ]
+}

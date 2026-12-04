@@ -1,0 +1,5959 @@
+{
+ "id": "regional_herez",
+ "tier": "regional",
+ "countries": [
+  "Herez"
+ ],
+ "pending": "tier_b_middle_places.json",
+ "summary": "The southern march: the iron key to the South Pass, the barrow-king's midwinter walk, Mirolon's Long Fire, the Guard and the pastures, and the storm that comes up the road from the south.",
+ "spirits": {
+  "marcher_watch": {
+   "name": "The Marcher Watch",
+   "desc": "Towers that have watched an empty road for centuries are manned again.",
+   "modifier": {
+    "army_intel_factor": 0.1,
+    "dig_in_speed_factor": 0.1
+   }
+  },
+  "marcher_watch_2": {
+   "name": "Watch on the Storm Wall",
+   "desc": "A night-and-day watch on the dust-dark horizon of the south.",
+   "modifier": {
+    "army_intel_factor": 0.15,
+    "dig_in_speed_factor": 0.15,
+    "army_core_defence_factor": 0.05
+   }
+  },
+  "marcher_levy": {
+   "name": "Every Second Son",
+   "desc": "Spears drilled each autumn on the common, and a roll that is for once accurate.",
+   "modifier": {
+    "conscription_factor": 0.03,
+    "training_time_factor": -0.05
+   }
+  },
+  "marcher_lords": {
+   "name": "The Marcher Lords",
+   "desc": "The lords of the marches hold their castles by ancient right and their opinions by habit.",
+   "modifier": {
+    "political_power_gain": 0.1,
+    "war_support_factor": 0.03
+   }
+  },
+  "marcher_lords_2": {
+   "name": "The Lords' Council",
+   "desc": "A standing council of the marcher lords decides before the dinner is cold.",
+   "modifier": {
+    "political_power_gain": 0.15,
+    "war_support_factor": 0.05
+   }
+  },
+  "concord_shield_south": {
+   "name": "The Southern Shield",
+   "desc": "Herez is named the Southern Shield of the Oath, and means to deserve it.",
+   "modifier": {
+    "army_defence_factor": 0.05
+   }
+  },
+  "storm_from_the_south": {
+   "name": "The Storm from the South",
+   "desc": "The host is marching north, and the marches have waited twelve generations for it.",
+   "modifier": {
+    "army_core_defence_factor": 0.15,
+    "war_support_factor": 0.05
+   }
+  },
+  "marcher_resistance": {
+   "name": "The Marches in the Dark",
+   "desc": "The enemy holds the towers but not the hills.",
+   "modifier": {
+    "resistance_growth_on_our_occupied_states": 0.2,
+    "resistance_damage_to_garrison_on_our_occupied_states": 0.2
+   }
+  },
+  "eastern_forts_spirit": {
+   "name": "The Raiders' Forts",
+   "desc": "Stone forts on the downs that the eastern occupiers built, garrisoned again by the marches.",
+   "modifier": {
+    "army_core_defence_factor": 0.05,
+    "dig_in_speed_factor": 0.1
+   }
+  },
+  "pass_closed": {
+   "name": "The Pass Is Shut",
+   "desc": "No cart goes north or south through the gate at Arvez, and the march lives on what it can grow.",
+   "modifier": {
+    "consumer_goods_factor": 0.08,
+    "army_core_defence_factor": 0.1
+   },
+   "icon": "fort_wall"
+  },
+  "pass_closed_light": {
+   "name": "The Gate Shut, the Tracks Open",
+   "desc": "The gate is barred, but the shepherds' paths carry enough to keep the march fed.",
+   "modifier": {
+    "consumer_goods_factor": 0.04,
+    "army_core_defence_factor": 0.1
+   },
+   "icon": "mountain_pass"
+  },
+  "key_toll": {
+   "name": "The Toll of the Pass",
+   "desc": "Every load that goes north pays at the foot of the first tower.",
+   "modifier": {
+    "political_power_gain": 0.1
+   },
+   "icon": "toll_house"
+  },
+  "key_toll_2": {
+   "name": "The Chartered Toll",
+   "desc": "The toll is written, rated and paid without argument.",
+   "modifier": {
+    "political_power_gain": 0.15,
+    "consumer_goods_factor": -0.03
+   },
+   "icon": "toll_house"
+  },
+  "forewarned": {
+   "name": "Forewarned",
+   "desc": "The march has seen the fires and said nothing to anyone, and keeps its walls manned.",
+   "modifier": {
+    "army_core_defence_factor": 0.05,
+    "mobilization_speed": 0.1
+   }
+  },
+  "barrow_watch": {
+   "name": "Forts on the Barrow Roads",
+   "desc": "The roads the dead use are watched through the winter.",
+   "modifier": {
+    "army_core_defence_factor": 0.05
+   }
+  },
+  "midwinter_peace": {
+   "name": "A Quiet Midwinter",
+   "desc": "Nobody walks the boundary road, and the march sleeps.",
+   "modifier": {
+    "stability_factor": 0.05,
+    "monthly_population": 0.05
+   }
+  },
+  "midwinter_fire_kept": {
+   "name": "The Fire at the Boundary",
+   "desc": "A fire burns at the boundary stone every midwinter, and the Guard keeps it.",
+   "modifier": {
+    "war_support_factor": 0.05,
+    "stability_factor": 0.03
+   }
+  },
+  "warren_watch": {
+   "name": "The Warrens Counted",
+   "desc": "Shepherds count the mouths of the warrens, and the march hears when one opens.",
+   "modifier": {
+    "army_intel_factor": 0.1
+   }
+  },
+  "free_march_pride": {
+   "name": "A Key of Our Own",
+   "desc": "The march answers to no Moot for its road.",
+   "modifier": {
+    "war_support_factor": 0.05,
+    "drift_defence_factor": 0.1
+   }
+  },
+  "free_march": {
+   "name": "The Free March",
+   "desc": "Free of every Moot, behind its own walls.",
+   "modifier": {
+    "army_core_defence_factor": 0.1,
+    "drift_defence_factor": 0.2,
+    "war_support_factor": 0.05
+   }
+  },
+  "walls_every_side": {
+   "name": "Walls on Every Side",
+   "desc": "The march is ready for anyone, from any road.",
+   "modifier": {
+    "army_core_defence_factor": 0.1
+   }
+  },
+  "hunt_gate": {
+   "name": "The Gate of the Hunt",
+   "desc": "The Ember Hunt eats and swears at Arvez before it goes south.",
+   "modifier": {
+    "supply_node_range": 0.1,
+    "war_support_factor": 0.05
+   }
+  },
+  "hunt_beacons": {
+   "name": "Beacons of the Hunt",
+   "desc": "The Hunt's word runs back north by fire.",
+   "modifier": {
+    "army_intel_factor": 0.1
+   }
+  },
+  "key_company": {
+   "name": "The Company of the Key",
+   "desc": "The Guard's veterans march under the iron key.",
+   "modifier": {
+    "army_attack_factor": 0.05,
+    "army_org_factor": 0.05
+   }
+  },
+  "guard_in_pay": {
+   "name": "The Guard in Our Pay",
+   "desc": "The company's veterans man the pass for a year's wage.",
+   "modifier": {
+    "army_defence_factor": 0.05,
+    "army_core_defence_factor": 0.05
+   },
+   "icon": "banner_league"
+  },
+  "barrow_walks": {
+   "name": "The King Walks for Us",
+   "desc": "The barrow-guard goes among the enemy at night.",
+   "modifier": {
+    "army_core_defence_factor": 0.1
+   },
+   "icon": "bones_risen"
+  },
+  "key_sworn_anew": {
+   "name": "The Key Sworn Anew",
+   "desc": "Every hearth of the march has heard the oath spoken again at the gate-church door, and knows what it asks.",
+   "modifier": {
+    "war_support_factor": 0.05,
+    "army_core_defence_factor": 0.05
+   }
+  },
+  "crown_garrison": {
+   "name": "A Garrison from Parim",
+   "desc": "Crown companies stand on the walls beside the Pass Guard. The march sleeps easier and decides less.",
+   "modifier": {
+    "army_defence_factor": 0.07,
+    "political_power_gain": -0.05
+   }
+  },
+  "wardens_stay_marcher": {
+   "name": "Marcher Walls, Marcher Spears",
+   "desc": "No stranger holds a tower of the march. The Guard knows that no one will hold them for it.",
+   "modifier": {
+    "army_org_factor": 0.05,
+    "conscription_factor": 0.02
+   }
+  }
+ },
+ "events": {
+  "the_walk": {
+   "n": 1,
+   "title": "The Midwinter Walk",
+   "desc": "On the longest night the barrow-king comes down to the boundary stone with his guard. He does not cross it. He looks at Arvez and waits to see what the march will do.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Set bread and salt on the stone.",
+     "effects": [
+      {
+       "political_power": -25
+      },
+      {
+       "call": "zin_regional_herez_quiet_year"
+      }
+     ],
+     "ai_chance": {
+      "base": 70,
+      "modifiers": [
+       {
+        "factor": 3,
+        "if": [
+         {
+          "check": "zin_rules_is_historical"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Bar the road with the Pass Guard.",
+     "effects": [
+      {
+       "call": "zin_regional_herez_bar_walk"
+      }
+     ],
+     "ai_chance": {
+      "base": 15,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "rule": {
+           "name": "zin_rule_historical_path",
+           "option": "HISTORICAL"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Send a priest with a lamp.",
+     "effects": [
+      {
+       "political_power": -15
+      },
+      {
+       "call": "zin_regional_herez_send_priest"
+      }
+     ],
+     "ai_chance": {
+      "base": 15
+     }
+    }
+   ]
+  },
+  "walk_held": {
+   "n": 2,
+   "title": "The Road Held",
+   "desc": "The barrow-guard came as far as the stakes and stood there until the light. Then they went back into the hill, and the march is still counting that it won.",
+   "picture": "generic_war",
+   "options": [
+    {
+     "name": "Ring the bells.",
+     "effects": [
+      {
+       "war_support": 0.05
+      },
+      {
+       "stability": 0.02
+      }
+     ],
+     "ai_chance": {
+      "base": 100
+     }
+    }
+   ]
+  },
+  "walk_lost": {
+   "n": 3,
+   "title": "The Road Broken",
+   "desc": "The barrow-guard walked through the stakes and the torches, and came further than any dead man has come in a hundred years. They took what they came for.",
+   "picture": "generic_war",
+   "options": [
+    {
+     "name": "Bury them and stop talking of it.",
+     "effects": [
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_regional_herez_barrow_roads"
+         }
+        ],
+        "then": [
+         {
+          "manpower": -300
+         }
+        ],
+        "else": [
+         {
+          "stability": -0.05
+         },
+         {
+          "manpower": -800
+         }
+        ]
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 100
+     }
+    }
+   ]
+  },
+  "walk_called_off": {
+   "n": 4,
+   "title": "The Dead Go Home",
+   "desc": "Something called the barrow-guard back before they reached the stakes. No one on the march wants to ask what.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Stand the watch down.",
+     "effects": [],
+     "ai_chance": {
+      "base": 100
+     }
+    }
+   ]
+  },
+  "herez_greetings": {
+   "n": 5,
+   "title": "Greetings from Herez",
+   "desc": "A party of the marcher lords of Herez has come to the court of Mirolon, in their best mail, with gifts and the sort of plain courtesy that Mirolon has not met in Parim. They ask only to be heard.",
+   "picture": "mirolon_passes",
+   "options": [
+    {
+     "name": "Herez answers to Parim.",
+     "effects": [],
+     "ai_chance": {
+      "base": 20
+     }
+    },
+    {
+     "name": "Welcome the marcher lords.",
+     "effects": [
+      {
+       "opinion": {
+        "target": "Herez",
+        "modifier": "marcher_welcome",
+        "both_ways": true
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 80
+     }
+    }
+   ]
+  },
+  "herez_warns_parim": {
+   "n": 6,
+   "title": "Herez Warns Parim",
+   "desc": "The marcher lords of Herez have sent a warning to Parim: dust on the southern road, scouts beyond the border and an old tale that a certain dead king is not so dead. The court has heard such warnings before.",
+   "picture": "southern_warning",
+   "options": [
+    {
+     "name": "Listen.",
+     "effects": [
+      {
+       "call": "zin_lost_cause_add_strength",
+       "args": {
+        "value": 5
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    },
+    {
+     "name": "Laugh them out of the hall.",
+     "effects": [
+      {
+       "political_power": 25
+      },
+      {
+       "for_country": {
+        "country": "Herez",
+        "effects": [
+         {
+          "call": "zin_concord_add_own_loyalty",
+          "args": {
+           "value": -5
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "variable": {
+           "name": "zin_court_corruption",
+           "above": 39
+          }
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "herez_asks_for_garrison": {
+   "n": 7,
+   "title": "Herez Asks for a Garrison",
+   "desc": "A message from Herez asks the Golden King for a garrison on the southern border. The court is asked to find men and arms for a danger that most of its members believe is a legend.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Send arms.",
+     "effects": [
+      {
+       "for_country": {
+        "country": "Herez",
+        "effects": [
+         {
+          "equipment": {
+           "type": "zin_arms_equipment",
+           "amount": 1000
+          }
+         },
+         {
+          "call": "zin_concord_add_own_loyalty",
+          "args": {
+           "value": 5
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 50
+     }
+    },
+    {
+     "name": "The south is quiet.",
+     "effects": [
+      {
+       "political_power": 25
+      },
+      {
+       "for_country": {
+        "country": "Herez",
+        "effects": [
+         {
+          "call": "zin_concord_add_own_loyalty",
+          "args": {
+           "value": -5
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 50,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "check": "zin_rules_is_historical"
+         },
+         {
+          "not": [
+           {
+            "global_flag": "zin_golden_king_dead"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "guard_offer": {
+   "n": 8,
+   "title": "Herez Asks the Guard to Swear",
+   "desc": "The Marcher-Lord of Herez offers to take the company's charter on his iron key, with the pay it is owed and a hearth in the march for every veteran.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Swear on the key.",
+     "effects": [
+      {
+       "raw": "FROM = { puppet = ROOT }"
+      },
+      {
+       "opinion": {
+        "target": "Herez",
+        "modifier": "guard_paid",
+        "both_ways": true
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 70
+     }
+    },
+    {
+     "name": "We hold our charter as it stands.",
+     "effects": [
+      {
+       "opinion": {
+        "target": "Herez",
+        "modifier": "valleys_tolled"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    }
+   ]
+  },
+  "guard_charter_asked": {
+   "n": 9,
+   "title": "A Request for the Guard's Charter",
+   "desc": "Herez asks that the crown which no longer pays the Klungori Guard should release its charter, so that the company may swear on the march's key.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Release the charter.",
+     "effects": [
+      {
+       "raw": "if = {\n\tlimit = { KLU = { is_subject_of = ROOT } }\n\tend_puppet = KLU\n}"
+      },
+      {
+       "for_country": {
+        "country": "Herez",
+        "effects": [
+         {
+          "political_power": 25
+         }
+        ]
+       }
+      },
+      {
+       "raw": "FROM = { puppet = KLU }"
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "add": 40,
+        "if": [
+         {
+          "global_flag": "zin_volgan_marches"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "The charter stays with the crown.",
+     "effects": [
+      {
+       "opinion": {
+        "target": "Herez",
+        "modifier": "valleys_tolled"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 70
+     }
+    }
+   ]
+  },
+  "wage_offer": {
+   "n": 10,
+   "title": "A Charter for the Herd",
+   "desc": "Herez offers to write the southern pastures down as ours by right, if we swear to it and keep our herds out of its barns.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "The wage is paid at last.",
+     "effects": [
+      {
+       "raw": "FROM = { puppet = ROOT }"
+      },
+      {
+       "opinion": {
+        "target": "Herez",
+        "modifier": "wage_heard",
+        "both_ways": true
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 70
+     }
+    },
+    {
+     "name": "We keep what we hold with our own spears.",
+     "effects": [
+      {
+       "opinion": {
+        "target": "Herez",
+        "modifier": "pastures_claimed"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    }
+   ]
+  },
+  "south_parley": {
+   "n": 11,
+   "title": "Riders Under a White Pennon",
+   "desc": "Riders of the march ask what the south would pay for a quiet pass. They say the gate-church does not know they have come.",
+   "picture": "generic_war",
+   "options": [
+    {
+     "name": "A quiet pass is worth a quiet march.",
+     "effects": [
+      {
+       "for_country": {
+        "country": "Herez",
+        "effects": [
+         {
+          "flag": "zin_regional_herez_south_agreed"
+         },
+         {
+          "political_power": 50
+         }
+        ]
+       }
+      },
+      {
+       "non_aggression": "Herez"
+      }
+     ],
+     "ai_chance": {
+      "base": 70
+     }
+    },
+    {
+     "name": "Send them back without an answer.",
+     "effects": [],
+     "ai_chance": {
+      "base": 30
+     }
+    }
+   ]
+  },
+  "gate_church_judgement": {
+   "n": 12,
+   "title": "The Lord Before the Key",
+   "desc": "The priests have the lord on his knees before the iron key. The whole hall has heard what he did, and the oldest priest asks whether he will say it was done for the march.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "It was done for the march.",
+     "effects": [
+      {
+       "stability": -0.1
+      },
+      {
+       "war_support": -0.05
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Turn the key back and swear again.",
+     "effects": [
+      {
+       "stability": -0.05
+      },
+      {
+       "call": "zin_regional_herez_shut_south"
+      }
+     ],
+     "ai_chance": {
+      "base": 60,
+      "modifiers": [
+       {
+        "factor": 3,
+        "if": [
+         {
+          "check": "zin_rules_is_historical"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "crown_demand": {
+   "n": 13,
+   "title": "The Crown Wants the Barrow",
+   "desc": "The envoy lays the demand on the table in the lords' hall: before the Hunt goes south, the dead king in the Grey Hills must be put down, or the march must answer why not.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "We will answer in our own time.",
+     "effects": [
+      {
+       "political_power": 25
+      }
+     ],
+     "ai_chance": {
+      "base": 100
+     }
+    }
+   ]
+  },
+  "protection_offer": {
+   "n": 14,
+   "title": "The March Offers Its Wall",
+   "desc": "The marcher lords of Herez offer the Nine Valleys their protection against the living and the dead, in return for the valleys' homage at Arvez.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Take the offered wall.",
+     "effects": [
+      {
+       "raw": "FROM = { puppet = ROOT }"
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "The salt has served us.",
+     "effects": [
+      {
+       "opinion": {
+        "target": "Herez",
+        "modifier": "marcher_welcome"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 60
+     }
+    }
+   ],
+   "needs": [
+    "realm:doravel"
+   ]
+  },
+  "court_invitation": {
+   "n": 15,
+   "title": "An Invitation for Midwinter",
+   "desc": "The march invites the elders of the Nine Valleys to sit with its court on the longest night and answer the walk together.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Go down with our loaves.",
+     "effects": [
+      {
+       "opinion": {
+        "target": "Herez",
+        "modifier": "salt_shared",
+        "both_ways": true
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 80
+     }
+    },
+    {
+     "name": "Our salt is our own.",
+     "effects": [],
+     "ai_chance": {
+      "base": 20
+     }
+    }
+   ],
+   "needs": [
+    "realm:doravel"
+   ]
+  },
+  "what_the_road_says": {
+   "n": 16,
+   "title": "What the Road Says",
+   "desc": "The guests at the Hall of Hezar have been south, and each tells it differently: columns of dust on the road, day after day, from no direction that anyone can explain. The march must decide who should hear it first.",
+   "picture": "ember_lands_storm",
+   "options": [
+    {
+     "name": "Tell Parim.",
+     "effects": [
+      {
+       "political_power": 25
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "check": "zin_aenor_is_concord_dominion"
+         }
+        ],
+        "then": [
+         {
+          "call": "zin_aenor_event_for_oath_head",
+          "args": {
+           "event": "herez_warns_parim"
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    },
+    {
+     "name": "Tell Mirolon.",
+     "effects": [
+      {
+       "if": {
+        "limit": [
+         {
+          "exists": "Mirolon"
+         }
+        ],
+        "then": [
+         {
+          "for_country": {
+           "country": "Mirolon",
+           "effects": [
+            {
+             "call": "zin_mirolon_add_proof",
+             "args": {
+              "value": 3
+             }
+            }
+           ]
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 50,
+      "modifiers": [
+       {
+        "factor": 3,
+        "if": [
+         {
+          "check": "zin_rules_is_historical"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Keep it in the march and build.",
+     "effects": [
+      {
+       "building": {
+        "type": "bunker",
+        "level": 1,
+        "where": "random_owned"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 20
+     }
+    }
+   ]
+  },
+  "herez_was_right": {
+   "n": 17,
+   "title": "The March Was Right",
+   "desc": "The host the march warned of is on the road. In Parim, those who laughed at the warnings are now asking where the arms are kept.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Send the march what it asked.",
+     "effects": [
+      {
+       "for_country": {
+        "country": "Herez",
+        "effects": [
+         {
+          "equipment": {
+           "type": "zin_arms_equipment",
+           "amount": 800
+          }
+         },
+         {
+          "political_power": 25
+         }
+        ]
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 60
+     }
+    },
+    {
+     "name": "Praise the march and keep the arms.",
+     "effects": [
+      {
+       "for_country": {
+        "country": "Herez",
+        "effects": [
+         {
+          "political_power": 25
+         }
+        ]
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    }
+   ]
+  },
+  "lords_at_midsummer": {
+   "n": 18,
+   "title": "The Lords at Midsummer",
+   "desc": "The marcher lords have argued since noon about what the march needs most. It is nearly midnight, and the lord of the house of Hezar will not let them ride home without an answer.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Walls.",
+     "effects": [
+      {
+       "building": {
+        "type": "bunker",
+        "level": 1,
+        "where": "random_owned"
+       }
+      },
+      {
+       "building": {
+        "type": "bunker",
+        "level": 1,
+        "where": "random_owned"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    },
+    {
+     "name": "Spears.",
+     "effects": [
+      {
+       "manpower": 2000
+      },
+      {
+       "army_experience": 10
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    },
+    {
+     "name": "Coin.",
+     "effects": [
+      {
+       "political_power": 75
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    }
+   ]
+  },
+  "warren_opens": {
+   "n": 19,
+   "title": "A Warren Opens",
+   "desc": "The shepherds who count the mouths say one has opened where there was none, a day's walk from the nearest tower.",
+   "picture": "generic_war",
+   "options": [
+    {
+     "name": "Wall it up.",
+     "effects": [
+      {
+       "political_power": -25
+      },
+      {
+       "building": {
+        "type": "bunker",
+        "level": 1,
+        "where": "random_owned"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 50
+     }
+    },
+    {
+     "name": "Go down after them.",
+     "effects": [
+      {
+       "manpower": -300
+      },
+      {
+       "army_experience": 15
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    },
+    {
+     "name": "Let the shepherds keep counting.",
+     "effects": [
+      {
+       "stability": -0.02
+      }
+     ],
+     "ai_chance": {
+      "base": 20
+     }
+    }
+   ]
+  },
+  "the_king_answers": {
+   "n": 20,
+   "title": "Something Answers",
+   "desc": "A cold wind comes out of the barrow, and by morning the enemy's watch-posts in the hills are empty. The priest will not say what he saw.",
+   "picture": "generic_war",
+   "options": [
+    {
+     "name": "We owe him for this.",
+     "effects": [
+      {
+       "war_support": 0.05
+      }
+     ],
+     "ai_chance": {
+      "base": 100
+     }
+    }
+   ]
+  }
+ },
+ "scripted_effects": {
+  "zin_regional_herez_open_key": {
+   "effects": [
+    {
+     "raw": "set_country_flag = zin_regional_herez_key_open"
+    }
+   ]
+  },
+  "zin_regional_herez_close_pass": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { NOT = { has_country_flag = zin_regional_herez_pass_closed } }\n\tset_country_flag = zin_regional_herez_pass_closed\n\tevery_owned_state = { limit = { is_core_of = ROOT } add_dynamic_modifier = { modifier = zin_regional_herez_pass_closed_state } }\n\tif = { limit = { OR = { has_country_flag = zin_regional_herez_gate_walled has_country_flag = zin_regional_herez_wall_across } } every_owned_state = { limit = { is_core_of = ROOT } add_dynamic_modifier = { modifier = zin_regional_herez_pass_walled_state } } }\n\tif = { limit = { has_idea = zin_regional_herez_key_toll } remove_ideas = zin_regional_herez_key_toll }\n\tif = { limit = { has_idea = zin_regional_herez_key_toll_2 } remove_ideas = zin_regional_herez_key_toll_2 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_regional_herez_goat_tracks }\n\t\tadd_ideas = zin_regional_herez_pass_closed_light\n\t}\n\telse = {\n\t\tadd_ideas = zin_regional_herez_pass_closed\n\t}\n\tif = {\n\t\tlimit = {\n\t\t\tNOT = { has_country_flag = zin_regional_herez_kept_cold }\n\t\t\tNOT = { has_country_flag = zin_regional_herez_closes_early }\n\t\t\tNOT = { country_exists = MIR }\n\t\t}\n\t\tzin_regional_herez_anger_the_oath = yes\n\t}\n\telse_if = {\n\t\tlimit = {\n\t\t\tNOT = { has_country_flag = zin_regional_herez_kept_cold }\n\t\t\tNOT = { has_country_flag = zin_regional_herez_closes_early }\n\t\t\tMIR = { check_variable = { zin_mirolon_belief < 50 } }\n\t\t}\n\t\tzin_regional_herez_anger_the_oath = yes\n\t}\n}"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_regional_herez_pass_closed"
+       }
+      ],
+      "then": [
+       {
+        "global_flag": "zin_herez_pass_closed"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_regional_herez_anger_the_oath": {
+   "effects": [
+    {
+     "raw": "every_other_country = {\n\tlimit = { zin_aenor_is_concord_dominion = yes }\n\tadd_opinion_modifier = { target = ROOT modifier = zin_regional_herez_pass_shut }\n}"
+    }
+   ]
+  },
+  "zin_regional_herez_forgive_closed_pass": {
+   "effects": [
+    {
+     "raw": "every_other_country = {\n\tlimit = { has_opinion_modifier = zin_regional_herez_pass_shut }\n\tremove_opinion_modifier = { target = ROOT modifier = zin_regional_herez_pass_shut }\n}"
+    }
+   ]
+  },
+  "zin_regional_herez_open_pass": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_herez_pass_closed }\n\tclr_country_flag = zin_regional_herez_pass_closed\n\tclr_global_flag = zin_herez_pass_closed\n\tevery_owned_state = { limit = { has_dynamic_modifier = { modifier = zin_regional_herez_pass_walled_state } } remove_dynamic_modifier = { modifier = zin_regional_herez_pass_walled_state } }\n\tevery_owned_state = { limit = { has_dynamic_modifier = { modifier = zin_regional_herez_pass_closed_state } } remove_dynamic_modifier = { modifier = zin_regional_herez_pass_closed_state } }\n\tif = { limit = { has_idea = zin_regional_herez_pass_closed } remove_ideas = zin_regional_herez_pass_closed }\n\tif = { limit = { has_idea = zin_regional_herez_pass_closed_light } remove_ideas = zin_regional_herez_pass_closed_light }\n\tzin_regional_herez_forgive_closed_pass = yes\n\tif = { limit = { has_country_flag = zin_regional_herez_toll_chartered } add_ideas = zin_regional_herez_key_toll_2 }\n\telse_if = { limit = { has_country_flag = zin_regional_herez_toll } add_ideas = zin_regional_herez_key_toll }\n}"
+    }
+   ]
+  },
+  "zin_regional_herez_toll_open": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { NOT = { has_country_flag = zin_regional_herez_pass_closed } NOT = { has_idea = zin_regional_herez_key_toll } }\n\tadd_ideas = zin_regional_herez_key_toll\n}"
+    }
+   ]
+  },
+  "zin_regional_herez_toll_charter": {
+   "effects": [
+    {
+     "raw": "set_country_flag = zin_regional_herez_toll_chartered\nif = {\n\tlimit = { has_idea = zin_regional_herez_key_toll }\n\tremove_ideas = zin_regional_herez_key_toll\n}\nif = {\n\tlimit = { NOT = { has_country_flag = zin_regional_herez_pass_closed } }\n\tadd_ideas = zin_regional_herez_key_toll_2\n}"
+    }
+   ]
+  },
+  "zin_regional_herez_open_beacon": {
+   "effects": [
+    {
+     "raw": "set_country_flag = zin_regional_herez_beacon_open"
+    }
+   ]
+  },
+  "zin_regional_herez_open_walk": {
+   "effects": [
+    {
+     "raw": "set_country_flag = zin_regional_herez_walk_open\nif = {\n\tlimit = { NOT = { has_variable = zin_herez_binding } }\n\tset_variable = { zin_herez_binding = 0 }\n}\nset_country_flag = { flag = zin_regional_herez_walked_this_year days = 330 }"
+    }
+   ]
+  },
+  "zin_regional_herez_open_binding": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { NOT = { has_variable = zin_herez_binding } }\n\tset_variable = { zin_herez_binding = 0 }\n}\nset_country_flag = zin_regional_herez_binding_open"
+    }
+   ]
+  },
+  "zin_regional_herez_add_binding": {
+   "effects": [
+    {
+     "raw": "add_to_variable = { zin_herez_binding = zin_arg_value }\nclamp_variable = { var = zin_herez_binding min = 0 max = 5 }\nset_country_flag = zin_regional_herez_binding_open"
+    }
+   ],
+   "args": {
+    "value": "number"
+   }
+  },
+  "zin_regional_herez_add_binding_one": {
+   "effects": [
+    {
+     "raw": "add_to_variable = { zin_herez_binding = 1 }\nclamp_variable = { var = zin_herez_binding min = 0 max = 5 }\nset_country_flag = zin_regional_herez_binding_open"
+    }
+   ]
+  },
+  "zin_regional_herez_quiet_year": {
+   "effects": [
+    {
+     "raw": "set_country_flag = { flag = zin_regional_herez_walked_this_year days = 365 }"
+    }
+   ]
+  },
+  "zin_regional_herez_pay_salt": {
+   "effects": [
+    {
+     "raw": "add_political_power = -12\nif = { limit = { has_country_flag = zin_regional_herez_midwinter_court } add_stability = 0.01 }\nzin_regional_herez_quiet_year = yes"
+    }
+   ]
+  },
+  "zin_regional_herez_bar_walk": {
+   "effects": [
+    {
+     "raw": "zin_regional_herez_quiet_year = yes\nif = {\n\tlimit = {\n\t\tcountry_exists = RHV\n\t\thas_war = no\n\t\tRHV = { has_war = no }\n\t\tany_owned_state = { is_controlled_by = ROOT any_neighbor_state = { is_owned_by = RHV is_controlled_by = RHV } }\n\t}\n\trandom_owned_state = {\n\t\tlimit = { is_controlled_by = ROOT any_neighbor_state = { is_owned_by = RHV is_controlled_by = RHV } }\n\t\tsave_event_target_as = herez_walk_ground\n\t}\n\tevent_target:herez_walk_ground = {\n\t\trandom_neighbor_state = {\n\t\t\tlimit = { is_owned_by = RHV is_controlled_by = RHV }\n\t\t\tsave_event_target_as = herez_walk_barrow\n\t\t}\n\t}\n\tstart_border_war = {\n\t\tchange_state_after_war = no\n\t\tcombat_width = 40\n\t\tminimum_duration_in_days = 20\n\t\tattacker = {\n\t\t\tstate = event_target:herez_walk_barrow\n\t\t\tnum_provinces = 2\n\t\t\ton_win = zin_regional_herez.3\n\t\t\ton_lose = zin_regional_herez.2\n\t\t\ton_cancel = zin_regional_herez.4\n\t\t}\n\t\tdefender = {\n\t\t\tstate = event_target:herez_walk_ground\n\t\t\tnum_provinces = 2\n\t\t\ton_win = zin_regional_herez.2\n\t\t\ton_lose = zin_regional_herez.3\n\t\t\ton_cancel = zin_regional_herez.4\n\t\t}\n\t}\n}\nelse = {\n\tadd_war_support = 0.01\n}"
+    }
+   ]
+  },
+  "zin_regional_herez_send_priest": {
+   "effects": [
+    {
+     "raw": "zin_regional_herez_quiet_year = yes\nset_temp_variable = { zin_chance = 33 }\nif = { limit = { has_country_flag = zin_regional_herez_policy_priest } set_temp_variable = { zin_chance = 66 } }\nrandom = {\n\tchance = zin_chance\n\tzin_regional_herez_add_binding_one = yes\n}"
+    }
+   ]
+  },
+  "zin_regional_herez_exile_court": {
+   "effects": [
+    {
+     "raw": "set_country_flag = zin_regional_herez_key_in_exile\nadd_political_power = 25\nadd_manpower = 500"
+    }
+   ]
+  },
+  "zin_regional_herez_open_gate_south": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { country_exists = PUV }\n\tdiplomatic_relation = { country = PUV relation = military_access active = yes }\n}\nadd_stability = -0.05"
+    }
+   ]
+  },
+  "zin_regional_herez_shut_south": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { country_exists = PUV }\n\tdiplomatic_relation = { country = PUV relation = military_access active = no }\n\tdiplomatic_relation = { country = PUV relation = non_aggression_pact active = no }\n}\nclr_country_flag = zin_regional_herez_gate_opened_south"
+    }
+   ]
+  },
+  "zin_regional_herez_form_march_unlock": {
+   "effects": [
+    {
+     "raw": "set_country_flag = zin_regional_herez_march_may_be_proclaimed"
+    }
+   ]
+  },
+  "zin_regional_herez_proclaim_march": {
+   "effects": [
+    {
+     "raw": "set_cosmetic_tag = zin_regional_herez_march_key_tag\nevery_owned_state = { add_core_of = ROOT }\nadd_stability = 0.1\nset_country_flag = zin_regional_herez_march_proclaimed"
+    }
+   ]
+  },
+  "zin_regional_herez_monthly": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = {\n\t\thas_country_flag = zin_regional_herez_walk_open\n\t\tNOT = { has_country_flag = zin_regional_herez_walk_over }\n\t\tNOT = { has_country_flag = zin_regional_herez_walked_this_year }\n\t\tcountry_exists = RHV\n\t}\n\tif = { limit = { has_country_flag = zin_regional_herez_policy_bread } zin_regional_herez_pay_salt = yes }\n\telse_if = { limit = { has_country_flag = zin_regional_herez_policy_bar } zin_regional_herez_bar_walk = yes }\n\telse_if = { limit = { has_country_flag = zin_regional_herez_policy_priest } zin_regional_herez_send_priest = yes }\n\telse = {\n\t\tzin_regional_herez_quiet_year = yes\n\t\tcountry_event = zin_regional_herez.1\n\t}\n}\nif = { limit = { has_country_flag = zin_regional_herez_wagon_road has_war = no NOT = { has_country_flag = zin_regional_herez_pass_closed } } add_political_power = 1 }\nif = { limit = { has_country_flag = zin_regional_herez_oath_sworn has_country_flag = zin_regional_herez_gate_opened_south NOT = { has_country_flag = zin_regional_herez_lord_judged } } set_country_flag = zin_regional_herez_lord_judged country_event = zin_regional_herez.12 }\nif = { limit = { has_country_flag = zin_regional_herez_warrens_counted NOT = { has_country_flag = zin_regional_herez_warren_news } } random = { chance = 4 set_country_flag = { flag = zin_regional_herez_warren_news days = 730 } country_event = zin_regional_herez.19 } }\nif = { limit = { has_country_flag = zin_regional_herez_hunt_gate has_war = yes } add_manpower = 100 }\nif = { limit = { has_country_flag = zin_regional_herez_forts_held has_war = yes } add_war_support = 0.005 }\nif = {\n\tlimit = { zin_regional_herez_fifth_open = yes NOT = { has_country_flag = zin_regional_herez_band_seen } }\n\tset_country_flag = zin_regional_herez_band_seen\n\tmark_focus_tree_layout_dirty = yes\n}"
+    }
+   ]
+  }
+ },
+ "scripted_triggers": {
+  "zin_regional_herez_mirolon_friend": {
+   "conditions": [
+    {
+     "exists": "Mirolon"
+    },
+    {
+     "raw": "MIR = { has_country_flag = zin_mirolon_herez_friend }"
+    }
+   ]
+  },
+  "zin_regional_herez_league_exists": {
+   "conditions": [
+    {
+     "exists": "Mirolon"
+    },
+    {
+     "raw": "MIR = { is_faction_leader = yes }"
+    }
+   ]
+  },
+  "zin_regional_herez_cores_occupied": {
+   "conditions": [
+    {
+     "raw": "any_owned_state = {\n\tis_core_of = ROOT\n\tNOT = { is_controlled_by = ROOT }\n}"
+    }
+   ]
+  },
+  "zin_regional_herez_binding_three": {
+   "conditions": [
+    {
+     "raw": "check_variable = { zin_herez_binding > 2 }"
+    }
+   ]
+  },
+  "zin_regional_herez_guard_free": {
+   "conditions": [
+    {
+     "exists": "Klungori Guard"
+    },
+    {
+     "raw": "KLU = { is_subject = no }"
+    }
+   ]
+  },
+  "zin_regional_herez_guard_ours": {
+   "conditions": [
+    {
+     "raw": "OR = {\n\tNOT = { country_exists = KLU }\n\tKLU = { is_subject_of = ROOT }\n}"
+    }
+   ]
+  },
+  "zin_regional_herez_before_the_march": {
+   "conditions": [
+    {
+     "not": [
+      {
+       "global_flag": "zin_volgan_marches"
+      }
+     ]
+    }
+   ]
+  },
+  "zin_regional_herez_south_agreed": {
+   "conditions": [
+    {
+     "raw": "has_country_flag = zin_regional_herez_south_agreed"
+    }
+   ]
+  },
+  "zin_regional_herez_arvez_held": {
+   "conditions": [
+    {
+     "raw": "capital_scope = { is_controlled_by = ROOT }"
+    },
+    {
+     "not": [
+      {
+       "at_war_with": "Puvulan"
+      }
+     ]
+    }
+   ]
+  },
+  "zin_regional_herez_fifth_open": {
+   "conditions": [
+    {
+     "or": [
+      {
+       "global_flag": "zin_pp_fifth_age"
+      },
+      {
+       "global_flag": "zin_ending_lost_cause"
+      },
+      {
+       "global_flag": "zin_ending_children_of_volgan"
+      },
+      {
+       "global_flag": "zin_ending_ashen_throne"
+      },
+      {
+       "after": "1760.3.1"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "opinion_modifiers": {
+  "marcher_welcome": {
+   "value": 15,
+   "decay": 0.5,
+   "name": "Welcome of the Marcher Lords"
+  },
+  "salt_shared": {
+   "value": 20,
+   "decay": 0.5,
+   "name": "Salt Shared at Midwinter"
+  },
+  "pass_shut": {
+   "value": -15,
+   "decay": 0.0,
+   "name": "The Pass Shut Against Us"
+  },
+  "valleys_tolled": {
+   "value": -10,
+   "decay": 0.5,
+   "name": "The Toll of the Pass"
+  },
+  "fire_stopped": {
+   "value": -20,
+   "decay": 0.5,
+   "name": "The Warning Stopped at Arvez"
+  },
+  "guard_paid": {
+   "value": 25,
+   "decay": 0.5,
+   "name": "The Guard Paid"
+  },
+  "warrens_watched": {
+   "value": -10,
+   "decay": 0.5,
+   "name": "Our Warrens Counted"
+  },
+  "wage_heard": {
+   "value": 20,
+   "decay": 0.5,
+   "name": "The Wage Heard"
+  },
+  "pastures_claimed": {
+   "value": -30,
+   "decay": 0.5,
+   "name": "Our Pastures Claimed"
+  }
+ },
+ "ai_strategies": [
+  {
+   "country": "Herez",
+   "type": "befriend",
+   "target": "Aenor",
+   "value": 10
+  },
+  {
+   "country": "Herez",
+   "type": "befriend",
+   "target": "Mirolon",
+   "value": 5
+  },
+  {
+   "country": "Herez",
+   "type": "antagonize",
+   "target": "Puvulan",
+   "value": 10
+  }
+ ],
+ "focuses": [
+  {
+   "key": "the_southern_marches",
+   "name": "The Iron Key",
+   "desc": "Edran gave Herez an iron key to the South Pass, and every Marcher-Lord since has sworn on it in the gate-church at Arvez. What the key may lock is the first question of the age.",
+   "icon": "ring_doors",
+   "x": 19,
+   "y": 0,
+   "days": 35,
+   "ai": {
+    "base": 100,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_herez_open_key"
+    },
+    {
+     "army_experience": 10
+    },
+    {
+     "tooltip": "We may close the South Pass to every army, and open it again."
+    }
+   ]
+  },
+  {
+   "key": "march_wardens",
+   "name": "The Pass Guard",
+   "desc": "Every second son of the march goes up to the Pass Guard. The wardens are posted in the old towers and paid, for once, in coin and not in promises.",
+   "icon": "pass_fort",
+   "x": 12,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_southern_marches"
+    ]
+   ],
+   "ai": {
+    "base": 80,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "add_spirit": "marcher_watch"
+    },
+    {
+     "flag": "zin_regional_herez_pass_guard"
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "tooltip": "We may Call Out the Pass Guard."
+    }
+   ]
+  },
+  {
+   "key": "the_gate_church",
+   "name": "The Gate-Church Oath",
+   "desc": "The lord kneels on the cold stone before the key and swears that no enemy of the march shall pass while he lives. The priests keep the oath written, so that nobody may say later what it meant.",
+   "icon": "temple_parim",
+   "x": 23,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_southern_marches"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_oath_sworn"
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "tooltip": "A lord who opens the pass to an enemy will answer before the key."
+    }
+   ],
+   "mutually_exclusive": [
+    "friends_across_the_border",
+    "the_key_is_ours"
+   ]
+  },
+  {
+   "key": "every_second_son",
+   "name": "Every Second Son",
+   "desc": "The muster rolls are written house by house, and the second sons are counted before they can walk. No family in the march pretends it has only one.",
+   "icon": "levy_muster",
+   "x": 22,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_gate_church"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "manpower"
+   ],
+   "effects": [
+    {
+     "add_spirit": "marcher_levy"
+    },
+    {
+     "flag": "zin_regional_herez_levy_rolls"
+    },
+    {
+     "manpower": 2000
+    },
+    {
+     "tooltip": "In war we may Count the Second Sons."
+    }
+   ]
+  },
+  {
+   "key": "the_lords_hall",
+   "name": "The Hall of Hezar",
+   "desc": "The house of Hezar keeps open hall at Arvez through the winter. Whoever eats there is expected to hear the road, and to say what he heard on it.",
+   "icon": "council_table",
+   "x": 24,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_gate_church"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 25
+    },
+    {
+     "event": "what_the_road_says"
+    }
+   ]
+  },
+  {
+   "key": "the_crowns_armoury",
+   "name": "Arms from Parim",
+   "icon": "foundry_fire",
+   "x": 22,
+   "y": 3,
+   "days": 70,
+   "desc": "A march that swears may also ask. The lord asks Parim for smiths and bloom iron, and the first carts come up the road under the seal of the Oath.",
+   "prerequisite": [
+    [
+     "every_second_son"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "arms_factory",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "flag": "zin_regional_herez_parim_smiths"
+    },
+    {
+     "tooltip": "We may Buy Arms on the Crown's Account."
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Aenor"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Aenor",
+         "modifier": "marcher_welcome",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_march_before_the_moot",
+   "name": "The March Before the Moot",
+   "icon": "crown_witnesses",
+   "x": 24,
+   "y": 3,
+   "days": 35,
+   "desc": "The lord of Herez stands before the moot and says what the march sees from its towers, and what it will need when the road fills.",
+   "prerequisite": [
+    [
+     "the_lords_hall"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 50
+    },
+    {
+     "army_experience": 10
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "check": "zin_aenor_is_concord_dominion"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_concord_add_own_loyalty",
+        "args": {
+         "value": 5
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_key_sworn_anew",
+   "name": "The Key Sworn Anew",
+   "icon": "bridge_oaths",
+   "x": 22,
+   "y": 4,
+   "days": 35,
+   "desc": "At the gate-church of Arvez the lord lays both hands on the iron key and swears again, with the smiths of the south and the lords of the moot to witness.",
+   "prerequisite": [
+    [
+     "the_crowns_armoury"
+    ],
+    [
+     "the_march_before_the_moot"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "add_spirit": "key_sworn_anew"
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "flag": "zin_regional_herez_key_sworn_anew"
+    },
+    {
+     "tooltip": "We may Swear the Muster at the Gate."
+    }
+   ]
+  },
+  {
+   "key": "a_crown_garrison",
+   "name": "A Crown Garrison",
+   "icon": "palace_parim",
+   "x": 21,
+   "y": 5,
+   "days": 70,
+   "desc": "Parim sends companies to stand on the walls. The march gains spears it did not have to raise, and a captain who does not answer to its lord.",
+   "prerequisite": [
+    [
+     "the_key_sworn_anew"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "add_spirit": "crown_garrison"
+    },
+    {
+     "manpower": 1500
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Aenor"
+       }
+      ],
+      "then": [
+       {
+        "for_country": {
+         "country": "Aenor",
+         "effects": [
+          {
+           "guarantee": "Herez"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ],
+   "mutually_exclusive": [
+    "the_wardens_stay_marcher"
+   ]
+  },
+  {
+   "key": "the_wardens_stay_marcher",
+   "name": "Our Own Wardens",
+   "icon": "knight_lance",
+   "x": 23,
+   "y": 5,
+   "days": 70,
+   "desc": "The march takes the crown at its word and holds its own walls. Every tower of the pass keeps a warden born under it.",
+   "prerequisite": [
+    [
+     "the_key_sworn_anew"
+    ]
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "add_spirit": "wardens_stay_marcher"
+    },
+    {
+     "army_experience": 15
+    },
+    {
+     "flag": "zin_regional_herez_marcher_wardens"
+    },
+    {
+     "tooltip": "We may Drill the Wardens."
+    }
+   ],
+   "mutually_exclusive": [
+    "a_crown_garrison"
+   ]
+  },
+  {
+   "key": "the_southern_door_holds",
+   "name": "The Southern Door Holds",
+   "icon": "ward_circle",
+   "x": 22,
+   "y": 6,
+   "days": 70,
+   "desc": "The pass is walled from the church door to the last cairn. Whoever comes up the road will find the oath has stone behind it.",
+   "prerequisite": [
+    [
+     "a_crown_garrison",
+     "the_wardens_stay_marcher"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "check": "zin_aenor_is_concord_dominion"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_concord_add_own_loyalty",
+        "args": {
+         "value": 5
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_key_in_the_door",
+   "name": "The Key in the Door",
+   "desc": "The great lock of the gate-towers is greased for the first time in a generation. It turns with a noise that carries to both ends of the valley.",
+   "icon": "charter_wall",
+   "x": 14,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "march_wardens"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_key_turns"
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "tooltip": "Closing the pass costs half as much once the lock is kept."
+    }
+   ]
+  },
+  {
+   "key": "the_eastern_forts",
+   "name": "The Eastern Forts",
+   "desc": "On the downs stand stone forts that the eastern raiders built when they held the march, and every grandfather told his grandsons never to sleep in them. The wardens clear out the owls and put garrisons in, grandfathers or no.",
+   "icon": "palace_wards",
+   "x": 11,
+   "y": 2,
+   "days": 70,
+   "prerequisite": [
+    [
+     "march_wardens"
+    ]
+   ],
+   "ai": {
+    "base": 15
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_deep_eastern_forts"
+    },
+    {
+     "add_spirit": "eastern_forts_spirit"
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "tooltip": "Should the march be overrun, the raiders' forts will hide the men who raise the hills."
+    }
+   ]
+  },
+  {
+   "key": "close_the_pass_early",
+   "name": "Close the Pass Early",
+   "desc": "Believe the beacons before they are proven and bar the road now. Parim will call it panic, and the carters will call it worse.",
+   "icon": "fort_wall",
+   "x": 13,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_key_in_the_door"
+    ]
+   ],
+   "mutually_exclusive": [
+    "trust_the_oath"
+   ],
+   "ai": {
+    "base": 5,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": {
+      "name": "zin_regional_herez_closes_early",
+      "days": 365
+     }
+    },
+    {
+     "call": "zin_regional_herez_close_pass"
+    },
+    {
+     "tooltip": "The Oath's opinion does not fall for a year."
+    }
+   ]
+  },
+  {
+   "key": "trust_the_oath",
+   "name": "Trust the Oath",
+   "desc": "The road stays open and the carts roll to Parim. If the host comes, the Oath has promised to come before it.",
+   "icon": "concord_circle",
+   "x": 15,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_key_in_the_door"
+    ]
+   ],
+   "mutually_exclusive": [
+    "close_the_pass_early"
+   ],
+   "ai": {
+    "base": 80,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_trusts_oath"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Aenor"
+       },
+       {
+        "check": "zin_aenor_is_concord_dominion"
+       }
+      ],
+      "then": [
+       {
+        "for_country": {
+         "country": "Aenor",
+         "effects": [
+          {
+           "guarantee": "Herez"
+          },
+          {
+           "opinion": {
+            "target": "Herez",
+            "modifier": "marcher_welcome",
+            "both_ways": true
+           }
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "Aenor stands guarantor of the march."
+    }
+   ]
+  },
+  {
+   "key": "the_closed_gate",
+   "name": "The Gate Stays Shut",
+   "desc": "A shut gate needs walls on both sides of it, or it is only a door in a field. The masons are paid to make it one thing or the other.",
+   "icon": "siege_trebuchet",
+   "x": 13,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "close_the_pass_early"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "flag": "zin_regional_herez_gate_walled"
+    },
+    {
+     "tooltip": "A closed pass wears an enemy down harder."
+    }
+   ]
+  },
+  {
+   "key": "the_goat_tracks",
+   "name": "The Goat-Tracks",
+   "desc": "Goods go round the shut gate on men's backs, by paths that only the shepherds know. The march charges for knowing them.",
+   "icon": "mountain_pass",
+   "x": 11,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_eastern_forts"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_goat_tracks"
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "tooltip": "A closed pass costs the march half as much."
+    }
+   ]
+  },
+  {
+   "key": "the_keys_toll",
+   "name": "The Key's Toll",
+   "desc": "The key opens the road, and it can also set a price on it. The toll-house is built at the foot of the first tower.",
+   "icon": "toll_house",
+   "x": 15,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "trust_the_oath"
+    ]
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_toll"
+    },
+    {
+     "call": "zin_regional_herez_toll_open"
+    },
+    {
+     "opinion": {
+      "target": "Klungori Guard",
+      "modifier": "valleys_tolled"
+     }
+    },
+    {
+     "tooltip": "While the pass is open it pays a toll."
+    }
+   ]
+  },
+  {
+   "key": "a_key_kept_cold",
+   "name": "A Key Kept Cold",
+   "desc": "Whatever Parim writes, the key stays in the gate-church and the road stays shut. In time the letters grow shorter and the Oath grows used to it.",
+   "icon": "empty_throne",
+   "x": 13,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_closed_gate"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_kept_cold"
+    },
+    {
+     "call": "zin_regional_herez_forgive_closed_pass"
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "tooltip": "Closing the pass no longer costs the Oath's opinion."
+    }
+   ]
+  },
+  {
+   "key": "the_wagon_road",
+   "name": "The Wagon Road to Parim",
+   "desc": "The pass road is paved where the carts break their wheels and widened where two carts meet. A toll is easier to take from a wagon that arrives.",
+   "icon": "roads_paved",
+   "x": 15,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_keys_toll"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_regional_herez_wagon_road"
+    },
+    {
+     "tooltip": "An open road at peace pays the march a little each month."
+    }
+   ]
+  },
+  {
+   "key": "the_wall_across_the_pass",
+   "name": "The Wall Across the Pass",
+   "desc": "Between the two gate-towers a curtain wall is raised, higher than any siege ladder the south has built. The Pass Guard stands the whole of it.",
+   "icon": "castle_ice",
+   "x": 13,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "a_key_kept_cold"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "swap_spirit": [
+      "marcher_watch",
+      "marcher_watch_2"
+     ]
+    },
+    {
+     "flag": "zin_regional_herez_wall_across"
+    },
+    {
+     "tooltip": "A closed pass wears an enemy down harder, and holding it earns more."
+    }
+   ]
+  },
+  {
+   "key": "the_toll_charter",
+   "name": "The Toll Charter",
+   "desc": "Parim's clerks put the toll in writing, with its rates, its exemptions and the share that goes to the Oath's purse. A written toll is harder to refuse.",
+   "icon": "charter_old",
+   "x": 15,
+   "y": 6,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_wagon_road"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_herez_toll_charter"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "check": "zin_aenor_is_concord_dominion"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_concord_add_own_loyalty",
+        "args": {
+         "value": 5
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "southern_shield_of_the_concord",
+   "name": "The Southern Shield of the Oath",
+   "desc": "Herez is named, in the Oath Moot's roll, the Southern Shield of the Oath. It is a title of honour, and the marcher lords have decided to deserve it.",
+   "icon": "charter_shield",
+   "x": 15,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_toll_charter"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_aenor_is_concord_dominion"
+    }
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "call": "zin_concord_add_own_loyalty",
+     "args": {
+      "value": 5
+     }
+    },
+    {
+     "add_spirit": "concord_shield_south"
+    }
+   ]
+  },
+  {
+   "key": "friends_across_the_border",
+   "name": "Friends Across the Border",
+   "desc": "Mirolon's envoys pass through Herez on the way to Parim and back, laughed at at every stop but the marcher lords'. Herez sends its own envoy south, with gifts and good wine.",
+   "icon": "envoy",
+   "x": 19,
+   "y": 1,
+   "days": 35,
+   "available": [
+    {
+     "exists": "Mirolon"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event_for": {
+      "country": "Mirolon",
+      "key": "herez_greetings"
+     }
+    }
+   ],
+   "prerequisite": [
+    [
+     "the_southern_marches"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_gate_church",
+    "the_key_is_ours"
+   ]
+  },
+  {
+   "key": "hear_the_mirolonese",
+   "name": "Hear the Mirolonese",
+   "desc": "The marcher lords sit through Mirolon's long warnings without once checking the hour. They do not pretend to believe everything, and they do not pretend to believe nothing.",
+   "icon": "warden_crown",
+   "x": 19,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "friends_across_the_border"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_lost_cause_add_strength",
+     "args": {
+      "value": 3
+     }
+    },
+    {
+     "flag": "zin_herez_heard_mirolon"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "check": "zin_aenor_is_concord_dominion"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_aenor_event_for_oath_head",
+        "args": {
+         "event": "herez_warns_parim"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_grey_hills_beacon",
+   "name": "The Beacon on the Grey Hills",
+   "desc": "A pyre of pitch and old timber is built on the highest of the Grey Hills, with a watch that sleeps in turns. When the south lights its towers, ours will answer.",
+   "icon": "beacon",
+   "x": 19,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "hear_the_mirolonese"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_beacon_built"
+    },
+    {
+     "call": "zin_regional_herez_open_beacon"
+    },
+    {
+     "tooltip": "When the Long Fire reaches the march, we may send it north."
+    }
+   ]
+  },
+  {
+   "key": "relay_to_parim",
+   "name": "Send the Fire North",
+   "desc": "A fire seen at Arvez shall be seen at Parim, whatever the court there thinks of fires. If it proves false, the march will bear the shame of it.",
+   "icon": "courier_pilgrim",
+   "x": 18,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_grey_hills_beacon"
+    ]
+   ],
+   "mutually_exclusive": [
+    "hold_the_fire"
+   ],
+   "ai": {
+    "base": 70,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_relays"
+    },
+    {
+     "call": "zin_mirolon_add_belief",
+     "args": {
+      "value": 5
+     }
+    },
+    {
+     "opinion": {
+      "target": "Aenor",
+      "modifier": "marcher_welcome",
+      "both_ways": true
+     }
+    },
+    {
+     "tooltip": "Each lighting we send on raises the Belief the south is owed."
+    }
+   ]
+  },
+  {
+   "key": "hold_the_fire",
+   "name": "Hold the Fire Here",
+   "desc": "Herez will wake itself and let Parim sleep. A warning that stops at Arvez cannot make a fool of the march in the Golden Hall.",
+   "icon": "storm_veil",
+   "x": 20,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_grey_hills_beacon"
+    ]
+   ],
+   "mutually_exclusive": [
+    "relay_to_parim"
+   ],
+   "ai": {
+    "base": 10,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_holds_fire"
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "add_spirit": "forewarned"
+    },
+    {
+     "opinion": {
+      "target": "Mirolon",
+      "modifier": "fire_stopped"
+     }
+    },
+    {
+     "tooltip": "The Fire is not sent on to Parim."
+    }
+   ]
+  },
+  {
+   "key": "shelter_for_mirolon",
+   "name": "Shelter for Mirolon",
+   "desc": "The marcher lords open their halls to Mirolon's exiled court, should it ever need them. A bed, a roof and a guarded pass are prepared in advance, and the preparation is not discussed.",
+   "icon": "exile_court",
+   "x": 18,
+   "y": 5,
+   "days": 35,
+   "prerequisite": [
+    [
+     "relay_to_parim",
+     "hold_the_fire"
+    ]
+   ],
+   "available": [
+    {
+     "exists": "Mirolon"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_herez_shelters_mirolon"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Mirolon"
+       }
+      ],
+      "then": [
+       {
+        "for_country": {
+         "country": "Mirolon",
+         "effects": [
+          {
+           "call": "zin_mirolon_add_passes",
+           "args": {
+            "value": 3
+           }
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "manpower": 1500
+    },
+    {
+     "stability": 0.02
+    }
+   ]
+  },
+  {
+   "key": "a_pass_for_the_heron",
+   "name": "A Pass for the Watch",
+   "desc": "The Heron Watch may march through the Grey Hills with their pikes uncased. The wardens of the pass learn their faces and their horses.",
+   "icon": "ranger_cloak",
+   "x": 17,
+   "y": 6,
+   "days": 35,
+   "prerequisite": [
+    [
+     "shelter_for_mirolon"
+    ]
+   ],
+   "available": [
+    {
+     "exists": "Mirolon"
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Mirolon"
+       }
+      ],
+      "then": [
+       {
+        "raw": "diplomatic_relation = { country = MIR relation = military_access active = yes }"
+       },
+       {
+        "opinion": {
+         "target": "Mirolon",
+         "modifier": "marcher_welcome",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "army_experience": 10
+    }
+   ]
+  },
+  {
+   "key": "a_league_of_the_south",
+   "name": "A League of the South",
+   "desc": "Herez, Mirolon and the garrisons of the pass bind themselves against whatever comes up the southern road. The oath is short, and its witnesses are few.",
+   "icon": "alliance_rings",
+   "x": 19,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "shelter_for_mirolon"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_mirolon_friend"
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_herez_marches_pact"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "not": [
+         {
+          "check": "zin_aenor_is_concord_dominion"
+         }
+        ]
+       },
+       {
+        "check": "zin_regional_herez_league_exists"
+       }
+      ],
+      "then": [
+       {
+        "join_faction_of": "Mirolon"
+       },
+       {
+        "flag": "zin_mirolon_league_friend"
+       }
+      ],
+      "else": [
+       {
+        "if": {
+         "limit": [
+          {
+           "exists": "Mirolon"
+          }
+         ],
+         "then": [
+          {
+           "non_aggression": "Mirolon"
+          }
+         ]
+        }
+       },
+       {
+        "if": {
+         "limit": [
+          {
+           "check": "zin_regional_herez_guard_free"
+          }
+         ],
+         "then": [
+          {
+           "guarantee": "Klungori Guard"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_fires_proven",
+   "name": "The Fires Were True",
+   "desc": "The dust on the road is a host, as the towers said. The march that listened had its grain in and its walls manned.",
+   "icon": "eye_watchful",
+   "x": 18,
+   "y": 7,
+   "days": 35,
+   "prerequisite": [
+    [
+     "a_pass_for_the_heron",
+     "a_league_of_the_south"
+    ]
+   ],
+   "available": [
+    {
+     "global_flag": "zin_volgan_marches"
+    }
+   ],
+   "ai": {
+    "base": 80
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "army_experience": 15
+    },
+    {
+     "manpower": 2000
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "check": "zin_aenor_is_concord_dominion"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_aenor_event_for_oath_head",
+        "args": {
+         "event": "herez_was_right"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_midwinter_walk",
+   "name": "The Midwinter Walk",
+   "desc": "Each midwinter the barrow-king walks the border of the march with his guard behind him, and looks at Arvez as though it were still his. The march has pretended not to see him for long enough.",
+   "icon": "grave_field",
+   "x": 3,
+   "y": 0,
+   "days": 35,
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_herez_open_walk"
+    },
+    {
+     "tooltip": "Each midwinter the march answers Rhavoth's walk."
+    }
+   ],
+   "available": [
+    {
+     "focus_done": "the_southern_marches"
+    }
+   ]
+  },
+  {
+   "key": "bread_and_salt",
+   "name": "Bread and Salt",
+   "desc": "A loaf and a bowl of salt are set on the boundary stone, as the shepherds of the hills have always done. The king takes nothing and goes back.",
+   "icon": "alms_bread",
+   "x": 0,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_midwinter_walk"
+    ]
+   ],
+   "mutually_exclusive": [
+    "bar_the_road",
+    "the_priests_go"
+   ],
+   "ai": {
+    "base": 70,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_policy_bread"
+    },
+    {
+     "opinion": {
+      "target": "Rhavoth",
+      "modifier": "salt_shared"
+     }
+    },
+    {
+     "opinion": {
+      "target": "Doravel",
+      "modifier": "salt_shared",
+      "both_ways": true
+     },
+     "needs": [
+      "realm:doravel"
+     ]
+    },
+    {
+     "tooltip": "The walk is answered with bread and salt at half cost, without our asking."
+    }
+   ]
+  },
+  {
+   "key": "bar_the_road",
+   "name": "Bar the Road",
+   "desc": "Iron stakes go into the boundary road, and the Pass Guard stands behind them with torches. If the king wants the march, he may come and ask for it.",
+   "icon": "spear_levy",
+   "x": 2,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_midwinter_walk"
+    ]
+   ],
+   "mutually_exclusive": [
+    "bread_and_salt",
+    "the_priests_go"
+   ],
+   "ai": {
+    "base": 5,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_policy_bar"
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "tooltip": "Each midwinter the barrow-guard is met on the border."
+    }
+   ]
+  },
+  {
+   "key": "the_priests_go",
+   "name": "A Priest Goes to the Walk",
+   "desc": "Each midwinter one priest of the Twelve walks out to meet the dead with a lamp and nothing else. Some come back, and those have things to say.",
+   "icon": "confessional",
+   "x": 4,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_midwinter_walk"
+    ]
+   ],
+   "mutually_exclusive": [
+    "bread_and_salt",
+    "bar_the_road"
+   ],
+   "ai": {
+    "base": 15
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_policy_priest"
+    },
+    {
+     "call": "zin_regional_herez_open_binding"
+    },
+    {
+     "tooltip": "Each midwinter a priest walks out; the binding is learned faster."
+    }
+   ]
+  },
+  {
+   "key": "the_midwinter_court",
+   "name": "The Midwinter Court",
+   "desc": "The march sits in open court on the longest night, with the bread on the table and the shepherds' elders beside the lords. Nobody argues about the salt that night.",
+   "icon": "feast_table",
+   "x": 0,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "bread_and_salt"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "stability": 0.05
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_regional_herez_midwinter_court"
+    },
+    {
+     "event_for": {
+      "country": "Doravel",
+      "key": "court_invitation"
+     },
+     "needs": [
+      "realm:doravel"
+     ]
+    },
+    {
+     "tooltip": "Each midwinter the open court steadies the march."
+    }
+   ]
+  },
+  {
+   "key": "the_barrow_roads",
+   "name": "Watch the Barrow Roads",
+   "desc": "The roads the dead use are mapped and watched, and a fort is raised where two of them cross.",
+   "icon": "fort_wall",
+   "x": 2,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "bar_the_road"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "add_spirit": "barrow_watch"
+    },
+    {
+     "flag": "zin_regional_herez_barrow_roads"
+    },
+    {
+     "tooltip": "A barred road that breaks costs us far less."
+    }
+   ]
+  },
+  {
+   "key": "the_priests_notes",
+   "name": "The Priests' Notes",
+   "desc": "What the priests saw at the walk is copied into one book, in their own words and in order. Read together, the words say more than any priest did alone.",
+   "icon": "book_lore",
+   "x": 4,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_priests_go"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_herez_add_binding",
+     "args": {
+      "value": 1
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_wards"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    }
+   ]
+  },
+  {
+   "key": "what_binds_the_king",
+   "name": "What Binds the King",
+   "desc": "A dead king does not walk for nothing. Something holds him here, his name, his oath or his grave, and the march means to know which.",
+   "icon": "rune_stone",
+   "x": 7,
+   "y": 1,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_midwinter_walk"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_herez_open_binding"
+    },
+    {
+     "tooltip": "We may Seek What Binds Him. Five steps lie between us and the answer."
+    }
+   ],
+   "available": [
+    {
+     "or": [
+      {
+       "focus_done": "the_midwinter_court"
+      },
+      {
+       "focus_done": "the_barrow_roads"
+      },
+      {
+       "focus_done": "the_priests_notes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the_old_rolls",
+   "name": "The Rolls of the Kalioth",
+   "desc": "The Kalioth fought him and could not end him, but they wrote down why. Their rolls lie in a vault at Arvez that nobody has opened since.",
+   "icon": "heir_rolls",
+   "x": 6,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "what_binds_the_king"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_herez_add_binding",
+     "args": {
+      "value": 1
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    }
+   ]
+  },
+  {
+   "key": "a_treaty_with_the_dead",
+   "name": "A Treaty with the Dead",
+   "desc": "With his name known, the king can be spoken to as a king. He lays his claim aside for an age, and the march lays a stone to say so.",
+   "icon": "scroll_treaty",
+   "x": 4,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_old_rolls"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_walk_against_our_enemy",
+    "the_king_lies_down"
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_binding_three"
+    },
+    {
+     "exists": "Rhavoth"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_walk_over"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Rhavoth"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Rhavoth"
+       },
+       {
+        "opinion": {
+         "target": "Rhavoth",
+         "modifier": "salt_shared",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "tooltip": "The walk ends."
+    }
+   ]
+  },
+  {
+   "key": "the_walk_against_our_enemy",
+   "name": "The Walk Against Our Enemy",
+   "desc": "The king owes the march nothing, but he can be made to owe it one walk. When an enemy is in the hills, the march will ask for it.",
+   "icon": "grave_host",
+   "x": 6,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_old_rolls"
+    ]
+   ],
+   "mutually_exclusive": [
+    "a_treaty_with_the_dead",
+    "the_king_lies_down"
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_binding_three"
+    },
+    {
+     "exists": "Rhavoth"
+    }
+   ],
+   "ai": {
+    "base": 20
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_walk_over"
+    },
+    {
+     "flag": "zin_regional_herez_walk_against"
+    },
+    {
+     "tooltip": "Once, in war, we may Call the Walk against the enemy in our hills."
+    }
+   ]
+  },
+  {
+   "key": "the_king_lies_down",
+   "name": "Lay the King Down",
+   "desc": "The name is spoken at the barrow's mouth, and the oath that held him is broken stone by stone. What is left of Kalmiros will be no king.",
+   "icon": "dead_crown",
+   "x": 8,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_old_rolls"
+    ]
+   ],
+   "mutually_exclusive": [
+    "a_treaty_with_the_dead",
+    "the_walk_against_our_enemy"
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_binding_three"
+    },
+    {
+     "focus_done": "bar_the_road"
+    },
+    {
+     "exists": "Rhavoth"
+    }
+   ],
+   "ai": {
+    "base": 5,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_walk_over"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Rhavoth"
+       }
+      ],
+      "then": [
+       {
+        "wargoal": {
+         "target": "Rhavoth",
+         "type": "annex_everything"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "war_support": 0.05
+    }
+   ]
+  },
+  {
+   "key": "the_midwinter_fire",
+   "name": "The Midwinter Fire",
+   "desc": "The longest night is kept at Arvez with fires on every tower, and for once nobody watches the boundary road. The march remembers what it did to earn that.",
+   "icon": "gala_sun",
+   "x": 8,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "what_binds_the_king"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "add_spirit": "midwinter_peace"
+    },
+    {
+     "flag": "zin_regional_herez_midwinter_fire"
+    },
+    {
+     "manpower": 1000
+    },
+    {
+     "tooltip": "We may Light the Midwinter Fires."
+    }
+   ],
+   "available": [
+    {
+     "or": [
+      {
+       "focus_done": "a_treaty_with_the_dead"
+      },
+      {
+       "focus_done": "the_walk_against_our_enemy"
+      },
+      {
+       "focus_done": "the_king_lies_down"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the_marcher_lords",
+   "name": "The Marcher Lords",
+   "desc": "The marcher lords hold their castles by ancient right and their opinions by habit. They meet at midsummer, argue until midnight and ride home united.",
+   "icon": "crown_iron",
+   "x": 35,
+   "y": 0,
+   "days": 35,
+   "ai": {
+    "base": 50,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "add_spirit": "marcher_lords"
+    },
+    {
+     "event": "lords_at_midsummer"
+    },
+    {
+     "event_for": {
+      "country": "Doravel",
+      "key": "protection_offer"
+     },
+     "needs": [
+      "realm:doravel"
+     ]
+    }
+   ],
+   "available": [
+    {
+     "focus_done": "the_southern_marches"
+    }
+   ]
+  },
+  {
+   "key": "the_lords_council",
+   "name": "The Company's Roll",
+   "desc": "The Klungori Guard keeps its roll at the foot of the pass, unpaid since the crown forgot it. A march that pays could read every name on it.",
+   "icon": "heir_rolls",
+   "x": 32,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_marcher_lords"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_roll_open"
+    },
+    {
+     "tooltip": "We may Hire the Guard for a year of its service."
+    }
+   ]
+  },
+  {
+   "key": "the_pay_chest",
+   "name": "The Pay Chest",
+   "desc": "The march sends a chest of coin down to the Guard with the arrears counted to the last month. The captains count it twice and then offer wine.",
+   "icon": "coin_chest",
+   "x": 32,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_lords_council"
+    ]
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": -50
+    },
+    {
+     "flag": "zin_regional_herez_pay_chest"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Klungori Guard"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Klungori Guard",
+         "modifier": "guard_paid",
+         "both_ways": true
+        }
+       },
+       {
+        "for_country": {
+         "country": "Klungori Guard",
+         "effects": [
+          {
+           "political_power": 50
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "army_experience": 10
+    },
+    {
+     "tooltip": "The Guard we hire comes up with more men."
+    }
+   ]
+  },
+  {
+   "key": "the_guard_sworn",
+   "name": "The Guard Sworn to the Key",
+   "desc": "The captains are asked to swear on the iron key, as the Marcher-Lord does. A garrison that swears on it holds its charter from Arvez and from nobody else.",
+   "icon": "handshake_oath",
+   "x": 33,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_pay_chest"
+    ]
+   ],
+   "available": [
+    {
+     "exists": "Klungori Guard"
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "check": "zin_regional_herez_guard_free"
+       }
+      ],
+      "then": [
+       {
+        "event_for": {
+         "country": "Klungori Guard",
+         "key": "guard_offer"
+        }
+       }
+      ],
+      "else": [
+       {
+        "if": {
+         "limit": [
+          {
+           "exists": "Klungori Guard"
+          }
+         ],
+         "then": [
+          {
+           "event_for": {
+            "country": "Aenor",
+            "key": "guard_charter_asked"
+           }
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_second_wall",
+   "name": "The Second Wall of the Pass",
+   "desc": "The Guard's forts at the western foot and the march's towers above are tied by one signal and one rota. What breaks the first wall meets the second.",
+   "icon": "sword_shield",
+   "x": 31,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_pay_chest"
+    ]
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Klungori Guard"
+       }
+      ],
+      "then": [
+       {
+        "guarantee": "Klungori Guard"
+       },
+       {
+        "for_country": {
+         "country": "Klungori Guard",
+         "effects": [
+          {
+           "building": {
+            "type": "bunker",
+            "level": 2,
+            "where": "random_owned"
+           }
+          }
+         ]
+        }
+       },
+       {
+        "opinion": {
+         "target": "Klungori Guard",
+         "modifier": "guard_paid",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "watching_the_warrens",
+   "name": "Watch the Warrens",
+   "desc": "The goblin warrens under the range open and close with the seasons. The march pays shepherds to count the mouths.",
+   "icon": "scout_lantern",
+   "x": 34,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_marcher_lords"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "add_spirit": "warren_watch"
+    },
+    {
+     "flag": "zin_regional_herez_warrens_counted"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Burrikkrit"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Burrikkrit",
+         "modifier": "warrens_watched"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "We will hear when a warren opens."
+    }
+   ]
+  },
+  {
+   "key": "warrens_under_the_range",
+   "name": "Warrens Under Our Own Hills",
+   "desc": "Some of the mouths open under the march's own land. The masons want the galleries, and the Guard wants the goblins out of them first.",
+   "icon": "goblin_raiders",
+   "x": 34,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "watching_the_warrens"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_warrens_open"
+    },
+    {
+     "tooltip": "We may send an expedition into the warrens under our hills."
+    }
+   ]
+  },
+  {
+   "key": "the_wage",
+   "name": "The Wage of Skurmoroth",
+   "desc": "The orc bands of the southern pastures say the land was an old wage never paid out. Herez, which has a muster roll of its own, understands arrears.",
+   "icon": "herds",
+   "x": 38,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_marcher_lords"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_wage_heard"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Skurmoroth"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Skurmoroth",
+         "modifier": "wage_heard",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "We may Pay the Wage."
+    }
+   ]
+  },
+  {
+   "key": "the_wage_charter",
+   "name": "The Chartered Herd",
+   "desc": "The pastures are written down as theirs, by charter, in return for their oath and their peace. An unpaid wage becomes a rent that nobody collects with spears.",
+   "icon": "charter_old",
+   "x": 37,
+   "y": 2,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_wage"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_pastures_claim"
+   ],
+   "available": [
+    {
+     "exists": "Skurmoroth"
+    }
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Skurmoroth"
+       }
+      ],
+      "then": [
+       {
+        "event_for": {
+         "country": "Skurmoroth",
+         "key": "wage_offer"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_pastures_claim",
+   "name": "The Pastures Are Ours",
+   "desc": "No orc holds a wage over land the march has grazed. The claim is drawn on the lords' own maps, and the herders are told to watch their stock.",
+   "icon": "map_unrolled",
+   "x": 39,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_wage"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_wage_charter"
+   ],
+   "available": [
+    {
+     "exists": "Skurmoroth"
+    }
+   ],
+   "ai": {
+    "base": 5,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Skurmoroth"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Skurmoroth"
+       },
+       {
+        "opinion": {
+         "target": "Skurmoroth",
+         "modifier": "pastures_claimed"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "war_support": 0.05
+    }
+   ]
+  },
+  {
+   "key": "the_nine_valleys",
+   "name": "The Nine Valleys",
+   "desc": "Doravel's Moot of the Nine Valleys is offered the march's protection against the dead and the living. The shepherds ask what it costs, in salt.",
+   "icon": "herds",
+   "x": 36,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_marcher_lords"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "needs": [
+    "realm:doravel"
+   ],
+   "effects": [
+    {
+     "event_for": {
+      "country": "Doravel",
+      "key": "protection_offer"
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_march_charter",
+   "name": "The March of the Key",
+   "desc": "The Grey Hills, the pass and the Guard's land can be written down as one march with one key. The old charter that swore Herez into the Oath is read aloud to see what it allows.",
+   "icon": "charter_golden",
+   "x": 33,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_guard_sworn"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_guard_ours"
+    },
+    {
+     "or": [
+      {
+       "focus_done": "the_wage_charter"
+      },
+      {
+       "focus_done": "the_pastures_claim"
+      }
+     ]
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "swap_spirit": [
+      "marcher_lords",
+      "marcher_lords_2"
+     ]
+    },
+    {
+     "call": "zin_regional_herez_form_march_unlock"
+    },
+    {
+     "tooltip": "The march of the South Pass may be proclaimed."
+    }
+   ]
+  },
+  {
+   "key": "the_grey_hills_ours",
+   "name": "The Grey Hills Are Ours",
+   "desc": "Whoever holds the Grey Hills holds the road. The march claims the barrow-field and the shepherd slopes as it claims its own garden wall.",
+   "icon": "snow_peak",
+   "x": 33,
+   "y": 5,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_march_charter"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Rhavoth"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Rhavoth"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Doravel"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Doravel"
+       }
+      ]
+     },
+     "needs": [
+      "realm:doravel"
+     ]
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_cosmetic_tag = zin_regional_herez_march_key_tag }\n\tevery_owned_state = { add_core_of = ROOT }\n}"
+    },
+    {
+     "tooltip": "Under the March of the Key, every state we own becomes ours by right."
+    }
+   ]
+  },
+  {
+   "key": "the_key_is_ours",
+   "name": "The Key Is Ours",
+   "desc": "Herez was given the key, not lent it. The march will open and close the pass for its own reasons and answer to no Oath about it.",
+   "icon": "banner_plain",
+   "x": 27,
+   "y": 1,
+   "days": 35,
+   "available": [
+    {
+     "check": "zin_regional_herez_before_the_march"
+    },
+    {
+     "not": [
+      {
+       "focus_done": "trust_the_oath"
+      }
+     ]
+    }
+   ],
+   "ai": {
+    "base": 3,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_key_is_ours"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "check": "zin_aenor_is_concord_dominion"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_concord_add_own_loyalty",
+        "args": {
+         "value": -40
+        }
+       }
+      ]
+     }
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "add_spirit": "free_march_pride"
+    }
+   ],
+   "prerequisite": [
+    [
+     "the_southern_marches"
+    ]
+   ],
+   "mutually_exclusive": [
+    "friends_across_the_border",
+    "the_gate_church"
+   ]
+  },
+  {
+   "key": "the_black_toll",
+   "name": "The Toll on Every Army",
+   "desc": "Any army may cross, for a price paid in advance. The march's accountants have never been busier, nor its neighbours more suspicious.",
+   "icon": "tribute_chest",
+   "x": 27,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_key_is_ours"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_black_toll"
+    },
+    {
+     "tooltip": "We may Sell Passage for coin, and bear the ill-will of it."
+    }
+   ]
+  },
+  {
+   "key": "a_parley_with_the_south",
+   "name": "A Parley with the South",
+   "desc": "Riders go down the southern road with a white pennon to ask what the south would pay for a quiet pass. The gate-church is not told.",
+   "icon": "mask_veiled",
+   "x": 26,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_black_toll"
+    ]
+   ],
+   "mutually_exclusive": [
+    "neither_side"
+   ],
+   "available": [
+    {
+     "exists": "Puvulan"
+    }
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Puvulan"
+       }
+      ],
+      "then": [
+       {
+        "event_for": {
+         "country": "Puvulan",
+         "key": "south_parley"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "neither_side",
+   "name": "Neither Side of the Pass",
+   "desc": "The march will not sell the road and will not give it away. It shuts both gates and waits to see who dares knock.",
+   "icon": "frozen_gate",
+   "x": 28,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_black_toll"
+    ]
+   ],
+   "mutually_exclusive": [
+    "a_parley_with_the_south"
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "add_spirit": "walls_every_side"
+    },
+    {
+     "flag": "zin_regional_herez_neither_side"
+    },
+    {
+     "tooltip": "Passage is no longer sold to anyone."
+    }
+   ]
+  },
+  {
+   "key": "the_open_gate",
+   "name": "The Gate Opened South",
+   "desc": "The lord has given the south its road in return for the march's peace. The key turns, and every priest in Arvez hears it.",
+   "icon": "black_compact",
+   "x": 26,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "a_parley_with_the_south"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_south_agreed"
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_gate_opened_south"
+    },
+    {
+     "call": "zin_regional_herez_open_gate_south"
+    }
+   ]
+  },
+  {
+   "key": "walls_on_every_side",
+   "name": "Walls on Every Side",
+   "desc": "If the march trusts no one, it must be able to stand against anyone. Every holding sends a son and a stone.",
+   "icon": "levy_muster",
+   "x": 28,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "neither_side"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "manpower"
+   ],
+   "effects": [
+    {
+     "manpower": 3000
+    },
+    {
+     "flag": "zin_regional_herez_walls_all_round"
+    },
+    {
+     "tooltip": "We may Call Out the Pass Guard, whichever way the march is attacked."
+    }
+   ]
+  },
+  {
+   "key": "before_the_key",
+   "name": "The Lord Before the Key",
+   "desc": "The priests call the lord to the gate-church to answer for the oath. He may come as a penitent or as a lord, but he cannot stay away.",
+   "icon": "confessional",
+   "x": 25,
+   "y": 5,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_open_gate"
+    ]
+   ],
+   "ai": {
+    "base": 80
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event": "gate_church_judgement"
+    }
+   ]
+  },
+  {
+   "key": "the_free_march",
+   "name": "The Free March of the Key",
+   "desc": "Herez calls itself free, with its own key on its own banner and no seat in anyone's Moot. The title is new; the walls are not.",
+   "icon": "banner_league",
+   "x": 27,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_open_gate",
+     "walls_on_every_side"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "raw": "set_cosmetic_tag = zin_regional_herez_free_march_tag"
+    },
+    {
+     "swap_spirit": [
+      "free_march_pride",
+      "free_march"
+     ]
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Mirolon"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Mirolon"
+       }
+      ]
+     }
+    }
+   ],
+   "available": [
+    {
+     "or": [
+      {
+       "focus_done": "before_the_key"
+      },
+      {
+       "focus_done": "walls_on_every_side"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the_storm_breaks",
+   "name": "The Storm Breaks",
+   "desc": "The dust on the horizon is a host, and it is marching north. The marcher lords have waited twelve generations for this day, and they do not hesitate.",
+   "icon": "war_drums",
+   "x": 11,
+   "y": 9,
+   "days": 14,
+   "available": [
+    {
+     "or": [
+      {
+       "global_flag": "zin_volgan_marches"
+      },
+      {
+       "at_war_with": "Puvulan"
+      }
+     ]
+    }
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "war_support": 0.1
+    },
+    {
+     "add_spirit": "storm_from_the_south"
+    },
+    {
+     "flag": "zin_regional_herez_storm_broke"
+    },
+    {
+     "tooltip": "The Hold the Pass Sixty Days mission begins."
+    }
+   ]
+  },
+  {
+   "key": "call_the_concord",
+   "name": "Call the Oath",
+   "desc": "Riders go to every realm of the Oath with the same message: the south is moving and the march cannot hold alone. Some will answer, and some will wait to see who wins.",
+   "icon": "concord_circle",
+   "x": 14,
+   "y": 10,
+   "days": 14,
+   "prerequisite": [
+    [
+     "the_storm_breaks"
+    ]
+   ],
+   "ai": {
+    "base": 90
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "war_support": 0.05
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "check": "zin_aenor_is_concord_dominion"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_aenor_event_for_oath_head",
+        "args": {
+         "event": "herez_asks_for_garrison"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "call": "zin_lost_cause_add_strength",
+     "args": {
+      "value": 3
+     }
+    }
+   ]
+  },
+  {
+   "key": "hold_every_ford",
+   "name": "Hold Every Ford",
+   "desc": "Every river crossing is trenched, staked and manned. If the host is to come north, it will come wet and slowly.",
+   "icon": "river_ford",
+   "x": 10,
+   "y": 10,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_storm_breaks"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_key_carried_away"
+   ],
+   "ai": {
+    "base": 20
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_regional_herez_holds_fords"
+    },
+    {
+     "tooltip": "Holding the pass sixty days will be worth more."
+    }
+   ]
+  },
+  {
+   "key": "the_key_carried_away",
+   "name": "The Key Carried Away",
+   "desc": "The key goes north in a saddle-bag with the Marcher-Lord riding beside it. Arvez may fall; the oath will not fall with it.",
+   "icon": "footprints_snow",
+   "x": 12,
+   "y": 10,
+   "days": 14,
+   "prerequisite": [
+    [
+     "the_storm_breaks"
+    ]
+   ],
+   "mutually_exclusive": [
+    "hold_every_ford"
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_key_in_exile"
+    },
+    {
+     "call": "zin_regional_herez_exile_court"
+    },
+    {
+     "tooltip": "A key kept free of the enemy stirs the hills harder."
+    }
+   ]
+  },
+  {
+   "key": "no_ford_without_a_fort",
+   "name": "No Ford Without a Fort",
+   "desc": "Stone follows the stakes. Where the host must slow, there is something to shoot from.",
+   "icon": "castle_ice",
+   "x": 10,
+   "y": 11,
+   "days": 35,
+   "prerequisite": [
+    [
+     "hold_every_ford"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 3,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_regional_herez_no_ford"
+    },
+    {
+     "tooltip": "Holding the pass sixty days will be worth more."
+    }
+   ]
+  },
+  {
+   "key": "the_last_muster",
+   "name": "The Last Muster at Arvez",
+   "desc": "Old men and second sons stand in the same rank for one night. Nobody calls the roll, since everyone is there.",
+   "icon": "spear_levy",
+   "x": 10,
+   "y": 12,
+   "days": 35,
+   "prerequisite": [
+    [
+     "no_ford_without_a_fort"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "manpower"
+   ],
+   "effects": [
+    {
+     "manpower": 4000
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "flag": "zin_regional_herez_last_muster"
+    },
+    {
+     "tooltip": "Calling out the Pass Guard brings twice the men."
+    }
+   ]
+  },
+  {
+   "key": "the_court_in_exile",
+   "name": "The Court in Exile",
+   "desc": "The march's court sits in a northern guest-hall, with the key on a table and a roll of its own men fighting elsewhere. It keeps every name.",
+   "icon": "exile_court",
+   "x": 12,
+   "y": 11,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_key_carried_away"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "political_power": 100
+    },
+    {
+     "call": "zin_lost_cause_add_strength",
+     "args": {
+      "value": 5
+     }
+    },
+    {
+     "tooltip": "Our claim on every state of the march is kept in exile."
+    }
+   ]
+  },
+  {
+   "key": "the_hills_resist",
+   "name": "The Hills Resist",
+   "desc": "The enemy holds the towers, but not the hills. The marcher lords go into the dark with their bows and their long patience, and take back one night at a time.",
+   "icon": "scout_lantern",
+   "x": 8,
+   "y": 10,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_storm_breaks"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_cores_occupied"
+    },
+    {
+     "or": [
+      {
+       "focus_done": "no_ford_without_a_fort"
+      },
+      {
+       "focus_done": "the_last_muster"
+      },
+      {
+       "focus_done": "the_court_in_exile"
+      }
+     ]
+    }
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_hills_resist"
+    },
+    {
+     "add_spirit": "marcher_resistance"
+    },
+    {
+     "tooltip": "We may Raise the Hills in a state the enemy holds."
+    }
+   ]
+  },
+  {
+   "key": "ask_the_barrow_king",
+   "name": "Ask the Barrow-King",
+   "desc": "A priest goes to the barrow with the march's last bread and asks the dead king to look at who is walking his hills. Something answers from inside.",
+   "icon": "bones_risen",
+   "x": 8,
+   "y": 11,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_hills_resist"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_binding_three"
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "raw": "every_owned_state = {\n\tlimit = { NOT = { is_controlled_by = ROOT } }\n\tadd_resistance = 40\n\tadd_compliance = -30\n}"
+    },
+    {
+     "tooltip": "The barrow-guard walks against the enemy in our hills."
+    },
+    {
+     "event": "the_king_answers"
+    }
+   ]
+  },
+  {
+   "key": "march_with_the_heir",
+   "name": "March with the Heir",
+   "desc": "The Heir has returned, and the marcher lords ride to meet him. They were the first to hear the warnings, and they intend to be among the last to stop.",
+   "icon": "lone_sword",
+   "x": 14,
+   "y": 11,
+   "days": 35,
+   "prerequisite": [
+    [
+     "call_the_concord"
+    ]
+   ],
+   "available": [
+    {
+     "global_flag": "zin_einar_returned"
+    },
+    {
+     "or": [
+      {
+       "focus_done": "no_ford_without_a_fort"
+      },
+      {
+       "focus_done": "the_last_muster"
+      },
+      {
+       "focus_done": "the_court_in_exile"
+      }
+     ]
+    }
+   ],
+   "ai": {
+    "base": 100,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_einar_join_coalition"
+    },
+    {
+     "call": "zin_einar_add_regard",
+     "args": {
+      "value": 15
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_marches_restored",
+   "name": "The Key Returns",
+   "desc": "The key comes back to the gate-church on the same saddle it left on. The lords walk their old towers, count the cost and begin, patiently, to rebuild.",
+   "icon": "olive_branch",
+   "x": 14,
+   "y": 12,
+   "days": 35,
+   "prerequisite": [
+    [
+     "march_with_the_heir"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_arvez_held"
+    }
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "political_power": 100
+    },
+    {
+     "stability": 0.1
+    },
+    {
+     "remove_spirit": "storm_from_the_south"
+    },
+    {
+     "remove_spirit": "marcher_resistance"
+    },
+    {
+     "raw": "every_owned_state = { add_core_of = ROOT }"
+    },
+    {
+     "flag": "zin_regional_herez_restored"
+    }
+   ]
+  },
+  {
+   "key": "the_pass_rebuilt",
+   "name": "The Pass Rebuilt",
+   "desc": "The towers are raised again higher than before, with the Oath's gold and the march's own backs. The first stone is carried up by the oldest warden left alive.",
+   "icon": "quarry_stone",
+   "x": 14,
+   "y": 13,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_marches_restored"
+    ]
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 3,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "manpower": 1000
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "check": "zin_aenor_is_concord_dominion"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_concord_add_own_loyalty",
+        "args": {
+         "value": 5
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_gate_of_the_hunt",
+   "name": "The Gate of the Hunt",
+   "desc": "The Ember Hunt goes south by the road the march kept. Every company that passes eats at Arvez and swears at the gate-church before it goes.",
+   "icon": "wild_hunt",
+   "x": 24,
+   "y": 9,
+   "days": 35,
+   "allow_branch": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_hunt_gate"
+    },
+    {
+     "add_spirit": "hunt_gate"
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "tooltip": "In war the Hunt's road brings the march men each month."
+    }
+   ]
+  },
+  {
+   "key": "the_hunts_road",
+   "name": "The Hunt's Road",
+   "desc": "The wagon road to the south is widened for engines and the bridges rebuilt for their weight. The march charges nothing, and everyone notices.",
+   "icon": "roads_paved",
+   "x": 18,
+   "y": 10,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_gate_of_the_hunt"
+    ]
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "supply_node",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "flag": "zin_regional_herez_hunts_road"
+    },
+    {
+     "tooltip": "We may Feed the Hunt."
+    }
+   ]
+  },
+  {
+   "key": "the_hunt_passes",
+   "name": "Let the Hunt Pass",
+   "desc": "Every banner of the Hunt has the march's leave to cross, and every banner is asked its business at the gate.",
+   "icon": "banner_league",
+   "x": 19,
+   "y": 11,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_hunts_road"
+    ]
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Aenor"
+       }
+      ],
+      "then": [
+       {
+        "raw": "diplomatic_relation = { country = AEN relation = military_access active = yes }"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Mirolon"
+       }
+      ],
+      "then": [
+       {
+        "raw": "diplomatic_relation = { country = MIR relation = military_access active = yes }"
+       }
+      ]
+     }
+    },
+    {
+     "war_support": 0.05
+    }
+   ]
+  },
+  {
+   "key": "armourers_of_the_hunt",
+   "name": "The Armourers of Arvez",
+   "desc": "The smiths of Arvez mend the Hunt's mail and fit its horses, and for once they are paid in advance.",
+   "icon": "forge_anvil",
+   "x": 17,
+   "y": 11,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_hunts_road"
+    ]
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "arms_factory",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "flag": "zin_regional_herez_armourers"
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 600
+     }
+    },
+    {
+     "tooltip": "Feeding the Hunt also arms it, and us."
+    }
+   ]
+  },
+  {
+   "key": "beacons_for_the_hunt",
+   "name": "Beacons for the Hunt",
+   "desc": "The Grey Hills beacon is relit to carry the Hunt's word back north, so that nobody in Parim can say they did not hear.",
+   "icon": "beacon",
+   "x": 18,
+   "y": 12,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_hunt_passes"
+    ]
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "add_spirit": "hunt_beacons"
+    },
+    {
+     "call": "zin_lost_cause_add_strength",
+     "args": {
+      "value": 3
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_southern_forts",
+   "name": "The Southern Forts",
+   "desc": "Beyond the pass stand forts the south built to shut the march out. The march's lords have maps of them already, much corrected.",
+   "icon": "map_unrolled",
+   "x": 21,
+   "y": 10,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_gate_of_the_hunt"
+    ]
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "raw": "every_state = {\n\tlimit = {\n\t\tis_owned_by = PUV\n\t\tany_neighbor_state = { OR = { is_owned_by = KLU is_owned_by = ROOT } }\n\t}\n\tadd_claim_by = ROOT\n}"
+    },
+    {
+     "tooltip": "We claim the southern forts that face the pass."
+    }
+   ]
+  },
+  {
+   "key": "the_forts_held",
+   "name": "Hold the Southern Forts",
+   "desc": "A fort taken is only half a fort until someone sleeps in it. The Pass Guard draws lots for the first winter.",
+   "icon": "pass_fort",
+   "x": 21,
+   "y": 11,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_southern_forts"
+    ]
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 3,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_regional_herez_forts_held"
+    },
+    {
+     "manpower": 2000
+    },
+    {
+     "tooltip": "While we are at war, the southern forts keep up the march's will."
+    }
+   ]
+  },
+  {
+   "key": "the_key_at_the_head",
+   "name": "The Key at the Hunt's Head",
+   "desc": "The iron key is carried at the front of the Hunt's column, wrapped in the march's colours, and left at the gate of whatever is hunted.",
+   "icon": "ring_doors",
+   "x": 20,
+   "y": 12,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_hunt_passes"
+    ],
+    [
+     "the_forts_held"
+    ]
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "raw": "set_cosmetic_tag = zin_regional_herez_hunt_gate_tag"
+    },
+    {
+     "war_support": 0.1
+    },
+    {
+     "army_experience": 20
+    }
+   ]
+  },
+  {
+   "key": "the_rhavoth_question",
+   "name": "The Rhavoth Question",
+   "desc": "A crusading crown wants the barrow-king gone before the Hunt sets out, and says so in the Moot. Herez must say what it means to do.",
+   "icon": "scroll_sealed",
+   "x": 26,
+   "y": 10,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_gate_of_the_hunt"
+    ]
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event": "crown_demand"
+    }
+   ]
+  },
+  {
+   "key": "keep_the_bargain",
+   "name": "Keep the Old Bargain",
+   "desc": "The march tells the crown that the bread and salt are older than its crusade. The king under the hills hears of it.",
+   "icon": "alms_bread",
+   "x": 23,
+   "y": 11,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_rhavoth_question"
+    ]
+   ],
+   "mutually_exclusive": [
+    "break_the_bargain",
+    "bind_the_king"
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 30,
+      "if": [
+       {
+        "check": "zin_rules_is_historical"
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_bargain_kept"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Rhavoth"
+       }
+      ],
+      "then": [
+       {
+        "raw": "diplomatic_relation = { country = RHV relation = non_aggression_pact active = yes }"
+       },
+       {
+        "opinion": {
+         "target": "Rhavoth",
+         "modifier": "salt_shared",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "political_power": 50
+    }
+   ]
+  },
+  {
+   "key": "break_the_bargain",
+   "name": "Break the Bargain",
+   "desc": "The march rides to the barrow with the crown's banner beside its own. No salt is carried.",
+   "icon": "war_drums",
+   "x": 25,
+   "y": 11,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_rhavoth_question"
+    ]
+   ],
+   "mutually_exclusive": [
+    "keep_the_bargain",
+    "bind_the_king"
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    },
+    {
+     "exists": "Rhavoth"
+    }
+   ],
+   "ai": {
+    "base": 20
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Rhavoth"
+       }
+      ],
+      "then": [
+       {
+        "wargoal": {
+         "target": "Rhavoth",
+         "type": "annex_everything"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "war_support": 0.05
+    }
+   ]
+  },
+  {
+   "key": "bind_the_king",
+   "name": "Bind Him by His Name",
+   "desc": "What was learned at the walk is spoken over the barrow, and the king is bound to his hill and to no march after it.",
+   "icon": "rune_stone",
+   "x": 27,
+   "y": 11,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_rhavoth_question"
+    ]
+   ],
+   "mutually_exclusive": [
+    "keep_the_bargain",
+    "break_the_bargain"
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    },
+    {
+     "check": "zin_regional_herez_binding_three"
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_herez_king_bound"
+    },
+    {
+     "flag": "zin_regional_herez_walk_over"
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "tooltip": "The claim of Rhavoth is bound for good."
+    }
+   ]
+  },
+  {
+   "key": "the_fire_that_stays",
+   "name": "The Fire That Stays",
+   "desc": "Whatever was settled with the king, the march keeps a fire burning at the boundary stone through midwinter. It is for the Pass Guard now.",
+   "icon": "gala_sun",
+   "x": 29,
+   "y": 11,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_rhavoth_question"
+    ]
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    },
+    {
+     "or": [
+      {
+       "focus_done": "keep_the_bargain"
+      },
+      {
+       "focus_done": "break_the_bargain"
+      },
+      {
+       "focus_done": "bind_the_king"
+      }
+     ]
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "add_spirit": "midwinter_fire_kept"
+    },
+    {
+     "flag": "zin_regional_herez_midwinter_fire"
+    },
+    {
+     "manpower": 1000
+    },
+    {
+     "tooltip": "We may Light the Midwinter Fires."
+    }
+   ]
+  },
+  {
+   "key": "the_unpaid_company",
+   "name": "The Unpaid Company",
+   "desc": "With no crown left to pay them, the captains of the Guard offer their roll to whoever will honour it. They come to Arvez first.",
+   "icon": "coin_chest",
+   "x": 31,
+   "y": 10,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_gate_of_the_hunt"
+    ]
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    },
+    {
+     "exists": "Klungori Guard"
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Klungori Guard"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Klungori Guard",
+         "modifier": "guard_paid",
+         "both_ways": true
+        }
+       },
+       {
+        "event_for": {
+         "country": "Klungori Guard",
+         "key": "guard_offer"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "company_of_the_key",
+   "name": "The Company of the Key",
+   "desc": "The Guard's veterans take the iron key as their badge, and the Hunt learns which company is not to be asked its price.",
+   "icon": "sword_shield",
+   "x": 31,
+   "y": 11,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_unpaid_company"
+    ]
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "available": [
+    {
+     "check": "zin_regional_herez_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "add_spirit": "key_company"
+    },
+    {
+     "flag": "zin_regional_herez_key_company"
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "tooltip": "The Guard we hire fights under the key."
+    }
+   ]
+  }
+ ]
+}

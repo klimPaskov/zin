@@ -1,0 +1,4344 @@
+{
+ "about": "The rulers roster v2 T3 (tools/migrations/roster_v2_characters.mjs) writes that owe portraits, from a dry run on the current tree; T3 is not applied. continuedNewRuler2a: a new person under the same ruler id (docs/plans/roster_v2_build/art_owed.md 2a). newRealmRuler: the new realms' rulers. peopleReplacedRuler: the returners whose people the owner's rules replaced. Aenor's fall realms are in docs/plans/assets_bulk/men_pools/aenor_fall_queue.json. The source path follows docs/plans/world_build/scripts/pending_art.py.",
+ "summary": {
+  "dropped": 5,
+  "added": 205,
+  "newRuler": 61,
+  "renamedRuler": 7,
+  "stance": 0,
+  "k54": 4,
+  "realmRenamed": 40,
+  "peopleReplaced": 52,
+  "courts": 512,
+  "realms": 512
+ },
+ "counts": {
+  "continuedNewRuler2a": 61,
+  "newRealmRuler": 141,
+  "peopleReplacedRuler": 52
+ },
+ "continuedNewRuler2a": [
+  {
+   "tag": "ALR",
+   "key": "alerhia",
+   "realm": "Kethria",
+   "land": "east_lands",
+   "ruler": "ALR_zin_ruler",
+   "name": "King Ennaris III, of the house of Porria",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A tall, olive-skinned king with painted eyes and a carefully curled black beard.",
+    "dress": "A white linen robe with a broad gold collar, the river-crown of reeds and gold, wet to the knee from the Rising.",
+    "colours": "River gold (#c9a24a), flood blue (#2f5f8a), reed green (#4a7a4a)."
+   },
+   "bio": "The crown that kept the first stair and refused the Kalioth. King Ennaris III, of the house of Porria rules Kethria.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_alr.png"
+  },
+  {
+   "tag": "ERC",
+   "key": "erco",
+   "realm": "Erco",
+   "land": "east_lands",
+   "ruler": "ERC_zin_ruler",
+   "name": "The Mine-Lord Barzenas, of the house of the Sealed Wall",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A hard, broad-shouldered mountain king with painted eyes and a grey-streaked beard.",
+    "dress": "A miner's leather under a gold collar, a crown of iron set with river gold, a seven-towered badge.",
+    "colours": "River gold (#c9a24a), flood blue (#2f5f8a), reed green (#4a7a4a)."
+   },
+   "bio": "The mine-lords who sealed the last Kalioth king's diadem in a wall. The Mine-Lord Barzenas, of the house of the Sealed Wall rules Erco.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_erc.png"
+  },
+  {
+   "tag": "DLB",
+   "key": "delbiz",
+   "realm": "Fosoco",
+   "land": "east_lands",
+   "ruler": "DLB_zin_ruler",
+   "name": "The Ferry-Lord Tarkenas, of the house of the Pillars",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A lean, wind-burnt grassland king with painted eyes and a horseman's bow legs.",
+    "dress": "A riding robe of gold and blue, a horse-headed gold collar, a crown of plaited gold wire.",
+    "colours": "River gold (#c9a24a), flood blue (#2f5f8a), reed green (#4a7a4a)."
+   },
+   "bio": "It holds the eastern half of Qadurum, the horse-fair among the pillars and the Ithar's mouth, and has been fought over since the Breaking. The Ferry-Lord Tarkenas, of the house of the Pillars rules Fosoco.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_dlb.png"
+  },
+  {
+   "tag": "KRS",
+   "key": "kersian",
+   "realm": "Kersian",
+   "land": "east_lands",
+   "ruler": "KRS_zin_ruler",
+   "name": "The Water-Warden Ceredan Vael, of the Jar-Keepers' house",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A quick-eyed, slender man with Aenoran-fair skin and dark hair, of a family that follows the news from Parim.",
+    "dress": "A lake-blue gown with a guild collar, the treaty lantern of Osrale carried in one hand.",
+    "colours": "Lake blue (#5a8aa8), lantern pale (#d8d4c4), cedar green (#3f5f4a)."
+   },
+   "bio": "The city of the Vale's water, waiting to carry it home. The Water-Warden Ceredan Vael, of the Jar-Keepers' house rules Kersian.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_krs.png"
+  },
+  {
+   "tag": "MOS",
+   "key": "mostok",
+   "realm": "Mostok",
+   "land": "east_lands",
+   "ruler": "MOS_zin_ruler",
+   "name": "The Gate-Weigher Khaarun, of the gate-house",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "An olive-skinned, round-faced weigher with a short grey beard and spectacles of polished crystal.",
+    "dress": "A black weigher's robe with a bronze scale embroidered on the breast, a set of brass weights at his belt.",
+    "colours": "Caravan amber (#a8742a), oxblood (#8a2f2a), jade (#3f6b4a)."
+   },
+   "bio": "The Kalioth's Knife-Ground, where every blade is tied into its sheath at the gate. The Gate-Weigher Khaarun, of the gate-house rules Mostok.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_mos.png"
+  },
+  {
+   "tag": "OBM",
+   "key": "obmi",
+   "realm": "Obmi",
+   "land": "east_lands",
+   "ruler": "OBM_zin_ruler",
+   "name": "The Town-Father Kerdo, of the hornbill house",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A lean, sallow factor with a fever-thin face and sharp eyes.",
+    "dress": "A light linen robe against the heat, a wide hat, the factors' seal of jungle gum on a cord.",
+    "colours": "Caravan amber (#a8742a), oxblood (#8a2f2a), jade (#3f6b4a)."
+   },
+   "bio": "The town the hornbill led up out of the fever road. The Town-Father Kerdo, of the hornbill house rules Obmi.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_obm.png"
+  },
+  {
+   "tag": "PON",
+   "key": "pornivior",
+   "realm": "Nerhuus",
+   "land": "east_lands",
+   "ruler": "PON_zin_ruler",
+   "name": "The Tithe-Keeper Ombro Nerio, of the house of the Scale",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A soot-browned, nervous man with singed eyebrows and a careful smile.",
+    "dress": "A fire-proof leather cloak over amber silk, a tithe-warden's brass key, a scale-badge.",
+    "colours": "Caravan amber (#a8742a), oxblood (#8a2f2a), jade (#3f6b4a)."
+   },
+   "bio": "The town that took up, without knowing it, the Kalioth's payment to the devils of Mount Ergo. The Tithe-Keeper Ombro Nerio, of the house of the Scale rules Nerhuus.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_pon.png"
+  },
+  {
+   "tag": "WOQ",
+   "key": "woqood",
+   "realm": "Halqud",
+   "land": "east_lands",
+   "ruler": "WOQ_zin_ruler",
+   "name": "The Moot-Holder Ulqaas, of the skerry-moot",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A broad, wind-reddened man with black braids and narrow, laughing eyes.",
+    "dress": "A sealskin parka trimmed with white fur, an ivory harpoon of office, bone beads at the throat.",
+    "colours": "Snow white (#e8f0f0), sea slate (#3a5a6a), seal-blood red (#8a2a2a)."
+   },
+   "bio": "The clans who refused Volgan their boats and lived on the skerries; the north-east coast below the range. The Moot-Holder Ulqaas, of the skerry-moot rules Halqud.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_woq.png"
+  },
+  {
+   "tag": "ORA",
+   "key": "orato",
+   "realm": "Fladev",
+   "land": "east_lands",
+   "ruler": "ORA_zin_ruler",
+   "name": "The Horn-Elder Odraq, of the boat-families of Nodoqood",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A weathered, grey-bearded fisher-lord with salt-cracked hands and wary eyes.",
+    "dress": "A heavy oiled sea-cloak, a fisherman's knitted cap, a silver boat-badge.",
+    "colours": "Sea blue (#3a6a8a), foam (#e0e0d0), tar brown (#5a3a2a)."
+   },
+   "bio": "The families who fled onto the isles' heights in the Breaking and still call their boats with horns. The Horn-Elder Odraq, of the boat-families of Nodoqood rules Fladev.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ora.png"
+  },
+  {
+   "tag": "ERG",
+   "key": "ergos",
+   "realm": "Ergos",
+   "land": "east_lands",
+   "ruler": "ERG_zin_ruler",
+   "name": "a devil whose name the caravans do not say",
+   "people": "devils",
+   "gender": "none",
+   "portrait": {
+    "appearance": "A towering skeletal devil with bone-grey and rust-brown skin stretched over the skull, curved ram horns, a fang-filled grin, burning sunken eyes and torn leathery bat wings behind the shoulders, a tiny doorway at the lower edge to show its size; not a red muscular demon.",
+    "dress": "No garment but a spiked collar of dark gold about the neck and chest.",
+    "colours": "Bone grey (#a49a88), rust brown (#7a4a30), ember red (#b03a22)."
+   },
+   "bio": "Section 7. a devil whose name the caravans do not say rules Ergos.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_erg.png"
+  },
+  {
+   "tag": "RHM",
+   "key": "rhumarae",
+   "realm": "Rhumarae",
+   "land": "east_lands",
+   "ruler": "RHM_zin_ruler",
+   "name": "The Stone-Eldest, whom the Hesmar call the Rhuzuk; the Rhumar give no names to strangers",
+   "people": "esiroth",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A horse-bodied plains rider with a long chestnut horse head, a dust-streaked white mane, one torn ear and flared nostrils, set on a bare, muscular chest; not a man on a horse.",
+    "dress": "A bronze circlet between the ears and nothing else above the waist.",
+    "colours": "Dry-grass gold (#c8a650), horizon black (#1d1b19), standing-stone white (#e8e4da)."
+   },
+   "bio": "Section 7. The Stone-Eldest, whom the Hesmar call the Rhuzuk; the Rhumar give no names to strangers rules Rhumarae.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_rhm.png"
+  },
+  {
+   "tag": "MIE",
+   "key": "miaed",
+   "realm": "Miaed",
+   "land": "east_lands",
+   "ruler": "MIE_zin_ruler",
+   "name": "The Pass-Lord Kurrad, of the tower-house of the black ibex",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A lean, sun-darkened desert lord with a hawk nose, painted eyes and a close grey beard.",
+    "dress": "Pale robes and a sand-veil thrown back, a cloak of rust-red wool, the bronze toll-seal of the passes and a small caravan bell on a cord.",
+    "colours": "Pass ochre (#c08a3a), rust (#6a2a1a), sand (#f0e0c0)."
+   },
+   "bio": "The pass-lords who sold water to Volgan's clients and the Kalioth, and still sell it. The Pass-Lord Kurrad, of the tower-house of the black ibex rules Miaed.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_mie.png"
+  },
+  {
+   "tag": "DWA",
+   "key": "dwaarqaad",
+   "realm": "Dwaarqaad",
+   "land": "east_lands",
+   "ruler": "DWA_zin_ruler",
+   "name": "The sphinx, who has no name men know; the Askers' Archivist Qaadu keeps the town",
+   "people": "shemaar",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A winged lion-guardian with a heavy pale mane, amber eyes, a grave stone-pale face and great feathered wings folded behind the shoulders, the head filling the frame beside a sealed tomb door; not a man in a lion mask.",
+    "dress": "A golden collar over strings of stone beads, curled shells and fangs.",
+    "colours": "Sand white (#ece6d6), tomb black (#1b1918), collar gold (#c9a043)."
+   },
+   "bio": "Section 6. The sphinx, who has no name men know; the Askers' Archivist Qaadu keeps the town rules Dwaarqaad.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_dwa.png"
+  },
+  {
+   "tag": "DLN",
+   "key": "dolon",
+   "realm": "Dolon",
+   "land": "ember_lands",
+   "ruler": "DLN_zin_ruler",
+   "name": "Queen Khirara",
+   "people": "demons",
+   "gender": "female",
+   "portrait": {
+    "appearance": "A tall demoness with salt-white horns and ember eyes, her skin crusted with salt.",
+    "dress": "Salt-crusted black iron, a crown of fused ash-glass, a forge-hammer of office.",
+    "colours": "Ember red (#9b2a2a), soot (#2a1a1a), fire gold (#d8a060), salt white."
+   },
+   "bio": "The demon house whose oaths are written in salt, and the Dominion's forge. Queen Khirara rules Dolon.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_dln.png"
+  },
+  {
+   "tag": "OXU",
+   "key": "red_order",
+   "realm": "Oxur",
+   "land": "ember_lands",
+   "ruler": "OXU_zin_ruler",
+   "name": "Keeper Ammorax of the Empty Seat",
+   "people": "spirits",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A Lesser Spirit with no face and no body of its own: the red robe stands as if worn, the deep hood holds two points of dull ember-red light, its hands are drifting ash and smoke shaped like fingers; never purple, never crowned, never green-eyed.",
+    "dress": "The red robe of the order, heavier and older than the others, with the binding-cord of the Master; a staff of pale bone bound with red thread, no gem.",
+    "colours": "Oxblood red (#6e1a17), grave black (#1e1a24), bone (#cfc6b0), dull red light (#a83a2a)."
+   },
+   "bio": "The Red Wake, who keep Elzon's empty seat at Gulmur. Keeper Ammorax of the Empty Seat rules Oxur.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_oxu.png"
+  },
+  {
+   "tag": "KAM",
+   "key": "kamu_lamo",
+   "realm": "Kamu Lamo",
+   "land": "islands_of_the_south",
+   "ruler": "KAM_zin_ruler",
+   "name": "The Eldest Hand Bukon, of the cave of the first hands",
+   "people": "goblins",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A bent, thin old goblin with long ears, a pale, lumpy hide and wave-marks scratched across his brow.",
+    "dress": "A cave-keeper's dark wrap, a lamp of bound reeds and a tally-cord wound round his wrist.",
+    "colours": "Moss green (#5a6a3a), cave dark (#3a3a2a), lamp yellow (#c8b868)."
+   },
+   "bio": "The first goblins' hands on the cave wall, and the caves where the Wave-Tally's oldest stones are kept. The Eldest Hand Bukon, of the cave of the first hands rules Kamu Lamo.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_kam.png"
+  },
+  {
+   "tag": "KEA",
+   "key": "kea",
+   "realm": "Kea",
+   "land": "islands_of_the_south",
+   "ruler": "KEA_zin_ruler",
+   "name": "The Divider-Keeper Tuwa, of the family of the first divider",
+   "people": "small_folk",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A small, round-faced, bare-footed householder with curly greying hair and sun-creased eyes.",
+    "dress": "A rice-farmer's wrap kilted to the knee, a cistern-keeper's carved water-gauge and a broad straw hat.",
+    "colours": "Terrace green (#4f7a3a), straw (#e3c77a), clay brown (#8a5a33)."
+   },
+   "bio": "The terrace families of the water divider. The Divider-Keeper Tuwa, of the family of the first divider rules Kea.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_kea.png"
+  },
+  {
+   "tag": "TAM",
+   "key": "tamoyyan",
+   "realm": "Tamoyyan",
+   "land": "islands_of_the_south",
+   "ruler": "TAM_zin_ruler",
+   "name": "The Master Steersman Tawalo, chosen by the school's steersmen",
+   "people": "streimai",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A tide-dweller with a crest of dark green kelp-like fins, a mottled brown and sea-green scaled face, one brown eye and one pearl eye under heavy lids, gill slits and finned ears.",
+    "dress": "A bronze circlet and a dark green mantle.",
+    "colours": "Tide grey (#7a8484), oar brown (#6a4a2e), cord green (#3e7a4a)."
+   },
+   "bio": "The school of navigators who steer by waves and stars; every voyaging canoe's steersman learns here. The Master Steersman Tawalo, chosen by the school's steersmen rules Tamoyyan.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_tam.png"
+  },
+  {
+   "tag": "NGI",
+   "key": "ngiruwa",
+   "realm": "Ngiruwa",
+   "land": "islands_of_the_south",
+   "ruler": "NGI_zin_ruler",
+   "name": "The Canopy-Father Silunu, of the eldest tree",
+   "people": "nuurlen",
+   "gender": "none",
+   "portrait": {
+    "appearance": "A moth-folk Nuurlen with a soft round face of pale cream down, large dark compound eyes, broad feathery comb antennae, a tiny curled proboscis and powdery folded wings marked with orange eye-spots behind the shoulders.",
+    "dress": "A gold diadem set with a pale rose stone, and a collar of gold beads and pearls.",
+    "colours": "Forest dusk green (#2e4a3a), silk red (#b02a2a), trunk grey (#8a8680)."
+   },
+   "bio": "The far isle of the Light Forests, whose clans live in the canopy and keep the glowing fungus. The Canopy-Father Silunu, of the eldest tree rules Ngiruwa.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ngi.png"
+  },
+  {
+   "tag": "RON",
+   "key": "rongayaso",
+   "realm": "Lua",
+   "land": "islands_of_the_south",
+   "ruler": "RON_zin_ruler",
+   "name": "The eldest smith, whom the islanders call Ronga Moru",
+   "people": "nurioth",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A salamander Nurioth with charcoal skin veined with glowing lava-orange, a broad flat head with a wide mouth, scarred red frilled gills and round dark eyes above a proud raised chin.",
+    "dress": "A hammered copper circlet and a dark mantle.",
+    "colours": "Sea black (#121418), smoke grey (#6e6e6c), ember red (#c03a22)."
+   },
+   "bio": "Section 6. The eldest smith, whom the islanders call Ronga Moru rules Lua.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ron.png"
+  },
+  {
+   "tag": "IHU",
+   "key": "ihuy",
+   "realm": "Hol",
+   "land": "islands_of_the_south",
+   "ruler": "IHU_zin_ruler",
+   "name": "The Paddle-Keeper Sevan, of the seven canoe-houses",
+   "people": "sun_elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A tall, sea-tanned isle elf with salt-bleached hair and a pearl-diver's easy breathing; no visible age.",
+    "dress": "A teal sea-robe with a pearl collar, bare feet, a reed-pilot's knotted cord at the wrist.",
+    "colours": "Lagoon teal (#2f8a8a), sun gold (#e0b23a), shell white (#f0e8cc)."
+   },
+   "bio": "The seven isles fed by seven canoes under Hol's ash. The Paddle-Keeper Sevan, of the seven canoe-houses rules Hol.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ihu.png"
+  },
+  {
+   "tag": "YEN",
+   "key": "yeni_alang",
+   "realm": "Yeni Alang",
+   "land": "lands_of_the_sun",
+   "ruler": "YEN_zin_ruler",
+   "name": "The Terrace-Keeper Enalin, chosen by the terraces",
+   "people": "sun_elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A tall, slender gold-skinned elf with far-seeing grey eyes, always looking up; no visible age.",
+    "dress": "Pale sky-blue robes over white, the bound Roll of Wings at his side, a reed pen behind the ear.",
+    "colours": "Terrace gold (#d89a2a), noon white (#f2e6c4), clay red (#a8452a)."
+   },
+   "bio": "The terraces where the first watcher was seen on a still day. The Terrace-Keeper Enalin, chosen by the terraces rules Yeni Alang.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_yen.png"
+  },
+  {
+   "tag": "TOR",
+   "key": "tor_luni",
+   "realm": "Tor Luni",
+   "land": "lands_of_the_sun",
+   "ruler": "TOR_zin_ruler",
+   "name": "The Stone-Warden Tolun, of the quarriers' house",
+   "people": "sun_elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A broad, strong-handed gold-skinned elf with white stone-dust in his hair; no visible age.",
+    "dress": "A quarry-keeper's pale robe tied at the waist, a mallet of white stone, a pilgrim's sun-token.",
+    "colours": "Terrace gold (#d89a2a), noon white (#f2e6c4), clay red (#a8452a)."
+   },
+   "bio": "The quarriers who will not cut the standing stones. The Stone-Warden Tolun, of the quarriers' house rules Tor Luni.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_tor.png"
+  },
+  {
+   "tag": "GOO",
+   "key": "goodin",
+   "realm": "Goodin",
+   "land": "lands_of_the_sun",
+   "ruler": "GOO_zin_ruler",
+   "name": "The Captain Elgawan, of the house of the first reversed spear",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A tall, sun-browned Sunfolk man with a broad weathered face and grey-streaked hair.",
+    "dress": "A plain farmer's tunic and a guest-town elder's yellow sash, a staff of grassland oak.",
+    "colours": "Grass gold (#e0b23a), field green (#5a8a4a), straw (#f2e6b8)."
+   },
+   "bio": "The canoe-clans who came as guests with reversed spears and became the land's sword. The Captain Elgawan, of the house of the first reversed spear rules Goodin.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_goo.png"
+  },
+  {
+   "tag": "LAI",
+   "key": "laisura",
+   "realm": "Laisura",
+   "land": "lands_of_the_sun",
+   "ruler": "LAI_zin_ruler",
+   "name": "The eldest piper, whom the Sunhot call Laisu",
+   "people": "chorwyn",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A goat-legged Chorwyn with a long dark goat face, short curved horns, drooping goat ears, slit-pupil eyes and a shaggy black beard, grinning round a clay pipe.",
+    "dress": "A torque of bone, pale stones and a scallop shell over the shaggy fur of the chest.",
+    "colours": "Jungle green (#2f5a2a), thread red (#b03028), reed yellow (#d0b060)."
+   },
+   "bio": "Section 6. The eldest piper, whom the Sunhot call Laisu rules Laisura.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_lai.png"
+  },
+  {
+   "tag": "MAG",
+   "key": "magical_forest",
+   "realm": "Lyralora",
+   "land": "magical_lands",
+   "ruler": "MAG_zin_ruler",
+   "name": "First Speaker Yaraveth",
+   "people": "elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A fine-boned, ancient elf with long silver-pale hair and calm grey-green eyes; timeless, no visible age.",
+    "dress": "A gown of leaf-green over white, a slender silver circlet, the book of precedents bound in pale wood at his side.",
+    "colours": "Leaf green (#4f9a5a), mist white (#d8e0d2), silver grey (#9aa6b0)."
+   },
+   "bio": "The oldest realm never conquered; the Singing Groves and the Sung Ground (§5.2); keeps the Elven Refusal. First Speaker Yaraveth rules Lyralora.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_mag.png"
+  },
+  {
+   "tag": "WOR",
+   "key": "worshipdom",
+   "realm": "Worshipdom",
+   "land": "magical_lands",
+   "ruler": "zin_aurevan",
+   "name": "Abbot Corlen",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "Radiant, human and ageless, a man of noble Aenoran features with a calm, kindly gaze; no crown, no horns, no shadow.",
+    "dress": "White and gold robes, unadorned, a plain gold clasp at the breast.",
+    "colours": "Pilgrim white (#efe9d0), temple gold (#c9a24a), sky blue (#8aa8c9)."
+   },
+   "bio": "The temple-state of the Deliverer in the Zilin valleys. Abbot Corlen rules Worshipdom.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_wor.png"
+  },
+  {
+   "tag": "ELD",
+   "key": "eldafaen",
+   "realm": "Eldafaen",
+   "land": "magical_lands",
+   "ruler": "ELD_zin_ruler",
+   "name": "The Archivist Faenean",
+   "people": "elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A sea-pale elf with ink-dark fingertips and tired, careful eyes; no visible age.",
+    "dress": "A plain grey loremaster's robe, an iron ring of keys at the belt, a copying-board under his arm.",
+    "colours": "Rift teal (#3f8a8a), parchment pale (#d6dce0), ink blue (#8a96aa)."
+   },
+   "bio": "The Archive at the end of the old roads. The Archivist Faenean rules Eldafaen.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_eld.png"
+  },
+  {
+   "tag": "YAV",
+   "key": "yavieth",
+   "realm": "Yavieth",
+   "land": "magical_lands",
+   "ruler": "YAV_zin_ruler",
+   "name": "The Eldest who Climbs, Ruvenian",
+   "people": "elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A wild-haired, scarred elf smelling of smoke, with burn-marked hands and amber eyes; no visible age.",
+    "dress": "A scorched leather coat sewn with shed scales, a goat-horn calling-horn, bare arms.",
+    "colours": "Roost green (#3a6a2a), dragon red (#c0302a), straw gold (#e0d0a0)."
+   },
+   "bio": "The keepers' word over the roosts. The Eldest who Climbs, Ruvenian rules Yavieth.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_yav.png"
+  },
+  {
+   "tag": "TES",
+   "key": "teste",
+   "realm": "Teste",
+   "land": "magical_lands",
+   "ruler": "TES_zin_ruler",
+   "name": "Gate-Reeve Ottild",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A broad, plain-faced farmer with a sun-browned neck and a careful, courteous manner.",
+    "dress": "A clean homespun coat in green and brown, a sheaf-badge of the harvest moot, a bow on his back.",
+    "colours": "Field green (#5a7a3a), straw (#e0d0a0), river blue (#3a5a7a)."
+   },
+   "bio": "Third Age refugees of 3A 150 in the one good vale of the north. Gate-Reeve Ottild rules Teste.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_tes.png"
+  },
+  {
+   "tag": "LUV",
+   "key": "luv_zhise",
+   "realm": "Vaenrana",
+   "land": "magical_lands",
+   "ruler": "LUV_zin_ruler",
+   "name": "Ferry-Master Dovric",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "An olive-skinned Alerhic merchant with painted eyes and a neat oiled beard.",
+    "dress": "A teal coat of eastern cut over linen, a gold collar of the quay-houses, a ferry-token on a chain.",
+    "colours": "Quay teal (#2a5a6a), brass gold (#d0b070), plum (#6a3a5a)."
+   },
+   "bio": "The ferry-port over the drowned road at the Rift Narrows. Ferry-Master Dovric rules Vaenrana.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_luv.png"
+  },
+  {
+   "tag": "MSH",
+   "key": "mushroom_forest",
+   "realm": "The Heart Ring",
+   "land": "magical_lands",
+   "ruler": "MSH_zin_ruler",
+   "name": "The Old Ring",
+   "people": "mycids",
+   "gender": "none",
+   "portrait": {
+    "appearance": "An emblem, not a figure: a ring of pale fungi on dark ground, seen from above.",
+    "dress": "None.",
+    "colours": "Spore violet (#6a4a6a), pale cap (#d0c0a0), dark loam (#3a2a2a)."
+   },
+   "bio": "The mycids of the fungal coast. The Old Ring rules The Heart Ring.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_msh.png"
+  },
+  {
+   "tag": "ZHN",
+   "key": "zhen",
+   "realm": "Zhen",
+   "land": "magical_lands",
+   "ruler": "ZHN_zin_ruler",
+   "name": "The First Hood, unnamed",
+   "people": "arcanists",
+   "gender": "male",
+   "portrait": {
+    "appearance": "An old, gaunt arcanist with thinning white hair, hollow tired eyes, a burn scar over the jaw and down the neck and red clay stains on the cheeks.",
+    "dress": "A plain dark guild coat buttoned to the throat, with small brass rune pins along the collar.",
+    "colours": "Clay red (#9a4a32), bronze brown (#6e5236), warden white (#e6e1d6)."
+   },
+   "bio": "The ward-makers of the Zhen Hills at the north foot of the Lozo Heights. The First Hood, unnamed rules Zhen.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_zhn.png"
+  },
+  {
+   "tag": "FIL",
+   "key": "filion",
+   "realm": "Filion",
+   "land": "magical_lands",
+   "ruler": "FIL_zin_ruler",
+   "name": "Oruvex, once Tavel of the Vale",
+   "people": "nyelith",
+   "gender": "none",
+   "portrait": {
+    "appearance": "A drowned sailor formed of water and mist, translucent blue-grey, its outline fading at the edges into dripping water, with hollow dark eyes, no nose or lips and weed hanging from the hair.",
+    "dress": "A wet sailor's cap with a shell badge and a collar of shells and bone over clothes of an older age.",
+    "colours": "Shore grey (#8a9298), still-water black (#1c2226), weed green (#4e6650)."
+   },
+   "bio": "Elzon's last pupil in the drowned elven quay-city of the Lost Lands (§6). Oruvex, once Tavel of the Vale rules Filion.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_fil.png"
+  },
+  {
+   "tag": "AEL",
+   "key": "aelisiel",
+   "realm": "Aelisiel",
+   "land": "magical_lands",
+   "ruler": "AEL_zin_ruler",
+   "name": "The Eldest Tree",
+   "people": "chalgwyn",
+   "gender": "none",
+   "portrait": {
+    "appearance": "A grove spirit with a face of smooth birch-white bark, pale silver glowing eyes, a dark burl on the brow, a mane of green moss and fine twigs and shoulders of woven roots set with small white flowers.",
+    "dress": "A crown of twigs and small flowers bound by a thin gold circlet with a pale stone at the brow.",
+    "colours": "Spring blue (#3f78a0), grove green (#4f7a3a), loaf cream (#efe4c8)."
+   },
+   "bio": "One grove whose trees are its people (§6). The Eldest Tree rules Aelisiel.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ael.png"
+  },
+  {
+   "tag": "KVT",
+   "key": "kvitloch",
+   "realm": "Kvitloch",
+   "land": "magical_lands",
+   "ruler": "KVT_zin_ruler",
+   "name": "The Loch-Father Hjaldar",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A broad, windburnt man with a braided beard and pale eyes narrowed against the ice-glare.",
+    "dress": "A fur-hooded winter coat in white and blue wool, a sledge-badge of carved bone on a leather cord.",
+    "colours": "Ice white (#dfe6ea), loch blue (#3f6a80), hall brown (#5a4838)."
+   },
+   "bio": "Ice-clans who came over the frozen sea in the Second Age to the one lake no elf wanted. The Loch-Father Hjaldar rules Kvitloch.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_kvt.png"
+  },
+  {
+   "tag": "NTL",
+   "key": "naitalor",
+   "realm": "Naitalor",
+   "land": "magical_lands",
+   "ruler": "NTL_zin_ruler",
+   "name": "Master-Mason Hedric",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A square-shouldered quarryman with grey dust in the creases of his face and forearms like cut oak.",
+    "dress": "A dust-grey working coat of heavy wool, a stone-mason's mallet hung at the belt and a moot-chain of carved slate.",
+    "colours": "Stone grey (#8a8a84), vale green (#5a7a4a), slate (#4a5058)."
+   },
+   "bio": "Teste's own people, who went up the Andos and built in stone. Master-Mason Hedric rules Naitalor.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ntl.png"
+  },
+  {
+   "tag": "ZRG",
+   "key": "zarghoroth",
+   "realm": "Zarghoroth",
+   "land": "magical_lands",
+   "ruler": "ZRG_zin_ruler",
+   "name": "Gera Krumdak",
+   "people": "orcs",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A massive orc with a burn-scarred face, a single iron ring through one ear and a grey-streaked braid.",
+    "dress": "A black leather apron over scale mail stained with the forge, a spiked iron collar and a belt of hammers.",
+    "colours": "Iron grey (#6a6a6a), ember red (#8a3a24), forge black (#2a2624)."
+   },
+   "bio": "Elzon's iron-clan war-band shut in the Wall's eastern foothills (§4.3). Gera Krumdak rules Zarghoroth.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_zrg.png"
+  },
+  {
+   "tag": "LVF",
+   "key": "living_forest",
+   "realm": "Ruthiana",
+   "land": "magical_lands",
+   "ruler": "LVF_zin_ruler",
+   "name": "The Way-Elder Ruthean",
+   "people": "elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A tall, slow-moving elf with bark-brown skin on the hands and moss in his grey hair.",
+    "dress": "A long cloak of woven bark-cloth with leaf-shaped clasps, bare feet in soft leather.",
+    "colours": "Moss green (#4a6a3a), bark brown (#5a4a32), leaf silver (#c0c8c0)."
+   },
+   "bio": "The guides of the wood whose trees move, who alone know its paths each season. The Way-Elder Ruthean rules Ruthiana.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_lvf.png"
+  },
+  {
+   "tag": "VDN",
+   "key": "vardorn",
+   "realm": "Vardorn",
+   "land": "magical_lands",
+   "ruler": "VDN_zin_ruler",
+   "name": "The Seed-Father Eshean",
+   "people": "elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "An elf with soot-dark hands, young green leaves braided into his long white hair and a face lined like bark.",
+    "dress": "A plain grey tunic stained with ash and soil, a wooden tree-seal at the belt, bare feet in the earth.",
+    "colours": "Ash grey (#7a7670), sapling green (#7aa04a), stump black (#2a2826)."
+   },
+   "bio": "The houses that held the burned northern wood and replant it. The Seed-Father Eshean rules Vardorn.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_vdn.png"
+  },
+  {
+   "tag": "LBH",
+   "key": "lebsahia",
+   "realm": "Lebsahia",
+   "land": "magical_lands",
+   "ruler": "LBH_zin_ruler",
+   "name": "Harbour-Lord Rhabis",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A tall, sea-tanned man with a bald head, a gold hoop in one ear and a clean wool coat.",
+    "dress": "A blue quay-coat with brass buttons shaped like mooring-cleats, a sword-belt with an empty scabbard.",
+    "colours": "Rift teal (#2a6a6a), quay silver (#c0c8cc), tar black (#2a2a2a)."
+   },
+   "bio": "Timber and fishing towns of eastern settlers on the coast to the Elwen's mouth. Harbour-Lord Rhabis rules Lebsahia.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_lbh.png"
+  },
+  {
+   "tag": "RIX",
+   "key": "rikskrit",
+   "realm": "Rikskrit",
+   "land": "magical_lands",
+   "ruler": "RIX_zin_ruler",
+   "name": "The Ledge-Boss Snikrit",
+   "people": "goblins",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A small, wiry goblin with a lichen-yellow face, a notched ear and a rope-scarred neck.",
+    "dress": "Dusk-grey felt and a leather rope-harness hung with three ledge-lamps.",
+    "colours": "Dusk grey (#5a5a64), lichen yellow (#b0a040), wall stone (#7a7a72)."
+   },
+   "bio": "Elzon's crag goblins, who hold the Gate road's eastern forts. The Ledge-Boss Snikrit rules Rikskrit.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_rix.png"
+  },
+  {
+   "tag": "GLT",
+   "key": "glitritik",
+   "realm": "Glitritik",
+   "land": "magical_lands",
+   "ruler": "GLT_zin_ruler",
+   "name": "The Sapper-Boss Glimmix",
+   "people": "goblins",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A lumpy goblin with a pale face, a bald pate and a glow-cap tucked behind one ear.",
+    "dress": "A brown river-felt coat with pockets full of glow-caps and a salt-sack at the belt.",
+    "colours": "River brown (#5a4a32), glow-cap pale green (#a8d8a0), salt white (#d8d8d0)."
+   },
+   "bio": "Elzon's sappers, sent to dig under the forest's wards. The Sapper-Boss Glimmix rules Glitritik.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_glt.png"
+  },
+  {
+   "tag": "ELL",
+   "key": "eldalaeth",
+   "realm": "Kaeraleth",
+   "land": "magical_lands",
+   "ruler": "ELL_zin_ruler",
+   "name": "The Keeper of the Fire, Lord Aurean",
+   "people": "elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A thin, long-faced elf with ink on his fingers and a silver reed pin in his hair.",
+    "dress": "A grey-green loremaster's robe with reed embroidery at the hem.",
+    "colours": "Lake green (#3a6a5a), reed gold (#b8a860), book brown (#5a4a32)."
+   },
+   "bio": "The house that nursed Aurevan's stranger before Dardan and believes he is the prophet. The Keeper of the Fire, Lord Aurean rules Kaeraleth.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ell.png"
+  },
+  {
+   "tag": "GLR",
+   "key": "gloam_rings",
+   "realm": "The Pale Ring",
+   "land": "magical_lands",
+   "ruler": "GLR_zin_ruler",
+   "name": "The Eldest Ring of the north",
+   "people": "mycids",
+   "gender": "male",
+   "portrait": {
+    "appearance": "An emblem, not a figure: a ring of pale caps glowing on dark ground, seen from above.",
+    "dress": "None.",
+    "colours": "Glow-cap pale green (#a8d8a0), dark loam (#2a2a22), ring black (#101010)."
+   },
+   "bio": "The second ring of the mycids, cut off on the north-east coast. The Eldest Ring of the north rules The Pale Ring.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_glr.png"
+  },
+  {
+   "tag": "NMR",
+   "key": "naelmora",
+   "realm": "Naelmora",
+   "land": "magical_lands",
+   "ruler": "NMR_zin_ruler",
+   "name": "The Forge-Warden Lumaer",
+   "people": "elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A lithe elf with reed-green eyes, a salt-brown face and a fish-scale tattoo on one forearm.",
+    "dress": "A green marsh-cloak over a sleeveless river-tunic, bare feet on the stilt-boards.",
+    "colours": "Marsh green (#4a6a4a), reed brown (#6a5a3a), river silver (#b8c4c0)."
+   },
+   "bio": "The house that works metal for a Kindred whose law forbids the council to. The Forge-Warden Lumaer rules Naelmora.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_nmr.png"
+  },
+  {
+   "tag": "UNS",
+   "key": "nurlaeth",
+   "realm": "Nurlaeth",
+   "land": "magical_lands",
+   "ruler": "UNS_zin_ruler",
+   "name": "The Weir-Lord Dolanir",
+   "people": "dark_elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "An elf of great age, black veins under a living pallor at the temples, round the eyes and down the throat, with lightless matte black eyes and long black hair bound back.",
+    "dress": "Mourning wool in black and lake-green, a collar of tarnished silver and a cloak pinned with a weir-stake.",
+    "colours": "Lake-black (#1e2626), mourning green (#2a4a40), tarnished silver (#9a9a8c)."
+   },
+   "bio": "The dark elves, corrupted by Zol's shadow. The Weir-Lord Dolanir rules Nurlaeth.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_uns.png"
+  },
+  {
+   "tag": "GHU",
+   "key": "ghurgorak",
+   "realm": "Ghurgorak",
+   "land": "magical_lands",
+   "ruler": "GHU_zin_ruler",
+   "name": "Gera Skavrok",
+   "people": "orcs",
+   "gender": "male",
+   "portrait": {
+    "appearance": "An orc of middle years with olive hide streaked with ash, uneven yellowed tusks, a heavy brow with a scar across it, a crest of coarse black hair and a suspicious squint; not a man with green paint.",
+    "dress": "A bronze torc about the thick neck over a dark hide jerkin.",
+    "colours": "Rock brown (#6a5039), stone grey (#8a8780), thong red (#9b2f2a)."
+   },
+   "bio": "Elzon's landing on the rift coast, stopped by the spores, which took the black heights above the shore (§3.4). Gera Skavrok rules Ghurgorak.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ghu.png"
+  },
+  {
+   "tag": "MIR",
+   "key": "mirolon",
+   "realm": "Mirolon",
+   "land": "magical_lands",
+   "ruler": "MIR_zin_ruler",
+   "name": "High Warden Morvan",
+   "people": "men",
+   "gender": "female",
+   "portrait": {
+    "appearance": "A lean, sun-browned woman with close-cropped grey hair, a scout's squint and a scar along the jaw.",
+    "dress": "A blue-grey warden's cloak over light mail, a beacon-tower badge, a spyglass at her belt; she never wears the lake-kings' crown, which hangs in the beacon tower.",
+    "colours": "Warden blue (#3c5f78), pass grey (#9fa7ae), straw gold (#cbbd8e)."
+   },
+   "bio": "The realm sworn to watch Volgan. High Warden Morvan rules Mirolon.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_mir.png"
+  },
+  {
+   "tag": "HAL",
+   "key": "halia",
+   "realm": "Halia",
+   "land": "magical_lands",
+   "ruler": "HAL_zin_ruler",
+   "name": "Pan-Speaker Dialvar",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A sun-tanned, salt-cracked man with a grey beard and a hooded, careful face.",
+    "dress": "A hooded linen robe bleached by salt, a headman's staff, a pouch of salt at the belt.",
+    "colours": "Salt sand (#c9b58a), sea blue (#3e6b78), rust (#8a5a3a)."
+   },
+   "bio": "The salt coast facing Vez. Pan-Speaker Dialvar rules Halia.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_hal.png"
+  },
+  {
+   "tag": "KIN",
+   "key": "kingson",
+   "realm": "Kingson",
+   "land": "magical_lands",
+   "ruler": "KIN_zin_ruler",
+   "name": "The Ember-Warden Gerold of Saltstair",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A weathered man of the mountain vale, square-jawed, with a close grey-shot beard.",
+    "dress": "A fur-trimmed grey cloak over mail the colour of the gorge stone, the iron key of the Gate on a chain.",
+    "colours": "Stone grey (#5a5a6a), pale gold (#d8c080), Aenoran blue (#2f5d8a)."
+   },
+   "bio": "The march at the head of the Wall Gates road, named for the heirs' watch. The Ember-Warden Gerold of Saltstair rules Kingson.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_kin.png"
+  },
+  {
+   "tag": "SKB",
+   "key": "skribik",
+   "realm": "Skribik",
+   "land": "magical_lands",
+   "ruler": "SKB_zin_ruler",
+   "name": "The Hollow-Moot under Tikkit",
+   "people": "goblins",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A lumpy, scarred goblin with a pale face and one milky eye, holding a lamp in both fists.",
+    "dress": "Soot-black felt and a hooded cloak stitched from old sacks, a brass lamp-hook at the belt.",
+    "colours": "Cave black (#1a1a1a), hoard gold (#b8a048), lamp soot (#4a4238)."
+   },
+   "bio": "The warren of the outer slope that would not take the hobgoblin king's crown. The Hollow-Moot under Tikkit rules Skribik.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_skb.png"
+  },
+  {
+   "tag": "SHN",
+   "key": "shindor",
+   "realm": "Shindor",
+   "land": "south_lands",
+   "ruler": "SHN_zin_ruler",
+   "name": "The Harbour-King Dhessu, of the red-cliff house",
+   "people": "suunaq",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A scorpion nomad with grey sand-chitin streaked with dust, four small black eyes, curved mandibles and a barbed tail tipped with bronze over the shoulder; not a man in a costume.",
+    "dress": "A deep ochre veil over the head and shoulders.",
+    "colours": "Night black (#16151a), bone white (#e8e3d6), moon silver (#bcc2c8)."
+   },
+   "bio": "The pilgrim harbours of the voyage to the Lands of the Sun. The Harbour-King Dhessu, of the red-cliff house rules Shindor.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_shn.png"
+  },
+  {
+   "tag": "TUO",
+   "key": "tumo",
+   "realm": "Tumo",
+   "land": "south_lands",
+   "ruler": "TUO_zin_ruler",
+   "name": "The Warden Tummayu, of the union of the five rim clans",
+   "people": "shemaar",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A winged lion-guardian with a gold-streaked mane, grey stone eyes and great feathered wings folded behind, his chin raised, the head filling the frame beside a sealed tomb door; not a man in a lion mask.",
+    "dress": "A collar of bronze plates over the chest.",
+    "colours": "Dusk blue (#3e4a6e), wing gold (#cfa64a), fire red (#b13a26)."
+   },
+   "bio": "The keepers of the last wells before the burning lands, who know what comes out of them. The Warden Tummayu, of the union of the five rim clans rules Tumo.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_tuo.png"
+  },
+  {
+   "tag": "LUT",
+   "key": "luthuus",
+   "realm": "Ombarat",
+   "land": "south_lands",
+   "ruler": "LUT_zin_ruler",
+   "name": "King Iddamu IV, of the line of the drowned kings",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A thin, narrow-shouldered man in early middle age with a worried, drawn look, a short wide face with a low brow, a nose broken and set crooked, light brown skin, a braided beard and a gap of missing front teeth.",
+    "dress": "A plain wool tunic, a red cloak and a chain of office.",
+    "colours": "Desert ochre (#c39a52), sluice brown (#6e5233), flood blue (#8fb6d0)."
+   },
+   "bio": "The drowned kings of the desert's one river, who hold the Thorn Line against the Ember march. King Iddamu IV, of the line of the drowned kings rules Ombarat.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_lut.png"
+  },
+  {
+   "tag": "KTD",
+   "key": "kitodolwai",
+   "realm": "Iskaklevo",
+   "land": "tritons_islands",
+   "ruler": "KTD_zin_ruler",
+   "name": "Roost-Mother Ruskaina",
+   "people": "venkir",
+   "gender": "female",
+   "portrait": {
+    "appearance": "A cliff harpy with a raptor head under a crest of rust-red feathers, a notched hooked beak, one yellow eye and one clouded eye in a suspicious squint, and brown-barred feathers over folded wings.",
+    "dress": "A plain bronze circlet set low on the crest.",
+    "colours": "Storm grey (#6a6e72), grass pale (#d8d4b8), rock black (#16161a)."
+   },
+   "bio": "Roost-Mother Ruskaina rules Iskaklevo.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ktd.png"
+  },
+  {
+   "tag": "GIR",
+   "key": "girdon",
+   "realm": "Girdon",
+   "land": "west_lands",
+   "ruler": "GIR_zin_ruler",
+   "name": "Warden-Speaker Imro of Davro Ford",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A lean, sun-browned man with grey-streaked dark hair.",
+    "dress": "A riding coat in river green, a warden's ford-stone pendant and a horsewoman's whip.",
+    "colours": "River green (#4a6b52), ford brown (#8a6f4a), reed pale (#d8d0b8)."
+   },
+   "bio": "It is the heir of the Ford March, planted in 1A 640 to hold the north, and its wardens still take the name of the ford they guard. Warden-Speaker Imro of Davro Ford rules Girdon.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_gir.png"
+  },
+  {
+   "tag": "PEK",
+   "key": "pellkith",
+   "realm": "Pellkith",
+   "land": "west_lands",
+   "ruler": "PEK_zin_ruler",
+   "name": "Island-Head Rhonic",
+   "people": "gwyrrith",
+   "gender": "none",
+   "portrait": {
+    "appearance": "A reed-serpent with a smooth wedge-shaped snake's head on a long neck, olive and cream banded scales, a crest of reed-like spines and a frill at the jaw, gold slit-pupil eyes and a flicking forked tongue; it looks down at the viewer with its chin raised.",
+    "dress": "A thin bronze circlet beneath the crest and an olive mantle about the shoulders.",
+    "colours": "Reed green (#4f7a52), fen gold (#c8b45a), mud dark (#2b3b2c)."
+   },
+   "bio": "The fen was never worth draining until Saopon's guilds began to drain it. Island-Head Rhonic rules Pellkith.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_pek.png"
+  },
+  {
+   "tag": "TUM",
+   "key": "tummmelk",
+   "realm": "Tumm-Melk",
+   "land": "west_lands",
+   "ruler": "TUM_zin_ruler",
+   "name": "Hill-King Dorthic",
+   "people": "rundhrem",
+   "gender": "none",
+   "portrait": {
+    "appearance": "A deep-mole with black velvet fur, tiny eyes almost hidden in it, a pale pink star-shaped snout crossed with scars and huge pale digging claws.",
+    "dress": "A small wick-lamp strapped to the brow with an iron band, and a dark mantle.",
+    "colours": "Gallery brown (#4a3a2e), clay grey (#8a7a6a), tin gold (#c9a85a)."
+   },
+   "bio": "The hills are poor and steep, and no settler army ever found them worth the dead. Hill-King Dorthic rules Tumm-Melk.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_tum.png"
+  },
+  {
+   "tag": "STE",
+   "key": "sterrchalwe",
+   "realm": "Sterr-Chalwe",
+   "land": "west_lands",
+   "ruler": "STE_zin_ruler",
+   "name": "The Lady under the Hill, who gives no name",
+   "people": "iselwen",
+   "gender": "none",
+   "portrait": {
+    "appearance": "A tall hood of living dark with one yellow far light deep inside and a low, drawn edge; it turns its hood past the viewer.",
+    "dress": "A thin bronze ring about the rim of the hood and a dark umber fall of living dark.",
+    "colours": "Night blue (#3a3550), star gold (#c9b27a), page cream (#e9e3d0)."
+   },
+   "bio": "The Lady under the Hill, who gives no name rules Sterr-Chalwe.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ste.png"
+  },
+  {
+   "tag": "RNB",
+   "key": "ronbo",
+   "realm": "Gwed-Stenn",
+   "land": "west_lands",
+   "ruler": "RNB_zin_ruler",
+   "name": "Captain of the Watch Calic Hennow",
+   "people": "dwarves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "An old dwarf with a heavy brow, a broad nose, a long grey beard, one eye scarred shut and a white scar across the bridge of the nose, his chin raised; a man's hand resting on his shoulder shows how short he stands.",
+    "dress": "A round iron helm and dark wool under a leather coat.",
+    "colours": "Forge black (#3d3a36), horse-brass gold (#c9a24a), hearth red (#a33a2a)."
+   },
+   "bio": "Since 3A 904 the Watch has been paid in grain and leaf by the small folk and in horses by the grasslands, and it has become a small march with its own captain. Captain of the Watch Calic Hennow rules Gwed-Stenn.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_rnb.png"
+  }
+ ],
+ "newRealmRuler": [
+  {
+   "tag": "BEO",
+   "key": "belor",
+   "realm": "Belor",
+   "land": "cold_lands",
+   "ruler": "BEO_zin_ruler",
+   "name": "Eldest Keeper Solvid",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The fire-keepers who hold that a fed slave is still a guest of the hearth carried a coal out of the Frost-Hall in 4A 1388 and lit the Guest Fire at the hot spring of Belor; the crown let them go rather than burn a fire-keeper, and they take in the Given whose tally is full and whom nobody else will house. It wants the Exile Compact ended, the first law kept. It fears the crown's patience ending; Melkgard using their word to justify its runaways.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_beo.png"
+  },
+  {
+   "tag": "ESE",
+   "key": "essenus",
+   "realm": "Essenus",
+   "land": "cold_lands",
+   "ruler": "ESE_zin_ruler",
+   "name": "Moot-Elder Viiru",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The clans who keep the oldest herd roads to the edge of the ice and pay the giants' toll for all the herders, so that the giants know one voice; they swore the moot oath of 2A 1312 and speak for the herd peoples to the giants as Kvittumm speaks for them to men. It wants the herd roads open, the toll fair. It fears the giants raising the toll, the frost-wights' field creeping south.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ese.png"
+  },
+  {
+   "tag": "ETO",
+   "key": "etoses",
+   "realm": "Etoses",
+   "land": "cold_lands",
+   "ruler": "ETO_zin_ruler",
+   "name": "Elder Saenivaer",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The shore clans under the Seteno range, who herd in the Long Dark and fish in the Long Light; the poorest of the herd peoples, and the only ones who go to sea. It wants a fishing summer, a winter that does not kill the calves. It fears the Seteno ice coming down to the shore.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_eto.png"
+  },
+  {
+   "tag": "FAE",
+   "key": "faaennar",
+   "realm": "Faaennar",
+   "land": "cold_lands",
+   "ruler": "FAE_zin_ruler",
+   "name": "Oath-Captain Aldim",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The oath-company that took the plain from Pertolor's herders in the Forty Winters' Quarrel and was given it by the warlord to hold as his march; every man on it is sworn into the gauntlet, and the war of the runaways is fought on its grass. It wants the plain held, the runaways settled on it. It fears Coldor's tally-guards, a peace that hands the plain back.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_fae.png"
+  },
+  {
+   "tag": "GDN",
+   "key": "gaadon",
+   "realm": "Gaadon",
+   "land": "cold_lands",
+   "ruler": "GDN_zin_ruler",
+   "name": "Moot-Elder Kervanen",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The southern herd clans, whose roads reach the passes of the Icy Mountains; they sell reindeer and hides to Xison's road league and Coldor's ports and are half-settled, with turf towns that stand all year. It wants buyers, the passes open. It fears Coldor's holds, which buy their meat cheap and their sons cheaper.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_gdn.png"
+  },
+  {
+   "tag": "GRI",
+   "key": "grindok",
+   "realm": "Grindok",
+   "land": "cold_lands",
+   "ruler": "GRI_zin_ruler",
+   "name": "Shore-Lord Brandok",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The shore-lords of the north-west coast, who keep the beacons against the keel-hall raiders of Zhagrask and whose harbour ships the Hendair iron; Coldor made them a shore-lordship in the Forty Winters' Quarrel so that the north coast had a sword the crown did not have to pay. It wants the keel-halls burned, the Zhagrask coast. It fears a winter of thick sea-ice, when the sea orcs walk.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_gri.png"
+  },
+  {
+   "tag": "HEN",
+   "key": "hendair",
+   "realm": "Hendair",
+   "land": "cold_lands",
+   "ruler": "HEN_zin_ruler",
+   "name": "Hill-Lord Hallkar",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The Hendairing, the oldest hearth-line of the Fandan court, held the Hendair Hills before there was a Winter Crown; they knelt to it in 4A 850 on the condition that their hall keeps its own fire and its own iron, and the crown has kept the bargain because the hills' iron pays its southern share. It wants a seat in the Frost-Hall's inner ring, the hills' iron sold by their own hand. It fears that the crown sells the hills to the Compact's realms with the holds' iron.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_hen.png"
+  },
+  {
+   "tag": "ILV",
+   "key": "ilvaro",
+   "realm": "Ilvaro",
+   "land": "cold_lands",
+   "ruler": "ILV_zin_ruler",
+   "name": "The Wind-Wife, the Mother of the Knots",
+   "people": "men",
+   "gender": "female",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "A Lesser Spirit of the storm bound to the outermost cape of the Vindael arm, who takes the shape of an old woman to sell winds tied in a cord of three knots; the herders' oldest songs already know her, and nobody knows her age. It wants to be paid in her own coin, a lock of hair and a year's silence. It fears the fire-keepers, who call her a devil; nothing else anyone knows.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ilv.png"
+  },
+  {
+   "tag": "NMM",
+   "key": "nimm",
+   "realm": "Nimm",
+   "land": "cold_lands",
+   "ruler": "NMM_zin_ruler",
+   "name": "Skipper-Lord Haldan",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Sealers who crossed the gulf ice in Melkgard's first century and stayed on the one shore of Lochvait that the ice frees every summer; they sell seal-oil and walrus ivory in Vindklev and pay nobody. It wants the seal rocks, the isle's interior left alone. It fears Zhagrask's sleds on the winter ice; the old tales of the isle's empty north.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_nmm.png"
+  },
+  {
+   "tag": "UDR",
+   "key": "udrav",
+   "realm": "Udrav",
+   "land": "cold_lands",
+   "ruler": "UDR_zin_ruler",
+   "name": "Moot-Speaker Corvel, born in Merandor, who ran in 4A 1722",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Given who ran north instead of east in the 1500s and found the high ice above the Frozen Lands empty; four generations later some six thousand live in sunk turf steadings no road reaches, keep their southern names and the camp tongue, and trade by night with Melkgard's patrols. It wants to stay unfound. It fears the Tally-Master's guards, a winter with no seal, a traitor.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_udr.png"
+  },
+  {
+   "tag": "GHL",
+   "key": "ghulmogh",
+   "realm": "Ghulmogh",
+   "land": "dark_lands",
+   "ruler": "GHL_zin_ruler",
+   "name": "Gut-King Ruggash",
+   "people": "ogres",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A ogres of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The ogres of the eastern caves who did not walk into the Meat Moot in 4A 1222 and keep their own Gut-King; the canon has ogres under rulers of their own, and these are they. It wants meat, pay, a hard winter survived. It fears hunger; the Meat Moot swallowing them.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ghl.png"
+  },
+  {
+   "tag": "GDR",
+   "key": "gord",
+   "realm": "Gord",
+   "land": "dark_lands",
+   "ruler": "GDR_zin_ruler",
+   "name": "Lord Doalmar",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The lords of Aurdael who would not serve the thing that came back from the Dark Sea and would not betray the man it had been; they took the green headland at the arm's end in the Second Age and are the only people alive who still say the king's name, Kerath, aloud. It wants the king freed and himself again. It fears that he is gone for ever; Goldoroth's levies; Dondor asking them to choose.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_gdr.png"
+  },
+  {
+   "tag": "KEH",
+   "key": "kerhav",
+   "realm": "Kerhav",
+   "land": "dark_lands",
+   "ruler": "KEH_zin_ruler",
+   "name": "Staple-Master Ommund",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Lerendor's guilds chartered a staple on the Dondor head in 4A 1610, where Blackton's iron is weighed and shipped north; the league tolerates it because Lorvik's ships are the only buyers for its iron. It wants the iron trade, the war kept off the Iron Road. It fears Blackton's moot seizing it; the war closing the road.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_keh.png"
+  },
+  {
+   "tag": "KRH",
+   "key": "krahgul",
+   "realm": "Krahgul",
+   "land": "dark_lands",
+   "ruler": "KRH_zin_ruler",
+   "name": "Chief Gorzuk",
+   "people": "orcs",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A orcs of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The hold of the Forest of Nothingness on Dun's neck, whose first chief swore that no Krahgul would march for a master; they sat out Volgan's wars and Elzon's, are neither Goldoroth's nor the Iron Yoke's, and the other holds call them cowards and buy their timber. It wants no master, the forest's timber. It fears Dun's toll-kings, who want the neck.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_krh.png"
+  },
+  {
+   "tag": "HNT",
+   "key": "the_hunt_of_grukzel",
+   "realm": "The Hunt of Grukzel",
+   "land": "dark_lands",
+   "ruler": "HNT_zin_ruler",
+   "name": "The Huntsman",
+   "people": "the_dead",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A the dead of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "On the longest nights a hunt rides out of the deep Dark Forests along their edge, horns and hounds and riders in old Dondric gear; whoever calls to it as it passes rides with it ever after. It wants to ride. It fears nothing anyone knows; it turns back at running water.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_hnt.png"
+  },
+  {
+   "tag": "URD",
+   "key": "the_urdung",
+   "realm": "The Urdung",
+   "land": "dark_lands",
+   "ruler": "URD_zin_ruler",
+   "name": "Lord Garmok",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The fen clans whose chief Brunmar took Dondor's spears to the Burning Gate of Nezer in 2A 1388 and never came home; they keep their own hearth-moot apart from Ardun's and send their spears only to the Hearth-Iron's banner. It wants Brunmar's spears home; the fen left to them. It fears the Hunt riding off with their sons; the king.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_urd.png"
+  },
+  {
+   "tag": "AIS",
+   "key": "aiseth",
+   "realm": "Aiseth",
+   "land": "east_lands",
+   "ruler": "AIS_zin_ruler",
+   "name": "The Salt-Provost Ithael, chosen by the boiling-guilds",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The salt pans the lake crown took last and could never run without the guilds that boil them. It wants the salt price set in Aiseth, not in Nethisar. It fears the Saraun's tax-scribes, a year the lake runs cool.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ais.png"
+  },
+  {
+   "tag": "AME",
+   "key": "ambareth",
+   "realm": "Ambareth",
+   "land": "east_lands",
+   "ruler": "AME_zin_ruler",
+   "name": "Prince Sarnemel, of the house of the Sealed Quay",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "It is three realms, because Erdae's ships are the greatest prize of the East and nobody shares a prize. Ambareth holds the sealed quay where Erdae's ships tie up. Amvel, a day's sail south, built a quay of its own and a row of lamps in 4A 1640 to draw the travellers to it; none has come, and Amvel burns its lamps every night of the sailing season anyway. Ristel's stair-lords hold the eastern descent of the Cedar Stair from the Melty Pass to the coast, and every load from Erdae going west passes their tolls; Grova holds the western descent, and the two have never agreed on anything but the price. It wants Erdae's trade kept its own. It fears Ostoroth's reach over the pass; Aurevan, who wants the door; Amvel.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ame.png"
+  },
+  {
+   "tag": "AMV",
+   "key": "amvel",
+   "realm": "Amvel",
+   "land": "east_lands",
+   "ruler": "AMV_zin_ruler",
+   "name": "Prince Ivareth, of the lamp-house",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The harbour that built a quay and lamps for Erdae's ships in 4A 1640 and has waited for one ever since. It wants one ship from Erdae of its own. It fears Ambareth's sealed quay; its own lamps burning for nothing.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_amv.png"
+  },
+  {
+   "tag": "CHS",
+   "key": "chaelis",
+   "realm": "Chaelis",
+   "land": "east_lands",
+   "ruler": "CHS_zin_ruler",
+   "name": "The Lock-Warden Ithelon",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The Ithar drains west through a plain cut with canals to the Rift; with Ostoroth east of its lake, the lock-keepers hold the canals for whoever pays. It wants tolls at the locks. It fears Ostoroth taking the canals back.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_chs.png"
+  },
+  {
+   "tag": "DUR",
+   "key": "duroruk",
+   "realm": "Duroruk",
+   "land": "east_lands",
+   "ruler": "DUR_zin_ruler",
+   "name": "The Mound-Father Urunek, of the line of the first mound",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The keepers of the burial mounds of the Great Plain, who bury the zeks and give the council its oath. It wants the mounds unopened, the clans at peace on its ground. It fears grave-robbers from the towns; a zek who would rule the dead too.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_dur.png"
+  },
+  {
+   "tag": "FUR",
+   "key": "furro",
+   "realm": "Furro",
+   "land": "east_lands",
+   "ruler": "FUR_zin_ruler",
+   "name": "Consul Stavro Lacco, of the house of Lacco",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The league's one harbour, which lives by the sea and thinks the war at the wells a hill-town's folly. It wants the sea trade and its own scales. It fears Stabilo's war-levy, corsairs on the Gulf.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_fur.png"
+  },
+  {
+   "tag": "GRV",
+   "key": "grova",
+   "realm": "Grova",
+   "land": "east_lands",
+   "ruler": "GRV_zin_ruler",
+   "name": "The Pass-Warden Lavelon, of the clan of Ohitai",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The cedar-folk who cut the cedar the bridge carried west, and the keepers of the Melty Pass. It wants the pass tolls, the cedar uncut by strangers. It fears Ostoroth, which once ruled them.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_grv.png"
+  },
+  {
+   "tag": "HLT",
+   "key": "haltuum",
+   "realm": "Haltuum",
+   "land": "east_lands",
+   "ruler": "HLT_zin_ruler",
+   "name": "The Moot-Holder Qaaruk",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Halqud's boat clans fear the Hushed Cape on their north; the outer moot that faces it keeps its own oath. It wants the skerries' seals. It fears the black ships from the Teeth.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_hlt.png"
+  },
+  {
+   "tag": "HSL",
+   "key": "hesilek",
+   "realm": "Hesilek",
+   "land": "east_lands",
+   "ruler": "HSL_zin_ruler",
+   "name": "The clan-chief Ilkesh, of the clan of Hesilek",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The clan that guards the canal frontier for the Saraun's gold and keeps the other clans off the cut fields. It wants the Saraun's gold every spring. It fears the council's curse, the plough at its back.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_hsl.png"
+  },
+  {
+   "tag": "HSM",
+   "key": "hesmar",
+   "realm": "Hesmar",
+   "land": "east_lands",
+   "ruler": "HSM_zin_ruler",
+   "name": "The Zek Tolumar, of the clan of Uzanuk, elected by the clan council for the length of a war",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "A people of another tongue who came down the Melty Pass in the Second Age and hold the Great Plain. It wants horses' price high, the plain unploughed. It fears the plough, Ostoroth's canals reaching the grass.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_hsm.png"
+  },
+  {
+   "tag": "ILK",
+   "key": "ilkenis",
+   "realm": "Ilkenis",
+   "land": "east_lands",
+   "ruler": "ILK_zin_ruler",
+   "name": "The Harbour-Master Kaelis, of the house of the Grey Quay",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The one harbour of the East whose pilots know the way through Volgan's storm belt, and sell it. It wants the trade with Vez kept quiet. It fears Selmoth's fire-ships, the day Volgan stops paying.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ilk.png"
+  },
+  {
+   "tag": "IMR",
+   "key": "imrethoth",
+   "realm": "Imrethoth",
+   "land": "east_lands",
+   "ruler": "IMR_zin_ruler",
+   "name": "Ammathis the Exile, of the Elder Line of Imreth",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The heirs of the god-kings before the lantern, who say the lantern was steered in 3A 515. It wants the lake throne. It fears being forgotten; Ostoroth's poisoners.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_imr.png"
+  },
+  {
+   "tag": "ITM",
+   "key": "ithmeroth",
+   "realm": "Ithmeroth",
+   "land": "east_lands",
+   "ruler": "ITM_zin_ruler",
+   "name": "King Rhesoros II, of the house of Chaeleth",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The oldest river crown on the lake's east shore, which the Saraunate left its king when it took its tribute. It wants its king's son freed from the hostage-school at Luin-eth. It fears the Saraun's surveyors, who would cut its valleys into canals.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_itm.png"
+  },
+  {
+   "tag": "KLN",
+   "key": "kalenis",
+   "realm": "Kalenis",
+   "land": "east_lands",
+   "ruler": "KLN_zin_ruler",
+   "name": "The Watch-Lord Kaldaris",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The southern lordship of the Selmoth crown, which burns its own beacons. It wants its beacons its own. It fears the Selmoth crown.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_kln.png"
+  },
+  {
+   "tag": "HOE",
+   "key": "lethporia",
+   "realm": "Lethporia",
+   "land": "east_lands",
+   "ruler": "HOE_zin_ruler",
+   "name": "The Fair-Master Tarkon",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The fair-town among the fallen pillars by the Narrows, fought over since the Breaking, governing itself between the ferry-lords and Ostoroth. It wants the fair kept open. It fears Ostoroth; the ferry-lords.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_hoe.png"
+  },
+  {
+   "tag": "NAB",
+   "key": "naambiir",
+   "realm": "Naambiir",
+   "land": "east_lands",
+   "ruler": "NAB_zin_ruler",
+   "name": "The Harbour-Lord Duumeq",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The harbour-mothers' crown lost a fleet to Volgan; one harbour-house kept its boats out of the oath. It wants the herring. It fears the harbour-mothers' claim.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_nab.png"
+  },
+  {
+   "tag": "NSR",
+   "key": "nisaria",
+   "realm": "Nisaria",
+   "land": "east_lands",
+   "ruler": "NSR_zin_ruler",
+   "name": "King Nisenas IV, of the house of the River-Mouth",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The delta lords who keep the flood-gauges and tell the stair when the river will rise. It wants the gauges' reading sold to every farmer of the valley. It fears Kethria's tax on the reed-paper they make.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_nsr.png"
+  },
+  {
+   "tag": "OLR",
+   "key": "olor",
+   "realm": "Olor",
+   "land": "east_lands",
+   "ruler": "OLR_zin_ruler",
+   "name": "Consul Brio Olvio, of the house of Olvio",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The counting-town that keeps the league's copy of the Measure and lends against it. It wants its loans to Stabilo repaid. It fears a Noris victory that would make its loans worthless.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_olr.png"
+  },
+  {
+   "tag": "ORT",
+   "key": "oreton",
+   "realm": "Oreton",
+   "land": "east_lands",
+   "ruler": "ORT_zin_ruler",
+   "name": "Consul Pleno Oretto, of the house of Venta",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The oldest hill town of the Compact, which joined last and kept its own walls. It wants its walls and its vote in the Hall of Scales. It fears Stabilo turning the league into a crown.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ort.png"
+  },
+  {
+   "tag": "RAH",
+   "key": "rakhud",
+   "realm": "Rakhud",
+   "land": "east_lands",
+   "ruler": "RAH_zin_ruler",
+   "name": "The Guide-Chief Saabuq, of the Red-Well clan",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The clans who know the desert between the wells and lead every caravan across it, as they led the Kalioth's. It wants to guide both sides and be paid by both. It fears being made to choose; a lid on the red well.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_rah.png"
+  },
+  {
+   "tag": "RIS",
+   "key": "ristel",
+   "realm": "Ristel",
+   "land": "east_lands",
+   "ruler": "RIS_zin_ruler",
+   "name": "The Stair-Lord Haunemel, of the house of the Cedar Stair",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The lords of the Cedar Stair's eastern descent, through whose valleys every load from Erdae goes west. It wants the toll on Erdae's goods. It fears Grova and Ambareth agreeing to bypass them.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ris.png"
+  },
+  {
+   "tag": "SAL",
+   "key": "saelia",
+   "realm": "Saelia",
+   "land": "east_lands",
+   "ruler": "SAL_zin_ruler",
+   "name": "First Terrace Neithael, of the terrace-house of Saelar",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The coast Ostoroth sold to its own terrace-lords in 4A 1206 to pay for the Great Cut's repair, and which never let itself be bought back. It wants its wine shipped across the Rift without Fosoco's toll. It fears Ostoroth's claim that a sale to subjects is no sale.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_sal.png"
+  },
+  {
+   "tag": "SED",
+   "key": "sedo",
+   "realm": "Sedo",
+   "land": "east_lands",
+   "ruler": "SED_zin_ruler",
+   "name": "The Eldest Ammaris, chosen by the temple college",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The mother-house of the River Temples, older than the Breaking, where the Kethar rises. It wants no god set over the river. It fears the Faith's money, Ostoroth's god-king.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_sed.png"
+  },
+  {
+   "tag": "SLM",
+   "key": "selmoth",
+   "realm": "Selmoth",
+   "land": "east_lands",
+   "ruler": "SLM_zin_ruler",
+   "name": "The Watch-King Selmaris IV, of the house of the Burnt Hall",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The coast across the strait from Volgan's island, which burned its own lords for serving him and has watched his storms since. It wants Volgan never to land on its shore. It fears the storm belt opening, Ilkenis's ships.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_slm.png"
+  },
+  {
+   "tag": "SEK",
+   "key": "semerek",
+   "realm": "Semerek",
+   "land": "east_lands",
+   "ruler": "SEK_zin_ruler",
+   "name": "The Clan-Chief Ilmek",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The Hesmar are seven clans under an elected zek; this one keeps its own camp between councils. It wants its own grazing. It fears the zek's council.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_sek.png"
+  },
+  {
+   "tag": "SHR",
+   "key": "shaarud",
+   "realm": "Shaarud",
+   "land": "east_lands",
+   "ruler": "SHR_zin_ruler",
+   "name": "The Ice-Warden Shaarek, of the snow-house of Qaar-Shaar",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The high herders who keep the snow-sheds whose melt feeds the basin's under-channels, and who sell ice to the Saraun's court. It wants the snow-sheds untouched by war. It fears a warm winter; Noris asking them to cut Ostoroth's ice.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_shr.png"
+  },
+  {
+   "tag": "SOE",
+   "key": "sorkethia",
+   "realm": "Sorkethia",
+   "land": "east_lands",
+   "ruler": "SOE_zin_ruler",
+   "name": "The Keeper of the Rolls Envaris, chosen by the villages; the Unforgiving bear no house names",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The villages of the Kalioth's slave-mines, which keep the old slave rolls, hang any man who owns another and forgive no house that held a collar. It wants no master in the south again. It fears Zaunoth's diadem, Stabilo's debt-bondage, the Faith's pledges.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_soe.png"
+  },
+  {
+   "tag": "SRA",
+   "key": "stravio",
+   "realm": "Stravio",
+   "land": "east_lands",
+   "ruler": "SRA_zin_ruler",
+   "name": "The Pledge-Prior Callon, appointed by the Faith's eastern council",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The town the temple-bank took for an unpaid pledge in 4A 1702, the one place in the East where the Faith rules openly. It wants every eastern debt bought up. It fears a league vote to buy the town back; Ostoroth's god-king.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_sra.png"
+  },
+  {
+   "tag": "TEA",
+   "key": "tessaroth",
+   "realm": "Tessaroth",
+   "land": "east_lands",
+   "ruler": "TEA_zin_ruler",
+   "name": "The Canyon-Speaker Obraenas, of the house of the Black Glass",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The terraced canyons of the basalt Shelf, where the Kalioth's runaways and the Rhachian potters' cousins settled. It wants obsidian and alum sold north. It fears the Upland of Lava, the made things of Tholmis.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_tea.png"
+  },
+  {
+   "tag": "THM",
+   "key": "tholmis",
+   "realm": "Tholmis",
+   "land": "east_lands",
+   "ruler": "THM_zin_ruler",
+   "name": "The Maker-Father Olmaris, of the first potter's line",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "A canyon city on the Tessar Shelf whose guards and labourers are made things: figures of fired clay and basalt, moved by a craft the makers keep in one family of guilds. The makers say the first of them was a Kalioth slave-potter who fled into the canyons in 2A 12, pressed his hand into the wet clay of a figure, and woke it to carry water for his dying child. Their made things are the kaar; the sand golems that sleep in the South Lands' dunes are something else, older and wild, and the makers say they learned by watching them. Tholmis is two states and some fifty thousand people; it wants its craft secret and fears every prince who wants an army that does not eat. Today's Barzoth realm of golems is removed, because Barzoth is the Kalioth's ruined hall in Erco and cannot also be a golem city at the far east edge. It wants its craft secret. It fears a prince who wants an army that does not eat.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_thm.png"
+  },
+  {
+   "tag": "TLM",
+   "key": "tolmaruk",
+   "realm": "Tolmaruk",
+   "land": "east_lands",
+   "ruler": "TLM_zin_ruler",
+   "name": "The clan-chief Morduk, of the clan of Tolmaruk",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The clan that would not unmake its chief when the council ordered it in 4A 1711, and rode south to the forest's edge. It wants Stabilo's silver and its own grass. It fears the council's vengeance, the forest fires.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_tlm.png"
+  },
+  {
+   "tag": "TRE",
+   "key": "tralvea",
+   "realm": "Tralvea",
+   "land": "east_lands",
+   "ruler": "TRE_zin_ruler",
+   "name": "The Resin-Chief Velto, of the clan of the first tap",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The clans who tap the red trees and make the red lacquer Erdae's travellers buy. It wants the lacquer trade direct to the far coast. It fears the Hesmar's fires, Stabilo's merchants.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_tre.png"
+  },
+  {
+   "tag": "URV",
+   "key": "uravia",
+   "realm": "Uravia",
+   "land": "east_lands",
+   "ruler": "URV_zin_ruler",
+   "name": "The Fire-Walker Uraenas, eldest of the walkers",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The sulphur-gatherers who walk the hot ground of the Upland of Lava's edge and keep a rite older than the Kalioth. It wants the vents' sulphur and their rite. It fears the vents going cold, the Kaluria on their border.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_urv.png"
+  },
+  {
+   "tag": "USH",
+   "key": "ushsheek",
+   "realm": "Ushsheek",
+   "land": "east_lands",
+   "ruler": "USH_zin_ruler",
+   "name": "The Log-Chief Rakhuun",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The timber clans of the river valleys under the range, the other half of Halqud's living. It wants timber sold downriver. It fears the moot on the skerries.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ush.png"
+  },
+  {
+   "tag": "VEL",
+   "key": "velmeth",
+   "realm": "Velmeth",
+   "land": "east_lands",
+   "ruler": "VEL_zin_ruler",
+   "name": "Prince Velmarel",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Ambareth seals its quay for Erdae's ships; a northern harbour wants its own share of the trade. It wants its share of the far trade. It fears Ambareth's seals.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_vel.png"
+  },
+  {
+   "tag": "ZAU",
+   "key": "zaunoth",
+   "realm": "Zaunoth",
+   "land": "east_lands",
+   "ruler": "ZAU_zin_ruler",
+   "name": "The Diadem-Heir Rhabenas, of the house of Barzoth, the last Kalioth king's line",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The line of the last Kalioth king's son, who fled up the Pego in 2A 12 and has claimed the diadem in Barzoth's wall for seventeen centuries. It wants the wall opened and the diadem worn. It fears Erco's forts, Sorkethia' rolls.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_zau.png"
+  },
+  {
+   "tag": "ARI",
+   "key": "ardiru",
+   "realm": "Ardiru",
+   "land": "ember_lands",
+   "ruler": "ARI_zin_ruler",
+   "name": "The Kindler, the eldest of the iruen; its Kiln-folk speak for it through the Kiln-Father Irunell",
+   "people": "nurioth",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A nurioth of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "In the vents of the Ember Isle east of the Abyss live the iruen, as the Kiln-folk call them in Mirolic (iru \"fire\" + -en \"folk\"), true fire spirits that were in the earth's fire before the demons fell and have never served anyone. They are not animals and have no animal shape: each is living fire without a body, a sheet or pillar of flame that moves against the wind and leaves a trail of glass where it rests; they cannot cross water, and rain hurts them. A few hundred men live with them, the Kiln-folk, descended from smiths of Old Nan who fled into the vents rather than serve Volgan and found that the fire would not burn those who fed it. The Kiln-folk keep the iruen fed with wood and coal brought at great cost, and in return work the glass and the metal the iruen melt: blades of fire-glass that the demon houses would pay any price for and that Ardiru sells to no one. The houses of Nezer have tried to bind them three times and lost a galley each time; Volgan leaves them alone, because fire that answers to nobody is not worth a war. Two states. Its seat is the Kiln, the largest vent, where the eldest of the iruen burns; men call that one the Kindler. No animal head on a human body and no animal body: the iruen are fire alone. It wants the fire fed. It fears the sea; the demons who would bind them.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ari.png"
+  },
+  {
+   "tag": "DEO",
+   "key": "demon",
+   "realm": "Demon",
+   "land": "ember_lands",
+   "ruler": "DEO_zin_ruler",
+   "name": "A lord of the house of Demon",
+   "people": "demons",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A demons of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The first of the three demon houses the lore names as Volgan's satellites (vault Volgans Ember Lands: Demon, Dolon and Nezer), which had no realm. It wants to stand first among the houses. It fears being spent before Dolon.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_deo.png"
+  },
+  {
+   "tag": "DEW",
+   "key": "demonwig",
+   "realm": "Demonwig",
+   "land": "ember_lands",
+   "ruler": "DEW_zin_ruler",
+   "name": "A lord of the strip",
+   "people": "demons",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A demons of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The Demonwig, the tall strip of Dumoro's north-east. It wants the plateau's favour. It fears Khorvrath's beasts.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_dew.png"
+  },
+  {
+   "tag": "DRX",
+   "key": "dra",
+   "realm": "Dra",
+   "land": "ember_lands",
+   "ruler": "DRX_zin_ruler",
+   "name": "The Oar-Master of Dra",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The Dra on the small isle north-east of Dumoro. It wants to row for no one. It fears the Dominion's levies.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_drx.png"
+  },
+  {
+   "tag": "DUM",
+   "key": "dum",
+   "realm": "Dum",
+   "land": "ember_lands",
+   "ruler": "DUM_zin_ruler",
+   "name": "The Field-Elder of Dum",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The Dum on the small isle's south. It wants its green fields kept. It fears Dra; the levies.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_dum.png"
+  },
+  {
+   "tag": "GOU",
+   "key": "gornlur",
+   "realm": "Gornlur",
+   "land": "ember_lands",
+   "ruler": "GOU_zin_ruler",
+   "name": "The Black Marshal Corvell Ammon",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Volgan's order of knights, whose commandery holds Vez's north shore facing Fornoro. It wants Mirolon humbled; their founders' lands back. It fears Volgan's contempt; Mirolon's watch on its own kin.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_gou.png"
+  },
+  {
+   "tag": "NEF",
+   "key": "neferun",
+   "realm": "Neferun",
+   "land": "ember_lands",
+   "ruler": "NEF_zin_ruler",
+   "name": "The Grave-Keeper of Neferun",
+   "people": "the_dead",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A the dead of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The Neferun at the island's heart, beside Nafeher. It wants the dead kept in their order. It fears being emptied for Volgan's hosts.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_nef.png"
+  },
+  {
+   "tag": "TAO",
+   "key": "taloro",
+   "realm": "Taloro",
+   "land": "ember_lands",
+   "ruler": "TAO_zin_ruler",
+   "name": "The Lady of Taloro, whose name is not known",
+   "people": "men",
+   "gender": "female",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "A woman of Old Nan, when Volgan's galleys first came, made a pact with Ulgoch that nothing that saw her would ever hurt her again; his pacts bind the living, and this one kept its word. Everything that sees her turns to stone, and has done for six thousand years; her garden is the statues of sailors, of a company of Dark Knights sent for her head, and of a demon of Dolon. She lives alone with the Blindfold Folk, a few hundred fishers who serve her with their eyes bound and are the only people in the south nobody raids. Her own name is not known; Mirolonese sailors call her the Lady of Taloro and steer wide. Two states, on the small green isle of Unlo off the west of Vez, beyond the storm belt, where nobody lands; It wants to be left unseen. It fears a mirror.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_tao.png"
+  },
+  {
+   "tag": "HHL",
+   "key": "the_hell",
+   "realm": "The Hell",
+   "land": "ember_lands",
+   "ruler": "HHL_zin_ruler",
+   "name": "The war-chief of the Hell coast",
+   "people": "orcs",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A orcs of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The Hell on Dumoro's west coast under the Demonic Mountains. It wants the march north. It fears the storm belt.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_hhl.png"
+  },
+  {
+   "tag": "HNR",
+   "key": "the_horn",
+   "realm": "The Horn",
+   "land": "ember_lands",
+   "ruler": "HNR_zin_ruler",
+   "name": "The Wrecker-Lord of Hornwatch, Volgan's man",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The long horn at Dumoro's north, a realm of its own under Volgan. It wants the wrecks the storm brings. It fears Mirolon's watch fires.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_hnr.png"
+  },
+  {
+   "tag": "IRU",
+   "key": "iruwan",
+   "realm": "Iruwan",
+   "land": "islands_of_the_south",
+   "ruler": "IRU_zin_ruler",
+   "name": "Chief Irunan, of the first paddy",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The Sidean men whom Kea's small folk invited after the Long Grief to farm the empty paddies, on condition that they keep the divider-law. It wants its paddies watered, its chiefs' word heard at Kea. It fears a quarrel the divider cannot settle.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_iru.png"
+  },
+  {
+   "tag": "MNG",
+   "key": "meng",
+   "realm": "Meng",
+   "land": "islands_of_the_south",
+   "ruler": "MNG_zin_ruler",
+   "name": "Chief Mengin, of the beach-house",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The isle that refused the trap's judgement in 4A 1702 and left the ring-council; the ring calls its people \"the untrapped\". It wants its own reach, fished its own way. It fears the ring's fleet, a lean year alone.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_mng.png"
+  },
+  {
+   "tag": "ONA",
+   "key": "ongaru",
+   "realm": "Ongaru",
+   "land": "islands_of_the_south",
+   "ruler": "ONA_zin_ruler",
+   "name": "The Drum-Chief Ongawan, of the ridge clans' drum-house",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The highland clans who never joined the lagoon's union of 3A 410 and speak to each other by drums along the ridges. It wants to stay outside the union. It fears Lanuyo's high chief, a lowland road into the ridges.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ona.png"
+  },
+  {
+   "tag": "RUW",
+   "key": "ruwa_tali",
+   "realm": "Ruwa Tali",
+   "land": "islands_of_the_south",
+   "ruler": "RUW_zin_ruler",
+   "name": "The Tally-Keeper Taliyan, of the families who came back",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The families who sailed back in 4A 1520 to the islands the fevers emptied, to keep their Wave-Tally stones and the tally of all islanders lost at sea. It wants every island's dead counted. It fears a storm season that takes the canoes; being forgotten.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ruw.png"
+  },
+  {
+   "tag": "TAW",
+   "key": "tawa_ruwa",
+   "realm": "Tawa Ruwa",
+   "land": "islands_of_the_south",
+   "ruler": "TAW_zin_ruler",
+   "name": "The Steersman Ruwan, chosen by the canoe-moot for a year",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Clans who live half the year on their great canoes following the fish along the reef chain, and the only people who trade with the Nipala at the reef-flat. It wants the reef chain's fish, the Nipala's pearls. It fears the Sharp Seas' storms; the Nipala keeping one of theirs.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_taw.png"
+  },
+  {
+   "tag": "YNG",
+   "key": "yangwan",
+   "realm": "Yangwan",
+   "land": "islands_of_the_south",
+   "ruler": "YNG_zin_ruler",
+   "name": "Chief Iwangun, of the landing-house",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The landing where the canopy clans' cousins came down from the trees to sell ironwood to the West's ships. It wants the ironwood trade on its own terms. It fears the corsairs, the canopy-mothers' scorn.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_yng.png"
+  },
+  {
+   "tag": "GUU",
+   "key": "guuden",
+   "realm": "Guuden",
+   "land": "islands_of_the_south",
+   "ruler": "GUU_zin_ruler",
+   "name": "The Chief Guwan, of the steading-council",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The Sunfolk steadings that refused the guest-guard's oath in 3A 880 and farm the Good Volcanoes' slopes on their own. It wants to be free and still welcome. It fears Goodin's contempt, the volcanoes, corsairs.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_guu.png"
+  },
+  {
+   "tag": "DRM",
+   "key": "dreamland",
+   "realm": "Dreamland",
+   "land": "lands_of_the_sun",
+   "ruler": "DRM_zin_ruler",
+   "name": "The Dreamer",
+   "people": "chorwyn",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A chorwyn of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The Savalia, as the Sunhot call them, \"the dream-singers\", are never seen awake: travellers who sleep on that shore meet them in their dreams as tall dusk-coloured figures with wings of shadow and no faces they can remember, and wake knowing things they did not know. Two sea-caves open on the shore, Ilu Sena, \"the door of light\", and Ilu Nala, \"the pale door\": a dream dreamt by the first comes true, a dream by the second is false, and nobody knows before waking which cave he slept by. The Sunhot do not sleep within sight of the shore, and tie a cloth with an unbroken knot at its edge; Shindor's pilgrims sometimes come to sleep there on purpose, and some of them never wake. Dreamland has no towns and no living people; It does not grow, and the Savalia want only sleepers; what they fear is the sleepless. It wants sleepers. It fears the sleepless.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_drm.png"
+  },
+  {
+   "tag": "GLA",
+   "key": "gulia",
+   "realm": "Gulia",
+   "land": "lands_of_the_sun",
+   "ruler": "GLA_zin_ruler",
+   "name": "The Gate-Keeper Ilun, of the gate-house",
+   "people": "sun_elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A sun elves of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The gate sanctuary where every newcomer waits a season in the Beforelands and learns the custom of shared water before going further. It wants every guest taught before admitted. It fears a guest who will not learn.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_gla.png"
+  },
+  {
+   "tag": "NLL",
+   "key": "nolalia",
+   "realm": "Nolalia",
+   "land": "lands_of_the_sun",
+   "ruler": "NLL_zin_ruler",
+   "name": "The Noon-Singer Ilasan, of the choir-house",
+   "people": "sun_elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A sun elves of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The southern sanctuary on the Sea of Gods whose choir sings every hour of light its own song. It wants no hour unsung. It fears silence on the coast; a song lost with a singer.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_nll.png"
+  },
+  {
+   "tag": "SNU",
+   "key": "sensun",
+   "realm": "Sensun",
+   "land": "lands_of_the_sun",
+   "ruler": "SNU_zin_ruler",
+   "name": "The Sky-Reader Ossen, of the mirror-house",
+   "people": "sun_elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A sun elves of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The sky-readers who measure the noon shadow and the stars and set the Noon Council's days. It wants the calendar true. It fears a sky they cannot read.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_snu.png"
+  },
+  {
+   "tag": "SNW",
+   "key": "sunweli",
+   "realm": "Sunweli",
+   "land": "lands_of_the_sun",
+   "ruler": "SNW_zin_ruler",
+   "name": "The Herd-Father Welin, of the herd-house of the white mares",
+   "people": "sun_elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A sun elves of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The herders of the Sunhot Grasslands, who keep the white horses and the grass wells and share their milk with any traveller. It wants the grass wells shared. It fears a dry year on the grass.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_snw.png"
+  },
+  {
+   "tag": "SUG",
+   "key": "the_sun_god_land",
+   "realm": "The Sun God Land",
+   "land": "lands_of_the_sun",
+   "ruler": "SUG_zin_ruler",
+   "name": "The Keeper of the Silence Enayan, chosen by the keepers",
+   "people": "sun_elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A sun elves of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The shore where a watcher has stood on a headland longer than any record, which Shindor's pilgrims took for a god. It wants the silence kept round the watcher. It fears the watcher leaving; pilgrims who will not keep silent.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_sug.png"
+  },
+  {
+   "tag": "GEL",
+   "key": "gelon",
+   "realm": "Gelon",
+   "land": "magical_lands",
+   "ruler": "GEL_zin_ruler",
+   "name": "Speaker Ardell of the Green Moot",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The green land between the swamp and the sea, which never swore the Watch and sells grain to anyone, Vez included. It wants to stay out of every war. It fears the Watch's levies; the Dominion's hunger.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_gel.png"
+  },
+  {
+   "tag": "LMN",
+   "key": "luminor",
+   "realm": "Luminor",
+   "land": "magical_lands",
+   "ruler": "LMN_zin_ruler",
+   "name": "Lamp-Lord Fornell",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The beacon coast, which carries the Long Fire north. It wants the beacon-silver paid; its own seat in the Watch. It fears the Dominion's galleys; Gelon's trade with them.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_lmn.png"
+  },
+  {
+   "tag": "AUR",
+   "key": "aurawelo",
+   "realm": "Aurawelo",
+   "land": "magical_lands",
+   "ruler": "AUR_zin_ruler",
+   "name": "The Dawn-Warden Welaer",
+   "people": "elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A elves of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The lamp-house of the Elwen's mouth and the Magic Islands. It wants every ship lit home; the river-mouth's tolls. It fears Ghurgorak's galleys; the stillness reaching south.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_aur.png"
+  },
+  {
+   "tag": "BRO",
+   "key": "brogmar",
+   "realm": "Brogmar",
+   "land": "magical_lands",
+   "ruler": "BRO_zin_ruler",
+   "name": "Gera Ruklug",
+   "people": "orcs",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A orcs of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Elzon's southern host from the Ember Lands, stalled at the Nolorim heights. It wants the forest; Volgan's return. It fears the dryads' grove; Nolorim.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_bro.png"
+  },
+  {
+   "tag": "GHR",
+   "key": "ghrimdurg",
+   "realm": "Ghrimdurg",
+   "land": "magical_lands",
+   "ruler": "GHR_zin_ruler",
+   "name": "Gera Ghrumvak",
+   "people": "orcs",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A orcs of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The Order's slave-drivers of the north, left on the Lustras downs when the columns broke. It wants captives to sell; the Teste Vale. It fears the krors' stones; Herrodon's queen.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ghr.png"
+  },
+  {
+   "tag": "GLK",
+   "key": "glimrik",
+   "realm": "Glimrik",
+   "land": "magical_lands",
+   "ruler": "GLK_zin_ruler",
+   "name": "Boss Gribnak",
+   "people": "goblins",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A goblins of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The goblins of the Wall's eastern foothills, Elzon's sappers left behind; they sell under-roads through the Wall like Burrikkrit. It wants buyers for their under-roads. It fears the mukrom; the holds sealing the roads.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_glk.png"
+  },
+  {
+   "tag": "GRS",
+   "key": "gromost",
+   "realm": "Gromost",
+   "land": "magical_lands",
+   "ruler": "GRS_zin_ruler",
+   "name": "Hold-Lord Hrakmund",
+   "people": "dwarves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A dwarves of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The east face's own hold, the sister of Dovhrim on the west face, whose deep roads Dovhrim sealed; cut off from Aenor by the crest and from Kingson by its ring. It wants its deep roads open again. It fears the mukrom at night.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_grs.png"
+  },
+  {
+   "tag": "HRS",
+   "key": "hrodost",
+   "realm": "Hrodost",
+   "land": "magical_lands",
+   "ruler": "HRS_zin_ruler",
+   "name": "Hold-Lord Brundar",
+   "people": "dwarves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A dwarves of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The clan that left the Wall in the Third Age and holds the passes of the Crown Mountains. It wants Kingson's iron trade. It fears the old tunnels; the Wall holds' grudge.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_hrs.png"
+  },
+  {
+   "tag": "IUK",
+   "key": "irukir",
+   "realm": "Irukir",
+   "land": "magical_lands",
+   "ruler": "IUK_zin_ruler",
+   "name": "The Eldest of the Blood, Aurath",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The line of Aurvel, a prince of a losing branch who fled east in 1A 1013 and was given the dragons. It wants to be forgotten by Aenor; the eyries. It fears being found by Aurevan's agents.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_iuk.png"
+  },
+  {
+   "tag": "KNN",
+   "key": "kennhrim",
+   "realm": "Kennhrim",
+   "land": "magical_lands",
+   "ruler": "KNN_zin_ruler",
+   "name": "Pact-Lord Durmar",
+   "people": "dwarves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A dwarves of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "A hold under Dragon Mountain that pays the dragons not to burn its gates, despised by Brekund for it. It wants the dragons paid and quiet. It fears a dragon unpaid; Brekund's scorn.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_knn.png"
+  },
+  {
+   "tag": "KRN",
+   "key": "kurneth",
+   "realm": "Kurneth",
+   "land": "magical_lands",
+   "ruler": "KRN_zin_ruler",
+   "name": "The Raven-Father Nyelath",
+   "people": "dark_elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A dark elves of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The Nuril who cut their dead loose from the Weir after 3A 1260. It wants to be left alone; every Nuril who asks, freed. It fears the Still Court; the stillness on the sea.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_krn.png"
+  },
+  {
+   "tag": "ONL",
+   "key": "ondelor",
+   "realm": "Ondelor",
+   "land": "magical_lands",
+   "ruler": "ONL_zin_ruler",
+   "name": "The Lamp-Master Aldric Wend",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Refugees of the Great Hunt who practise Varner's teaching openly. It wants to be left alone; the teaching kept alive. It fears Aenor's wardens; Aurevan's preachers; Kaeraleth.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_onl.png"
+  },
+  {
+   "tag": "SKD",
+   "key": "skurmdurg",
+   "realm": "Skurmdurg",
+   "land": "magical_lands",
+   "ruler": "SKD_zin_ruler",
+   "name": "Gera Ruzgor",
+   "people": "orcs",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A orcs of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The garrison of the Black Roots' anchors, left in the felled northern wood. It wants timber and charcoal sold east. It fears Vardorn's fire-hate turned on them; the Roots waking.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_skd.png"
+  },
+  {
+   "tag": "THL",
+   "key": "thalakorin",
+   "realm": "Thalakorin",
+   "land": "magical_lands",
+   "ruler": "THL_zin_ruler",
+   "name": "The Sea-Warden Korinaeth",
+   "people": "elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A elves of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The sea-forts of the southern rift shore against Ghurgorak. It wants Ghurgorak driven off its heights. It fears the corsairs; Lunigala's peace-money.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_thl.png"
+  },
+  {
+   "tag": "MUK",
+   "key": "the_mukrom_galleries",
+   "realm": "The Mukrom Galleries",
+   "land": "magical_lands",
+   "ruler": "MUK_zin_ruler",
+   "name": "The Old Wing, the eldest male",
+   "people": "iselwen",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A iselwen of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The mukrom's home in the high caves and galleries of the Wall's east face; at night they raid the holds and the warrens alike. It wants the dark and the hunt. It fears daylight; fire in the galleries.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_muk.png"
+  },
+  {
+   "tag": "ZIK",
+   "key": "zikkrit",
+   "realm": "Zikkrit",
+   "land": "magical_lands",
+   "ruler": "ZIK_zin_ruler",
+   "name": "Boss Zekkit",
+   "people": "goblins",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A goblins of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "\"The goblins under the range\" whom Herez and Brekund fear: their warren on the far side, with its own tunnel to the South Pass. It wants the Pass's caravans. It fears Brekund's patrols.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_zik.png"
+  },
+  {
+   "tag": "ADO",
+   "key": "ardelon",
+   "realm": "Ardelon",
+   "land": "middle_lands",
+   "ruler": "ADO_zin_ruler",
+   "name": "First Councillor Nerin Salvar",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Merchants, shipwrights and coopers of a walled town of guild halls and warehouses, who trade felt, horses and grain north to the Leren ports and timber and amber back. In the war of the Four Branches the city lent one Branch the money for its fleet, and when that Branch won it took its payment as the Ardelon Bond, a charter of freedom that every king since has sworn to keep because the crown still owes on it. It wants the strait trade, and Fotan's tolls lower. It fears its landward wall is the first wall Zol's beasts will reach when they come out of the Bloody Forest.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ado.png"
+  },
+  {
+   "tag": "DOA",
+   "key": "dolmahrim",
+   "realm": "Dolmahrim",
+   "land": "middle_lands",
+   "ruler": "DOA_zin_ruler",
+   "name": "Hrolm Dalkund, Lord of the Wall Hall",
+   "people": "dwarves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A dwarves of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "A hold of dwarves who keep the sealed northern doors of the deep roads and are the only hold that admits men, as sworn guards in its outer halls. In the Third Age, when the Order's levies took the western holds' sons for its wars, two clans refused and left their halls; it keeps the doors shut, and it trades its guard-wages with Valdaren for the beacons' warning. It wants the northern doors shut and men at its gates to share the watch. It fears what the dwarves fled.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_doa.png"
+  },
+  {
+   "tag": "DLS",
+   "key": "dolsul",
+   "realm": "Dolsul",
+   "land": "middle_lands",
+   "ruler": "DLS_zin_ruler",
+   "name": "Temple Warden Corvel",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Dolsul",
+   "source": "art/source/portraits/v5/roster_v2/ruler_dls.png"
+  },
+  {
+   "tag": "DOV",
+   "key": "doravel",
+   "realm": "Doravel",
+   "land": "middle_lands",
+   "ruler": "DOV_zin_ruler",
+   "name": "Hill-Speaker Telor Ambren",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Shepherds and weavers who drive their flocks through the hills in summer and winter in stone villages, and who keep a moot of the nine valleys at the shearing. The valleys pay the barrow-king of Rhavoth a midwinter tribute of bread and salt, and he leaves them alone; no lord of men has ever wanted to break that bargain and inherit the dead king. It wants its pasture-roads open and the tribute kept. It fears a lord of Herez who refuses the bread.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_dov.png"
+  },
+  {
+   "tag": "DRI",
+   "key": "dreniel",
+   "realm": "Dreniel",
+   "land": "middle_lands",
+   "ruler": "DRI_zin_ruler",
+   "name": "Saelion, Eldest of the Company",
+   "people": "elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A elves of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "A small company of elves who stayed when the elves of the Wall went east before the First Age, and who live as Gerimon's guests and as no one's subjects. They keep the old elven gate in the Wall that no one has opened since they closed it. It wants the gate kept shut. It fears the day someone opens it.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_dri.png"
+  },
+  {
+   "tag": "GRM",
+   "key": "gerimon",
+   "realm": "Gerimon",
+   "land": "middle_lands",
+   "ruler": "GRM_zin_ruler",
+   "name": "King Ivaren",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Woodsmen, charcoal-burners and hunters, the one kingdom left in the forests, whose people live in clearings and whose king is crowned under a beam of the oldest hall. When Aen's son carried the fire to the pass that became Kingson, the forest king guided his company by the woodsmen's paths, and Aen left the forest its king for that service: the Guide's Right, renewed by every king of Aenor. It wants its wood unsold and its guide's right honoured on the Gate road. It fears the Torenor iron-masters, who want its charcoal, and the goblins under the range.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_grm.png"
+  },
+  {
+   "tag": "RNE",
+   "key": "ildanor",
+   "realm": "Ildanor",
+   "land": "middle_lands",
+   "ruler": "RNE_zin_ruler",
+   "name": "Lord Imrun of Ildanor",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Strand-folk who gather amber and kelp, hunt seals and fish the cold banks, in timber halls built of driftwood, because they cut no tree of the Baelim's forest at their backs. The Baelim let the strand people live on their shore because they never cut a living tree, and no crown could reach the strand except through the forest or by sea. It wants the amber trade with Lerendor and the Baelim's peace. It fears the beasts in the forest's east, and a lord in Parim who wants the strand's timber.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_rne.png"
+  },
+  {
+   "tag": "KRO",
+   "key": "krokkum",
+   "realm": "Krokkum",
+   "land": "middle_lands",
+   "ruler": "KRO_zin_ruler",
+   "name": "King Smash",
+   "people": "trolls",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A trolls of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "King Smash's realm in the Grano, the grey hill country beside Hirolon; Krokkum is Trollish for \"the bowl\". Its seat Ugrum stands over Holos, the cave King Smash brought with him from the Troll Forest.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_kro.png"
+  },
+  {
+   "tag": "LIR",
+   "key": "lirena",
+   "realm": "Lirena",
+   "land": "middle_lands",
+   "ruler": "LIR_zin_ruler",
+   "name": "Prince Tirovan",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The descendants of the merchants and nobles of Estaron, the empire's march of trading cities on the Rift's far shore, who fled when it was lost and were given a coast by the king. The court keeps Estaron's crown-roll, claims its lost cities across the Rift, and has been a free realm under the king's grant since the loss; it is the one realm of men west of the Rift with a claim in the East. It wants Estaron again, which it will never get without Aenor's fleet. It fears being forgotten, and being sold to an eastern empire as a bargain.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_lir.png"
+  },
+  {
+   "tag": "NRR",
+   "key": "nereras",
+   "realm": "Nereras",
+   "land": "middle_lands",
+   "ruler": "NRR_zin_ruler",
+   "name": "Lord Aldren Nereras",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Nereras",
+   "source": "art/source/portraits/v5/roster_v2/ruler_nrr.png"
+  },
+  {
+   "tag": "SRE",
+   "key": "sarenor",
+   "realm": "Sarenor",
+   "land": "middle_lands",
+   "ruler": "SRE_zin_ruler",
+   "name": "Guild-Master Orunard",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Harpooners and boat-builders who hunt the great beasts of that sea for oil, bone and leather, the only men who go out on it on purpose. The Harpoon Guild has held its two harbours since before the War of Men, because no crown's ships would sail the Sea of Monsters and no crown wanted a coast that only the guild could use. Aen bought the guild's oil for Parim's lamps and left it its charter, and every king since has done the same. It wants the oil trade, and the Sea of Monsters left to the guild. It fears the year the beasts come into the harbours.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_sre.png"
+  },
+  {
+   "tag": "SEO",
+   "key": "sevaron",
+   "realm": "Sevaron",
+   "land": "middle_lands",
+   "ruler": "SEO_zin_ruler",
+   "name": "High Warden Ardovel",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Temple wardens, pilgrims' innkeepers and the farmers of the temple's lands, round the Twelvefold Hill, where each of the Twelve has a shrine on one face. The hill was the truce-ground of the War of Men, where heralds of every crown met under the Twelve's peace, and at the Mantling Aen swore that no crown should rule it: the Temple Peace, sworn again by every king. Since the Houses took the court, Sevaron has become the last free great see of the Twelve, and the Lamp's preachers are not let inside its gate. It wants the Temple Peace kept, and the Twelve's temples inside Aenor freed from the Houses. It fears the Houses of the First Light, who want the hill for the Lamp.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_seo.png"
+  },
+  {
+   "tag": "TAZ",
+   "key": "tazon",
+   "realm": "Tazon",
+   "land": "middle_lands",
+   "ruler": "TAZ_zin_ruler",
+   "name": "Quay-Lord Dalvez",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Duvon",
+   "source": "art/source/portraits/v5/roster_v2/ruler_taz.png"
+  },
+  {
+   "tag": "VLD",
+   "key": "valdaren",
+   "realm": "Valdaren",
+   "land": "middle_lands",
+   "ruler": "VLD_zin_ruler",
+   "name": "Lord Halven Senmar",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Beacon-keepers, herders and hunters of the cold uplands, who live in towers and never leave a hill without a fire laid. In the Third Age the Order abandoned the low north, and the families who kept the beacons there went on keeping them without pay and without a king; when the crown came back in 4A 1 it found a march that had kept its own watch for twelve centuries, and swore it into the Oath as an equal. It wants to be paid for the watch, and to be believed when it reports. It fears what lies north, which it has never seen and always watches.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_vld.png"
+  },
+  {
+   "tag": "VOT",
+   "key": "vothrim",
+   "realm": "Vothrim",
+   "land": "middle_lands",
+   "ruler": "VOT_zin_ruler",
+   "name": "Lord Osren Merivel",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Slate-quarriers and orchard farmers of the steep valleys, men of the Weald's kin who live in stone-roofed long houses and keep their apples in the quarries' cold galleries. When Aen built Parim its roofs were Vothrim slate, and he paid the slope with the Slate Charter, which leaves Vothrim free \"while the roofs of Parim stand\". Volgan razed Parim in 1A 1612 and the roofs fell, so Aenor's lawyers hold that the charter lapsed; Vothrim answers that the new city was roofed with Vothrim slate too, and has never paid a tax to prove it. In the Great Hunt hunted scholars hid in the old galleries, and the Houses have suspected the slope since. It wants the Slate Charter read aloud in Parim and honoured. It fears aenor's lawyers and the Houses' questions about the galleries.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_vot.png"
+  },
+  {
+   "tag": "WRD",
+   "key": "wardon",
+   "realm": "Wardon",
+   "land": "middle_lands",
+   "ruler": "WRD_zin_ruler",
+   "name": "The Eldest Watcher, a title",
+   "people": "giants",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A giants of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "When the Great Spirits worked the binding under Dardan's temple of Lumae, the stone watchers carved on its roof woke and have not slept since; they wake at dusk, stand on the ruin's broken rock, and kill anything that tries to dig. They are why nobody resettles the Lororotume waste: the Ash Houses of Dardan say they keep the seal, the Houses say they guard a treasure, and nobody knows. One state; seat Dardan's ruin.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_wrd.png"
+  },
+  {
+   "tag": "ZEL",
+   "key": "zelona",
+   "realm": "Zelona",
+   "land": "middle_lands",
+   "ruler": "ZEL_zin_ruler",
+   "name": "Lord Merezan Taldo",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Meravel",
+   "source": "art/source/portraits/v5/roster_v2/ruler_zel.png"
+  },
+  {
+   "tag": "BGL",
+   "key": "belg",
+   "realm": "Belg",
+   "land": "north_lands",
+   "ruler": "BGL_zin_ruler",
+   "name": "King Gerulf",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The pass crown of the Loron road east of the lake, which married into neither coast crown and in 4A 1344 swore to the double crown for its salt road; at every crowning in Nuadoso the King of Belg holds the gold half's cushion. It wants the pass tolls, a third crowning of its own. It fears the coast crowns' old quarrel breaking out over its pass.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_bgl.png"
+  },
+  {
+   "tag": "FLO",
+   "key": "floodskar",
+   "realm": "Floodskar",
+   "land": "north_lands",
+   "ruler": "FLO_zin_ruler",
+   "name": "Lord Ermund",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The shoal-pilots of the low skerries off the western Leren shore, who alone know the shifting channels into Lorvik's western roads; Lorvik leaves them their own pilot-law because no Lorvik captain will risk the channels without them. It wants pilot rights kept, wrecks salvaged. It fears a good chart, which would make them useless.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_flo.png"
+  },
+  {
+   "tag": "KRV",
+   "key": "kravskar",
+   "realm": "Kravskar",
+   "land": "north_lands",
+   "ruler": "KRV_zin_ruler",
+   "name": "The Seer",
+   "people": "men",
+   "gender": "female",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "An undying seeress on a black rock off the island's north-east, facing the Kusmeel, whose ravens fly to every battle and come back to tell her what they saw; she answers one question for each crown in each generation, truly and never usefully. It wants to be asked rightly. It fears the ravens that come back from the north and will not speak.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_krv.png"
+  },
+  {
+   "tag": "NLS",
+   "key": "neelskar",
+   "realm": "Neelskar",
+   "land": "north_lands",
+   "ruler": "NLS_zin_ruler",
+   "name": "Isle-Speaker Oddin Skarson",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The isle-moot of the north-west skerries, older than the Leren Crowns, whose fishers winter on the outer black isles and keep the open rings of the dead; no crown has made them swear, because no crown's captains will sail where they sail. It wants still nights, the rings left open. It fears the black hulls; a priest who would close a ring.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_nls.png"
+  },
+  {
+   "tag": "PEA",
+   "key": "pertawn",
+   "realm": "Pertawn",
+   "land": "north_lands",
+   "ruler": "PEA_zin_ruler",
+   "name": "Alderman Brennek",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The free river town where the salt barges of Oirt and the grain barges of the vale meet on the upper river; it bought its charter from the counting houses in 4A 1402 and has paid its debt every year since, which is why Vaagvik cannot buy it twice. It wants its charter, the river open. It fears Eekedor calling in its debt; the reed fevers.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_pea.png"
+  },
+  {
+   "tag": "RAG",
+   "key": "raggar",
+   "realm": "Raggar",
+   "land": "north_lands",
+   "ruler": "RAG_zin_ruler",
+   "name": "Lord Hallmund",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "In 4A 1698 the Heskdal lords of the western marches kept faith with Lorvik; Lorvik gave them the march of Raggar on the Loron road to hold against their own kin, and the White King calls them oath-breakers. It wants the Heskdal seat at Eilpeel for their own line. It fears Eilaar; being traded away in a peace between the crowns.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_rag.png"
+  },
+  {
+   "tag": "SLK",
+   "key": "silkarun",
+   "realm": "Silkarun",
+   "land": "north_lands",
+   "ruler": "SLK_zin_ruler",
+   "name": "Lord Durvin",
+   "people": "dwarves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A dwarves of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The silver hold of the Solondor Mountains, whose silver is Lorvik's coin; Lerendor never put a writ on it, because a coin is trusted only while its silver is free. It wants the Stone Road reopened, a fair weight for its silver. It fears the Leren mint debasing the coin; a writ.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_slk.png"
+  },
+  {
+   "tag": "IBB",
+   "key": "ibbaru",
+   "realm": "Ibbaru",
+   "land": "south_lands",
+   "ruler": "IBB_zin_ruler",
+   "name": "The Herd-Chief Kurru, of the clan of the long horns",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The cattle clans who refused Tumo's union because the wardens forbid herds near the last wells. It wants grazing to the last wells. It fears the wardens' law, a drought, the glow.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ibb.png"
+  },
+  {
+   "tag": "SMM",
+   "key": "semmat",
+   "realm": "Semmat",
+   "land": "south_lands",
+   "ruler": "SMM_zin_ruler",
+   "name": "The Glass-Elder Dummayu, of the blowers' house",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The oasis city at the Hardtmuth foot where the white sand makes the South's glass, the caravans' first water after the passes. It wants the Sand Road busy. It fears Miaed's tolls; a year without caravans.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_smm.png"
+  },
+  {
+   "tag": "UST",
+   "key": "ussat",
+   "realm": "Ussat",
+   "land": "south_lands",
+   "ruler": "UST_zin_ruler",
+   "name": "The Smoke-Father Ussanu, of the house of the first tree",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The hill clans who tap the incense thorn the Sunhot burn in their sanctuaries and the pilgrims carry south. It wants the pilgrims' road, the Sunhot's custom. It fears a blight on the thorn, Shindor buying the hills.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ust.png"
+  },
+  {
+   "tag": "WDD",
+   "key": "wadduma",
+   "realm": "Wadduma",
+   "land": "south_lands",
+   "ruler": "WDD_zin_ruler",
+   "name": "The Drum-Keeper Waddu, of the harbour-house of the flood-drum",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The sea harbour of the river kingdom, which the drowned kings may not touch because their law forbids them salt water. It wants the river-gold's sea trade. It fears Ombarat's priests, corsairs.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_wdd.png"
+  },
+  {
+   "tag": "YAW",
+   "key": "yawadhat",
+   "realm": "Yawadhat",
+   "land": "south_lands",
+   "ruler": "YAW_zin_ruler",
+   "name": "The Well-Keeper Ayyawu, of the keepers' line of Dhuwah",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "A string of oases along a river that runs under the dunes, ruled by a line of well-keepers since the Long Drying. It wants the springs kept open. It fears the dunes walking over a spring; Wahatud's clans counting it as theirs.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_yaw.png"
+  },
+  {
+   "tag": "ZIR",
+   "key": "zirqaal",
+   "realm": "Zirqaal",
+   "land": "south_lands",
+   "ruler": "ZIR_zin_ruler",
+   "name": "The Storm-Queen",
+   "people": "demons",
+   "gender": "female",
+   "portrait": {
+    "appearance": "A demons of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "About 1A 1310, when the Kalioth marched on the richest oasis city of the dunes to take its wells, the city's queen bound the sandstorms to defend it; the host was buried in one night, and the storms did not leave when she died. The city starved behind its own wind and is a ruin held by the bound spirits to this day.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_zir.png"
+  },
+  {
+   "tag": "AAH",
+   "key": "aatah",
+   "realm": "Aatah",
+   "land": "tritons_islands",
+   "ruler": "AAH_zin_ruler",
+   "name": "Seal-Keeper Ainei",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "A few fishing harbours whose first families, the Ainai, keep the High Speaker's seal of the league in a stone chest on a holm. When the isles closed the Holy Harbour in the Grey Breath, its last seal-clerk, an Aatah man, carried the High Speaker's seal out on a skiff the night before the burning; Aatah has kept it since, and no league can be sworn again without it. It wants to be asked, and paid, before the Roads are sworn again. It fears Pollos, which wants the seal in its strong-room, and Nondondor, which wants it on a crown.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_aah.png"
+  },
+  {
+   "tag": "HIO",
+   "key": "hiohon",
+   "realm": "Hiohon",
+   "land": "tritons_islands",
+   "ruler": "HIO_zin_ruler",
+   "name": "Speaker Nauei of the Heulai",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Harbour-families of a league member city, whose sea-chapel of Maelwen stands on the skerry where the High Speaker once cried the Opening of the Waters each spring. Since the Holy Harbour died, Hiohon has cried the Opening of the Waters for all the isles on the fifteenth of Maelwen's month, and no ship of the arcs sails the outer seas before Hiohon's cry; Adel's chart-houses have never made the harbour bow, because its feast is older than their hall. It wants the Opening cried at Hiohon and nowhere else. It fears Adel's Speaker, who would like the feast in Lusticos.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_hio.png"
+  },
+  {
+   "tag": "KIM",
+   "key": "kim",
+   "realm": "Kim",
+   "land": "tritons_islands",
+   "ruler": "KIM_zin_ruler",
+   "name": "Wreck-Lord Tanei",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Wreck-lords and pilots of the most battered isle of the south. Kim swore the wreck-right of 3A 280 with the other storm isles, but its lords light only the kin-fires that guide ships home and never the false fires that draw strangers onto the rocks, and they pay salvage to the drowned's kin; Surla's lords chose the other fires, and the two have been apart since. It wants its fires believed and its pilots hired. It fears Surla's lords, who say Kim makes them look like murderers.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_kim.png"
+  },
+  {
+   "tag": "KUU",
+   "key": "kusu",
+   "realm": "Kusu",
+   "land": "tritons_islands",
+   "ruler": "KUU_zin_ruler",
+   "name": "Articles-Captain Ruskos",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Corsair crews who sail under written Articles: every crew votes its captain, shares the prize by the book, and hangs a captain who breaks the book. In 3A 1101 Straton read the Ransom Tide crooked and drowned men who had paid; the crews of Kusu broke from Straton that night, wrote the Articles, and have been Santon's enemies since. They were part of Santon in 2A 1530 when Santon's captains took Elzon's gold, and say the Articles were written so that it could never happen again. It wants prizes, and Straton humbled. It fears Santon's captains, and a chart-house that hires them as hunters.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_kuu.png"
+  },
+  {
+   "tag": "CUS",
+   "key": "the_cursed_square",
+   "realm": "The Cursed Square",
+   "land": "tritons_islands",
+   "ruler": "CUS_zin_ruler",
+   "name": "The Drowned Speaker",
+   "people": "the_dead",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A the dead of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The dead of the Holy Harbour and of the league's last fleet, who brought the Grey Breath home and were shut in by their own kin. On still nights lamps burn on the broken moles that no living hand has lit, and ships that sail into the Square are wrecked or found adrift with no one aboard. The islanders say Maelwen will not give the drowned up until the Roads are sworn again; nobody knows if that is true. Whether the Grey Breath still waits in the wrecks is disputed. It wants the Roads sworn again. It fears nothing living.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_cus.png"
+  },
+  {
+   "tag": "URB",
+   "key": "urbolon",
+   "realm": "Urbolon",
+   "land": "tritons_islands",
+   "ruler": "URB_zin_ruler",
+   "name": "Shipwright-Master Derwos",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Shipwrights, rope-walkers and sail-makers of the yards that built the league's fleets. The Shipwrights' Hall kept the league's yards when the league died and builds for any flag that pays; Raerby's shipowners buy its hulls and cannot rule its wrights, who down tools when Ese's court tries to judge their contracts. It wants oak from the Derwai and buyers from every crown. It fears Raerby's banks-court, and a crown that orders a fleet and does not pay.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_urb.png"
+  },
+  {
+   "tag": "HOZ",
+   "key": "hozoson",
+   "realm": "Hozoson",
+   "land": "west_lands",
+   "ruler": "HOZ_zin_ruler",
+   "name": "Glen-Lord Ylkan",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The glen where the Hozening house began; the elder line kept the glen when the younger took the forest stages and the bridge tolls, and swore to the younger as the price of a share of them. It wants its share of the bridge tolls, the glen's own moot. It fears Worlond swallowing it; the Long Ice crossers.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_hoz.png"
+  },
+  {
+   "tag": "BDO",
+   "key": "brenn_dorth",
+   "realm": "Brenn-Dorth",
+   "land": "west_lands",
+   "ruler": "BDO_zin_ruler",
+   "name": "Gap-Chief Stennic",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "A native clan of hill-forts on the passes, who take the road's toll and give every traveller from the north a guest-meal and a guest-oath. The road over the neck is the West's one road north, and the clan that holds its forts has held them since the first clans walked south over the neck. It is the first realm of the West that a traveller from the Cold Lands meets. It wants the road's toll and the guest-law kept. It fears the hill above the Ergo heights where music is heard at the solstice, and Gunwyn's claim to the neck.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_bdo.png"
+  },
+  {
+   "tag": "CNK",
+   "key": "canako",
+   "realm": "Canako",
+   "land": "west_lands",
+   "ruler": "CNK_zin_ruler",
+   "name": "Lock-Master Tavo of the Nine Locks",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Lock-keepers, barge-masters and toll-clerks of the canal that carries the river trade round the falls. The Lock-Masters cut the canal in 2A 1380 with Daskund's sappers and their own money, so the canal's charter is their own and not the guild league's; after the torn knocker of 2A 1712 brought the dwarves' anger on Saopon, Canako refused to pay for the companies, left the league and kept its locks. It wants every barge through its locks and Saopon's war-tax kept off them. It fears Saopon, which wants the canal back for the war.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_cnk.png"
+  },
+  {
+   "tag": "DLW",
+   "key": "dolw_heith",
+   "realm": "Dolw-Heith",
+   "land": "west_lands",
+   "ruler": "DLW_zin_ruler",
+   "name": "King Gwedyn",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Native hill clans who grow barley on terraces and trade it at Brundahrim's gates for iron, under a king who must drink at every valley's moot once a year. The valleys were wild to the settlers and never conquered, and the clans made a king in the Third Age when the dwarves would only trade with one voice. It wants the dwarves' iron and the Swamp Forests' things kept below the terraces. It fears a war that takes its young men, and the dwarves' prices.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_dlw.png"
+  },
+  {
+   "tag": "ESK",
+   "key": "eskaro",
+   "realm": "Eskaro",
+   "land": "west_lands",
+   "ruler": "ESK_zin_ruler",
+   "name": "Meadow-Lord Iselo Eskaro",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Cattle lords and drovers of the salt meadows, a younger branch of the Selton cattle-lords of Merandor's Huno coast. Its charter came from Isaran I's own hand in the Western Settlements, older than Bolbin's guild league, and it has never accepted guild law over a count's land. Its name is the Common Eskaron, \"the salt-meadow town\" (Hunoric esk), worn down by the West's rules as Calro is Calaron; it was first written Selto, after the house, and renamed because Selto stood one letter from Selton, the house's seat in Merandor; the two houses still write to each other. It wants its herds' road to the Ronbo fairs, and Kradlon's guilds kept at a distance. It fears Kradlon's guilds, which call it a farm with a flag.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_esk.png"
+  },
+  {
+   "tag": "FRB",
+   "key": "forbo",
+   "realm": "Forbo",
+   "land": "west_lands",
+   "ruler": "FRB_zin_ruler",
+   "name": "Harbour-Elder Melo Tavrin",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "When the corsairs in Elzon's pay closed the sea to Corogon from 2A 1530, Forbo's houses made their own peace with them, refused the consuls' war-tax, and shut their gates; they have been a free port since 2A 1561. Forbo is the proof that Corogon's loyalty was a choice: the same blood, the same letter, and a different answer. It wants free trade with the islands and the corsairs, and Corogon never to recover it. It fears Corogon's consuls, and Aenor's fleet behind them.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_frb.png"
+  },
+  {
+   "tag": "GRW",
+   "key": "grewnith",
+   "realm": "Grewnith",
+   "land": "west_lands",
+   "ruler": "GRW_zin_ruler",
+   "name": "Lake-Chief Faennic",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Lake clans of fishers and boat-builders, who build the first boats of the Kulolo and float them down to Saopon for sale. The lake was too cold and too far for the settlers, and the boats are worth more to Saopon than the shore. It wants its boats sold and its shore left alone. It fears the skin-changers of the North Forests on its eastern side.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_grw.png"
+  },
+  {
+   "tag": "HAV",
+   "key": "havro",
+   "realm": "Havro",
+   "land": "west_lands",
+   "ruler": "HAV_zin_ruler",
+   "name": "Harbour-Speaker Aldo Pellan",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Packet-masters, letter-carriers and ship-chandlers, settler families whose cousins hold Haveron on Merandor's coast. The packets that carry letters and kin across the Crown Sea sail from here to Haveron, the northern crossing that the Kin-Oath opened in 2A 560 and that never closed again for letters; its packet-masters swear on the letters, not on a crown. Its name is Haveron worn down. It wants the letters carried, whatever war is on. It fears a war that seizes the packets for news.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_hav.png"
+  },
+  {
+   "tag": "KAG",
+   "key": "karne_grei",
+   "realm": "Karne-Grei",
+   "land": "west_lands",
+   "ruler": "KAG_zin_ruler",
+   "name": "Fire-Keeper Cadwyric of the Grey Barrows",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The one cape clan of old Karne-Ligh that never let its barrow-fires be put behind glass; its fire-keepers burn them in the open on the barrow-hills every night. When Oslin of the Trilinwyn put the barrow-fires behind glass in 2A 455, the Grey Barrows' keepers called it a fire in a cage and would not kneel; no king of Varnondor has thought the outer capes worth the war. It wants its fires free and its barrows unglazed. It fears Varnondor's crown, and the night a fire goes out.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_kag.png"
+  },
+  {
+   "tag": "LOH",
+   "key": "lothoro",
+   "realm": "Lothoro",
+   "land": "west_lands",
+   "ruler": "LOH_zin_ruler",
+   "name": "Reeve Branow Lothor",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Settler farmers of Merandor's blood whose lords married into the Lothorwyn, the native clan the valley was taken from, so that its hall keeps both the Rolls and a standing stone. It was a county of the Ford March, and its first count swore at the Grey Ford stone never to bear arms against the clans of his wife's blood; when Girdon went to war in 4A 1702 the Reeve refused the levy on that oath, and Girdon, which eats Lothoro's grain, let it be. It wants to sell grain to both banks and be asked to choose by neither. It fears a Girdon that loses and needs a scapegoat, and a Gunwyn that wins and remembers whose blood the valley was.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_loh.png"
+  },
+  {
+   "tag": "MUE",
+   "key": "maune",
+   "realm": "Maune",
+   "land": "west_lands",
+   "ruler": "MUE_zin_ruler",
+   "name": "Gap-Captain Tero Hennow",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The gap-captains and their men of both peoples, who keep the old Wardenry fort on the road and the toll-houses below it. When the companies took Toples the captains of the gap fort kept their walls and sold passage to the companies instead of joining them; the road between north and south runs through their gate, and both the ford-wardens and the companies need it open. Its name is the Common Maunen, \"of the fog\", worn down. It wants the road busy and the war far from its gate. It fears a side that decides the gap is worth taking.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_mue.png"
+  },
+  {
+   "tag": "PEO",
+   "key": "pernogon",
+   "realm": "Pernogon",
+   "land": "west_lands",
+   "ruler": "PEO_zin_ruler",
+   "name": "Bend-Reeve Kele Avro",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Settler market-folk and native ferrymen in one walled town at the bend. It was a crown market of the Capes Wardenry, written on Aenor's charts and so keeping its chart ending; when the Wardenries fell it bought itself free of the capes and the ferry-wardens alike by holding the toll of the bend, which both need. It wants the bend's toll, and both neighbours too jealous of each other to take it. It fears Varnondor's crown, which wants the bend for the Long Crossing.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_peo.png"
+  },
+  {
+   "tag": "SRU",
+   "key": "sarudon",
+   "realm": "Sarudon",
+   "land": "west_lands",
+   "ruler": "SRU_zin_ruler",
+   "name": "Master of the Vats Meran Orvo",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Dyers, fullers and weavers of both peoples, whose vats run blue and black and whose river runs every colour below the town. It was the ford-market of the Sarudwyn, Thenon's royal clan, before the settlers came (the name is the clan's worn by settler tongues); the companies took it in the plague years, and in 4A 1510 the Vat-Houses bought it back from Buldor with forty years of black dye for the companies' shroud-banners. It wants its dyes sold dear and its fords kept by no company. It fears Buldor's captains, who think the bargain was too cheap.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_sru.png"
+  },
+  {
+   "tag": "TUG",
+   "key": "tumm_gwit",
+   "realm": "Tumm-Gwit",
+   "land": "west_lands",
+   "ruler": "TUG_zin_ruler",
+   "name": "Eldest Lawspeaker Gwaddyn",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "The Lawspeakers of every native clan, who are trained here in the oath-law, and the farmers who feed them. Every native king is bound by a Lawspeaker, and every Lawspeaker swears on the White Hill's stone; no king may hold the hill, because a king who held it would bind himself. It is the ground on which a High Kingship of the Stones could be sworn, if both halves of the torc came together. It wants oaths kept and the High Kingship sworn on the hill, never anywhere else. It fears a king who forswears himself, and the settlers' magistrates, who call it a school of rebels.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_tug.png"
+  }
+ ],
+ "peopleReplacedRuler": [
+  {
+   "tag": "DNT",
+   "key": "dountumm",
+   "realm": "Dountumm",
+   "land": "cold_lands",
+   "ruler": "DNT_zin_ruler",
+   "name": "Pit-Lord Osvan",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Osvan is the Pit-Lord of the deep miners under the Hendair Hills, and he sells passage on the under-roads to whoever pays, which is his realm's one weapon.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_dnt.png"
+  },
+  {
+   "tag": "SAE",
+   "key": "saenntarv",
+   "realm": "Saenntarv",
+   "land": "cold_lands",
+   "ruler": "SAE_zin_ruler",
+   "name": "Shore-Elder Kovan",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Kovan is the Shore-Elder of the deer-herders of the coast forest below Wonderland, who winter on the shore and keep the tideline moot.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_sae.png"
+  },
+  {
+   "tag": "HLG",
+   "key": "halgloch",
+   "realm": "Halgloch",
+   "land": "cold_lands",
+   "ruler": "HLG_zin_ruler",
+   "name": "Tarn-Warden Ellid",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Ellid is the Tarn-Warden of the Cold Tarn at the head of the Naepu, and he keeps the moors' only winter water for every herd that comes to it.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_hlg.png"
+  },
+  {
+   "tag": "VID",
+   "key": "vindklev",
+   "realm": "Vindklev",
+   "land": "cold_lands",
+   "ruler": "VID_zin_ruler",
+   "name": "Ledge-Elder Ivkar",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Ivkar is the Ledge-Elder of the cliff-climbers of the isle of Braenndor off the Vindael arm, chosen by the families of the high ledges.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_vid.png"
+  },
+  {
+   "tag": "VAT",
+   "key": "vatolt",
+   "realm": "Vatolt",
+   "land": "cold_lands",
+   "ruler": "VAT_zin_ruler",
+   "name": "Pilot Seldka",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Seldka is the Pilot of the tide-hall on Lochvait's north shore, chosen by the tide-pilots who alone know the straits of the ice coast's isles.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_vat.png"
+  },
+  {
+   "tag": "PLH",
+   "key": "poolho",
+   "realm": "Poolho",
+   "land": "cold_lands",
+   "ruler": "PLH_zin_ruler",
+   "name": "Sealer-Lord Vemon",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Vemon is the Sealer-Lord of Skairon on the cold north isle under the Panasa heights, chosen by the sealers for the best season in a generation.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_plh.png"
+  },
+  {
+   "tag": "MSG",
+   "key": "mosgul",
+   "realm": "Mosgul",
+   "land": "dark_lands",
+   "ruler": "MSG_zin_ruler",
+   "name": "Cord-Keeper Zhubrak",
+   "people": "orcs",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A orcs of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Zhubrak is the Cord-Keeper of the orcs of Dondor Fen along the lower Giant River, who keeps the knotted cords that hold the fen holds' bargains.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_msg.png"
+  },
+  {
+   "tag": "WUL",
+   "key": "wulgruk",
+   "realm": "Wulgruk",
+   "land": "dark_lands",
+   "ruler": "WUL_zin_ruler",
+   "name": "Hunt-Chief Narguk",
+   "people": "orcs",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A orcs of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Narguk is the Hunt-Chief of the orcs of the deep forests of Dondor's north-east, the moon-hunters, who rule from Goalboal by the right of the last great hunt.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_wul.png"
+  },
+  {
+   "tag": "SKU",
+   "key": "skurmash",
+   "realm": "Skurmash",
+   "land": "dark_lands",
+   "ruler": "SKU_zin_ruler",
+   "name": "Ash-Chief Ruknar",
+   "people": "orcs",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A orcs of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Ruknar is the Ash-Chief of the orcs of the burned hold on the north rim of the Ash Fields, who rebuilt Naghdurg on the ash.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_sku.png"
+  },
+  {
+   "tag": "NGH",
+   "key": "naghkrum",
+   "realm": "Naghkrum",
+   "land": "dark_lands",
+   "ruler": "NGH_zin_ruler",
+   "name": "Mound-Warden Krugash",
+   "people": "orcs",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A orcs of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Krugash is the Mound-Warden of the orcs who keep the barrow at the peninsula's neck, and he lets no one, orc or man, open it.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ngh.png"
+  },
+  {
+   "tag": "NLD",
+   "key": "noaldel",
+   "realm": "Noaldel",
+   "land": "dark_lands",
+   "ruler": "NLD_zin_ruler",
+   "name": "Ledger-Chief Grubash",
+   "people": "orcs",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A orcs of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Grubash is the Ledger-Chief of the orcs of the lenders' hold inland of the Blackton coast, who lend iron and silver to every raider and collect with interest.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_nld.png"
+  },
+  {
+   "tag": "BUU",
+   "key": "bruunar",
+   "realm": "Bruunar",
+   "land": "east_lands",
+   "ruler": "BUU_zin_ruler",
+   "name": "Road-Elder Tasman",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Tasman is the Road-Elder of the glacier road, chosen by the keepers who know where the ice is safe, and nothing crosses the heights without his word.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_buu.png"
+  },
+  {
+   "tag": "DNR",
+   "key": "dunorum",
+   "realm": "Dunorum",
+   "land": "east_lands",
+   "ruler": "DNR_zin_ruler",
+   "name": "Furnace-Master Orvane",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Orvane is the Furnace-Master of the ore-diggers above Castronuro, chosen by the pit-masters for the oldest furnace in the hills.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_dnr.png"
+  },
+  {
+   "tag": "KHB",
+   "key": "khaarbaaz",
+   "realm": "Khaarbaaz",
+   "land": "east_lands",
+   "ruler": "KHB_zin_ruler",
+   "name": "Crag-Lord Zhaldun",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Zhaldun is the Crag-Lord of the climbers of the eagle crags above the cedar glens, the roc-riding men of the heights, chosen because his bird is the oldest.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_khb.png"
+  },
+  {
+   "tag": "YLK",
+   "key": "yaalkhoor",
+   "realm": "Yaalkhoor",
+   "land": "east_lands",
+   "ruler": "YLK_zin_ruler",
+   "name": "Maze-Keeper Orrin",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Orrin is the Maze-Keeper of the Turns, the walled well-maze among the Bitterwells, chosen by the families who know its ways.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ylk.png"
+  },
+  {
+   "tag": "ESI",
+   "key": "esiurth",
+   "realm": "Esiurth",
+   "land": "east_lands",
+   "ruler": "ESI_zin_ruler",
+   "name": "Shoulder-Lord Aldmar",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Aldmar holds the mountain shoulder above Amvel for the families of the high roads, who chose him because he has crossed it in every season.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_esi.png"
+  },
+  {
+   "tag": "ZHA",
+   "key": "zhavokh",
+   "realm": "Bazgor",
+   "land": "ember_lands",
+   "ruler": "ZHA_zin_ruler",
+   "name": "Warlord Krumbazg",
+   "people": "orcs",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A orcs of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Krumbazg is the Warlord of Bazgor, the war-host of orcs and ogres on the Hell coast, sworn to Nazerun as its full subject and kept fed by its wars.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_zha.png"
+  },
+  {
+   "tag": "KHR",
+   "key": "khrazael",
+   "realm": "Khrazael",
+   "land": "ember_lands",
+   "ruler": "KHR_zin_ruler",
+   "name": "Strike-Lord Vuzgorr",
+   "people": "demons",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A demons of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Vuzgorr is the Strike-Lord of Khrazael on the Death Islands, a demon of the Nether sworn to hold the isles for the King of Demons.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_khr.png"
+  },
+  {
+   "tag": "TRY",
+   "key": "tariyyan",
+   "realm": "Tariyyan",
+   "land": "islands_of_the_south",
+   "ruler": "TRY_zin_ruler",
+   "name": "Bell-Captain Tarrun",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Tarrun is the Bell-Captain of the bell rock on the rocky isle off Larksong Bay, whose bell warns every ship off the reefs below the God Forest.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_try.png"
+  },
+  {
+   "tag": "YAS",
+   "key": "yasohata",
+   "realm": "Yasohata",
+   "land": "islands_of_the_south",
+   "ruler": "YAS_zin_ruler",
+   "name": "Kite-Elder Sahayen",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Sahayen is the Kite-Elder of the Kite Ledge, highest of the ledges of the cliff-folk of the isle of sea-cliffs and rice terraces.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_yas.png"
+  },
+  {
+   "tag": "SUY",
+   "key": "suyotamo",
+   "realm": "Suyotamo",
+   "land": "islands_of_the_south",
+   "ruler": "SUY_zin_ruler",
+   "name": "Rain-Elder Hulawen",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Hulawen is the Rain-Elder of the keepers of the rain grove on the windward heights of the Wide Mountains, chosen by the spring-keepers of the Spring House.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_suy.png"
+  },
+  {
+   "tag": "ALN",
+   "key": "alangsol",
+   "realm": "Alangsol",
+   "land": "lands_of_the_sun",
+   "ruler": "ALN_zin_ruler",
+   "name": "Eyrie-Lord Hawanu",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Hawanu was chosen Eyrie-Lord from the oldest bonded pairs of riders and birds, and he rules the high eyrie above the passes as long as his bird will carry him.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_aln.png"
+  },
+  {
+   "tag": "YAI",
+   "key": "yailanga",
+   "realm": "Yailanga",
+   "land": "lands_of_the_sun",
+   "ruler": "YAI_zin_ruler",
+   "name": "Bell-Rider Ushadan",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Ushadan is the Bell-Rider of the lead-mare's tent, who leads the horse-riders of the western Sunhot Grasslands from a camp that moves with the herd.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_yai.png"
+  },
+  {
+   "tag": "SUK",
+   "key": "sukro",
+   "realm": "Sukro",
+   "land": "lands_of_the_sun",
+   "ruler": "SUK_zin_ruler",
+   "name": "Forge-Elder Tamsel",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Tamsel is the Forge-Elder of the smiths of the Sukro Mountains, keeper of the oldest forge on the narrow dark range between the Hot Forest and the grass.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_suk.png"
+  },
+  {
+   "tag": "KRR",
+   "key": "korrazek",
+   "realm": "Korrazek",
+   "land": "magical_lands",
+   "ruler": "KRR_zin_ruler",
+   "name": "Pass-Chief Durrel",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Durrel is the Pass-Chief of the hill-pass clans of the Cursed Lands' gullies by the South Pass, chosen by the clans for keeping the gullies' roads.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_krr.png"
+  },
+  {
+   "tag": "VNG",
+   "key": "vengaron",
+   "realm": "Vengaron",
+   "land": "magical_lands",
+   "ruler": "VNG_zin_ruler",
+   "name": "Coast-Lord Dalmor",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Dalmor is the Coast-Lord of Vengaron on the big island's south coast, chosen by the fishers and cliff-climbers whose feathered cloaks gave rise to the harpy tales.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_vng.png"
+  },
+  {
+   "tag": "ISM",
+   "key": "isemkei",
+   "realm": "Isemkei",
+   "land": "magical_lands",
+   "ruler": "ISM_zin_ruler",
+   "name": "Hooded Elder Vaelith",
+   "people": "elves",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A elves of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Vaelith is the Hooded Elder of Isemkei, the oldest of the forest-born of the dark wood east of the Fallen Forest's heart, who wear their silver hair under deep hoods.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ism.png"
+  },
+  {
+   "tag": "ZIL",
+   "key": "zilmora",
+   "realm": "Zilmora",
+   "land": "magical_lands",
+   "ruler": "ZIL_zin_ruler",
+   "name": "Reed-Reeve Bertil",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Bertil is the Reed-Reeve of Zilmora, the stilt-town in the reeds of the Zilin Fens, chosen by the reed-cutters, eel-trappers and ferrymen.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_zil.png"
+  },
+  {
+   "tag": "DLO",
+   "key": "dlomntod",
+   "realm": "Dlomntod",
+   "land": "magical_lands",
+   "ruler": "DLO_zin_ruler",
+   "name": "Tide-Reeve Hamund",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Hamund is the Tide-Reeve of Dlomntod, the stilt-town on the highest stack, and he keeps the tide-flats' paths that change with every spring tide.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_dlo.png"
+  },
+  {
+   "tag": "NSH",
+   "key": "neshil",
+   "realm": "Neshil",
+   "land": "magical_lands",
+   "ruler": "NSH_zin_ruler",
+   "name": "Cliff-Elder Sorrel",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Sorrel is the Cliff-Elder of Neshil, the cliff-village of rope-ladders beside Filion's tower, chosen by the families who climb.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_nsh.png"
+  },
+  {
+   "tag": "OTR",
+   "key": "otkrag",
+   "realm": "Otkrag",
+   "land": "middle_lands",
+   "ruler": "OTR_zin_ruler",
+   "name": "Crag-Elder Halvard",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Halvard is the Crag-Elder of the men of the outer Hiloff Rim cliffs, chosen by the crag families who keep the rim's eyries and paths.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_otr.png"
+  },
+  {
+   "tag": "KAU",
+   "key": "kaurnolk",
+   "realm": "Kaurnolk",
+   "land": "middle_lands",
+   "ruler": "KAU_zin_ruler",
+   "name": "Oath-Lord Corvenn",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Corvenn holds Kaurnolk by the Semi Sea for the blood-oath houses, whose lords swear on their own blood to keep the lordship whole.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_kau.png"
+  },
+  {
+   "tag": "NOH",
+   "key": "noloreh",
+   "realm": "Noloreh",
+   "land": "middle_lands",
+   "ruler": "NOH_zin_ruler",
+   "name": "Herd-Lord Ardric",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Ardric is the Herd-Lord of the horse-riders of the lake plain south-east of the Hunhun downs, chosen at the spring gathering by the riders of the six camps.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_noh.png"
+  },
+  {
+   "tag": "VRD",
+   "key": "verdahil",
+   "realm": "Verdahil",
+   "land": "middle_lands",
+   "ruler": "VRD_zin_ruler",
+   "name": "Vine-Lord Aldren",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Aldren is the Vine-Lord of the vine-herders of the Konori Heights under the Purple Mountain, chosen at the harvest moot by the vine families.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_vrd.png"
+  },
+  {
+   "tag": "VAE",
+   "key": "vaemur",
+   "realm": "Vaemur",
+   "land": "middle_lands",
+   "ruler": "VAE_zin_ruler",
+   "name": "Isle-Reeve Corlen",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Corlen is the Isle-Reeve of the coast fishers of Dumgil isle, chosen by the boat-holders of the isle's three harbours.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_vae.png"
+  },
+  {
+   "tag": "SEU",
+   "key": "sessur",
+   "realm": "Sessur",
+   "land": "north_lands",
+   "ruler": "SEU_zin_ruler",
+   "name": "Marsh-Reeve Oskel",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Oskel is the Marsh-Reeve of the men of the cold marsh, eel-fishers and reed-cutters of the lower vale, chosen at the reed-moot each autumn.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_seu.png"
+  },
+  {
+   "tag": "NIM",
+   "key": "nimdol",
+   "realm": "Nimdol",
+   "land": "north_lands",
+   "ruler": "NIM_zin_ruler",
+   "name": "Delve-Elder Brannock",
+   "people": "gnomes",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A gnomes of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Brannock is the Delve-Elder of the gnomes who dig under the Etonia ore hills, chosen because he has gone deepest and come back.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_nim.png"
+  },
+  {
+   "tag": "KNO",
+   "key": "knorskar",
+   "realm": "Knorskar",
+   "land": "north_lands",
+   "ruler": "KNO_zin_ruler",
+   "name": "Barrow-Warden Haldric",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Haldric is the Barrow-Warden of Deelor and the Onp isles, chosen by the warden families who keep the old barrows shut.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_kno.png"
+  },
+  {
+   "tag": "SEB",
+   "key": "selbaaz",
+   "realm": "Selbaaz",
+   "land": "south_lands",
+   "ruler": "SEB_zin_ruler",
+   "name": "Eyrie-Lord Baazuru",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Baazuru is the Eyrie-Lord of Selbaaz in the Hardtmuth's western foothills, of the eyrie of the gold eye, whose riders have flown the high eyrie for generations.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_seb.png"
+  },
+  {
+   "tag": "HRD",
+   "key": "hardfich",
+   "realm": "Hardfich",
+   "land": "south_lands",
+   "ruler": "HRD_zin_ruler",
+   "name": "Forge-Master Dhakkuru",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Dhakkuru is the Forge-Master of Hardfich under the volcano, of the house of the lava's lip, whose smiths have tended the Hardtmuth Fire for generations.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_hrd.png"
+  },
+  {
+   "tag": "STI",
+   "key": "sang_tilu",
+   "realm": "Sang Tilu",
+   "land": "tritons_islands",
+   "ruler": "STI_zin_ruler",
+   "name": "Low-Tide Chief Sangu",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Sangu is the Low-Tide Chief of Sang Tilu, whose tide halls stand half under the sea on the low isle on the sea-lanes north of the Sun's mainland.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_sti.png"
+  },
+  {
+   "tag": "RFW",
+   "key": "rifaiwe",
+   "realm": "Rifaiwe",
+   "land": "tritons_islands",
+   "ruler": "RFW_zin_ruler",
+   "name": "Name-Singer Ulei",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Ulei is the Name-Singer of Lohuni on the low isle of Margolohu, who sings the names of the reef-fishers lost at sea so the Cursed Square does not keep them.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_rfw.png"
+  },
+  {
+   "tag": "HAP",
+   "key": "hapos",
+   "realm": "Hapos",
+   "land": "tritons_islands",
+   "ruler": "HAP_zin_ruler",
+   "name": "Hold-Elder Torvos",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Torvos is the Hold-Elder of Kelvaron, chosen by the herdsmen and quarrymen of the Hapos Mountains, the one people of the arcs who do not live by the sea.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_hap.png"
+  },
+  {
+   "tag": "STO",
+   "key": "sterrotumai",
+   "realm": "Sterrotumai",
+   "land": "tritons_islands",
+   "ruler": "STO_zin_ruler",
+   "name": "Mound-Warden Aistos",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Aistos is the Mound-Warden of the isle of Sterrotumai, chosen by the warden families who keep the great mound shut.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_sto.png"
+  },
+  {
+   "tag": "AUO",
+   "key": "austoklevo",
+   "realm": "Austoklevo",
+   "land": "tritons_islands",
+   "ruler": "AUO_zin_ruler",
+   "name": "Peat-Reeve Malos",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Malos is the Peat-Reeve of Lomeni, chosen by the cutters of the low isle, and he settles the bog-rights and the winter fuel of every house.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_auo.png"
+  },
+  {
+   "tag": "TTH",
+   "key": "tathai",
+   "realm": "Tathai",
+   "land": "tritons_islands",
+   "ruler": "TTH_zin_ruler",
+   "name": "Wood-Reeve Kelos",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Kelos is the Wood-Reeve of Tathon, chosen by the woodsmen and charcoal-burners of the old wet oak-woods of the Derwai.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_tth.png"
+  },
+  {
+   "tag": "ULV",
+   "key": "ulvark",
+   "realm": "Ulvark",
+   "land": "west_lands",
+   "ruler": "ULV_zin_ruler",
+   "name": "Forest-Lord Varnok",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Varnok is the Forest-Lord of the forest clans of the north bank's wolf-forest, chosen in the forest hall by the clan heads.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_ulv.png"
+  },
+  {
+   "tag": "MRW",
+   "key": "morwelc",
+   "realm": "Morwelc",
+   "land": "west_lands",
+   "ruler": "MRW_zin_ruler",
+   "name": "Mire-Lord Torvel Ansaro",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Torvel Ansaro is the Mire-Lord of Avelo on the largest island of the Sobre Mire, of the old Ansaro house that has held the mire houses together for generations.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_mrw.png"
+  },
+  {
+   "tag": "WEL",
+   "key": "welcegwit",
+   "realm": "Welce-Gwit",
+   "land": "west_lands",
+   "ruler": "WEL_zin_ruler",
+   "name": "Wood-Lord Corric",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Corric is the Wood-Lord of Welce-Gwit at its white spring, chosen by the woodsmen of the Swamp Forests' edge under the Herlitz.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_wel.png"
+  },
+  {
+   "tag": "BLU",
+   "key": "bethulun",
+   "realm": "Bethu-Lun",
+   "land": "west_lands",
+   "ruler": "BLU_zin_ruler",
+   "name": "Chief Woodward Gwennic",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Gwennic is the Chief Woodward of the woodcutters and charcoal-burners of the Westwood's southern edge, chosen by the woodward families of Tarwe-Bethu.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_blu.png"
+  },
+  {
+   "tag": "TRW",
+   "key": "tarweligh",
+   "realm": "Tarwe-Ligh",
+   "land": "west_lands",
+   "ruler": "TRW_zin_ruler",
+   "name": "Edge-Warden Bryndic",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Bryndic is the Edge-Warden of the clan of the North Forests' edge, who keeps Chalwe-Ligh and the hill roads into the forest.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_trw.png"
+  },
+  {
+   "tag": "MUD",
+   "key": "murthdoun",
+   "realm": "Murth-Doun",
+   "land": "west_lands",
+   "ruler": "MUD_zin_ruler",
+   "name": "Sea-Chief Owric",
+   "people": "men",
+   "gender": "male",
+   "portrait": {
+    "appearance": "A man of the accepted look of his people (docs/plans/people_looks), drawn by the portrait lanes.",
+    "dress": "As his realm and office wear it.",
+    "colours": null
+   },
+   "bio": "Owric is the Sea-Chief of the sea-clans of the Erg's outer valleys and isles, chosen by the boat-holders at Doun-Gwed.",
+   "source": "art/source/portraits/v5/roster_v2/ruler_mud.png"
+  }
+ ]
+}

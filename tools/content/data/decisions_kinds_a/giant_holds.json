@@ -1,0 +1,277 @@
+{
+  "tree": "shared_giant_holds",
+  "category": {
+    "id": "zin_kind_giant_holds_the_count_of_the_halls",
+    "icon": "GFX_idea_zin_necklace_deep",
+    "priority": 5,
+    "name": "The Count of the Halls",
+    "desc": "The cairns raised and kept stand at [?zin_shared_giant_holds_cairns|0] of a hundred, and the halls asleep at [?zin_shared_giant_holds_sleepers|0] of a hundred, a quarter for every hall that has lain down. The keepers count the one and the cooks count the other, and the two have never agreed which of them matters.",
+    "visible": [
+      "OR = {\n\thas_country_flag = zin_shared_giant_holds_cairns_open\n\thas_country_flag = zin_shared_giant_holds_wake_open\n\thas_country_flag = zin_shared_giant_holds_road_open\n\thas_country_flag = zin_shared_giant_holds_toll_open\n\thas_country_flag = zin_shared_giant_holds_closed_way_open\n\thas_country_flag = zin_shared_giant_holds_stone_open\n\thas_country_flag = zin_shared_giant_holds_fast_open\n\thas_country_flag = zin_shared_giant_holds_ice_cairns\n\thas_country_flag = zin_shared_giant_holds_counts_joined\n}"
+    ]
+  },
+  "loc": {
+    "zin_kind_giant_holds_tip_cairn_room": "The count of cairns stands below a hundred, or the last stone of the age is laid and a new cairn is begun.",
+    "zin_kind_giant_holds_tip_cairn_awake": "The halls are not asleep on the hill for good.",
+    "zin_kind_giant_holds_tip_cairn_raise": "Adds 5 to the count of cairns.",
+    "zin_kind_giant_holds_tip_cairn_begin": "The count already stands at a hundred, so the new cairn is begun as a vow: The Count Read is kept for 180 days.",
+    "zin_kind_giant_holds_tip_cairn_dead": "The dead are remembered at the foot of the cairn for 90 days, unless they are remembered already. They take the place of The Count Read while they last.",
+    "zin_kind_giant_holds_tip_cairn_line": "The Unbroken Line carries most of the stones, and 30 of the authority comes back.",
+    "zin_kind_giant_holds_tip_cairn_road": "The sledge-roads carry the stones, and 20 of the authority comes back.",
+    "zin_kind_giant_holds_tip_older_many": "At least fifty cairns stand on the bounds.",
+    "zin_kind_giant_holds_tip_older_border": "A neighbour holds a border state that the realm has not yet claimed.",
+    "zin_kind_giant_holds_tip_older_claim": "Puts a claim on one border state of a neighbour, and that neighbour thinks the worse of the realm.",
+    "zin_kind_giant_holds_tip_older_hill": "The hillside was won in a quarrel before, so the count of cairns does not fall this time.",
+    "zin_kind_giant_holds_tip_older_fall": "The count of cairns falls by 10, for the stones that make the claim are taken from the bounds.",
+    "zin_kind_giant_holds_tip_older_court": "The quarrel is heard at the court of Urmaarun, and every neighbour thinks the better of a realm that lets the older cairn be judged in the open.",
+    "zin_kind_giant_holds_tip_caravan_awake": "At least two halls in four are awake to meet the caravan.",
+    "zin_kind_giant_holds_tip_caravan_posted": "The posted fee is paid: 20 authority, and the neighbours remember a fair carrying.",
+    "zin_kind_giant_holds_tip_caravan_bargained": "The fee is bargained each time: 35 authority when a neighbour thinks well of the realm, 20 when none does.",
+    "zin_kind_giant_holds_tip_caravan_unposted": "A fee is asked and a little of it is paid: 10 authority.",
+    "zin_kind_giant_holds_tip_caravan_enforced": "The enforced toll adds 5 authority.",
+    "zin_kind_giant_holds_tip_caravan_haul": "The great haul has been done before, and the fee for a heavy load adds 5 authority.",
+    "zin_kind_giant_holds_tip_caravan_kept": "The High Road Kept adds 5 authority and another fair carrying in the neighbours' minds.",
+    "zin_kind_giant_holds_tip_caravan_loaf": "The caravan is turned back with a loaf and a warning, and the neighbours think a little better of the realm.",
+    "zin_kind_giant_holds_tip_caravan_boulder": "The caravan is turned back with a boulder across the track: the neighbours cool, and the giants gain 5 army experience.",
+    "zin_kind_giant_holds_tip_caravan_turned": "The caravan is turned back, and the giants gain 5 army experience.",
+    "zin_kind_giant_holds_tip_caravan_night": "The carters are kept one night under the roof, and the neighbours remember it kindly.",
+    "zin_kind_giant_holds_tip_sleep_room": "A hall is still standing that could lie down.",
+    "zin_kind_giant_holds_tip_sleep_watch": "The waking watch has not yet been left with its last hall.",
+    "zin_kind_giant_holds_tip_sleep_down": "A hall lies down, and the count of sleepers rises by 25.",
+    "zin_kind_giant_holds_tip_wake_some": "At least one hall is asleep.",
+    "zin_kind_giant_holds_tip_wake_long": "The long sleep is broken only by a war on the bounds.",
+    "zin_kind_giant_holds_tip_wake_war_cost": "At war the halls wake together, and that takes a hundred authority.",
+    "zin_kind_giant_holds_tip_wake_rota": "The rota keeps one hall lying down.",
+    "zin_kind_giant_holds_tip_wake_all": "Every hall wakes and is Rested and Hungry for 90 days, and another 50 authority is spent on getting them up. With the rota, one hall stays down.",
+    "zin_kind_giant_holds_tip_wake_one": "One hall wakes, and the count of sleepers falls by 25.",
+    "zin_kind_giant_holds_tip_wake_horn": "The Rousing Horn gets the halls up at half the price, and 25 authority comes back.",
+    "zin_kind_giant_holds_tip_stone_awake": "Enough halls are awake to throw.",
+    "zin_kind_giant_holds_tip_stone_warn": "A warning stone lands in front of every neighbour: their opinion of the realm falls, and the giants gain 5 army experience.",
+    "zin_kind_giant_holds_tip_stone_first": "The stone before the word costs nothing, and the whole 25 authority comes back.",
+    "zin_kind_giant_holds_tip_stone_warned": "A warning given before is cheaper, and 10 authority comes back.",
+    "zin_kind_giant_holds_tip_stone_volley": "A volley answers the raid: Stones in Hand for 90 days and 5 army experience.",
+    "zin_kind_giant_holds_tip_stone_slide": "The slide above the pass sends down another volley and 5 more army experience.",
+    "zin_kind_giant_holds_tip_stone_rouse": "A hall is roused to the line, and The Stone Answers for 90 days.",
+    "zin_kind_giant_holds_tip_ground": "The stone giants withdraw only at war; the ice giants go out on the glacier whenever the ice has moved.",
+    "zin_kind_giant_holds_tip_fast_holds": "The Fast Holds, and the manning lasts 120 days.",
+    "zin_kind_giant_holds_tip_fast_manned": "The fast is manned for 90 days, with the best of the walls and a watch on every ledge.",
+    "zin_kind_giant_holds_tip_fast_deep": "A hall lies down in the deep hall, and the count of sleepers rises by 25.",
+    "zin_kind_giant_holds_tip_fast_stroke": "A stroke on a stone goes to the neighbours with a loaf and a warning.",
+    "zin_kind_giant_holds_tip_ice_walk": "The ice is walked and the cairns the glacier has moved are counted; the ice giants need only a lamp and a bag of cheese, and 25 authority comes back.",
+    "zin_kind_giant_holds_tip_ice_hunt": "The hunt on the ice feeds the halls: The Larder Full for 90 days and 100 levies.",
+    "zin_kind_giant_holds_tip_count_settled": "The realm has settled whether the count is sent or kept.",
+    "zin_kind_giant_holds_tip_count_sent": "A stone copy of the count goes to every neighbour, who think the better of a realm that lets itself be checked.",
+    "zin_kind_giant_holds_tip_count_field": "The field was opened to guests, and they bring 25 authority.",
+    "zin_kind_giant_holds_tip_count_kept": "A reader is turned away from the halls: calm rises by 5%, and the 25 authority comes back.",
+    "zin_kind_giant_holds_tip_count_fieldc": "The field is closed, and will to war rises by 5%.",
+    "zin_kind_giant_holds_tip_caravan_refund": "The line costs nothing to keep shut, and the 25 authority comes back."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_giant_holds_raise_a_cairn",
+      "icon": "GFX_idea_zin_charter_wall",
+      "name": "Raise a Cairn on the Bounds",
+      "cost": 40,
+      "desc": "Every giant of [ROOT.GetName] can carry a boulder up a hill, and the keepers see that it goes up the right hill, comes down on the right line and is counted before it is allowed to settle. A cairn raised in the proper way is remembered for as long as anyone remembers who lifted it.",
+      "visible": [
+        "has_country_flag = zin_shared_giant_holds_cairns_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_giant_holds_tip_cairn_room\n\tOR = {\n\t\tcheck_variable = { zin_shared_giant_holds_cairns < 100 }\n\t\thas_country_flag = zin_shared_giant_holds_age_closed\n\t}\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_giant_holds_tip_cairn_awake\n\tNOT = { has_country_flag = zin_shared_giant_holds_long_sleep_kept }\n}"
+      ],
+      "complete_effect": [
+        "if = {\n\tlimit = { NOT = { has_country_flag = zin_shared_giant_holds_age_closed } }\n\tzin_shared_giant_holds_raise_a_cairn = yes\n\tcustom_effect_tooltip = zin_kind_giant_holds_tip_cairn_raise\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_giant_holds_age_closed }\n\tif = {\n\t\tlimit = {\n\t\t\tNOT = { has_idea = zin_shared_giant_holds_kept_bounds }\n\t\t\tNOT = { has_country_flag = zin_shared_giant_holds_dead_cairns }\n\t\t}\n\t\tzin_shared_giant_holds_tenure_kept_bounds_180 = yes\n\t}\n\tcustom_effect_tooltip = zin_kind_giant_holds_tip_cairn_begin\n}",
+        "if = {\n\tlimit = {\n\t\thas_country_flag = zin_shared_giant_holds_dead_cairns\n\t\tNOT = { has_idea = zin_shared_giant_holds_the_remembered }\n\t}\n\tzin_shared_giant_holds_tenure_the_remembered_90 = yes\n\tcustom_effect_tooltip = zin_kind_giant_holds_tip_cairn_dead\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_giant_holds_line_unbroken }\n\tadd_political_power = 30\n\tcustom_effect_tooltip = zin_kind_giant_holds_tip_cairn_line\n}\nelse_if = {\n\tlimit = { has_country_flag = zin_shared_giant_holds_stone_road }\n\tadd_political_power = 20\n\tcustom_effect_tooltip = zin_kind_giant_holds_tip_cairn_road\n}"
+      ],
+      "days_remove": 60,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_shared_giant_holds_cairns < 50 }\n}",
+        "modifier = {\n\tadd = 20\n\tOR = {\n\t\toriginal_tag = ORN\n\t\toriginal_tag = BUU\n\t\toriginal_tag = ESI\n\t}\n\tcheck_variable = { zin_shared_giant_holds_cairns < 75 }\n}",
+        "modifier = {\n\tadd = 15\n\thas_country_flag = zin_shared_giant_holds_age_closed\n\tNOT = { has_idea = zin_shared_giant_holds_kept_bounds }\n}",
+        "modifier = {\n\tfactor = 0.3\n\thas_political_power < 100\n}",
+        "modifier = {\n\tfactor = 0.5\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_giant_holds_name_the_older_cairn",
+      "icon": "GFX_idea_zin_charter_old",
+      "name": "Name the Older Cairn",
+      "cost": 50,
+      "desc": "When a neighbour keeps a hillside that the giants say was theirs first, the keepers go and name the oldest cairn on it, and the older cairn wins. The neighbour is welcome to name an older one, provided it can lift the stone.",
+      "visible": [
+        "has_country_flag = zin_shared_giant_holds_older_cairn"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_giant_holds_tip_older_many\n\tzin_shared_giant_holds_cairns_many = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_giant_holds_tip_older_border\n\tany_neighbor_country = {\n\t\tany_owned_state = {\n\t\t\tany_neighbor_state = { is_owned_by = ROOT }\n\t\t\tNOT = { is_claimed_by = ROOT }\n\t\t\tNOT = { is_core_of = ROOT }\n\t\t}\n\t}\n}"
+      ],
+      "complete_effect": [
+        "random_neighbor_country = {\n\tlimit = {\n\t\tany_owned_state = {\n\t\t\tany_neighbor_state = { is_owned_by = ROOT }\n\t\t\tNOT = { is_claimed_by = ROOT }\n\t\t\tNOT = { is_core_of = ROOT }\n\t\t}\n\t}\n\trandom_owned_state = {\n\t\tlimit = {\n\t\t\tany_neighbor_state = { is_owned_by = ROOT }\n\t\t\tNOT = { is_claimed_by = ROOT }\n\t\t\tNOT = { is_core_of = ROOT }\n\t\t}\n\t\tadd_claim_by = ROOT\n\t}\n\tadd_opinion_modifier = {\n\t\ttarget = ROOT\n\t\tmodifier = zin_shared_giant_holds_stone_at_the_door\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_giant_holds_tip_older_claim",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_giant_holds_hillside_won }\n\tclr_country_flag = zin_shared_giant_holds_hillside_won\n\tcustom_effect_tooltip = zin_kind_giant_holds_tip_older_hill\n}\nelse = {\n\tzin_shared_giant_holds_cairns_fall = yes\n\tcustom_effect_tooltip = zin_kind_giant_holds_tip_older_fall\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_giant_holds_cairn_court }\n\tzin_shared_giant_holds_neighbours_judged = yes\n\tcustom_effect_tooltip = zin_kind_giant_holds_tip_older_court\n}"
+      ],
+      "days_remove": 365,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tOR = {\n\t\toriginal_tag = MAS\n\t\toriginal_tag = HAP\n\t}\n}",
+        "modifier = {\n\tfactor = 0\n\tOR = {\n\t\toriginal_tag = ORN\n\t\toriginal_tag = BUU\n\t\toriginal_tag = ESI\n\t}\n}",
+        "modifier = {\n\tfactor = 0\n\thas_war = yes\n}",
+        "modifier = {\n\tfactor = 0.5\n\thas_political_power < 100\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_giant_holds_a_caravan_at_the_heights",
+      "icon": "GFX_idea_zin_caravan",
+      "name": "A Caravan at the Heights",
+      "cost": 25,
+      "desc": "A caravan arrives at the foot of the heights with more wagons than sense. The ice giants lift it over for a posted fee and are polite about it; the stone giants meet it at the line and see it turned round, with a loaf if the keepers are in a good humour and a boulder if they are not.",
+      "visible": [
+        "OR = {\n\thas_country_flag = zin_shared_giant_holds_toll_open\n\thas_country_flag = zin_shared_giant_holds_closed_way_open\n}"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_giant_holds_tip_caravan_awake\n\tNOT = { zin_shared_giant_holds_sleepers_deep = yes }\n}"
+      ],
+      "complete_effect": [
+        "if = {\n\tlimit = { has_country_flag = zin_shared_giant_holds_toll_open }\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_giant_holds_toll_posted }\n\t\tadd_political_power = 20\n\t\tzin_shared_giant_holds_neighbours_carrying = yes\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_caravan_posted\n\t}\n\telse_if = {\n\t\tlimit = { has_country_flag = zin_shared_giant_holds_toll_bargained }\n\t\tif = {\n\t\t\tlimit = {\n\t\t\t\tany_neighbor_country = {\n\t\t\t\t\thas_opinion = { target = ROOT value > 0 }\n\t\t\t\t}\n\t\t\t}\n\t\t\tadd_political_power = 35\n\t\t}\n\t\telse = {\n\t\t\tadd_political_power = 20\n\t\t}\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_caravan_bargained\n\t}\n\telse = {\n\t\tadd_political_power = 10\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_caravan_unposted\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_giant_holds_toll_enforced }\n\t\tadd_political_power = 5\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_caravan_enforced\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_giant_holds_great_haul }\n\t\tadd_political_power = 5\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_caravan_haul\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_giant_holds_road_kept }\n\t\tadd_political_power = 5\n\t\tzin_shared_giant_holds_neighbours_carrying = yes\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_caravan_kept\n\t}\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_giant_holds_closed_way_open }\n\tadd_political_power = 25\n\tcustom_effect_tooltip = zin_kind_giant_holds_tip_caravan_refund\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_giant_holds_loaf_warning }\n\t\tzin_shared_giant_holds_neighbours_loaf = yes\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_caravan_loaf\n\t}\n\telse_if = {\n\t\tlimit = { has_country_flag = zin_shared_giant_holds_boulder_across }\n\t\tzin_shared_giant_holds_neighbours_stone = yes\n\t\tarmy_experience = 5\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_caravan_boulder\n\t}\n\telse = {\n\t\tarmy_experience = 5\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_caravan_turned\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_giant_holds_guest_right }\n\t\tzin_shared_giant_holds_neighbours_night = yes\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_caravan_night\n\t}\n}"
+      ],
+      "days_remove": 60,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 50\n\tOR = {\n\t\thas_country_flag = zin_shared_giant_holds_toll_open\n\t\thas_country_flag = zin_shared_giant_holds_closed_way_open\n\t}\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_giant_holds_send_a_hall_to_sleep",
+      "icon": "GFX_idea_zin_hermitage_hills",
+      "name": "Send a Hall to Sleep",
+      "cost": 25,
+      "desc": "A hall that lies down in autumn eats nothing until spring, which the cooks consider the best thing that can be said of a giant. The rest of the realm has to do its own lifting in the meantime.",
+      "visible": [
+        "has_country_flag = zin_shared_giant_holds_wake_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_giant_holds_tip_sleep_room\n\tcheck_variable = { zin_shared_giant_holds_sleepers < 100 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_giant_holds_tip_sleep_watch\n\tOR = {\n\t\tNOT = { has_country_flag = zin_shared_giant_holds_waking_watch }\n\t\tcheck_variable = { zin_shared_giant_holds_sleepers < 75 }\n\t}\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_giant_holds_sleep_deeper = yes",
+        "custom_effect_tooltip = zin_kind_giant_holds_tip_sleep_down"
+      ],
+      "days_remove": 90,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tOR = {\n\t\toriginal_tag = MAS\n\t\toriginal_tag = HAP\n\t}\n\thas_war = no\n\tcheck_variable = { zin_shared_giant_holds_sleepers < 50 }\n}",
+        "modifier = {\n\tadd = 10\n\tOR = {\n\t\toriginal_tag = ORN\n\t\toriginal_tag = BUU\n\t\toriginal_tag = ESI\n\t}\n\thas_war = no\n\tcheck_variable = { zin_shared_giant_holds_sleepers < 25 }\n}",
+        "modifier = {\n\tfactor = 0\n\thas_war = yes\n}",
+        "modifier = {\n\tfactor = 0.3\n\tzin_shared_giant_holds_cairns_few = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_giant_holds_wake_the_halls",
+      "icon": "GFX_idea_zin_giant_hammer",
+      "name": "Wake the Halls",
+      "cost": 50,
+      "desc": "One wakes a giant by saying his name, then the name of his mother, then the price of cheese, and standing back. Waking all of them at once takes a good deal more standing back, and a war is the usual excuse.",
+      "visible": [
+        "has_country_flag = zin_shared_giant_holds_wake_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_giant_holds_tip_wake_some\n\tzin_shared_giant_holds_sleepers_some = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_giant_holds_tip_wake_long\n\tOR = {\n\t\tNOT = { has_country_flag = zin_shared_giant_holds_long_sleep_kept }\n\t\thas_war = yes\n\t}\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_giant_holds_tip_wake_war_cost\n\tOR = {\n\t\thas_war = no\n\t\thas_political_power > 99\n\t}\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_giant_holds_tip_wake_rota\n\tOR = {\n\t\tNOT = { has_country_flag = zin_shared_giant_holds_sleep_rota }\n\t\tcheck_variable = { zin_shared_giant_holds_sleepers > 25 }\n\t\thas_war = yes\n\t}\n}"
+      ],
+      "complete_effect": [
+        "if = {\n\tlimit = { has_war = yes }\n\tzin_shared_giant_holds_wake_all = yes\n\tadd_political_power = -50\n\tzin_shared_giant_holds_tenure_rested_and_hungry_90 = yes\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_giant_holds_sleep_rota }\n\t\tzin_shared_giant_holds_sleep_deeper = yes\n\t}\n\tcustom_effect_tooltip = zin_kind_giant_holds_tip_wake_all\n}\nelse = {\n\tzin_shared_giant_holds_sleep_lighter = yes\n\tcustom_effect_tooltip = zin_kind_giant_holds_tip_wake_one\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_giant_holds_rousing_horn }\n\tadd_political_power = 25\n\tcustom_effect_tooltip = zin_kind_giant_holds_tip_wake_horn\n}"
+      ],
+      "days_remove": 30,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\thas_war = yes\n\tzin_shared_giant_holds_sleepers_some = yes\n}",
+        "modifier = {\n\tadd = 15\n\tOR = {\n\t\toriginal_tag = ORN\n\t\toriginal_tag = BUU\n\t\toriginal_tag = ESI\n\t}\n\thas_war = no\n\tzin_shared_giant_holds_sleepers_some = yes\n}",
+        "modifier = {\n\tfactor = 0.5\n\thas_political_power < 100\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_giant_holds_hurl_a_stone",
+      "icon": "GFX_idea_zin_siege_trebuchet",
+      "name": "Hurl a Stone",
+      "cost": 25,
+      "desc": "A stone thrown in front of a stranger is a courtesy, and a stone thrown at him is a reply, and the giants hold that the difference is clear to everyone who has been hit by one. They practise both on the hillside every week, for the pleasure of the thing.",
+      "visible": [
+        "has_country_flag = zin_shared_giant_holds_stone_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_giant_holds_tip_stone_awake\n\tNOT = { zin_shared_giant_holds_sleepers_deep = yes }\n}"
+      ],
+      "complete_effect": [
+        "if = {\n\tlimit = { has_war = no }\n\tzin_shared_giant_holds_neighbours_stone = yes\n\tarmy_experience = 5\n\tcustom_effect_tooltip = zin_kind_giant_holds_tip_stone_warn\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_giant_holds_stone_first }\n\t\tadd_political_power = 25\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_stone_first\n\t}\n\telse_if = {\n\t\tlimit = { has_country_flag = zin_shared_giant_holds_stone_warned }\n\t\tadd_political_power = 10\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_stone_warned\n\t}\n}\nelse = {\n\tif = {\n\t\tlimit = {\n\t\t\tNOT = { has_idea = zin_shared_giant_holds_stones_in_hand }\n\t\t\tOR = {\n\t\t\t\tNOT = { has_country_flag = zin_shared_giant_holds_stone_answers }\n\t\t\t\tNOT = { zin_shared_giant_holds_sleepers_some = yes }\n\t\t\t}\n\t\t}\n\t\tzin_shared_giant_holds_tenure_stones_in_hand_90 = yes\n\t}\n\tarmy_experience = 5\n\tcustom_effect_tooltip = zin_kind_giant_holds_tip_stone_volley\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_giant_holds_slide_set }\n\t\tarmy_experience = 5\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_stone_slide\n\t}\n\tif = {\n\t\tlimit = {\n\t\t\thas_country_flag = zin_shared_giant_holds_stone_answers\n\t\t\tzin_shared_giant_holds_sleepers_some = yes\n\t\t}\n\t\tzin_shared_giant_holds_sleep_lighter = yes\n\t\tzin_shared_giant_holds_tenure_stone_answers_90 = yes\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_stone_rouse\n\t}\n}"
+      ],
+      "days_remove": 90,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 15\n\tOR = {\n\t\toriginal_tag = MAS\n\t\toriginal_tag = HAP\n\t}\n\thas_war = no\n}",
+        "modifier = {\n\tadd = 40\n\tOR = {\n\t\toriginal_tag = MAS\n\t\toriginal_tag = HAP\n\t}\n\thas_war = yes\n}",
+        "modifier = {\n\tadd = 20\n\tOR = {\n\t\toriginal_tag = ORN\n\t\toriginal_tag = BUU\n\t\toriginal_tag = ESI\n\t}\n\thas_war = yes\n\thas_country_flag = zin_shared_giant_holds_toll_open\n}",
+        "modifier = {\n\tfactor = 0\n\tOR = {\n\t\toriginal_tag = ORN\n\t\toriginal_tag = BUU\n\t\toriginal_tag = ESI\n\t}\n\thas_war = no\n}",
+        "modifier = {\n\tfactor = 0.5\n\thas_political_power < 50\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_giant_holds_keep_the_high_ground",
+      "icon": "GFX_idea_zin_snow_peak",
+      "name": "Keep the High Ground",
+      "cost": 50,
+      "desc": "The stone giants shut themselves into the fast in the crag, and the ice giants go out on the glacier to count what it has carried off. Each kind keeps to the ground it was born on, and neither is fond of being asked why.",
+      "visible": [
+        "OR = {\n\thas_country_flag = zin_shared_giant_holds_fast_open\n\thas_country_flag = zin_shared_giant_holds_ice_cairns\n}"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_giant_holds_tip_ground\n\tOR = {\n\t\tAND = {\n\t\t\thas_country_flag = zin_shared_giant_holds_fast_open\n\t\t\thas_war = yes\n\t\t}\n\t\thas_country_flag = zin_shared_giant_holds_ice_cairns\n\t}\n}"
+      ],
+      "complete_effect": [
+        "if = {\n\tlimit = { has_country_flag = zin_shared_giant_holds_fast_open }\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_giant_holds_fast_holds }\n\t\tzin_shared_giant_holds_tenure_fast_manned_120 = yes\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_fast_holds\n\t}\n\telse = {\n\t\tzin_shared_giant_holds_tenure_fast_manned_90 = yes\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_fast_manned\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_giant_holds_deep_hall }\n\t\tzin_shared_giant_holds_sleep_deeper = yes\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_fast_deep\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_giant_holds_speaking_stone }\n\t\tzin_shared_giant_holds_neighbours_loaf = yes\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_fast_stroke\n\t}\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_giant_holds_ice_cairns }\n\tcountry_event = { id = zin_shared_giant_holds.5 }\n\tadd_political_power = 25\n\tcustom_effect_tooltip = zin_kind_giant_holds_tip_ice_walk\n\tif = {\n\t\tlimit = {\n\t\t\thas_country_flag = zin_shared_giant_holds_ice_hunt\n\t\t\tNOT = { has_idea = zin_shared_giant_holds_full_larder }\n\t\t}\n\t\tzin_shared_giant_holds_tenure_full_larder_90 = yes\n\t\tadd_manpower = 100\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_ice_hunt\n\t}\n}"
+      ],
+      "days_remove": 365,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 50\n\thas_country_flag = zin_shared_giant_holds_fast_open\n\tzin_shared_giant_holds_cairns_few = yes\n}",
+        "modifier = {\n\tadd = 30\n\thas_country_flag = zin_shared_giant_holds_fast_open\n\thas_war = yes\n}",
+        "modifier = {\n\tadd = 40\n\thas_country_flag = zin_shared_giant_holds_ice_cairns\n}",
+        "modifier = {\n\tfactor = 0.5\n\thas_political_power < 100\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_giant_holds_send_the_count",
+      "icon": "GFX_idea_zin_scroll_sealed",
+      "name": "Send the Count",
+      "cost": 25,
+      "desc": "The count of the halls is cut in stone, and the keepers must decide each time who is shown it. Some realms send a copy to every neighbour and wait to be corrected; some turn the reader away at the door with a cheese.",
+      "visible": [
+        "has_country_flag = zin_shared_giant_holds_counts_joined"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_giant_holds_tip_count_settled\n\tOR = {\n\t\thas_country_flag = zin_shared_giant_holds_count_shared\n\t\thas_country_flag = zin_shared_giant_holds_count_closed\n\t}\n}"
+      ],
+      "complete_effect": [
+        "if = {\n\tlimit = { has_country_flag = zin_shared_giant_holds_count_shared }\n\tzin_shared_giant_holds_neighbours_judged = yes\n\tcustom_effect_tooltip = zin_kind_giant_holds_tip_count_sent\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_giant_holds_field_opened }\n\t\tadd_political_power = 25\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_count_field\n\t}\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_shared_giant_holds_count_closed }\n\tadd_stability = 0.05\n\tadd_political_power = 25\n\tcustom_effect_tooltip = zin_kind_giant_holds_tip_count_kept\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_giant_holds_field_closed }\n\t\tadd_war_support = 0.05\n\t\tcustom_effect_tooltip = zin_kind_giant_holds_tip_count_fieldc\n\t}\n}"
+      ],
+      "days_remove": 180,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\thas_country_flag = zin_shared_giant_holds_count_shared\n}",
+        "modifier = {\n\tadd = 30\n\thas_country_flag = zin_shared_giant_holds_count_closed\n}",
+        "modifier = {\n\tfactor = 0.5\n\thas_political_power < 50\n}"
+      ]
+    }
+  ]
+}

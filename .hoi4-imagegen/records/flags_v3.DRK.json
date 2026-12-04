@@ -1,0 +1,721 @@
+{
+  "asset_id": "flags_v3.DRK",
+  "family": "flag",
+  "generated_at": "2026-11-28T12:41:20Z",
+  "last_install": {
+    "approval_id": "apr-d08bd7bc379db38c",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/DRK.tga",
+        "pixels_sha256": "bedcff705e2790c3c64788b01346fb8476346cf815897f2a3002bfbeec8f0829",
+        "sha256": "71ed22122c2f5bf5022dfe37e9b1576bd9181baf77acad39def8d0eb013d45ec"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/DRK.tga",
+        "pixels_sha256": "830e73ab9008ed3179c605c82630ee1b5dd70fa41ebbd03cbf8763563f7909e5",
+        "sha256": "b060e875b2909d34ac02fde7ee411fbff28d23cdc5894b034ee78fd8e22fe51e"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/DRK.tga",
+        "pixels_sha256": "365f408037441bbdb3fa937f61caac8bd44bad9d9088b4b1715c580f5c5cb14c",
+        "sha256": "37a825a21e1e2be3e56615176b48c32a51d0550d527ee3d767663814b3e7d653"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.DRK-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.DRK",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "b8f86dee2fe36f54a1f46b558bbde2504488886713b295c17058728d9200c3d7",
+        "plan_id": "plan-b8f86dee2fe36f54",
+        "provider": "chatgpt_login"
+      },
+      "hash": "588494dda93bf68077171d12f36b0c3077af162fe1f0aaac24dec5c89734b05e",
+      "kind": "plan_created",
+      "prev": "cc17f0fa2e25a9033f219e2a43b374afc541298fef034c9001a4bc5c44c2a457",
+      "seq": 27645,
+      "ts": "2026-11-27T16:00:23Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.DRK",
+      "data": {
+        "asset_id": "flags_v3.DRK",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-DRK-v1",
+        "job_id": "job-86589c80857f",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Wild flag of Doldes, a realm of Caravan princes of the Measure, painted in the manner of Sogdian and Sasanian silk banners with streamers (6th-8th century). Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. The flag: A dull-gold field with a broad scale-red border of pearl roundels in the Sasanian silk manner. One large black round-arched gateway with its two doors standing open, and in the arch a scale-red star of eight points..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "55523905c96806a5731cf2b15239114be263cab223e68a74fadc486141f9f8a7",
+        "template": {
+          "asset": "DRK",
+          "asset_id": "flags_v3.DRK",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-DRK-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "b8f86dee2fe36f54a1f46b558bbde2504488886713b295c17058728d9200c3d7",
+          "plan_id": "plan-b8f86dee2fe36f54",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "388e9c948e75b5783b94fabdd74d0fe28dc8c33cefbec0d5045b0d6eebfa4464",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/zafarnama_1436_china_campaign.jpg",
+              "role": "style_anchor",
+              "sha256": "2d9fb5f1d60f975f884c2c47a97a7412ba9910c0ddf04b6edb0bdbad62e0f862"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/zafarnama_1533_amlu_khan.jpg",
+              "role": "style_anchor",
+              "sha256": "1d44235123bcce9d399f43552ff24948ae295b315c9d1f941419a9740df4e2bc"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/mongol_banner_redraw_c1310.png",
+              "role": "style_anchor",
+              "sha256": "d5408fd94d45ed253a80999ec61e6449eb713244cdedd791c54ee94bacd87a95"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f022.jpg",
+              "role": "style_anchor",
+              "sha256": "947fb8c49de5ccb776300644b24c4560b43386429293f315d7ffb92b0c315adf"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f053.jpg",
+              "role": "style_anchor",
+              "sha256": "60fcb3c1bbbb3f793f9817eaeca7af53df1b359c2bc86a3bedce8a4461b7a0e1"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_flag_c1490_1701_redraw.png",
+              "role": "style_anchor",
+              "sha256": "aa2dbcb3ab8c0426892ee38f16f139824fcd93a2ea811d3d5653ff37497c640d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/golden_horde_catalan_1375.png",
+              "role": "style_anchor",
+              "sha256": "9a60b92828ca782f74ca99117544cfced8f94909c611be33f3fb1aeb059b98c1"
+            }
+          ],
+          "request_hash": "55523905c96806a5731cf2b15239114be263cab223e68a74fadc486141f9f8a7",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "176e90a3b5032f82a04ec7f4ff342fbe7e877b48fb474334b270d23fdc4d4b61",
+      "kind": "job_intent",
+      "prev": "1caf0497d6b0b3b91a2fc792c21dad931a7c7cb5689a415014b54cf794ecda67",
+      "seq": 27648,
+      "ts": "2026-11-27T16:00:29Z"
+    },
+    {
+      "artifact_id": "flags_v3.DRK-v1",
+      "asset_id": "flags_v3.DRK",
+      "data": {
+        "asset": "DRK",
+        "asset_id": "flags_v3.DRK",
+        "candidate_id": "flags_v3.DRK-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": true,
+        "idempotency_key": "flags_v3-DRK-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: medium; image background: transparent; image output_format: png; revised prompt: Create exactly one wide rectangular national flag, flat straight-on, filling image edge-to-edge, no margins, no pole, no folds, no background. Medieval-fantasy flag painted like a 6th–8th century Sogdian / Sasanian silk banner as depicted in lively period manuscript art: heraldic stylization, hand-drawn fine variable-weight outlines, flat rich pigments with only subtle painted modeling, crisp readable shapes, not vector clip-art. Field is entirely dull warm gold. A broad scale-red border runs continuously along all four edges, decorated with a repeating row of large pale-gold pearl roundels in Sasanian silk ornament style; keep border substantial and clearly visible. Centered in the field is a large black round-arched gateway, a bold silhouette with two doors swung open outward, the doors visibly distinct at left and right and framed by the arch. Within the arch opening is one large scale-red eight-pointed star, clear and centered. Gateway and star are both large and legible even as a tiny flag icon. Composition balanced, simple and iconic yet richly hand-painted in period style. Use only dull gold, scale red, black, and small pale-gold pearl details; no other field colors, no grey, no holes or transparent gaps. Full rectangle with straight edges, no cut or streamers, no lettering, no watermark, no texture, no damage.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/DRK-v1.png",
+        "pixels_sha256": "072000e88679b953deb2b175d2e37d3a61882ba052aba0b9b4285400dec45be5",
+        "plan_hash": "b8f86dee2fe36f54a1f46b558bbde2504488886713b295c17058728d9200c3d7",
+        "plan_id": "plan-b8f86dee2fe36f54",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "388e9c948e75b5783b94fabdd74d0fe28dc8c33cefbec0d5045b0d6eebfa4464",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_0798cdf905396f72016b09a91f155087d29123d3b23a989348",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/zafarnama_1436_china_campaign.jpg",
+            "role": "style_anchor",
+            "sha256": "2d9fb5f1d60f975f884c2c47a97a7412ba9910c0ddf04b6edb0bdbad62e0f862"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/zafarnama_1533_amlu_khan.jpg",
+            "role": "style_anchor",
+            "sha256": "1d44235123bcce9d399f43552ff24948ae295b315c9d1f941419a9740df4e2bc"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/mongol_banner_redraw_c1310.png",
+            "role": "style_anchor",
+            "sha256": "d5408fd94d45ed253a80999ec61e6449eb713244cdedd791c54ee94bacd87a95"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f022.jpg",
+            "role": "style_anchor",
+            "sha256": "947fb8c49de5ccb776300644b24c4560b43386429293f315d7ffb92b0c315adf"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f053.jpg",
+            "role": "style_anchor",
+            "sha256": "60fcb3c1bbbb3f793f9817eaeca7af53df1b359c2bc86a3bedce8a4461b7a0e1"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_flag_c1490_1701_redraw.png",
+            "role": "style_anchor",
+            "sha256": "aa2dbcb3ab8c0426892ee38f16f139824fcd93a2ea811d3d5653ff37497c640d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/golden_horde_catalan_1375.png",
+            "role": "style_anchor",
+            "sha256": "9a60b92828ca782f74ca99117544cfced8f94909c611be33f3fb1aeb059b98c1"
+          }
+        ],
+        "request_hash": "55523905c96806a5731cf2b15239114be263cab223e68a74fadc486141f9f8a7",
+        "sha256": "36e1fe2466e43b79e94007f4b54b83287d0d89b3d9b1ede615bdb8e7c67b45a2",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 12134,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 302,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 12436
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "de0fb69a633781836b1b5eb4a576cb246edfe0a5a6e19eef5534c4d67312c2fa",
+      "kind": "generated",
+      "prev": "5dbc656ba04d81a8ea99fd03c251395b91331886d1fae0d3bd0609b40f1a9bf8",
+      "seq": 27769,
+      "ts": "2026-11-27T16:03:30Z"
+    },
+    {
+      "artifact_id": "flags_v3.DRK-v1",
+      "asset_id": "flags_v3.DRK",
+      "data": {
+        "candidate_id": "flags_v3.DRK-v1",
+        "job_id": "job-86589c80857f",
+        "outcome": "completed"
+      },
+      "hash": "3c2381af5bfdc06942e28c9d782a1c23b45c8bb46e7ceda8379df06d91c4138e",
+      "kind": "job_ended",
+      "prev": "de0fb69a633781836b1b5eb4a576cb246edfe0a5a6e19eef5534c4d67312c2fa",
+      "seq": 27770,
+      "ts": "2026-11-27T16:03:30Z"
+    },
+    {
+      "artifact_id": "flags_v3.DRK-v1-p1",
+      "asset_id": "flags_v3.DRK",
+      "data": {
+        "artifact_id": "flags_v3.DRK-v1-p1",
+        "asset_id": "flags_v3.DRK",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/DRK-v1-p1_medium.png",
+            "pixels_sha256": "830e73ab9008ed3179c605c82630ee1b5dd70fa41ebbd03cbf8763563f7909e5",
+            "sha256": "7d8445b395f2fcb91d683213617ec42a09092b848ed7f9fd85f15f01da99f7bd",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/DRK-v1-p1_small.png",
+            "pixels_sha256": "365f408037441bbdb3fa937f61caac8bd44bad9d9088b4b1715c580f5c5cb14c",
+            "sha256": "e1d2ad0da2986f0550365b32c330fefe974d83e05ca6137ceb24aa0355cc4351",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/DRK-v1-p1.png",
+        "pixels_sha256": "bedcff705e2790c3c64788b01346fb8476346cf815897f2a3002bfbeec8f0829",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "5d7848b7de428b3fbc42b40c6d29c40e7195a87cbe6c26093066d1f0b8e28333",
+              "name": "flag_ladder",
+              "output_sha256": "bedcff705e2790c3c64788b01346fb8476346cf815897f2a3002bfbeec8f0829"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "0a6c57c9fd3ff69d4975760c71feacf7761d13176ab47b464f41e3cbd396a6ab",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.DRK-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "072000e88679b953deb2b175d2e37d3a61882ba052aba0b9b4285400dec45be5",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "5d7848b7de428b3fbc42b40c6d29c40e7195a87cbe6c26093066d1f0b8e28333",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "2b4675c87f6fdfaeb50874b42336a84b6b7fe8ed9041dc3a43b2f58095035dfd",
+      "kind": "processed",
+      "prev": "e282815d2b0fc1a98a892ee803517e5c04279568084e06920d1a3bee3eb516a8",
+      "seq": 30168,
+      "ts": "2026-11-27T17:03:35Z"
+    },
+    {
+      "artifact_id": "flags_v3.DRK-v1-p1",
+      "asset_id": "flags_v3.DRK",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "hue_yellow",
+                  "z": 3.686
+                },
+                {
+                  "dimension": "edge_density",
+                  "z": 2.672
+                },
+                {
+                  "dimension": "lab_b_mean",
+                  "z": 1.146
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.227
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.23, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "42df30b173d98fd23d88a7dcda1860e0d1212f316841a3dbc07cf8bdb58d6320",
+        "status": "pass",
+        "target": "flags_v3.DRK-v1-p1",
+        "warnings": 0
+      },
+      "hash": "b7da8fe47d6ec919ac96fa598d5d9f07b8cbf0aee4f6426e6db9e587bff4f19e",
+      "kind": "validated",
+      "prev": "5ae40906c3e73854d5d8a586c61242f27db880202e976753dcfe305b60a832d2",
+      "seq": 30172,
+      "ts": "2026-11-27T17:03:41Z"
+    },
+    {
+      "artifact_id": "flags_v3.DRK-v1-p1",
+      "asset_id": "flags_v3.DRK",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "42df30b173d98fd23d88a7dcda1860e0d1212f316841a3dbc07cf8bdb58d6320",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_DRK-v1-p1-preview-v1.png",
+        "sheet_sha256": "0386b78b53c49594c023003bf2508fdaa5c0524c1768022acfd1dd796c193f7d",
+        "target": "flags_v3.DRK-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "d516dbf1cc4d80a9bc28996fcde5185d7c05d60fe34909e38cff4c1637e5a8d4",
+      "kind": "previewed",
+      "prev": "47dfedfe57d991f5064a657dbc1395a5ba6a8334367f7d1640f0cb296b538fe6",
+      "seq": 38601,
+      "ts": "2026-11-27T20:27:42Z"
+    },
+    {
+      "artifact_id": "flags_v3.DRK-v1-p1",
+      "asset_id": "flags_v3.DRK",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-52b5f08599b0dcca",
+        "family": "flag",
+        "notes": "flags v3, page check passed",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "42df30b173d98fd23d88a7dcda1860e0d1212f316841a3dbc07cf8bdb58d6320",
+        "target": "flags_v3.DRK-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "3892c1dcd51e05fbb51235b138e9ea07b0d2bad32206b69999cf9802bea1c32e",
+      "kind": "reviewed",
+      "prev": "d516dbf1cc4d80a9bc28996fcde5185d7c05d60fe34909e38cff4c1637e5a8d4",
+      "seq": 38602,
+      "ts": "2026-11-27T20:27:46Z"
+    },
+    {
+      "artifact_id": "flags_v3.DRK-v1-p1",
+      "asset_id": "flags_v3.DRK",
+      "data": {
+        "approval_id": "apr-52b5f08599b0dcca",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/DRK.tga",
+            "pixels_sha256": "bedcff705e2790c3c64788b01346fb8476346cf815897f2a3002bfbeec8f0829",
+            "sha256": "71ed22122c2f5bf5022dfe37e9b1576bd9181baf77acad39def8d0eb013d45ec"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/DRK.tga",
+            "pixels_sha256": "830e73ab9008ed3179c605c82630ee1b5dd70fa41ebbd03cbf8763563f7909e5",
+            "sha256": "b060e875b2909d34ac02fde7ee411fbff28d23cdc5894b034ee78fd8e22fe51e"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/DRK.tga",
+            "pixels_sha256": "365f408037441bbdb3fa937f61caac8bd44bad9d9088b4b1715c580f5c5cb14c",
+            "sha256": "37a825a21e1e2be3e56615176b48c32a51d0550d527ee3d767663814b3e7d653"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.DRK-v1-p1"
+      },
+      "hash": "d9c4c2d91aae2baef6be88c83a1b71a0209555390488136dafb76d6be69d139d",
+      "kind": "installed",
+      "prev": "d5b65b490a48ac21a050a6a2f7c81efff35904b6fd10281dd251f6f13f5b7e24",
+      "seq": 38694,
+      "ts": "2026-11-27T20:29:43Z"
+    },
+    {
+      "artifact_id": "flags_v3.DRK-v1-p1",
+      "asset_id": "flags_v3.DRK",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "42df30b173d98fd23d88a7dcda1860e0d1212f316841a3dbc07cf8bdb58d6320",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_DRK-v1-p1-preview-v2.png",
+        "sheet_sha256": "0386b78b53c49594c023003bf2508fdaa5c0524c1768022acfd1dd796c193f7d",
+        "target": "flags_v3.DRK-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "06dd8ad7752207ed6136fc2ffb6e5dcd9b7ee35f42b629cd3d15a88db5a3225c",
+      "kind": "previewed",
+      "prev": "599c95b05f89d323a4ae2f64f9ba9505c35584aac1eead39de442e91abdc0a49",
+      "seq": 52304,
+      "ts": "2026-11-28T12:37:51Z"
+    },
+    {
+      "artifact_id": "flags_v3.DRK-v1-p1",
+      "asset_id": "flags_v3.DRK",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-d08bd7bc379db38c",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "42df30b173d98fd23d88a7dcda1860e0d1212f316841a3dbc07cf8bdb58d6320",
+        "target": "flags_v3.DRK-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "105d4d2fed84bd2c92f2512db814bb3fbedc9c3a804b1df4ce6dd382ac381fae",
+      "kind": "reviewed",
+      "prev": "06dd8ad7752207ed6136fc2ffb6e5dcd9b7ee35f42b629cd3d15a88db5a3225c",
+      "seq": 52305,
+      "ts": "2026-11-28T12:37:53Z"
+    },
+    {
+      "artifact_id": "flags_v3.DRK-v1-p1",
+      "asset_id": "flags_v3.DRK",
+      "data": {
+        "approval_id": "apr-d08bd7bc379db38c",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/DRK.tga",
+            "pixels_sha256": "bedcff705e2790c3c64788b01346fb8476346cf815897f2a3002bfbeec8f0829",
+            "sha256": "71ed22122c2f5bf5022dfe37e9b1576bd9181baf77acad39def8d0eb013d45ec"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/DRK.tga",
+            "pixels_sha256": "830e73ab9008ed3179c605c82630ee1b5dd70fa41ebbd03cbf8763563f7909e5",
+            "sha256": "b060e875b2909d34ac02fde7ee411fbff28d23cdc5894b034ee78fd8e22fe51e"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/DRK.tga",
+            "pixels_sha256": "365f408037441bbdb3fa937f61caac8bd44bad9d9088b4b1715c580f5c5cb14c",
+            "sha256": "37a825a21e1e2be3e56615176b48c32a51d0550d527ee3d767663814b3e7d653"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.DRK-v1-p1"
+      },
+      "hash": "1a7fc436f6e16ea0301666adaccb7e529e384aec6d923e57b2875d6e372687d6",
+      "kind": "installed",
+      "prev": "755ed9acd9a1c152b347178ae911dcfe7ace3bc35c6c538a5d16459d351aaa29",
+      "seq": 52321,
+      "ts": "2026-11-28T12:41:20Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

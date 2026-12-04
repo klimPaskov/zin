@@ -1,0 +1,907 @@
+{
+  "asset_id": "flags_v3.TAM",
+  "family": "flag",
+  "generated_at": "2026-11-28T20:52:49Z",
+  "last_install": {
+    "approval_id": "apr-2019f9d8d288dfb4",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/TAM.tga",
+        "pixels_sha256": "2e4dfa4129a6ef58a2d2e274500f0f2f1c905dba139ff15c3685cd788ab1df39",
+        "sha256": "95f76415e92d59bbd3c5d169dd0fb0291bcc35a6dcda7485653bfff58ea61392"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/TAM.tga",
+        "pixels_sha256": "3740fed2b000745f269bba486ac6e4eb8cc4500fcfe19537cab17a78e6a315eb",
+        "sha256": "49965c574b13502d101e44e4fc500be47cb21fd2786de68e0c8eada45034b113"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/TAM.tga",
+        "pixels_sha256": "72800abf3f73b782fd9adc0d0b426aa49438ac56f2d68ad06af48f30924a629b",
+        "sha256": "c98ca274e78dca1b05da9408a4f149180144d5f3149c258499b98648626ba65b"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.TAM-v2-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.TAM",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "c83b1d250f85445bdb030044af8fde5b2688f4542bcf7386d9771606fc1fb91f",
+        "plan_id": "plan-c83b1d250f85445b",
+        "provider": "chatgpt_login"
+      },
+      "hash": "fc0e3fa6396282a23003f5386e6302b7e5e08a6dcdcb6067dd530dc966a9b2e9",
+      "kind": "plan_created",
+      "prev": "82751c6108b3c3fbf33271de3238a11d4e7d5c48b6d4f1d7ff977ae1339368e9",
+      "seq": 46694,
+      "ts": "2026-11-27T23:23:12Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.TAM",
+      "data": {
+        "asset_id": "flags_v3.TAM",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-TAM-v1",
+        "job_id": "job-351132bfd1b9",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Wild flag of Tamoyyan, a realm of streimai, painted in the manner of Dong Son bronze-drum friezes, the streimai manner as at Nipalawun, with the stick-chart of Pacific wayfinders. Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. Paint flat, even colours exactly as named, edge to edge: no glow, halo, light rays or vignette, no darkening toward the edges, and no black where the flag names another colour. The flag: Deep tide-slate field with a broad bronze border of linked rings; a great cream wayfinder's star of eight points, a loop of cord-green knotted at its centre. Its field is exactly as named, flat and even out to every edge: Deep tide-slate field with a broad bronze border of linked rings.\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "697bb95dbad342420e74747a01e9737925a55aab78c8b4daf3bd5d5f3cff21ac",
+        "template": {
+          "asset": "TAM",
+          "asset_id": "flags_v3.TAM",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-TAM-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "c83b1d250f85445bdb030044af8fde5b2688f4542bcf7386d9771606fc1fb91f",
+          "plan_id": "plan-c83b1d250f85445b",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "5b944c01971e39e982a7c26cb56c8424805b8a325f32748c56bd6dc400ade624",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/scottish_lion_banner_manuscript.jpg",
+              "role": "style_anchor",
+              "sha256": "e304ac6166fe2d14c7fed7fc3f01ff4e4d5b7264ae1b9e4c32d66c3ce94afc3d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/bayeux_norse_ship_scene06.png",
+              "role": "style_anchor",
+              "sha256": "3dc28590a7cf2015c0b732566955cccb93fda5460ac24b5864a9892748eee4ce"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/oseberg_textile_drawing.jpg",
+              "role": "style_anchor",
+              "sha256": "3d03a69976c1877d7b7ebf824e786dd8d82c791564e89aa9fc0bb391af048667"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_13r.jpg",
+              "role": "style_anchor",
+              "sha256": "0b9a3db47dd9a21ef9f4da8e7edb4ca0e9c43207f5f6b02271f4d42a038db2e1"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_2v.jpg",
+              "role": "style_anchor",
+              "sha256": "13fc07304f404125e456242500ac4f0ecd0c70f756cf2606eebde457a95c544f"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_6v.jpg",
+              "role": "style_anchor",
+              "sha256": "de89660f40286a39b6bb2be5b8498d423fe5c7a4aa258a8a1b2871efb4c1fb1c"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_9v.jpg",
+              "role": "style_anchor",
+              "sha256": "66bb5b41c04080ed69f12ea59152f771571d8a8e4dad1ee59c2fba96359d43fa"
+            }
+          ],
+          "request_hash": "697bb95dbad342420e74747a01e9737925a55aab78c8b4daf3bd5d5f3cff21ac",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "49130299eab082be34c07f7e896ca11713190f78fabb8566ac11b367da3b3f81",
+      "kind": "job_intent",
+      "prev": "fe9025dd52c2335aa364b2e97dfc575b96a9533c6f617298bfb4d2badc0fa9a0",
+      "seq": 46700,
+      "ts": "2026-11-27T23:23:15Z"
+    },
+    {
+      "artifact_id": "flags_v3.TAM-v1",
+      "asset_id": "flags_v3.TAM",
+      "data": {
+        "asset": "TAM",
+        "asset_id": "flags_v3.TAM",
+        "candidate_id": "flags_v3.TAM-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": true,
+        "idempotency_key": "flags_v3-TAM-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: medium; image background: transparent; image output_format: png; revised prompt: Create exactly one national flag image, full wide 3:2 rectangle, straight-on flat graphic filling edge to edge, no surroundings. Deep tide-slate field (dark blue-green slate, uniform exact flat color) with broad bronze border around all four edges made of clearly linked repeating rings, Dong Son bronze-drum frieze inspired geometric/spiral ornament. Central charge: a very large cream eight-point wayfinder star, symmetric eight-point compass star with prominent long cardinal points and shorter diagonal points, outlined in lively fine dark bronze hand-drawn strokes and restrained ancient ornamental linework. At the exact center, a distinct loop of cord-green cord tied into a clear compact knot, visually readable over star center, with small looping ends. Both star and knotted cord large and bold enough to read at 41x26. Rich flat named colors only: deep tide-slate field, warm bronze border and line accents, pale cream star, cord-green knot. Heraldic manuscript/roll-of-arms painting blended with Dong Son bronze-drum frieze visual style: lively hand-drawn outlines varying in weight, stylized engraved geometric motifs, flat even color, crisp silhouette, rich saturated colors. No gradients, glow, halo, rays, vignette, edge darkening, grey, black fill, cloth folds, texture, shadow, pole, frame, margin, text, letters, symbols beyond ring border and star/knot. Flag edges perfectly rectangular, border and field cover every pixel.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/TAM-v1.png",
+        "pixels_sha256": "21046943ef5655cc49f362253a0c17692187e0e139f36bb739315a763a2d8836",
+        "plan_hash": "c83b1d250f85445bdb030044af8fde5b2688f4542bcf7386d9771606fc1fb91f",
+        "plan_id": "plan-c83b1d250f85445b",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "5b944c01971e39e982a7c26cb56c8424805b8a325f32748c56bd6dc400ade624",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_06ebb924d6f94ef3016b0a10f1f9f487d2be8d61bb8744df0d",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/scottish_lion_banner_manuscript.jpg",
+            "role": "style_anchor",
+            "sha256": "e304ac6166fe2d14c7fed7fc3f01ff4e4d5b7264ae1b9e4c32d66c3ce94afc3d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/bayeux_norse_ship_scene06.png",
+            "role": "style_anchor",
+            "sha256": "3dc28590a7cf2015c0b732566955cccb93fda5460ac24b5864a9892748eee4ce"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/oseberg_textile_drawing.jpg",
+            "role": "style_anchor",
+            "sha256": "3d03a69976c1877d7b7ebf824e786dd8d82c791564e89aa9fc0bb391af048667"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_13r.jpg",
+            "role": "style_anchor",
+            "sha256": "0b9a3db47dd9a21ef9f4da8e7edb4ca0e9c43207f5f6b02271f4d42a038db2e1"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_2v.jpg",
+            "role": "style_anchor",
+            "sha256": "13fc07304f404125e456242500ac4f0ecd0c70f756cf2606eebde457a95c544f"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_6v.jpg",
+            "role": "style_anchor",
+            "sha256": "de89660f40286a39b6bb2be5b8498d423fe5c7a4aa258a8a1b2871efb4c1fb1c"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_9v.jpg",
+            "role": "style_anchor",
+            "sha256": "66bb5b41c04080ed69f12ea59152f771571d8a8e4dad1ee59c2fba96359d43fa"
+          }
+        ],
+        "request_hash": "697bb95dbad342420e74747a01e9737925a55aab78c8b4daf3bd5d5f3cff21ac",
+        "sha256": "6960a9b41e4bcc6d1c60ed8bc6ba4b6fc2d5e0454a5fd9f1e27cb97483d5ce1e",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 7538,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 319,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 7857
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "3a41cb32a3a9967f4ac085a6caf1334df5e3e499d66bcbec87aef1c29d1e2347",
+      "kind": "generated",
+      "prev": "0b87907b7aee367362b468b5b4a8ab9a69b1d827da7fe6f9fe752a9427528533",
+      "seq": 46826,
+      "ts": "2026-11-27T23:26:26Z"
+    },
+    {
+      "artifact_id": "flags_v3.TAM-v1",
+      "asset_id": "flags_v3.TAM",
+      "data": {
+        "candidate_id": "flags_v3.TAM-v1",
+        "job_id": "job-351132bfd1b9",
+        "outcome": "completed"
+      },
+      "hash": "eed3370798b8be7c5057830ebe18f3472cc1cb196ae978fa171d7a0b59f24ac2",
+      "kind": "job_ended",
+      "prev": "3a41cb32a3a9967f4ac085a6caf1334df5e3e499d66bcbec87aef1c29d1e2347",
+      "seq": 46827,
+      "ts": "2026-11-27T23:26:26Z"
+    },
+    {
+      "artifact_id": "flags_v3.TAM-v1-p1",
+      "asset_id": "flags_v3.TAM",
+      "data": {
+        "artifact_id": "flags_v3.TAM-v1-p1",
+        "asset_id": "flags_v3.TAM",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/TAM-v1-p1_medium.png",
+            "pixels_sha256": "7a5ced79d79c04ad33a5657c8f6e3613152c2f81361330973108204cb2f429be",
+            "sha256": "e143325f0b974b1da1496ef6be9e67ef900db0fa3289c4c0319c57c3c8441aaf",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/TAM-v1-p1_small.png",
+            "pixels_sha256": "83ba94eeebcc39756b326b77c0fa3fc9e375db4f721db307b64802ee50aef5d1",
+            "sha256": "3d24ad9d69f2cb94bd18dbd9181aedc31a7eaf967be94e4fa71c2fd12c3c6f87",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/TAM-v1-p1.png",
+        "pixels_sha256": "4c09b8bdc2c36dc4a60cbc5543b87eea64f4ec9fb2b0a626c38ffe28324baebb",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "49122fe60905069fab305b91d32f978d00ce3889f65a9d2182d967dbe985a795",
+              "name": "flag_ladder",
+              "output_sha256": "4c09b8bdc2c36dc4a60cbc5543b87eea64f4ec9fb2b0a626c38ffe28324baebb"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "ad6f050f88bcac72e00e8ff02f60657528c950807544311a56fdf73eb1b03873",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.TAM-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "21046943ef5655cc49f362253a0c17692187e0e139f36bb739315a763a2d8836",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "49122fe60905069fab305b91d32f978d00ce3889f65a9d2182d967dbe985a795",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "82addce52733f3bd69f1f3f34175ff41129845ea1dacd7420942ceba5ce01047",
+      "kind": "processed",
+      "prev": "819371ac3b8269c0de31180c7c5f3f13d85d9370eb341d75c84daecad1ef258f",
+      "seq": 46836,
+      "ts": "2026-11-27T23:26:28Z"
+    },
+    {
+      "artifact_id": "flags_v3.TAM-v1-p1",
+      "asset_id": "flags_v3.TAM",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "edge_density",
+                  "z": 3.431
+                },
+                {
+                  "dimension": "hue_yellow",
+                  "z": 2.921
+                },
+                {
+                  "dimension": "lab_l_mean",
+                  "z": -1.444
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.316
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.32, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "0d315e5d6caf4fc4d53e57472a193ff81f041645451e06f2ff68bbfbf4bb0d8f",
+        "status": "pass",
+        "target": "flags_v3.TAM-v1-p1",
+        "warnings": 0
+      },
+      "hash": "31b0e563ee66c8fbaf4598933980df73e7982338176ce19ee82c0eecf89b54c6",
+      "kind": "validated",
+      "prev": "230d6b10e20bbd949e3642b124bb95256f6b30f038e2cfde1849d74f33e25e2a",
+      "seq": 46847,
+      "ts": "2026-11-27T23:26:37Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.TAM",
+      "data": {
+        "asset_id": "flags_v3.TAM",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": true,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-TAM-edit1",
+        "job_id": "job-4af61e096f3d",
+        "model": "gpt-6-luna",
+        "prompt": "Edit the first image. Repaint the whole field of this flag as a clear tide-slate field with a broad bronze border of linked rings: one flat, even colour exactly as named, the same right up to every edge and border. No glow, halo, light rays, shadow, vignette, darkening, gradient, smoke or blur anywhere in the field. Keep the charges and any border exactly as drawn, crisp and flat-coloured. Flat heraldic colour like a painted medieval banner.\nKeep everything else exactly as it is: the same subject, composition, style, palette and background.\n\nThe result must still meet these requirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "137d3c4ec6a4f4fb972a7fd401b04ab2179f662f62d41d32a4d02990a079a080",
+        "template": {
+          "asset": "TAM",
+          "asset_id": "flags_v3.TAM",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-TAM-edit1",
+          "model": "gpt-6-luna",
+          "note": "edit: Repaint the whole field of this flag as a clear tide-slate field with a broad bronze border of linked rings: one flat, even colour exactly as named, the same right up to every edge and border. No glow, halo, light rays, shadow, vignette, darkening, gradient, smoke or blur anywhere in the field. Keep the charges and any border exactly as drawn, crisp and flat-coloured. Flat heraldic colour like a painted medieval banner.",
+          "parent": "flags_v3.TAM-v1",
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "c83b1d250f85445bdb030044af8fde5b2688f4542bcf7386d9771606fc1fb91f",
+          "plan_id": "plan-c83b1d250f85445b",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "f3e116c6f5625659cbb90ce2182faa4c8be9a11ac9b57459924d797ca9073c5d",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "previous_candidate",
+              "path": "docs/assets/flags_v3/source_png/TAM-v1.png",
+              "role": "edit_target",
+              "sha256": "6960a9b41e4bcc6d1c60ed8bc6ba4b6fc2d5e0454a5fd9f1e27cb97483d5ce1e"
+            }
+          ],
+          "request_hash": "137d3c4ec6a4f4fb972a7fd401b04ab2179f662f62d41d32a4d02990a079a080",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "f1aa699638f13195fa49d7cee5922a54a6b6bbbf8f9e1ddaa40f533146d49a63",
+      "kind": "job_intent",
+      "prev": "a6754d10936623d6c5ca103fda781c4101bb804386c1d169a0ec2b389bebe414",
+      "seq": 48248,
+      "ts": "2026-11-28T00:04:15Z"
+    },
+    {
+      "artifact_id": "flags_v3.TAM-v2",
+      "asset_id": "flags_v3.TAM",
+      "data": {
+        "asset": "TAM",
+        "asset_id": "flags_v3.TAM",
+        "candidate_id": "flags_v3.TAM-v2",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-TAM-edit1",
+        "model": "gpt-6-luna",
+        "note": "edit: Repaint the whole field of this flag as a clear tide-slate field with a broad bronze border of linked rings: one flat, even colour exactly as named, the same right up to every edge and border. No glow, halo, light rays, shadow, vignette, darkening, gradient, smoke or blur anywhere in the field. Keep the charges and any border exactly as drawn, crisp and flat-coloured. Flat heraldic colour like a painted medieval banner.; ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: medium; image background: opaque; image output_format: png; revised prompt: Edit the supplied flag image, preserving the exact composition and all drawn motifs. Repaint ONLY the interior field inside the broad linked-ring border as a single perfectly uniform tide-slate solid color (a clear muted blue-slate / tide-slate, consistent flat heraldic paint), perfectly even all the way to the inner edges of the border and surrounding charges. Remove all existing brown/grey atmospheric shading, gradients, glow, halo, rays, shadows, vignette, darkening, smoke, and blur from the field. Keep the broad bronze border of linked rings exactly as drawn, and keep the central large eight-point cream star with brown linework, green interlaced knot, bird details and all ornaments exactly as drawn, crisp and flat-colored. Maintain flat heraldic painted medieval banner style. The flag remains one straight-on full-bleed rectangular cloth filling the entire image edge-to-edge, no margin, pole, frame, ground, or shadow. Preserve original aspect ratio and all forms, details, colors except replacing the whole field with uniform tide-slate. No grey patches, gaps, holes, or other field colors.",
+        "parent": "flags_v3.TAM-v1",
+        "path": "docs/assets/flags_v3/source_png/TAM-v2.png",
+        "pixels_sha256": "bf8db0c649f8c412755a825a5140d98fc8bd841e2000b7a0493a73f32525a956",
+        "plan_hash": "c83b1d250f85445bdb030044af8fde5b2688f4542bcf7386d9771606fc1fb91f",
+        "plan_id": "plan-c83b1d250f85445b",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "f3e116c6f5625659cbb90ce2182faa4c8be9a11ac9b57459924d797ca9073c5d",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_0fa6a707961c9cc5016b0a1a800dbc87d290f88bfa833b7eeb",
+        "references": [
+          {
+            "origin": "previous_candidate",
+            "path": "docs/assets/flags_v3/source_png/TAM-v1.png",
+            "role": "edit_target",
+            "sha256": "6960a9b41e4bcc6d1c60ed8bc6ba4b6fc2d5e0454a5fd9f1e27cb97483d5ce1e"
+          }
+        ],
+        "request_hash": "137d3c4ec6a4f4fb972a7fd401b04ab2179f662f62d41d32a4d02990a079a080",
+        "sha256": "3a599a1903c209bdfe7c2126733bcc31a66ce9ca0c62abbba0574fddbe57d7e5",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 4553,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 245,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 4798
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 2
+      },
+      "hash": "3f94000eafebf0b037a0be7fe331b261dd9ec927c6f4e8e371793dfd5914516d",
+      "kind": "edited",
+      "prev": "1a3501f7cd5366571f594cf7a7aa9eba8d2aceb1b109bd7b87e1be752e9a38b7",
+      "seq": 48284,
+      "ts": "2026-11-28T00:05:44Z"
+    },
+    {
+      "artifact_id": "flags_v3.TAM-v2",
+      "asset_id": "flags_v3.TAM",
+      "data": {
+        "candidate_id": "flags_v3.TAM-v2",
+        "job_id": "job-4af61e096f3d",
+        "outcome": "completed"
+      },
+      "hash": "8ea550d7ce1172fa5a3328c0bccc85aa2217f4bab53beda0dd024d4a5c4224d8",
+      "kind": "job_ended",
+      "prev": "3f94000eafebf0b037a0be7fe331b261dd9ec927c6f4e8e371793dfd5914516d",
+      "seq": 48285,
+      "ts": "2026-11-28T00:05:44Z"
+    },
+    {
+      "artifact_id": "flags_v3.TAM-v2-p1",
+      "asset_id": "flags_v3.TAM",
+      "data": {
+        "artifact_id": "flags_v3.TAM-v2-p1",
+        "asset_id": "flags_v3.TAM",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/TAM-v2-p1_medium.png",
+            "pixels_sha256": "3740fed2b000745f269bba486ac6e4eb8cc4500fcfe19537cab17a78e6a315eb",
+            "sha256": "972a54a9dc6ce284253ac435c94cacafbd0a73a7e007190aa738a1ede44eaef1",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/TAM-v2-p1_small.png",
+            "pixels_sha256": "72800abf3f73b782fd9adc0d0b426aa49438ac56f2d68ad06af48f30924a629b",
+            "sha256": "3d22b203a275e93e57e5e66031eed59e57d094b6a5f6dc37f237be2aaddeb843",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/TAM-v2-p1.png",
+        "pixels_sha256": "2e4dfa4129a6ef58a2d2e274500f0f2f1c905dba139ff15c3685cd788ab1df39",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "bf8db0c649f8c412755a825a5140d98fc8bd841e2000b7a0493a73f32525a956",
+              "name": "flag_ladder",
+              "output_sha256": "2e4dfa4129a6ef58a2d2e274500f0f2f1c905dba139ff15c3685cd788ab1df39"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "f918303783e8ff54a4fbd92f3f23405148620b08fd5476f8ef131b16783f05a6",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.TAM-v2",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "bf8db0c649f8c412755a825a5140d98fc8bd841e2000b7a0493a73f32525a956",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "bf8db0c649f8c412755a825a5140d98fc8bd841e2000b7a0493a73f32525a956",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "c8ac4a55dd932973d8f885d4c333a995424beb7877045cc93526a277a6d9399b",
+      "kind": "processed",
+      "prev": "8ea550d7ce1172fa5a3328c0bccc85aa2217f4bab53beda0dd024d4a5c4224d8",
+      "seq": 48286,
+      "ts": "2026-11-28T00:05:46Z"
+    },
+    {
+      "artifact_id": "flags_v3.TAM-v2-p1",
+      "asset_id": "flags_v3.TAM",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "hue_yellow",
+                  "z": 2.503
+                },
+                {
+                  "dimension": "edge_density",
+                  "z": 1.699
+                },
+                {
+                  "dimension": "lab_l_std",
+                  "z": -1.37
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.027
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.03, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "aff25d4231f1ef8f9b8f2ee21c75cc7e40394a2a273653baee6fc2d830a32014",
+        "status": "pass",
+        "target": "flags_v3.TAM-v2-p1",
+        "warnings": 0
+      },
+      "hash": "b42cff059c4204f4fd758ce758820741fbc2a397b1625fec6915244ae45cf7e5",
+      "kind": "validated",
+      "prev": "c8ac4a55dd932973d8f885d4c333a995424beb7877045cc93526a277a6d9399b",
+      "seq": 48287,
+      "ts": "2026-11-28T00:05:53Z"
+    },
+    {
+      "artifact_id": "flags_v3.TAM-v2-p1",
+      "asset_id": "flags_v3.TAM",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark"
+        ],
+        "sha256": "aff25d4231f1ef8f9b8f2ee21c75cc7e40394a2a273653baee6fc2d830a32014",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_TAM-v2-p1-preview-v1.png",
+        "sheet_sha256": "38ccccbfe2ac405ceb6a90c2b796c32a417e584d9fb5aedc7bbd17401a4c8496",
+        "target": "flags_v3.TAM-v2-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "1944101f94a4882250e442465362ca719bb27794328f8f5e4d8eccd58e350e0f",
+      "kind": "previewed",
+      "prev": "b7e2540c6cf95381594da3b8de1e88102f846129f24766e937a750f6ef241552",
+      "seq": 55193,
+      "ts": "2026-11-28T20:48:17Z"
+    },
+    {
+      "artifact_id": "flags_v3.TAM-v2-p1",
+      "asset_id": "flags_v3.TAM",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-2019f9d8d288dfb4",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "aff25d4231f1ef8f9b8f2ee21c75cc7e40394a2a273653baee6fc2d830a32014",
+        "target": "flags_v3.TAM-v2-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "9680819f150a2c600331a53bc0f4d0ae15df188e0d20c4544635fbbb1b365c3a",
+      "kind": "reviewed",
+      "prev": "1944101f94a4882250e442465362ca719bb27794328f8f5e4d8eccd58e350e0f",
+      "seq": 55194,
+      "ts": "2026-11-28T20:48:20Z"
+    },
+    {
+      "artifact_id": "flags_v3.TAM-v2-p1",
+      "asset_id": "flags_v3.TAM",
+      "data": {
+        "approval_id": "apr-2019f9d8d288dfb4",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/TAM.tga",
+            "pixels_sha256": "2e4dfa4129a6ef58a2d2e274500f0f2f1c905dba139ff15c3685cd788ab1df39",
+            "sha256": "95f76415e92d59bbd3c5d169dd0fb0291bcc35a6dcda7485653bfff58ea61392"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/TAM.tga",
+            "pixels_sha256": "3740fed2b000745f269bba486ac6e4eb8cc4500fcfe19537cab17a78e6a315eb",
+            "sha256": "49965c574b13502d101e44e4fc500be47cb21fd2786de68e0c8eada45034b113"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/TAM.tga",
+            "pixels_sha256": "72800abf3f73b782fd9adc0d0b426aa49438ac56f2d68ad06af48f30924a629b",
+            "sha256": "c98ca274e78dca1b05da9408a4f149180144d5f3149c258499b98648626ba65b"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.TAM-v2-p1"
+      },
+      "hash": "d76b192ecadb62b35d717051917099d9b87177fb909091a1c173ed0a3e4ba3dd",
+      "kind": "installed",
+      "prev": "a7d6275cdf7167fe12ace4f1f536b33fa997ffcd53b88f0ddc262122c9ad2fb9",
+      "seq": 55210,
+      "ts": "2026-11-28T20:52:48Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

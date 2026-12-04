@@ -1,0 +1,162 @@
+{
+ "about": "The event window, layout C (interface round 3, K156; the lead chose C and approved its composition on 15 November 2026: docs/plans/interface_r3/RESUME.md). One carved walnut body drawn as one picture (an edit of the approved composition with the title, the painting, the text and the tablets taken out), cut to the window's size by modules/ui_event_window.mjs; the layout of interface/eventwindow.gui (modules/ui_dialogs.mjs EVENT_WINDOW) follows the body's parts as measured at that size. Positions are in the window's own pixels, on the 4 px grid of the design system, measured on the body at 944 x 464.",
+ "sheets": {
+  "body": "ui/event/k156_event_window_body.png"
+ },
+ "window": {
+  "size": [
+   944,
+   464
+  ],
+  "anchor": "CENTER_UP",
+  "top": 140,
+  "about": "hung from the top centre under the top bar and the age strip (the strip is right-aligned at y 95 to 133 since K174; the window starts 7 px under it so it never covers the strip)"
+ },
+ "title": {
+  "at": [
+   248,
+   24
+  ],
+  "size": [
+   448,
+   24
+  ],
+  "plate": [
+   206,
+   19,
+   533,
+   32
+  ]
+ },
+ "minimize": {
+  "at": [
+   704,
+   24
+  ],
+  "about": "inside the title plate at its right end (the build 13 capture showed it floating on the frame left of the plate)"
+ },
+ "picture": {
+  "at": [
+   40,
+   72
+  ],
+  "size": [
+   420,
+   352
+  ],
+  "recess": [
+   34,
+   70,
+   431,
+   354
+  ],
+  "fit": {
+   "opening": [
+    33,
+    69,
+    433,
+    355
+   ],
+   "band": 12,
+   "about": "owner answer 214: the painting's recess in the body art (inside its gilt bead, x 33 to 466, y 69 to 424) is larger than the 420 x 352 picture, so a dark strip showed at the left (7 px), the right (6) and the top (3). The build draws the frame's band (12 px round the opening) pulled in onto the picture's box, so the bead meets the picture on every side; the picture stays unscaled."
+  }
+ },
+ "vellum": {
+  "at": [
+   508,
+   80
+  ],
+  "size": [
+   400,
+   124
+  ],
+  "sheet": [
+   484,
+   71,
+   409,
+   142
+  ],
+  "textWidth": 376,
+  "margins": "the parchment's reading field runs from x 492 to 905 (measured on the owner-stage render of 23 November 2026). The text box starts 16 px in (x 508, clear of the vellum's corner pins, which a text at 504 touched) and wraps at 376 px, so it ends at 884; the kit's text slider (ui_kit.mjs TEXT_SCROLLBAR, 18 px), which the engine draws at the text box's right edge when the text is longer than the box, stands from 884 to 902, inside the parchment's right edge (owner answer 219). The 4 px narrower wrap puts 69 descriptions over the seven lines instead of 65 (C:/zui/width_cmp.mjs on 23 November 2026)",
+  "scrollbar": "the kit's text slider (zin_kit_text_slider, a plain scrollbarType: a text box takes no extendedScrollbarType, L13) on Description, at the text box's right edge, x 884 to 902",
+  "field": [
+   492,
+   905
+  ]
+ },
+ "options": {
+  "at": [
+   496,
+   224
+  ],
+  "slot": [
+   400,
+   36
+  ],
+  "height": 40,
+  "max": 5,
+  "centred": "owner answer 219 (move the buttons up, so there is room for more): the list starts directly under the text plate at the kit's gap (gap, 8 px under the plate's foot: y 256 under the tall plate, which ends at 248; 224 under the short one, which ends at 216), and the tablets stand at a 36 px pitch (the 40 px tablet's walnut rims meet), so five options end on the frame's inner foot (y 440) and a sixth needs a taller window. Across, the column's centre is the right panel's (owner answer 214): the panel runs from the picture frame's gilt (x 467) to the window frame's (x 923), centre 695, and the 400 px slot at x 496 centres the tablet on it to the 4 px grid.",
+  "about": "the options grid sits in bottom_Window, which the engine places right under midsection (the vellum container): its position in bottom_Window is options.at less the vellum container's bottom, so it lands at options.at while the description fits the vellum and moves down with a longer one; the picture sits in bottom_Window too, the only window where the engine binds event_picture (the fifteenth build's error.log), at picture.at less the same bottom, a negative y that lands it in its seat",
+  "panel": [
+   467,
+   923,
+   440
+  ],
+  "gap": 8
+ },
+ "vellumGround": {
+  "at": [
+   480,
+   68
+  ],
+  "size": [
+   436,
+   148
+  ],
+  "about": "the kit vellum (GFX_zin_kit_vellum, sized) laid over the body's painted vellum and its painted scrollbar track: the engine draws its own scrollbar only when the text needs it"
+ },
+ "descriptionScroll": {
+  "on": false,
+  "about": "the trial of the twentieth build (the lead, 17 November 2026): on, Description lies in a scroll container (zin_event_text) inside midsection at the vellum's size with the kit scrollbar, so a text longer than the vellum scrolls if the engine finds Description one level down; off, Description has the vellum's fixed height directly in midsection (8416ffa62), which keeps the window still but may cut a longer text. If the capture shows no description, set this off and rebuild"
+ },
+ "description": {
+  "font": "vic_22",
+  "about": "the reading face of the kit (kit.md: reading text on vellum is vic_22, ZIN's Alegreya at 22 px)"
+ },
+ "matte": {
+  "threshold": 28,
+  "about": "the black ground of the generated body reached from its border made transparent, so nothing shows round the carved frame"
+ },
+ "descriptionDirect": {
+  "on": false,
+  "about": "the trial of the twenty-second build (the lead, 18 November 2026, after the twenty-first build showed a second event pushed out of its frame by its long text): on, Description is a direct child of the event window at the vellum's place and size with the base game's plain text scrollbar (standardtext_slider, a scrollbarType: L13), and midsection holds no text, so it never grows and bottom_Window never moves; the base news window keeps its Description there. Outcomes (kit.md, The event description trial): the text shown and scrolling, keep; the placeholder Long text here! again, the engine does not find Description as a direct child of this window, switch off; the text shown but cut at the vellum, keep the place and decide on a budget"
+ },
+ "descriptionSlider": {
+  "on": true,
+  "about": "the trial of the twenty-third build (the lead, 18 November 2026, after the twenty-second build showed the placeholder again: eventwindow.gui (line 60): Could not find \"Description\" in window midsection, so the engine looks for Description in midsection and nowhere else): on, Description lies directly in midsection at the vellum's height with the base game's plain text scrollbar on the text box itself (standardtext_slider, a scrollbarType: L13), and midsection has the vellum's fixed size with no scrollbar of its own; off, the fixed-height form of 8416ffa62 (fixedsize, the kit scrollbar on midsection). Outcomes: the text shown and scrolling, keep; the text shown but cut at the vellum, the text budget and the seven-line form go to the owner"
+ },
+ "tall": {
+  "on": true,
+  "vellum": [
+   400,
+   156
+  ],
+  "vellumGround": [
+   436,
+   180
+  ],
+  "options": [
+   496,
+   256
+  ],
+  "about": "seven lines of the reading face instead of five (the owner's line budget, K196: \"Seven lines\", 18 November 2026; the lead's option c): the vellum 32 px taller and the options 32 px lower"
+ },
+ "descriptionPad": {
+  "on": true,
+  "lines": 7,
+  "line": 22,
+  "seatLines": 4,
+  "seatBottom": 190,
+  "about": "The form of the twenty-fourth build (the lead, 18 November 2026, after the twenty-third build: the engine places bottom_Window, with the picture and the options, by the description's real height, line by line, and maxHeight bounds it; d27, four lines, put the picture in its seat, d28, five lines, put it a line lower). On: every event description is padded at build time to the vellum's line count (lines, the reading face's line in px: line) with trailing line breaks (modules/event_text_pad.mjs), the Description's maxHeight is that count of lines, and the window is laid out for it: bottom_Window sits lines - seatLines lines lower than the text of seatLines lines put it (EVENT_BOTTOM), so the picture and the options keep their seats for every text. A text over the count is bounded by maxHeight and scrolls. Outcomes for the capture (kit.md, The event description trial): a short text and a five-line text with the picture in its seat; the long event in its seat with its text scrolling; two events open with nothing hanging under the front one. If trailing line breaks do not count toward the height, short texts show the picture high. seatBottom (the twenty-third build, d27, with the 124 px vellum at y 80): the y of bottom_Window at which a text of seatLines lines put the picture in its seat. The engine places bottom_Window by the text's real height, not by the vellum's declared size, so the seat is a measured place: EVENT_BOTTOM is seatBottom and a line for every line over seatLines, whatever height the vellum is given (the tall form, K196: seven lines). The captures of 4 December 2026 (build 6eb06749b, two events) showed picture and options 14 px high with seatBottom 204: the engine placed bottom_Window at 256, not 270, so the seat is 190."
+ }
+}

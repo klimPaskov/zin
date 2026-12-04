@@ -1,0 +1,32 @@
+schema = 1
+name = "zin_people_looks"
+description = "ZIN peoples lane, full figure (owner answers 231, 263, 266): one full-bleed full-body painting per request, the people's own anatomy and bone plan first, in the painted medieval-fantasy manner; the portrait is cropped from it. Concept pictures only (raw candidates, never installed)."
+
+[families.gui_texture]
+look = "A painted medieval-fantasy picture: an oil painting with the gravity and craft of the Northern Renaissance old masters and of classic hand-painted fantasy illustration: rich deep colour, strong chiaroscuro, visible brushwork, weighty, believable forms; never a modern digital painting, never a smooth CG or game-art finish, never cartoon, caricature or film make-up."
+form = [
+    "One full-bleed painting filling the whole tall {w}x{h} canvas edge to edge, showing one single figure whole from the top of its head (with every horn, ear, crest or helm) to its feet, standing in its own place; the figure centred, filling about four fifths of the height, the top of the head about one twentieth of the height below the top edge, the face turned toward the viewer and clearly lit, so that a portrait can be cropped from the head and shoulders.",
+    "The anatomy of the people named in the brief comes first: its own skull, muzzle or face, teeth, nose, eyes, ears, skin or hide, neck, build, limbs and proportions, drawn as a real creature of its own kind. Never a human body or head plan with features added; with the ears, tusks and colour covered, nothing human is left.",
+    "Behind the figure is the people's own place named in the brief, painted with real depth, weather and light; tiny men, trees or buildings show the size where the brief asks for it.",
+    "Dramatic motivated light from the source named in the brief, warm against cool, a rim of light separating the figure from the background.",
+    "Clothing, armour and ornament belong to a medieval world (wool, linen, fur, hide, leather, mail, iron, bronze, gold, bone), worn and used; none where the people wears none.",
+    "An invented individual: no real person, no actor and no named character from books, films or games is recreated; reference pictures show anatomy, finish and gear only.",
+]
+negative = [
+    "a human face or human head plan with ears, tusks, horns or colour added",
+    "a human expression (a smile, a wink, a frown)",
+    "a tongue stuck out of the mouth",
+    "modern clothing or objects",
+    "a smooth digital painting, a CG render, a game-art or trading-card finish",
+    "a cartoon, caricature, toy or cute look",
+    "World of Warcraft style, bright green skin",
+    "a head-and-shoulders or half-length portrait instead of the whole figure",
+    "text, letters, numbers, runes or writing",
+    "watermark or signature",
+    "a frame, border, panel or split picture",
+    "a second main figure in front",
+    "a cropped head, horns, feet or weapon",
+]
+
+[families.gui_texture.processing]
+fill_canvas = true

@@ -1,0 +1,367 @@
+{
+  "note": "Noris's tree rework (docs/plans/noris_rework/plan.md, approved by the lead under owner answer 286 on 28 November 2026; restructure_addendum.md of 4 December 2026 under answer 401). Tuning of the mechanics written by modules/noris_rework.mjs: the Gourd and the Lance (a balance of power), the Oath of the Wells, the Under-Channels, and the decisions and missions of plan section 15. Every number here is proposed and set by the AI probability audit where it weighs.",
+  "gourd": {
+    "id": "zin_gourd_and_lance",
+    "category": "zin_noris_cat_gourd",
+    "prefix": "zin_gourd",
+    "start": 0.2,
+    "push": {
+      "tool": 0.05,
+      "focus_small": 0.1,
+      "focus_large": 0.15,
+      "focus_jump": 0.2
+    },
+    "name": "The Gourd and the Lance",
+    "desc": "The Gourd-Bearers keep the oath and fill the gourd only for a just war. The riders press the roads and the wells. The Well-Keeper's hall leans to the side he hears.",
+    "left": {
+      "key": "gourd",
+      "id": "zin_gourd_side_gourd",
+      "art": "handshake_oath",
+      "name": "The Gourd"
+    },
+    "right": {
+      "key": "lance",
+      "id": "zin_gourd_side_lance",
+      "art": "camel_rider",
+      "name": "The Lance"
+    },
+    "ranges": [
+      {
+        "id": "zin_gourd_withheld",
+        "key": "withheld",
+        "side": "left",
+        "min": -1,
+        "max": -0.6,
+        "name": "The Gourd Withheld",
+        "modifier": {
+          "justify_war_goal_time": 0.5,
+          "stability_factor": 0.05,
+          "war_support_factor": -0.1
+        }
+      },
+      {
+        "id": "zin_gourd_bearers_word",
+        "key": "bearers_word",
+        "side": "left",
+        "min": -0.6,
+        "max": -0.2,
+        "name": "The Bearers' Word",
+        "modifier": {
+          "stability_factor": 0.05,
+          "war_support_factor": -0.05
+        }
+      },
+      {
+        "id": "zin_gourd_filled",
+        "key": "filled",
+        "side": null,
+        "min": -0.2,
+        "max": 0.2,
+        "name": "The Gourd Filled",
+        "modifier": {
+          "stability_factor": 0.02,
+          "war_support_factor": 0.02
+        }
+      },
+      {
+        "id": "zin_gourd_riders_roads",
+        "key": "riders_roads",
+        "side": "right",
+        "min": 0.2,
+        "max": 0.6,
+        "name": "The Riders' Roads",
+        "modifier": {
+          "justify_war_goal_time": -0.15,
+          "war_support_factor": 0.05
+        }
+      },
+      {
+        "id": "zin_gourd_unsheathed",
+        "key": "unsheathed",
+        "side": "right",
+        "min": 0.6,
+        "max": 1,
+        "name": "The Lance Unsheathed",
+        "modifier": {
+          "justify_war_goal_time": -0.3,
+          "war_support_factor": 0.1,
+          "stability_factor": -0.05
+        }
+      }
+    ],
+    "crisis": {
+      "bearers_roads": -10,
+      "quarrel_accord_monthly": -1,
+      "quarrel_pay_pp": 75,
+      "quarrel_pay_accord": 5,
+      "unjust_war_accord": -15,
+      "unjust_war_stability": -0.05
+    }
+  },
+  "wells": {
+    "open_supplies": 0.2,
+    "lidded_supplies": 0.3,
+    "taken_accord": 3,
+    "lid_crisis_accord": -40,
+    "lid_crisis_days": 365,
+    "lidder_opinion": -30,
+    "break_lid": {
+      "pp": 25,
+      "xp": 25,
+      "cooldown": 60
+    },
+    "open_well": {
+      "pp": 50,
+      "accord": 3,
+      "cooldown": 180
+    },
+    "strike_caravans": {
+      "xp": 25,
+      "road_loss": -5,
+      "arms": 100,
+      "cooldown": 60
+    },
+    "water_judges": {
+      "pp": 50,
+      "lean": 10,
+      "cooldown": 365,
+      "shelter_lean": 50
+    },
+    "treaty_mission_days": 1825,
+    "treaty_kept_road": 10,
+    "treaty_road": 20,
+    "water_money_days": 365,
+    "dry_days": 365,
+    "desert_raids": {
+      "pp": 25,
+      "accord": 2,
+      "cooldown": 90
+    },
+    "cisterns": {
+      "pp": 50,
+      "days": 365,
+      "cooldown": 365,
+      "supplies": 0.15
+    }
+  },
+  "channels": {
+    "thirst_days": 120,
+    "thirst": {
+      "local_supplies_for_controller": -0.5,
+      "attrition_for_controller": 0.3,
+      "local_org_regain": -0.5,
+      "army_speed_factor_for_controller": -0.1
+    },
+    "guarded": {
+      "local_supplies": 0.1,
+      "local_intel_to_enemies": -0.5
+    },
+    "cut": {
+      "pp": 25,
+      "manpower": 1000,
+      "cooldown": 120
+    },
+    "guard": {
+      "pp": 50,
+      "days": 365,
+      "cooldown": 365
+    },
+    "mend": {
+      "pp": 50,
+      "accord": 2,
+      "cooldown": 120,
+      "tithe_less": 10
+    },
+    "map_channels": {
+      "pp": 35,
+      "cooldown": 365,
+      "days": 365
+    }
+  },
+  "hall": {
+    "fill_gourd": {
+      "pp": 50,
+      "accord": -10,
+      "days": 365,
+      "support": 0.05,
+      "cooldown": 365
+    },
+    "bearers_ride": {
+      "pp": 35,
+      "road": 5,
+      "days": 180,
+      "cooldown": 180
+    },
+    "tent_moot": {
+      "pp": 50,
+      "accord": 10,
+      "grievance_days": 365,
+      "grievance_win": 5,
+      "grievance_lose": -10,
+      "cooldown": 365,
+      "ai_accord": 60
+    },
+    "muster": {
+      "accord": -5,
+      "max": 4,
+      "cooldown": 365
+    },
+    "decree_levies": {
+      "pp": 50,
+      "accord": -8,
+      "cooldown": 365
+    },
+    "seal_accord_monthly": -0.1,
+    "moot_accord_monthly": 0.2,
+    "moot_vote": {
+      "pp": 25,
+      "stability": 0.03,
+      "accord": 3,
+      "cooldown": 180
+    },
+    "indigo_audit": {
+      "pp": 50,
+      "accord": -3,
+      "pp_back": 100,
+      "cooldown": 365
+    },
+    "gourd_council": {
+      "pp": 25,
+      "stability": 0.02,
+      "cooldown": 180
+    }
+  },
+  "sands": {
+    "charter_oasis": {
+      "pp": 75,
+      "manpower": 2000,
+      "cooldown": 180,
+      "core_years": 5
+    },
+    "turns_way": {
+      "pp": 50,
+      "days": 365
+    },
+    "night_passage": {
+      "pp": 25,
+      "days": 90
+    },
+    "gold_heap": {
+      "days": 365,
+      "gold": 200,
+      "kaar_chance": 40,
+      "kaar_manpower": 2000,
+      "cooldown": 365
+    },
+    "sulphur": {
+      "pp": 40,
+      "cooldown": 365
+    },
+    "dig_well": {
+      "pp": 50,
+      "cooldown": 120
+    },
+    "night_war": {
+      "pp": 25,
+      "xp": 10,
+      "cooldown": 180
+    }
+  },
+  "roads": {
+    "road_oath": {
+      "pp": 100,
+      "rivalry": -30,
+      "road": 5,
+      "cooldown": 730
+    },
+    "toll_war": {
+      "pp": 40,
+      "road": -5,
+      "rivalry": 5,
+      "cooldown": 90
+    },
+    "taqqal": {
+      "pp": 50,
+      "cooldown": 365,
+      "war_days": 180
+    },
+    "caravan_escort": {
+      "pp": 30,
+      "road": 3,
+      "cooldown": 120
+    },
+    "great_caravan": {
+      "pp": 75,
+      "days": 120,
+      "road": 8,
+      "return_pp": 100,
+      "cooldown": 365
+    },
+    "undercut": {
+      "pp": 40,
+      "road": 5,
+      "rivalry": 5,
+      "cooldown": 120
+    },
+    "dig_road_wells": {
+      "pp": 100,
+      "cooldown": 730
+    },
+    "taqqal_lean": 10
+  },
+  "riders": {
+    "camels": {
+      "manpower": 3000,
+      "mounts": 300,
+      "times": 3,
+      "cooldown": 180
+    },
+    "march_wells": {
+      "days": 365,
+      "pp": 50,
+      "cooldown": 365,
+      "mods": {
+        "local_supplies": 0.1,
+        "local_org_regain": 0.1
+      }
+    },
+    "ride": {
+      "pp": 25,
+      "xp": 15,
+      "cooldown": 120,
+      "sand_road": 5
+    }
+  },
+  "temples": {
+    "borrow": {
+      "pp": 150,
+      "footholds": 1,
+      "cooldown": 365
+    },
+    "watch_priests": {
+      "pp": 50,
+      "footholds": -1,
+      "cooldown": 180
+    }
+  },
+  "fifth": {
+    "governorate_pp": 75,
+    "salt_project_days": 365,
+    "sell_salt_pp": 300,
+    "share_salt_pp": 50,
+    "governors": {
+      "pp": 75,
+      "lean": 10
+    },
+    "take_governorate": {
+      "pp": 75,
+      "cooldown": 180
+    },
+    "thunder_salt_pp": 100,
+    "keep_salt": {
+      "pp": 50,
+      "xp": 25,
+      "war_support": 0.03
+    }
+  }
+}

@@ -1,0 +1,1929 @@
+{
+ "about": "Focus badges (K159; docs/plans/zin-art/icon_families.md). Written by tools/content/art/focus-badges-data.mjs; do not edit. families: the frame families, each with frame variants that the cells of one sheet take in turn, so no family repeats one plaque. materials: the stuff a people makes the same forms of (men use the family metals). bans: every emblem of our world that no badge may show, written into the style pack and every brief. trees: the family of each branch, keyed by the branch head focus (a focus takes the family of the nearest head up its first-prerequisite chain). Read by tools/content/modules/focus_art.mjs (badge-pack, plan, badge-briefs).",
+ "look": "painted dark-fantasy grand-strategy national focus badges, hand-painted in oils and a little worn: deep bevelled frames of aged metal, stone, wood or horn with real depth and shadow, matte rather than polished, rich but not glossy colour, warm light from the upper left",
+ "families": {
+  "war": {
+   "name": "WAR",
+   "palette": "blackened iron and bronze; crimson, steel-blue or rust core",
+   "variants": [
+    "a kite shield of blackened iron with a bronze rim, two crossed spears behind it jutting out past the rim, small pennants on the spears",
+    "a heater shield of blackened iron hung on two crossed lances, their steel heads jutting above its top corners",
+    "a heater shield on two crossed notched swords, a battered war-horn hung across its top",
+    "a tall pavise shield between two short pennants on poles, a chain looped across its foot",
+    "a broad shield of riveted iron plates under a crest of an open-faced iron helm with cheek-guards and a tall white horsehair plume",
+    "a tall pointed arch of blackened iron spear-shafts lashed together, a bronze spearhead at its peak and two axes crossed at its foot"
+   ],
+   "round": []
+  },
+  "court": {
+   "name": "COURT",
+   "palette": "bright worn gold; deep red, royal blue or deep green core",
+   "variants": [
+    "a crowned cartouche of gilded scrollwork with curling leaves and a blank gold ribbon across its foot",
+    "a high throne-back arch of carved gilded wood, plain round knobs on its two posts and a smooth rounded top with no crest, its seat cushion as the foot",
+    "a seal-shield under a small crown, two tasselled cords hanging from its sides",
+    "a lozenge flanked by two hanging banners on a gilded bar, a small crown on the bar",
+    "an oval mirror-frame of gilded leaves under a coronet of points",
+    "a squared gilded panel with corner rosettes and a canopy of drapery above it"
+   ],
+   "round": [
+    4
+   ]
+  },
+  "old": {
+   "name": "OLD POWERS",
+   "palette": "weathered stone, moss and silver; night-blue or pale green core",
+   "variants": [
+    "a mossy lintel of two rough standing stones and a capstone, a band of worn silver set into the capstone",
+    "a pointed arch of two leaning rough standing stones meeting at the top, ivy and oak leaves growing over them",
+    "a squared weathered stone stele with a carved border, oak leaves sprouting at its two upper corners",
+    "a weathered stone doorway half sunk in earth, roots growing over its lintel",
+    "a carved standing stone slab with a hole through its top, ivy curling around it",
+    "a pair of ancient twisted roots arching over a pale stone"
+   ],
+   "round": []
+  },
+  "faith": {
+   "name": "FAITH (the House of the First Light, the Deliverer)",
+   "palette": "white dressed stone, pale gold and silver; soft blue or warm cream core",
+   "variants": [
+    "a deep lamp niche of smooth pale stone with a small hanging oil lamp at its apex and a plain carved stone ring in its vault",
+    "a tall pointed arch of pale dressed stone with twelve small brass lamps set along its curve, each with a tiny flame",
+    "a tall square lantern of pale gold bars with a flame at its crown",
+    "a smooth pale stone alcove with a shelf of candles at its foot and a plain carved stone ring in its vault",
+    "a pale stone gable like a shrine front, a row of small silver flames along its two slopes, a pale gold panel at its heart",
+    "an arched lamp niche whose small open door shows the flame inside"
+   ],
+   "round": []
+  },
+  "sea": {
+   "name": "TRADE AND SEA",
+   "palette": "tarred rope, weathered bronze and oak; sea-green, teal or ochre core",
+   "variants": [
+    "a shield-shaped frame of thick knotted tarred ship's rope over a bronze rim, an iron anchor across its foot",
+    "a ship's carved prow and stern-post rising at either side, a rope slung between them",
+    "a merchant's cartouche edged with stamped coins, a balance pan hanging at each side",
+    "a shield-shaped hull of tarred oak planks bound in bronze, a lantern hook at its top",
+    "a trader's strongbox lid with iron straps and a padlock, standing upright as a frame",
+    "a squared frame of two crossed oars and a furled sail on its yard, lashed together with rope"
+   ],
+   "round": []
+  },
+  "craft": {
+   "name": "CRAFT AND LAND",
+   "palette": "dark iron, copper and oak; russet or ochre core",
+   "variants": [
+    "a squared plaque of dark riveted iron with clipped corners, a smith's hammer and tongs crossed behind it jutting out at the sides",
+    "a pointed gable of two golden wheat and barley sheaves leaning together, bound with twine, with no leaves, fruit or berries",
+    "a squared frame of pegged oak beams with riveted copper corner plates, nothing hung from it",
+    "a plain iron bar frame bound to an oak beam, a pick and a shovel crossed behind it",
+    "a wooden yoke-frame with a plough share hung below it",
+    "a squared arch of cut stone blocks with a mason's mallet and chisel crossed behind"
+   ],
+   "round": []
+  },
+  "lore": {
+   "name": "LORE",
+   "palette": "silver, ivory and old vellum; deep blue, night-blue or slate-teal core",
+   "variants": [
+    "the blank pages of an open book fanned wide like wings behind a pointed arch of twisted silver wire set with one clear crystal",
+    "a tall scroll unrolled upright as the frame, its top and bottom ends curling forward, a plain wax seal at its foot",
+    "a tall carved ivory lectern frame set with three crystals, a quill crossed behind it",
+    "a stack of closed books as the foot of an arched reading frame of carved ivory"
+   ],
+   "round": []
+  },
+  "dark": {
+   "name": "DARK POWERS",
+   "palette": "blackened iron, old bone and verdigris; sickly pale green or ember-red core",
+   "variants": [
+    "a spiked arch of blackened iron thorns bound with old bone, shaped like a broken crown, chains hanging from its corners",
+    "a tall pointed gate of grave-iron bars with hanging chains and a cracked bone clasp at its foot",
+    "a jagged shard-frame of black glass and iron spikes",
+    "a barrow doorway of black stones with a bone lintel and grave-moss"
+   ],
+   "round": []
+  },
+  "far": {
+   "name": "FAR ROADS",
+   "palette": "pale horn, weathered leather and frost-silver; ice-blue or sand-gold core",
+   "variants": [
+    "a wide crest of two great curved pale horns above a worn leather strap, a small round brass boss at the top",
+    "two crossed walking staffs with a net of travelling cord strung between them, a small lantern hanging at one side",
+    "a weathered leather saddlebag flap as a frame, brass buckles at its foot, a walking staff behind it",
+    "a sand-scoured arch of bone tied with cloth strips, a small round brass boss set into its keystone"
+   ],
+   "round": []
+  }
+ },
+ "materials": {
+  "men": "",
+  "elves": "pale silver-grey grown wood, smooth and flowing, carved in low relief with oak and beech leaves",
+  "sun_elves": "gold leaf on pale polished stone, carved in low relief with long slender leaves",
+  "dwarves": "massive carved dark stone blocks with gold inlay and gold rivets",
+  "dwarf_goblins": "rough dark stone and crude brass rivets",
+  "giants": "rough-hewn grey boulders and lashed tree trunks",
+  "tiruun": "rough-hewn grey boulders and lashed tree trunks",
+  "groonar": "rough-hewn grey boulders and lashed tree trunks",
+  "orcs": "crude black iron and bone, lashed with hide",
+  "goblins": "crude black iron, scrap brass and bone, lashed with hide",
+  "the_dead": "bone and grave-iron, cold and unrotting",
+  "demons": "ember-cracked black glass and scorched iron",
+  "devils": "ember-cracked black glass and scorched iron",
+  "trolls": "rough timber and boulders lashed with rope",
+  "yeti": "blue ice and white fur bound with sinew",
+  "ents": "living bark and moss",
+  "tree_people": "living bark and moss",
+  "small_folk": "plain carved wood and copper",
+  "gnomes": "polished brass and small carved gemstones",
+  "mycids": "pale mushroom flesh and spore-dusted bark",
+  "dark_elves": "black stone and dark silver with pale crystals",
+  "kuthar": "grey barrow-stone and tarnished old gold, cold and still",
+  "nyelith": "pale salt-grey stone, bleached driftwood and faded silver, still and colourless",
+  "taxum": "plain grey stone and dark bound leather with dull brass corners",
+  "chalgwyn": "mossy river stones and pale carved wood, wet with spring water",
+  "arcanists": "fired red-brown clay with plain pressed patterns, bound with dark iron bands",
+  "chorwyn": "carved vine-wood and curled goat horn bound with ivy and wine-red cord",
+  "dunorar": "black forge iron with glowing red-hot bronze rivets and soot",
+  "esiroth": "tooled saddle leather and bright worn horse-brass",
+  "kaar": "dark wrought iron and sand-polished pale bronze plates, riveted",
+  "lumwen": "amber chitin and pale green glowing resin",
+  "rudthel": "black lacquer, dark garnet-red enamel and tarnished silver",
+  "rundhrem": "rough grey granite and raw copper ore",
+  "selaar": "pale antler bone and moss-green birch bark",
+  "shemaar": "sun-bleached sandstone and dull worn gold leaf",
+  "tzorrin": "grey veined marble and dark green-black bronze",
+  "tzurkan": "red clay brick and dark bronze bull horn",
+  "ulvkarn": "dark iron and moon-pale silver edged with grey wolf fur",
+  "ushkaal": "black spider-silk cord over dark jungle hardwood with green venom glass"
+ },
+ "bans": [
+  "a harp on any field",
+  "bunches of grapes or purple berries (purple cannot be cut from the magenta key)",
+  "a triskelion or triple spiral",
+  "a fleur-de-lis, even as a finial or crest on a frame",
+  "a scallop or fan shell, even as a crest or ornament on a frame (b050, b062 and b045: the sea and court frames grew scallop crests)",
+  "a ring of small stars or tokens on a blue field (a real flag)",
+  "a raised fist",
+  "a red disc on a white flag or pennant (a real flag)",
+  "a ship's spoked steering wheel (ships steer by tiller or steering-oar)",
+  "a Greek temple front of columns and a pediment",
+  "a hotel desk bell",
+  "a fisherman's yellow oilskin or sou'wester",
+  "a cross of any form",
+  "a crescent with a star",
+  "an eagle displayed or a double-headed eagle",
+  "a lion rampant on a shield",
+  "a shamrock",
+  "a thistle",
+  "a maple leaf",
+  "a hexagram",
+  "a pentagram",
+  "a hammer and sickle",
+  "a rising sun with rays as a flag",
+  "any real flag",
+  "a church gable or spire",
+  "a skull emblem",
+  "text, letters, numbers, runes or writing of any kind, even on ribbons, pages or banners"
+ ],
+ "subjectFamilies": [
+  {
+   "family": "court",
+   "match": "\\b(treasur\\w*|ledgers?|bankers?|exchequer|audit\\w*|coffers?|tax|taxes|mint|tribute)\\b"
+  },
+  {
+   "family": "craft",
+   "match": "\\b(forges?|anvils?|foundr\\w*|smiths?|smithies|mines?|mining|quarry|quarries|timber|lumber|sawmills?|kilns?|workshops?|ironworks)\\b"
+  }
+ ],
+ "trees": {
+  "aenor": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_golden_court": "court",
+    "sale_of_offices": "court",
+    "the_loyal_clergy": "faith",
+    "the_kings_war": "war",
+    "buy_the_captains": "war",
+    "treasury_of_war": "war",
+    "golden_king_reborn": "court",
+    "audit_treasury": "sea",
+    "great_lake_ports": "sea",
+    "royal_foundries": "craft",
+    "kingdoms_armouries": "craft",
+    "universities": "lore",
+    "middle_kingdom_concord": "court",
+    "common_army": "war",
+    "common_defence": "war",
+    "oaths_of_the_lost_cause": "war",
+    "scholars_of_the_cause": "lore",
+    "honorary_crowns": "court",
+    "the_kings_tasters": "court",
+    "temples_of_the_deliverer": "faith",
+    "king_without_a_house": "far",
+    "son_of_ein": "court",
+    "call_the_free_peoples": "war",
+    "retake_parim": "war",
+    "the_people_choose": "court",
+    "light_of_glo": "old",
+    "dragon_banner": "war",
+    "men_of_selen": "war",
+    "no_crown_by_force": "court",
+    "royal_army": "war",
+    "abandoned_throne": "court",
+    "open_temple_vaults": "faith",
+    "send_for_the_stranger": "far",
+    "aenor_beset": "war",
+    "treaties_not_conquest": "court",
+    "the_fourth_age_ends": "lore"
+   }
+  },
+  "lerendor": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "strait_treasury": "sea",
+    "fleets_of_the_strait": "sea",
+    "sonargur_household": "court",
+    "lerendors_north_estates": "court",
+    "the_leren_compact": "court",
+    "across_the_dark_straits": "court",
+    "the_long_watch": "war"
+   }
+  },
+  "magical_forest": {
+   "people": [
+    "elves"
+   ],
+   "branches": {
+    "speakers_chair": "court",
+    "roll_of_houses": "court",
+    "old_groves": "craft",
+    "wall_accord": "sea",
+    "elder_kinship": "court",
+    "keepers_of_roosts": "old",
+    "pilgrim_roads": "faith",
+    "wardens_of_woods": "war",
+    "tales_of_wizard": "lore",
+    "watch_rift_sea": "war"
+   }
+  },
+  "worshipdom": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "zilin_hermitage": "faith",
+    "houses_of_the_first_light": "faith",
+    "confessors_abroad": "court",
+    "pilgrim_couriers": "court",
+    "counsel_for_the_chancellor": "court",
+    "buy_the_offices": "court",
+    "seat_of_censers": "faith",
+    "seat_of_relics": "old"
+   }
+  },
+  "mirolon": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "lake_and_coast": "sea",
+    "watch_on_the_passes": "far",
+    "memory_of_the_first_conquest": "lore",
+    "the_march_of_the_watch": "court",
+    "the_old_bargain": "old",
+    "wardens_hall": "court",
+    "stone_on_the_passes": "craft",
+    "voices_to_the_north": "court",
+    "the_storm_comes": "war",
+    "the_hidden_mirolon": "far",
+    "envoys_from_nafeher": "dark",
+    "hope_from_the_north": "court",
+    "the_watch_after_the_storm": "lore",
+    "the_road_to_miherta": "court",
+    "the_ember_hunt": "war",
+    "the_unbroken_watch": "war",
+    "the_long_night": "dark",
+    "the_tithe_rolls_question": "court"
+   }
+  },
+  "goldoroth": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "warking_of_cocanoor": "court",
+    "forge_pits": "craft",
+    "fire_mountain_speaks": "old",
+    "gifts_of_black_iron": "court",
+    "chiefs_at_cocanoor": "court",
+    "the_armed_peace": "war",
+    "strangers_from_the_south": "court",
+    "the_sea_of_darkness": "sea",
+    "the_warbands": "war",
+    "dead_on_the_dark_shore": "war"
+   }
+  },
+  "gala": {
+   "people": [
+    "elves"
+   ],
+   "branches": {
+    "what_lorien_remembers": "lore",
+    "mirror_of_first_rain": "old",
+    "kings_ships": "sea",
+    "sun_realms": "court",
+    "strangers_at_quays": "court",
+    "sunward_guard": "war",
+    "long_estrangement": "court",
+    "king_has_fallen": "court"
+   }
+  },
+  "gunwaith": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "clan_halls": "court",
+    "horse_fairs": "craft",
+    "the_grey_ford": "war",
+    "lawspeakers_rock": "court",
+    "judgment_remembered": "lore",
+    "clans_in_arms": "war",
+    "envoys_to_the_courts": "court",
+    "price_of_aenoran_gold": "sea",
+    "western_shipwrights": "sea",
+    "beside_former_foes": "war"
+   }
+  },
+  "noris": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "desert_throne": "court",
+    "strike_the_caravans": "war",
+    "mostoks_scales": "war",
+    "the_seven_keepers": "court",
+    "tribe_ushqaar": "old",
+    "tribe_qadim": "old",
+    "tribe_saabraah": "old",
+    "tribe_tuuliq": "old",
+    "master_of_caravans": "sea",
+    "claim_the_rift_road": "sea",
+    "the_well_register": "faith",
+    "the_under_channels": "craft",
+    "the_strange_neighbours": "dark",
+    "oasis_keepers": "far",
+    "naamis_returns": "court",
+    "envoys_to_the_eastern_courts": "court",
+    "the_camel_corps": "war",
+    "rider_general_tumo": "war",
+    "forts_on_the_stabilo_march": "war",
+    "welcome_the_generous_friends": "faith",
+    "count_the_temple_gold": "faith",
+    "question_of_the_east": "old",
+    "the_war_council": "war",
+    "answer_the_coalition": "war",
+    "spoils_of_the_elder_groves": "war",
+    "the_road_to_parim": "war",
+    "bring_the_riders_home": "war",
+    "the_age_after_the_lamp": "lore",
+    "the_lamps_heirs": "court",
+    "the_high_kings_moot": "court",
+    "the_clients_road": "court",
+    "the_lamps_eastern_war": "war",
+    "the_thunder_salt": "craft"
+   }
+  },
+  "coldor": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "winter_crown": "court",
+    "the_war_of_the_runaways": "war",
+    "melkgard_question": "war",
+    "marriage_across_the_march": "court",
+    "the_count_of_the_runaways": "lore",
+    "northern_accord": "court",
+    "the_last_bridge": "court",
+    "the_tally_masters_office": "craft",
+    "iron_and_furs": "craft",
+    "the_western_ports": "sea",
+    "the_holds_neighbours": "far",
+    "the_frost_hall": "court",
+    "queens_council": "court",
+    "songs_of_the_long_dark": "lore",
+    "the_relighting": "faith",
+    "the_long_winters": "craft",
+    "the_old_peoples": "far",
+    "the_keel_halls": "sea",
+    "the_silent_castle": "old",
+    "beyond_the_last_steading": "far",
+    "the_world_beyond_the_ice": "court",
+    "timber_and_ships": "sea",
+    "the_white_companies": "war",
+    "the_moot_tree_settlement": "court",
+    "the_hungry_compact": "dark",
+    "the_giving_ice": "far",
+    "the_thaw_finds": "old",
+    "the_white_dead_walk": "dark",
+    "erdaes_ships": "sea",
+    "close_the_last_bridge": "dark",
+    "the_dark_compact": "dark"
+   }
+  },
+  "volgan": {
+   "people": [
+    "the_dead"
+   ],
+   "branches": {
+    "forges_in_the_heat": "craft",
+    "grave_fields": "dark",
+    "storm_coast_wardens": "dark",
+    "false_quiet": "court",
+    "court_of_nafeher": "court",
+    "southern_dominion": "court",
+    "envoys_to_the_nether": "dark",
+    "watchers_at_the_abyss": "dark",
+    "voices_to_the_dark_lands": "court",
+    "silent_throne": "war"
+   }
+  },
+  "stabilo": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "prince_of_postondoroth": "court",
+    "house_of_azano": "sea",
+    "ledger_of_the_east": "sea",
+    "the_southern_roads": "far",
+    "stabilo_pact": "court",
+    "shield_companies": "war",
+    "temple_accounts": "faith"
+   }
+  },
+  "zol": {
+   "people": [
+    "the_dead"
+   ],
+   "branches": {
+    "servants_unseen": "dark",
+    "it_grows_each_day": "dark",
+    "the_seat_at_furviatlon": "court",
+    "the_black_islands": "dark",
+    "the_dead_of_zol": "dark"
+   }
+  },
+  "shared_east_lands": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "temples_of_the_deliverer": "court",
+    "envoys_from_both_roads": "war",
+    "market_of_the_court": "sea",
+    "the_old_customs": "court",
+    "the_court_guard": "war",
+    "the_dry_roads": "craft",
+    "answer_the_coalition": "war",
+    "fishers_of_the_north_sea": "sea",
+    "oath_to_the_protector": "court",
+    "rift_harbours": "sea",
+    "the_pillars_of_the_fair": "craft"
+   }
+  },
+  "shared_magical_lands": {
+   "people": [
+    "elves",
+    "men",
+    "mycids",
+    "dark_elves"
+   ],
+   "branches": {
+    "elder_groves": "craft",
+    "kin_envoys": "court",
+    "watch_the_rift": "sea",
+    "elders_speak": "court",
+    "healers_of_the_house": "war",
+    "customs_at_the_wall": "sea",
+    "pilgrims_on_our_roads": "faith",
+    "house_wardens": "war",
+    "eyes_on_the_black_north": "dark",
+    "roost_keepers": "old",
+    "the_young_houses": "old",
+    "a_banner_not_our_own": "court",
+    "lords_of_the_high_seat": "court",
+    "the_secluded": "old",
+    "the_fallen_among_us": "dark",
+    "the_woods_defended": "war",
+    "ferries_over_the_drowned_road": "craft"
+   }
+  },
+  "shared_cold_lands": {
+   "people": [
+    "men",
+    "goblins",
+    "orcs",
+    "dwarf_goblins",
+    "yeti"
+   ],
+   "branches": {
+    "the_steading_hall": "court",
+    "furs_and_iron": "craft",
+    "the_clan_host": "war",
+    "the_two_halls": "court",
+    "a_house_of_healing": "faith",
+    "the_cold_coast": "sea",
+    "under_a_greater_crown": "court",
+    "the_far_edge": "far",
+    "the_silent_castle": "far",
+    "the_free_towns": "court",
+    "the_neck_steadings": "sea",
+    "word_from_the_south": "war",
+    "the_long_winters": "craft",
+    "kin_of_the_high_snows": "war"
+   }
+  },
+  "shared_concord_dominions": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "seat_at_the_concord_council": "court",
+    "home_fields": "craft",
+    "the_dominion_guard": "war",
+    "a_free_land": "court",
+    "harbour_works": "sea",
+    "the_free_council": "court",
+    "the_lords_moot": "court",
+    "watch_on_the_south": "old",
+    "the_wall_road": "sea",
+    "a_governors_hand": "court",
+    "children_of_the_restoration": "lore",
+    "the_old_kin_of_the_land": "war",
+    "temples_and_almshouses": "faith",
+    "the_golden_king_is_dead": "court",
+    "the_dark_comes": "war"
+   }
+  },
+  "shared_dark_lands": {
+   "people": [
+    "orcs",
+    "goblins",
+    "demons",
+    "giants"
+   ],
+   "branches": {
+    "forge_pits_of_the_hold": "craft",
+    "the_iron_tithe": "court",
+    "strangers_from_the_south": "court",
+    "the_chiefs_word": "court",
+    "no_master_but_our_own": "war",
+    "fishers_of_the_dark_sea": "sea",
+    "oath_of_the_accord": "war",
+    "speak_at_the_moot_stone": "old",
+    "dead_on_our_shore": "war",
+    "the_clan_meet": "court",
+    "the_warrens_below": "war",
+    "troll_kin_of_the_hold": "war",
+    "ogre_chiefs": "war",
+    "hearth_speakers": "war",
+    "the_warchiefs_host": "war",
+    "heralds_of_the_south": "dark",
+    "the_hold_at_war": "war"
+   }
+  },
+  "shared_lands_of_the_sun": {
+   "people": [
+    "sun_elves",
+    "elves",
+    "men"
+   ],
+   "branches": {
+    "under_the_sun": "old",
+    "sun_terraces": "craft",
+    "a_seat_at_noon": "court",
+    "the_quiet_woods": "old",
+    "men_under_the_sun": "war",
+    "harbours_on_the_sea_of_gods": "sea",
+    "envoys_to_gala": "old",
+    "mourning_for_lorien": "court",
+    "priests_from_afar": "faith",
+    "the_sanctuarys_way": "court",
+    "oath_to_the_protector": "court",
+    "when_shadows_reach_the_sun": "war"
+   }
+  },
+  "shared_middle_free": {
+   "people": [
+    "gnomes"
+   ],
+   "branches": {
+    "outside_the_charters": "war",
+    "the_pots_of_tovodor": "court",
+    "the_graves_of_thamiel": "war",
+    "the_slow_moot": "old"
+   }
+  },
+  "shared_warrens": {
+   "people": [
+    "goblins"
+   ],
+   "branches": {
+    "trim_the_lamp": "lore",
+    "the_warm_glens": "war",
+    "a_hole_on_the_path": "war",
+    "the_end_of_the_mountains": "war",
+    "above_the_hot_lake": "craft",
+    "smoke_over_hol": "sea",
+    "the_luckiest_goblin": "old"
+   }
+  },
+  "shared_delving_holds": {
+   "people": [
+    "dwarves"
+   ],
+   "branches": {
+    "the_clan_moot": "court",
+    "delve_deeper": "craft",
+    "the_outer_gate": "sea",
+    "the_powder_secret": "war",
+    "axes_and_hammers": "war",
+    "the_old_grudge": "court",
+    "the_iron_charter": "court",
+    "the_white_hall": "war",
+    "hrennost_the_fire_hold": "craft",
+    "hrunost_the_old_hold": "war"
+   }
+  },
+  "shared_islands_of_the_south": {
+   "people": [
+    "men",
+    "goblins",
+    "small_folk"
+   ],
+   "branches": {
+    "keepers_of_the_shore": "sea",
+    "nets_and_boats": "sea",
+    "the_guest_right": "court",
+    "old_tales_of_the_isles": "lore",
+    "priests_at_the_quays": "faith",
+    "the_islands_rule": "court",
+    "two_shores": "craft",
+    "island_navigators": "sea",
+    "oath_to_the_protector": "court",
+    "the_storm_years": "sea"
+   }
+  },
+  "shared_chalgwyn": {
+   "people": [
+    "chalgwyn"
+   ],
+   "branches": {
+    "the_keeping_of_the_spring": "war",
+    "the_ring_of_living_trees": "court",
+    "a_share_of_the_harvest": "craft"
+   }
+  },
+  "shared_north_lands": {
+   "people": [
+    "dwarf_goblins"
+   ],
+   "branches": {
+    "hearth_and_harbour": "craft",
+    "boats_and_nets": "sea",
+    "look_to_sonargur": "court",
+    "hill_holds": "war",
+    "island_crown": "sea",
+    "under_the_leren_banner": "court",
+    "the_compact_member": "sea",
+    "across_the_dark_straits": "sea",
+    "look_to_parim": "court",
+    "our_own_counsel": "war",
+    "the_freeholders_moot": "court",
+    "the_free_towns_council": "court",
+    "a_lords_hand": "court",
+    "kin_of_the_north": "war",
+    "temples_and_almshouses": "faith",
+    "the_north_at_war": "war"
+   }
+  },
+  "shared_troll_lands": {
+   "people": [
+    "trolls",
+    "koldrok"
+   ],
+   "branches": {
+    "hunger_and_the_stone": "war",
+    "the_groups_counted": "war",
+    "the_edge_of_dawn": "war"
+   }
+  },
+  "shared_tritons_islands": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_island_hall": "court",
+    "fish_salt_and_sail": "sea",
+    "the_island_boats": "sea",
+    "the_island_levy": "war",
+    "the_pupor_question": "sea",
+    "the_old_charts": "lore",
+    "the_mainland_courts": "court",
+    "a_house_of_healing": "faith",
+    "a_harbour_for_any_sail": "sea",
+    "the_great_war_at_sea": "sea",
+    "under_a_greater_flag": "court",
+    "the_isle_council": "court"
+   }
+  },
+  "shared_giant_holds": {
+   "people": [
+    "tiruun",
+    "groonar"
+   ],
+   "branches": {
+    "the_count_of_the_halls": "old",
+    "a_stranger_at_the_bounds": "war",
+    "walk_the_bounds": "old"
+   }
+  },
+  "shared_kuthar": {
+   "people": [
+    "kuthar"
+   ],
+   "branches": {
+    "the_mound_is_open": "dark",
+    "the_kerbs_walked": "court",
+    "captains_speak_for_the_king": "war"
+   }
+  },
+  "shared_west_lands": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_freehold_hall": "court",
+    "horses_and_grain": "craft",
+    "the_freehold_levy": "war",
+    "the_old_grudge": "court",
+    "between_the_banks": "craft",
+    "a_house_of_healing": "faith",
+    "the_western_shore": "sea",
+    "the_man_on_the_road_south": "sea",
+    "the_call_to_cross_heard": "war",
+    "our_own_shore_kept": "court",
+    "letters_of_the_relief": "sea",
+    "under_a_greater_banner": "court",
+    "the_town_council": "court"
+   }
+  },
+  "shared_orc_warbands": {
+   "people": [
+    "orcs"
+   ],
+   "branches": {
+    "fire_and_banners": "war",
+    "banners_sworn_at_the_fire": "war",
+    "the_tally_decides": "sea"
+   }
+  },
+  "shared_lone_powers": {
+   "people": [
+    "devils",
+    "rokas_people",
+    "gektor",
+    "demons"
+   ],
+   "branches": {
+    "what_is_kept": "war",
+    "ledges_and_galleries": "dark",
+    "books_stones_and_sealed_jars": "lore",
+    "the_rim_where_the_sun_runs": "far"
+   }
+  },
+  "shared_yeti_clans": {
+   "people": [
+    "yeti"
+   ],
+   "branches": {
+    "the_dusk_answer": "faith",
+    "the_songline_walked": "court",
+    "the_hum_stones": "war",
+    "the_spring_count": "lore",
+    "the_fur_harvest": "craft",
+    "the_herd_calendar": "craft"
+   }
+  },
+  "shared_small_folk": {
+   "people": [
+    "small_folk"
+   ],
+   "branches": {
+    "the_warden_of_the_fields": "craft",
+    "the_ronbo_watch": "war",
+    "the_old_promise": "craft"
+   }
+  },
+  "shared_taxum": {
+   "people": [
+    "taxum"
+   ],
+   "branches": {
+    "the_quiet_house": "faith",
+    "the_provosts_charter": "court",
+    "the_keepers_roll": "sea",
+    "the_readers_table": "court"
+   }
+  },
+  "shared_ember_lands": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_southern_storm": "court",
+    "furnace_lands": "craft",
+    "a_client_crown": "dark",
+    "the_lords_hall": "court",
+    "storm_coast_harbour": "sea",
+    "the_wardens_banner": "court",
+    "the_houses_come_south": "faith",
+    "the_free_folk": "war",
+    "the_night_cults": "dark",
+    "the_wardens_way": "court",
+    "a_warlords_rule": "court",
+    "the_freehold_at_war": "war",
+    "the_storm_lifts": "court"
+   }
+  },
+  "shared_arcanists": {
+   "people": [
+    "arcanists"
+   ],
+   "branches": {
+    "the_school_at_the_foot": "lore",
+    "the_guest_rolls": "court",
+    "we_do_not_say": "court",
+    "a_house_for_hire": "sea"
+   }
+  },
+  "shared_nyelith": {
+   "people": [
+    "nyelith"
+   ],
+   "branches": {
+    "the_eldest_counts_the_shore": "lore",
+    "the_empty_halls": "court",
+    "the_circle_of_the_held": "court"
+   }
+  },
+  "regional_ostoroth": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_yearly_showing": "faith",
+    "the_court_of_three": "court",
+    "the_scribes_of_luin_eth": "lore",
+    "the_hostage_school": "court",
+    "the_lake_readers_lantern": "faith",
+    "hesilek_bound": "war",
+    "our_court_kneels_to_no_god": "faith",
+    "the_house_marches": "war",
+    "the_pieces_bought": "craft",
+    "the_dry_decade": "craft",
+    "the_breath_below": "old",
+    "a_guest_at_orsevel": "court"
+   }
+  },
+  "regional_windwaith": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "council_of_sails": "court",
+    "windward_harbours": "sea",
+    "shipwrights_of_the_arm": "sea",
+    "the_cold_sea_watch": "sea",
+    "when_the_south_burns": "sea",
+    "harbour_militia": "war"
+   }
+  },
+  "regional_elvana": {
+   "people": [
+    "sun_elves"
+   ],
+   "branches": {
+    "elvana_and_elvini": "court",
+    "speaker_of_two_shores": "court",
+    "markets_of_elvana": "sea"
+   }
+  },
+  "regional_olen": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_holy_breeze": "faith",
+    "cliff_terraces": "craft",
+    "the_southern_storm": "court",
+    "breeze_healers": "faith",
+    "breeze_guard": "war",
+    "the_breeze_turns": "war"
+   }
+  },
+  "regional_gondolin": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_sea_crown": "court",
+    "lorvenas_court": "court",
+    "the_northern_houses": "court",
+    "harbours_of_gondolin": "sea",
+    "watch_on_the_northern_sea": "sea",
+    "northern_anchor_of_the_treaty": "sea"
+   }
+  },
+  "regional_plutondo": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_princes_court": "court",
+    "blozans_household": "court",
+    "lords_of_the_desert_hills": "war",
+    "the_many_of_plutondo": "craft",
+    "eastern_gate_of_the_gold_road": "sea",
+    "the_hill_coast": "sea"
+   }
+  },
+  "regional_kingson": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_gate_of_kingson": "war",
+    "the_customs_house": "sea",
+    "the_giant_mountains": "craft",
+    "the_kings_gate": "court",
+    "the_gates_are_tested": "war"
+   }
+  },
+  "regional_konori": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_steppe_crown": "court",
+    "the_great_horse_fair": "craft",
+    "riders_of_konori": "war",
+    "the_eastern_road": "old",
+    "the_steppe_rides_to_war": "war"
+   }
+  },
+  "regional_corogon": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_consuls": "court",
+    "southern_trade": "sea",
+    "merchant_fleet": "sea",
+    "the_sealed_letter": "court",
+    "harbour_guard": "war",
+    "a_ship_for_the_houseless_king": "sea",
+    "the_crossing_purse_spent": "sea",
+    "oslodon_holds_for_parim": "sea"
+   }
+  },
+  "regional_enhis_is_rond": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_priest_elders": "faith",
+    "the_old_rite": "court",
+    "the_shrine_beneath_the_tide": "sea",
+    "the_crowded_isle": "craft"
+   }
+  },
+  "regional_kilinti": {
+   "people": [
+    "ents"
+   ],
+   "branches": {
+    "the_great_moot": "old",
+    "the_forest_peoples": "craft",
+    "wake_the_groves": "old",
+    "the_old_charter": "court",
+    "the_woods_awake": "old"
+   }
+  },
+  "regional_andos_enda": {
+   "people": [
+    "elves"
+   ],
+   "branches": {
+    "the_speakers_federation": "court",
+    "a_slight_remembered": "war",
+    "letters_from_sonargur": "craft",
+    "eastern_woods": "craft",
+    "kin_of_andos_enda": "court",
+    "watch_the_eastern_water": "war",
+    "speakers_wardens": "war",
+    "the_federation_defends": "old"
+   }
+  },
+  "regional_bloody_forest": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_red_woods": "court",
+    "the_blood_price": "sea",
+    "the_thorn_defence": "war",
+    "between_the_crowns": "court",
+    "the_woods_close": "war"
+   }
+  },
+  "regional_howan": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "howan_the_rice_isle": "sea",
+    "terraces_of_howan": "craft",
+    "the_speakers_house": "court",
+    "the_western_harbour": "sea",
+    "the_house_of_castaways": "court"
+   }
+  },
+  "regional_pertolor": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "headmens_hall": "court",
+    "the_ram_s_due": "craft",
+    "cousins_to_both_crowns": "court"
+   }
+  },
+  "regional_selen": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "rangers_of_selen": "war",
+    "harions_country": "court",
+    "fields_and_forges": "craft",
+    "the_frontier_watch": "war",
+    "rumours_of_an_heir": "war",
+    "mourning_in_selen": "court",
+    "selen_under_arms": "far"
+   }
+  },
+  "regional_varnondor": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "king_oslins_court": "court",
+    "the_approaches": "sea",
+    "harbours_for_the_host": "sea",
+    "the_old_grudge": "court",
+    "the_cape_levy": "war",
+    "the_fleets_gather": "war"
+   }
+  },
+  "regional_horidor": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "highland_moot": "court",
+    "the_accord_question": "court",
+    "highland_herds": "craft",
+    "clan_levies": "war",
+    "the_independent_valleys": "court",
+    "when_the_south_burns": "war"
+   }
+  },
+  "regional_hunhun": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_riders_moot": "court",
+    "herds_of_hunhun": "craft",
+    "riders_of_hunhun": "war",
+    "the_saddle_charter": "court",
+    "the_long_ride": "war"
+   }
+  },
+  "regional_lccimio": {
+   "people": [
+    "elves"
+   ],
+   "branches": {
+    "elders_of_lccimio": "court",
+    "groves_of_lccimio": "craft",
+    "watch_on_the_rift": "sea",
+    "kin_of_the_woods": "court",
+    "healers_of_lccimio": "war",
+    "pilgrims_on_the_shore_road": "faith",
+    "wardens_of_lccimio": "war",
+    "the_rift_burns": "war"
+   }
+  },
+  "regional_asgard": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_isle_houses": "court",
+    "harbours_of_the_isle": "sea",
+    "the_sea_watch": "war",
+    "crown_and_isle": "court",
+    "the_western_sails": "war"
+   }
+  },
+  "regional_mora": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_singers_house": "court",
+    "the_low_song": "faith",
+    "three_harvests_remembered": "court",
+    "faith_in_the_deliverers_friends": "faith",
+    "the_moult_guarded": "court",
+    "the_steam_eels": "craft",
+    "the_lake_fleet": "war",
+    "the_reed_houses": "war",
+    "the_shore_militia": "war",
+    "the_memory_of_the_breaking": "lore",
+    "the_breath_below": "old"
+   }
+  },
+  "regional_the_end": {
+   "people": [
+    "elves"
+   ],
+   "branches": {
+    "seat_of_the_warden": "court",
+    "wellsprings_of_the_end": "craft",
+    "archive_of_the_end": "lore",
+    "watch_the_last_shore": "sea",
+    "eyes_on_the_black_north": "dark",
+    "with_the_kin": "court",
+    "wardens_of_the_end": "war",
+    "the_end_stands": "war"
+   }
+  },
+  "regional_heaven": {
+   "people": [
+    "sun_elves"
+   ],
+   "branches": {
+    "the_high_terraces": "far",
+    "cloud_warden_ithrael": "court",
+    "watchers_of_the_sky": "lore",
+    "pilgrims_to_heaven": "faith"
+   }
+  },
+  "regional_pollos": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_guild_masters": "sea",
+    "market_of_the_isles": "sea",
+    "call_the_charter_houses": "sea",
+    "mainland_factors": "sea",
+    "quay_guard": "sea",
+    "every_sail_welcome": "sea",
+    "the_great_war_at_sea": "sea"
+   }
+  },
+  "regional_verde": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_green_isle": "old",
+    "the_hall_of_verde": "war",
+    "the_green_woods": "sea",
+    "navigators_of_verde": "sea"
+   }
+  },
+  "regional_blackton": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_five_towns": "court",
+    "salt_iron_and_sails": "sea",
+    "sails_to_sonargur": "sea",
+    "between_two_shores": "court",
+    "strangers_in_the_harbour": "court",
+    "town_companies": "war",
+    "the_towns_close_their_gates": "war",
+    "dead_on_our_shore": "sea"
+   }
+  },
+  "regional_hengyang": {
+   "people": [
+    "sun_elves"
+   ],
+   "branches": {
+    "the_archipelago_council": "court",
+    "tide_speaker_hengara": "sea",
+    "the_sun_sea_fleets": "sea",
+    "sea_roads_to_the_isles": "sea"
+   }
+  },
+  "regional_miaed": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "lord_of_the_passes": "far",
+    "the_pass_lords": "far",
+    "the_desert_court": "far",
+    "the_gate_of_the_sands": "sea",
+    "watch_on_the_far_marches": "far"
+   }
+  },
+  "regional_alerhia": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_rift_crown": "court",
+    "court_of_alerhan": "court",
+    "lords_of_the_desert_half": "war",
+    "the_pilgrim_ports": "sea",
+    "where_two_roads_end": "sea",
+    "the_question_of_the_rift": "war"
+   }
+  },
+  "regional_buldor": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_company_hall": "sea",
+    "open_the_books": "court",
+    "company_drill": "war",
+    "the_arsenals": "craft",
+    "recruiting_drums": "war",
+    "the_great_war_pays": "sea"
+   }
+  },
+  "regional_burrikkrit": {
+   "people": [
+    "goblins"
+   ],
+   "branches": {
+    "the_lamp_in_the_throne_cave": "court",
+    "the_lamp_truce": "war",
+    "the_under_roads": "war",
+    "wurgh_pens_of_darkhere": "war",
+    "gold_hunger": "craft",
+    "lamps_in_the_war_years": "war"
+   }
+  },
+  "regional_hiloron": {
+   "people": [
+    "giants"
+   ],
+   "branches": {
+    "the_lake_council": "court",
+    "memory_of_the_crossings": "court",
+    "the_giant_host": "war",
+    "lake_and_quarry": "craft",
+    "the_old_charter_of_hiloron": "war",
+    "the_giants_wake": "war"
+   }
+  },
+  "regional_nara": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_elders_of_ancha": "court",
+    "the_elders_moot": "court",
+    "the_reef_of_voices": "sea",
+    "fisherfolk_of_ancha": "craft"
+   }
+  },
+  "regional_raerby": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "captains_council": "court",
+    "brokers_of_the_isles": "court",
+    "envoys_to_the_mainland": "court",
+    "raerby_yards": "sea",
+    "harbour_of_raerby": "craft",
+    "every_sail_welcome": "sea",
+    "the_great_war_at_sea": "sea"
+   }
+  },
+  "regional_avalon": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_tribunes_republic": "war",
+    "the_tribunes_charter": "court",
+    "the_red_lands": "craft",
+    "free_among_kings": "court",
+    "citizen_levies": "war"
+   }
+  },
+  "regional_eekedor": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_council_of_eekedor": "court",
+    "the_counting_houses": "sea",
+    "the_compacts_partner": "sea",
+    "the_arbitration_court": "court",
+    "ledgers_at_war": "war"
+   }
+  },
+  "regional_erco": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_mountain_throne": "court",
+    "queen_obmias_council": "court",
+    "the_mountain_clans": "war",
+    "the_mines_of_erco": "craft",
+    "mountain_forts": "war",
+    "end_of_the_sand_road": "sea"
+   }
+  },
+  "regional_kradlon": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_guild_moot": "craft",
+    "workshops_of_the_west": "craft",
+    "the_tariff_quarrel": "sea",
+    "guild_militia": "war",
+    "voices_at_the_ford": "sea",
+    "the_stranger_at_the_forge": "sea"
+   }
+  },
+  "regional_lambin": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "lord_werls_court": "craft",
+    "granaries_of_the_downs": "craft",
+    "the_peace_of_the_west": "court",
+    "the_old_claims": "court",
+    "lances_of_lambin": "war",
+    "the_call_from_the_ford": "craft"
+   }
+  },
+  "regional_nether": {
+   "people": [
+    "demons"
+   ],
+   "branches": {
+    "the_throne_of_embers": "dark",
+    "the_old_rites": "court",
+    "the_portal_rings": "dark",
+    "envoys_of_nafeher": "court",
+    "the_burning_shore": "craft",
+    "the_houses_take_the_field": "war",
+    "silence_in_nafeher": "dark"
+   }
+  },
+  "regional_noleksun": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_eight_towns": "court",
+    "the_south_east_march": "war",
+    "valley_markets": "craft",
+    "the_charter_quarrel": "court",
+    "the_frontier_burns": "war"
+   }
+  },
+  "regional_nondondor": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "king_benans_hall": "court",
+    "the_southern_banks": "sea",
+    "the_corsair_coves": "sea",
+    "galley_yards": "sea",
+    "the_harbour_town": "sea",
+    "the_great_war_at_sea": "sea",
+    "harbour_for_strangers": "sea"
+   }
+  },
+  "regional_r_en": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_gateway_court": "court",
+    "pilots_of_the_gateway": "sea",
+    "the_gateway_forts": "sea",
+    "between_the_two_masters": "court",
+    "the_strait_closes": "war"
+   }
+  },
+  "regional_tolvael": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_pride_of_tolvael": "court",
+    "timber_and_tar": "craft",
+    "the_tolvael_host": "war",
+    "between_two_masters": "court",
+    "the_shore_burns": "war"
+   }
+  },
+  "regional_adel": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_speakers_hall": "court",
+    "the_chart_hall": "sea",
+    "the_pupor_charter": "court",
+    "northern_yards": "sea",
+    "harbour_of_adel": "sea",
+    "a_harbour_for_any_sail": "sea",
+    "the_great_war_at_sea": "sea"
+   }
+  },
+  "regional_godland": {
+   "people": [
+    "sun_elves"
+   ],
+   "branches": {
+    "the_high_places": "far",
+    "keeper_aldoreth": "court",
+    "the_old_stones": "old",
+    "white_stone_quarries": "craft"
+   }
+  },
+  "regional_seite_islands": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_isle_moot": "court",
+    "our_fathers_banks": "sea",
+    "the_isle_harbours": "sea",
+    "isle_boats": "sea",
+    "the_pupor_question": "sea",
+    "the_great_war_at_sea": "sea",
+    "harbour_for_strangers": "sea"
+   }
+  },
+  "regional_yeti_lands": {
+   "people": [
+    "yeti"
+   ],
+   "branches": {
+    "the_eldests_fire": "war",
+    "the_hunting_grounds": "craft",
+    "the_old_truces": "far",
+    "the_deep_snow_host": "war",
+    "the_far_snows": "far",
+    "the_dead_and_the_snow": "war"
+   }
+  },
+  "regional_bordon": {
+   "people": [
+    "orcs"
+   ],
+   "branches": {
+    "the_road_hold": "sea",
+    "tolls_of_the_black_road": "craft",
+    "the_bordon_question": "sea",
+    "the_iron_tithe_paid": "court",
+    "envoys_on_the_road": "court",
+    "word_from_the_moot": "old",
+    "warband_of_the_road": "war",
+    "the_road_after_the_war": "sea"
+   }
+  },
+  "regional_dulundur": {
+   "people": [
+    "orcs"
+   ],
+   "branches": {
+    "the_four_fires": "war",
+    "iron_of_the_hills": "craft",
+    "no_yoke": "war",
+    "speak_to_the_holds": "old",
+    "envoys_at_the_fires": "court",
+    "warbands_of_dulundur": "war",
+    "defy_cocanoor": "war"
+   }
+  },
+  "regional_girdon": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "wardens_assembly": "court",
+    "the_ford_wardens": "craft",
+    "river_barges": "craft",
+    "girdons_friends": "court",
+    "warden_companies": "war",
+    "a_delegate_to_the_ford": "sea"
+   }
+  },
+  "regional_mina": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_lord_of_mina": "court",
+    "the_delvings": "craft",
+    "hill_wardens": "war",
+    "sonargurs_friend": "war",
+    "the_hills_arm": "war"
+   }
+  },
+  "regional_the_lands_of_light": {
+   "people": [
+    "sun_elves"
+   ],
+   "branches": {
+    "the_radiant_seat": "old",
+    "the_radiant_speaker": "court",
+    "the_bright_roads": "craft",
+    "presidency_of_noon": "court",
+    "the_sun_guard": "war",
+    "the_eastern_border": "war"
+   }
+  },
+  "regional_titanos": {
+   "people": [
+    "giants"
+   ],
+   "branches": {
+    "frost_kings_hall": "old",
+    "the_giants_toll_roads": "far",
+    "envoys_in_the_snow": "far",
+    "the_giants_host": "war",
+    "the_snows_edge": "far",
+    "the_dark_wakes": "war"
+   }
+  },
+  "regional_dondor": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_brute_kings_hall": "court",
+    "harbour_of_notbuton": "sea",
+    "the_dark_sea_accord": "court",
+    "friends_beyond_the_straits": "court",
+    "brutes_of_dondor": "war",
+    "the_accord_at_war": "war",
+    "dead_on_the_dark_shore": "sea",
+    "the_accord_endures": "court"
+   }
+  },
+  "regional_fearno": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "lord_esroms_hall": "court",
+    "between_two_crowns": "court",
+    "the_fur_markets": "craft",
+    "the_hunting_host": "war",
+    "tales_of_the_north": "far",
+    "the_south_burns": "war"
+   }
+  },
+  "regional_herrodon": {
+   "people": [
+    "elves"
+   ],
+   "branches": {
+    "the_woodland_crown": "court",
+    "the_boundary_groves": "old",
+    "songs_of_the_western_groves": "faith",
+    "wings_at_dusk": "old",
+    "queens_wardens": "war",
+    "kin_of_herrodon": "court",
+    "the_groves_defended": "war"
+   }
+  },
+  "regional_nan": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "warlord_of_nimlol": "war",
+    "storm_pilots": "sea",
+    "tales_of_the_stair": "lore",
+    "between_storm_and_sea": "sea",
+    "island_warbands": "war",
+    "the_isles_at_war": "sea"
+   }
+  },
+  "regional_troll_forest": {
+   "people": [
+    "trolls"
+   ],
+   "branches": {
+    "the_old_ones_forest": "war",
+    "troll_silver": "sea",
+    "paths_that_wander": "old",
+    "strangers_under_the_eaves": "court",
+    "troll_brutes": "war",
+    "the_forest_wakes": "old"
+   }
+  },
+  "regional_cursed_lands": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_veil": "old",
+    "the_barrow_keepers": "faith",
+    "the_hidden_valley": "craft",
+    "strangers_at_the_edge": "court",
+    "when_the_dead_walk": "old"
+   }
+  },
+  "regional_demon": {
+   "people": [
+    "demons"
+   ],
+   "branches": {
+    "the_horned_court": "court",
+    "first_of_the_sworn": "dark",
+    "the_nethers_edge": "dark",
+    "the_horned_crown_alone": "court",
+    "cinder_forges": "craft",
+    "the_horned_host": "dark",
+    "silence_from_nafeher": "dark"
+   }
+  },
+  "regional_dolon": {
+   "people": [
+    "demons"
+   ],
+   "branches": {
+    "court_of_the_dead_sea": "sea",
+    "forges_of_dolon": "craft",
+    "black_galleys": "sea",
+    "a_ledger_of_our_own": "court",
+    "dolon_marches": "war",
+    "a_throne_that_does_not_answer": "dark"
+   }
+  },
+  "regional_drak": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_debt_to_plaventa": "court",
+    "spoils_of_the_wells": "war",
+    "runaways_of_sorkethia": "war",
+    "arms_at_cost": "court",
+    "faith_in_the_deliverers_friends": "faith",
+    "the_kalioth_remembered": "lore",
+    "the_ore_of_dunorum": "craft",
+    "plutondos_grain": "sea",
+    "the_smiths_law": "court",
+    "the_forge_companies": "war",
+    "the_kings_debt_carried": "old",
+    "arms_for_the_heirs": "old"
+   }
+  },
+  "regional_dreson": {
+   "people": [
+    "orcs"
+   ],
+   "branches": {
+    "the_fen_hold": "court",
+    "reed_and_eel": "craft",
+    "fens_swallow_armies": "war",
+    "reed_boats": "sea",
+    "kin_of_the_moot": "war",
+    "envoys_in_the_reeds": "sea",
+    "the_fens_rise": "war"
+   }
+  },
+  "regional_goodin": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_sunfolk_steadings": "craft",
+    "steward_odun": "court",
+    "men_among_the_tall": "court",
+    "caravans_of_the_sunfolk": "war"
+   }
+  },
+  "regional_halenor": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "sea_lords_hall": "court",
+    "the_wreck_right": "sea",
+    "first_of_the_isles": "court",
+    "storm_yards": "sea",
+    "harbours_of_halenor": "sea",
+    "the_isle_levy": "war",
+    "the_great_war_at_sea": "sea"
+   }
+  },
+  "regional_herez": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_southern_marches": "court",
+    "march_wardens": "war",
+    "friends_across_the_border": "court",
+    "the_midwinter_walk": "old",
+    "the_gate_church": "faith",
+    "the_marcher_lords": "court",
+    "the_key_is_ours": "war",
+    "the_storm_breaks": "war",
+    "the_gate_of_the_hunt": "old"
+   }
+  },
+  "regional_molot": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_margravate": "court",
+    "the_march_fortresses": "war",
+    "the_balance_of_the_north": "court",
+    "march_economy": "craft",
+    "the_march_holds": "war"
+   }
+  },
+  "regional_nezer": {
+   "people": [
+    "demons"
+   ],
+   "branches": {
+    "two_crowns_of_nezer": "court",
+    "answer_the_summons": "dark",
+    "the_burning_gate_remembered": "dark",
+    "the_oath_weighs_heavy": "court",
+    "ember_forges": "craft",
+    "the_war_bands_ride": "dark",
+    "a_name_that_does_not_answer": "dark"
+   }
+  },
+  "regional_nolorim": {
+   "people": [
+    "elves"
+   ],
+   "branches": {
+    "pass_wardens_of_nolorim": "war",
+    "stone_in_the_passes": "war",
+    "ask_the_kin": "old",
+    "eyes_on_the_south": "far",
+    "a_guest_in_the_passes": "far",
+    "pass_companies": "war",
+    "the_passes_hold": "war"
+   }
+  },
+  "regional_oxur": {
+   "people": [
+    "the_dead"
+   ],
+   "branches": {
+    "the_grave_fields": "war",
+    "sworn_to_the_gate": "court",
+    "the_robing": "faith",
+    "the_empty_seat": "court",
+    "the_wake_goes_to_war": "war",
+    "the_dead_still_stand": "dark"
+   }
+  },
+  "regional_isengard": {
+   "people": [
+    "men"
+   ],
+   "branches": {
+    "the_iron_hall": "war",
+    "man_the_march": "war",
+    "winter_gifts": "court",
+    "envoys_from_fandanar": "court",
+    "iron_hills": "craft",
+    "the_iron_host": "war",
+    "beyond_the_march": "war"
+   }
+  },
+  "shared_chorwyn": {
+   "people": [
+    "chorwyn"
+   ],
+   "branches": {}
+  },
+  "shared_dunorar": {
+   "people": [
+    "dunorar"
+   ],
+   "branches": {}
+  },
+  "shared_esiroth": {
+   "people": [
+    "esiroth"
+   ],
+   "branches": {}
+  },
+  "shared_kaar": {
+   "people": [
+    "kaar"
+   ],
+   "branches": {}
+  },
+  "shared_lumwen": {
+   "people": [
+    "lumwen"
+   ],
+   "branches": {}
+  },
+  "shared_rudthel": {
+   "people": [
+    "rudthel"
+   ],
+   "branches": {}
+  },
+  "shared_rundhrem": {
+   "people": [
+    "rundhrem"
+   ],
+   "branches": {}
+  },
+  "shared_selaar": {
+   "people": [
+    "selaar"
+   ],
+   "branches": {}
+  },
+  "shared_shemaar": {
+   "people": [
+    "shemaar"
+   ],
+   "branches": {}
+  },
+  "shared_tzorrin": {
+   "people": [
+    "tzorrin"
+   ],
+   "branches": {}
+  },
+  "shared_tzurkan": {
+   "people": [
+    "tzurkan"
+   ],
+   "branches": {}
+  },
+  "shared_ulvkarn": {
+   "people": [
+    "ulvkarn"
+   ],
+   "branches": {}
+  },
+  "shared_ushkaal": {
+   "people": [
+    "ushkaal"
+   ],
+   "branches": {}
+  }
+ }
+}

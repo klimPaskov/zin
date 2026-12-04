@@ -1,0 +1,4545 @@
+[
+  {
+    "tag": "CLD",
+    "key": "coldor",
+    "name": "Coldor",
+    "stance": "zin_crown_high",
+    "court": "great",
+    "ruler": {
+      "id": "CLD_zin_ruler",
+      "name": "King Aldor",
+      "given": "Aldor",
+      "house": "House Vording",
+      "title": {
+        "native": "Koldtawra",
+        "english": "Winter King of Coldor"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6772,
+      "stance": "zin_crown_high",
+      "traits": [
+        "zin_trait_winter_crown",
+        "zin_trait_bread_right"
+      ],
+      "bio": "Aldor, eleventh of the Vording line, was crowned in the Frost-Hall in 4A 1729, and his reign is still measured by the White Year two winters later, when he opened the crown granaries to Pertolor, Omar and Xison as well as to his own clans. He reads a grain-roll better than a war-map and keeps the March Forts manned without ever sending a rider across the Fandan. The clans call him the Bread-King, and he lets them.",
+      "portrait": {
+        "appearance": "A man in his middle years with a pale, wind-reddened face and steady grey eyes.",
+        "dress": "White furs over dark wool, a plain circlet of white iron and a brooch of beaten gold in the shape of a sheaf.",
+        "colours": "Frost white (#cfd9e2), winter blue (#4a5f78), iron grey (#8a8f96)."
+      },
+      "canon": "P",
+      "formerName": "King Vaestia (histories, characters spec, Coldor tree, loading quotes); renamed because Vaestia is the harbour town of Austklev"
+    },
+    "heir": {
+      "id": "zin_coldor_alddok",
+      "name": "Prince Alddok",
+      "given": "Alddok",
+      "house": "House Vording",
+      "office": "Heir to the Winter Crown",
+      "gender": "male",
+      "people": "men",
+      "born": 6799,
+      "role": "The king's elder son, born in the White Year, sits beside his father at the Frost Moot and has learned to say nothing until everyone else has spoken.",
+      "succession": "The eldest child of either sex inherits the Winter Crown.",
+      "portrait": "A young man in white furs, dark braids bound with silver wire, a reserved and watchful look.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_coldor_essen",
+        "name": "Essen Hending, Keeper of the Grain-Rolls",
+        "given": "Essen",
+        "office": "Keeper of the Grain-Rolls",
+        "gender": "male",
+        "people": "men",
+        "born": 6757,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Keeps the rolls of the crown granaries at Fandanar and Alorio and can tell the crown to the sack how many weeks of a hard winter they will feed.",
+        "portrait": "A grey-haired man in fur-lined black with a ring of granary keys at his belt.",
+        "canon": "P",
+        "formerName": "Chancellor Essen Hendair (characters spec); \"Chancellor\" is a banned word and Hendair a former realm label"
+      },
+      {
+        "id": "zin_coldor_alorio",
+        "name": "Yorim Siulair, Harbour-Master of Alorio",
+        "given": "Yorim",
+        "office": "Harbour-Master of Alorio",
+        "gender": "male",
+        "people": "men",
+        "born": 6765,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_trait_port_master"
+        ],
+        "role": "Runs the crown's western port, where the Neck Road wagons end and the summer grain ships unload, and argues with every western factor about the price of sailcloth.",
+        "portrait": "A weathered harbour official in a sealskin coat with a tally-staff.",
+        "canon": "P",
+        "formerName": "Harbour-Master Alorio Siul (characters spec); Alorio is Coldor's port"
+      },
+      {
+        "id": "zin_coldor_bran",
+        "name": "Bran of the Common Hearth",
+        "given": "Bran",
+        "office": "Keeper of the Common Fire",
+        "gender": "male",
+        "people": "men",
+        "born": 6748,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Keeps the common fire of the Frost-Hall, from which every hearth of Fandanar is lit again at the year's turning, and holds that Melkgard's storm-bargains insult every hearth in the north.",
+        "portrait": "An old man in grey wool with soot on his sleeves and a bronze fire-pot on a chain.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_coldor_esrak",
+        "name": "Esrak Kolaring, Envoy of the Frost Moot",
+        "given": "Esrak",
+        "office": "Envoy of the Frost Moot",
+        "gender": "male",
+        "people": "men",
+        "born": 6780,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "A son of the old bread-chiefs' line who carries the crown's offers of grain to the hall at Azenoalion every Long Light and brings home Fearno's polite refusals word for word.",
+        "portrait": "A tall man in a blue travelling cloak with an envoy's white staff.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_coldor_stenald",
+        "name": "Stenald Vordair, Warden of the March Forts",
+        "given": "Stenald",
+        "office": "Warden of the March Forts",
+        "gender": "male",
+        "people": "men",
+        "born": 6761,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Holds the roll of the men who man the March Forts on the Fandan and changes the garrisons before boredom does more harm than Melkgard ever has.",
+        "portrait": "A broad, scarred man in a snow-white cloak over mail.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_coldor_grindok",
+        "name": "Marshal Ravek Azlen",
+        "given": "Ravek",
+        "office": "Marshal of the Winter Crown",
+        "gender": "male",
+        "people": "men",
+        "born": 6758,
+        "type": "field_marshal",
+        "skill": {
+          "level": 4,
+          "attack": 3,
+          "defense": 4,
+          "planning": 4,
+          "logistics": 3
+        },
+        "traits": [
+          "winter_specialist",
+          "trait_mountaineer"
+        ],
+        "role": "Has served thirty winters on the March Forts, knows every ford of the frozen Fandan by the colour of its ice and would rather starve an enemy than fight him.",
+        "portrait": "A grey marshal in a snow-white cloak, frost in his beard.",
+        "canon": "S"
+      },
+      {
+        "id": "zin_coldor_kolek",
+        "name": "Kolek Vaesing, Captain of the White Companies",
+        "given": "Kolek",
+        "office": "Captain of the White Companies",
+        "gender": "male",
+        "people": "men",
+        "born": 6777,
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "organizer",
+          "winter_specialist"
+        ],
+        "role": "Commands the White Companies, the only Coldic host that drills for a march south, and has been told by every councillor that it will never be needed.",
+        "portrait": "A lean captain in white-dyed leather with a crown badge on his shoulder.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_coldor_harl",
+        "name": "Brannar of the Cold Coast",
+        "given": "Brannar",
+        "office": "Captain of the Northern Squadrons",
+        "gender": "male",
+        "people": "men",
+        "born": 6773,
+        "type": "navy_leader",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 3,
+          "maneuvering": 3,
+          "coordination": 3
+        },
+        "traits": [
+          "blue_water_expert"
+        ],
+        "role": "A sealer's son from the Alorio shore who took the crown's few hulls through the late ice twice in one year and was given the squadrons for it.",
+        "portrait": "A bearded sea-captain in oiled sealskin with a bone-handled knife.",
+        "canon": "P",
+        "formerName": "Captain Harl of the Cold Coast (Coldor tree); Harl is also a Dondor tree character",
+        "recruit": "Recruited by the Coldor tree focus The Northern Squadrons."
+      },
+      {
+        "id": "zin_coldor_ysolde",
+        "name": "Edrun of the Far Ice",
+        "given": "Edrun",
+        "office": "Warden of the Far Ice",
+        "gender": "male",
+        "people": "men",
+        "born": 6784,
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 2,
+          "defense": 3,
+          "planning": 3,
+          "logistics": 3
+        },
+        "traits": [
+          "winter_specialist",
+          "trickster"
+        ],
+        "role": "Leads the crown's riders on the long patrols beyond the last steadings, where the maps stop and the clans' songs take over.",
+        "portrait": "A hard-faced man in reindeer hide with snow-goggles of carved bone.",
+        "canon": "P",
+        "formerName": "Warden Ysolde of the Far Ice (Coldor tree); Ysolde is a name from older legend",
+        "recruit": "Recruited by the Coldor tree focus Beyond the Last Steading."
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "MLK",
+    "key": "melkgard",
+    "name": "Melkgard",
+    "stance": "zin_crown_warlord",
+    "court": "standard",
+    "ruler": {
+      "id": "MLK_zin_ruler",
+      "name": "Warlord Ezhan Isenmar",
+      "given": "Ezhan",
+      "title": {
+        "native": "Melkyarl",
+        "english": "Warlord of the Black Forts"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6770,
+      "stance": "zin_crown_warlord",
+      "traits": [
+        "zin_trait_warband_chief",
+        "zin_trait_refuser_of_crowns"
+      ],
+      "bio": "The oath-companies chose Ezhan over his predecessor's pyre in 4A 1739, because he had held the Ninth Fort through two winters of raids and never once asked Fandanar for bread. He rules from the iron hall above the Black Gallery, sends gifts to the border clans in hard winters and oath-demands in good ones, and bids for the Orewell mines as every warlord before him has done. He has said in open hall that he will eat the march's boots before he eats the crown's grain, and his men believe him.",
+      "portrait": {
+        "appearance": "A heavy-shouldered man with a close-cropped black beard.",
+        "dress": "Black-lacquered mail, a wolf-fur mantle and an iron torc in place of a crown.",
+        "colours": "Forge black (#2f2f33), blood red (#8a2a2a), steel grey (#9a9aa0)."
+      },
+      "canon": "H",
+      "note": "Isenmar is Coldic isen \"iron\" with -mar; the Isen- element echoes the former label Isengard, which the owner may want renamed (owner question)."
+    },
+    "heir": {
+      "note": "No heir: when Ezhan dies the oath-companies choose the best of those sworn to him, and the talk in the forts favours Brana of the Ninth Fort (zin_regional_isengard_alddok).",
+      "succession": "Chosen by the oath-companies over the warlord's pyre; no family holds Melkgard."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_isengard_veska",
+        "name": "Esrak the Gift-Giver",
+        "given": "Esrak",
+        "office": "Bearer of the Warlord's Gifts",
+        "gender": "male",
+        "people": "men",
+        "born": 6777,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Carries the march's salt meat and iron tools to Omar and the border moor in hard winters and comes back in good ones to remind the chiefs what the gifts were worth.",
+        "portrait": "A sharp-eyed man in a black fur hood with a sled-whip.",
+        "canon": "P",
+        "formerName": "Veska the Gift-Giver (Melkgard tree); one letter from Lerendor's North",
+        "recruit": "Recruited by the Melkgard tree focus The Gift-Giver."
+      },
+      {
+        "id": "zin_regional_isengard_ulvdok",
+        "name": "Ulvdok the Storm-Speaker",
+        "given": "Ulvdok",
+        "office": "Storm-Speaker of the Black Gallery",
+        "gender": "male",
+        "people": "men",
+        "born": 6754,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_storm_speaker"
+        ],
+        "role": "Keeps the tokens of a dozen bargains with the spirits of frost and wind in the Black Gallery and says it is his bargains that let the oath-companies cross the frozen Fandan in the dark of the year.",
+        "portrait": "A gaunt old man in a cloak sewn with bone and feather tokens, wind-burned and pale-eyed.",
+        "canon": "P",
+        "formerName": "Ezhdok, storm-speaker of the Black Gallery (magic_and_wizards.md 4.5); Ezhdok is the histories' Ezhdok Siulak of Orewele",
+        "definedBy": "magic_and_wizards.md 4.5 (proposed practitioner)"
+      },
+      {
+        "id": "zin_regional_isengard_brandok",
+        "name": "Brandok of the Seventh Fort",
+        "given": "Brandok",
+        "office": "Keeper of the Oath-Roll",
+        "gender": "male",
+        "people": "men",
+        "born": 6766,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Keeps the roll of every man sworn to the oath-companies and knows which of them would follow a new warlord and which would go south as sellswords.",
+        "portrait": "A thick-set veteran with an iron oath-ring through one ear.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_isengard_alddok",
+        "name": "Alddok of the Ninth Fort",
+        "given": "Alddok",
+        "office": "Captain of the Ninth Fort",
+        "gender": "male",
+        "people": "men",
+        "born": 6783,
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 2,
+          "defense": 4,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "unyielding_defender",
+          "winter_specialist"
+        ],
+        "role": "Holds the Ninth Fort, which Ezhan held before him, and has made it the hardest stone on the march.",
+        "portrait": "A tall man in black mail with a white scar across his chin.",
+        "canon": "S",
+        "recruit": "Recruited by the Melkgard tree focus The Ninth Fort."
+      },
+      {
+        "id": "zin_regional_isengard_zordek",
+        "name": "Zordek of the Iron Hall",
+        "given": "Zordek",
+        "office": "Captain of the Oath-Companies",
+        "gender": "male",
+        "people": "men",
+        "born": 6762,
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 2,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "harsh_leader",
+          "winter_specialist"
+        ],
+        "role": "Led the cattle-raids across the Fandan ice in his youth and still plans every campaign as one, quick in and quick out before the crown's riders are saddled.",
+        "portrait": "A hard, grey-bearded raider-captain in a wolf-pelt over black iron.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "HOR",
+    "key": "horidor",
+    "name": "Horidor",
+    "stance": "zin_wild_clans",
+    "court": "standard",
+    "ruler": {
+      "id": "HOR_zin_ruler",
+      "name": "Cairn-Chief Kerald Azling",
+      "given": "Kerald",
+      "house": "the Azling hearth-line",
+      "title": {
+        "native": "Karnvord",
+        "english": "Cairn-Chief of Horidor"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6765,
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_pass_lord",
+        "zin_trait_elected_speaker"
+      ],
+      "bio": "The cairn moot of Ollondo chose Kerald in 4A 1736, the eighth of the Azling hearth-line to hold the chair since Bransdok swore the Kept Fire at the Gap. He walked the high cairn road beside the due-collectors as a boy and still knows each cairn by the stones the masons left out. He keeps the Kept Fire faithfully, takes the cairn-due from every western cart and remembers that in the White Year Coldor's bread came up the valley before the snow did.",
+      "portrait": {
+        "appearance": "A lean man of middle years, darkened by sun and snow.",
+        "dress": "A grey fur cloak pinned with a stone brooch and a cairn-chief's staff of black birch.",
+        "colours": "Snow grey (#bcc6cf), hide brown (#6b5a48), deep-ice blue (#3f5870)."
+      },
+      "canon": "P",
+      "formerName": "Chieftain Ollon (characters spec, Horidor tree); Ollon is the moot town Ollondo"
+    },
+    "heir": {
+      "note": "No heir: the cairn moot chooses the next chief at the Long Light after a chief dies.",
+      "succession": "Chosen by the cairn moot of Ollondo, most often from the Azling hearth-line."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_horidor_tarvo",
+        "name": "Old Stenim, Keeper of the Cairns",
+        "given": "Stenim",
+        "office": "Keeper of the Cairns",
+        "gender": "male",
+        "people": "men",
+        "born": 6744,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Has kept the cairns of the Neridor Gap longer than most of the moot has been alive and is the only man who remembers where the road ran before the slide of 4A 1603.",
+        "portrait": "A bent old man leaning on a mason's staff, a pouch of cairn-stones at his hip.",
+        "canon": "P",
+        "formerName": "Old Tarvo, Keeper of the Cairns (Horidor tree); Tarvo is the Coldic word for forest and close to Tarvak",
+        "recruit": "Recruited by the Horidor tree focus Ollon's Hearth (the focus name needs the ruler's new name)."
+      },
+      {
+        "id": "zin_regional_horidor_branim",
+        "name": "Branim Torsdot, Collector of the Cairn-Due",
+        "given": "Branim",
+        "office": "Collector of the Cairn-Due",
+        "gender": "male",
+        "people": "men",
+        "born": 6780,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Counts the dues from every western cart that crosses the Gap and is said to know a false-bottomed wagon by the sound of its wheels.",
+        "portrait": "A brisk man with a tally-board and a toll-seal on a thong.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_horidor_esrald",
+        "name": "Esrald of the Gap",
+        "given": "Esrald",
+        "office": "Warden of the Stages",
+        "gender": "male",
+        "people": "men",
+        "born": 6769,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Keeps the stages of the cairn road stocked with fodder and dry wood from the thaw to the first snow and knows which of them could hold a company if it had to.",
+        "portrait": "A broad man in a hooded coat with snow-shoes over one shoulder.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_horidor_maela",
+        "name": "Alddok of the High Cairn",
+        "given": "Alddok",
+        "office": "Captain of the High-Pass Scouts",
+        "gender": "male",
+        "people": "men",
+        "born": 6786,
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 2,
+          "defense": 3,
+          "planning": 3,
+          "logistics": 3
+        },
+        "traits": [
+          "trait_mountaineer",
+          "hill_fighter"
+        ],
+        "role": "Leads the scouts who watch the Gap from the high cairns and has twice brought a stranded wagon train down in a whiteout without losing a man.",
+        "portrait": "A wiry young man in grey furs with a horn bow.",
+        "canon": "P",
+        "formerName": "Maela Highcairn (Horidor tree); Mael- is a Leren stem",
+        "recruit": "Recruited by the Horidor tree focus High-Pass Scouts."
+      },
+      {
+        "id": "zin_regional_horidor_ulvan",
+        "name": "Ulvan Azling, War-Leader of the Moot",
+        "given": "Ulvan",
+        "office": "War-Leader of the Moot",
+        "gender": "male",
+        "people": "men",
+        "born": 6771,
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine",
+          "winter_specialist"
+        ],
+        "role": "The chief's cousin, whom the moot names to lead the clans whenever Melkgard's raiders come down the lower Fandan.",
+        "portrait": "A stocky clansman with an axe and a fur-trimmed iron cap.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "FEA",
+    "key": "fearno",
+    "name": "Fearno",
+    "stance": "zin_wild_clans",
+    "court": "standard",
+    "ruler": {
+      "id": "FEA_zin_ruler",
+      "name": "First Lord Ulvald Azening",
+      "given": "Ulvald",
+      "house": "the Azening steading",
+      "title": {
+        "native": "Halvyarl",
+        "english": "First Lord of the Bound Spears"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6764,
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_free_steading",
+        "zin_trait_elected_speaker"
+      ],
+      "bio": "The steading lords chose Ulvald in 4A 1744 to speak for them for seven winters, the eleventh first lord the Azening steading has given the hall. He leans neither towards Fandanar nor towards Minnolomak and means to keep it that way, and he has learned that the surest way to stop the hall doing something foolish is to let it argue for a month. The banners of the Melkgard host lost in the whiteout of 4A 1112 hang over his chair, and he points to them whenever an envoy asks for an oath.",
+      "portrait": {
+        "appearance": "A broad, ruddy man with a forked grey beard.",
+        "dress": "A steading lord's cloak of dyed reindeer hide and a silver hall-ring.",
+        "colours": "Snow grey (#bcc6cf), hide brown (#6b5a48), deep-ice blue (#3f5870)."
+      },
+      "canon": "P",
+      "formerName": "Lord Esrom of Fearno (characters spec, Fearno tree); Esrom is the moot-place of Kvittumm"
+    },
+    "heir": {
+      "note": "No heir: Ulvald's seven winters end in 4A 1751, when the steading lords meet to choose again.",
+      "succession": "A first lord is chosen for seven winters by the steading lords at Azenoalion."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_fearno_ilse",
+        "name": "Aldor Grindak, Steward of the Hall",
+        "given": "Aldor",
+        "office": "Steward of the Hall",
+        "gender": "male",
+        "people": "men",
+        "born": 6776,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Keeps the shared stores that the steadings swore in 4A 1304 to open to each other, and knows exactly which steading has been slow to fill them.",
+        "portrait": "A stout man in a hide apron with a ring of store-keys.",
+        "canon": "P",
+        "formerName": "Steward Ilse Morrow (Fearno tree); Ilse is a Leren name and Ilse Relendion is Lerendor's",
+        "recruit": "Recruited by the Fearno tree focus The Lords of Fearno."
+      },
+      {
+        "id": "zin_regional_fearno_vaesim",
+        "name": "Vaesim the Banner-Keeper",
+        "given": "Vaesim",
+        "office": "Keeper of the Naepu Banners",
+        "gender": "male",
+        "people": "men",
+        "born": 6745,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Keeps the banners taken from the Melkgard dead of 4A 1112 and tells their story to every envoy who comes to the hall, at length.",
+        "portrait": "A very old man with a white beard to his belt, holding a faded black banner.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_fearno_branak",
+        "name": "Branak of the Steading-Fires",
+        "given": "Branak",
+        "office": "Keeper of the Hall Fire",
+        "gender": "male",
+        "people": "men",
+        "born": 6761,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Keeps the hall's fire at Azenoalion and lights each steading's hearth from it at the year's turning, so that no steading starts the year owing another a flame.",
+        "portrait": "A grey-haired man with a fire-pot and a soot-black shawl.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_fearno_hroth",
+        "name": "Vordan Brannson, Huntmaster of the Steadings",
+        "given": "Vordan",
+        "office": "Huntmaster of the Steadings",
+        "gender": "male",
+        "people": "men",
+        "born": 6778,
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 2,
+          "planning": 3,
+          "logistics": 3
+        },
+        "traits": [
+          "winter_specialist",
+          "ambusher"
+        ],
+        "role": "Leads the steadings' hunters, who can live on the open snow for a month and know the whiteouts the way other men know their neighbours.",
+        "portrait": "A weathered hunter in white fur with a long spear.",
+        "canon": "P",
+        "formerName": "Huntmaster Hroth Vael (Fearno tree); hr- is Dwarvish and Vael is the Blackton tree's Merrin Vael",
+        "recruit": "Recruited by the Fearno tree focus The Huntmaster."
+      },
+      {
+        "id": "zin_regional_fearno_aldvan",
+        "name": "Aldvan of the Upper Naepu",
+        "given": "Aldvan",
+        "office": "War-Leader of the Hall",
+        "gender": "male",
+        "people": "men",
+        "born": 6768,
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "winter_specialist",
+          "defensive_doctrine"
+        ],
+        "role": "Has never led a war and is proud of it, but the hall names him every seven winters because he is the one lord whom all the others will obey for a season.",
+        "portrait": "A heavy, patient steading lord in mail under a hide cloak.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "AUT",
+    "key": "austklev",
+    "name": "Austklev",
+    "stance": "zin_wild_clans",
+    "court": "standard",
+    "ruler": {
+      "id": "AUT_zin_ruler",
+      "name": "Jarl Stenvar Ezhair",
+      "given": "Stenvar",
+      "house": "the Ezhair jarls of Vaestia",
+      "title": {
+        "native": "Yarl",
+        "english": "Jarl of Austklev"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6763,
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_port_master",
+        "zin_trait_captains_blood"
+      ],
+      "bio": "Stenvar captained a whaling crew in the Siroler ice before he was twenty and took the harbour hall in 4A 1730, when his father, who had walked home over the ice in the spring after the Ice-Lock, died in his bed. He sells whale-fat and spear-whale tusk south and west, keeps out of the Cold Rivalry and still fills the winter store his father set up. He watches the ice the way other lords watch their neighbours.",
+      "portrait": {
+        "appearance": "A big, weather-beaten man with a salt-white beard.",
+        "dress": "A whaler's oiled coat over a jarl's red tunic and a whale-ivory clasp.",
+        "colours": "Snow grey (#bcc6cf), hide brown (#6b5a48), deep-ice blue (#3f5870)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_austklev_alddok",
+      "name": "Alddok Ezhair, Heir of the Harbour Hall",
+      "given": "Alddok",
+      "office": "Heir of the Harbour Hall",
+      "gender": "male",
+      "people": "men",
+      "born": 6790,
+      "role": "The jarl's son brought his own crew home through the Siroler ice last season, which settled the succession as far as the harbour is concerned.",
+      "succession": "The jarldom passes to the son or son who has captained a whaling crew.",
+      "portrait": "A young man with wind-chapped cheeks in an oiled whaling coat.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_austklev_grinvald",
+        "name": "Grinvald Kolair, Keeper of the Whale-Tithe",
+        "given": "Grinvald",
+        "office": "Keeper of the Whale-Tithe",
+        "gender": "male",
+        "people": "men",
+        "born": 6759,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Takes the jarl's tithe of every whale brought ashore and stands on the flensing beach with a cutting-knife in one hand and a tally-stick in the other.",
+        "portrait": "A rotund man in a stained leather apron with a tally-stick.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_austklev_ulvim",
+        "name": "Ulvim Brannair, Warden of the Harbour Boom",
+        "given": "Ulvim",
+        "office": "Warden of the Harbour Boom",
+        "gender": "male",
+        "people": "men",
+        "born": 6772,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Keeps the great boom of the harbour and the crews who raise it, and is the only man in Vaestia who still drills them in summer.",
+        "portrait": "A muscular man in a sealskin jerkin with a coil of rope.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_austklev_bran",
+        "name": "Bran of the Harbour Fire",
+        "given": "Bran",
+        "office": "Keeper of the Harbour Fire",
+        "gender": "male",
+        "people": "men",
+        "born": 6754,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Keeps the beacon-fire on the harbour head, which the whalers count both a hearth and a light to steer by.",
+        "portrait": "An old man with a soot-dark face beside a fire-basket.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_austklev_branak",
+        "name": "Branak Ezhair, Captain of the Whaling Fleet",
+        "given": "Branak",
+        "office": "Captain of the Whaling Fleet",
+        "gender": "male",
+        "people": "men",
+        "born": 6767,
+        "type": "navy_leader",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "maneuvering": 3,
+          "coordination": 2
+        },
+        "traits": [
+          "blue_water_expert"
+        ],
+        "role": "The jarl's brother, who leads the whaling fleet out each Long Light and would lead it to war if anyone could persuade him that it would pay.",
+        "portrait": "A stern man with a harpoon and a whale-ivory pin.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_austklev_vaesor",
+        "name": "Vaesor of the Pines",
+        "given": "Vaesor",
+        "office": "Captain of the Timber-Men",
+        "gender": "male",
+        "people": "men",
+        "born": 6774,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "ranger"
+        ],
+        "role": "Runs the jarl's timber camps in the coastal forest and the axemen who would defend them.",
+        "portrait": "A bearded forester with a felling-axe.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "PLT",
+    "key": "poloto",
+    "name": "Poloto",
+    "stance": "zin_wild_clans",
+    "court": "standard",
+    "ruler": {
+      "id": "PLT_zin_ruler",
+      "name": "Harbour-Master Bran Margak",
+      "given": "Bran",
+      "title": {
+        "native": null,
+        "english": "Harbour-Master of Fandhavn"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6762,
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_port_master",
+        "zin_trait_elected_speaker"
+      ],
+      "bio": "The pilots' guild chose Bran for life in 4A 1737, and like every Harbour-Master before his he read the red-ink entry of 3A 702 aloud on the day of his choosing. He sells to everyone and swears to nobody, and he has twice refused the Winter Crown's granaries with a courtesy that Fandanar found harder to bear than an insult.",
+      "portrait": {
+        "appearance": "A lean, iron-grey man.",
+        "dress": "A pilot's blue coat, with the harbour book under one arm.",
+        "colours": "Cold-sea green (#3f6f74), salt white (#d6d2c4), sealskin brown (#8a6a4a)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "note": "No heir: the guild chooses again when Torild dies.",
+      "succession": "The pilots' guild of Fandhavn chooses a Harbour-Master for life from its masters."
+    },
+    "advisors": [
+      {
+        "id": "zin_poloto_kolvek",
+        "name": "Kolvek Ezhing, Keeper of the Harbour Book",
+        "given": "Kolvek",
+        "office": "Keeper of the Harbour Book",
+        "gender": "male",
+        "people": "men",
+        "born": 6768,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Writes the dues of every ship into the harbour book and keeps the old pages under lock, because he says the guild's freedom is written in them.",
+        "portrait": "A thin clerk in black with ink-stained fingers.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_poloto_branak",
+        "name": "Branak Vaitair, Factor of the Pupor Trade",
+        "given": "Branak",
+        "office": "Factor of the Pupor Trade",
+        "gender": "male",
+        "people": "men",
+        "born": 6781,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Runs the summer trade to the Pupor Isles, furs and ivory south for sailcloth north, and has cousins in every chart-house harbour.",
+        "portrait": "A cheerful man in island sailcloth and northern furs.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_poloto_zorald",
+        "name": "Zorald the Pilot",
+        "given": "Zorald",
+        "office": "Eldest of the Pilots",
+        "gender": "male",
+        "people": "men",
+        "born": 6750,
+        "slot": "navy_chief",
+        "traits": [
+          "zin_adv_weather_reader"
+        ],
+        "role": "Has taken ships up the Fandan mouth in every month the ice allows for fifty years and speaks for the pilots in the guild.",
+        "portrait": "A gnarled old pilot with a sounding-line over his shoulder.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_poloto_kerak",
+        "name": "Kerak of the Quay Watch",
+        "given": "Kerak",
+        "office": "Captain of the Quay Watch",
+        "gender": "male",
+        "people": "men",
+        "born": 6773,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "unyielding_defender"
+        ],
+        "role": "Keeps the quay watch of Fandhavn, which is mostly a matter of drunk sailors and occasionally a matter of the Winter Crown's tax-men.",
+        "portrait": "A burly man in a watchman's leather coat with a cudgel.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_poloto_esrak",
+        "name": "Esrak Margak, Captain of the Guild Ships",
+        "given": "Esrak",
+        "office": "Captain of the Guild Ships",
+        "gender": "male",
+        "people": "men",
+        "born": 6785,
+        "type": "navy_leader",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "maneuvering": 2,
+          "coordination": 3
+        },
+        "traits": [
+          "green_water_expert"
+        ],
+        "role": "The Harbour-Master's nephew, who commands the guild's few armed hulls and escorts the summer sailing to the isles.",
+        "portrait": "A young sea-captain in a pilot's blue coat.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "HLD",
+    "key": "holdon",
+    "name": "Holdon",
+    "stance": "zin_council_free",
+    "court": "standard",
+    "ruler": {
+      "id": "HLD_zin_ruler",
+      "name": "King Torvar Grindair",
+      "given": "Torvar",
+      "house": "the Grindair kings of Fentene",
+      "title": {
+        "native": "Tawr",
+        "english": "King of Holdon, Keeper of the Snowline Fair"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6771,
+      "stance": "zin_council_free",
+      "traits": [
+        "zin_trait_caravan_master",
+        "zin_trait_truce_maker"
+      ],
+      "bio": "Torvar kept the snowline fair for a year as his father's deputy and was crowned at Fentene in 4A 1734, and like every Grindair king he is judged by whether the fair was good. Under him it has been good: the yeti come down each Long Light, the goblins bring their traps and lamp-fat, and the springs quarrel with Glimkit simmers without boiling over. He is a patient bargainer who laughs a great deal and remembers every price.",
+      "portrait": {
+        "appearance": "A stocky, smiling man with a reddish beard.",
+        "dress": "A fur-trimmed blue coat, a plain iron crown and a fair-keeper's brass scale on a chain.",
+        "colours": "Snow grey (#bcc6cf), hide brown (#6b5a48), deep-ice blue (#3f5870)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_holdon_ulvaren",
+      "name": "Ulvaren Grindair, Deputy of the Fair",
+      "given": "Ulvaren",
+      "office": "Deputy of the Fair",
+      "gender": "male",
+      "people": "men",
+      "born": 6794,
+      "role": "The king's son keeps this year's fair as his deputy and has already been cheated twice by the goblins, which his father says is the only way to learn.",
+      "succession": "The eldest child inherits after keeping the fair for a year as the king's deputy.",
+      "portrait": "A young man with a reddish beard and a ledger of fair-prices.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_holdon_esrak",
+        "name": "Old Esrak",
+        "given": "Esrak",
+        "office": "Speaker to the Yeti",
+        "gender": "male",
+        "people": "men",
+        "born": 6749,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Learned the yeti's hum as a boy at the fair and is the one person in Fentene whom the Eldest of the shelf clans will answer.",
+        "portrait": "A very old man in white furs, humming under his breath.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_holdon_vaesdok",
+        "name": "Vaesdok Hozenair, Reeve of the Fair",
+        "given": "Vaesdok",
+        "office": "Reeve of the Fair",
+        "gender": "male",
+        "people": "men",
+        "born": 6770,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Sets the fair's weights and stalls and settles its quarrels before the king has to hear them.",
+        "portrait": "A plump man with a box of brass weights.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_holdon_stenak",
+        "name": "Stenak of the Spring Road",
+        "given": "Stenak",
+        "office": "Warden of the Spring Road",
+        "gender": "male",
+        "people": "men",
+        "born": 6774,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Keeps the coast levy and the road to Glimkit's warm valleys, and carries the yearly grain to the goblins for the grazing rights.",
+        "portrait": "A hard-weathered herder-captain with a spear.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_holdon_ulvrak",
+        "name": "Ulvrak of the Coast Levy",
+        "given": "Ulvrak",
+        "office": "Captain of the Coast Levy",
+        "gender": "male",
+        "people": "men",
+        "born": 6778,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "winter_specialist"
+        ],
+        "role": "Leads the coast clans' levy when the king calls it, which in his lifetime has been for fair-day brawls and nothing worse.",
+        "portrait": "A young clan captain in a fur hood with a round shield.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_holdon_aldor",
+        "name": "Aldor Haldson, Captain of the Channel Boats",
+        "given": "Aldor",
+        "office": "Captain of the Channel Boats",
+        "gender": "male",
+        "people": "men",
+        "born": 6783,
+        "type": "navy_leader",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "maneuvering": 2,
+          "coordination": 1
+        },
+        "traits": [
+          "green_water_expert"
+        ],
+        "role": "Keeps the king's few boats on the Coldor Channel and the seal-grounds the Hunting Truce gives to men.",
+        "portrait": "A sturdy man in sealskin at a boat's tiller.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "XIS",
+    "key": "xison",
+    "name": "Xison",
+    "stance": "zin_wild_clans",
+    "court": "standard",
+    "ruler": {
+      "id": "XIS_zin_ruler",
+      "name": "Speaker Ezhim Esroming",
+      "given": "Ezhim",
+      "house": "the Esroming hearth of the Rion moors",
+      "title": {
+        "native": null,
+        "english": "Speaker of the Road-Moot"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6768,
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_elected_speaker",
+        "zin_trait_caravan_broker"
+      ],
+      "bio": "The road-moot at Akahew chose Ezhim for three Long Lights in 4A 1747, the fourth speaker of the Esroming hearth in his own lifetime. He grumbles at every crown wagon that pays the lower toll and has leaned towards Coldor since the White Year, but he keeps the moot's gate and reminds Fandanar of it at every chance. The league's reindeer seal hangs at his belt, and he sets it on nothing he has not read twice.",
+      "portrait": {
+        "appearance": "A grey-bearded upland clansman.",
+        "dress": "A reindeer-hide cloak and the road-league's seal of carved antler.",
+        "colours": "Snow grey (#bcc6cf), hide brown (#6b5a48), deep-ice blue (#3f5870)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "note": "No heir: Ezhim's term ends at the Long Light of 4A 1750, when the road-moot chooses again at Akahew.",
+      "succession": "The road-moot chooses a speaker for three Long Lights at a time."
+    },
+    "advisors": [
+      {
+        "id": "zin_xison_aldor",
+        "name": "Aldor Brandsdot, Reeve of the Tolls",
+        "given": "Aldor",
+        "office": "Reeve of the Tolls",
+        "gender": "male",
+        "people": "men",
+        "born": 6779,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Shares out the high road's tolls among the clans each autumn and has made more enemies at the sharing than any raider ever has.",
+        "portrait": "A sharp-tongued man with a toll-box under his arm.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_xison_haldek",
+        "name": "Old Haldek of Norrak",
+        "given": "Haldek",
+        "office": "Master of the Reindeer Market",
+        "gender": "male",
+        "people": "men",
+        "born": 6751,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Has run the reindeer market of Norrak since his father's death and can price a herd by the sound of it.",
+        "portrait": "A small, wrinkled herder with a staff of antler.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_xison_grinvak",
+        "name": "Grinvak Haelson, Warden of the High Road",
+        "given": "Grinvak",
+        "office": "Warden of the High Road",
+        "gender": "male",
+        "people": "men",
+        "born": 6772,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Keeps the high road open in winter and shut to armies without the moot's leave, and once turned back the crown's own riders to prove it.",
+        "portrait": "A burly clansman with a road-warden's horn.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_xison_branak",
+        "name": "Branak of Rion",
+        "given": "Branak",
+        "office": "Captain of the Upland Riders",
+        "gender": "male",
+        "people": "men",
+        "born": 6782,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "cavalry_leader",
+          "winter_specialist"
+        ],
+        "role": "Leads the upland riders who patrol the high road and can be anywhere on it within three days.",
+        "portrait": "A rider in reindeer hide with a lance and a horn.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_xison_ezhkol",
+        "name": "Ezhkol the Gatekeeper",
+        "given": "Ezhkol",
+        "office": "War-Leader of the League",
+        "gender": "male",
+        "people": "men",
+        "born": 6766,
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine"
+        ],
+        "role": "Would hold the uplands against any army the moot has not let through, a duty he takes so seriously that he once fined himself.",
+        "portrait": "A grave, square-built man in an iron cap.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "PRT",
+    "key": "pertolor",
+    "name": "Pertolor",
+    "stance": "zin_wild_clans",
+    "court": "standard",
+    "ruler": {
+      "id": "PRT_zin_ruler",
+      "name": "Lord Branald Hozening",
+      "given": "Branald",
+      "house": "the Hozening lords of the sheep vale",
+      "title": {
+        "native": "Yarl",
+        "english": "Lord of the Sheep Vale"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6766,
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_treaty_keeper",
+        "zin_trait_caravan_broker"
+      ],
+      "bio": "Branald is cousin to the Winter King through the vale marriage of 4A 1590 and godfather to a captain of Melkgard's oath-companies, and he intends to stay both for as long as the crowns allow it. In the White Year both crowns sent grain to the vale, and he took both and thanked both. He breeds the best rams in the north and talks about them at every feast, which his guests from Fandanar and Minnolomak alike find the safest subject.",
+      "portrait": {
+        "appearance": "A portly, genial man with a curly grey beard.",
+        "dress": "A fine wool coat and a silver ram's-head brooch.",
+        "colours": "Snow grey (#bcc6cf), hide brown (#6b5a48), deep-ice blue (#3f5870)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_pertolor_alddok",
+      "name": "Alddok Hozening, Heir of the Sheep Vale",
+      "given": "Alddok",
+      "office": "Heir of the Sheep Vale",
+      "gender": "male",
+      "people": "men",
+      "born": 6793,
+      "role": "His father means to marry him into one of the crowns' houses, and both crowns know it, which has done wonders for the vale's gifts.",
+      "succession": "The lordship passes to the eldest child.",
+      "portrait": "A young man in fine undyed wool with a ram's-head pin.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_pertolor_branak",
+        "name": "Branak Hozenak, Master of the Wool-Market",
+        "given": "Branak",
+        "office": "Master of the Wool-Market",
+        "gender": "male",
+        "people": "men",
+        "born": 6773,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Keeps the wool-market of Minsentia that Hildra Hozening founded and sets the year's price of a fleece before either crown can.",
+        "portrait": "A shrewd man with a bale-hook and a wool-tally.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_pertolor_ezhvar",
+        "name": "Ezhvar Kolvaer, Envoy to Both Crowns",
+        "given": "Ezhvar",
+        "office": "Envoy to Both Crowns",
+        "gender": "male",
+        "people": "men",
+        "born": 6770,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Rides between Fandanar and Minnolomak with the lord's greetings and has never once been sent home unfed from either.",
+        "portrait": "A smooth, smiling man in a travelling cloak.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_pertolor_aldbran",
+        "name": "Aldbran the Shepherd-Captain",
+        "given": "Aldbran",
+        "office": "Captain of the Vale Levy",
+        "gender": "male",
+        "people": "men",
+        "born": 6768,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Leads the shepherds' levy, which can guard a flock against wolves and has never been asked to guard one against an army.",
+        "portrait": "A weathered shepherd in a hooded coat with a crook and a sling.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_yeldenne_aldek",
+        "name": "Aldek Ezhson, Headman of Simoto",
+        "given": "Aldek",
+        "house": "Sten Ezhson's line",
+        "office": "Headman of Simoto",
+        "gender": "male",
+        "people": "men",
+        "born": 6758,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Headman of the valley town, of the founder's kin, who feeds every traveller from the Ormolak Pass and tells each one that the castle is none of his business.",
+        "portrait": "A grey-bearded herder in a sheepskin coat with a headman's copper chain.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_yeldenne_alddok",
+        "name": "Old Alddok",
+        "given": "Alddok",
+        "office": "Bearer of the Loaf",
+        "gender": "male",
+        "people": "men",
+        "born": 6746,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Has carried the valley's loaf to the start of the Silent Road every Long Dark for forty years, and nobody in Simoto remembers who carried it before him.",
+        "portrait": "A small old man wrapped in black wool, carrying a round loaf in a cloth.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_yeldenne_ezhkar",
+        "name": "Ezhkar Kolson, Captain of the Valley Bows",
+        "given": "Ezhkar",
+        "office": "Captain of the Valley Bows",
+        "gender": "male",
+        "people": "men",
+        "born": 6782,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Keeps the valley's few bowmen at practice behind the charcoal yards, which the headman calls a waste of arrows and Ezhkar calls a habit worth keeping.",
+        "portrait": "A young charcoal-burner with a long bow and blackened hands.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_pertolor_aldren",
+        "name": "Aldren of the Faaennar",
+        "given": "Aldren",
+        "office": "Captain of the Plain Riders",
+        "gender": "male",
+        "people": "men",
+        "born": 6780,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "cavalry_leader"
+        ],
+        "role": "Rides the Faaennar plain with the lord's horsemen and keeps both crowns' patrols off the vale's grazing.",
+        "portrait": "A young rider in fleece and leather.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_pertolor_aldor",
+        "name": "Aldor Hozening, Warden of Minsentia",
+        "given": "Aldor",
+        "office": "Warden of Minsentia",
+        "gender": "male",
+        "people": "men",
+        "born": 6769,
+        "type": "field_marshal",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "defensive_doctrine"
+        ],
+        "role": "The lord's brother, who keeps the hall's walls and says that the vale's best defence is its marriages.",
+        "portrait": "A tall man in mail under a wool mantle.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_yeldenne_stenulv",
+        "name": "Stenulv of the Pass",
+        "given": "Stenulv",
+        "office": "Watcher of the Ormolak Road",
+        "gender": "male",
+        "people": "men",
+        "born": 6775,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "trait_mountaineer",
+          "ambusher"
+        ],
+        "role": "A herder who watches the Ormolak Pass road for the headman and has turned back two parties of curious southerners without either of them knowing they were watched.",
+        "portrait": "A quiet herder in a hooded grey coat with a crook and a bow.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_yeldenne_zenvar",
+        "name": "Zenvar Ezhson, Keeper of the Charcoal Yards",
+        "given": "Zenvar",
+        "office": "Keeper of the Charcoal Yards",
+        "gender": "male",
+        "people": "men",
+        "born": 6767,
+        "type": "field_marshal",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine"
+        ],
+        "role": "The headman's brother, who would lead the valley's men if anyone ever came up the road in arms and hopes that nobody does.",
+        "portrait": "A soot-streaked, heavy man with a woodsman's axe.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "OMR",
+    "key": "omar",
+    "name": "Omar",
+    "stance": "zin_wild_clans",
+    "court": "standard",
+    "ruler": {
+      "id": "OMR_zin_ruler",
+      "name": "Chief Grinor",
+      "given": "Grinor",
+      "house": "Kerdok's line",
+      "title": {
+        "native": null,
+        "english": "Chief of the Omar Clan"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6773,
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_warband_chief",
+        "zin_trait_refuser_of_crowns"
+      ],
+      "bio": "Grinor spent his winter alone on the border moor in 4A 1724, as every chief of Kerdok's line must, and the moot chose him in 4A 1741. His clan owes Coldor for the Hill-Fort Winter and Melkgard for the White Year, and he counts both debts carefully and pays neither. The reindeer skull his forebear sent back to Melkgard's warlord hangs above his door, and he keeps a second one ready.",
+      "portrait": {
+        "appearance": "A gaunt, hard-faced clansman with a black beard.",
+        "dress": "A cloak of reindeer hide and a necklace of antler beads.",
+        "colours": "Snow grey (#bcc6cf), hide brown (#6b5a48), deep-ice blue (#3f5870)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "note": "No heir: three of Grinor's nephews have spent their winter on the moor, and the moot will choose among them.",
+      "succession": "The clan moot chooses from Kerdok's descendants who have spent a winter alone on the moor."
+    },
+    "advisors": [
+      {
+        "id": "zin_omar_aldor",
+        "name": "Aldor the Tally-Husband",
+        "given": "Aldor",
+        "office": "Counter of the Debts",
+        "gender": "male",
+        "people": "men",
+        "born": 6764,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Keeps the clan's tally of what it owes and is owed, with notches for Coldor on one stick and Melkgard on the other.",
+        "portrait": "An old man with two notched sticks in his belt.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_omar_stenkol",
+        "name": "Old Stenkol",
+        "given": "Stenkol",
+        "office": "Keeper of the Skull",
+        "gender": "male",
+        "people": "men",
+        "born": 6743,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Keeps the clan's old sign of refusal and the story that goes with it, and is always the first to say no to an envoy.",
+        "portrait": "A very old man with a reindeer skull on a pole.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_omar_ezhbran",
+        "name": "Ezhbran of Vaesdeon",
+        "given": "Ezhbran",
+        "office": "Warden of the Hill-Fort",
+        "gender": "male",
+        "people": "men",
+        "born": 6776,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Keeps the hill-fort that held through the Long Dark of 4A 1412 and stocks it for a siege every winter.",
+        "portrait": "A grim clansman in a fur-lined iron cap.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_omar_alddok",
+        "name": "Alddok of the Border Moor",
+        "given": "Alddok",
+        "office": "Captain of the Moor Riders",
+        "gender": "male",
+        "people": "men",
+        "born": 6784,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "winter_specialist",
+          "ambusher"
+        ],
+        "role": "Leads the clan's riders across the moor and knows every hollow where a band could lie hidden from Melkgard's scouts.",
+        "portrait": "A young man on a shaggy pony with a horn bow.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_omar_kolstan",
+        "name": "Kolstan the Stubborn",
+        "given": "Kolstan",
+        "office": "War-Leader of the Clan",
+        "gender": "male",
+        "people": "men",
+        "born": 6767,
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 4,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "unyielding_defender"
+        ],
+        "role": "Has never led an attack and does not mean to start, but nobody has ever taken a hill he was standing on.",
+        "portrait": "A thick-set clansman leaning on a long axe.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "POT",
+    "key": "portogalor",
+    "name": "Portogalor",
+    "stance": "zin_wild_clans",
+    "court": "standard",
+    "ruler": {
+      "id": "POT_zin_ruler",
+      "name": "Keel-Chief Sungduth Krumak",
+      "given": "Sungduth",
+      "house": "the Krumak keel-chiefs of Fellodor",
+      "title": {
+          "native": null,
+          "english": "Keel-Chief of Fellodor"
+      },
+      "gender": "male",
+      "people": "orcs",
+      "born": 6767,
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_port_master",
+        "zin_trait_lord_of_the_boats"
+      ],
+      "bio": "The raid-captains raised Sungduth Krumak on the keel of the first hall in 4A 1735, because he had led the longest raid over the ice of any captain living and brought every sledge home. He sells hides, ivory and seal-fat along the Frozen Sea coast in the Long Light and takes the same coast's grain over the ice in the Long Dark, and Melkgard has never decided whether to trade with him or burn him out.",
+      "portrait": {
+          "appearance": "A broad, heavy-shouldered sea orc with frost-cracked grey-green skin, a split lower tusk and small pale eyes.",
+          "dress": "A white bearskin mantle over salt-stained seal-leather, an ivory clasp at the throat and a short hooked axe.",
+          "colours": "Salt teal (#3a5a62), ice grey (#8a8a82), bone (#a8a090)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "note": "No heir: the raid-captains will raise one of the Krumak, and the chief's son Dreskuk is spoken of.",
+      "succession": "The raid-captains raise the Keel-Chief from the Krumak family on the keel of the first hall."
+    },
+    "advisors": [
+      {
+        "id": "zin_portogalor_aldor",
+        "name": "Zuggor Zhagak, Factor of the Frozen Sea Trade",
+        "given": "Zuggor",
+        "office": "Factor of the Frozen Sea Trade",
+        "gender": "male",
+        "people": "orcs",
+        "born": 6777,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Takes the Long Light's hides and ivory along the coast to Minnolomak and Fandhavn, comes back with grain, and knows which harbours will deal with orcs.",
+        "portrait": "A thick-necked orc in sealskin with a bundle of tally-sticks.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_portogalor_haldan",
+        "name": "Ghorgor the Bear-Hunter",
+        "given": "Ghorgor",
+        "office": "Master of the Bear-Hunt",
+        "gender": "male",
+        "people": "orcs",
+        "born": 6765,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Leads the chief's bear-hunt each poor seal year and the raid over the ice each Long Dark; the coast has no other muster.",
+        "portrait": "A huge orc in a white bearskin with a boar-spear.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_portogalor_bran",
+        "name": "Old Dul",
+        "given": "Dul",
+        "office": "Keeper of the Raider-Songs",
+        "gender": "male",
+        "people": "orcs",
+        "born": 6748,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Remembers every song of Dreskug Krumak's fleet and sings them on the keel of the first hall before each raid of the Long Dark.",
+        "portrait": "A shrunken old orc with a drum of seal-hide.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_portogalor_brandur",
+        "name": "Dreskuk Krumak, Captain of the Sealing Boats",
+        "given": "Dreskuk",
+        "office": "Captain of the Sealing Boats",
+        "gender": "male",
+        "people": "orcs",
+        "born": 6788,
+        "type": "navy_leader",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "maneuvering": 3,
+          "coordination": 2
+        },
+        "traits": [
+          "green_water_expert"
+        ],
+        "role": "The chief's son, who takes the sealing boats onto the ice each Long Light and keeps watch on the cold sea, though no boat of Fellodor may carry raiders.",
+        "portrait": "A young sea orc in white furs at a boat's prow.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_portogalor_branak",
+        "name": "Britesk of the Massif",
+        "given": "Britesk",
+        "office": "Captain of the Massif Watch",
+        "gender": "male",
+        "people": "orcs",
+        "born": 6779,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "trait_mountaineer"
+        ],
+        "role": "Keeps the watch on the Olsuaon Massif above the harbour and leads the sledges over the ice when the raid goes out.",
+        "portrait": "A frost-scarred orc with a signal horn.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "KVI",
+    "key": "kvittumm",
+    "name": "Kvittumm",
+    "stance": "zin_wild_clans",
+    "court": "story",
+    "ruler": {
+      "id": "KVI_zin_ruler",
+      "name": "Moot-Chief Haldar Grinson",
+      "given": "Haldar",
+      "house": "the Grinson clan of Radeon",
+      "title": {
+        "native": null,
+        "english": "Moot-Chief of the White Hills"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6762,
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_elected_speaker",
+        "zin_trait_ice_hardy"
+      ],
+      "bio": "The winter moot at Esrom chose Haldar in the Long Dark of 4A 1747 because he had saved more beasts than any other herder in the bad spring before, and the Grinson clan of Radeon has given the confederacy more moot-chiefs than any other. He keeps the toll-peace with the Frost-King, carries the confederacy's meat and iron up to Xitore himself and knows the old ice-roads of the far north-west as well as any man alive. He is slow to speak, quick to share and wary of southerners who ask where the oldest ice lies.",
+      "portrait": {
+        "appearance": "A short, broad herder with a deeply lined face.",
+        "dress": "A cloak of white reindeer hide, a bone whistle on a cord and a moot-chief's staff of antler.",
+        "colours": "Reindeer grey (#6a7a8a), snow white (#f0f0f0), berry red (#7a3a2a)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "note": "No heir: the moot chooses again each Long Dark, and Haldar may be chosen again.",
+      "succession": "The winter moot chooses a moot-chief each Long Dark from the herders with the largest herd or the most beasts saved."
+    },
+    "advisors": [
+      {
+        "id": "zin_kvittumm_alddok",
+        "name": "Alddok the Toll-Bearer",
+        "given": "Alddok",
+        "office": "Bearer of the Toll-Peace",
+        "gender": "male",
+        "people": "men",
+        "born": 6774,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Leads the sleds that carry the confederacy's toll of meat and iron to the giants at Xitore and is one of the few people the Frost-King's court knows by sight.",
+        "portrait": "A stocky man in white furs with a sled-whip and an iron toll-bar.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_kvittumm_esrek",
+        "name": "Esrek Haldsson, Keeper of the Herd-Tally",
+        "given": "Esrek",
+        "office": "Keeper of the Herd-Tally",
+        "gender": "male",
+        "people": "men",
+        "born": 6767,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Keeps the tally of every clan's herd, which decides who may be moot-chief, and so is the most flattered man in Esrom.",
+        "portrait": "A thin, bright-eyed herder with a string of knotted cords.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_kvittumm_esrak",
+        "name": "Esrak of the Moot-Fire",
+        "given": "Esrak",
+        "office": "Keeper of the Moot-Fire",
+        "gender": "male",
+        "people": "men",
+        "born": 6756,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Keeps the moot-fire of Esrom and the burning of the dead on the stone pyres, and heals the frostbitten when the herders bring them in.",
+        "portrait": "A grave man with a fire-pot and a bundle of healing herbs.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_kvittumm_kolbrand",
+        "name": "Old Kolbrand",
+        "given": "Kolbrand",
+        "office": "Guide of the Ice-Roads",
+        "gender": "male",
+        "people": "men",
+        "born": 6745,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Grandson of the guide who took the southern scholars of 4A 1622 back to Alorio by the longest road, and keeper of the family habit.",
+        "portrait": "An old guide with snow-goggles and a long staff.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_kvittumm_branak",
+        "name": "Branak of the Herd-Riders",
+        "given": "Branak",
+        "office": "Captain of the Herd-Riders",
+        "gender": "male",
+        "people": "men",
+        "born": 6783,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "winter_specialist",
+          "cavalry_leader"
+        ],
+        "role": "Leads the young herders who ride the reindeer on the long moves and could, at need, ride them at an enemy.",
+        "portrait": "A young man on a white reindeer with a lance.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_kvittumm_torkal",
+        "name": "Torkal Grinson, Warden of the Foothills",
+        "given": "Torkal",
+        "office": "Warden of the Foothills",
+        "gender": "male",
+        "people": "men",
+        "born": 6770,
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "winter_specialist",
+          "trait_mountaineer"
+        ],
+        "role": "The moot-chief's brother, who keeps the herd-roads through the giants' foothills open and the giants' toll paid.",
+        "portrait": "A stocky herder in grey furs with an iron-shod staff.",
+        "canon": "P"
+      }
+    ],
+    "figures": [
+      {
+        "id": "zin_kvittumm_aldor",
+        "name": "Old Aldor",
+        "given": "Aldor",
+        "office": "Herder of the Far Ice",
+        "gender": "male",
+        "people": "men",
+        "born": 6747,
+        "role": "A herder-man of the confederacy who knows the far ice-roads better than anyone at Esrom and tells the best stories at the winter fire.",
+        "portrait": "A tiny, deeply wrinkled old man in layered reindeer hide with bright black eyes and a bone pipe.",
+        "canon": "S",
+        "definedBy": "Einar's journey events (events_world_einar_1.json, Old Aldor's Tale) and the characters spec (figures in events only)",
+        "recruit": "Event figure, never recruited; the journey events give him the finding of the stranger in 4A 1749.",
+        "note": "Aldor is one letter from the Siulak house of Orewele and the drawn locality Siulas; kept because event text already uses it."
+      }
+    ]
+  },
+  {
+    "tag": "ORW",
+    "key": "orewele",
+    "name": "Orewele",
+    "stance": "zin_wild_clans",
+    "court": "standard",
+    "ruler": {
+      "id": "ORW_zin_ruler",
+      "name": "Boss Knurik Snokar",
+      "given": "Knurik",
+      "house": "the Snokar bosses of Guerlon",
+      "title": {
+          "native": "Gak",
+          "english": "Boss of Guerlon"
+      },
+      "gender": "male",
+      "people": "dwarf_goblins",
+      "born": 6765,
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_mine_king",
+        "zin_trait_caravan_broker"
+      ],
+      "bio": "The diggers of the Guerlon warren made Knurik boss in 4A 1738, and the dwarf factor let it be known that he was acceptable, which is the order in which the warren prefers to tell it. He keeps both crowns at arm's length and the dwarves close, sells the far north's iron west by the cartload and still owes the factor-house for the pumps that saved the deep shaft in 4A 1677. He is a hard, plain boss who trusts nothing he cannot weigh.",
+      "portrait": {
+          "appearance": "A short, thick-set dwarf goblin with a broad flat nose, a heavy brow and grey stubble on his jaw.",
+          "dress": "A leather coat over a mail shirt cut down to his size and a chain of iron links with a dwarf-cut charter seal.",
+          "colours": "Pack brown (#5a4a3a), moss green (#7a8a4a), brass (#c0a060)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "note": "No heir: the warren will choose from the Snokar family, with the factor's leave.",
+      "succession": "The warren chooses the boss from the Snokar family, and the dwarf factor must accept the choice."
+    },
+    "advisors": [
+      {
+        "id": "zin_orewele_hulvek",
+        "name": "Hulvek Kramord of Brundahrim",
+        "given": "Hulvek",
+        "house": "Kramord",
+        "office": "Factor of Brundahrim at Guerlon",
+        "gender": "male",
+        "people": "dwarves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "The dwarf factor who buys the lowland's ore for Brundahrim, gives his line and his hold at the gate and refuses to say how the pumps work.",
+        "portrait": "A broad dwarf with a forked iron-grey beard and a factor's bronze tally on his chest.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_orewele_aldor",
+        "name": "Skornik Knurust, Master of the Shafts",
+        "given": "Skornik",
+        "office": "Master of the Shafts",
+        "gender": "male",
+        "people": "dwarf_goblins",
+        "born": 6775,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Runs the shafts and the ore-carts to the dwarves' gate under the Herlitz range and has gone down the deep shaft more often than anyone in the warren.",
+        "portrait": "A wiry dwarf goblin in a miner's hood with a lamp.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_orewele_zorvald",
+        "name": "Vurm of the Lowland",
+        "given": "Vurm",
+        "office": "Captain of the Mine-Guards",
+        "gender": "male",
+        "people": "dwarf_goblins",
+        "born": 6771,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Keeps the mine-guards who have watched Melkgard's riders on the lowland's edge in every generation.",
+        "portrait": "A heavy dwarf goblin with a miner's pick worn as a weapon.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_orewele_ketrim",
+        "name": "Gurtust Snokar, Warden of the Mines",
+        "given": "Gurtust",
+        "office": "Warden of the Mines",
+        "gender": "male",
+        "people": "dwarf_goblins",
+        "born": 6780,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine"
+        ],
+        "role": "The boss's nephew, who has drawn up how he would hold the mine-heads against anyone who came for the iron.",
+        "portrait": "A young dwarf goblin in mail with a lantern and a hammer.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_orewele_alddok",
+        "name": "Snumak of Guerlon",
+        "given": "Snumak",
+        "office": "Captain of the Ore-Road",
+        "gender": "male",
+        "people": "dwarf_goblins",
+        "born": 6772,
+        "type": "field_marshal",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "organizer"
+        ],
+        "role": "Moves the ore-carts west in summer and would move the warren's levy, if it were ever called, in any season.",
+        "portrait": "A sturdy dwarf goblin carter in a leather coat with a whip.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "NIV",
+    "key": "nivaros",
+    "name": "Nivaros",
+    "stance": "zin_wild_clans",
+    "court": "standard",
+    "ruler": {
+      "id": "NIV_zin_ruler",
+      "name": "Frost-King Huk",
+      "given": "Huk",
+      "title": {
+        "native": "Tiruunoronar",
+        "english": "Frost-King of Xitore"
+      },
+      "gender": "male",
+      "people": "giants",
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_slow_eldest",
+        "zin_trait_ice_hardy"
+      ],
+      "bio": "Huk sits on the ice-throne at Xitore, chosen by the cairn-keepers, and the cairns that stand for his winters are taller than any herder has seen a cairn grow. He keeps the toll-peace with the reindeer clans as the Frost-Kings have kept it since the oath at the glacier's edge, lets their herds pass for meat and iron and closes the heights to any crown that comes in arms. He once received a Winter King's envoy, listened to him for a whole day and then said that he would think about it, and the clans say he is thinking still.",
+      "portrait": {
+        "appearance": "A towering ice giant with pale blue-white skin and a beard of hoarfrost, plainly not a man.",
+        "dress": "A mantle of white bear hides and an iron toll-ring as large as a man's wrist.",
+        "colours": "Glacier blue (#9fc4d8), hoarfrost white (#e8eef2), deep-ice slate (#506a7a)."
+      },
+      "canon": "H",
+      "note": "Huk has a k, which the Giants' Speech lacks; the histories and the spec both use it, so it is kept as the name men give him (owner question)."
+    },
+    "heir": {
+      "note": "No heir: the cairn-keepers choose the next Frost-King.",
+      "succession": "The cairn-keepers choose the Frost-King and enthrone him on the ice-throne at Xitore."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_titanos_hrimla",
+        "name": "Old Father Bruunas",
+        "given": "Bruunas",
+        "office": "Eldest of the Old Fathers",
+        "gender": "male",
+        "people": "giants",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Speaks for the old fathers of the giants, who decide which children may be given names and which must be called Small a while longer.",
+        "portrait": "A vast, stooped giantess in white furs with a staff of whale-bone.",
+        "canon": "P",
+        "formerName": "Old Father Hrimla (Nivaros tree); hr- is Dwarvish, not the Giants' Speech",
+        "recruit": "Recruited by the Nivaros tree focus The Old Fathers."
+      },
+      {
+        "id": "zin_regional_titanos_bruunos",
+        "name": "Bruunos the Cairn-Keeper",
+        "given": "Bruunos",
+        "office": "First of the Cairn-Keepers",
+        "gender": "male",
+        "people": "giants",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Lays a stone for each winter on the cairns of the heights and will tell a man how many cairns there are but never how high any of them stands.",
+        "portrait": "A giant with a basket of stones on his back and frost in his eyebrows.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_titanos_hilorum",
+        "name": "Hilorum the Toll-Taker",
+        "given": "Hilorum",
+        "office": "Taker of the Iron Toll",
+        "gender": "male",
+        "people": "giants",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Weighs the clans' toll in meat and iron at the glacier's edge, and once doubled it in a poor seal year without raising his voice.",
+        "portrait": "A giant holding a great iron balance as if it were a toy.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_titanos_skarn",
+        "name": "Huumar Glacier-Hand, Captain of the Heights",
+        "given": "Huumar",
+        "office": "Captain of the Heights",
+        "gender": "male",
+        "people": "giants",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "fortress_buster",
+          "winter_specialist"
+        ],
+        "role": "Leads the giants who hunt the high glacier and once broke a frozen sea-wall with his hands to free a trapped herd.",
+        "portrait": "An ice giant with a club of black ice-wood and frost-cracked knuckles.",
+        "canon": "P",
+        "formerName": "Skarn Glacier-Hand (Nivaros tree); the Giants' Speech has no k",
+        "recruit": "Recruited by the Nivaros tree focus Skarn's Band (the focus name needs the new name)."
+      },
+      {
+        "id": "zin_regional_titanos_nivarum",
+        "name": "Nivarum the White",
+        "given": "Nivarum",
+        "office": "Warden of the Glacier's Edge",
+        "gender": "male",
+        "people": "giants",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 4,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "winter_specialist",
+          "unyielding_defender"
+        ],
+        "role": "Keeps the glacier's edge where the toll-peace was sworn and has turned back every party that came to it in arms.",
+        "portrait": "A white-bearded giant in a hood of snow-bear hide.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "YEI",
+    "key": "yeti_lands",
+    "name": "Yeti Lands",
+    "stance": "zin_wild_clans",
+    "court": "standard",
+    "ruler": {
+      "id": "YEI_zin_ruler",
+      "name": "Grumhal the Eldest",
+      "given": "Grumhal",
+      "title": {
+        "native": "Huhal",
+        "english": "Eldest of the Shelf Clans"
+      },
+      "gender": "male",
+      "people": "yeti",
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_eldest_song",
+        "zin_trait_truce_maker"
+      ],
+      "bio": "Grumhal is the singer whose song carries furthest at the winter gathering in Ghaumbhu, and so the clans of Haruhu follow him. He keeps the hunting truce that an Eldest sang with the coast chiefs at Fentene, comes down to the snowline fair each Long Light and will not hunt where he smells the smoke of the goblin valleys. A patient crown can court him, and an impatient one will find that he has gone back up the shelf.",
+      "portrait": {
+        "appearance": "A huge white-furred yeti with a broad, gentle face and pale eyes, plainly not a man.",
+        "dress": "Strings of carved seal-bone across his chest.",
+        "colours": "Snow white (#c9d6e3), shadow blue (#8a96a8), storm slate (#4a5a6a)."
+      },
+      "canon": "H"
+    },
+    "heir": {
+      "note": "No heir: each winter the Eldest sings the clans' names at Ghaumbhu, and another singer may rise in any year.",
+      "succession": "The clans follow the singer whose song carries furthest at the winter gathering."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_yeti_lands_garam",
+        "name": "Garam Who Remembers",
+        "given": "Garam",
+        "office": "Singer of the Long Snow",
+        "gender": "male",
+        "people": "yeti",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Holds every song of the shelf clans in his memory, including the one sung at the first fair, and corrects the Eldest when he misremembers it.",
+        "portrait": "A grey-furred yeti with a hum that seems to come from the ground.",
+        "canon": "S",
+        "recruit": "Recruited by the Yeti Lands tree focus Songs of the Long Snow."
+      },
+      {
+        "id": "zin_regional_yeti_lands_nahlum",
+        "name": "Nahlum the Voucher",
+        "given": "Nahlum",
+        "office": "Voucher to the High Snows",
+        "gender": "male",
+        "people": "yeti",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "The one singer of the shelf whom the height clans of Ghaahu still let near their song-cave, and so the only road there for any crown's envoy.",
+        "portrait": "A lean yeti with a gift of carved horn in his hands.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_yeti_lands_ruughar",
+        "name": "Ruughar the Hunt-Caller",
+        "given": "Ruughar",
+        "office": "Caller of the Seal-Hunt",
+        "gender": "male",
+        "people": "yeti",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Calls the seal-hunts on the Yeti Shallows and keeps the shelf clans to the grounds the truce allows them.",
+        "portrait": "A powerful yeti with a bone harpoon.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_yeti_lands_oruk",
+        "name": "Ghoram Long-Stride, Runner of the Shelf",
+        "given": "Ghoram",
+        "office": "Runner of the Shelf",
+        "gender": "male",
+        "people": "yeti",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "winter_specialist",
+          "ambusher"
+        ],
+        "role": "Can cross the shelf from the shallows to the high cave between dusk and dawn and once did it in a storm for a bet.",
+        "portrait": "A long-limbed yeti in mid-stride across the snow.",
+        "canon": "P",
+        "formerName": "Oruk Long-Stride (Yeti Lands tree); the yeti speech has no k",
+        "recruit": "Recruited by the Yeti Lands tree focus Long Stride."
+      },
+      {
+        "id": "zin_regional_yeti_lands_mhorum",
+        "name": "Mhorum the Dark",
+        "given": "Mhorum",
+        "office": "Keeper of the Cave-Mouths",
+        "gender": "male",
+        "people": "yeti",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "winter_specialist"
+        ],
+        "role": "Guards the mouths of the shelf caves with the old yeti who no longer hunt and has never let a stranger in without the Eldest's song.",
+        "portrait": "A dark-furred old yeti at a cave mouth.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "GHH",
+    "key": "ghaahu",
+    "name": "Ghaahu",
+    "stance": "zin_wild_clans",
+    "stanceNote": "No countries.csv row (new realm); the builder's default for yeti.",
+    "court": "standard",
+    "ruler": {
+      "id": "GHH_zin_ruler",
+      "name": "Eldest Garam",
+      "given": "Garam",
+      "title": {
+        "native": "Huhal",
+        "english": "Eldest of the Song-Cave"
+      },
+      "gender": "male",
+      "people": "yeti",
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_eldest_song",
+        "zin_trait_secluded_eldest"
+      ],
+      "bio": "Garam is the Eldest whom the song-cave of Huummal follows, and no man has been received there since the hunters of 4A 1650 followed a herd into the high snows without leave and did not come back. The height clans say their song is older than the shelf's, and Garam sings it as if he means to prove it. He will hear an envoy only if a shelf Eldest vouches for him, and he has heard none in his time.",
+      "portrait": {
+        "appearance": "A tall yeti with snow-white fur tinged blue at the edges and dark, deep-set eyes, plainly not of men.",
+        "dress": "A cord of carved horn about his neck.",
+        "colours": "High-snow white (#e8e8f0), slate blue (#6a7a8a), night grey (#3a3a4a)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "note": "No heir: the song decides, and men are never told when it changes.",
+      "succession": "The height clans follow the singer whose song carries furthest."
+    },
+    "advisors": [
+      {
+        "id": "zin_ghaahu_gruhu",
+        "name": "Gruhu the Avalanche-Singer",
+        "given": "Gruhu",
+        "office": "Singer for the Buried",
+        "gender": "male",
+        "people": "yeti",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_song_warden"
+        ],
+        "role": "Leads the dusk-song for the clan the avalanche of 4A 1515 buried, which the height clans have never stopped singing.",
+        "portrait": "An old yeti with his head thrown back in song.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ghaahu_halum",
+        "name": "Halum the Herd-Caller",
+        "given": "Halum",
+        "office": "Caller of the Wild Herds",
+        "gender": "male",
+        "people": "yeti",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Knows where the wild herds of the Cold Mountains will be in every month and leads the clans after them.",
+        "portrait": "A lean grey yeti with frost on his shoulders.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ghaahu_ghoruhal",
+        "name": "Ghoruhal of the Carved Horn",
+        "given": "Ghoruhal",
+        "office": "Keeper of the Gift-Horn",
+        "gender": "male",
+        "people": "yeti",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Keeps the memory of the Coldic envoy of 4A 1270, the only man who ever sat by the song-cave's fire, and carves the gift-horns as his teacher did.",
+        "portrait": "A small yeti with a carving-knife of stone and a half-finished horn.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_ghaahu_ruugam",
+        "name": "Ruugam of the High Snows",
+        "given": "Ruugam",
+        "office": "Hunter of the Heights",
+        "gender": "male",
+        "people": "yeti",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "winter_specialist",
+          "trait_mountaineer"
+        ],
+        "role": "Leads the height clans' hunters, who would make the Cold Mountains a killing ground for any army that entered them in arms.",
+        "portrait": "A massive yeti with a stone axe, half hidden in blowing snow.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ghaahu_garuum",
+        "name": "Garuum the Silent",
+        "given": "Garuum",
+        "office": "Watcher of the Passes",
+        "gender": "male",
+        "people": "yeti",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 4,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "ambusher"
+        ],
+        "role": "Watches the passes into the high snows and has been seen by men only once, from a distance, at dusk.",
+        "portrait": "A yeti outlined against a snowfield, nearly invisible.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "VND",
+    "key": "vindael",
+    "name": "Vindael",
+    "stance": "zin_council_free",
+    "court": "standard",
+    "ruler": {
+      "id": "VND_zin_ruler",
+      "name": "Speaker Branak Hozen",
+      "given": "Branak",
+      "title": {
+        "native": null,
+        "english": "Speaker of the Harbour Council"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6774,
+      "stance": "zin_council_free",
+      "traits": [
+        "zin_trait_elected_speaker",
+        "zin_trait_port_master"
+      ],
+      "bio": "The captains of Porideon elected Branak to hold the harbour book for the gale season of 4A 1748, his third season in the chair. He has captained a whaler on the road south and a carrying ship to the Pupor Isles, and he will sign a compact with Coldor only when the crown's friendship is worth its price, which he says it has not yet been. He runs the council as he ran his ship: everyone speaks once, and then he decides.",
+      "portrait": {
+        "appearance": "A tall, rawboned man with salt-greyed hair cropped short.",
+        "dress": "A captain's sealskin coat and the harbour book's brass key on a chain.",
+        "colours": "Cold-sea green (#3f6f74), salt white (#d6d2c4), sealskin brown (#8a6a4a)."
+      },
+      "canon": "H"
+    },
+    "heir": {
+      "note": "No heir: the captains elect again each gale season, and Furla may stand again.",
+      "succession": "The captains of Porideon elect a Speaker for each gale season."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_windwaith_odo",
+        "name": "Yorek Margson, Harbour-Warden of Porideon",
+        "given": "Yorek",
+        "office": "Harbour-Warden of Porideon",
+        "gender": "male",
+        "people": "men",
+        "born": 6769,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Runs the carrying trade and the ship-shares of the harbour and knows to the barrel what every hull of the arm can lift.",
+        "portrait": "A heavy man in an oiled coat with a ship-share ledger.",
+        "canon": "P",
+        "formerName": "Harbour-Warden Odo Fenn (Vindael tree); not Coldic",
+        "recruit": "Recruited by the Vindael tree focus The Carrying Trade."
+      },
+      {
+        "id": "zin_regional_windwaith_bran",
+        "name": "Bran the Wind-Reader",
+        "given": "Bran",
+        "office": "Keeper of the Wind-Towers",
+        "gender": "male",
+        "people": "men",
+        "born": 6758,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_storm_speaker"
+        ],
+        "role": "Keeps the wind-towers on the headlands where each crew leaves a token of the wind that last spared it, and reads the weather a day ahead for any captain who pays.",
+        "portrait": "A gaunt man in a cloak hung with wind-tokens, standing on a headland.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_windwaith_ulvdan",
+        "name": "Ulvdan Vaitak, Keeper of the Norrai Pilotage",
+        "given": "Ulvdan",
+        "office": "Keeper of the Norrai Pilotage",
+        "gender": "male",
+        "people": "men",
+        "born": 6764,
+        "slot": "navy_chief",
+        "traits": [
+          "zin_adv_weather_reader"
+        ],
+        "role": "Keeps the pilotage compact with Fineger's pilots and takes the arm's own ships through the ice himself when the compact pilots are slow.",
+        "portrait": "A weathered pilot with a sounding-lead and a chart-case.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_windwaith_tamsin",
+        "name": "Alddok Skarrak, Captain of the Sea-Wardens",
+        "given": "Alddok",
+        "office": "Captain of the Sea-Wardens",
+        "gender": "male",
+        "people": "men",
+        "born": 6781,
+        "type": "navy_leader",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 2,
+          "maneuvering": 3,
+          "coordination": 3
+        },
+        "traits": [
+          "blue_water_expert",
+          "spotter"
+        ],
+        "role": "Commands the coast watch's best hulls and can tell a whaler from a warship at a distance where most captains see only a sail.",
+        "portrait": "A young captain with a ground spyglass and a weather-cloak.",
+        "canon": "P",
+        "formerName": "Captain Tamsin Gale (Vindael tree); not Coldic",
+        "recruit": "Recruited by the Vindael tree focus Sea-Wardens."
+      },
+      {
+        "id": "zin_regional_windwaith_zenvald",
+        "name": "Zenvald of the Coast Watch",
+        "given": "Zenvald",
+        "office": "Captain of the Coast Watch",
+        "gender": "male",
+        "people": "men",
+        "born": 6773,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "naval_invader"
+        ],
+        "role": "Keeps the crews who man the headland towers and could put a company ashore anywhere on the arm's southern shore by morning.",
+        "portrait": "A stocky sailor-soldier with a boarding axe.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "HLL",
+    "key": "hullbrum",
+    "name": "Hullbrum",
+    "stance": "zin_wild_tribes",
+    "stanceNote": "No countries.csv row (new realm); the builder's default for trolls.",
+    "court": "standard",
+    "ruler": {
+      "id": "HLL_zin_ruler",
+      "name": "Eldest Urrum",
+      "given": "Urrum",
+      "title": {
+        "native": "Gurmgroom",
+        "english": "Eldest of the Hungry Hollow"
+      },
+      "gender": "male",
+      "people": "trolls",
+      "born": 6750,
+      "stance": "zin_wild_tribes",
+      "traits": [
+        "zin_trait_warband_chief",
+        "zin_trait_caravan_broker"
+      ],
+      "bio": "Urrum is the oldest troll of the Olsuaon heights whom nobody has beaten, and he keeps the grey stone-heaps on every border where the ore the tribe cannot eat is laid out for sale. He counts the carcasses and tallow that the Orewell mines pay for it and the cattle that the dwarf factors drive over the neck, and he takes a raid in winter only as a bill for a debt left unpaid. The lowland men leave a fat ox at each heap in the first snow, and in his time not one ox has been refused.",
+      "portrait": {
+        "appearance": "A huge forest troll with green-brown, rock-plated hide, a small head sunk between enormous shoulders, short yellow tusks and small yellow eyes; he raises his chin and looks down at the viewer, and a man at his shoulder reaches no higher than his jaw.",
+        "dress": "A plain circlet of bronze, and nothing else but the stone of his hide.",
+        "colours": "Lichen green (#6d7a5a), earth brown (#4a4030), stone pale (#a09878)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_hullbrum_bolmug",
+      "name": "Bolmug, Second Unbeaten of the Hollow",
+      "given": "Bolmug",
+      "office": "Second Unbeaten of the Hollow",
+      "gender": "male",
+      "people": "trolls",
+      "born": 6769,
+      "role": "Has broken every troll of the massif that came at him, and stands beside Urrum at the heaps when the factors come.",
+      "succession": "The oldest troll who has never been beaten leads the tribe; the heir is the next, and the tribe knows the order without being told.",
+      "portrait": "A young forest troll with grey-green stony hide and a split lip, heavy as a boulder.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_hullbrum_gnumur",
+        "name": "Gnumur Heap-Weigher, Weigher of the Ore-Heaps",
+        "given": "Gnumur",
+        "office": "Weigher of the Ore-Heaps",
+        "gender": "male",
+        "people": "trolls",
+        "born": 6757,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Lays out the ore that the tribe cannot eat on the border heaps, and knows to a carcass what each heap is worth.",
+        "portrait": "A squat troll with a pile of rust-red ore at his side and iron dust on his tusks.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_hullbrum_wummok",
+        "name": "Wummok, Speaker to the Dwarf Factors",
+        "given": "Wummok",
+        "office": "Speaker to the Dwarf Factors",
+        "gender": "male",
+        "people": "trolls",
+        "born": 6763,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Meets the dwarf factors at the neck and haggles over every head of cattle in the handful of Dwarvish words he has.",
+        "portrait": "A troll with mossy shoulders and a dwarf's iron tally-stick in his fist.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_hullbrum_noggur",
+        "name": "Noggur, Caller of the Winter Bill",
+        "given": "Noggur",
+        "office": "Caller of the Winter Bill",
+        "gender": "male",
+        "people": "trolls",
+        "born": 6761,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Calls the tribe out when a debt goes unpaid into the snow, and sends the bill as a raid.",
+        "portrait": "A hulking troll with frost on his brow and a cracked club over his shoulder.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_hullbrum_rummog",
+        "name": "Rummog Thunder-Foot, Leader of the Winter Bills",
+        "given": "Rummog",
+        "office": "Leader of the Winter Bills",
+        "gender": "male",
+        "people": "trolls",
+        "born": 6765,
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "winter_specialist",
+          "harsh_leader"
+        ],
+        "role": "Leads the raids that collect the tribe's winter bills, and takes exactly what is owed and the door it was kept behind.",
+        "portrait": "A massive troll in the snow with an ox carcass over one shoulder.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_hullbrum_ruttok",
+        "name": "Ruttok, Holder of the Old Shafts",
+        "given": "Ruttok",
+        "office": "Holder of the Old Shafts",
+        "gender": "male",
+        "people": "trolls",
+        "born": 6754,
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 4,
+          "planning": 1,
+          "logistics": 1
+        },
+        "traits": [
+          "trait_mountaineer",
+          "unyielding_defender"
+        ],
+        "role": "Holds the abandoned workings of the massif where the tribe first came for the smell of cut iron, and nobody digs in them without paying him.",
+        "portrait": "A grey troll sitting in the mouth of an old mine shaft, half in shadow.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "VST",
+    "key": "vestmurt",
+    "name": "Vestmurt",
+    "stance": "zin_wild_tribes",
+    "stanceNote": "No countries.csv row (new realm); the builder's default for trolls.",
+    "court": "standard",
+    "ruler": {
+      "id": "VST_zin_ruler",
+      "name": "Rokoom the Heavy",
+      "given": "Rokoom",
+      "title": {
+        "native": "Torrgroom",
+        "english": "Heaviest of the Glacier"
+      },
+      "gender": "male",
+      "people": "koldrok",
+      "stance": "zin_wild_tribes",
+      "traits": [
+        "zin_trait_ice_hardy",
+        "zin_trait_pact_lord"
+      ],
+      "bio": "Rokoom stood on the heap of shed shells at the glacier's snout at the last thaw and left more weight behind him than any troll of Vestmurt, so he leads the tribe until the water runs again. The heap is now the tallest the tribe has raised, with a shell of every leader it has had buried layer under layer in the ice, and the tribe beneath it is hungry. He hires his breakers to Coldor and Melkgard for the Long Dark and takes meat and iron for them, and he pays for what the tribe takes in winter with stone cut from the ice.",
+      "portrait": {
+        "appearance": "An ice troll with blue-white, ice-textured skin, a squat skull sunk between massive frost-crusted shoulders, stubby grey tusks and small dull blue eyes under heavy lids; he faces the viewer straight on, and a man far below at his shoulder shows his size.",
+        "dress": "A circlet cut from blue glacier ice and a mantle of dark fur over the shoulders.",
+        "colours": "Rime blue (#9fb8c8), deep ice (#4d6070), frost white (#e8f0f4)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_vestmurt_glorug",
+      "name": "Glorug, Next-Heaviest of the Glacier",
+      "given": "Glorug",
+      "office": "Next-Heaviest of the Glacier",
+      "gender": "male",
+      "people": "koldrok",
+      "role": "Left the second heaviest shell on the heap at the last thaw, and will stand on it again at the next to be weighed against Rokoom.",
+      "succession": "The heaviest troll of the glacier, weighed by the shell he sheds at the thaw, leads until the next thaw; the heir is the next-heaviest at the last weighing.",
+      "portrait": "An ice troll with pale grey, frost-crusted skin, one tusk snapped off and small dull blue eyes.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_vestmurt_tumoom",
+        "name": "Tumoom, Keeper of the Shell-Heap",
+        "given": "Tumoom",
+        "office": "Keeper of the Shell-Heap",
+        "gender": "male",
+        "people": "koldrok",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Keeps the heap of shed shells at the snout, knows whose shell lies in every layer, and sees that no troll keeps his shell back.",
+        "portrait": "An old ice troll with frost-cracked grey-blue skin and short tusks of ice.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_vestmurt_brumok",
+        "name": "Brumok, Hirer of Breakers",
+        "given": "Brumok",
+        "office": "Hirer of Breakers",
+        "gender": "male",
+        "people": "koldrok",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_pact_broker"
+        ],
+        "role": "Strikes the bargains by which Coldor and Melkgard hire the tribe's breakers for the Long Dark, and names the price in meat.",
+        "portrait": "An ice troll with blue-white skin and stubby tusks, a coil of rope about one arm.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_vestmurt_shonug",
+        "name": "Shonug, Caller of the Winter Descent",
+        "given": "Shonug",
+        "office": "Caller of the Winter Descent",
+        "gender": "male",
+        "people": "koldrok",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Wakes the tribe from its summer under the ice and calls it down to the coast when the Long Dark comes.",
+        "portrait": "An ice troll crusted with white frost, his mouth open in a bellow.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_vestmurt_boggum",
+        "name": "Boggum, Captain of the Breakers",
+        "given": "Boggum",
+        "office": "Captain of the Breakers",
+        "gender": "male",
+        "people": "koldrok",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "winter_specialist",
+          "harsh_leader"
+        ],
+        "role": "Leads the breakers that Coldor and Melkgard hire for the Long Dark, and has never been paid in anything but meat.",
+        "portrait": "An ice troll with grey-blue, frost-cracked skin and a shoulder scarred white.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_vestmurt_hullog",
+        "name": "Hullog, Holder of the Glacier",
+        "given": "Hullog",
+        "office": "Holder of the Glacier",
+        "gender": "male",
+        "people": "koldrok",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 4,
+          "planning": 1,
+          "logistics": 1
+        },
+        "traits": [
+          "winter_specialist",
+          "unyielding_defender"
+        ],
+        "role": "Holds the glacier valleys while the tribe sleeps under the ice, and wakes at the first footstep on the snout.",
+        "portrait": "An ice troll with blue-white skin and tiny pale eyes, half sunk in the ice.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "VRH",
+    "key": "vorheul",
+    "name": "Vorheul",
+    "stance": "zin_grave_dominion",
+    "stanceNote": "No countries.csv row (new realm); the builder's default for the dead.",
+    "court": "standard",
+    "ruler": {
+      "id": "VRH_zin_ruler",
+      "name": "Snevald, First of the Snowfield Kings",
+      "given": "Snevald",
+      "house": "the kings of Tawrhalwe",
+      "title": {
+        "native": "Heultawr",
+        "english": "Sun-King of the Barrow Court"
+      },
+      "gender": "male",
+      "people": "kuthar",
+      "stance": "zin_grave_dominion",
+      "traits": [
+        "zin_trait_ancient_king",
+        "zin_trait_reader_of_names"
+      ],
+      "bio": "Snevald sat first in the old hall of Tawrhalwe, the clans' oldest songs say, and he lies in the great mound of the north snowfields facing north with his host about him, as the kings swore to lie when the fields failed. In the Barrow Court he claims the crowns of a realm that is no longer there as though the Sunfields were still a realm, and each Long Dark the claims are read aloud to the clans who come to listen. His Mound-wardens say he believes the oath has held and the ice is kept from the south, and that so it seems to him.",
+      "portrait": {
+        "appearance": "A barrow-king who is plainly dead: a bare skull of old yellowed bone with a cracked lower jaw, empty sockets and braids of old hair strung with amber beads; he turns his head a quarter to the right.",
+        "dress": "A crown of antler and gold and a patched barrow cloak of faded wool.",
+        "colours": "Grave grey (#3b3f4a), moss bronze (#8c8a6e), grave gold (#c9b98a)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_vorheul_torgek",
+      "name": "Torgek, King of the Second Mound",
+      "given": "Torgek",
+      "house": "the kings of Tawrhalwe",
+      "office": "King of the Second Mound",
+      "gender": "male",
+      "people": "kuthar",
+      "role": "The king of the second mound of the snowfields, who holds the claims to the southern crowns and reads them out himself when the Long Dark comes.",
+      "succession": "The kings of the snowfield mounds sit in the Barrow Court in the order they were laid down; if the first rests, the king of the second mound takes the high seat.",
+      "portrait": "A barrow-dead skull under a tall torc-crown of gold, one amber bead in a socket, in rusted ring-mail.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_vorheul_kolim",
+        "name": "Kolim, Reader of the Claims",
+        "given": "Kolim",
+        "office": "Reader of the Claims",
+        "gender": "male",
+        "people": "kuthar",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_trait_keeper_of_rolls"
+        ],
+        "role": "Reads the old crown claims aloud each Long Dark in the old speech, and the clans who come to listen follow one word in three.",
+        "portrait": "A barrow-dead skull with a band of gold at the brow and a patched barrow cloak.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_vorheul_ezhor",
+        "name": "Ezhor, Watcher of the Roof Cliffs",
+        "given": "Ezhor",
+        "office": "Watcher of the Roof Cliffs",
+        "gender": "male",
+        "people": "kuthar",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_warden_of_beacons"
+        ],
+        "role": "Stands at the northmost mound facing the ice, and calls the host when anything comes down from the Roof Cliffs.",
+        "portrait": "A barrow-dead skull stained green with copper under a broken crown of bronze.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_vorheul_grinim",
+        "name": "Grinim, Keeper of the First Word",
+        "given": "Grinim",
+        "office": "Keeper of the First Word",
+        "gender": "male",
+        "people": "kuthar",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_song_warden"
+        ],
+        "role": "Keeps the oath the kings swore on their crowns, and speaks it over the mounds at every turning of the Long Dark, beginning with the word tawr.",
+        "portrait": "A barrow-dead skull with amber-beaded braids and grave moss on the bone.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_vorheul_esrdok",
+        "name": "Esrdok, Marshal of the Mound-Host",
+        "given": "Esrdok",
+        "office": "Marshal of the Mound-Host",
+        "gender": "male",
+        "people": "kuthar",
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 2,
+          "defense": 4,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "unyielding_defender",
+          "winter_specialist"
+        ],
+        "role": "Commands the host that was laid about the kings in the snowfields, and keeps it facing north as the oath requires.",
+        "portrait": "A barrow-dead skull with a cracked jaw, in rusted ring-mail with a band of gold.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_vorheul_torgan",
+        "name": "Torgan, Captain of the North-Facing Host",
+        "given": "Torgan",
+        "office": "Captain of the North-Facing Host",
+        "gender": "male",
+        "people": "kuthar",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "winter_specialist",
+          "old_guard"
+        ],
+        "role": "Leads the riders of the old host along the line of mounds, and like all of the host grows faint beyond the last of them.",
+        "portrait": "A barrow-dead skull in a mantle of grave-moss and gold foil.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "TRR",
+    "key": "torrum",
+    "name": "Torrum",
+    "stance": "zin_wild_tribes",
+    "stanceNote": "No countries.csv row (new realm); the builder's default for trolls.",
+    "court": "standard",
+    "ruler": {
+      "id": "TRR_zin_ruler",
+      "name": "Gunnoom of the Sleeping Glacier",
+      "given": "Gunnoom",
+      "title": {
+        "native": "Hullgroom",
+        "english": "Heaviest of the Torrum Glacier"
+      },
+      "gender": "male",
+      "people": "koldrok",
+      "stance": "zin_wild_tribes",
+      "traits": [
+        "zin_trait_truce_maker",
+        "zin_trait_ice_hardy"
+      ],
+      "bio": "Gunnoom is the heaviest troll under the Fearno crest, and he leads the tribe of Torrum from the shedding of one shell to the next. He keeps the truce of sleepers that nobody wrote: he sleeps through the summer with his back to the moor, and in the Long Dark he takes his raids to the coast clans and the herds of the west and leaves the bound spears of Fearno alone. The tribes of the other glaciers call Torrum soft for it, and he has broken two of their heaviest trolls on the ice for saying so.",
+      "portrait": {
+        "appearance": "An ice troll with grey, frost-crusted skin, a large head with small pale eyes narrowed in a suspicious squint and one tusk of ice snapped short; a man stands far below at his shoulder.",
+        "dress": "A circlet of clear ice, with frost crusted thick on the brow and shoulders.",
+        "colours": "Rime blue (#9fb8c8), deep ice (#4d6070), frost white (#e8f0f4)."
+      },
+      "canon": "P",
+      "note": "The receipt (A05) notes that the head of the accepted picture reads large rather than sunk between the shoulders."
+    },
+    "heir": {
+      "id": "zin_torrum_tumug",
+      "name": "Tumug, Second of the Ice-Caves",
+      "given": "Tumug",
+      "office": "Second of the Ice-Caves",
+      "gender": "male",
+      "people": "koldrok",
+      "role": "Left the second heaviest shell at the last thaw, and sleeps at the mouth of the ice-caves, where a clansman of Fearno must pass him in a whisper.",
+      "succession": "The heaviest troll of the glacier leads it until the thaw; the heir is the next-heaviest at the last weighing of the shells.",
+      "portrait": "An ice troll with blue-white skin, stubby grey tusks and tiny pale eyes under a heavy brow.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_torrum_mumog",
+        "name": "Mumog, Keeper of the Truce",
+        "given": "Mumog",
+        "office": "Keeper of the Truce",
+        "gender": "male",
+        "people": "koldrok",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Is the troll the moor clans whisper to by the ice-caves in summer, and the one who tells the tribe which herds are Fearno's.",
+        "portrait": "An old ice troll with frost-cracked grey-blue skin, head bowed as if listening.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_torrum_groomug",
+        "name": "Groomug, Eldest of the Ice-Caves",
+        "given": "Groomug",
+        "office": "Eldest of the Ice-Caves",
+        "gender": "male",
+        "people": "koldrok",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "The oldest troll of the glacier, who tells the winter of the bound spears the way the tribe tells it and not the way the clans do.",
+        "portrait": "A very old ice troll with pale grey skin crusted white and one tusk gone.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_torrum_torrok",
+        "name": "Torrok, Reader of the Coast Roads",
+        "given": "Torrok",
+        "office": "Reader of the Coast Roads",
+        "gender": "male",
+        "people": "koldrok",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_master_of_scouts"
+        ],
+        "role": "Watches the coast clans' herds from the ice through the Long Light, and chooses where the winter raids will fall.",
+        "portrait": "An ice troll with blue-white skin, crouched on a shelf of the glacier.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_torrum_rugum",
+        "name": "Rugum, Leader of the West Raids",
+        "given": "Rugum",
+        "office": "Leader of the West Raids",
+        "gender": "male",
+        "people": "koldrok",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "winter_specialist",
+          "ambusher"
+        ],
+        "role": "Leads the winter raids on the herds of the west and the coast clans, and turns back at the edge of the moor every time.",
+        "portrait": "An ice troll with grey-blue, frost-cracked skin and short tusks of ice.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_torrum_dumur",
+        "name": "Dumur, Breaker of the Ice",
+        "given": "Dumur",
+        "office": "Breaker of the Ice",
+        "gender": "male",
+        "people": "koldrok",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 3,
+          "planning": 1,
+          "logistics": 1
+        },
+        "traits": [
+          "winter_specialist",
+          "offensive_doctrine"
+        ],
+        "role": "Breaks the sea-ice under any war-band that tries to cross it, and has drowned more enemies than he has struck.",
+        "portrait": "A huge ice troll knee-deep in broken ice, pale yellow eyes narrowed.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "HII",
+    "key": "hiimarhu",
+    "name": "Hiimarhu",
+    "stance": "zin_wild_seclusion",
+    "stanceNote": "No countries.csv row (new realm); the builder's default for yeti is Clan Moot, but height clans that no envoy reaches unvouched read as Seclusion. Owner to confirm.",
+    "court": "standard",
+    "ruler": {
+      "id": "HII_zin_ruler",
+      "name": "Eldest Garhu",
+      "given": "Garhu",
+      "title": {
+        "native": "Uumhuumma",
+        "english": "Eldest of the Low Song"
+      },
+      "gender": "male",
+      "people": "yeti",
+      "stance": "zin_wild_seclusion",
+      "traits": [
+        "zin_trait_secluded_eldest",
+        "zin_trait_eldest_song"
+      ],
+      "bio": "Garhu leads the height clans of the north arc in the low note, a half-tone under the song of Ghaahu, and a singer who takes up the southern pitch in his hearing is led down to the snowline. He follows the mountain ox through the high snows with his clans and forbids the hunt in the calving, and the horns of the ox lie on the snow wherever his border runs. No envoy reaches him unless a shelf eldest vouches for him, and those who have stood at the edge of his herd roads cannot say whether the clans are at peace or listening.",
+      "portrait": {
+        "appearance": "A yeti with long ash-white fur matted with snow over all the face but calm dark eyes and a fanged mouth, one eye scarred; he turns his head a quarter to the right with a stern stare while snow falls about him.",
+        "dress": "A circlet of bronze half hidden in the fur of the brow.",
+        "colours": "Snow white (#e8e8f0), slate grey (#6a7a8a), dusk (#3a3a4a)."
+      },
+      "canon": "P",
+      "note": "The receipt (A09) flags the accepted picture as close to a well-known film creature; it is left to the sheet check."
+    },
+    "heir": {
+      "id": "zin_hiimarhu_hiyuhal",
+      "name": "Hiyuhal, Shelf Eldest of the Herd Roads",
+      "given": "Hiyuhal",
+      "office": "Shelf Eldest of the Herd Roads",
+      "gender": "male",
+      "people": "yeti",
+      "role": "Leads the clans that walk the herd roads behind the mountain ox, and is the only shelf eldest who has ever vouched for an envoy.",
+      "succession": "The clans hum the eldest's name in the low note at the winter gathering; the heir is the shelf eldest whose name the clans already hum second.",
+      "portrait": "A huge white-furred yeti with slate-grey skin at the muzzle and frost in the fur.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_hiimarhu_lumhu",
+        "name": "Lumhu, Keeper of the Low Note",
+        "given": "Lumhu",
+        "office": "Keeper of the Low Note",
+        "gender": "male",
+        "people": "yeti",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_song_warden"
+        ],
+        "role": "Keeps the pitch of the north arc's Hum a half-tone under the song of Ghaahu, and leads any singer of the southern pitch down to the snowline.",
+        "portrait": "An old white yeti with fur grown long over the eyes, humming low.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_hiimarhu_nahlhu",
+        "name": "Nahlhu, Eldest of the Calving Grounds",
+        "given": "Nahlhu",
+        "office": "Eldest of the Calving Grounds",
+        "gender": "male",
+        "people": "yeti",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Keeps the calving grounds of the mountain ox, where nothing is hunted in the calving and the horns are laid on the snow at the border.",
+        "portrait": "A yeti with matted white fur, a horn of the mountain ox carried in his arms.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_hiimarhu_yaluum",
+        "name": "Yaluum, Watcher at the Edge of the Herd Roads",
+        "given": "Yaluum",
+        "office": "Watcher at the Edge of the Herd Roads",
+        "gender": "male",
+        "people": "yeti",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_master_of_scouts"
+        ],
+        "role": "Brings the rare envoy that a shelf eldest has vouched for to the edge of the herd roads, and no further.",
+        "portrait": "A lean white yeti with a dark muzzle, half hidden in a snow cornice.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_hiimarhu_rawam",
+        "name": "Rawam, Leader of the Herd Guard",
+        "given": "Rawam",
+        "office": "Leader of the Herd Guard",
+        "gender": "male",
+        "people": "yeti",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "winter_specialist",
+          "trait_mountaineer"
+        ],
+        "role": "Leads the bulls who walk beside the herds of the mountain ox through the high snows and turn on anything that follows them.",
+        "portrait": "A massive yeti with snow in his fur and a scarred shoulder.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_hiimarhu_mhorhal",
+        "name": "Mhorhal, Keeper of the North Arc",
+        "given": "Mhorhal",
+        "office": "Keeper of the North Arc",
+        "gender": "male",
+        "people": "yeti",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 4,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "winter_specialist",
+          "defensive_doctrine"
+        ],
+        "role": "Keeps the passes of the north arc so quiet that the lowlands cannot tell whether anyone holds them at all.",
+        "portrait": "A grey-white yeti sitting motionless on a ledge in falling snow.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "ORN",
+    "key": "oraunos",
+    "name": "Oraunos",
+    "stance": "zin_wild_clans",
+    "stanceNote": "No countries.csv row (new realm); the builder's default for giants.",
+    "court": "standard",
+    "ruler": {
+      "id": "ORN_zin_ruler",
+      "name": "Seludaron of the Thrown Stone",
+      "given": "Seludaron",
+      "title": {
+        "native": "Urmaaroron",
+        "english": "Toll-Keeper of the High Road"
+      },
+      "gender": "male",
+      "people": "tiruun",
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_pass_lord",
+        "zin_trait_cairn_keeper"
+      ],
+      "bio": "Seludaron keeps the high road above Austklev and the toll that is paid at the Thrown Stone: meat from the hunters, iron from the smiths and a song from anyone who has neither. The whalers who bring tusk and blubber inland in the Long Light have paid him so long that their captains call him a neighbour, and he remembers every song that has pleased him. He is slow to anger and slower to forgive, and no ship's crew has come over the pass to loot since the stone was thrown.",
+      "portrait": {
+        "appearance": "A frost giant with a ridged, ice-plated skull and no hair, white frozen skin cracked into plates like pack ice, icicles hanging from brow and chin and small deep-set dark eyes narrowed in a suspicious squint; a man standing on his shoulder is smaller than one of his eyes.",
+        "dress": "A circlet of clear glacier ice set on the ridge of the skull.",
+        "colours": "Hoarfrost (#d6e2ea), glacier blue (#5a6e86), pack-ice grey (#a3b4c4)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_oraunos_tanuumon",
+      "name": "Tanuumon, Stone-Keeper of the Cairns",
+      "given": "Tanuumon",
+      "office": "Stone-Keeper of the Cairns",
+      "gender": "male",
+      "people": "tiruun",
+      "role": "Keeps the cairns of the hold, which nobody outside counts, and is the giant the hold will send to the Thrown Stone when the eldest sleeps too long to wake.",
+      "succession": "The eldest giant of the pass keeps the toll and speaks for the hold; when he goes into the long sleep and does not wake, the next eldest takes the Thrown Stone.",
+      "portrait": "A frost giant with blue-grey skin cracked like pack ice, a ridge of ice along the skull and small pale eyes.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_oraunos_huumon",
+        "name": "Huumon, Weigher of the Toll",
+        "given": "Huumon",
+        "office": "Weigher of the Toll",
+        "gender": "male",
+        "people": "tiruun",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Weighs the blubber, meat and iron paid at the Thrown Stone, and leaves the songs for the eldest to judge.",
+        "portrait": "A frost giant with grey skin cracked with blue and a jaw crusted with hoarfrost.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_oraunos_aurunas",
+        "name": "Aurunas, Singer of the Toll",
+        "given": "Aurunas",
+        "office": "Singer of the Toll",
+        "gender": "male",
+        "people": "tiruun",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_tally_keeper"
+        ],
+        "role": "Remembers every song paid at the Thrown Stone by those who had neither meat nor iron, and sings the best of them back to the hold in the Long Dark.",
+        "portrait": "A frost giant with icicles at brow and chin and one eye frozen white.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_oraunos_nerumar",
+        "name": "Nerumar, Watcher of the Hoarfrost Road",
+        "given": "Nerumar",
+        "office": "Watcher of the Hoarfrost Road",
+        "gender": "male",
+        "people": "tiruun",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_warden_of_beacons"
+        ],
+        "role": "Watches the far side of the pass toward the Hoarfrost Barrier, from which raiders once came over the road in a bad year.",
+        "portrait": "A frost giant with a ridged ice skull and squinting deep-set eyes, a man on his shoulder.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_oraunos_paldoron",
+        "name": "Paldoron, Holder of the High Road",
+        "given": "Paldoron",
+        "office": "Holder of the High Road",
+        "gender": "male",
+        "people": "tiruun",
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 2,
+          "defense": 4,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "trait_mountaineer",
+          "unyielding_defender"
+        ],
+        "role": "Holds the high road between the glaciers in the Long Dark, when it is the only way the clans of the Fandan can reach the coast without crossing the sea-ice.",
+        "portrait": "A frost giant with blue-grey hide and a fur mantle fastened with a bone buckle.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_oraunos_oronum",
+        "name": "Oronum, Thrower of Stones",
+        "given": "Oronum",
+        "office": "Thrower of Stones",
+        "gender": "male",
+        "people": "tiruun",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "winter_specialist",
+          "bold"
+        ],
+        "role": "Can close the gap in the road with one boulder from the cliff, as the stone was once thrown, and is always asked first whether he should.",
+        "portrait": "A frost giant with white plated skin and icicles at the jaw, a boulder in his hands.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "DNT",
+    "key": "dountumm",
+    "name": "Dountumm",
+    "stance": "zin_wild_freeholds",
+    "stanceNote": "No countries.csv row (new realm); galleries that answer only to themselves and sell first to the crown read as Freeholds (the Cold Lands default is Clan Moot). Owner to confirm.",
+    "court": "standard",
+    "ruler": {
+      "id": "DNT_zin_ruler",
+      "name": "Deep-Elder Dendhru",
+      "given": "Dendhru",
+      "house": "the Rumbulund warren",
+      "title": {
+        "native": "Dhelmedurhem",
+        "english": "Deep-Elder of the Hendair Galleries"
+      },
+      "gender": "none",
+      "people": "rundhrem",
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_hold_lord",
+        "zin_trait_treaty_keeper"
+      ],
+      "bio": "Dendhru is the eldest of the gallery-elders under the Hendair Hills, chosen because its first tunnel runs under the dwarves' road and the goblins' and on below both. It keeps the bargain of the Hunger Winters, when a smith of the hills broke into a gallery full of iron and paid for it with a lamp the moles could bear, and Coldor still has the first sale of every load of ore the galleries raise. Each Long Dark the king of Coldor sends a clay-horned lamp to its gate, and Dendhru has never let a king skip it.",
+      "portrait": {
+        "appearance": "A deep-mole with velvet grey fur, a pink star-shaped snout, blind eyes closed in the fur and huge pale digging claws, a copper ring through the fold of one ear; its head is turned a quarter to the left.",
+        "dress": "Regalia of shell and feather hung across the broad chest.",
+        "colours": "Earth brown (#4a3a2e), clay grey (#8a7a6a), ore gold (#c9a85a)."
+      },
+      "canon": "P",
+      "note": "The picture is of no clear sex, so the court gives no sex and the text says \"it\"."
+    },
+    "heir": {
+      "id": "zin_dountumm_huldur",
+      "name": "Huldur, Warden of the Lamp-Gate",
+      "given": "Huldur",
+      "house": "the Rumbulund warren",
+      "office": "Warden of the Lamp-Gate",
+      "gender": "none",
+      "people": "rundhrem",
+      "role": "Receives the clay-horned lamp that the king of Coldor sends each Long Dark, and judges at the gate whether its slit is narrow enough.",
+      "succession": "The gallery-elders follow the one whose tunnel runs deepest; the heir is the elder whose tunnel runs next.",
+      "portrait": "A deep-mole with velvet grey fur, a white blaze and a pale, scarred star snout.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_dountumm_dhurund",
+        "name": "Dhurund, Ore-Seller to the Crown",
+        "given": "Dhurund",
+        "office": "Ore-Seller to the Crown",
+        "gender": "none",
+        "people": "rundhrem",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Sells the galleries' ore to Coldor's factors before any other buyer, and has made the smiths of Fandanar wait only when they came without the lamp.",
+        "portrait": "A deep-mole with velvet black fur and a pink star snout, ore dust on its claws.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_dountumm_rudemb",
+        "name": "Rudemb, Warren-Warden of the Under-Roads",
+        "given": "Rudemb",
+        "office": "Warren-Warden of the Under-Roads",
+        "gender": "none",
+        "people": "rundhrem",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Sells passage under the dwarves' road and the goblins', and keeps each of them from learning where the other's tunnels run.",
+        "portrait": "A deep-mole with velvet grey fur and a leather harness hung with ore tags.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_dountumm_nedur",
+        "name": "Nedur, Keeper of the Clay Horn",
+        "given": "Nedur",
+        "office": "Keeper of the Clay Horn",
+        "gender": "none",
+        "people": "rundhrem",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Keeps the first clay-horned lamp of the bargain in the deepest hall, and prays to the Kind Dark that no brighter lamp ever comes down.",
+        "portrait": "A deep-mole with velvet black fur and a copper ring in the ear fold, cradling a horn of clay.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_dountumm_berhru",
+        "name": "Berhru, Captain of the Gallery-Diggers",
+        "given": "Berhru",
+        "office": "Captain of the Gallery-Diggers",
+        "gender": "none",
+        "people": "rundhrem",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 2,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "trait_engineer",
+          "hill_fighter"
+        ],
+        "role": "Leads the diggers who could bring the plain's roads down from beneath them, and has been told by the elders never to say so to Coldor.",
+        "portrait": "A deep-mole with a white blaze and a lamp strapped to its head, shuttered dark.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_dountumm_dubeldrem",
+        "name": "Dubeldrem, Holder of the Iron Galleries",
+        "given": "Dubeldrem",
+        "office": "Holder of the Iron Galleries",
+        "gender": "none",
+        "people": "rundhrem",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 4,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine",
+          "unyielding_defender"
+        ],
+        "role": "Holds the iron galleries where the smith of the hills first broke through, and seals every new breach from above within a day.",
+        "portrait": "A heavy deep-mole with velvet grey fur and a torn star snout.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "SAE",
+    "key": "saenntarv",
+    "name": "Saenntarv",
+    "stance": "zin_wild_clans",
+    "stanceNote": "No countries.csv row (new realm); a herd moot that chooses its speaker reads as Clan Moot, the Cold Lands default.",
+    "court": "standard",
+    "ruler": {
+      "id": "SAE_zin_ruler",
+      "name": "Neldoon of the Raavelaar Herd",
+      "given": "Neldoon",
+      "house": "the Raavelaar herd",
+      "title": {
+        "native": "Daalseveldaar",
+        "english": "Speaker of the Tideline Moot"
+      },
+      "gender": "male",
+      "people": "selaar",
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_elected_speaker",
+        "zin_trait_wreck_right"
+      ],
+      "bio": "Neldoon shed the widest crown of the coast herds at the moot after the last great storm, and he speaks for Saenntarv at the tideline until a wider crown falls. He keeps the peace of the strand that his herd took from the sailors' oath on the tusk: whatever the sea gives up on the forest's side of the tide is the herd's, and no man takes a spar or a cask without the moot's word. Each autumn Austklev's captains pay a barrel of tallow at the tideline, and each autumn he has it thrown into the sea.",
+      "portrait": {
+        "appearance": "A thicket of white branching bone grown from a red-brown core of peat and moss, with two coal-dim eyes deep inside, a heavy crown with one branch broken short and bronze rings at the snap; he raises the crown and looks down at the viewer with a grim, set look.",
+        "dress": "A torc of bronze at the base of the crown and a mantle of moss stiff with salt.",
+        "colours": "Chestnut (#6b4a2e), shed-bone pale (#c4b088), forest green (#2e4a2e)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_saenntarv_talseld",
+      "name": "Talseld, Second at the Tideline",
+      "given": "Talseld",
+      "house": "the Raavelaar herd",
+      "office": "Second at the Tideline",
+      "gender": "male",
+      "people": "selaar",
+      "role": "Shed the second widest crown at the last storm-moot, and leads the herds inland in the Long Light while the speaker stays on the shore.",
+      "succession": "The one who has shed the widest crown speaks at the tideline moot; the heir is whoever shed the second widest, until the next shedding.",
+      "portrait": "A thicket of white bone with a grey-flecked core and a branching crown bound in strips of leather.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_saenntarv_vaanond",
+        "name": "Vaanond, Herd-Elder of the Strand",
+        "given": "Vaanond",
+        "office": "Herd-Elder of the Strand",
+        "gender": "male",
+        "people": "selaar",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Gives the moot's word on whatever the sea has thrown up on the forest's side of the tide, and nothing is taken from the strand without it.",
+        "portrait": "An old thicket of white bone with a grey-flecked core and a bone amulet hung in its branches.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_saenntarv_domel",
+        "name": "Domel, Bone-Reader of the Salt Grove",
+        "given": "Domel",
+        "office": "Bone-Reader of the Salt Grove",
+        "gender": "male",
+        "people": "selaar",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_high_priest"
+        ],
+        "role": "Hangs the shed crowns in the grove at the forest's edge, where the oldest are white with bone and salt, and reads them when the moot divides.",
+        "portrait": "A thicket of white bone with a dark brown core, a many-pointed crown and old scars where bone was snapped.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_saenntarv_rasoon",
+        "name": "Rasoon, Warden of the Kelp-Heaps",
+        "given": "Rasoon",
+        "office": "Warden of the Kelp-Heaps",
+        "gender": "male",
+        "people": "selaar",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Keeps the kelp-heaps where the herds graze in the lean months, and counts every barrel of tallow the captains bring before it goes into the sea.",
+        "portrait": "A thicket of white bone with a red-brown core, a heavy wide crown and a snapped branch ringed with bronze.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_saenntarv_sordra",
+        "name": "Sordra, Leader of the Shore Rut",
+        "given": "Sordra",
+        "office": "Leader of the Shore Rut",
+        "gender": "male",
+        "people": "selaar",
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "cavalry_leader",
+          "trait_reckless"
+        ],
+        "role": "Leads the rut war on the shore, where the bulls of the moot fight on the wrack between the firs and the tide.",
+        "portrait": "A huge thicket of white bone with a dark brown core, a many-pointed crown and spray running off its branches.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_saenntarv_valoon",
+        "name": "Valoon, Warden of the Strand",
+        "given": "Valoon",
+        "office": "Warden of the Strand",
+        "gender": "male",
+        "people": "selaar",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "ranger",
+          "ambusher"
+        ],
+        "role": "Watches the strand from the treeline, and has never let a man carry off a spar or a cask without the moot's word.",
+        "portrait": "A thicket of white bone with a grey-flecked core and a crown bound in leather, half hidden among the firs.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "GLM",
+    "key": "glimzit",
+    "name": "Glimzit",
+    "stance": "zin_wild_clans",
+    "stanceNote": "No countries.csv row (new realm); a warren-valley under one chief reads as Clan Moot, the Cold Lands default, as Glimkit does.",
+    "court": "standard",
+    "ruler": {
+      "id": "GLM_zin_ruler",
+      "name": "Dwibix of the Steaming Glens",
+      "given": "Dwibix",
+      "title": {
+        "native": "Zitsnikbak",
+        "english": "Chief of the Steaming Glens"
+      },
+      "gender": "male",
+      "people": "goblins",
+      "born": 6779,
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_caravan_master",
+        "zin_trait_lamp_keeper"
+      ],
+      "bio": "Dwibix is the loudest goblin of the western glens, and so it is he who lights the warren's lamp, as Glimzit's custom has it, and not a keeper sent from Drikzig. He rules his own glens and no further, sells the hot springs by the hour to the coast clans and the herders of the plain, and wears a pale scar across one cheek from an argument about the price of an hour. Drikzig still says that the valley's lamp must be lit from its hall, and he still calls the flame Drik's grandchild.",
+      "portrait": {
+        "appearance": "A goblin with yellow-green warty skin, a domed, knobbly skull with a tuft of white hair, long pointed ears laid back, a long nose and a pale scar across the left cheek; a man's large hand gripping an iron tool beside his face shows how small he is.",
+        "dress": "A plain circlet of bronze and furs greasy with lamp-grease.",
+        "colours": "Warren green (#5a7a5a), peat dark (#3a3a2a), lamp yellow (#e8d070)."
+      },
+      "canon": "P",
+      "note": "The roots and the government note make the chief of Glimzit a hobgoblin; the accepted picture (ruler_glm, A04) is a goblin, so the entry follows the picture and the bio does not name his kind. Owner or lead to choose."
+    },
+    "heir": {
+      "id": "zin_glimzit_pipik",
+      "name": "Pipik the Louder",
+      "given": "Pipik",
+      "office": "Second-Loudest of the Warren",
+      "gender": "male",
+      "people": "goblins",
+      "born": 6790,
+      "role": "Shouts at the bath-house door all day to bring the herders in, and would light the lamp himself if Dwibix ever lost his voice.",
+      "succession": "The loudest goblin of the glens lights the lamp and rules the warren; the heir is whoever the warren hears next.",
+      "portrait": "A young goblin with olive warty skin, torn ears and a mouth open mid-shout.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_glimzit_zitip",
+        "name": "Zitip, Seller of the Hours",
+        "given": "Zitip",
+        "office": "Seller of the Hours",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6782,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Sells the hot springs by the hour, and keeps the sand-glasses honest, or honest enough.",
+        "portrait": "A goblin with grey-green skin and a sand-glass on a cord about his neck.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_glimzit_rikip",
+        "name": "Rikip, Envoy to Drikzig",
+        "given": "Rikip",
+        "office": "Envoy to Drikzig",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6777,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Crosses to Drikzig every year to argue about the lamp, and comes home every year without having agreed.",
+        "portrait": "A sharp-nosed goblin in lamp-grease furs with one ear notched.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_glimzit_snarik",
+        "name": "Snarik, Master of the Bone-Hounds",
+        "given": "Snarik",
+        "office": "Master of the Bone-Hounds",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6785,
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_master_of_scouts"
+        ],
+        "role": "Keeps the bone-hounds in the warm gravel, and sends them out with lanterns on their collars to find whatever the trappers have lost.",
+        "portrait": "A small goblin with a hound's lantern in one hand and hound hair all over his furs.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_glimzit_kritip",
+        "name": "Kritip, Captain of the Hound-Runners",
+        "given": "Kritip",
+        "office": "Captain of the Hound-Runners",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6783,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "cavalry_leader",
+          "ambusher"
+        ],
+        "role": "Leads the trappers who run with the bone-hounds through the snow, lanterns swinging from the collars, and is the first in the glens to reach a quarrel.",
+        "portrait": "A goblin running beside a big bone-hound with a lantern at its collar.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_glimzit_hatikix",
+        "name": "Hatikix, Keeper of the Hot Vents",
+        "given": "Hatikix",
+        "office": "Keeper of the Hot Vents",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6774,
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine",
+          "trickster"
+        ],
+        "role": "Knows every place where the vapour rises out of the snow, and how to hide a warren behind it.",
+        "portrait": "A goblin with sweat-damp warty skin and a scalded hand.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "HLG",
+    "key": "halgloch",
+    "name": "Halgloch",
+    "stance": "zin_council_wardens",
+    "stanceNote": "No countries.csv row (new realm); the builder's default for its game people (ents), and keepers who answer to the spring read as a Warden Host.",
+    "court": "standard",
+    "ruler": {
+      "id": "HLG_zin_ruler",
+      "name": "Hoshael of the White Birch",
+      "given": "Hoshael",
+      "title": {
+        "native": "Osael",
+        "english": "Eldest Keeper of the Cold Tarn"
+      },
+      "gender": "none",
+      "people": "chalgwyn",
+      "stance": "zin_council_wardens",
+      "traits": [
+        "zin_trait_secluded_eldest",
+        "zin_trait_hidden_king"
+      ],
+      "bio": "Hoshael keeps the spring that feeds the Cold Tarn, the oldest spring the grove-keepers know, and it gives the spring water, silence and a share of every harvest so that the black water never freezes through. It will not tell men where the grove stands, and a stranger who throws a coin into the tarn is answered by a ripple a week later, which Hoshael says is the spring's courtesy and not its own. When two trappers came in a bad year to carry the spirit off in a stone jar, the keepers drowned them both in the tarn, and the jar still lies at its centre, holding nothing.",
+      "portrait": {
+        "appearance": "A grove-keeper with a flat face of smooth birch-white bark, pale silver eyes that glow faintly and a mouth that is only a seam, a mane of white twigs dusted with snow and shoulders of woven root; it holds its head slightly bowed and looks up at the viewer.",
+        "dress": "A circlet of birch bark, and nothing woven by hands.",
+        "colours": "Moss green (#3f6b3a), spring blue-green (#8fc0b8), pale bark (#d6c98a)."
+      },
+      "canon": "P",
+      "note": "The culture text calls the grove-keepers green-skinned and bark-browed; the accepted picture (ruler_hlg, A03) gives this keeper birch-white bark, which the entry follows. The picture is of no clear sex, so the court gives no sex and the text says \"it\"; the title is the Chalgwyn osael, \"the old\", since the tongue's ruler titles (Oak-Father, Oak-Mother) are a man's and a woman's."
+    },
+    "heir": {
+      "id": "zin_halgloch_chaenlo",
+      "name": "Chaenlo of the Alder, Keeper of the Outflow",
+      "given": "Chaenlo",
+      "office": "Keeper of the Outflow",
+      "gender": "none",
+      "people": "chalgwyn",
+      "role": "Keeps the alders where the tarn's water runs out toward the Naepu, and would take up the spring when Hoshael lets its name fall.",
+      "succession": "Each grove is kept by its eldest keeper, who answers to the spring; when the eldest lets its name fall, the keeper the spring favours takes it up.",
+      "portrait": "A grove-keeper with a mane of green moss, dark wet-looking bark and green-gold eyes.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_halgloch_lochose",
+        "name": "Lochose of the Black Pine, Root-Reader of the Tarn",
+        "given": "Lochose",
+        "office": "Root-Reader of the Tarn",
+        "gender": "none",
+        "people": "chalgwyn",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Reads the roots about the tarn for the spirit's slow moods, and can say a week ahead when the cold water will answer.",
+        "portrait": "A grove-keeper with pale grey lichened bark, a mane of flowering vines and amber eyes.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_halgloch_owenach",
+        "name": "Owenach of the Rowan, Leaf-Warden of the Grove",
+        "given": "Owenach",
+        "office": "Leaf-Warden of the Grove",
+        "gender": "none",
+        "people": "chalgwyn",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_warden_of_beacons"
+        ],
+        "role": "Watches the paths to the tarn for trappers with stone jars, and has led more than one of them in circles until the snow came.",
+        "portrait": "A grove-keeper with a mane of green moss and dark wet bark, green-gold eyes narrowed.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_halgloch_solohol",
+        "name": "Solohol of the Juniper, Keeper of the Harvest Share",
+        "given": "Solohol",
+        "office": "Keeper of the Harvest Share",
+        "gender": "none",
+        "people": "chalgwyn",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Sets aside the spring's share of every harvest the grove gathers, and sees that the Fearno clans never draw a pail from the tarn.",
+        "portrait": "A grove-keeper with a face of birch-white bark and silver eyes, snow in the twigs of its mane.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_halgloch_sefach",
+        "name": "Sefach of the Blackthorn, Warden against Trappers",
+        "given": "Sefach",
+        "office": "Warden against Trappers",
+        "gender": "none",
+        "people": "chalgwyn",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "ranger",
+          "ambusher"
+        ],
+        "role": "Hunts the trappers who come for the spirits of the springs, and gives them to the tarn when it finds them.",
+        "portrait": "A grove-keeper with fissured grey bark, a mane of moss and thorn and amber eyes.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_halgloch_haeloen",
+        "name": "Haeloen of the Willow, Keeper of the Tarn's Edge",
+        "given": "Haeloen",
+        "office": "Keeper of the Tarn's Edge",
+        "gender": "none",
+        "people": "chalgwyn",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 4,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine",
+          "trickster"
+        ],
+        "role": "Keeps the black shore of the tarn, where the mist hides the grove from men and the ground is never quite where it seems.",
+        "portrait": "A grove-keeper with dark wet-looking bark and a mane of green moss, half lost in mist.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "VID",
+    "key": "vindklev",
+    "name": "Vindklev",
+    "stance": "zin_wild_tribes",
+    "stanceNote": "No countries.csv row (new realm); the builder's default for its game people (orcs), and a raiding roost under one mother reads as Tribal Chieftaincy.",
+    "court": "standard",
+    "ruler": {
+      "id": "VID_zin_ruler",
+      "name": "Roost-Mother Karrinshi",
+      "given": "Karrinshi",
+      "house": "the Vennarrai roost",
+      "title": {
+        "native": "Nekkirra",
+        "english": "Roost-Mother of the Highest Ledge"
+      },
+      "gender": "female",
+      "people": "venkir",
+      "stance": "zin_wild_tribes",
+      "traits": [
+        "zin_trait_ransom_tide",
+        "zin_trait_storm_pilot"
+      ],
+      "bio": "Karrinshi holds the highest ledge of Braenndor, and so she rules the cliff, the sky above it and the sea below as far as her shriek carries. She keeps the standing tribute of the coast, an egg, a bar of iron, a barrel of tallow and a song, and the captains of Vindael pay it in the first gale of every season and say that it is cheaper than a pilot. She has never been seen below the cliff; from the first storm of autumn to the last she sends her roost down on the shipping of the Suddmarg instead.",
+      "portrait": {
+        "appearance": "A cliff harpy with a bald, scarred raptor's head of bare reddish scaled skin, a few white feathers left about the brow, a heavy hooked beak, one fierce yellow eye and one clouded blind eye, a long scaled neck and folded wing joints behind the shoulders; she raises her chin and looks past the viewer.",
+        "dress": "A wide collar of hammered bronze about the neck, and nothing else but feathers.",
+        "colours": "Storm violet (#5a4a6e), cloud grey (#c4c8d0), dried red (#8a2f2a)."
+      },
+      "canon": "P",
+      "note": "Female: the government note of the cliff harpies has the roost-mother of the highest ledge rule the cliff (K54 allows the roost-mothers and their heirs); the picture shows no sex, and the other members of the roost have none, as their pictures show."
+    },
+    "heir": {
+      "id": "zin_vindklev_tarrikvek",
+      "name": "Tarrikvek of the Second Ledge",
+      "given": "Tarrikvek",
+      "house": "the Vennarrai roost",
+      "office": "Warden of the Second Ledge",
+      "gender": "none",
+      "people": "venkir",
+      "role": "Holds the second ledge of the cliff, and would rule as roost-warden if it ever took the highest.",
+      "succession": "Whoever holds the highest ledge rules the cliff, as roost-mother or roost-warden; the heir is the harpy of the second ledge, who would have to take the first.",
+      "portrait": "A cliff harpy with a crest of rust-red feathers, a beak ringed with brass bands and one dimmed eye.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_vindklev_ilkaresh",
+        "name": "Ilkaresh, Eldest Wing of the Roost",
+        "given": "Ilkaresh",
+        "office": "Eldest Wing of the Roost",
+        "gender": "none",
+        "people": "venkir",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Keeps the roll of every hatchling's name, given at its first cry, and counts the eggs the roost throws to the wind each spring.",
+        "portrait": "A cliff harpy with a bald, scarred head, a few white feathers and pale grey eyes.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_vindklev_kiranesh",
+        "name": "Kiranesh, Reader of the Gales",
+        "given": "Kiranesh",
+        "office": "Reader of the Gales",
+        "gender": "none",
+        "people": "venkir",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_storm_speaker"
+        ],
+        "role": "Reads the autumn gales from the high ledge, and tells the roost which storm will drive the ships ashore.",
+        "portrait": "A cliff harpy with a black crest, a notched hooked beak and yellow eyes.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_vindklev_nirrkka",
+        "name": "Nirrkka, Cliff-Watcher of Braenndor",
+        "given": "Nirrkka",
+        "office": "Cliff-Watcher of Braenndor",
+        "gender": "none",
+        "people": "venkir",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_warden_of_beacons"
+        ],
+        "role": "Watches the sea-lanes off the ice arm, and shrieks the roost awake when a sail comes into sight.",
+        "portrait": "A cliff harpy with a crest of rust-red feathers and a brass-ringed beak.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_vindklev_rakkiri",
+        "name": "Rakkiri, Leader of the Storm-Fall",
+        "given": "Rakkiri",
+        "office": "Leader of the Storm-Fall",
+        "gender": "none",
+        "people": "venkir",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "cavalry_leader",
+          "bold"
+        ],
+        "role": "Leads the roost down on the wrecks that the storm drives ashore, and has taken cargo off a hull before it stopped moving.",
+        "portrait": "A cliff harpy with a black crest and a chipped beak, wings half open.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_vindklev_avekar",
+        "name": "Avekar, Holder of the High Ledges",
+        "given": "Avekar",
+        "office": "Holder of the High Ledges",
+        "gender": "none",
+        "people": "venkir",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 4,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "defensive_doctrine",
+          "trait_mountaineer"
+        ],
+        "role": "Holds the cliff ledges against anyone who tries to climb them, and has never had to hold them for long.",
+        "portrait": "A cliff harpy with a bald, scarred head and a long straight beak chipped at the tip.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "VAT",
+    "key": "vatolt",
+    "name": "Vatolt",
+    "stance": "zin_council_free",
+    "stanceNote": "No countries.csv row (new realm); a tide hall that chooses its pilot for one season and never twice reads as Free Council. Owner to confirm.",
+    "court": "standard",
+    "ruler": {
+      "id": "VAT_zin_ruler",
+      "name": "Tavorai of the Slack Tide",
+      "given": "Tavorai",
+      "title": {
+        "native": "Tolveistroven",
+        "english": "Pilot of the Tide Hall"
+      },
+      "gender": "male",
+      "people": "streimai",
+      "stance": "zin_council_free",
+      "traits": [
+        "zin_trait_storm_pilot",
+        "zin_trait_wreck_right"
+      ],
+      "bio": "Tavorai was chosen Pilot of the Hall for this season by the tide hall of Lochvait, and like every pilot before him he will never be chosen again. He has taken more hulls through the strait by touch, with a lead and a line, than any tide-dweller of his hall, and the beaded line that records them carries more of his beads than of anyone living. No ship is piloted until the payment is named before the lead is cast, and the coast ports that hire him in the autumn gales pay in tallow and pitch.",
+      "portrait": {
+        "appearance": "A tide-dweller whose whole face is fine sea-green scale, with no nose but two flat slits, a wide fish-like mouth, gill slits down the neck, finned ears and one brown eye beside one pearl-pale eye with no white; he turns his head a quarter to the left with a cold, flat stare.",
+        "dress": "A band of bronze beneath a crest of dark green, kelp-like fins.",
+        "colours": "Deep water (#1f4e6b), shallows (#7fb3c4), sand (#d9c99a)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_vatolt_nalomai",
+      "name": "Nalomai of the Spring Flood, Pilot-Elect of the Hall",
+      "given": "Nalomai",
+      "office": "Pilot-Elect of the Hall",
+      "gender": "male",
+      "people": "streimai",
+      "role": "The pilot the tide hall favours for the next season, who has brought home more hulls than any tide-dweller not yet chosen.",
+      "succession": "The tide hall chooses a Pilot of the Hall for each season and never the same one twice; the heir is the pilot the hall favours for the next.",
+      "portrait": "A tide-dweller with a mottled brown and green scaled face, a crest of blue fin-spines, one brown eye and one pearl eye.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_vatolt_stremoi",
+        "name": "Stremoi, Keeper of the Strand",
+        "given": "Stremoi",
+        "office": "Keeper of the Strand",
+        "gender": "male",
+        "people": "streimai",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Claims for the hall whatever the tide leaves on the strand, and sells it before the next tide comes in.",
+        "portrait": "A tide-dweller with a blue-grey scaled face, a short crest of grey fin-spines and dark silver eyes.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_vatolt_lormai",
+        "name": "Lormai, Keeper of the Beaded Line",
+        "given": "Lormai",
+        "office": "Keeper of the Beaded Line",
+        "gender": "male",
+        "people": "streimai",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_tally_keeper"
+        ],
+        "role": "Keeps the beaded line of the Pilot's Hall and adds a bead for every ship brought home; the oldest beads are black with salt.",
+        "portrait": "A tide-dweller with a sea-green scaled face, a crest of dark kelp-fins and pearl eyes with no whites.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_vatolt_wailtol",
+        "name": "Wailtol, Wave-Caller of the Hall",
+        "given": "Wailtol",
+        "office": "Wave-Caller of the Hall",
+        "gender": "male",
+        "people": "streimai",
+        "slot": "navy_chief",
+        "traits": [
+          "zin_adv_weather_reader"
+        ],
+        "role": "Calls the autumn gales before they come, and tells the pilots which strait will take a hull and which will give one back.",
+        "portrait": "A tide-dweller with mottled brown and green scales and a crest of blue fin-spines.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_vatolt_ostratol",
+        "name": "Ostratol, First of the Pilots",
+        "given": "Ostratol",
+        "office": "First of the Pilots",
+        "gender": "male",
+        "people": "streimai",
+        "type": "navy_leader",
+        "skill": {
+          "level": 3,
+          "attack": 2,
+          "defense": 3,
+          "maneuvering": 4,
+          "coordination": 3
+        },
+        "traits": [
+          "inshore_fighter",
+          "green_water_expert"
+        ],
+        "role": "Takes the hall's boats through the strait of Lochvait by touch, with a lead and a line, and has never lost a hull he named a price for.",
+        "portrait": "A tide-dweller with a blue-grey scaled face and a short grey fin crest, a sounding-lead in hand.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_vatolt_savron",
+        "name": "Savron, Keeper of the Half-Drowned Halls",
+        "given": "Savron",
+        "office": "Keeper of the Half-Drowned Halls",
+        "gender": "male",
+        "people": "streimai",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "naval_invader",
+          "defensive_doctrine"
+        ],
+        "role": "Holds the tide halls that lie half under the sea, and can bring the hall's folk ashore on any beach of the isle between two waves.",
+        "portrait": "A tide-dweller with a sea-green scaled face and a crest of dark kelp-fins, gill slits flaring.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "TIN",
+    "key": "tinton",
+    "name": "Tinton",
+    "stance": "zin_wild_tribes",
+    "stanceNote": "No countries.csv row (new realm); the builder's default for trolls.",
+    "court": "standard",
+    "ruler": {
+      "id": "TIN_zin_ruler",
+      "name": "Brakum of the Winter Whale",
+      "given": "Brakum",
+      "title": {
+        "native": "Brakgroom",
+        "english": "Heaviest of the Coast"
+      },
+      "gender": "male",
+      "people": "koldrok",
+      "stance": "zin_wild_tribes",
+      "traits": [
+        "zin_trait_ice_hardy",
+        "zin_trait_warband_chief"
+      ],
+      "bio": "Brakum is the heaviest troll of the coast below the Icy Mountains, and he leads the Koldrok of Tinton from one thaw to the next. In the Long Dark he wades out among the pack-ice and takes whale and seal with his hands, and at the foot of the glacier he takes the Winter Whale that the coast clans leave for the tribe, as they have left it since the famine winter the tribe ended. A clan that forgets the whale is visited at the thaw, and Coldor and Melkgard, who hire his breakers for the Long Dark, have learned to pay in meat before they are asked.",
+      "portrait": {
+        "appearance": "An ice troll with grey-blue, frost-cracked skin, a small head sunk between massive shoulders, tusks of ice and small dull blue eyes, his mouth set grim; he looks past the viewer, and a tiny man stands at his shoulder.",
+        "dress": "A circlet of dark ice and a crust of sea-frost over the shoulders.",
+        "colours": "Rime blue (#9fb8c8), deep ice (#4d6070), frost white (#e8f0f4)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_tinton_murgum",
+      "name": "Murgum, Next-Heaviest of the Coast",
+      "given": "Murgum",
+      "office": "Next-Heaviest of the Coast",
+      "gender": "male",
+      "people": "koldrok",
+      "role": "Left the second heaviest shell at the last thaw, and goes out on the pack-ice beside Brakum whenever a whale is sighted.",
+      "succession": "The heaviest troll of the coast, weighed by the shell he sheds at the thaw, leads until the next thaw; the heir is the next-heaviest at the last weighing.",
+      "portrait": "An ice troll with pale grey, frost-crusted skin, one tusk snapped and dull blue eyes.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_tinton_ugur",
+        "name": "Ugur, Keeper of the Meat-Toll",
+        "given": "Ugur",
+        "office": "Keeper of the Meat-Toll",
+        "gender": "male",
+        "people": "koldrok",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Takes the Meat-Toll at the glacier's foot in the dark of the year, and remembers every clan that has ever forgotten the whale.",
+        "portrait": "An old ice troll with frost-cracked grey-blue skin and short tusks of ice.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_tinton_oomog",
+        "name": "Oomog, Speaker to the Coast Clans",
+        "given": "Oomog",
+        "office": "Speaker to the Coast Clans",
+        "gender": "male",
+        "people": "koldrok",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Speaks to the coast clans' headmen through the interpreter of the camp, as the tribe's leader did in the famine winter.",
+        "portrait": "An ice troll with blue-white skin and stubby tusks, leaning down to listen.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_tinton_tokum",
+        "name": "Tokum, Watcher of the Pack-Ice",
+        "given": "Tokum",
+        "office": "Watcher of the Pack-Ice",
+        "gender": "male",
+        "people": "koldrok",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_master_of_scouts"
+        ],
+        "role": "Watches the pack-ice from the shore through the Long Dark, and knows where the whales will come up before the clans do.",
+        "portrait": "An ice troll crusted with white frost, crouched on a shelf of ice by the sea.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_tinton_tuutog",
+        "name": "Tuutog, Captain of the Wading Breakers",
+        "given": "Tuutog",
+        "office": "Captain of the Wading Breakers",
+        "gender": "male",
+        "people": "koldrok",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "winter_specialist",
+          "naval_invader"
+        ],
+        "role": "Leads the breakers who wade ashore through the shallows in the Long Dark, for the tribe or for whoever has paid in meat.",
+        "portrait": "An ice troll with grey-blue, frost-cracked skin, waist-deep in grey sea.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_tinton_nuunok",
+        "name": "Nuunok, Holder of the Coast Glaciers",
+        "given": "Nuunok",
+        "office": "Holder of the Coast Glaciers",
+        "gender": "male",
+        "people": "koldrok",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 4,
+          "planning": 1,
+          "logistics": 1
+        },
+        "traits": [
+          "winter_specialist",
+          "unyielding_defender"
+        ],
+        "role": "Holds the coast glaciers where the tribe sleeps through the summer, and wakes it early when a storm comes in spring.",
+        "portrait": "An ice troll with blue-white ice skin, half sunk in a glacier's flank.",
+        "canon": "P"
+      }
+    ],
+    "figures": [],
+    "notes": "Tinton is an uncertain reading of the owner's drawn label (additions_content_plan.md, For the owner); this court waits for the owner's confirmation of the realm."
+  },
+  {
+    "tag": "PLH",
+    "key": "poolho",
+    "name": "Poolho",
+    "stance": "zin_wild_clans",
+    "stanceNote": "No countries.csv row. Yeti clans that answer the hum together and trade at the shore, so Clan Moot, the builder's choice for the yeti.",
+    "court": "standard",
+    "ruler": {
+      "id": "PLH_zin_ruler",
+      "name": "Umhuhal of the Deep Cave",
+      "given": "Umhuhal",
+      "title": {
+        "native": "Huhal",
+        "english": "Eldest of the Hum-Caves"
+      },
+      "gender": "male",
+      "people": "yeti",
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_eldest_song",
+        "zin_trait_caravan_broker"
+      ],
+      "bio": "Umhuhal answers the hum of the deepest cave of Poolho at dusk, and his cave's pitch is the one the other clans tune to when the whole isle answers at once at the Winter Hum. He keeps the herd roads of the mountain ox open and sells the clans' fleeces, horn and grey upland wool to the chart-houses of Adel and the broker captains of Raerby, always at the shore and never at the caves. He is slow to answer an offer, and the captains have learned that a second offer made before he has answered the first only makes him slower.",
+      "portrait": {
+        "appearance": "A great yeti with a thick mane of ash-white fur, a bare grey face under a heavy, scowling brow, small brown eyes, a scar across the lower lip and two short fangs showing over it; plainly not a man.",
+        "dress": "A dark mantle about the shoulders, clasped with a torc of dark bronze whose ends curve like horns, with snow falling about him.",
+        "colours": "Ice blue (#9ab8d0), ox brown (#5e4632), snow white (#f2f4f6)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_poolho_huumahal",
+      "name": "Huumahal of the Ox-Road",
+      "given": "Huumahal",
+      "office": "Leader of the Songlines",
+      "gender": "male",
+      "people": "yeti",
+      "role": "Leads the long humming chain that walks the songlines between the caves at dusk, and marks the lead cow of his clan with the pale handprint each spring.",
+      "succession": "The clans follow the eldest whose cave's hum carries furthest, and at the Winter Hum the whole isle hears whose that is.",
+      "portrait": "A broad yeti with pale grey fur and a white print of cave clay on one palm.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_poolho_humuhu",
+        "name": "Humuhu Cave-Keeper",
+        "given": "Humuhu",
+        "office": "Keeper of the Hum-Caves",
+        "gender": "male",
+        "people": "yeti",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_song_warden"
+        ],
+        "role": "Keeps the clefts where the wind sets up each clan's note, and can tell by its pitch whether a cave has been entered.",
+        "portrait": "An old yeti with grey-white fur, listening with his head against the rock.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_poolho_nimuhal",
+        "name": "Nimuhal Fleece-Trader",
+        "given": "Nimuhal",
+        "office": "Trader at the Shore",
+        "gender": "male",
+        "people": "yeti",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Meets the chart-house buyers and the Raerby captains on the shore with the clans' fleeces, horn and wool, and takes their iron and salt home up the herd roads.",
+        "portrait": "A yeti with ash-white fur and a bale of grey wool on his back.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_poolho_mahohal",
+        "name": "Mahohal Herd-Caller",
+        "given": "Mahohal",
+        "office": "Caller of the Ox-Herds",
+        "gender": "male",
+        "people": "yeti",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Calls the mountain ox along the herd roads of the upland and leads them, since the clans hold that an ox is led and not driven.",
+        "portrait": "A broad yeti with one hand on the flank of a shaggy mountain ox.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_poolho_humam",
+        "name": "Humam Snow-Walker",
+        "given": "Humam",
+        "office": "Walker of the High Upland",
+        "gender": "male",
+        "people": "yeti",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "winter_specialist",
+          "trait_mountaineer"
+        ],
+        "role": "Knows every cleft of the upland in snow and in the dark, and can bring the clans down on a shore party before it has finished landing.",
+        "portrait": "A long-limbed yeti striding through deep snow.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_poolho_rhaawhal",
+        "name": "Rhaawhal of the Willows",
+        "given": "Rhaawhal",
+        "office": "Warden of the Shore Road",
+        "gender": "male",
+        "people": "yeti",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "winter_specialist",
+          "defensive_doctrine"
+        ],
+        "role": "Keeps the shore road where the clans trade, and has never let a buyer follow it up toward the caves.",
+        "portrait": "A heavy yeti among low willows at the edge of the snow.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  }
+]

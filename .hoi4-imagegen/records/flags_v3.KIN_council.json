@@ -1,0 +1,586 @@
+{
+  "asset_id": "flags_v3.KIN_council",
+  "family": "flag",
+  "generated_at": "2026-11-28T02:24:22Z",
+  "last_install": {
+    "approval_id": "apr-3650e850e7921366",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/KIN_council.tga",
+        "pixels_sha256": "dbdc0fe097504c7e55a3a25ddec31384591df930dbb18df7e3d80a33b2704273",
+        "sha256": "bba3f452dce577e3092756ec7a78ef6cbcbeac091c76e3b7935d144b3a71a79f"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/KIN_council.tga",
+        "pixels_sha256": "91a27be16a5629cc420ade6ef4595ba6228c7ac2f5c2c984c88d47b0d288f91a",
+        "sha256": "286c2f727f4198ad500c5f587e7821ed8259b0884e0fa9b6ec3f283f08d6fd93"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/KIN_council.tga",
+        "pixels_sha256": "819a2c567da00a4c6f2c4f76df018bf15c2b1a64a65f5259a1a71ad8d0049274",
+        "sha256": "e365ed0af88e261b6cd82c73a499e8b6603d7ae70327dc6f5a303666653eee91"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.KIN_democratic-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.KIN_council",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "990c61fcc757af79f0b9ce7cc68137e16e8655daa418e0b5d7e2633aefddfec1",
+        "plan_id": "plan-990c61fcc757af79",
+        "provider": "chatgpt_login"
+      },
+      "hash": "8aa6d2f7c6b79740802bd04801a5359e2850befca5a47fc1a07df041ed96cc0e",
+      "kind": "plan_created",
+      "prev": "aa7736aec6961afa62f0227219aa499c15c879f3e4fe6a56e0dd672850e71ec9",
+      "seq": 28074,
+      "ts": "2026-11-27T16:10:58Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.KIN_council",
+      "data": {
+        "asset_id": "flags_v3.KIN_council",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-KIN_democratic-v1",
+        "job_id": "job-07d561cfdfad",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Light flag of Kingson, a realm of Vale-folk of the passes, painted in the manner of Swiss Confederate banners and Schwenkel flags (14th-15th century). Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. The flag: A snowline-cream banner with a broad slate-blue stripe along its top edge; one large slate-blue pass-gate of two towers joined by an arch, its gates open..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "a14bb47a087388c7eb2731e4f5c10e9153e9e17036631d164e28027cd9933d29",
+        "template": {
+          "asset": "KIN_council",
+          "asset_id": "flags_v3.KIN_council",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-KIN_democratic-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "990c61fcc757af79f0b9ce7cc68137e16e8655daa418e0b5d7e2633aefddfec1",
+          "plan_id": "plan-990c61fcc757af79",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "5d8fd593961ee428f300510690f0af02207ca3d09720f1eafc8bbea229bf9c45",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/vale/juliusbanner_uri.jpg",
+              "role": "style_anchor",
+              "sha256": "a4d923f9062812f9fc1d971121e7668450f83db3c349f5d99291e05fbf80ff96"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/vale/juliusbanner_rapperswil_1512.jpg",
+              "role": "style_anchor",
+              "sha256": "38c9aa56a5982b9c2ab2851edd7d44715902e3c2e4535fa4cba3f17c8de8fdec"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/vale/juliusbanner_schwyz.jpg",
+              "role": "style_anchor",
+              "sha256": "86e10f78dc8fc987995ee7392d45ed1c47310f7c1ded41a5aff94558705966b3"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/vale/zurich_roll_basel_banner.jpg",
+              "role": "style_anchor",
+              "sha256": "a5c50184b79799a3474496400c47de6289a2ae6064faf86cdda2f2b501055b92"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/vale/zurich_roll_strassburg_banner.jpg",
+              "role": "style_anchor",
+              "sha256": "7542310b9efdd849b6fdab9cad48295d00af7a18f7bb91bc3422297d0bbab8ec"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/vale/urs_graf_juliusbanner_zug.jpg",
+              "role": "style_anchor",
+              "sha256": "d08069ce42e7b84dc6f65aebf0f50a0d3f97073702b7a5729c9bb9f820a4aa77"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/vale/ruegger_juliusbanner.jpg",
+              "role": "style_anchor",
+              "sha256": "5d17659a31dabcb37ae70fdb44190c36f2ad4a8d21364d9d0f02b938a93c2798"
+            }
+          ],
+          "request_hash": "a14bb47a087388c7eb2731e4f5c10e9153e9e17036631d164e28027cd9933d29",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "a7523d7536b0df602d5721ef7e915884cdc793178fea55d8a58895d17833dd0d",
+      "kind": "job_intent",
+      "prev": "5c83bb3ca8e766b721884b4a49a40ae3eb3d34c05b07d488a6a8d4f30d381499",
+      "seq": 28076,
+      "ts": "2026-11-27T16:11:00Z"
+    },
+    {
+      "artifact_id": "flags_v3.KIN_democratic-v1",
+      "asset_id": "flags_v3.KIN_council",
+      "data": {
+        "asset": "KIN_council",
+        "asset_id": "flags_v3.KIN_council",
+        "candidate_id": "flags_v3.KIN_democratic-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-KIN_democratic-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: low; image background: opaque; image output_format: png; revised prompt: Create exactly one wide rectangular medieval-fantasy national flag, straight-on flat graphic occupying the entire image edge to edge, ratio about 3:2 landscape. No setting, border, pole, folds, perspective, shadow, margin, texture, text, or damage. The entire field is a solid snowline-cream, with a broad solid slate-blue horizontal stripe spanning the full width along the top edge, about one fifth of the flag height. Center a very large heraldic slate-blue pass-gate: two stout medieval mountain-pass towers joined by a rounded stone arch, symmetrical and boldly legible, with the gates visibly open beneath the arch. The gate silhouette and open gate doors should be unmistakable at tiny icon size. Keep the gate in the lower central field, large, occupying roughly 55% of the flag width and 60% of the area below the top stripe. Use period Swiss Confederate banner / 14th-15th-century Schwenkel and roll-of-arms manuscript painting manner: lively irregular hand-drawn dark slate outlines varying in weight, flat rich color, spare small heraldic architectural details, slight restrained painted modeling only. Sophisticated historical heraldic stylization, not modern vector clipart. Restrict colors to snowline cream field and slate-blue charge/stripe with only minimal darker blue line detail; no grey ground, gaps, holes, extra motifs, people, birds, fish, crescents, lettering or numbers. Full rectangular edge-to-edge flag.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/KIN_democratic-v1.png",
+        "pixels_sha256": "aad042bcd5b72e731fd4918c21f68192b14696eb5696fc8501e40cea65c8d951",
+        "plan_hash": "990c61fcc757af79f0b9ce7cc68137e16e8655daa418e0b5d7e2633aefddfec1",
+        "plan_id": "plan-990c61fcc757af79",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "5d8fd593961ee428f300510690f0af02207ca3d09720f1eafc8bbea229bf9c45",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_094d14159a9c0a55016b09ab94eb9487d295b5fb1ceadf8a96",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/vale/juliusbanner_uri.jpg",
+            "role": "style_anchor",
+            "sha256": "a4d923f9062812f9fc1d971121e7668450f83db3c349f5d99291e05fbf80ff96"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/vale/juliusbanner_rapperswil_1512.jpg",
+            "role": "style_anchor",
+            "sha256": "38c9aa56a5982b9c2ab2851edd7d44715902e3c2e4535fa4cba3f17c8de8fdec"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/vale/juliusbanner_schwyz.jpg",
+            "role": "style_anchor",
+            "sha256": "86e10f78dc8fc987995ee7392d45ed1c47310f7c1ded41a5aff94558705966b3"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/vale/zurich_roll_basel_banner.jpg",
+            "role": "style_anchor",
+            "sha256": "a5c50184b79799a3474496400c47de6289a2ae6064faf86cdda2f2b501055b92"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/vale/zurich_roll_strassburg_banner.jpg",
+            "role": "style_anchor",
+            "sha256": "7542310b9efdd849b6fdab9cad48295d00af7a18f7bb91bc3422297d0bbab8ec"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/vale/urs_graf_juliusbanner_zug.jpg",
+            "role": "style_anchor",
+            "sha256": "d08069ce42e7b84dc6f65aebf0f50a0d3f97073702b7a5729c9bb9f820a4aa77"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/vale/ruegger_juliusbanner.jpg",
+            "role": "style_anchor",
+            "sha256": "5d17659a31dabcb37ae70fdb44190c36f2ad4a8d21364d9d0f02b938a93c2798"
+          }
+        ],
+        "request_hash": "a14bb47a087388c7eb2731e4f5c10e9153e9e17036631d164e28027cd9933d29",
+        "sha256": "b7defdbbb8a05663d50129ac74dd2a26b0748681ed301c934b385028d8570012",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 6124,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 318,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 6442
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "93fb2d6159336a3eda8a91769321767a9c4371421f54a1a0c136ba50a9c3ac4d",
+      "kind": "generated",
+      "prev": "fa0f67c86f43a93c417a616f2f1e5dd2f44b213688f2d1192948d5675adb8398",
+      "seq": 28175,
+      "ts": "2026-11-27T16:12:54Z"
+    },
+    {
+      "artifact_id": "flags_v3.KIN_democratic-v1",
+      "asset_id": "flags_v3.KIN_council",
+      "data": {
+        "candidate_id": "flags_v3.KIN_democratic-v1",
+        "job_id": "job-07d561cfdfad",
+        "outcome": "completed"
+      },
+      "hash": "35275bf49569b274ea97f89dfa98cf12ddc0d6eaeea90cd30f6bf9af2828ee3e",
+      "kind": "job_ended",
+      "prev": "93fb2d6159336a3eda8a91769321767a9c4371421f54a1a0c136ba50a9c3ac4d",
+      "seq": 28176,
+      "ts": "2026-11-27T16:12:54Z"
+    },
+    {
+      "artifact_id": "flags_v3.KIN_democratic-v1-p1",
+      "asset_id": "flags_v3.KIN_council",
+      "data": {
+        "artifact_id": "flags_v3.KIN_democratic-v1-p1",
+        "asset_id": "flags_v3.KIN_council",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/KIN_democratic-v1-p1_medium.png",
+            "pixels_sha256": "91a27be16a5629cc420ade6ef4595ba6228c7ac2f5c2c984c88d47b0d288f91a",
+            "sha256": "1e8d5729cf85f855d03bc59f2a45833eb9ff49a7a92c68520be6e8fe9ea5ec2a",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/KIN_democratic-v1-p1_small.png",
+            "pixels_sha256": "819a2c567da00a4c6f2c4f76df018bf15c2b1a64a65f5259a1a71ad8d0049274",
+            "sha256": "b6c3e2280dd2fce7f051bd141b573be727bad2259e0a898824fa3751ec1c8966",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/KIN_democratic-v1-p1.png",
+        "pixels_sha256": "dbdc0fe097504c7e55a3a25ddec31384591df930dbb18df7e3d80a33b2704273",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "aad042bcd5b72e731fd4918c21f68192b14696eb5696fc8501e40cea65c8d951",
+              "name": "flag_ladder",
+              "output_sha256": "dbdc0fe097504c7e55a3a25ddec31384591df930dbb18df7e3d80a33b2704273"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "2505e3b3693ea004bcf479f225312dfdd464cbd19f56d82d3286d58a9af1e4c0",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.KIN_democratic-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "aad042bcd5b72e731fd4918c21f68192b14696eb5696fc8501e40cea65c8d951",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "aad042bcd5b72e731fd4918c21f68192b14696eb5696fc8501e40cea65c8d951",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "755fa87bc6eddc5363e8801685418f516b07ba790f5b976798cde5629206225b",
+      "kind": "processed",
+      "prev": "7336f70b950138f4036fa799522dc87130e0128818423ac892f0bed69e5a4a79",
+      "seq": 28178,
+      "ts": "2026-11-27T16:12:56Z"
+    },
+    {
+      "artifact_id": "flags_v3.KIN_democratic-v1-p1",
+      "asset_id": "flags_v3.KIN_council",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "lab_a_std",
+                  "z": -1.781
+                },
+                {
+                  "dimension": "hue_yellow",
+                  "z": 1.729
+                },
+                {
+                  "dimension": "hue_blue",
+                  "z": 1.647
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 0.935
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 0.94, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "eeaedd9d40e651c4e127e219c15fd4faccf1b4d6e71e0ac0da04ad2cac806764",
+        "status": "pass",
+        "target": "flags_v3.KIN_democratic-v1-p1",
+        "warnings": 0
+      },
+      "hash": "cdb069d43e2035597e84858c5f83a5b503e35add686248f253825a987ca10497",
+      "kind": "validated",
+      "prev": "aef84b9638cebe6c3427011b4d0d1b00c24b60b8180a4003f7d91b076f2f9fb1",
+      "seq": 28181,
+      "ts": "2026-11-27T16:13:03Z"
+    },
+    {
+      "artifact_id": "flags_v3.KIN_democratic-v1-p1",
+      "asset_id": "flags_v3.KIN_council",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "eeaedd9d40e651c4e127e219c15fd4faccf1b4d6e71e0ac0da04ad2cac806764",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_KIN_democratic-v1-p1-preview-v1.png",
+        "sheet_sha256": "1cf5fd7419db4474497277e30c772dff5d144014e06e58d77fbd3a5218548386",
+        "target": "flags_v3.KIN_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "45bd59992c5d45fef0996905619eb0c4d3a4b3b9ca0dd0dc4a65fb8d3f967188",
+      "kind": "previewed",
+      "prev": "b00c377b6b1db0c89b4d9a7b23a0f0bb536f24f1a950a7b82acd924abebf8731",
+      "seq": 51714,
+      "ts": "2026-11-28T02:21:31Z"
+    },
+    {
+      "artifact_id": "flags_v3.KIN_democratic-v1-p1",
+      "asset_id": "flags_v3.KIN_council",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-3650e850e7921366",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "eeaedd9d40e651c4e127e219c15fd4faccf1b4d6e71e0ac0da04ad2cac806764",
+        "target": "flags_v3.KIN_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "a3aa4b3511c9acfc78d210bf82096878fd0c8d0fef4951d8731145a55e331a7e",
+      "kind": "reviewed",
+      "prev": "fc00b9ed9ab07eb91a6b36dc09b69227351d59268d2860efaa6ba1f92c3becb6",
+      "seq": 51716,
+      "ts": "2026-11-28T02:21:33Z"
+    },
+    {
+      "artifact_id": "flags_v3.KIN_democratic-v1-p1",
+      "asset_id": "flags_v3.KIN_council",
+      "data": {
+        "approval_id": "apr-3650e850e7921366",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/KIN_council.tga",
+            "pixels_sha256": "dbdc0fe097504c7e55a3a25ddec31384591df930dbb18df7e3d80a33b2704273",
+            "sha256": "bba3f452dce577e3092756ec7a78ef6cbcbeac091c76e3b7935d144b3a71a79f"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/KIN_council.tga",
+            "pixels_sha256": "91a27be16a5629cc420ade6ef4595ba6228c7ac2f5c2c984c88d47b0d288f91a",
+            "sha256": "286c2f727f4198ad500c5f587e7821ed8259b0884e0fa9b6ec3f283f08d6fd93"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/KIN_council.tga",
+            "pixels_sha256": "819a2c567da00a4c6f2c4f76df018bf15c2b1a64a65f5259a1a71ad8d0049274",
+            "sha256": "e365ed0af88e261b6cd82c73a499e8b6603d7ae70327dc6f5a303666653eee91"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.KIN_democratic-v1-p1"
+      },
+      "hash": "59363c6bfd3156f512181ce51984685b21830378d6ab62c8667f37b965f57860",
+      "kind": "installed",
+      "prev": "cef4baf1da833283eb5c35694606ce5cccf9c47b9b05bcad9e31ab6b8becadbb",
+      "seq": 51777,
+      "ts": "2026-11-28T02:24:21Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

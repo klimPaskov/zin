@@ -1,0 +1,2028 @@
+{
+ "land": "west_lands",
+ "source": "worker 3 (West Lands lane), 22 November 2026; west_lands.md section 14.2 for the realms",
+ "realms": {
+  "forbo": {
+   "advisors": [
+    {
+     "id": "zin_forbo_fano",
+     "name": "Fano, Harbour-Factor of Forbo",
+     "given": "Fano",
+     "office": "Harbour-Factor",
+     "gender": "male",
+     "people": "men",
+     "born": 6749,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Buys from the island ships and the corsairs alike and sells to anyone the consuls of Oslodon hate; the port's freedom is paid for out of his warehouses.",
+     "portrait": "A sleek, heavy merchant in a salt-stained blue coat over a fine shirt, a bale-hook at his belt and a ledger under his arm, harbour light on a shrewd face.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_forbo_varro",
+     "name": "Varro, Master of the Harbour Chain",
+     "given": "Varro",
+     "office": "Master of the Harbour Chain",
+     "gender": "male",
+     "people": "men",
+     "born": 6743,
+     "slot": "navy_chief",
+     "traits": [
+      "zin_adv_master_of_ships"
+     ],
+     "role": "Keeps the iron chain across the harbour mouth and the galleys behind it; he has raised the chain against Corogon twice and against the corsairs never.",
+     "portrait": "A grey, thick-armed harbour-master in a leather coat with a ring of capstan keys, standing by a great iron chain on a stone mole.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_forbo_siro",
+     "name": "Siro, Speaker to the Corsairs",
+     "given": "Siro",
+     "office": "Speaker to the Corsairs",
+     "gender": "male",
+     "people": "men",
+     "born": 6758,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Sails out to the corsair captains every spring with Forbo's gifts and comes back with the season's peace; the houses do not ask how.",
+     "portrait": "A lean, scarred go-between with a gold earring and a plain dark cloak, an open hand held out, eyes watchful.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_forbo_vasso",
+     "name": "Vasso, Captain of the Free Galleys",
+     "given": "Vasso",
+     "office": "Captain of the Free Galleys",
+     "gender": "male",
+     "people": "men",
+     "born": 6764,
+     "type": "navy_leader",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "maneuvering": 3,
+      "coordination": 2
+     },
+     "traits": [
+      "inshore_fighter",
+      "blockade_runner"
+     ],
+     "role": "Takes the port's galleys through Corogon's blockades when there are blockades, and through the corsairs' waters when there are not.",
+     "portrait": "A wiry sea-captain in a short sea-green coat, a cutlass and a weathered tricorn of felt, spray on his face.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_forbo_rasso",
+     "name": "Rasso, Captain of the Harbour Gate",
+     "given": "Rasso",
+     "office": "Captain of the Harbour Gate",
+     "gender": "male",
+     "people": "men",
+     "born": 6769,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the town gates the houses shut in 2A 1561 and have kept shut against every consul since.",
+     "portrait": "A stout gate-captain in an old breastplate painted blue, a halberd and a keyring, standing under a stone arch.",
+     "canon": "P"
+    }
+   ]
+  },
+  "lothoro": {
+   "advisors": [
+    {
+     "id": "zin_lothoro_neddo",
+     "name": "Neddo, Keeper of the Grain-Rolls",
+     "given": "Neddo",
+     "office": "Keeper of the Grain-Rolls",
+     "gender": "male",
+     "people": "men",
+     "born": 6751,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Keeps the rolls of what the valley sells to Girdon and to the clans across the river, and makes sure neither bank sees the other's page.",
+     "portrait": "A careful clerk of the valley with ink-stained cuffs and a wheat-straw hat, a sheaf of rolls under his arm, squinting at a figure.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_lothoro_hennic",
+     "name": "Hennic of the Lothorwyn, Keeper of the Stone",
+     "given": "Hennic",
+     "office": "Keeper of the Standing Stone",
+     "gender": "male",
+     "people": "men",
+     "born": 6744,
+     "slot": "theorist",
+     "traits": [
+      "zin_trait_lawspeaker"
+     ],
+     "role": "A Lawspeaker of the Reeve's mother's clan who keeps the standing stone in the hall and the first count's oath sworn on it.",
+     "portrait": "A grey-bearded clansman in a checked wool cloak pinned with a bronze torc-brooch, one hand resting on a weathered standing stone.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_lothoro_linzo",
+     "name": "Linzo, Speaker to the Fords",
+     "given": "Linzo",
+     "office": "Speaker to the Fords",
+     "gender": "male",
+     "people": "men",
+     "born": 6759,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Carries the Reeve's refusals to Girdon's ford-wardens so politely that they keep buying the grain.",
+     "portrait": "A soft-spoken man in a good brown coat, a sealed letter in his hand, mud on his boots from the ford.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_lothoro_breno",
+     "name": "Breno, Captain of the Valley",
+     "given": "Breno",
+     "office": "Captain of the Valley",
+     "gender": "male",
+     "people": "men",
+     "born": 6761,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 1,
+      "defense": 3,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Musters the valley's farmers to keep its own borders, under the first count's oath that forbids them to march on the clans.",
+     "portrait": "A broad farmer-captain in a padded jack and an old iron cap, a spear held upright, wheat fields behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_lothoro_celnic",
+     "name": "Celnic of the Lothorwyn, Captain of the Clan Spears",
+     "given": "Celnic",
+     "office": "Captain of the Clan Spears",
+     "gender": "male",
+     "people": "men",
+     "born": 6768,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "ranger",
+      "ambusher"
+     ],
+     "role": "Leads the clansmen of the Reeve's mother's blood, who fight for the valley and will not fight their kin across the river.",
+     "portrait": "A lean clansman with limed hair and a blue-checked cloak, a short spear and a round shield, rain on his face.",
+     "canon": "P"
+    }
+   ]
+  },
+  "canako": {
+   "advisors": [
+    {
+     "id": "zin_canako_bovo",
+     "name": "Bovo, Keeper of the Lock-Tolls",
+     "given": "Bovo",
+     "office": "Keeper of the Lock-Tolls",
+     "gender": "male",
+     "people": "men",
+     "born": 6754,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Keeps the tolls of the nine locks and the barge-book, and can tell from a barge's draught what it carries and what it ought to pay.",
+     "portrait": "A wet-booted toll-clerk with a measuring rod and a leather toll-book, standing on a lock gate beside rushing water.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_canako_tatto",
+     "name": "Tatto, Master of the Sluices",
+     "given": "Tatto",
+     "office": "Master of the Sluices",
+     "gender": "male",
+     "people": "men",
+     "born": 6740,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_tally_keeper"
+     ],
+     "role": "Keeps the sluices and the water-reckonings of the canal, and the drawings Daskund's sappers left when they cut it.",
+     "portrait": "An old engineer with a stooped back and strong hands, a roll of plans and a plumb-line, water-light on his face.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_canako_morro",
+     "name": "Morro, Warden of the Towpaths",
+     "given": "Morro",
+     "office": "Warden of the Towpaths",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_road_warden"
+     ],
+     "role": "Keeps the towpaths round the falls open and the horses on them fed, in peace for the barges and in war for the companies.",
+     "portrait": "A big towpath warden with a rope coiled on his shoulder and a mule's halter, mud to the knee.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_canako_pesco",
+     "name": "Pesco, Captain of the Lock Guard",
+     "given": "Pesco",
+     "office": "Captain of the Lock Guard",
+     "gender": "male",
+     "people": "men",
+     "born": 6757,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 1,
+      "defense": 3,
+      "planning": 3,
+      "logistics": 2
+     },
+     "traits": [
+      "defensive_doctrine",
+      "trait_engineer"
+     ],
+     "role": "Commands the guard of the nine locks and knows which gate to open to flood an enemy's camp.",
+     "portrait": "A sober captain in a canal-company tabard over mail, a crossbow on his back, standing on a lock beam.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_canako_nevo",
+     "name": "Nevo of the Falls",
+     "given": "Nevo",
+     "office": "Warden of the Falls",
+     "gender": "male",
+     "people": "men",
+     "born": 6772,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "organizer"
+     ],
+     "role": "Keeps the barge-crews' levy at the falls and drills them on the quays between sailings.",
+     "portrait": "A young barge-master in a rope-belted smock with a boat-hook, spray from the falls behind him.",
+     "canon": "P"
+    }
+   ]
+  },
+  "sarudon": {
+   "advisors": [
+    {
+     "id": "zin_sarudon_vido",
+     "name": "Vido, Keeper of the Vat-Book",
+     "given": "Vido",
+     "office": "Keeper of the Vat-Book",
+     "gender": "male",
+     "people": "men",
+     "born": 6752,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Keeps the book of the Vat-Houses and sells the town's blue and black dear to every crown, and the companies their shroud-banners at the old price.",
+     "portrait": "A wiry dye-merchant whose hands are stained blue to the wrist, a bolt of black cloth over his shoulder, a sharp, amused look.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_sarudon_remmo",
+     "name": "Remmo the Dyer",
+     "given": "Remmo",
+     "office": "Master of the Colours",
+     "gender": "male",
+     "people": "men",
+     "born": 6742,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_sage"
+     ],
+     "role": "Keeps the receipts of the dyes, which are the town's real wealth, and teaches them to no one who was not born in a Vat-House.",
+     "portrait": "An old dyer with arms stained in blue and black bands, a wooden paddle across his knees, steam rising behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_sarudon_cardo",
+     "name": "Cardo, Speaker to the Companies",
+     "given": "Cardo",
+     "office": "Speaker to the Companies",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Goes up to Toples to remind Buldor's captains of the bargain of 4A 1510, which they think was too cheap.",
+     "portrait": "A patient man in a black coat of the town's own dye, a copy of the bargain in a tube at his belt.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_sarudon_pirmo",
+     "name": "Pirmo, Captain of the Ford-Guard",
+     "given": "Pirmo",
+     "office": "Captain of the Ford-Guard",
+     "gender": "male",
+     "people": "men",
+     "born": 6762,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 1,
+      "defense": 3,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Keeps the fords below the town, which the Vat-Houses swore no company would hold again.",
+     "portrait": "A hard-faced guard captain in a blue-dyed gambeson and an iron cap, a spear and a coloured river behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_sarudon_dano",
+     "name": "Dano of the Fulling Mills",
+     "given": "Dano",
+     "office": "Captain of the Mill Levy",
+     "gender": "male",
+     "people": "men",
+     "born": 6771,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 2
+     },
+     "traits": [
+      "organizer"
+     ],
+     "role": "Leads the fullers and weavers when the bell rings, who know the mill lanes better than any company.",
+     "portrait": "A strong fuller with bare forearms and a mallet, wet cloth over his shoulder, a mill wheel behind him.",
+     "canon": "P"
+    }
+   ]
+  },
+  "pernogon": {
+   "advisors": [
+    {
+     "id": "zin_pernogon_pirro",
+     "name": "Pirro, Keeper of the Bend Toll",
+     "given": "Pirro",
+     "office": "Keeper of the Bend Toll",
+     "gender": "male",
+     "people": "men",
+     "born": 6750,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Keeps the toll of the bend, which both neighbours need and neither will let the other take.",
+     "portrait": "A small, bald toll-keeper with a money-box chained to his wrist, standing on a river wall at evening.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_pernogon_corro",
+     "name": "Corro, Speaker to the Ferrymen",
+     "given": "Corro",
+     "office": "Speaker to the Ferrymen",
+     "gender": "male",
+     "people": "men",
+     "born": 6758,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Half native and half settler, he keeps the peace between the market council and the ferrymen who row its trade.",
+     "portrait": "A broad man in a ferryman's oilskin over a merchant's coat, a pole in one hand and a purse in the other.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_pernogon_siro",
+     "name": "Siro, Warden of the River Walls",
+     "given": "Siro",
+     "office": "Warden of the River Walls",
+     "gender": "male",
+     "people": "men",
+     "born": 6765,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_warden_of_beacons"
+     ],
+     "role": "Keeps the walled town's watch on both rivers and the bells that warn of Varnondor's ships.",
+     "portrait": "A lanky watchman in a long coat with a horn and a lantern, on a wall above dark water.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_pernogon_varro",
+     "name": "Varro, Captain of the Walls",
+     "given": "Varro",
+     "office": "Captain of the Walls",
+     "gender": "male",
+     "people": "men",
+     "born": 6753,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 1,
+      "defense": 3,
+      "planning": 2,
+      "logistics": 3
+     },
+     "traits": [
+      "defensive_doctrine",
+      "unyielding_defender"
+     ],
+     "role": "Commands the town's walls, the only thing that keeps the bend's toll in the market's hands.",
+     "portrait": "A grizzled captain in a battered breastplate and a mud-brown cloak, a sword and a stubborn jaw.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_pernogon_remmo",
+     "name": "Remmo of the Ferries",
+     "given": "Remmo",
+     "office": "Master of the Ferries",
+     "gender": "male",
+     "people": "men",
+     "born": 6770,
+     "type": "navy_leader",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "maneuvering": 2,
+      "coordination": 1
+     },
+     "traits": [
+      "inshore_fighter"
+     ],
+     "role": "Commands the ferries and river boats when the market needs them for war.",
+     "portrait": "A sun-browned ferryman with a long pole and a knife at his belt, standing in a flat-bottomed boat.",
+     "canon": "P"
+    }
+   ]
+  },
+  "eskaro": {
+   "advisors": [
+    {
+     "id": "zin_eskaro_neddo",
+     "name": "Neddo, Steward of the Herds",
+     "given": "Neddo",
+     "office": "Steward of the Herds",
+     "gender": "male",
+     "people": "men",
+     "born": 6748,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Counts the county's cattle and drives them to the Ronbo fairs, and keeps Kradlon's guild-buyers waiting on purpose.",
+     "portrait": "A big, red-faced drover-steward in a sheepskin coat and a wide hat, a long goad, cattle steaming behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_eskaro_linzo",
+     "name": "Linzo, Master of the Drove Roads",
+     "given": "Linzo",
+     "office": "Master of the Drove Roads",
+     "gender": "male",
+     "people": "men",
+     "born": 6762,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_road_warden"
+     ],
+     "role": "Keeps the drove roads across the salt meadows and the fords of the Ronbo Water.",
+     "portrait": "A lean rider with a drover's whip and salt on his boots, the flat meadows behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_eskaro_vasso",
+     "name": "Vasso, Keeper of the Old Charter",
+     "given": "Vasso",
+     "office": "Keeper of the Old Charter",
+     "gender": "male",
+     "people": "men",
+     "born": 6741,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_trait_keeper_of_rolls"
+     ],
+     "role": "Keeps the charter Isaran I gave the county with his own hand, and shows it to any guildsman who mentions guild law.",
+     "portrait": "A thin, elderly clerk with a wooden charter-box held to his chest and a fierce, proud look.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_eskaro_rasso",
+     "name": "Rasso, Captain of the Drovers",
+     "given": "Rasso",
+     "office": "Captain of the Drovers",
+     "gender": "male",
+     "people": "men",
+     "born": 6764,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 3,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "cavalry_leader"
+     ],
+     "role": "Leads the mounted drovers, who are the county's only army and its best one.",
+     "portrait": "A hard-riding drover in a leather jerkin with a lance and a coiled rope, on a shaggy horse.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_eskaro_nevo",
+     "name": "Nevo of the Salt Meadows",
+     "given": "Nevo",
+     "office": "Warden of the Meadows",
+     "gender": "male",
+     "people": "men",
+     "born": 6774,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 1
+     },
+     "traits": [
+      "ranger"
+     ],
+     "role": "Keeps the salt meadows and their cattle from Kradlon's raiders and the hill clans' thieves.",
+     "portrait": "A young herdsman with a short bow and a wind-burned face, standing in tall salt grass.",
+     "canon": "P"
+    }
+   ]
+  },
+  "maune": {
+   "advisors": [
+    {
+     "id": "zin_maune_breno",
+     "name": "Breno, Keeper of the Toll-Houses",
+     "given": "Breno",
+     "office": "Keeper of the Toll-Houses",
+     "gender": "male",
+     "people": "men",
+     "born": 6751,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Keeps the toll-houses below the gap fort and sells passage to whoever can pay, which this year is both sides.",
+     "portrait": "A heavy-lidded toll-master in a fog-damp cloak, a strongbox at his feet, a lantern hanging beside him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_maune_morro",
+     "name": "Morro, Warden of the Fog Gap",
+     "given": "Morro",
+     "office": "Warden of the Fog Gap",
+     "gender": "male",
+     "people": "men",
+     "born": 6756,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_warden_of_beacons"
+     ],
+     "role": "Keeps the watch on the gap and the horns that sound through the fog when a host comes up the road.",
+     "portrait": "A gaunt watchman with a great curved horn, wet fog clinging to his cloak, standing on a wall.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_maune_bovo",
+     "name": "Bovo, Quartermaster of the Gap Fort",
+     "given": "Bovo",
+     "office": "Quartermaster of the Gap Fort",
+     "gender": "male",
+     "people": "men",
+     "born": 6747,
+     "slot": "army_chief",
+     "traits": [
+      "zin_adv_quartermaster"
+     ],
+     "role": "Keeps the old Wardenry fort's stores full enough to sit out a siege and empty enough to sell a company a winter's bread.",
+     "portrait": "A shrewd, stout quartermaster with a tally-stick and a ring of storeroom keys, sacks stacked behind him.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_maune_tatto",
+     "name": "Tatto, Captain of the Gap",
+     "given": "Tatto",
+     "office": "Captain of the Gap",
+     "gender": "male",
+     "people": "men",
+     "born": 6755,
+     "type": "corps_commander",
+     "skill": {
+      "level": 3,
+      "attack": 2,
+      "defense": 4,
+      "planning": 3,
+      "logistics": 2
+     },
+     "traits": [
+      "defensive_doctrine",
+      "trait_mountaineer"
+     ],
+     "role": "Commands the gap fort's men, who have held the walls against the companies and against the ford-wardens and charged them both for the road.",
+     "portrait": "A weathered captain in grey mail and a fog-grey cloak, a long sword, mountains half lost in mist behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_maune_pesco",
+     "name": "Pesco of the Toll-Road",
+     "given": "Pesco",
+     "office": "Captain of the Road Riders",
+     "gender": "male",
+     "people": "men",
+     "born": 6773,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 2,
+      "defense": 1,
+      "planning": 2,
+      "logistics": 1
+     },
+     "traits": [
+      "ambusher"
+     ],
+     "role": "Rides the toll-road with a dozen men and finds the travellers who try to go round the gap.",
+     "portrait": "A young rider in a dark hood with a light lance, his horse half hidden in fog.",
+     "canon": "P"
+    }
+   ]
+  },
+  "havro": {
+   "advisors": [
+    {
+     "id": "zin_havro_bevo",
+     "name": "Bevo, Master of the Letters",
+     "given": "Bevo",
+     "office": "Master of the Letters",
+     "gender": "male",
+     "people": "men",
+     "born": 6745,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_trait_master_of_couriers"
+     ],
+     "role": "Keeps the packets' letters and swears every packet-master on them; he has carried letters through three wars unread.",
+     "portrait": "A neat, grey-haired man in a dark coat with a satchel of sealed letters, wax on his thumb, eyes lowered to the seals.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_havro_vido",
+     "name": "Vido, Master of the Packets",
+     "given": "Vido",
+     "office": "Master of the Packets",
+     "gender": "male",
+     "people": "men",
+     "born": 6750,
+     "slot": "navy_chief",
+     "traits": [
+      "zin_adv_master_of_ships"
+     ],
+     "role": "Keeps the packet ships that cross to Haveron on the old Kin-Oath crossing, and the sailing days nobody may change.",
+     "portrait": "A salt-weathered master in a blue reefer jacket, a sailing-roll in his fist, the harbour behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_havro_pirro",
+     "name": "Pirro, Keeper of the Kin Rolls",
+     "given": "Pirro",
+     "office": "Keeper of the Kin Rolls",
+     "gender": "male",
+     "people": "men",
+     "born": 6757,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_trait_keeper_of_rolls"
+     ],
+     "role": "Keeps the rolls of the kin on both shores, so that any family of the West can find its cousins in Merandor.",
+     "portrait": "A gentle, round-shouldered clerk among shelves of rolls, a candle beside him and a quill behind his ear.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_havro_remmo",
+     "name": "Remmo of the Crown Sea",
+     "given": "Remmo",
+     "office": "Captain of the Packet Guard",
+     "gender": "male",
+     "people": "men",
+     "born": 6766,
+     "type": "navy_leader",
+     "skill": {
+      "level": 2,
+      "attack": 1,
+      "defense": 2,
+      "maneuvering": 3,
+      "coordination": 2
+     },
+     "traits": [
+      "blockade_runner",
+      "blue_water_expert"
+     ],
+     "role": "Takes the armed packets across when war closes the Crown Sea, and has never yet lost a letter.",
+     "portrait": "A quick, sharp-eyed captain in a weathered sea-cloak, a sealed packet buttoned inside his coat, a stormy sea behind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_havro_dano",
+     "name": "Dano, Captain of the Quay",
+     "given": "Dano",
+     "office": "Captain of the Quay",
+     "gender": "male",
+     "people": "men",
+     "born": 6771,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the quay and the letter-house with a small guard sworn, like the packet-masters, on the letters.",
+     "portrait": "A steady quay-guard in a plain coat over mail, a pike and a lantern, on a wet quay at night.",
+     "canon": "P"
+    }
+   ]
+  },
+  "karne_grei": {
+   "advisors": [
+    {
+     "id": "zin_karne_grei_gwennic",
+     "name": "Gwennic, Keeper of the Barrow-Fires",
+     "given": "Gwennic",
+     "office": "Keeper of the Barrow-Fires",
+     "gender": "male",
+     "people": "men",
+     "born": 6742,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_fire_speaker"
+     ],
+     "role": "Keeps the open fires on the barrow-hills and the words that are said over them, and has never let one go out.",
+     "portrait": "An old fire-keeper with a soot-black face and white brows, a grey cloak singed at the hem, firelight from below.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_karne_grei_trewic",
+     "name": "Trewic, Speaker of the Capes",
+     "given": "Trewic",
+     "office": "Speaker of the Capes",
+     "gender": "male",
+     "people": "men",
+     "born": 6738,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Speaks for the cape households at the Fire-Keeper's hearth and remembers the day the fires were put behind glass.",
+     "portrait": "A hunched old clansman wrapped in a grey checked cloak, leaning on a driftwood staff on a windy headland.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_karne_grei_morddyn",
+     "name": "Morddyn, Watcher of the Capes",
+     "given": "Morddyn",
+     "office": "Watcher of the Capes",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_warden_of_beacons"
+     ],
+     "role": "Watches the sea and the road from Varnondor from the outermost barrow, and lights a second fire when ships come.",
+     "portrait": "A rangy clansman with a wolfskin over his shoulders and a spear, salt wind in his hair, the sea behind him.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_karne_grei_bryddic",
+     "name": "Bryddic of the Grey Barrows",
+     "given": "Bryddic",
+     "office": "Captain of the Barrow Spears",
+     "gender": "male",
+     "people": "men",
+     "born": 6758,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 3,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "hill_fighter",
+      "defensive_doctrine"
+     ],
+     "role": "Leads the cape clan's spears; no king of Varnondor has yet thought the capes worth meeting him for.",
+     "portrait": "A grim spearman with grey-limed hair and a bronze torc, a long spear and a painted shield, a barrow-mound behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_karne_grei_teithyn",
+     "name": "Teithyn of the Outer Capes",
+     "given": "Teithyn",
+     "office": "Captain of the Cape Boats",
+     "gender": "male",
+     "people": "men",
+     "born": 6774,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 2,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "ambusher"
+     ],
+     "role": "Leads the cape boats' crews ashore when the crown's men come by land.",
+     "portrait": "A young boatman with a seal-hide jerkin and a short axe, spray on his face.",
+     "canon": "P"
+    }
+   ]
+  },
+  "dolw_heith": {
+   "advisors": [
+    {
+     "id": "zin_dolw_heith_brochwyn",
+     "name": "Brochwyn, Keeper of the Barley Tally",
+     "given": "Brochwyn",
+     "office": "Keeper of the Barley Tally",
+     "gender": "male",
+     "people": "men",
+     "born": 6749,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Keeps the tally of the barley the valleys send to Brundahrim's gates and the iron that comes back, and argues every year about the price.",
+     "portrait": "A heavy clansman with a sack of barley at his feet and an iron bar across his knees, a hard bargainer's face.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dolw_heith_dafic",
+     "name": "Dafic, Speaker at the Dwarf Gates",
+     "given": "Dafic",
+     "office": "Speaker at the Dwarf Gates",
+     "gender": "male",
+     "people": "men",
+     "born": 6755,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "The one voice the dwarves will trade with, as they asked, and the King's cousin.",
+     "portrait": "A careful clansman in a good wool cloak with an iron brooch of dwarf work, standing before a great carved door.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dolw_heith_pellwyn",
+     "name": "Pellwyn, Lawspeaker of the Valleys",
+     "given": "Pellwyn",
+     "office": "Lawspeaker of the Valleys",
+     "gender": "male",
+     "people": "men",
+     "born": 6740,
+     "slot": "theorist",
+     "traits": [
+      "zin_trait_lawspeaker"
+     ],
+     "role": "Binds the King with the oath-law at every valley moot and keeps count of the moots he has drunk at.",
+     "portrait": "A white-haired lawspeaker with a staff of rowan and a horn cup, a terraced hillside behind him.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_dolw_heith_glynic",
+     "name": "Glynic of the Terraces",
+     "given": "Glynic",
+     "office": "Captain of the Terraces",
+     "gender": "male",
+     "people": "men",
+     "born": 6761,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 3,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "hill_fighter",
+      "trait_mountaineer"
+     ],
+     "role": "Leads the valley men along the terrace walls, where every field is a rampart.",
+     "portrait": "A sinewy hillman with a sling and a long knife, crouched behind a dry-stone terrace wall.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dolw_heith_trowyn",
+     "name": "Trowyn of the Moots",
+     "given": "Trowyn",
+     "office": "Captain of the Moot Levy",
+     "gender": "male",
+     "people": "men",
+     "born": 6772,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "organizer"
+     ],
+     "role": "Calls out the valleys' young men when the moots agree, which takes time and makes them hard to surprise.",
+     "portrait": "A young clansman with a horn and a short spear, mist on the barley behind him.",
+     "canon": "P"
+    }
+   ]
+  },
+  "brenn_dorth": {
+   "advisors": [
+    {
+     "id": "zin_brenn_dorth_teddic",
+     "name": "Teddic, Keeper of the Guest-Law",
+     "given": "Teddic",
+     "office": "Keeper of the Guest-Law",
+     "gender": "male",
+     "people": "men",
+     "born": 6739,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Keeps the guest-meal and the guest-oath that every traveller from the north is given, and remembers every guest by name.",
+     "portrait": "An old, broad-chested clansman with a loaf and a horn of ale held out, firelight on a weathered, welcoming face.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_brenn_dorth_bedwic",
+     "name": "Bedwic, Keeper of the Road-Toll",
+     "given": "Bedwic",
+     "office": "Keeper of the Road-Toll",
+     "gender": "male",
+     "people": "men",
+     "born": 6756,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Takes the toll of the Neck Road at the hill-forts and pays the clan's debts with it.",
+     "portrait": "A wiry toll-keeper in a sheepskin with a toll-chest and a crossbow, snow on the pass behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_brenn_dorth_gwalchyn",
+     "name": "Gwalchyn, Watcher of the Neck Road",
+     "given": "Gwalchyn",
+     "office": "Watcher of the Neck Road",
+     "gender": "male",
+     "people": "men",
+     "born": 6766,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Watches the Neck Road down from the Cold Lands and the hill above the Ergo heights where music is heard at the solstice.",
+     "portrait": "A lean scout in a white winter cloak lying on a snowy ridge, a hand shading his eyes.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_brenn_dorth_rhoddic",
+     "name": "Rhoddic of the Hill-Forts",
+     "given": "Rhoddic",
+     "office": "Captain of the Hill-Forts",
+     "gender": "male",
+     "people": "men",
+     "born": 6752,
+     "type": "corps_commander",
+     "skill": {
+      "level": 3,
+      "attack": 2,
+      "defense": 4,
+      "planning": 3,
+      "logistics": 2
+     },
+     "traits": [
+      "defensive_doctrine",
+      "trait_mountaineer"
+     ],
+     "role": "Commands the hill-forts on the passes, which the clan has held since the first clans walked south over the neck.",
+     "portrait": "A broad, bearded clan-captain in mail and a fur cloak, a long spear, a stone fort on a pass behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_brenn_dorth_breithic",
+     "name": "Breithic of the Gap",
+     "given": "Breithic",
+     "office": "Captain of the Gap Riders",
+     "gender": "male",
+     "people": "men",
+     "born": 6775,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 2,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 2
+     },
+     "traits": [
+      "winter_specialist"
+     ],
+     "role": "Rides the passes in the snow when no one else will.",
+     "portrait": "A young rider in heavy furs on a shaggy pony, snow driving past.",
+     "canon": "P"
+    }
+   ]
+  },
+  "grewnith": {
+   "advisors": [
+    {
+     "id": "zin_grewnith_merrwic",
+     "name": "Merrwic, Master of the Boat-Sales",
+     "given": "Merrwic",
+     "office": "Master of the Boat-Sales",
+     "gender": "male",
+     "people": "men",
+     "born": 6752,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Floats the new boats down the Kulolo to Saopon and sells them before the river guilds can agree on a price.",
+     "portrait": "A cheerful, broad boat-seller with tar on his hands and a coil of rope over one shoulder, a half-built hull behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_grewnith_ceddryn",
+     "name": "Ceddryn, Reader of the Lake",
+     "given": "Ceddryn",
+     "office": "Reader of the Lake",
+     "gender": "male",
+     "people": "men",
+     "born": 6741,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_weather_reader"
+     ],
+     "role": "Reads the cold lake's moods for the fishers and the builders, and knows when the ice will close the shore.",
+     "portrait": "An old fisher with a net over his arm and frost in his beard, gazing across grey water.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_grewnith_hywric",
+     "name": "Hywric, Watcher of the East Shore",
+     "given": "Hywric",
+     "office": "Watcher of the East Shore",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Watches the North Forests on the eastern side, where the skin-changers come down to the water at night.",
+     "portrait": "A tense, thin hunter with a bow and a torch at the edge of a dark forest, looking over his shoulder.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_grewnith_teyrnic",
+     "name": "Teyrnic of the Lake Boats",
+     "given": "Teyrnic",
+     "office": "Captain of the Lake Boats",
+     "gender": "male",
+     "people": "men",
+     "born": 6767,
+     "type": "navy_leader",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "maneuvering": 2,
+      "coordination": 1
+     },
+     "traits": [
+      "inshore_fighter"
+     ],
+     "role": "Leads the clan's boats on the lake when there is fighting on the water.",
+     "portrait": "A stocky boatman in an oiled leather coat standing in a long lake-boat with an oar, mist over the water.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_grewnith_rhennic",
+     "name": "Rhennic of the Green Shore",
+     "given": "Rhennic",
+     "office": "Captain of the Shore",
+     "gender": "male",
+     "people": "men",
+     "born": 6769,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "ranger"
+     ],
+     "role": "Leads the shore clans' spears and the hunters who know the reeds.",
+     "portrait": "A lithe clansman with a fish-spear and a round shield among tall green reeds.",
+     "canon": "P"
+    }
+   ]
+  },
+  "tumm_gwit": {
+   "advisors": [
+    {
+     "id": "zin_tumm_gwit_rhoswic",
+     "name": "Rhoswic, First of the Oath-Readers",
+     "given": "Rhoswic",
+     "office": "First of the Oath-Readers",
+     "gender": "male",
+     "people": "men",
+     "born": 6738,
+     "slot": "theorist",
+     "traits": [
+      "zin_trait_lawspeaker"
+     ],
+     "role": "Teaches the oath-law to the young Lawspeakers of every clan and reads the old oaths aloud on the hill each midsummer.",
+     "portrait": "A tall, ascetic old lawspeaker in undyed wool with a staff and a bronze oath-ring, the white hill behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_tumm_gwit_dewic",
+     "name": "Dewic, Keeper of the Oath-Stone",
+     "given": "Dewic",
+     "office": "Keeper of the Oath-Stone",
+     "gender": "male",
+     "people": "men",
+     "born": 6736,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Keeps the stone on which every Lawspeaker swears, and turns away every king who comes to hold the hill.",
+     "portrait": "A grey, still man seated beside a white standing stone, his hand on it, rain on his cloak.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_tumm_gwit_heithric",
+     "name": "Heithric, Steward of the College Farms",
+     "given": "Heithric",
+     "office": "Steward of the College Farms",
+     "gender": "male",
+     "people": "men",
+     "born": 6758,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Keeps the farms that feed the college and sells the surplus quietly to both sides of the war.",
+     "portrait": "A practical, ruddy farmer-steward with a pitchfork and a tally-stick, fields below the hill.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_tumm_gwit_grewnic",
+     "name": "Grewnic of the White Hill",
+     "given": "Grewnic",
+     "office": "Captain of the Hill Guard",
+     "gender": "male",
+     "people": "men",
+     "born": 6765,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 2
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Keeps a small guard on the hill, sworn on the stone never to fight anywhere but on it.",
+     "portrait": "A grave spearman in a white-limed cloak with a long spear, standing on a chalk slope.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_tumm_gwit_dolwyn",
+     "name": "Dolwyn of the Farms",
+     "given": "Dolwyn",
+     "office": "Captain of the Farm Levy",
+     "gender": "male",
+     "people": "men",
+     "born": 6776,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 1,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "organizer"
+     ],
+     "role": "Calls out the college farmers when raiders come for the granaries.",
+     "portrait": "A young farmer with a flail and a leather cap, a granary behind him.",
+     "canon": "P"
+    }
+   ]
+  },
+  "hozoson": {
+   "advisors": [
+    {
+     "id": "zin_hozoson_gisan",
+     "name": "Gisan of the Glen",
+     "given": "Gisan",
+     "office": "Speaker of the Glen Moot",
+     "gender": "male",
+     "people": "men",
+     "born": 6739,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Speaks for the glen's own moot, which the elder line kept when the younger took the forest stages.",
+     "portrait": "A grey elder of the Hozening in a forest-green cloak, a staff, pines behind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_hozoson_venok",
+     "name": "Venok of Tarvhalv",
+     "given": "Venok",
+     "office": "Keeper of the Toll Share",
+     "gender": "male",
+     "people": "men",
+     "born": 6756,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Collects the glen's share of the bridge tolls from Worlond, and counts it twice.",
+     "portrait": "A sharp-eyed tollman with a leather purse at a timber bridge.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_hozoson_kettan",
+     "name": "Kettan the Woodsman",
+     "given": "Kettan",
+     "office": "Warden of the Forest Belt",
+     "gender": "male",
+     "people": "men",
+     "born": 6762,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Watches the forest belt for the Long Ice crossers.",
+     "portrait": "A lean woodsman on skis with a bow among snowy pines.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_hozoson_ravim",
+     "name": "Ravim of the Glen",
+     "given": "Ravim",
+     "office": "Captain of the Glen Spears",
+     "gender": "male",
+     "people": "men",
+     "born": 6765,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "ranger",
+      "winter_specialist"
+     ],
+     "role": "Leads the glen's spearmen.",
+     "portrait": "A broad hunter with a spear and a wolfskin, snow falling.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_hozoson_dagvar",
+     "name": "Dagvar of the Bridges",
+     "given": "Dagvar",
+     "office": "Warden of the Bridges",
+     "gender": "male",
+     "people": "men",
+     "born": 6773,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Keeps the glen's bridge.",
+     "portrait": "A young guard with a spear on a timber bridge over a frozen stream.",
+     "canon": "P"
+    }
+   ]
+  },
+  "morwelc": {
+   "people": "men",
+   "ruler": {
+    "name": "Mire-Lord Torvel Ansaro",
+    "given": "Torvel",
+    "gender": "male",
+    "bio": "Torvel Ansaro is the Mire-Lord of Avelo on the largest island of the Sobre Mire, of the old Ansaro house that has held the mire houses together for generations.",
+    "canon": "P",
+    "house": "the Ansaro mire house"
+   },
+   "advisors": [
+    {
+     "id": "zin_morwelc_linzo",
+     "name": "Linzo, Keeper of the Mire Paths",
+     "given": "Linzo",
+     "office": "Keeper of the Mire Paths",
+     "gender": "male",
+     "people": "men",
+     "born": 6775,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_road_warden"
+     ],
+     "role": "Knows the paths through the Sobre Mire, which change after every flood.",
+     "portrait": "A thin man with a long pole.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_morwelc_lochric",
+     "name": "Lochric, Master of the Reed Trade",
+     "given": "Lochric",
+     "office": "Master of the Reed Trade",
+     "gender": "male",
+     "people": "men",
+     "born": 6764,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Sells the mire's reeds and eels to Corogon's towns.",
+     "portrait": "A trader in a waxed cloak.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_morwelc_bransow",
+     "name": "Bransow, Keeper of the House Rolls",
+     "given": "Bransow",
+     "office": "Keeper of the House Rolls",
+     "gender": "male",
+     "people": "men",
+     "born": 6753,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_tally_keeper"
+     ],
+     "role": "Keeps the rolls of the mire houses and their old rights.",
+     "portrait": "A careful clerk with ink on his fingers.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_morwelc_stenor",
+     "name": "Stenor, Captain of the Mire",
+     "given": "Stenor",
+     "office": "Captain of the Mire",
+     "gender": "male",
+     "people": "men",
+     "born": 6772,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 2,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "ambusher"
+     ],
+     "role": "Fights in the mire, where strangers sink.",
+     "portrait": "A wiry fen-man with a spear.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_morwelc_pesco",
+     "name": "Pesco, Warden of Avelo",
+     "given": "Pesco",
+     "office": "Warden of Avelo",
+     "gender": "male",
+     "people": "men",
+     "born": 6761,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the house-island of Avelo.",
+     "portrait": "An older warden in mail.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred a witch-queen's court (answers 247, 253); today's court leaves with the barred people (roster v2 T3).",
+   "heir": {
+    "id": "zin_morwelc_maelor",
+    "name": "Maelor, heir of Morwelc",
+    "given": "Maelor",
+    "house": "the Ansaro mire house",
+    "office": "Heir of Morwelc",
+    "gender": "male",
+    "people": "men",
+    "born": 6794,
+    "role": "The heir of the Ansaro mire house, raised to follow Torvel.",
+    "portrait": "A young man of the Ansaro mire house.",
+    "canon": "P"
+   }
+  },
+  "welce_gwit": {
+   "people": "men",
+   "ruler": {
+    "name": "Wood-Lord Corric",
+    "given": "Corric",
+    "gender": "male",
+    "bio": "Corric is the Wood-Lord of Welce-Gwit at its white spring, chosen by the woodsmen of the Swamp Forests' edge under the Herlitz.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_welce_gwit_kolvi",
+     "name": "Kolvi, Keeper of the White Spring",
+     "given": "Kolvi",
+     "office": "Keeper of the White Spring",
+     "gender": "male",
+     "people": "men",
+     "born": 6772,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Keeps the white spring and the rites at it.",
+     "portrait": "An old woodsman with a wooden cup.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_welce_gwit_zorim",
+     "name": "Zorim, Master of the Timber",
+     "given": "Zorim",
+     "office": "Master of the Timber",
+     "gender": "male",
+     "people": "men",
+     "born": 6761,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Sells the forest's timber to Gunwyn's clans.",
+     "portrait": "A trader with sawdust on his coat.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_welce_gwit_emryn",
+     "name": "Emryn, Watcher of the Swamp Edge",
+     "given": "Emryn",
+     "office": "Watcher of the Swamp Edge",
+     "gender": "male",
+     "people": "men",
+     "born": 6780,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Watches the swamp forests' edge.",
+     "portrait": "A lean hunter in green.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_welce_gwit_gwerith",
+     "name": "Gwerith, Captain of the Woodsmen",
+     "given": "Gwerith",
+     "office": "Captain of the Woodsmen",
+     "gender": "male",
+     "people": "men",
+     "born": 6769,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "ranger"
+     ],
+     "role": "Leads the woodsmen in the forest.",
+     "portrait": "A broad woodsman with an axe.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_welce_gwit_gwilorn",
+     "name": "Gwilorn, Warden of the Spring",
+     "given": "Gwilorn",
+     "office": "Warden of the Spring",
+     "gender": "male",
+     "people": "men",
+     "born": 6758,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the spring-town.",
+     "portrait": "An older warden with a spear.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred grove spirits (invented) (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "bethu_lun": {
+   "people": "men",
+   "ruler": {
+    "name": "Chief Woodward Gwennic",
+    "given": "Gwennic",
+    "gender": "male",
+    "bio": "Gwennic is the Chief Woodward of the woodcutters and charcoal-burners of the Westwood's southern edge, chosen by the woodward families of Tarwe-Bethu.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_bethu_lun_rasso",
+     "name": "Rasso, Master of the Charcoal",
+     "given": "Rasso",
+     "office": "Master of the Charcoal",
+     "gender": "male",
+     "people": "men",
+     "born": 6773,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Sells the wood's charcoal to the West's smiths.",
+     "portrait": "A soot-blackened trader.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_bethu_lun_pesco",
+     "name": "Pesco, Keeper of the Wood-Rights",
+     "given": "Pesco",
+     "office": "Keeper of the Wood-Rights",
+     "gender": "male",
+     "people": "men",
+     "born": 6762,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_tally_keeper"
+     ],
+     "role": "Keeps who may cut where.",
+     "portrait": "An old woodward with a notched staff.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_bethu_lun_bransow",
+     "name": "Bransow, Watcher of the Westwood",
+     "given": "Bransow",
+     "office": "Watcher of the Westwood",
+     "gender": "male",
+     "people": "men",
+     "born": 6781,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Knows who walks in the Westwood.",
+     "portrait": "A lean woodsman in green.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_bethu_lun_merrwic",
+     "name": "Merrwic, Captain of the Woodwards",
+     "given": "Merrwic",
+     "office": "Captain of the Woodwards",
+     "gender": "male",
+     "people": "men",
+     "born": 6770,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "ranger"
+     ],
+     "role": "Fights in the Westwood's edge.",
+     "portrait": "A broad woodsman with an axe.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_bethu_lun_celnic",
+     "name": "Celnic, Warden of Tarwe-Bethu",
+     "given": "Celnic",
+     "office": "Warden of Tarwe-Bethu",
+     "gender": "male",
+     "people": "men",
+     "born": 6759,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the wood-town.",
+     "portrait": "An older warden with a spear.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred grove spirits (invented) (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "tarwe_ligh": {
+   "people": "men",
+   "ruler": {
+    "name": "Edge-Warden Bryndic",
+    "given": "Bryndic",
+    "gender": "male",
+    "bio": "Bryndic is the Edge-Warden of the clan of the North Forests' edge, who keeps Chalwe-Ligh and the hill roads into the forest.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_tarwe_ligh_stenor",
+     "name": "Stenor, Elder of the Edge Clan",
+     "given": "Stenor",
+     "office": "Elder of the Edge Clan",
+     "gender": "male",
+     "people": "men",
+     "born": 6772,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Settles the clan's feuds.",
+     "portrait": "An old clansman with a grey beard.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_tarwe_ligh_brennow",
+     "name": "Brennow, Watcher of the Forest Edge",
+     "given": "Brennow",
+     "office": "Watcher of the Forest Edge",
+     "gender": "male",
+     "people": "men",
+     "born": 6761,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Watches the North Forests' edge.",
+     "portrait": "A lean hunter in grey.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_tarwe_ligh_rhoddic",
+     "name": "Rhoddic, Master of the Hill Roads",
+     "given": "Rhoddic",
+     "office": "Master of the Hill Roads",
+     "gender": "male",
+     "people": "men",
+     "born": 6780,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_road_warden"
+     ],
+     "role": "Keeps the roads into the forest and their dues.",
+     "portrait": "A road-keeper in wool.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_tarwe_ligh_gwilorn",
+     "name": "Gwilorn, Captain of the Edge",
+     "given": "Gwilorn",
+     "office": "Captain of the Edge",
+     "gender": "male",
+     "people": "men",
+     "born": 6769,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "ranger"
+     ],
+     "role": "Holds the forest's edge.",
+     "portrait": "A hunter with a long bow.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_tarwe_ligh_dafyth",
+     "name": "Dafyth, Warden of Chalwe-Ligh",
+     "given": "Dafyth",
+     "office": "Warden of Chalwe-Ligh",
+     "gender": "male",
+     "people": "men",
+     "born": 6758,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "hill_fighter"
+     ],
+     "role": "Holds the clan's hill-town.",
+     "portrait": "A broad hillman with a shield.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred satyrs (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "murth_doun": {
+   "people": "men",
+   "ruler": {
+    "name": "Sea-Chief Owric",
+    "given": "Owric",
+    "gender": "male",
+    "bio": "Owric is the Sea-Chief of the sea-clans of the Erg's outer valleys and isles, chosen by the boat-holders at Doun-Gwed.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_murth_doun_brennow",
+     "name": "Brennow, Elder of the Sea-Clans",
+     "given": "Brennow",
+     "office": "Elder of the Sea-Clans",
+     "gender": "male",
+     "people": "men",
+     "born": 6772,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Settles the sea-clans' feuds.",
+     "portrait": "An old seaman with a grey beard.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_murth_doun_vasso",
+     "name": "Vasso, Pilot of the Outer Isles",
+     "given": "Vasso",
+     "office": "Pilot of the Outer Isles",
+     "gender": "male",
+     "people": "men",
+     "born": 6761,
+     "slot": "navy_chief",
+     "traits": [
+      "zin_adv_master_of_ships"
+     ],
+     "role": "Knows the outer isles' passages.",
+     "portrait": "A lean pilot with a chart.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_murth_doun_bovo",
+     "name": "Bovo, Master of the Catch",
+     "given": "Bovo",
+     "office": "Master of the Catch",
+     "gender": "male",
+     "people": "men",
+     "born": 6780,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Sells the clans' catch to the West's ports.",
+     "portrait": "A trader in oiled wool.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_murth_doun_morro",
+     "name": "Morro, Master of the Clan Boats",
+     "given": "Morro",
+     "office": "Master of the Clan Boats",
+     "gender": "male",
+     "people": "men",
+     "born": 6769,
+     "type": "navy_leader",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 1,
+      "maneuvering": 2,
+      "coordination": 1
+     },
+     "traits": [
+      "inshore_fighter"
+     ],
+     "role": "Leads the clans' boats.",
+     "portrait": "A seaman at a boat's stern.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_murth_doun_heithric",
+     "name": "Heithric, Captain of Doun-Gwed",
+     "given": "Heithric",
+     "office": "Captain of Doun-Gwed",
+     "gender": "male",
+     "people": "men",
+     "born": 6758,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the clan harbour.",
+     "portrait": "A broad clansman with a spear.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred bull-headed maze folk (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "the_unrelieved": {
+   "advisors": [],
+   "commanders": [
+    {
+     "id": "zin_the_unrelieved_lanternhand",
+     "name": "Lanternhand, the Walker of the Wall",
+     "given": "Lanternhand",
+     "office": "The Walker of the Wall",
+     "gender": "none",
+     "people": "men",
+     "born": 1150,
+     "type": "corps_commander",
+     "skill": {
+      "level": 3,
+      "attack": 2,
+      "defense": 4,
+      "planning": 2,
+      "logistics": 1
+     },
+     "traits": [
+      "unyielding_defender",
+      "defensive_doctrine"
+     ],
+     "role": "Walks the fort's wall at every hour with a lantern in a gauntlet of a newer make than its arm, and calls the old watchword at the gate.",
+     "portrait": "An empty harness of colonial plate patched from pieces of different ages, a lantern held high, nothing behind the visor, a ruined fort wall above a black mire at dusk.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_the_unrelieved_ninepiece",
+     "name": "Ninepiece, the Halberd at the Causeway",
+     "given": "Ninepiece",
+     "office": "The Halberd at the Causeway",
+     "gender": "none",
+     "people": "men",
+     "born": 1150,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 3,
+      "defense": 3,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "swamp_fox"
+     ],
+     "role": "Stands at the head of the mire causeway with a halberd, mended from nine harnesses that fell, and challenges whoever comes without the watchword.",
+     "portrait": "A tall harness of mismatched plate and mail, rust at every joint, a halberd lowered across a reed causeway, an empty helm turned toward the viewer.",
+     "canon": "P"
+    }
+   ],
+   "note": "The harnesses keep no counsel (the peoples proposal B3; answer 398): the Captain of the Watch walks at the head of the guard change, and the clans name two others by what they do on the wall and the causeway. They have stood since the garrison was never relieved, so their birth is the watch's last relief; none is still made of its first pieces."
+  }
+ }
+}

@@ -1,0 +1,1589 @@
+{
+ "schema": 1,
+ "spec": "docs/specs/04_mechanics/einar_watch.md (owner decision K131; build plan docs/plans/einar_watch/tranches.md)",
+ "note": "The Stranger's Road, the watch on Einar. Every number the scripts use is a script constant of category zin_watch (common/script_constants/zin_watch.txt), generated from `constants`. Engine fields that reject constants (decision cost, timed-flag days, event delay) are written from the same table: literals by the builder, or a meta_effect with the variable.",
+ "countries": {
+  "nether": "Nether",
+  "worshipdom": "Worshipdom",
+  "galaElves": "Gala",
+  "magicalForest": "Magical Forest",
+  "mirolon": "Mirolon",
+  "selen": "Selen",
+  "andosEnda": "Andos Enda",
+  "alerhia": "Alerhia",
+  "nurlaeth": "Nurlaeth"
+ },
+ "constants": {
+  "watchers_cap": 32,
+  "clarity_max": 100,
+  "clarity_join": 20,
+  "trail_line": 40,
+  "gain_hearth": 100,
+  "gain_envoy": 30,
+  "gain_net": 25,
+  "gain_listeners": 15,
+  "gain_border": 15,
+  "gain_house": 25,
+  "gain_seer": 40,
+  "delay_envoy": 3,
+  "delay_net": 7,
+  "delay_listeners": 10,
+  "delay_border": 14,
+  "delay_house": 7,
+  "delay_ask": 21,
+  "decay_base": 6,
+  "decay_age_days": 30,
+  "net_line": 30,
+  "seer_chance": 10,
+  "listeners_days": 180,
+  "tale_renown_1": 25,
+  "tale_renown_2": 60,
+  "ask_cost": 25,
+  "listeners_cost": 50,
+  "riders_ai_base": 10,
+  "riders_ai_friend": 30,
+  "riders_ai_heard_factor": 3,
+  "riders_ai_decline": 10,
+  "ask_ai_base": 2,
+  "listeners_ai_base": 1,
+  "ward_base": 40,
+  "ward_per_stage": 3,
+  "ward_escort": 8,
+  "escorts_cap": 3,
+  "ward_shelter": 10,
+  "ward_renown_div": 5,
+  "ward_glo": 30,
+  "ward_army": 40,
+  "ward_gifts": 5,
+  "ward_ships": 10,
+  "ward_wound": 20,
+  "ships_delay": 20,
+  "guides_delay": 15,
+  "close_fords_delay": 30,
+  "summon_delay": 20,
+  "hold_days": 60,
+  "gift_regard": 5,
+  "invite_regard": 10,
+  "close_fords_regard": 5,
+  "summon_regard": 5,
+  "hold_regard": 10,
+  "ghost_line": 80,
+  "catch_base": 10,
+  "catch_per_thread": 10,
+  "catch_clarity_div": 2,
+  "bought_delay": 5,
+  "nether_dark": 3,
+  "mark_gain": 20,
+  "mark_max": 100,
+  "mark_strike": 40,
+  "mark_high": 60,
+  "fresh_days": 30,
+  "reach_ambush": 20,
+  "reach_knives": 10,
+  "reach_snatch": 10,
+  "reach_clarity_div": 2,
+  "reach_army_div": 2,
+  "w_seen_div": 2,
+  "w_companion_div": 2,
+  "w_taken_div": 2,
+  "w_slain_div": 3,
+  "exposure_base": 30,
+  "exposure_ghost": 60,
+  "wound_days": 120,
+  "wound_delay": 60,
+  "captive_delay": 7,
+  "free_delay": 30,
+  "ransom_oath": 3,
+  "palace_window": 90,
+  "bond_gain": 10,
+  "turn_bond": 50,
+  "kept_seek_days": 365,
+  "rescue_base": 20,
+  "rescue_army_div": 2,
+  "prison_army": 10,
+  "banner_regard": 50,
+  "escape_long_days": 180,
+  "exposure_regard": 100,
+  "eyes_cap": 8,
+  "escape_base_pm": 19,
+  "escape_late_pct": 143,
+  "escape_weak_pct": 143,
+  "escape_long_pct": 125,
+  "escape_friends_pct": 143,
+  "reach_op": 10,
+  "agents_out_days": 30,
+  "mark_op": 10,
+  "distant_max": 35,
+  "council_clarity": 60
+ },
+ "legs": [
+  {
+   "stage": 1,
+   "kind": "land",
+   "site": "zin_is_site_einar_ice"
+  },
+  {
+   "stage": 2,
+   "kind": "land",
+   "site": "zin_is_site_three_oaths"
+  },
+  {
+   "stage": 3,
+   "kind": "land",
+   "site": "zin_is_site_winter_ford"
+  },
+  {
+   "stage": 4,
+   "kind": "sea",
+   "site": null
+  },
+  {
+   "stage": 5,
+   "kind": "land",
+   "site": null
+  },
+  {
+   "stage": 6,
+   "kind": "sea",
+   "site": null
+  },
+  {
+   "stage": 7,
+   "kind": "land",
+   "site": "zin_is_site_yeldenne_landing"
+  },
+  {
+   "stage": 8,
+   "kind": "land",
+   "site": null
+  },
+  {
+   "stage": 9,
+   "kind": "land",
+   "site": null
+  },
+  {
+   "stage": 10,
+   "kind": "land",
+   "site": null
+  },
+  {
+   "stage": 11,
+   "kind": "land",
+   "site": "zin_is_site_parim"
+  },
+  {
+   "stage": 12,
+   "kind": "land",
+   "site": "zin_is_site_parim"
+  }
+ ],
+ "threads": [
+  {
+   "key": "hearth",
+   "gain": "gain_hearth",
+   "delay": null
+  },
+  {
+   "key": "envoy",
+   "gain": "gain_envoy",
+   "delay": "delay_envoy"
+  },
+  {
+   "key": "net",
+   "gain": "gain_net",
+   "delay": "delay_net"
+  },
+  {
+   "key": "house",
+   "gain": "gain_house",
+   "delay": "delay_house"
+  },
+  {
+   "key": "listeners",
+   "gain": "gain_listeners",
+   "delay": "delay_listeners"
+  },
+  {
+   "key": "border",
+   "gain": "gain_border",
+   "delay": "delay_border"
+  },
+  {
+   "key": "seer",
+   "gain": "gain_seer",
+   "delay": null
+  }
+ ],
+ "seers": [
+  "galaElves",
+  "magicalForest",
+  "worshipdom"
+ ],
+ "lands": [
+  "cold_lands",
+  "dark_lands",
+  "east_lands",
+  "ember_lands",
+  "islands_of_the_south",
+  "lands_of_the_sun",
+  "magical_lands",
+  "middle_lands",
+  "north_lands",
+  "south_lands",
+  "tritons_islands",
+  "west_lands",
+  "zols_mistake"
+ ],
+ "category": {
+  "id": "zin_watch_seek",
+  "name": "The Stranger's Road",
+  "desc": "Somewhere on the roads of Aoaz walks a stranger the tale-tellers cannot stop talking about. What we know of him is only as good as the last rider who saw him.\n\nOur picture: [zin_watch_clarity_text]."
+ },
+ "decisions": {
+  "zin_watch_ask_after": {
+   "name": "Ask After the Stranger",
+   "desc": "Send word along the roads and to the inns: where is the man the tales speak of, and who keeps him? The answer will be old by the time it comes back."
+  },
+  "zin_watch_plant_listeners": {
+   "name": "Plant Listeners on the Road",
+   "desc": "Without a proper web of agents in the land that keeps him, we can still pay carters, ferrymen and serving folk to keep their ears open near his hosts. It is slow and it is costly, but it is better than rumour."
+  },
+  "zin_watch_read_the_road": {
+   "name": "Read the Road",
+   "desc": "Debug: write this realm's picture of the stranger's road to the game log."
+  }
+ },
+ "tooltips": {
+  "zin_watch_tt_awake": "The stranger has woken and walks the roads.",
+  "zin_watch_tt_not_watching": "We are not yet following the stranger's road.",
+  "zin_watch_tt_heard_or_near": "We have heard the tale of the stranger, or our borders touch the realm that keeps him.",
+  "zin_watch_tt_watching": "We follow the stranger's road.",
+  "zin_watch_tt_no_spy_dlc": "We have no web of agents to set on the road.",
+  "zin_watch_tt_road_open": "The stranger walks free.",
+  "zin_watch_tt_host_known": "Someone keeps him whom we can reach.",
+  "zin_watch_tt_join": "We begin to follow the stranger's road. Our picture of it is faint, and it fades unless something keeps it fresh.",
+  "zin_watch_tt_ask": "Word of where he is reaches us in a few weeks, as old as the road it travelled.",
+  "zin_watch_tt_listeners": "For half a year, listeners near the court that keeps him send us word of him every few weeks. They stay where they are when he moves on.",
+  "zin_watch_tt_riders": "Our riders watch the road along our border while he stays beside us. Their word reaches us two weeks late."
+ },
+ "loc": {
+  "zin_loc_einar_named": "Einar",
+  "zin_loc_einar_war_king": "the King Without a House",
+  "zin_loc_einar_stranger": "the man from the ice",
+  "zin_loc_einar_stranger_title": "the Man from the Ice",
+  "zin_watch_clarity_none": "nothing at all",
+  "zin_watch_clarity_whisper": "a whisper on the road",
+  "zin_watch_clarity_trail": "his trail, as fresh as our riders",
+  "zin_watch_clarity_certain": "certain knowledge of where he is",
+  "zin_watch_leg_unknown": "we do not know",
+  "zin_watch_leg_1": "in the ice of the north",
+  "zin_watch_leg_2": "on the road south through the West",
+  "zin_watch_leg_3": "among the feuding courts of the West",
+  "zin_watch_leg_4": "on the stormy seas of the south",
+  "zin_watch_leg_5": "among the elves of Gala",
+  "zin_watch_leg_6": "at sea, northbound",
+  "zin_watch_leg_7": "at the landing below the old castle",
+  "zin_watch_leg_8": "going from court to court",
+  "zin_watch_leg_9": "at the head of a host",
+  "zin_watch_leg_10": "where the cliff fell",
+  "zin_watch_leg_11": "before the palace of Parim",
+  "zin_watch_leg_12": "on the throne of Parim",
+  "zin_loc_einar_impostor": "the Impostor",
+  "zin_loc_einar_herd": "Kvitbern",
+  "zin_loc_einar_water": "the Man Who Stood in the Water",
+  "zin_loc_einar_sea_hush": "the Sea-Hush",
+  "zin_loc_einar_bearer": "the Bearer of the Green Light",
+  "zin_deed_troll_winter": "A man out of the ice turned a troll raid with his hands.",
+  "zin_deed_lamp_in_the_gap": "Lamp-keepers buried in the Neridor Gap were dug out by a stranger.",
+  "zin_deed_stood_in_water": "A stranger held Girdon's ford open in the winter water.",
+  "zin_deed_kings_peace": "The West made a king of a stranger, and he laid the crown down.",
+  "zin_deed_sea_silent": "The sea went silent where he walked.",
+  "zin_deed_mending": "An elven ship's crew mended a harbour's boats.",
+  "zin_deed_alone_in_snow": "One man walked out of the snow at Yeldenne.",
+  "zin_deed_grove_unbound": "A dead grove in the elves' woods has leafed in winter.",
+  "zin_deed_witness": "The stranger with the green light walked Mirolon's passes."
+ },
+ "events": {
+  "1": {
+   "hidden": true
+  },
+  "2": {
+   "title": "A Stranger at the Border",
+   "desc": "Traders from [global.zin_einar_host.GetName] say a man walks among them whom nobody can place: a big, quiet man who came out of the north with nothing, and whom the hosts there treat with a care they do not explain. He is close to our border.\n\nWe could set riders along the road to watch where he goes.",
+   "picture": "watch_riders",
+   "options": {
+    "a": "Set riders on the road.",
+    "b": "A wandering man is no business of ours."
+   }
+  },
+  "3": {
+   "title": "A Tale from the Road",
+   "desc": "In the inns they tell of a stranger with no past who walks out of the north and puts right what he finds wrong. The tellers disagree about everything: his size, his name, which court he serves. They agree that he is real.",
+   "picture": "watch_tale",
+   "options": {
+    "a": "Find out where he is."
+   }
+  },
+  "4": {
+   "title": "The Stranger's Name Grows",
+   "desc": "The tale of [zin_loc_einar] has outgrown the inns. Captains repeat it, priests argue over it, and lords who laughed at it last year now ask their envoys what is true.",
+   "picture": "watch_tale_grows",
+   "options": {
+    "a": "Then we had better know."
+   }
+  },
+  "5": {
+   "title": "A Name Spoken",
+   "desc": "Our envoys carry back a name we were not meant to hear: the stranger is Einar, son of Ein, of the line of Aen. Those who told us were sure of it, and they had no reason to lie.",
+   "picture": "watch_name",
+   "options": {
+    "a": "So the heir lives."
+   }
+  },
+  "6": {
+   "title": "The Road Goes Quiet",
+   "desc": "No word of the stranger has reached us in a long while. Our riders saw nothing, our friends know nothing, and the last tale is too old to trust. Wherever he walks now, he walks out of our sight.",
+   "picture": "watch_quiet",
+   "options": {
+    "a": "Let him go, then."
+   }
+  }
+ },
+ "art": {
+  "note": "Sprites registered before their art (spec Art table). Each draws an interim texture of the catalog until the image turn; the list is the pending art of the lane (docs/einar_watch.md, Icons).",
+  "events": {
+   "watch_riders": "gfx/event_pictures/zin/zin_evt_mirolon_passes.dds",
+   "watch_tale": "gfx/event_pictures/zin/zin_evt_hermitage.dds",
+   "watch_tale_grows": "gfx/event_pictures/zin/zin_evt_generic_wilds.dds",
+   "watch_name": "gfx/event_pictures/zin/zin_evt_generic_court.dds",
+   "watch_quiet": "gfx/event_pictures/zin/zin_evt_strait_toll.dds",
+   "watch_fair": "gfx/event_pictures/zin/zin_evt_generic_court.dds",
+   "watch_ghost": "gfx/event_pictures/zin/zin_evt_generic_wilds.dds",
+   "watch_ambush": "gfx/event_pictures/zin/zin_evt_generic_war.dds",
+   "watch_chains": "gfx/event_pictures/zin/zin_evt_grave_muster.dds",
+   "watch_ransom": "gfx/event_pictures/zin/zin_evt_golden_court.dds",
+   "watch_kept": "gfx/event_pictures/zin/zin_evt_council_chamber.dds",
+   "watch_rescue": "gfx/event_pictures/zin/zin_evt_generic_wilds.dds",
+   "watch_fall": "gfx/event_pictures/zin/zin_evt_hermitage.dds",
+   "watch_banner": "gfx/event_pictures/zin/zin_evt_lost_cause_triumph.dds"
+  },
+  "decisions": {
+   "ask_after": "footprints_snow",
+   "plant_listeners": "scout_lantern",
+   "read_the_road": "scroll_sealed",
+   "shelter": "fort_wall",
+   "lend_escort": "banner_plain",
+   "send_ships": "ship_voyage",
+   "send_healers": "healer_herbs",
+   "send_guides": "ranger_cloak",
+   "gifts": "sword_shield",
+   "send_companion": "handshake_oath",
+   "lay_ghost": "footprints_snow",
+   "invite": "feast_table",
+   "close_fords": "river_ford",
+   "summon": "scroll_sealed",
+   "hold_passes": "pass_fort",
+   "offer_tidings": "market_stalls",
+   "sell_lie": "eye_watchful",
+   "share_tidings": "concord_circle",
+   "call_favour": "seal_wax",
+   "nether_price": "hermitage_hills",
+   "shadow": "eye_watchful",
+   "ambush": "spear_levy",
+   "knives": "lone_sword",
+   "snatch": "chain_broken",
+   "hold_him": "fort_wall",
+   "ask_ransom": "coin_chest",
+   "hand_over": "house_first_light",
+   "honour": "feast_table",
+   "turn": "banner_plain",
+   "kill_quietly": "lone_sword",
+   "kill_openly": "grave_host",
+   "rescue": "chain_broken",
+   "raise_banner": "banner_league"
+  },
+  "categories": {
+   "seek": {
+    "icon": "eye_watchful",
+    "picture": "scout_lantern"
+   },
+   "aid": {
+    "icon": "handshake_oath",
+    "picture": "healer_herbs"
+   },
+   "bend": {
+    "icon": "river_ford",
+    "picture": "pass_fort"
+   },
+   "fair": {
+    "icon": "market_stalls",
+    "picture": "market_stalls"
+   },
+   "strike": {
+    "icon": "lone_sword",
+    "picture": "spear_levy"
+   },
+   "captive": {
+    "icon": "chain_broken",
+    "picture": "fort_wall"
+   }
+  },
+  "external_events": {
+   "note": "Event pictures of ZIN's existing beats (interface/zin_event_pictures.gfx), used where a chain needs a different picture one step apart: zin_watch.14 after .10 (the Fair), zin_watch.26 after .25 (the ransom).",
+   "keys": [
+    "beat_traders_road_b",
+    "beat_impostor_chains_b"
+   ]
+  }
+ },
+ "literals": {
+  "note": "Values of engine fields that take only numbers (decision costs, stockpile amounts, manpower, command power, stability, days, AI weights). Written by the builder from this table; the scripts' own numbers are the constants above.",
+  "shelter_cost": 25,
+  "shelter_stability": -0.02,
+  "escort_command": 25,
+  "escort_xp": 10,
+  "ships_convoys": 10,
+  "healers_camp": 20,
+  "guides_manpower": 2000,
+  "gifts_arms": 200,
+  "companion_cost": 50,
+  "companion_xp": 5,
+  "ghost_cost": 40,
+  "invite_arms": 50,
+  "invite_strain_days": 60,
+  "close_fords_cost": 25,
+  "summon_cost": 50,
+  "hold_command": 50,
+  "hold_army": 10,
+  "offer_cost": 10,
+  "goods_arms": 100,
+  "coin_strain_days": 180,
+  "nether_cost": 100,
+  "ai": {
+   "shelter": 20,
+   "escort": 3,
+   "ships": 3,
+   "healers": 10,
+   "guides": 2,
+   "gifts": 2,
+   "companion": 2,
+   "companion_road": 3,
+   "companion_renown": 2,
+   "companion_renown_at": 50,
+   "ghost": 2,
+   "invite": 2,
+   "close_fords": 1,
+   "summon": 1,
+   "hold": 1,
+   "offer": 1,
+   "lie": 0,
+   "share": 3,
+   "call_favour": 1,
+   "nether": 1,
+   "buy_refuse": 15,
+   "favour_grant": 30,
+   "favour_break": 10,
+   "plain": 1,
+   "buy_accept": 15,
+   "buy_word_factor": 1.5,
+   "ask_word": 10,
+   "ask_arms": 10,
+   "ask_coin": 10,
+   "ask_withdraw": 2,
+   "buy_false_tongue_factor": 0.2
+  }
+ },
+ "t3": {
+  "categories": {
+   "zin_watch_aid": {
+    "name": "Aid on the Road",
+    "desc": "What we can do for the stranger while he walks. Every gift is remembered, by him and by those who watch him."
+   },
+   "zin_watch_bend": {
+    "name": "The Bend of His Road",
+    "desc": "Where he goes next is not only his to decide. Courts that can reach him can invite him, slow him or bar his way."
+   },
+   "zin_watch_fair": {
+    "name": "The Whisper-Fair",
+    "desc": "What we know of the stranger is worth something to those who know less. Sellers swear to things they cannot know; buyers pay anyway."
+   }
+  },
+  "decisions": {
+   "zin_watch_shelter": {
+    "name": "Shelter Him",
+    "desc": "Keep him behind shuttered windows and a closed gate while he stays. The court grumbles at the cost and the secrecy."
+   },
+   "zin_watch_lend_escort": {
+    "name": "Lend an Escort",
+    "desc": "Send riders to walk with him to the edge of this road. They guard him, and they tell us where he goes."
+   },
+   "zin_watch_send_ships": {
+    "name": "Send Ships",
+    "desc": "He is on the water. Our captains can carry him faster and keep him out of the storms."
+   },
+   "zin_watch_send_healers": {
+    "name": "Send Healers",
+    "desc": "Word is he was hurt. Our healers can reach him before the wound decides for him."
+   },
+   "zin_watch_send_guides": {
+    "name": "Send Guides",
+    "desc": "Our people know these roads, the fords and the short ways round. Guides can bring him through faster."
+   },
+   "zin_watch_gifts": {
+    "name": "Gifts for the Road",
+    "desc": "A good blade, a good cloak, good boots. Gifts that keep a man alive also carry the mark of whoever gave them."
+   },
+   "zin_watch_send_companion": {
+    "name": "Send a Companion",
+    "desc": "One of our own walks with him. A friend at his side is a guard on the road and a voice in our ear."
+   },
+   "zin_watch_lay_ghost": {
+    "name": "Lay a False Trail",
+    "desc": "Let it be known in the right inns that he went the other way. The careless will believe it; the careful may learn who told them."
+   },
+   "zin_watch_invite": {
+    "name": "Invite Him",
+    "desc": "A feast, gifts and an open hall. Whoever he trusts most may keep him next."
+   },
+   "zin_watch_close_fords": {
+    "name": "Close the Fords",
+    "desc": "Our roads are ours to open or shut. Closed fords and heavy tolls will slow him, and he will know why."
+   },
+   "zin_watch_summon": {
+    "name": "Summon Him to Court",
+    "desc": "A great realm may require a stranger crossing its land to present himself. He will come, briefly, and we will see him for ourselves."
+   },
+   "zin_watch_hold_passes": {
+    "name": "Hold the Passes",
+    "desc": "Spears across the passes on our border. He goes nowhere until we let him, and his friends will not forget it."
+   },
+   "zin_watch_offer_tidings": {
+    "name": "Offer Our Tidings",
+    "desc": "Sell what we know of him to a court that knows less."
+   },
+   "zin_watch_sell_lie": {
+    "name": "Sell a False Trail",
+    "desc": "Sell a court a picture of the road that is not true. If it learns the truth, it will remember who sold it."
+   },
+   "zin_watch_share_tidings": {
+    "name": "Share Our Tidings",
+    "desc": "Friends bound to us by oath hear what we hear, for nothing."
+   },
+   "zin_watch_call_favour": {
+    "name": "Call In a Favour",
+    "desc": "A court that bought our tidings on its word owes us. Now we ask for passage through its land."
+   },
+   "zin_watch_nether_price": {
+    "name": "The Nether's Price",
+    "desc": "The court of the Nether has kept a secret since the First Age. Since a name was spoken at Gala, it knows whose name it was, and it will sell it. What it asks in return is not paid in gold, and it is not paid once."
+   }
+  },
+  "tooltips": {
+   "zin_watch_tt_has_trail": "We know where he is believed to be: our picture of the road is at least a trail.",
+   "zin_watch_tt_is_host": "He is our guest.",
+   "zin_watch_tt_friend": "He counts us among his friends (his regard for us is 25 or more).",
+   "zin_watch_tt_not_host": "He is not our guest.",
+   "zin_watch_tt_once_per_leg": "We have not done this since he last moved on.",
+   "zin_watch_tt_escorts_cap": "There is still room on his road for another escort.",
+   "zin_watch_tt_at_sea": "He is at sea.",
+   "zin_watch_tt_wounded": "He is wounded.",
+   "zin_watch_tt_on_road": "He is in our land or beside it.",
+   "zin_watch_tt_regard_not_negative": "He does not hold a grudge against us.",
+   "zin_watch_tt_no_companion": "None of our people walks with him yet.",
+   "zin_watch_tt_no_ghost": "No false trail has been laid on this road yet.",
+   "zin_watch_tt_major": "We are one of the great realms.",
+   "zin_watch_tt_nether_reachable": "The Nether's court exists and is not at war with us.",
+   "zin_watch_tt_not_deliverer": "The Nether will not sell this to the court of the Deliverer, at any price.",
+   "zin_watch_tt_no_name": "We do not know who he is.",
+   "zin_watch_tt_command": "We can spare the command for it.",
+   "zin_watch_tt_army": "We have the soldiers to spare.",
+   "zin_watch_tt_shelter": "He is safer while he stays with us, and the hunt for him finds less. Our stability suffers for the secrecy.",
+   "zin_watch_tt_escort": "Our riders guard him until he moves on and send us word of him meanwhile. He will remember it.",
+   "zin_watch_tt_ships": "His voyage is shorter and safer. He will remember it.",
+   "zin_watch_tt_healers": "His wound closes sooner. He will remember it.",
+   "zin_watch_tt_guides": "His road through these lands is shorter.",
+   "zin_watch_tt_gifts": "He is better armed for this road, and thinks better of us.",
+   "zin_watch_tt_companion": "A member of our court walks with him. We hear of every move within days, and his road is safer. Until our envoy comes home, our political power gain and stability suffer. If our envoy falls, we lose him for good.",
+   "zin_watch_tt_ghost": "The watchers who see least may believe he is somewhere he is not. A sharp one may see through it and learn who lied.",
+   "zin_watch_tt_invite": "He thinks better of us, which weighs when he must choose a new host.",
+   "zin_watch_tt_close_fords": "His road is slower, and he thinks less of us.",
+   "zin_watch_tt_summon": "He comes to court: his road is slower, he thinks a little less of us, and we see him for ourselves.",
+   "zin_watch_tt_hold": "He cannot move on for two months. He and his friends think less of us.",
+   "zin_watch_tt_offer": "We offer our picture of the road and name our price; they accept or refuse.",
+   "zin_watch_tt_lie": "We offer a false picture of the road and name our price; they accept or refuse.",
+   "zin_watch_tt_share": "They receive our picture of the road in a few days.",
+   "zin_watch_tt_call_favour": "They grant us passage through their land, or break their word.",
+   "zin_watch_tt_nether": "We learn who he is. The pact binds us, and the dark gathers.",
+   "zin_watch_tt_target_watches": "They follow the stranger's road too.",
+   "zin_watch_tt_not_bound": "They are not our overlord or our subject.",
+   "zin_watch_tt_bound": "They are our ally in a faction, our overlord or our subject.",
+   "zin_watch_tt_owes": "They owe us a favour.",
+   "zin_watch_tt_not_self": "Not ourselves.",
+   "zin_watch_tt_after_naming": "His name has been spoken at Gala.",
+   "zin_watch_tt_never_named": "No attack on him has been traced to us."
+  },
+  "ideas": {
+   "zin_watch_nether_pact": {
+    "name": "The Nether's Price",
+    "desc": "We bought a name from the Nether. The price is paid a little at a time, and the court is uneasy about what else was promised.",
+    "picture": "hermitage_hills",
+    "modifier": {
+     "stability_factor": -0.05,
+     "political_power_factor": -0.05
+    }
+   },
+   "zin_watch_purse_strain": {
+    "name": "A Lighter Purse",
+    "desc": "Coin paid for tidings of the stranger is coin the realm does not have.",
+    "picture": "coin_chest",
+    "modifier": {
+     "consumer_goods_factor": 0.02
+    }
+   },
+   "zin_watch_purse_filled": {
+    "name": "Paid for Whispers",
+    "desc": "What we sold of the stranger's road eases the treasury a little.",
+    "picture": "coin_chest",
+    "modifier": {
+     "consumer_goods_factor": -0.01
+    }
+   },
+   "zin_watch_feast_strain": {
+    "name": "Feasts for a Stranger",
+    "desc": "Halls opened and tables laid for a guest who may not come.",
+    "picture": "feast_table",
+    "modifier": {
+     "consumer_goods_factor": 0.02
+    }
+   }
+  },
+  "opinions": {
+   "zin_watch_false_tongue": {
+    "name": "Sold Us a Lie",
+    "value": -40,
+    "decay": 1
+   },
+   "zin_watch_bond": {
+    "name": "Owes Us for Tidings",
+    "value": 15,
+    "decay": 0
+   },
+   "zin_watch_held_the_passes": {
+    "name": "Barred His Road",
+    "value": -20,
+    "decay": 1
+   },
+   "zin_watch_broke_word": {
+    "name": "Broke Their Word",
+    "value": -30,
+    "decay": 1
+   }
+  },
+  "events": {
+   "10": {
+    "title": "Tidings for Sale",
+    "picture": "watch_fair",
+    "descs": {
+     "word": "An envoy of [zin_watch_offer_by.GetName] asks for a quiet word. [zin_watch_offer_by.GetName] knows where the stranger was last seen, or says it does, and will tell us on our word: we would owe them a favour. The envoy swears it is true. Envoys always do.",
+     "arms": "An envoy of [zin_watch_offer_by.GetName] asks for a quiet word. [zin_watch_offer_by.GetName] knows where the stranger was last seen, or says it does, and asks a wagon of arms for it. The envoy swears it is true. Envoys always do.",
+     "coin": "An envoy of [zin_watch_offer_by.GetName] asks for a quiet word. [zin_watch_offer_by.GetName] knows where the stranger was last seen, or says it does, and asks good coin for it. The envoy swears it is true. Envoys always do."
+    },
+    "options": {
+     "a": "Agreed.",
+     "r": "We are not buying."
+    }
+   },
+   "11": {
+    "title": "The Lie Comes Home",
+    "desc": "The tidings we bought were false. Our own riders have seen the stranger far from where we were told he was. We paid for a lie, and we know who sold it.",
+    "picture": "watch_fair",
+    "options": {
+     "a": "We will remember."
+    }
+   },
+   "12": {
+    "title": "A Favour Called In",
+    "desc": "[zin_watch_caller.GetName] reminds us that we bought tidings of the stranger on our word, and asks for passage through our land in return.",
+    "picture": "watch_fair",
+    "options": {
+     "a": "Grant them passage.",
+     "b": "Our word was worth less than they thought."
+    }
+   },
+   "13": {
+    "title": "A False Trail Seen Through",
+    "desc": "Someone has been spreading word that the stranger went another way. Our people checked it against what they saw themselves, and it does not hold. We know which court the story started at.",
+    "picture": "watch_ghost",
+    "options": {
+     "a": "Good to know."
+    }
+   },
+   "14": {
+    "title": "Naming the Price",
+    "desc": "Our envoy is ready to offer what we know of the stranger. What do we ask in return?",
+    "picture": "beat_traders_road_b",
+    "options": {
+     "a": "Their word: a favour owed.",
+     "b": "A wagon of arms.",
+     "c": "Good coin.",
+     "r": "On second thought, keep it to ourselves."
+    }
+   }
+  }
+ },
+ "t4": {
+  "literals": {
+   "shadow_cost": 25,
+   "ambush_command": 50,
+   "knives_cost": 75,
+   "snatch_cost": 75,
+   "snatch_command": 25,
+   "demand_arms": 100,
+   "ransom_arms": 300,
+   "ransom_cost": 100,
+   "honour_cost": 25,
+   "rescue_command": 50,
+   "rescue_manpower": 5000,
+   "banner_cost": 100,
+   "ai": {
+    "shadow": 1,
+    "ambush": 1,
+    "knives": 0,
+    "snatch": 1,
+    "hold": 5,
+    "demand": 2,
+    "ransom_ask": 3,
+    "hand_over": 1,
+    "honour": 3,
+    "turn": 2,
+    "kill_quiet": 0,
+    "kill_open": 0,
+    "rescue": 2,
+    "banner": 10,
+    "pay_demand": 20,
+    "refuse_demand": 10,
+    "pay_ransom": 30,
+    "refuse_ransom": 10,
+    "release": 30,
+    "keep": 5,
+    "join_banner": 50,
+    "decline_banner": 10
+   },
+   "keep_stability": -0.1
+  },
+  "categories": {
+   "zin_watch_strike": {
+    "name": "Against the Stranger",
+    "desc": "There are courts that would rather the stranger never reached the end of his road. What we can do about it depends on how well we know where he is, and how well we have prepared."
+   },
+   "zin_watch_captive": {
+    "name": "The Captive",
+    "desc": "We hold the man from the ice. What he costs to keep, what he might fetch, and what he might become are ours to decide, for now."
+   }
+  },
+  "decisions": {
+   "zin_watch_shadow": {
+    "name": "Shadow Him",
+    "desc": "Set watchers on his road: who he talks to, when he rides, where he sleeps. Preparation is everything, and it is lost the moment he moves on."
+   },
+   "zin_watch_ambush": {
+    "name": "Ambush on the Road",
+    "desc": "Soldiers where we believe he will pass. If our tidings are old or false, they will wait for a ghost."
+   },
+   "zin_watch_knives": {
+    "name": "Knives in the Dark",
+    "desc": "Not soldiers: a few quiet people and a night without a moon."
+   },
+   "zin_watch_snatch": {
+    "name": "The Snatch",
+    "desc": "Take him alive. A man like that is worth more held than buried, if he can be held."
+   },
+   "zin_watch_hold_him": {
+    "name": "Demand a Price of His Friends",
+    "desc": "His friends will pay to keep him comfortable, and to keep him alive."
+   },
+   "zin_watch_ask_ransom": {
+    "name": "Ask a Ransom",
+    "desc": "Name a price to the court that loves him most, and let him go if it pays."
+   },
+   "zin_watch_hand_over": {
+    "name": "Hand Him to the Deliverer",
+    "desc": "The priests of the Deliverer have let it be known that they would take such a prisoner off our hands, and be grateful."
+   },
+   "zin_watch_honour": {
+    "name": "Honour the Captive",
+    "desc": "A seat at our table, a horse to ride in the yard, a sword on the wall he may look at. A man with no past remembers kindness."
+   },
+   "zin_watch_turn": {
+    "name": "Offer Him a Banner",
+    "desc": "He has no memory and no cause. We have a war and a banner. He could be ours."
+   },
+   "zin_watch_kill_quietly": {
+    "name": "End It Quietly",
+    "desc": "A fever in the night. Nobody need ever know."
+   },
+   "zin_watch_kill_openly": {
+    "name": "End It Openly",
+    "desc": "Let it be done in the yard, before witnesses, so that everyone knows who dared."
+   },
+   "zin_watch_rescue": {
+    "name": "Free the Stranger",
+    "desc": "He is held, and we know where. Riders, ropes and a night attack might bring him out."
+   },
+   "zin_watch_raise_banner": {
+    "name": "Raise the Banner Without a King",
+    "desc": "He is gone, but what he walked for is not. Someone must carry it."
+   }
+  },
+  "tooltips": {
+   "zin_watch_tt_fresh": "Our tidings of him are less than a month old.",
+   "zin_watch_tt_mark": "We are prepared enough against him on this road.",
+   "zin_watch_tt_mark_high": "We are well prepared against him on this road.",
+   "zin_watch_tt_strike_allowed": "Such a blow is possible on this road.",
+   "zin_watch_tt_lethal_allowed": "The fate of the stranger allows his death.",
+   "zin_watch_tt_capture_allowed": "The fate of the stranger allows his capture.",
+   "zin_watch_tt_prison": "We have the garrison to hold a prisoner (ten divisions or more).",
+   "zin_watch_tt_is_captor": "We hold him.",
+   "zin_watch_tt_before_naming": "His name has not yet been spoken at Gala.",
+   "zin_watch_tt_bond": "He trusts us enough.",
+   "zin_watch_tt_not_kept": "He has not taken up our banner.",
+   "zin_watch_tt_deliverer_exists": "The Deliverer's court exists and is not ours.",
+   "zin_watch_tt_captive": "He is held by another court.",
+   "zin_watch_tt_reach_prison": "We are at war with his captor or our borders touch.",
+   "zin_watch_tt_heir_lost": "He has fallen.",
+   "zin_watch_tt_banner_free": "No one has raised his banner yet.",
+   "zin_watch_tt_first_friend": "He counted us among his first friends (his regard for us is 50 or more).",
+   "zin_watch_tt_shadow": "We are better prepared to strike at him on this road. Everything is lost when he moves on.",
+   "zin_watch_tt_strike": "The blow falls where we believe he is. What happens depends on how well we know where he is, how well we prepared, and how well he is guarded.",
+   "zin_watch_tt_hold": "One of his friends is asked for arms to keep him well.",
+   "zin_watch_tt_ransom": "The friend who loves him best is asked for a ransom.",
+   "zin_watch_tt_hand_over": "The Deliverer's court takes him and will be grateful. What happens to him there is not our affair.",
+   "zin_watch_tt_honour": "He trusts us a little more.",
+   "zin_watch_tt_turn": "He serves us as a commander. The road waits.",
+   "zin_watch_tt_kill": "He dies.",
+   "zin_watch_tt_rescue": "We try to bring him out. If it fails, our riders pay for it.",
+   "zin_watch_tt_banner": "We carry his cause: his friends may rally to us.",
+   "zin_watch_tt_in_reach": "We can reach the land where he is: our borders touch the realm that keeps him, we hear what happens in that land, or our agents or riders are there."
+  },
+  "rule": {
+   "id": "zin_rule_einar_fate",
+   "name": "The Stranger's Fate",
+   "desc": "How far the courts of Aoaz may go against the man from the ice.",
+   "options": [
+    {
+     "id": "OPEN",
+     "name": "Open",
+     "desc": "Courts run by the computer may take him off the historical path, and kill him only from his warnings onward. A player may do anything."
+    },
+    {
+     "id": "HISTORICAL",
+     "name": "Historical",
+     "desc": "Courts run by the computer never take or kill him outside the history. A player may still."
+    },
+    {
+     "id": "MERCILESS",
+     "name": "Merciless",
+     "desc": "Courts run by the computer may kill him from the road south onward."
+    },
+    {
+     "id": "SACRED",
+     "name": "Sacred",
+     "desc": "Nobody can kill him. He can still be taken."
+    }
+   ]
+  },
+  "ideas": {
+   "zin_watch_deliverers_favour": {
+    "name": "The Deliverer's Gratitude",
+    "desc": "The priests of the Deliverer are grateful, and generous, and they remember exactly what we gave them.",
+    "picture": "house_first_light",
+    "modifier": {
+     "political_power_factor": 0.1,
+     "stability_factor": 0.05
+    }
+   },
+   "zin_watch_bloodguilt": {
+    "name": "Bloodguilt",
+    "desc": "It is known in every court whose hand ended the heir's road.",
+    "picture": "chain_broken",
+    "modifier": {
+     "stability_factor": -0.1,
+     "war_support_factor": -0.05
+    }
+   },
+   "zin_watch_sold_the_heir": {
+    "name": "Sold the Heir",
+    "desc": "It is known that we handed the heir of Aen to the false god's priests.",
+    "picture": "chain_broken",
+    "modifier": {
+     "stability_factor": -0.1,
+     "political_power_factor": -0.1
+    }
+   },
+   "zin_watch_banner_without_a_king": {
+    "name": "The Banner Without a King",
+    "desc": "We carry the cause of a man who did not live to carry it himself.",
+    "picture": "banner_league",
+    "modifier": {
+     "war_support_factor": 0.1,
+     "stability_factor": 0.05
+    }
+   }
+  },
+  "opinions": {
+   "zin_watch_struck_at_him": {
+    "name": "Struck at the Stranger",
+    "value": -50,
+    "decay": 1
+   },
+   "zin_watch_held_him": {
+    "name": "Held Him for Ransom",
+    "value": -25,
+    "decay": 1
+   },
+   "zin_watch_killed_him": {
+    "name": "Killed the Heir",
+    "value": -100,
+    "decay": 0
+   }
+  },
+  "events": {
+   "20": {
+    "title": "The Blow Falls",
+    "picture": "watch_ambush",
+    "options": {
+     "a": "So be it."
+    },
+    "descs": {
+     "nothing": "Our people struck where our tidings said he would be. He was not there, and perhaps had not been for weeks. All we have to show for it is the cost, and the risk that someone saw who struck.",
+     "unseen": "He was there, and he was ready. Our people withdrew before anyone could tell who they were. Whatever we prepared is spent.",
+     "seen": "He was there, and he was ready, and our people were seen. By now he knows who sent them, and soon so will his friends.",
+     "wounded": "Our blow found him. He lives, but he was hurt badly, and his road will be slower for it.",
+     "companion": "Our blow missed him and killed one of those who walk with him.",
+     "taken": "It is done: our people have him, alive, and bring him to us.",
+     "slain": "It is done. The man from the ice is dead."
+    }
+   },
+   "21": {
+    "title": "A Blow at the Stranger",
+    "desc": "Riders bring word that the stranger was attacked on the road. [zin_watch_strike_news_text]",
+    "picture": "watch_ambush",
+    "options": {
+     "a": "Who would dare?"
+    }
+   },
+   "22": {
+    "title": "The Hand Is Named",
+    "desc": "There is no doubt any longer: the attack on the stranger was the work of [global.zin_watch_exposed_by.GetName]. The courts that call him friend are not quiet about it.",
+    "picture": "watch_ambush",
+    "options": {
+     "a": "They will answer for it."
+    }
+   },
+   "23": {
+    "title": "The Stranger Taken",
+    "desc": "The stranger has been taken on the road and is held a prisoner. Where, and by whom, the rumours disagree, but our friends think it is [global.zin_watch_captor.GetName].",
+    "picture": "watch_chains",
+    "options": {
+     "a": "Then we must think what to do."
+    }
+   },
+   "24": {
+    "title": "A Price for His Comfort",
+    "desc": "[global.zin_watch_captor.GetName] holds the stranger, and lets us know that his keep is costly. A gift of arms would ensure he is kept well.",
+    "picture": "watch_chains",
+    "options": {
+     "a": "Pay it.",
+     "b": "We will not be bled."
+    }
+   },
+   "25": {
+    "title": "A Ransom Named",
+    "desc": "[global.zin_watch_captor.GetName] will release the stranger to us for a price: arms, and what our court can spare. He would owe us his freedom.",
+    "picture": "watch_ransom",
+    "options": {
+     "a": "Pay the ransom.",
+     "b": "The price is too high."
+    }
+   },
+   "26": {
+    "title": "The Ransom Paid",
+    "desc": "The ransom has been paid and the stranger rides free. Whatever we gained, his friends will remember that we held him.",
+    "picture": "beat_impostor_chains_b",
+    "options": {
+     "a": "A fair trade."
+    }
+   },
+   "27": {
+    "title": "The Seekers Come",
+    "desc": "Riders from the elves of Gala have come to our court. They say the man who leads our soldiers is not who he believes he is, and they have come to tell him his name. He listens to them for a long time.",
+    "picture": "watch_kept",
+    "options": {
+     "a": "Let him go with honour.",
+     "b": "He is ours. He stays."
+    }
+   },
+   "28": {
+    "title": "The Chains Break",
+    "desc": "In the night the prisoner broke out of his chains and out of our keep. Some of our guards will not wake again. By morning he was gone.",
+    "picture": "watch_chains",
+    "options": {
+     "a": "Find him!"
+    }
+   },
+   "29": {
+    "title": "Freed",
+    "desc": "Our riders came for the stranger in the dark and brought him out. He rides with us now, and he will not forget who came for him.",
+    "picture": "watch_rescue",
+    "options": {
+     "a": "Well done."
+    }
+   },
+   "30": {
+    "title": "The Rescue Fails",
+    "desc": "Our riders reached the walls where the stranger is held and were driven back. Many did not return.",
+    "picture": "watch_rescue",
+    "options": {
+     "a": "We will try again."
+    }
+   },
+   "31": {
+    "title": "The Heir Is Dead",
+    "desc": "The man from the ice is dead. Those who knew who he was mourn the line of Aen. Those who did not wonder why the news is spoken so quietly.",
+    "picture": "watch_fall",
+    "options": {
+     "a": "And now?"
+    }
+   },
+   "32": {
+    "title": "Bloodguilt",
+    "desc": "It is known now, in every court that cares: the hand that ended the heir's road was that of [global.zin_watch_killer.GetName].",
+    "picture": "watch_fall",
+    "options": {
+     "a": "It will not be forgotten."
+    }
+   },
+   "33": {
+    "title": "The Banner Without a King",
+    "desc": "[global.zin_watch_banner_by.GetName] has raised the cause of the fallen heir and calls on his friends to stand with it.",
+    "picture": "watch_banner",
+    "options": {
+     "a": "We stand with them.",
+     "b": "Not this cause."
+    }
+   },
+   "34": {
+    "title": "A Banner Offered",
+    "desc": "Our captive has no past and no cause, but he has learned to trust us. He accepts our banner and our soldiers, and he is very good at war.",
+    "picture": "watch_kept",
+    "options": {
+     "a": "Welcome."
+    }
+   }
+  },
+  "loc": {
+   "zin_watch_strike_wounded": "He was hurt, but lives.",
+   "zin_watch_strike_taken": "He has been taken.",
+   "zin_watch_strike_slain": "They say he is dead.",
+   "zin_watch_strike_failed": "He fought them off.",
+   "zin_watch_name_unknown": "someone we cannot name",
+   "zin_watch_banner_faction": "The Banner Without a King"
+  }
+ },
+ "t4b": {
+  "note": "T4b: the four intelligence operations of the spec (Operations) and what a captured agent tells. Operation fields take plain numbers, so these are written in from here; the effects read script constants.",
+  "ops": {
+   "shadow": {
+    "id": "operation_zin_shadow_the_stranger",
+    "priority": 12,
+    "days": 21,
+    "network": 20,
+    "operatives": 1,
+    "risk": 0.05,
+    "experience": 1,
+    "icon": "eye_watchful",
+    "phase": "zin_ph_watch_shadow",
+    "phase_icon": "scout_lantern"
+   },
+   "knives": {
+    "id": "operation_zin_knives_in_the_dark",
+    "priority": 11,
+    "days": 35,
+    "network": 40,
+    "operatives": 2,
+    "risk": 0.3,
+    "experience": 2,
+    "icon": "lone_sword",
+    "phase": "zin_ph_watch_knives",
+    "phase_icon": "lone_sword"
+   },
+   "snatch": {
+    "id": "operation_zin_snatch",
+    "priority": 10,
+    "days": 45,
+    "network": 50,
+    "operatives": 3,
+    "risk": 0.25,
+    "experience": 2,
+    "icon": "chain_broken",
+    "phase": "zin_ph_watch_snatch",
+    "phase_icon": "chain_broken"
+   },
+   "free": {
+    "id": "operation_zin_free_the_stranger",
+    "priority": 13,
+    "days": 45,
+    "network": 40,
+    "operatives": 2,
+    "risk": 0.2,
+    "experience": 2,
+    "icon": "pass_fort",
+    "phase": "zin_ph_watch_free",
+    "phase_icon": "pass_fort"
+   }
+  },
+  "ai": {
+   "shadow": 700,
+   "snatch": 800,
+   "free": 900,
+   "network": 600
+  },
+  "loc": {
+   "operation_zin_shadow_the_stranger": "Shadow the Stranger",
+   "operation_zin_shadow_the_stranger_desc": "Our agents in [From.GetNameDef] will find the road the stranger rides, take rooms where he sleeps and learn the faces around him. What they learn readies any blow we choose to strike.",
+   "operation_zin_knives_in_the_dark": "Knives in the Dark",
+   "operation_zin_knives_in_the_dark_desc": "Two of our agents will go into [From.GetNameDef] with a name and a knife each. If they find him where we believe he is, the stranger may not see another morning.",
+   "operation_zin_snatch": "The Snatch",
+   "operation_zin_snatch_desc": "A hood, a closed cart and a road nobody watches. Our agents will take the stranger out of [From.GetNameDef] alive and bring him to us.",
+   "operation_zin_free_the_stranger": "Free the Stranger",
+   "operation_zin_free_the_stranger_desc": "[From.GetNameDef] holds the stranger. Our agents will find the room, the key and the hour, and bring him out to ride with us.",
+   "zin_ph_watch_shadow": "On His Road",
+   "zin_ph_watch_shadow_desc": "The agents keep a day behind him: the same inns, the same fords, a different coat each morning.",
+   "zin_ph_watch_shadow_outcome": "The agents learned his hours, his guards and the road he favours.",
+   "zin_ph_watch_knives": "The Night at the Inn",
+   "zin_ph_watch_knives_desc": "A room across the yard, a bribed groom and a door that will not be barred tonight.",
+   "zin_ph_watch_knives_outcome": "The agents went through the door in the dark of the night.",
+   "zin_ph_watch_snatch": "The Hood and the Cart",
+   "zin_ph_watch_snatch_desc": "A lonely stretch of road, a cart that seems to have lost a wheel, and six men waiting in the ditch.",
+   "zin_ph_watch_snatch_outcome": "The agents waited by the broken cart for the stranger to ride past.",
+   "zin_ph_watch_free": "The Key and the Hour",
+   "zin_ph_watch_free_desc": "A turnkey who drinks, a postern nobody uses and a horse waiting in the trees.",
+   "zin_ph_watch_free_outcome": "The door opened at the hour, and the stranger walked out between our agents."
+  },
+  "tooltips": {
+   "zin_watch_tt_op_shadow": "Our agents shadow him: our preparation rises, and our web sends fresh tidings.",
+   "zin_watch_tt_op_strike": "Our agents strike at him where we believe he is. If they are caught afterwards, they may name us.",
+   "zin_watch_tt_op_free": "Our agents bring him out of his prison, and he rides with us.",
+   "zin_watch_tt_op_target_host": "The target keeps him in its land.",
+   "zin_watch_tt_op_target_captor": "The target holds him prisoner.",
+   "zin_watch_tt_no_agents": "We have no agents to send, so our own people must do it."
+  }
+ },
+ "stops": [
+  {
+   "id": 1,
+   "key": "waking",
+   "stage": 1,
+   "place": {
+    "state": 2485
+   },
+   "order": 1
+  },
+  {
+   "id": 2,
+   "key": "bridge",
+   "stage": 2,
+   "place": {
+    "state": 424
+   },
+   "order": 3
+  },
+  {
+   "id": 3,
+   "key": "winter_ford",
+   "stage": 2,
+   "place": {
+    "state": 427
+   },
+   "order": 4
+  },
+  {
+   "id": 4,
+   "key": "bulligon",
+   "stage": 2,
+   "place": {
+    "capital_of": "gunwaith"
+   },
+   "order": 2
+  },
+  {
+   "id": 5,
+   "key": "war_king",
+   "stage": 3,
+   "place": {
+    "between_states": [
+     424,
+     427
+    ]
+   },
+   "order": 5
+  },
+  {
+   "id": 6,
+   "key": "storm",
+   "stage": 4,
+   "place": {
+    "sea": "storm"
+   },
+   "order": 6
+  },
+  {
+   "id": 7,
+   "key": "wreck",
+   "stage": 4,
+   "place": {
+    "host": "wreck"
+   },
+   "order": 7
+  },
+  {
+   "id": 8,
+   "key": "gala",
+   "stage": 5,
+   "place": {
+    "state": 2267
+   },
+   "order": 8
+  },
+  {
+   "id": 9,
+   "key": "voyage",
+   "stage": 6,
+   "place": {
+    "sea": "voyage_north"
+   },
+   "order": 9
+  },
+  {
+   "id": 10,
+   "key": "landing",
+   "stage": 7,
+   "place": {
+    "state": 695
+   },
+   "order": 10
+  },
+  {
+   "id": 11,
+   "key": "yeldenne",
+   "stage": 7,
+   "place": {
+    "state": 2519
+   },
+   "order": 11
+  },
+  {
+   "id": 12,
+   "key": "landfall",
+   "stage": 8,
+   "place": {
+    "capital_of": "selen"
+   },
+   "order": 23
+  },
+  {
+   "id": 13,
+   "key": "magical_lands",
+   "stage": 8,
+   "place": {
+    "site": "lumorniel"
+   },
+   "order": 20
+  },
+  {
+   "id": 14,
+   "key": "mirolon",
+   "stage": 8,
+   "place": {
+    "state": 1806
+   },
+   "order": 24
+  },
+  {
+   "id": 15,
+   "key": "return",
+   "stage": 9,
+   "place": {
+    "state": 241
+   },
+   "order": 28
+  },
+  {
+   "id": 16,
+   "key": "cliff",
+   "stage": 10,
+   "place": {
+    "state": 449
+   },
+   "order": 29
+  },
+  {
+   "id": 17,
+   "key": "parim",
+   "stage": 11,
+   "place": {
+    "state": 1011
+   },
+   "order": 30
+  },
+  {
+   "id": 18,
+   "key": "sonargur",
+   "stage": 8,
+   "place": {
+    "state": 316
+   },
+   "order": 12
+  },
+  {
+   "id": 19,
+   "key": "cowl_strand",
+   "stage": 8,
+   "place": {
+    "state": 2476
+   },
+   "order": 13
+  },
+  {
+   "id": 20,
+   "key": "notbuton",
+   "stage": 8,
+   "place": {
+    "state": 379
+   },
+   "order": 15
+  },
+  {
+   "id": 21,
+   "key": "cocanoor",
+   "stage": 8,
+   "place": {
+    "state": 500
+   },
+   "order": 14
+  },
+  {
+   "id": 22,
+   "key": "organ_cape",
+   "stage": 8,
+   "place": {
+    "sea": "organ_cape"
+   },
+   "order": 16
+  },
+  {
+   "id": 23,
+   "key": "enliras",
+   "stage": 8,
+   "place": {
+    "state": 288
+   },
+   "order": 17
+  },
+  {
+   "id": 24,
+   "key": "umbethaleth",
+   "stage": 8,
+   "place": {
+    "capital_of": "nurlaeth"
+   },
+   "order": 18
+  },
+  {
+   "id": 25,
+   "key": "dragon_mountain",
+   "stage": 8,
+   "place": {
+    "state": 1417
+   },
+   "order": 25
+  },
+  {
+   "id": 26,
+   "key": "porrenva",
+   "stage": 8,
+   "place": {
+    "capital_of": "alerhia"
+   },
+   "order": 26
+  },
+  {
+   "id": 27,
+   "key": "gektor_camp",
+   "stage": 8,
+   "place": {
+    "site": "gektor_camp"
+   },
+   "order": 19
+  },
+  {
+   "id": 28,
+   "key": "kingson_gate",
+   "stage": 8,
+   "place": {
+    "state": 1018
+   },
+   "order": 21
+  },
+  {
+   "id": 29,
+   "key": "beyond_wall",
+   "stage": 8,
+   "place": {
+    "state": 990
+   },
+   "order": 22
+  },
+  {
+   "id": 30,
+   "key": "hirolon",
+   "stage": 8,
+   "place": {
+    "state": 1361
+   },
+   "order": 27
+  }
+ ],
+ "stops_note": "K133 and K134: the stops of the map window. ids are stable keys (18 to 26 were appended by K134); 'order' is the place of a stop's first visit on the road, and every 'later than' comparison reads it; 'route' is the visit sequence the window draws (Sonargur and Dragon Mountain are visited twice). zin_watch_set_stop picks the stop from the stage, the host and the journey's flags, and on the stage 8 road from the road's leg.",
+ "deeds": {
+  "note": "K133 addendum C: one deed per stop, told to watchers as tidings (the window's list of deeds, C6). status: canon, built or proposed. Bynames are working labels, except Kvitbern (White Bear), the Cold Lands tribes' name for him (owner, K136).",
+  "list": [
+   {
+    "key": "troll_winter",
+    "stop": "waking",
+    "event": "zin_einar.200",
+    "status": "proposed (the raids are canon IV l.61)",
+    "tidings": "A man out of the ice turned a troll raid with his hands."
+   },
+   {
+    "key": "lamp_in_the_gap",
+    "stop": "bridge",
+    "event": "zin_einar.201",
+    "status": "proposed",
+    "tidings": "Lamp-keepers buried in the Neridor Gap were dug out by a stranger."
+   },
+   {
+    "key": "stood_in_water",
+    "stop": "winter_ford",
+    "event": "zin_einar.21",
+    "status": "built",
+    "tidings": "A stranger held Girdon's ford open in the winter water."
+   },
+   {
+    "key": "kings_peace",
+    "stop": "war_king",
+    "event": "zin_einar.34",
+    "status": "canon",
+    "tidings": "The West made a king of a stranger, and he laid the crown down."
+   },
+   {
+    "key": "sea_silent",
+    "stop": "wreck",
+    "event": "zin_einar.202",
+    "status": "proposed (from IV l.67)",
+    "tidings": "The sea went silent where he walked."
+   },
+   {
+    "key": "mending",
+    "stop": "voyage",
+    "event": "zin_einar.61",
+    "status": "proposed",
+    "tidings": "An elven ship's crew mended a harbour's boats."
+   },
+   {
+    "key": "alone_in_snow",
+    "stop": "yeldenne",
+    "event": "zin_einar.72",
+    "status": "canon",
+    "tidings": "One man walked out of the snow at Yeldenne."
+   },
+   {
+    "key": "gektor_rite",
+    "stop": "gektor_camp",
+    "event": "zin_einar.222",
+    "status": "proposed (owner K137: the meeting and the tasks are canon; the place and the tasks' content are the lead's and this addendum's)",
+    "tidings": "A stranger walked through a sorcerer's wards in the elves' woods and asked what was being done there."
+   },
+   {
+    "key": "grove_unbound",
+    "stop": "magical_lands",
+    "event": "zin_einar.203",
+    "status": "proposed",
+    "tidings": "A dead grove in the elves' woods has leafed in winter."
+   },
+   {
+    "key": "witness",
+    "stop": "mirolon",
+    "event": "zin_einar.171",
+    "status": "proposed",
+    "tidings": "The stranger with the green light walked Mirolon's passes."
+   },
+   {
+    "key": "dragon_saddled",
+    "stop": "dragon_mountain",
+    "event": "zin_einar.88",
+    "status": "canon (owner, K136: he saddles a dragon at Dragon Mountain; the dragon is Sulvar)",
+    "tidings": "The stranger flew down from Dragon Mountain on a dragon's back."
+   },
+   {
+    "key": "through_the_wall",
+    "stop": "beyond_wall",
+    "event": "zin_einar.239",
+    "status": "canon (owner K146, K149, K150: in the pass the old thing came, Glo's light drove it back, and he came through)",
+    "tidings": "A light like noon was seen in the Kingson Pass at night, and a stranger came down out of it."
+   },
+   {
+    "key": "giants_test",
+    "stop": "hirolon",
+    "event": "zin_einar.241",
+    "status": "proposed (owner K146: the giants knew Aen and test him; the test is proposed)",
+    "tidings": "The giants of Hirolon came down from their hills to test a stranger."
+   }
+  ]
+ },
+ "route": [
+  "waking",
+  "bulligon",
+  "bridge",
+  "winter_ford",
+  "war_king",
+  "storm",
+  "wreck",
+  "gala",
+  "voyage",
+  "landing",
+  "yeldenne",
+  "sonargur",
+  "cowl_strand",
+  "sonargur",
+  "cocanoor",
+  "notbuton",
+  "organ_cape",
+  "enliras",
+  "umbethaleth",
+  "gektor_camp",
+  "magical_lands",
+  "kingson_gate",
+  "beyond_wall",
+  "landfall",
+  "mirolon",
+  "dragon_mountain",
+  "dragon_mountain",
+  "porrenva",
+  "hirolon",
+  "return",
+  "cliff",
+  "parim"
+ ]
+}

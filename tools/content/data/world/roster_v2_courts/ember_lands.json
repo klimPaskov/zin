@@ -1,0 +1,1329 @@
+{
+ "land": "ember_lands",
+ "source": "worker 3 for the Ember Lands lane (worker 5), 22 November 2026; ember_lands.md sections 3.3, 6 and 14.2 for the realms",
+ "realms": {
+  "gornlur": {
+   "advisors": [
+    {
+     "id": "zin_gornlur_rudell",
+     "name": "Rudell, Keeper of the Roll",
+     "given": "Rudell",
+     "office": "Keeper of the Commandery Roll",
+     "gender": "male",
+     "people": "men",
+     "born": 6748,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_tally_keeper"
+     ],
+     "role": "Keeps the commandery's roll, first cut by the lords of the Bent Years, and the lands each knight's founders lost to Mirolon.",
+     "portrait": "A gaunt knight-clerk in black-enamelled half-armour with an ink-stained gauntlet, a heavy roll on the table before him, candlelight.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_gornlur_gialar",
+     "name": "Gialar, Preceptor of the Oaths",
+     "given": "Gialar",
+     "office": "Preceptor of the Oaths",
+     "gender": "male",
+     "people": "men",
+     "born": 6738,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_sage"
+     ],
+     "role": "Swears the new knights in Mirolic and in Common, and teaches them that Volgan's contempt is the price of their order's life.",
+     "portrait": "An old, grey-bearded knight in a black surcoat with a white tower, a sword laid flat across his knees, a dim chapel behind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_gornlur_mohran",
+     "name": "Mohran, Master of the Commandery",
+     "given": "Mohran",
+     "office": "Master of the Commandery",
+     "gender": "male",
+     "people": "men",
+     "born": 6745,
+     "slot": "army_chief",
+     "traits": [
+      "zin_adv_captain_general"
+     ],
+     "role": "Keeps the black tower's stores, horses and men ready for the crossing to Fornoro that Volgan never orders.",
+     "portrait": "A heavy, scarred knight in plain black plate, a gauntleted hand on a map of the strait, wind at a tower window.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_gornlur_bremar",
+     "name": "Bremar, Knight-Captain",
+     "given": "Bremar",
+     "office": "Knight-Captain of the Black Tower",
+     "gender": "male",
+     "people": "men",
+     "born": 6754,
+     "type": "corps_commander",
+     "skill": {
+      "level": 3,
+      "attack": 4,
+      "defense": 2,
+      "planning": 3,
+      "logistics": 2
+     },
+     "traits": [
+      "cavalry_leader",
+      "offensive_doctrine"
+     ],
+     "role": "Leads the Dark Knights in the field; he has ridden down every rising on Vez and never once been allowed to ride north.",
+     "portrait": "A hard-faced knight in black plate with a tower crest, a lance and a war-horse in black barding, ash on the wind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_gornlur_lurran",
+     "name": "Lurran of the Strait",
+     "given": "Lurran",
+     "office": "Captain of the Strait Galleys",
+     "gender": "male",
+     "people": "men",
+     "born": 6762,
+     "type": "navy_leader",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "maneuvering": 2,
+      "coordination": 2
+     },
+     "traits": [
+      "inshore_fighter"
+     ],
+     "role": "Keeps the commandery's galleys on the north shore facing Fornoro's beacon.",
+     "portrait": "A lean knight in a black sea-cloak over mail, standing at a galley's stern, the beacon of Fornoro on the far shore.",
+     "canon": "P"
+    }
+   ]
+  },
+  "bazgor": {
+   "people": "orcs",
+   "ruler": {
+    "name": "Warlord Krumbazg",
+    "given": "Krumbazg",
+    "gender": "male",
+    "bio": "Krumbazg is the Warlord of Bazgor, the war-host of orcs and ogres on the Hell coast, sworn to Nazerun as its full subject and kept fed by its wars.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_bazgor_kaghul",
+     "name": "Kaghul, War-Speaker of the Host",
+     "given": "Kaghul",
+     "office": "War-Speaker of the Host",
+     "gender": "male",
+     "people": "orcs",
+     "born": 6744,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_war_speaker"
+     ],
+     "role": "Speaks for the host at Nafeher and asks every year for the march north; he is told every year to wait.",
+     "portrait": "A grey-skinned orc in a coat of mail and red rags, a bone staff of office, a burning forest behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_bazgor_ghulmak",
+     "name": "Ghulmak, Quartermaster of the Camps",
+     "given": "Ghulmak",
+     "office": "Quartermaster of the Camps",
+     "gender": "male",
+     "people": "orcs",
+     "born": 6750,
+     "slot": "army_chief",
+     "traits": [
+      "zin_adv_quartermaster"
+     ],
+     "role": "Feeds the host from the Hell Forest and the Death Forest, which is harder than fighting in either.",
+     "portrait": "A broad, sly orc with a ring of keys and a bloodied cleaver, sacks and carcasses piled behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_bazgor_ogmur",
+     "name": "Ogmur the Mustering-Ogre",
+     "given": "Ogmur",
+     "office": "Master of the Ogre Bands",
+     "gender": "male",
+     "people": "ogres",
+     "born": 6730,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_muster_master"
+     ],
+     "role": "Musters the ogres of the Demonic Mountains' foothills and decides which of them is sent first.",
+     "portrait": "A huge, slow-eyed ogre in a hide cuirass with a tree-trunk club, smoke from a camp behind.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_bazgor_brakog",
+     "name": "Brakog of the Hell Forest",
+     "given": "Brakog",
+     "office": "Captain of the Forest Camps",
+     "gender": "male",
+     "people": "orcs",
+     "born": 6763,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 4,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "trait_reckless",
+      "offensive_doctrine"
+     ],
+     "role": "Leads the host's vanguard and is always sent first, as he wishes.",
+     "portrait": "A wild-eyed orc with two axes and a necklace of teeth, ash and embers in the air.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_bazgor_zagrum",
+     "name": "Zagrum the Breaker",
+     "given": "Zagrum",
+     "office": "Captain of the Ogre Bands",
+     "gender": "male",
+     "people": "ogres",
+     "born": 6740,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 3,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "fortress_buster"
+     ],
+     "role": "Leads the ogres against walls.",
+     "portrait": "A massive ogre with a stone maul and iron rings in his hide, a broken wall behind him.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with orcs in place of the barred ash wraiths (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "ardiru": {
+   "advisors": [
+    {
+     "id": "zin_ardiru_murell",
+     "name": "Murell, Keeper of the Wood-Road",
+     "given": "Murell",
+     "office": "Keeper of the Wood-Road",
+     "gender": "male",
+     "people": "men",
+     "born": 6747,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Buys the wood and coal that feed the iruen, at great cost, and pays for them with fire-glass that Ardiru sells to no one else.",
+     "portrait": "A soot-streaked smith-merchant with burn-scarred forearms and a leather coat, a cart of logs behind him in a red-lit vent.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_ardiru_ferrel",
+     "name": "Ferrel the Glass-Master",
+     "given": "Ferrel",
+     "office": "Master of the Fire-Glass",
+     "gender": "male",
+     "people": "men",
+     "born": 6739,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_keeper_of_the_grave_forges"
+     ],
+     "role": "Works the glass and metal the iruen melt into blades no demon house can buy, and speaks to the Kindler in hand-signs.",
+     "portrait": "A wiry old smith with singed eyebrows and a fire-glass blade held up to the light of a pillar of flame.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_ardiru_dumell",
+     "name": "Dumell of the Vents",
+     "given": "Dumell",
+     "office": "Warden of the Vents",
+     "gender": "male",
+     "people": "men",
+     "born": 6758,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 3,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Guards the vents with the Kiln-folk, who have watched three galleys of Nezer lost to the fire they tried to bind.",
+     "portrait": "A broad smith with a long fire-glass spear and a leather mask pushed up, flames moving behind him.",
+     "canon": "P"
+    }
+   ],
+   "note": "The iruen are living fire and keep no offices; the Kindler answers through the Kiln-folk, a few hundred smiths, so the court is two of the Kiln-folk and the one who guards the vents. Fire does not cross water, and Ardiru has no ships."
+  },
+  "taloro": {
+   "advisors": [
+    {
+     "id": "zin_taloro_parell",
+     "name": "Parell, Eldest of the Blindfold Folk",
+     "given": "Parell",
+     "office": "Eldest of the Blindfold Folk",
+     "gender": "male",
+     "people": "men",
+     "born": 6736,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Speaks for the Lady to the few sailors who must land, with his eyes bound, and tells them what not to look at.",
+     "portrait": "An old fisherman with a strip of grey cloth bound over his eyes, a hand on a stone statue of a sailor, a green isle behind.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [],
+   "note": "The Lady keeps no court and needs no guard: everything that comes to her sees her and turns to stone. The Blindfold Folk, a few hundred fishers who serve her with bound eyes, have an eldest who speaks to the sailors who must land, and nothing else."
+  },
+  "demon": {
+   "advisors": [
+    {
+     "id": "zin_demon_mogdur",
+     "name": "Mogdur, Speaker of the First House",
+     "given": "Mogdur",
+     "office": "Speaker of the First House",
+     "gender": "male",
+     "people": "demons",
+     "born": 6777,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_pact_broker"
+     ],
+     "role": "A demon who argues the house's precedence over Dolon and Demonwig at Nafeher and in the Halls.",
+     "portrait": "A tall horned demon in black and ember gold.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_demon_mogrukh",
+     "name": "Mogrukh, Keeper of the Oath to Nafeher",
+     "given": "Mogrukh",
+     "office": "Keeper of the Oath to Nafeher",
+     "gender": "male",
+     "people": "demons",
+     "born": 6766,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_reader_of_names"
+     ],
+     "role": "Keeps the house's name on the ring of names and the oath sealed with the King's seal.",
+     "portrait": "A grey-skinned demon with a ring of fire burned into his palm.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_demon_morvath",
+     "name": "Morvath, Master of the Thralls",
+     "given": "Morvath",
+     "office": "Master of the Thralls",
+     "gender": "male",
+     "people": "demons",
+     "born": 6755,
+     "slot": "army_chief",
+     "traits": [
+      "zin_adv_muster_master"
+     ],
+     "role": "Drives the house's thralls, men who are no longer men, to the galleys and the fields.",
+     "portrait": "A heavy demon with a thrall-whip of chain.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_demon_gorrum",
+     "name": "Gorrum, Captain of the First House",
+     "given": "Gorrum",
+     "office": "Captain of the First House",
+     "gender": "male",
+     "people": "demons",
+     "born": 6774,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 3,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "trait_reckless"
+     ],
+     "role": "Leads the house's few demons in the van, where the first house must stand.",
+     "portrait": "A huge demon with a broken-tipped horn.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_demon_morvic",
+     "name": "Morvic, Overseer of the Thrall Levies",
+     "given": "Morvic",
+     "office": "Overseer of the Thrall Levies",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 1,
+      "planning": 2,
+      "logistics": 1
+     },
+     "traits": [
+      "organizer"
+     ],
+     "role": "A marked thrall-captain, no longer a man, who drives the levies in front of the demons.",
+     "portrait": "A grey-faced man with the house's mark burned on his brow and no expression at all.",
+     "canon": "P"
+    }
+   ]
+  },
+  "demonwig": {
+   "advisors": [
+    {
+     "id": "zin_demonwig_bagharr",
+     "name": "Bagharr, Speaker of the Strip",
+     "given": "Bagharr",
+     "office": "Speaker of the Strip",
+     "gender": "male",
+     "people": "demons",
+     "born": 6774,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "A demon who begs the old houses for the admission they never grant.",
+     "portrait": "A narrow-faced demon with a long neck and gold rings.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_demonwig_hazarel",
+     "name": "Hazarel, Master of Stolen Thralls",
+     "given": "Hazarel",
+     "office": "Master of Stolen Thralls",
+     "gender": "male",
+     "people": "demons",
+     "born": 6763,
+     "slot": "army_chief",
+     "traits": [
+      "zin_adv_quartermaster"
+     ],
+     "role": "Counts the thralls the strip steals back from Khorvrath's beasts and the houses.",
+     "portrait": "A crooked demon in a thrall-skin coat.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_demonwig_hazek",
+     "name": "Hazek, Watcher of the North-East Strip",
+     "given": "Hazek",
+     "office": "Watcher of the North-East Strip",
+     "gender": "male",
+     "people": "demons",
+     "born": 6782,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Watches the strip's cliffs for Khorvrath's beasts and the Hunt's ships.",
+     "portrait": "A demon with small wings folded tight.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_demonwig_ghorrak",
+     "name": "Ghorrak, Captain of the Strip",
+     "given": "Ghorrak",
+     "office": "Captain of the Strip",
+     "gender": "male",
+     "people": "demons",
+     "born": 6771,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "ambusher"
+     ],
+     "role": "Fights from the cliffs and gullies of the strip, never in the open.",
+     "portrait": "A lean grey demon.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_demonwig_dalmor",
+     "name": "Dalmor, Driver of the Strip's Thralls",
+     "given": "Dalmor",
+     "office": "Driver of the Strip's Thralls",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "organizer"
+     ],
+     "role": "A thrall-captain who has forgotten his own name.",
+     "portrait": "A marked man with empty eyes and a chain at his belt.",
+     "canon": "P"
+    }
+   ]
+  },
+  "dra": {
+   "advisors": [
+    {
+     "id": "zin_dra_harnor",
+     "name": "Harnor, Master of the Benches",
+     "given": "Harnor",
+     "office": "Master of the Benches",
+     "gender": "male",
+     "people": "men",
+     "born": 6779,
+     "slot": "army_chief",
+     "traits": [
+      "zin_adv_master_of_ships"
+     ],
+     "role": "Keeps the oarsmen chained to the benches by the ring's oath; he was an oarsman once and cannot leave the water long.",
+     "portrait": "A grey, salt-cracked man whose wrists bear the marks of chains, his eyes like still water.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dra_albren",
+     "name": "Albren, Tally-Keeper of the Oars",
+     "given": "Albren",
+     "office": "Tally-Keeper of the Oars",
+     "gender": "male",
+     "people": "men",
+     "born": 6768,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_tally_keeper"
+     ],
+     "role": "Counts the oarsmen and the names cut into the ring for each bench.",
+     "portrait": "A hollow-cheeked man who never sleeps.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dra_rudmor",
+     "name": "Rudmor, Reader of the Belt",
+     "given": "Rudmor",
+     "office": "Reader of the Belt",
+     "gender": "male",
+     "people": "men",
+     "born": 6757,
+     "slot": "navy_chief",
+     "traits": [
+      "zin_adv_weather_reader"
+     ],
+     "role": "Reads the storm belt for Nafeher's galleys.",
+     "portrait": "A man whose skin has gone the grey of the island's ash.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_dra_dumar",
+     "name": "Dumar, Galley-Master of Dra",
+     "given": "Dumar",
+     "office": "Galley-Master of Dra",
+     "gender": "male",
+     "people": "men",
+     "born": 6776,
+     "type": "navy_leader",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "maneuvering": 2,
+      "coordination": 1
+     },
+     "traits": [
+      "blue_water_expert"
+     ],
+     "role": "Commands Dra's galleys, whose oarsmen cannot desert.",
+     "portrait": "A tall marked man at a galley's stern, his face without warmth.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dra_fendor",
+     "name": "Fendor, Captain of the Bench-Guard",
+     "given": "Fendor",
+     "office": "Captain of the Bench-Guard",
+     "gender": "male",
+     "people": "men",
+     "born": 6765,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Guards the benches more than the isle.",
+     "portrait": "A guard with the ring's mark on his breastplate and dead eyes.",
+     "canon": "P"
+    }
+   ]
+  },
+  "dum": {
+   "advisors": [
+    {
+     "id": "zin_dum_gorlan",
+     "name": "Gorlan, Keeper of the Ash Fields",
+     "given": "Gorlan",
+     "office": "Keeper of the Ash Fields",
+     "gender": "male",
+     "people": "men",
+     "born": 6779,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Counts what the silent field-thralls bring in from the ash and what Nafeher takes.",
+     "portrait": "A grey man with ash ground into the lines of his face, who does not speak above a whisper.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dum_lorvan",
+     "name": "Lorvan, Reader of the Ash",
+     "given": "Lorvan",
+     "office": "Reader of the Ash",
+     "gender": "male",
+     "people": "men",
+     "born": 6768,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_hedge_wise"
+     ],
+     "role": "Knows which ash bears and which burns, and how long a field-thrall lasts in it.",
+     "portrait": "An old field-thrall whose hands are the colour of the soil.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dum_gornell",
+     "name": "Gornell, Master of the Field Levy",
+     "given": "Gornell",
+     "office": "Master of the Field Levy",
+     "gender": "male",
+     "people": "men",
+     "born": 6757,
+     "slot": "army_chief",
+     "traits": [
+      "zin_adv_muster_master"
+     ],
+     "role": "Drives the field-thralls to the shore when Nafeher calls for bodies.",
+     "portrait": "A marked overseer with a staff of black wood.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_dum_morvic",
+     "name": "Morvic, Overseer of the Green South",
+     "given": "Morvic",
+     "office": "Overseer of the Green South",
+     "gender": "male",
+     "people": "men",
+     "born": 6776,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "organizer"
+     ],
+     "role": "Keeps the green fields and the thralls in them, more than any shore.",
+     "portrait": "A heavy man whose face shows nothing.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_dum_albren",
+     "name": "Albren, Captain of the Shore Watch",
+     "given": "Albren",
+     "office": "Captain of the Shore Watch",
+     "gender": "male",
+     "people": "men",
+     "born": 6765,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Watches the isle's south shore for the Hunt's ships.",
+     "portrait": "A grey watchman who stands as still as a post.",
+     "canon": "P"
+    }
+   ]
+  },
+  "neferun": {
+   "advisors": [
+    {
+     "id": "zin_neferun_gorlan",
+     "name": "Gorlan, Keeper of the Rolls of the Dead",
+     "given": "Gorlan",
+     "office": "Keeper of the Rolls of the Dead",
+     "gender": "male",
+     "people": "men",
+     "born": 6775,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_reader_of_names"
+     ],
+     "role": "Keeps the order of the bound dead of Dumoro and the names they will answer to when called; he is no longer a man.",
+     "portrait": "A thin keeper whose skin has thinned to parchment over the bone.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_neferun_valim",
+     "name": "Valim, Speaker to the Gate",
+     "given": "Valim",
+     "office": "Speaker to the Gate",
+     "gender": "male",
+     "people": "men",
+     "born": 6764,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_speaker_at_the_gate"
+     ],
+     "role": "Answers Nafeher's orders to empty the store, and decides how slowly.",
+     "portrait": "A pale keeper in grave-grey, cold to the touch.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_neferun_mirren",
+     "name": "Mirren, Master of the Grave-Forges",
+     "given": "Mirren",
+     "office": "Master of the Grave-Forges",
+     "gender": "male",
+     "people": "men",
+     "born": 6753,
+     "slot": "army_chief",
+     "traits": [
+      "zin_adv_keeper_of_the_grave_forges"
+     ],
+     "role": "Arms the raised dead from the grave-hold's forges.",
+     "portrait": "A burned keeper with a hammer of black iron.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_neferun_dexis",
+     "name": "Dexis, Marshal of the Kept Dead",
+     "given": "Dexis",
+     "office": "Marshal of the Kept Dead",
+     "gender": "male",
+     "people": "the_dead",
+     "born": 6772,
+     "type": "field_marshal",
+     "skill": {
+      "level": 3,
+      "attack": 2,
+      "defense": 3,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "unyielding_defender"
+     ],
+     "role": "One of the dead, a captain of an old war, who commands the store when it is released.",
+     "portrait": "An armoured skeleton in the rust of a forgotten host.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_neferun_dalmor",
+     "name": "Dalmor, Warden of the Store",
+     "given": "Dalmor",
+     "office": "Warden of the Store",
+     "gender": "male",
+     "people": "men",
+     "born": 6761,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Keeps the store sealed until the Gate calls it.",
+     "portrait": "A keeper in grey with a bone key.",
+     "canon": "P"
+    }
+   ]
+  },
+  "the_hell": {
+   "advisors": [
+    {
+     "id": "zin_the_hell_rukhag",
+     "name": "Rukhag, Master of the Host's Camps",
+     "given": "Rukhag",
+     "office": "Master of the Host's Camps",
+     "gender": "male",
+     "people": "orcs",
+     "born": 6774,
+     "slot": "army_chief",
+     "traits": [
+      "zin_adv_quartermaster"
+     ],
+     "role": "An orc who keeps the Hell coast's camps fed from the forests and the thralls.",
+     "portrait": "A grey heavy-hided orc with small yellow eyes and a tally of teeth.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_the_hell_ashkorr",
+     "name": "Ashkorr, Watcher of the Demonic Mountains",
+     "given": "Ashkorr",
+     "office": "Watcher of the Demonic Mountains",
+     "gender": "male",
+     "people": "demons",
+     "born": 6763,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "A lesser demon who watches the passes and the coast for the chief.",
+     "portrait": "A winged demon crouched on a ledge.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_the_hell_krumbag",
+     "name": "Krumbag, Voice of the Host",
+     "given": "Krumbag",
+     "office": "Voice of the Host",
+     "gender": "male",
+     "people": "orcs",
+     "born": 6782,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_war_speaker"
+     ],
+     "role": "Speaks the host's will to the war-chief and the war-chief's to the host.",
+     "portrait": "An old orc with a tusk broken in a feud.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_the_hell_ghorag",
+     "name": "Ghorag, Chief of the Hell Coast Warbands",
+     "given": "Ghorag",
+     "office": "Chief of the Hell Coast Warbands",
+     "gender": "male",
+     "people": "orcs",
+     "born": 6771,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 3,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "trait_reckless"
+     ],
+     "role": "Leads the oldest warbands of the Hell coast.",
+     "portrait": "A massive orc with ash rubbed in his hide.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_the_hell_khoruum",
+     "name": "Khoruum, Captain of the Demon Van",
+     "given": "Khoruum",
+     "office": "Captain of the Demon Van",
+     "gender": "male",
+     "people": "demons",
+     "born": 6760,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "ambusher"
+     ],
+     "role": "A lesser demon who leads the coast's few demons ahead of the orcs.",
+     "portrait": "A horned demon in scorched mail.",
+     "canon": "P"
+    }
+   ]
+  },
+  "the_horn": {
+   "advisors": [
+    {
+     "id": "zin_the_horn_albren",
+     "name": "Albren, Keeper of the Wreck-Shares",
+     "given": "Albren",
+     "office": "Keeper of the Wreck-Shares",
+     "gender": "male",
+     "people": "men",
+     "born": 6774,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Shares out what the wreckers strip from the storm belt's wrecks, and Nafeher's part first.",
+     "portrait": "A gaunt wrecker who has not slept in years.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_the_horn_ardell",
+     "name": "Ardell, Pilot of the Belt",
+     "given": "Ardell",
+     "office": "Pilot of the Belt",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "slot": "navy_chief",
+     "traits": [
+      "zin_adv_weather_reader"
+     ],
+     "role": "Pilots Nafeher's ships through the storm belt; bound, he cannot cross running water without leave.",
+     "portrait": "A grey man with sea-water eyes and a lamp of false light.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_the_horn_lumen",
+     "name": "Lumen, Keeper of the False Lights",
+     "given": "Lumen",
+     "office": "Keeper of the False Lights",
+     "gender": "male",
+     "people": "men",
+     "born": 6782,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_warden_of_beacons"
+     ],
+     "role": "Keeps the lights that draw ships onto the horn's rocks.",
+     "portrait": "A wrecker with a lantern and soot-black hands.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_the_horn_dumar",
+     "name": "Dumar, Wrecker-Captain of the Horn",
+     "given": "Dumar",
+     "office": "Wrecker-Captain of the Horn",
+     "gender": "male",
+     "people": "men",
+     "born": 6771,
+     "type": "navy_leader",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 1,
+      "maneuvering": 2,
+      "coordination": 1
+     },
+     "traits": [
+      "inshore_fighter"
+     ],
+     "role": "Leads the wreckers' boats onto the ships the storm throws north.",
+     "portrait": "A bound wrecker whose face does not age right.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_the_horn_hargan",
+     "name": "Hargan, Captain of Hornwatch",
+     "given": "Hargan",
+     "office": "Captain of Hornwatch",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the cliffs of Hornwatch against the Hunt's landings.",
+     "portrait": "A marked captain who does not sleep.",
+     "canon": "P"
+    }
+   ]
+  },
+  "khrazael": {
+   "people": "demons",
+   "ruler": {
+    "name": "Strike-Lord Vuzgorr",
+    "given": "Vuzgorr",
+    "gender": "male",
+    "bio": "Vuzgorr is the Strike-Lord of Khrazael on the Death Islands, a demon of the Nether sworn to hold the isles for the King of Demons.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_khrazael_ghorrak",
+     "name": "Ghorrak, Keeper of the Skulls",
+     "given": "Ghorrak",
+     "office": "Keeper of the Skulls",
+     "gender": "male",
+     "people": "demons",
+     "born": 6774,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_pact_broker"
+     ],
+     "role": "Keeps the skulls of the slain demons that the lava rite may yet bring back.",
+     "portrait": "A grey-horned demon with skulls hung at his belt.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_khrazael_gorrum",
+     "name": "Gorrum, Speaker of the Lava Rite",
+     "given": "Gorrum",
+     "office": "Speaker of the Lava Rite",
+     "gender": "male",
+     "people": "demons",
+     "born": 6763,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_grave_binder"
+     ],
+     "role": "Knows the rite of the lava that returns a slain devil, and its price.",
+     "portrait": "A burned demon whose skin glows at the cracks.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_khrazael_hazarel",
+     "name": "Hazarel, Master of the Strike",
+     "given": "Hazarel",
+     "office": "Master of the Strike",
+     "gender": "male",
+     "people": "demons",
+     "born": 6782,
+     "slot": "army_chief",
+     "traits": [
+      "zin_adv_muster_master"
+     ],
+     "role": "Drives the isles' host to the boats.",
+     "portrait": "A massive demon with a chain whip.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_khrazael_bagharr",
+     "name": "Bagharr, Captain of the First Strike",
+     "given": "Bagharr",
+     "office": "Captain of the First Strike",
+     "gender": "male",
+     "people": "demons",
+     "born": 6771,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 3,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "trait_reckless"
+     ],
+     "role": "Leads the demons who land first and burn what they find.",
+     "portrait": "A huge horned demon in scorched mail.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_khrazael_mogrukh",
+     "name": "Mogrukh, Master of the Black Boats",
+     "given": "Mogrukh",
+     "office": "Master of the Black Boats",
+     "gender": "male",
+     "people": "demons",
+     "born": 6760,
+     "type": "navy_leader",
+     "skill": {
+      "level": 1,
+      "attack": 2,
+      "defense": 1,
+      "maneuvering": 2,
+      "coordination": 1
+     },
+     "traits": [
+      "blockade_runner"
+     ],
+     "role": "Takes the isles' boats through the Sea of Deaths.",
+     "portrait": "A demon with webbed claws at a boat's stern.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with demons in place of the barred glass-born (invented) (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "vengaron": {
+   "people": "men",
+   "ruler": {
+    "name": "Coast-Lord Dalmor",
+    "given": "Dalmor",
+    "gender": "male",
+    "bio": "Dalmor is the Coast-Lord of Vengaron on the big island's south coast, chosen by the fishers and cliff-climbers whose feathered cloaks gave rise to the harpy tales.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_vengaron_gornell",
+     "name": "Gornell, Master of the Cliff-Fishers",
+     "given": "Gornell",
+     "office": "Master of the Cliff-Fishers",
+     "gender": "male",
+     "people": "men",
+     "born": 6774,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Sells the coast's catch and eggs to Mirolon's towns.",
+     "portrait": "A fisher in a feathered cloak.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_vengaron_kessarion",
+     "name": "Kessarion, Pilot of the South Coast",
+     "given": "Kessarion",
+     "office": "Pilot of the South Coast",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "slot": "navy_chief",
+     "traits": [
+      "zin_adv_master_of_ships"
+     ],
+     "role": "Knows the island's south coast, which no other pilot does.",
+     "portrait": "A lean pilot with a chart.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_vengaron_mohran",
+     "name": "Mohran, Watcher of the Sound",
+     "given": "Mohran",
+     "office": "Watcher of the Sound",
+     "gender": "male",
+     "people": "men",
+     "born": 6782,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_warden_of_beacons"
+     ],
+     "role": "Keeps the coast's lights toward Dumoro.",
+     "portrait": "A watcher with soot on his hood.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_vengaron_ervec",
+     "name": "Ervec, Captain of the Cliffs",
+     "given": "Ervec",
+     "office": "Captain of the Cliffs",
+     "gender": "male",
+     "people": "men",
+     "born": 6771,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 2,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "trait_mountaineer"
+     ],
+     "role": "Fights on the coast's cliffs.",
+     "portrait": "A wiry climber in a feathered cloak.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_vengaron_lumell",
+     "name": "Lumell, Master of the Coast Boats",
+     "given": "Lumell",
+     "office": "Master of the Coast Boats",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "type": "navy_leader",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 1,
+      "maneuvering": 2,
+      "coordination": 1
+     },
+     "traits": [
+      "inshore_fighter"
+     ],
+     "role": "Leads the coast's boats.",
+     "portrait": "A fisher at a boat's stern.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred harpies (answers 247, 253); today's court leaves with the barred people (roster v2 T3)."
+  },
+  "mohelin": {
+   "people": "men",
+   "ruler": {
+    "name": "Channel-Warden Corvain",
+    "given": "Corvain",
+    "gender": "male",
+    "bio": "Corvain is Channel-Warden of the Great Swamp's north-west edge, chosen by the polers who know the hidden channels, and he keeps the old bargain his forebears struck when they hid Mirolon's survivors in the reeds.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_mohelin_wendra",
+     "name": "Wendra, Keeper of the Bargain",
+     "given": "Wendra",
+     "office": "Keeper of the Bargain",
+     "gender": "female",
+     "people": "men",
+     "born": 6768,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Keeps the tally of what Mirolon owes the swamp, and what the swamp has never asked for yet.",
+     "portrait": "A grey-haired woman in a shed-skin cloak with a knotted cord of debts.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_mohelin_ulbrand",
+     "name": "Ulbrand, Master of the Poles",
+     "given": "Ulbrand",
+     "office": "Master of the Poles",
+     "gender": "male",
+     "people": "men",
+     "born": 6772,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Knows every hidden channel of the north-west reeds and leads a host through them, or loses it there.",
+     "portrait": "A long-armed poler with mud to the knee and a reed-mask pushed up on his head.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_mohelin_merith",
+     "name": "Merith, Reader of the Shed Skin",
+     "given": "Merith",
+     "office": "Reader of the Shed Skin",
+     "gender": "female",
+     "people": "men",
+     "born": 6779,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_hedge_wise"
+     ],
+     "role": "Reads the cast skins hung in the reed-houses and says when a debt is kept and when it is due.",
+     "portrait": "A thin young woman with snake-skin bands on her wrists.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_mohelin_garrad",
+     "name": "Garrad, Captain of the Reed-Masks",
+     "given": "Garrad",
+     "office": "Captain of the Reed-Masks",
+     "gender": "male",
+     "people": "men",
+     "born": 6766,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 1
+     },
+     "traits": [
+      "ambusher",
+      "ranger"
+     ],
+     "role": "Strikes from the reeds in masks and is gone before the arrows rise.",
+     "portrait": "A broad man in a cracked reed-mask with a fish-spear.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_mohelin_toven",
+     "name": "Toven, Warden of the Stilt-Houses",
+     "given": "Toven",
+     "office": "Warden of the Stilt-Houses",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 2
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the stilt-houses of the swamp edge against anything that wades.",
+     "portrait": "A heavy, slow man with a boat-hook and a bent back.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred reed-serpents (the Gwyrrith; Nuwanuwa keeps the kind) (answer 299: one realm for each strange people); today's court leaves with the barred people (roster v2 T3)."
+  }
+ }
+}

@@ -1,0 +1,586 @@
+{
+  "asset_id": "flags_v3.LER_council",
+  "family": "flag",
+  "generated_at": "2026-11-28T02:32:09Z",
+  "last_install": {
+    "approval_id": "apr-9c94fa6cbd5ab109",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/LER_council.tga",
+        "pixels_sha256": "7663164d0ede62e35f86c2e1964b8cc669e02bedb33f46879a026105b0a64555",
+        "sha256": "ee56bad909cfe8943acf1aae46a7ae1303c31ef0954931477b3f04831ab31b13"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/LER_council.tga",
+        "pixels_sha256": "23b33a4e2fadd65f3746c709677969efd626a12c72c536217f5964a37bff5b48",
+        "sha256": "a04aa4b54651bc98b36d928dd60d49b379da05449b5230319de629d3e5d68ca5"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/LER_council.tga",
+        "pixels_sha256": "e2eabcd71e581b8b983adc3d9240472fa9e420b240d8adf3e9da3a9aaec9b377",
+        "sha256": "10ceaf8d47d4a5a74d8c64afa884196ad5122996fdba531e09062b911af21273"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.LER_democratic-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.LER_council",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "8d6521f967180735aa0ca5b7297366f9fe052fddfbb3f2ae5d42c8842e6f8f0d",
+        "plan_id": "plan-8d6521f967180735",
+        "provider": "chatgpt_login"
+      },
+      "hash": "6d7d01d9e24a8e96b7ac3bd6affd5fc83b9452e07b00a6ba32a5efd80771b6b6",
+      "kind": "plan_created",
+      "prev": "56c8856f79eb915be8345c9aac378186f5409c3c89041c415a0ddf0585b6afae",
+      "seq": 28701,
+      "ts": "2026-11-27T16:26:45Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.LER_council",
+      "data": {
+        "asset_id": "flags_v3.LER_council",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-LER_democratic-v1",
+        "job_id": "job-20da6793971b",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Light flag of Lerendor, a realm of Leren sea-kings and the free crowns of the North, painted in the manner of Norse and Danish banners and carved prows (Urnes style, 11th-14th century). Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. The flag: A litany-red banner; one large sea-cream long hall of the Speakers with carved dragon-prow gable ends, within a broad strait-blue border..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "65332d96694c22e2b7b4899fab30b7dff4c1c6277ae6fab858b751c865b268b5",
+        "template": {
+          "asset": "LER_council",
+          "asset_id": "flags_v3.LER_council",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-LER_democratic-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "8d6521f967180735aa0ca5b7297366f9fe052fddfbb3f2ae5d42c8842e6f8f0d",
+          "plan_id": "plan-8d6521f967180735",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "890c4bcfd6eb489d82e558339a8326fefa5a7fd1cf5d105c0c9e10acb6d90c48",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/scottish_lion_banner_manuscript.jpg",
+              "role": "style_anchor",
+              "sha256": "e304ac6166fe2d14c7fed7fc3f01ff4e4d5b7264ae1b9e4c32d66c3ce94afc3d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/jelling_stone_1.jpg",
+              "role": "style_anchor",
+              "sha256": "8fb47a03bf1fc8560edc7c9868ba6b70097dea3e4a9296dd3285b2173d48d485"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/jelling_stone_2.jpg",
+              "role": "style_anchor",
+              "sha256": "75ba7532023bac1b559fee9abb3e7fc617e425c8738bc0908f38e237c318d5aa"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/urnes_carving_portal.jpg",
+              "role": "style_anchor",
+              "sha256": "d818beec012eae6b40f683822185798bfe8957fcc540f2a5d150a01f5363cb3a"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/urnes_relief.jpg",
+              "role": "style_anchor",
+              "sha256": "9e0951f5def36a3c570b36c1e20e30eb0e13a6456cac8337d2e665d60554165d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/bayeux_norse_ship_scene06.png",
+              "role": "style_anchor",
+              "sha256": "3dc28590a7cf2015c0b732566955cccb93fda5460ac24b5864a9892748eee4ce"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/oseberg_textile_fragment.jpg",
+              "role": "style_anchor",
+              "sha256": "c5325f4fa22ec748cfa6d87650644ffe2e32830da3db17325d938ac5581350e5"
+            }
+          ],
+          "request_hash": "65332d96694c22e2b7b4899fab30b7dff4c1c6277ae6fab858b751c865b268b5",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "6c9c2d02cfcc316eb9357737dc69807056e2ee042960b775791a05f8f59b3a3a",
+      "kind": "job_intent",
+      "prev": "3cbfffe60824ba993bb2f48c04079ba7c107cb1b7fbaeda5aaedfee132664f69",
+      "seq": 28704,
+      "ts": "2026-11-27T16:26:52Z"
+    },
+    {
+      "artifact_id": "flags_v3.LER_democratic-v1",
+      "asset_id": "flags_v3.LER_council",
+      "data": {
+        "asset": "LER_council",
+        "asset_id": "flags_v3.LER_council",
+        "candidate_id": "flags_v3.LER_democratic-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": true,
+        "idempotency_key": "flags_v3-LER_democratic-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: medium; image background: transparent; image output_format: png; revised prompt: Create exactly one Hearts of Iron IV-style national flag, full-bleed wide horizontal rectangle, viewed perfectly flat straight-on, fabric silhouette occupies every pixel edge-to-edge with no external ground, border, pole, shadow, folds, perspective, texture, margin, or tails. Flag design: rich litany-red field. A broad strait-blue border frames the inside of the rectangle, evenly spaced on all four sides, around one large sea-cream long hall of the Speakers centered prominently. The hall is the main charge and must read clearly even tiny: long low timber hall, frontal / slightly elevated heraldic profile, cream body, dark red-blue lively hand-drawn outlines, steep elongated roof, distinct two dragon-prow gable ends curling upward like Norse longship dragonheads, clear doorway and a few bold structural divisions. Keep hall and border large bold simplified forms, uncluttered, with tasteful Urnes-style interlace carved into the two dragon-prow ends and roof ridge. Medieval Norse/Danish banner and manuscript/roll-of-arms painting manner, 11th-14th century, lively varied-weight hand-drawn outlines, heraldic stylization, flat rich color, only light painted modeling, elegant legible silhouettes, rich saturated red, deep strait blue, warm sea-cream. Composition highly graphic and balanced; no other charges or extra motifs. The whole field is litany red, no gray, holes, gaps, lettering, numbers, watermark, signature, aged/paper look, textile weave, glossy 3D, modern vector icon appearance, landscape, birds, fish, crescents.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/LER_democratic-v1.png",
+        "pixels_sha256": "1c6e605875bc3797bcd74262419a16bb31bdfee61203b3d6a634bc87203f6b8b",
+        "plan_hash": "8d6521f967180735aa0ca5b7297366f9fe052fddfbb3f2ae5d42c8842e6f8f0d",
+        "plan_id": "plan-8d6521f967180735",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "890c4bcfd6eb489d82e558339a8326fefa5a7fd1cf5d105c0c9e10acb6d90c48",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_067ef7b782b5d7ff016b09af4d9af487d29b4e1a24be1fa437",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/scottish_lion_banner_manuscript.jpg",
+            "role": "style_anchor",
+            "sha256": "e304ac6166fe2d14c7fed7fc3f01ff4e4d5b7264ae1b9e4c32d66c3ce94afc3d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/jelling_stone_1.jpg",
+            "role": "style_anchor",
+            "sha256": "8fb47a03bf1fc8560edc7c9868ba6b70097dea3e4a9296dd3285b2173d48d485"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/jelling_stone_2.jpg",
+            "role": "style_anchor",
+            "sha256": "75ba7532023bac1b559fee9abb3e7fc617e425c8738bc0908f38e237c318d5aa"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/urnes_carving_portal.jpg",
+            "role": "style_anchor",
+            "sha256": "d818beec012eae6b40f683822185798bfe8957fcc540f2a5d150a01f5363cb3a"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/urnes_relief.jpg",
+            "role": "style_anchor",
+            "sha256": "9e0951f5def36a3c570b36c1e20e30eb0e13a6456cac8337d2e665d60554165d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/bayeux_norse_ship_scene06.png",
+            "role": "style_anchor",
+            "sha256": "3dc28590a7cf2015c0b732566955cccb93fda5460ac24b5864a9892748eee4ce"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/oseberg_textile_fragment.jpg",
+            "role": "style_anchor",
+            "sha256": "c5325f4fa22ec748cfa6d87650644ffe2e32830da3db17325d938ac5581350e5"
+          }
+        ],
+        "request_hash": "65332d96694c22e2b7b4899fab30b7dff4c1c6277ae6fab858b751c865b268b5",
+        "sha256": "73979f1fd9ce245e8756f8ff6252ac0b3c04d5841d48a9d497bf689ec47d382e",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 9829,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 346,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 10175
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "331a3c55c77e4d9a638a231a06fbfe91455ee5a3af99ae6dd2919210113d221b",
+      "kind": "generated",
+      "prev": "23f6cf96bd2f8e764250e40f75c69a7745fa6af295201733f3a16f9f4fe3a995",
+      "seq": 28846,
+      "ts": "2026-11-27T16:31:31Z"
+    },
+    {
+      "artifact_id": "flags_v3.LER_democratic-v1",
+      "asset_id": "flags_v3.LER_council",
+      "data": {
+        "candidate_id": "flags_v3.LER_democratic-v1",
+        "job_id": "job-20da6793971b",
+        "outcome": "completed"
+      },
+      "hash": "580adc99a4e058eb7cfe330227389614c203a7d72bacbaa6f781e210ef3da7e9",
+      "kind": "job_ended",
+      "prev": "331a3c55c77e4d9a638a231a06fbfe91455ee5a3af99ae6dd2919210113d221b",
+      "seq": 28847,
+      "ts": "2026-11-27T16:31:31Z"
+    },
+    {
+      "artifact_id": "flags_v3.LER_democratic-v1-p1",
+      "asset_id": "flags_v3.LER_council",
+      "data": {
+        "artifact_id": "flags_v3.LER_democratic-v1-p1",
+        "asset_id": "flags_v3.LER_council",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/LER_democratic-v1-p1_medium.png",
+            "pixels_sha256": "23b33a4e2fadd65f3746c709677969efd626a12c72c536217f5964a37bff5b48",
+            "sha256": "140545982e868c31bc3c40219e6e065ed90663194c3ea13f9abc8f809e5b77fa",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/LER_democratic-v1-p1_small.png",
+            "pixels_sha256": "e2eabcd71e581b8b983adc3d9240472fa9e420b240d8adf3e9da3a9aaec9b377",
+            "sha256": "9a619795aa17522e02f6704f21939c899a8880f900497df2406e7592883d7081",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/LER_democratic-v1-p1.png",
+        "pixels_sha256": "7663164d0ede62e35f86c2e1964b8cc669e02bedb33f46879a026105b0a64555",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "dd60dafb0de46f28977621e7529ce2c12923fd8eec25b384ba4db39271322491",
+              "name": "flag_ladder",
+              "output_sha256": "7663164d0ede62e35f86c2e1964b8cc669e02bedb33f46879a026105b0a64555"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "6d080f8406a86f58ee3bc57e0283306436874101d6aa9b4be99552eeb04e0eb9",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.LER_democratic-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "1c6e605875bc3797bcd74262419a16bb31bdfee61203b3d6a634bc87203f6b8b",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "dd60dafb0de46f28977621e7529ce2c12923fd8eec25b384ba4db39271322491",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "c56c39a93c5b24fa6b97b95da87ed56af813e68c08946c9dd4d8c6e988753709",
+      "kind": "processed",
+      "prev": "580adc99a4e058eb7cfe330227389614c203a7d72bacbaa6f781e210ef3da7e9",
+      "seq": 28848,
+      "ts": "2026-11-27T16:31:32Z"
+    },
+    {
+      "artifact_id": "flags_v3.LER_democratic-v1-p1",
+      "asset_id": "flags_v3.LER_council",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "edge_density",
+                  "z": 2.941
+                },
+                {
+                  "dimension": "outline_presence",
+                  "z": 1.76
+                },
+                {
+                  "dimension": "hue_red",
+                  "z": 1.66
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.019
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.02, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "031c5c3ad6ce24a31050ddef8abd4ebfd1bb15c53ced810ac0f9eafec3f9298d",
+        "status": "pass",
+        "target": "flags_v3.LER_democratic-v1-p1",
+        "warnings": 0
+      },
+      "hash": "3cff8695774b658298f88eff7d4a8c697296711e3ecfbe87474e8c9d3981e98b",
+      "kind": "validated",
+      "prev": "3a44d900b0b9694a507a018e5a3f164b03bc77caaa1c52ecfa20a4433a1a2ee7",
+      "seq": 28853,
+      "ts": "2026-11-27T16:31:41Z"
+    },
+    {
+      "artifact_id": "flags_v3.LER_democratic-v1-p1",
+      "asset_id": "flags_v3.LER_council",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "031c5c3ad6ce24a31050ddef8abd4ebfd1bb15c53ced810ac0f9eafec3f9298d",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_LER_democratic-v1-p1-preview-v1.png",
+        "sheet_sha256": "4b799b7abf07c63465d0c75a12fbb92d753671ab9f22cb7a37978ac3e955d2e2",
+        "target": "flags_v3.LER_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "f893817d50324d260664d6a678693d7fefee85b8a62597b4469e9a0ed355781a",
+      "kind": "previewed",
+      "prev": "5b82b01fcb64c8abd55bac231a126acdb963223d2b765631e330e9fe67e9c44e",
+      "seq": 51872,
+      "ts": "2026-11-28T02:29:51Z"
+    },
+    {
+      "artifact_id": "flags_v3.LER_democratic-v1-p1",
+      "asset_id": "flags_v3.LER_council",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-9c94fa6cbd5ab109",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "031c5c3ad6ce24a31050ddef8abd4ebfd1bb15c53ced810ac0f9eafec3f9298d",
+        "target": "flags_v3.LER_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "cb58f06c0e9589babd2e4d465e0789f39c90989419628387d2e18a28396187d4",
+      "kind": "reviewed",
+      "prev": "f893817d50324d260664d6a678693d7fefee85b8a62597b4469e9a0ed355781a",
+      "seq": 51873,
+      "ts": "2026-11-28T02:29:53Z"
+    },
+    {
+      "artifact_id": "flags_v3.LER_democratic-v1-p1",
+      "asset_id": "flags_v3.LER_council",
+      "data": {
+        "approval_id": "apr-9c94fa6cbd5ab109",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/LER_council.tga",
+            "pixels_sha256": "7663164d0ede62e35f86c2e1964b8cc669e02bedb33f46879a026105b0a64555",
+            "sha256": "ee56bad909cfe8943acf1aae46a7ae1303c31ef0954931477b3f04831ab31b13"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/LER_council.tga",
+            "pixels_sha256": "23b33a4e2fadd65f3746c709677969efd626a12c72c536217f5964a37bff5b48",
+            "sha256": "a04aa4b54651bc98b36d928dd60d49b379da05449b5230319de629d3e5d68ca5"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/LER_council.tga",
+            "pixels_sha256": "e2eabcd71e581b8b983adc3d9240472fa9e420b240d8adf3e9da3a9aaec9b377",
+            "sha256": "10ceaf8d47d4a5a74d8c64afa884196ad5122996fdba531e09062b911af21273"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.LER_democratic-v1-p1"
+      },
+      "hash": "9c7f7ea335dfca0db601682890beccfcc52ec7d0eb04334f2f53754c04791ab6",
+      "kind": "installed",
+      "prev": "39c64f48f9fbef263412f5ebc68a9655d562b506d4d398d986bb679991bb0dc8",
+      "seq": 51897,
+      "ts": "2026-11-28T02:32:09Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

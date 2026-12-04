@@ -1,0 +1,4152 @@
+{
+ "id": "shared_venkir",
+ "tier": "shared",
+ "countries": [],
+ "kinds": [
+  "venkir"
+ ],
+ "summary": "The cliff harpies of Otkrag, Vindklev, the Gull Kingdom, Vengaron, Neshil, Tariyyan, Yasohata and Kitodolwai (proposed lore): the Clutch of eggs in the home roosts and eggs in a neighbour's keeping, Roost Right (cliff law, the mothers or the wing), Shrieking Raids (a seasonal raid by decision, claims only, never annexation), Egg-Tribute (eggs held as hostages or fostered as ties) and Storm Riders (sea-wings or cliff-guard). Raiders that take plunder and never land.",
+ "spirits": {
+  "cliff_law": {
+   "name": "Cliff Law",
+   "desc": "Every ledge of [ROOT.GetName] belongs to whoever is sitting on it, and every egg to whoever is sitting on that. It is a law of shoving, and the realm is quick to rise and slow to count.",
+   "modifier": {
+    "recruitable_population_factor": 0.1,
+    "stability_factor": -0.05
+   }
+  },
+  "ledge_law": {
+   "name": "Ledge Law",
+   "desc": "The ledges of [ROOT.GetName] are cut with marks and the marks are on a roll, so a quarrel that was once flown out in the open is now settled at the foot of the cliff by an old hen with a cord.",
+   "modifier": {
+    "recruitable_population_factor": 0.1,
+    "stability_factor": 0.05,
+    "political_power_gain": 0.05
+   }
+  },
+  "mothers_law": {
+   "name": "Roost-Mothers Law",
+   "desc": "The old hens of [ROOT.GetName] speak first and last at every moot, and a wing that wants to fly must ask the hen that is sitting under it. The realm is calm, full of fledglings and very hard to hurry.",
+   "modifier": {
+    "recruitable_population_factor": 0.15,
+    "stability_factor": 0.1,
+    "army_attack_factor": -0.05
+   }
+  },
+  "wing_law": {
+   "name": "Law of the Wing",
+   "desc": "In [ROOT.GetName] a ledge goes to the wing that can hold it in the air against all comers. The ledges are held by the fiercest hens and the young are held to the same standard.",
+   "modifier": {
+    "army_attack_factor": 0.1,
+    "army_org_factor": 0.05,
+    "stability_factor": -0.05
+   }
+  },
+  "halls_law": {
+   "name": "Law of the Halls",
+   "desc": "Every egg of [ROOT.GetName] is hatched under one roof at the foot of the cliff, and every fledgling is taught its ledge before it has found its wings. The realm has a great many young, and none of them are surprised.",
+   "modifier": {
+    "recruitable_population_factor": 0.2,
+    "stability_factor": 0.1,
+    "political_power_gain": 0.05
+   }
+  },
+  "courts_law": {
+   "name": "Law of the Courts",
+   "desc": "The wing-courts of [ROOT.GetName] settle every quarrel in the air before witnesses and write the result on the cliff. The realm is sharp, proud and very well drilled, and the hens have stopped arguing about who flies first.",
+   "modifier": {
+    "army_attack_factor": 0.15,
+    "army_org_factor": 0.1,
+    "stability_factor": -0.05
+   }
+  },
+  "bare_ledges": {
+   "name": "Bare Ledges",
+   "icon": "empty_throne",
+   "desc": "The shelves of [ROOT.GetName] are empty and the roost-mothers have nothing to count. The hens will not breed on cold rock, the wings sulk, and every moot ends before it has begun.",
+   "modifier": {
+    "recruitable_population_factor": -0.15,
+    "stability_factor": -0.15,
+    "political_power_gain": -0.1
+   }
+  },
+  "held_eggs": {
+   "name": "The Held Eggs",
+   "desc": "The warmest ledge of [ROOT.GetName] holds the eggs of other halls, and a hall with an egg on a harpy cliff keeps its spears at home. The roost-mothers sleep badly, because every held egg is also an insult.",
+   "modifier": {
+    "political_power_gain": 0.1,
+    "army_core_defence_factor": 0.1,
+    "stability_factor": -0.05
+   }
+  },
+  "fostered_brood": {
+   "name": "The Fostered Brood",
+   "desc": "The young of [ROOT.GetName] are growing up in other halls under other roofs, and the halls that feed them do not wish them harm. The realm hears the songs of its neighbours in the voices of its own children.",
+   "modifier": {
+    "stability_factor": 0.1,
+    "political_power_gain": 0.05,
+    "recruitable_population_factor": -0.05
+   }
+  },
+  "sea_wing": {
+   "name": "The Sea-Wing",
+   "desc": "A wing of [ROOT.GetName] has learned the grey water: the long flight between stacks, the landing on a wet rock and the nose for a ship that has not yet been sighted. It is away more than it is home.",
+   "modifier": {
+    "naval_speed_factor": 0.1,
+    "convoy_raiding_efficiency_factor": 0.2,
+    "navy_max_range_factor": 0.15
+   }
+  },
+  "cliff_guard": {
+   "name": "The Cliff-Guard",
+   "desc": "A wing of [ROOT.GetName] never leaves the rock. It knows every ladder, every counterweight and every loose slab by name, and it waits until a landing party is halfway up before it says a word.",
+   "modifier": {
+    "army_core_defence_factor": 0.15,
+    "dig_in_speed_factor": 0.2,
+    "supply_consumption_factor": -0.05
+   }
+  }
+ },
+ "events": {
+  "the_wind_turns": {
+   "n": 1,
+   "title": "The Wind Turns",
+   "picture": "generic_sea",
+   "desc": "The post at the cliff edge has a fresh notch and the first sails are in the offing. The roost-mothers have counted the eggs on the shelves and the wings have counted their feathers, and the two counts are being kept carefully apart.",
+   "options": [
+    {
+     "name": "Let the wind pass.",
+     "effects": [
+      {
+       "call": "zin_shared_venkir_clutch",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "event": {
+        "key": "the_wind_turns",
+        "days": 360
+       }
+      },
+      {
+       "tooltip": "The hens lay undisturbed: 10 eggs are added to the home roosts."
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    },
+    {
+     "name": "Open the season.",
+     "effects": [
+      {
+       "call": "zin_shared_venkir_open_season",
+       "args": {
+        "bonus": 0
+       }
+      },
+      {
+       "event": {
+        "key": "the_wind_turns",
+        "days": 360
+       }
+      },
+      {
+       "tooltip": "The raid season opens for 105 days. It holds a few raids, and every raid costs eggs."
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_venkir_clutch_thin"
+         }
+        ]
+       },
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "flag": "zin_venkir_fostered"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Call every wing out.",
+     "effects": [
+      {
+       "call": "zin_shared_venkir_open_season",
+       "args": {
+        "bonus": 1
+       }
+      },
+      {
+       "call": "zin_shared_venkir_clutch",
+       "args": {
+        "number": -10
+       }
+      },
+      {
+       "political_power": -25
+      },
+      {
+       "event": {
+        "key": "the_wind_turns",
+        "days": 360
+       }
+      },
+      {
+       "tooltip": "The raid season opens for 105 days with one raid more, and 10 eggs go with the wings."
+      }
+     ],
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_venkir_clutch_full"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "not": [
+           {
+            "check": "zin_shared_venkir_clutch_sitting"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "gale_on_the_ledges": {
+   "n": 2,
+   "title": "Gale on the Ledges",
+   "picture": "ember_lands_storm",
+   "desc": "A gale came in off the water in the night and the exposed shelves are being swept. The old hens are in the air with the wardens, catching what they can, and the sea below is white with shells.",
+   "options": [
+    {
+     "name": "Take the loss and count it.",
+     "effects": [
+      {
+       "if": {
+        "limit": [
+         {
+          "flag": "zin_venkir_gale_court"
+         }
+        ],
+        "then": [
+         {
+          "tooltip": "The Gale Court moved the late eggs in time: none are lost."
+         }
+        ],
+        "else": [
+         {
+          "if": {
+           "limit": [
+            {
+             "flag": "zin_venkir_wardens"
+            }
+           ],
+           "then": [
+            {
+             "call": "zin_shared_venkir_clutch",
+             "args": {
+              "number": -10
+             }
+            }
+           ],
+           "else": [
+            {
+             "call": "zin_shared_venkir_clutch",
+             "args": {
+              "number": -15
+             }
+            }
+           ]
+          }
+         },
+         {
+          "if": {
+           "limit": [
+            {
+             "flag": "zin_venkir_watch"
+            }
+           ],
+           "then": [
+            {
+             "call": "zin_shared_venkir_clutch",
+             "args": {
+              "number": 5
+             }
+            },
+            {
+             "tooltip": "The Salt-Wind Watch gave warning: 5 eggs are carried to shelter."
+            }
+           ]
+          }
+         },
+         {
+          "tooltip": "The gale takes 15 eggs, or 10 where the Egg-Wardens keep watch."
+         }
+        ]
+       }
+      },
+      {
+       "event": {
+        "key": "gale_on_the_ledges",
+        "days": 420
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Hatch the late eggs early.",
+     "effects": [
+      {
+       "call": "zin_shared_venkir_clutch",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "manpower": 3000
+      },
+      {
+       "stability": -0.05
+      },
+      {
+       "event": {
+        "key": "gale_on_the_ledges",
+        "days": 420
+       }
+      },
+      {
+       "tooltip": "Five eggs hatch before their time and the weak fledglings go to the levy."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_venkir_clutch_thin"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Send the wings out to ride it.",
+     "effects": [
+      {
+       "call": "zin_shared_venkir_clutch",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "army_experience": 25
+      },
+      {
+       "political_power": -25
+      },
+      {
+       "event": {
+        "key": "gale_on_the_ledges",
+        "days": 420
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "not": [
+           {
+            "flag": "zin_venkir_storm_wing"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_venkir_clutch_thin"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "coast_answers": {
+   "n": 3,
+   "title": "The Coast Answers",
+   "picture": "generic_war",
+   "desc": "A rider has come up the cliff under a green branch: the coast that was struck has a question, and a price it is willing to pay for an answer. The roost-mothers say that a harpy who answers a rider has already lost the argument.",
+   "options": [
+    {
+     "name": "Send the rider home unanswered.",
+     "effects": [
+      {
+       "call": "zin_shared_venkir_ties",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "political_power": 25
+      },
+      {
+       "tooltip": "A neighbour that is not answered takes an egg back: 5 eggs leave the ties."
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Pay back a feather and an egg.",
+     "effects": [
+      {
+       "call": "zin_shared_venkir_clutch",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "call": "zin_shared_venkir_ties",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "stability": 0.05
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "flag": "zin_venkir_fostered"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_venkir_clutch_thin"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Burn the rider's boat.",
+     "effects": [
+      {
+       "war_support": 0.1
+      },
+      {
+       "army_experience": 15
+      },
+      {
+       "call": "zin_shared_venkir_ties",
+       "args": {
+        "number": -10
+       }
+      },
+      {
+       "tooltip": "The coast will remember it: 10 eggs leave the ties."
+      }
+     ],
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "flag": "zin_venkir_hostage"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "flag": "zin_venkir_fostered"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "egg_asked_back": {
+   "n": 4,
+   "title": "A Hall Asks for Its Egg",
+   "picture": "generic_court",
+   "desc": "The chief of a hall under the cliff has climbed the rope without a guard and now sits at the roost-mothers' fire, polite and unarmed, asking after an egg. It has been three seasons, and every hen at the fire knows what the answer is worth.",
+   "options": [
+    {
+     "name": "Tell him the egg is well fed.",
+     "effects": [
+      {
+       "political_power": 25
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Give the egg back for a price.",
+     "effects": [
+      {
+       "call": "zin_shared_venkir_ties",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "political_power": 75
+      },
+      {
+       "stability": 0.05
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_venkir_ties_wide"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Keep the egg and send the chief down by the rope.",
+     "effects": [
+      {
+       "war_support": 0.1
+      },
+      {
+       "call": "zin_shared_venkir_ties",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "political_power": -50
+      }
+     ],
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_venkir_ties_wide"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "foster_word": {
+   "n": 5,
+   "title": "Word from the Foster-Hall",
+   "picture": "houses",
+   "desc": "A cart of salt fish has come to the foot of the cliff with a letter tied to the shaft: the egg has hatched, and the hall's children have named it after a wind. The hall wants to know whether the egg's family would like to send a gift or ask a debt.",
+   "options": [
+    {
+     "name": "Send a gift of feathers.",
+     "effects": [
+      {
+       "call": "zin_shared_venkir_ties",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "political_power": -25
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Ask the debt in grain.",
+     "effects": [
+      {
+       "political_power": 75
+      },
+      {
+       "call": "zin_shared_venkir_ties",
+       "args": {
+        "number": -5
+       }
+      },
+      {
+       "tooltip": "A debt asked is a tie spent: 5 eggs leave the ties."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_venkir_ties_wide"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Ask for the hall's youngsters to learn the stoop.",
+     "effects": [
+      {
+       "army_experience": 20
+      },
+      {
+       "manpower": 2000
+      },
+      {
+       "call": "zin_shared_venkir_clutch",
+       "args": {
+        "number": -5
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_venkir_clutch_thin"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "roost_quarrel": {
+   "n": 6,
+   "title": "A Ledge Disputed",
+   "picture": "generic_wilds",
+   "desc": "Two hens of the old families have laid on the same ledge in the same week, and the roost-mothers and the wing-captains have each been called to say whose it is. Both sets of eggs are warm and neither hen has left.",
+   "options": [
+    {
+     "name": "Let the hens sit it out.",
+     "effects": [
+      {
+       "call": "zin_shared_venkir_clutch",
+       "args": {
+        "number": -5
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    },
+    {
+     "name": "Give the ledge to the older claim.",
+     "effects": [
+      {
+       "call": "zin_shared_venkir_clutch",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "stability": 0.05
+      },
+      {
+       "political_power": -25
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "flag": "zin_venkir_mothers"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Let the wings settle it in the air.",
+     "effects": [
+      {
+       "army_experience": 20
+      },
+      {
+       "call": "zin_shared_venkir_clutch",
+       "args": {
+        "number": -10
+       }
+      },
+      {
+       "war_support": 0.05
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "flag": "zin_venkir_wing"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_venkir_clutch_thin"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "scripted_effects": {
+  "zin_shared_venkir_start": {
+   "args": {},
+   "effects": [
+    {
+     "raw": "# Starts the Clutch: 20 eggs under a roost cap of 40, no eggs abroad under a tie cap of 10, and no raid left in the season.\nhidden_effect = {\n\tset_variable = { zin_venkir_eggs = 20 }\n\tset_variable = { zin_venkir_roost_cap = 40 }\n\tset_variable = { zin_venkir_ties = 0 }\n\tset_variable = { zin_venkir_tie_cap = 10 }\n\tset_variable = { zin_venkir_raids_left = 0 }\n}"
+    }
+   ]
+  },
+  "zin_shared_venkir_clutch": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Changes the eggs in the home roosts by zin_arg_number and keeps them between 0 and the roost cap. An egg past the cap is lost. Then the roost spirit is checked.\nhidden_effect = {\n\tadd_to_variable = { zin_venkir_eggs = zin_arg_number }\n\tif = {\n\t\tlimit = { check_variable = { zin_venkir_eggs > zin_venkir_roost_cap } }\n\t\tset_variable = { zin_venkir_eggs = zin_venkir_roost_cap }\n\t}\n\tif = {\n\t\tlimit = { check_variable = { zin_venkir_eggs < 0 } }\n\t\tset_variable = { zin_venkir_eggs = 0 }\n\t}\n\tzin_shared_venkir_roost_check = yes\n}"
+    }
+   ]
+  },
+  "zin_shared_venkir_roost_cap": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Raises the roost cap by zin_arg_number, never past 100.\nhidden_effect = {\n\tadd_to_variable = { zin_venkir_roost_cap = zin_arg_number }\n\tif = {\n\t\tlimit = { check_variable = { zin_venkir_roost_cap > 100 } }\n\t\tset_variable = { zin_venkir_roost_cap = 100 }\n\t}\n}"
+    }
+   ]
+  },
+  "zin_shared_venkir_ties": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Changes the eggs in a neighbour's keeping by zin_arg_number and keeps them between 0 and the tie cap.\nhidden_effect = {\n\tadd_to_variable = { zin_venkir_ties = zin_arg_number }\n\tif = {\n\t\tlimit = { check_variable = { zin_venkir_ties > zin_venkir_tie_cap } }\n\t\tset_variable = { zin_venkir_ties = zin_venkir_tie_cap }\n\t}\n\tif = {\n\t\tlimit = { check_variable = { zin_venkir_ties < 0 } }\n\t\tset_variable = { zin_venkir_ties = 0 }\n\t}\n}"
+    }
+   ]
+  },
+  "zin_shared_venkir_tie_cap": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Raises the tie cap by zin_arg_number, never past 50.\nhidden_effect = {\n\tadd_to_variable = { zin_venkir_tie_cap = zin_arg_number }\n\tif = {\n\t\tlimit = { check_variable = { zin_venkir_tie_cap > 50 } }\n\t\tset_variable = { zin_venkir_tie_cap = 50 }\n\t}\n}"
+    }
+   ]
+  },
+  "zin_shared_venkir_clear_forms": {
+   "args": {},
+   "effects": [
+    {
+     "raw": "# Takes off whichever form of the roost law the realm wears.\nhidden_effect = {\n\tif = {\n\t\tlimit = { has_idea = zin_shared_venkir_cliff_law }\n\t\tremove_ideas = zin_shared_venkir_cliff_law\n\t}\n\tif = {\n\t\tlimit = { has_idea = zin_shared_venkir_ledge_law }\n\t\tremove_ideas = zin_shared_venkir_ledge_law\n\t}\n\tif = {\n\t\tlimit = { has_idea = zin_shared_venkir_mothers_law }\n\t\tremove_ideas = zin_shared_venkir_mothers_law\n\t}\n\tif = {\n\t\tlimit = { has_idea = zin_shared_venkir_wing_law }\n\t\tremove_ideas = zin_shared_venkir_wing_law\n\t}\n\tif = {\n\t\tlimit = { has_idea = zin_shared_venkir_halls_law }\n\t\tremove_ideas = zin_shared_venkir_halls_law\n\t}\n\tif = {\n\t\tlimit = { has_idea = zin_shared_venkir_courts_law }\n\t\tremove_ideas = zin_shared_venkir_courts_law\n\t}\n}"
+    }
+   ]
+  },
+  "zin_shared_venkir_roost_check": {
+   "args": {},
+   "effects": [
+    {
+     "raw": "# Below 15 eggs every form of the roost law gives way to the Bare Ledges. At 25 eggs or more the form the realm earned comes back: Courts, Halls, Mothers, Wing, Ledge or Cliff, in that order of the flags.\nhidden_effect = {\n\tif = {\n\t\tlimit = {\n\t\t\tcheck_variable = { zin_venkir_eggs < 15 }\n\t\t\tNOT = { has_idea = zin_shared_venkir_bare_ledges }\n\t\t}\n\t\tzin_shared_venkir_clear_forms = yes\n\t\tadd_ideas = zin_shared_venkir_bare_ledges\n\t}\n\tif = {\n\t\tlimit = {\n\t\t\tcheck_variable = { var = zin_venkir_eggs value = 25 compare = greater_than_or_equals }\n\t\t\thas_idea = zin_shared_venkir_bare_ledges\n\t\t}\n\t\tremove_ideas = zin_shared_venkir_bare_ledges\n\t\tif = {\n\t\t\tlimit = { has_country_flag = zin_venkir_courts }\n\t\t\tadd_ideas = zin_shared_venkir_courts_law\n\t\t}\n\t\telse_if = {\n\t\t\tlimit = { has_country_flag = zin_venkir_halls }\n\t\t\tadd_ideas = zin_shared_venkir_halls_law\n\t\t}\n\t\telse_if = {\n\t\t\tlimit = { has_country_flag = zin_venkir_mothers }\n\t\t\tadd_ideas = zin_shared_venkir_mothers_law\n\t\t}\n\t\telse_if = {\n\t\t\tlimit = { has_country_flag = zin_venkir_wing }\n\t\t\tadd_ideas = zin_shared_venkir_wing_law\n\t\t}\n\t\telse_if = {\n\t\t\tlimit = { has_country_flag = zin_venkir_rolls }\n\t\t\tadd_ideas = zin_shared_venkir_ledge_law\n\t\t}\n\t\telse = { add_ideas = zin_shared_venkir_cliff_law }\n\t}\n}"
+    }
+   ]
+  },
+  "zin_shared_venkir_open_season": {
+   "args": {
+    "bonus": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Opens the raid season for 105 days with 2 raids, one more for the Law of the Wing, the Tally Cords and the Long Season, and zin_arg_bonus more.\nhidden_effect = {\n\tset_country_flag = { flag = zin_venkir_raid_season days = 105 }\n\tset_variable = { zin_venkir_raids_left = 2 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_wing }\n\t\tadd_to_variable = { zin_venkir_raids_left = 1 }\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_second_season }\n\t\tadd_to_variable = { zin_venkir_raids_left = 1 }\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_long_season }\n\t\tadd_to_variable = { zin_venkir_raids_left = 1 }\n\t}\n\tadd_to_variable = { zin_venkir_raids_left = zin_arg_bonus }\n}"
+    }
+   ]
+  },
+  "zin_shared_venkir_raid": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Spends one raid of the season and zin_arg_number eggs, 5 more under the Roost-Mothers Law, 5 fewer for the Ledge Duels and for the Quiet Stoop, never fewer than 5.\nhidden_effect = {\n\tadd_to_variable = { zin_venkir_raids_left = -1 }\n\tif = {\n\t\tlimit = { check_variable = { zin_venkir_raids_left < 0 } }\n\t\tset_variable = { zin_venkir_raids_left = 0 }\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_mothers }\n\t\tadd_to_temp_variable = { zin_arg_number = 5 }\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_duels }\n\t\tadd_to_temp_variable = { zin_arg_number = -5 }\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_venkir_quiet }\n\t\tadd_to_temp_variable = { zin_arg_number = -5 }\n\t}\n\tif = {\n\t\tlimit = { check_variable = { zin_arg_number < 5 } }\n\t\tset_temp_variable = { zin_arg_number = 5 }\n\t}\n\tmultiply_temp_variable = { zin_arg_number = -1 }\n\tzin_shared_venkir_clutch = yes\n}"
+    }
+   ]
+  }
+ },
+ "scripted_triggers": {
+  "zin_shared_venkir_clutch_thin": {
+   "conditions": [
+    {
+     "raw": "# The home roosts are thin: fewer than 15 eggs. The Bare Ledges take hold.\ncheck_variable = { zin_venkir_eggs < 15 }"
+    }
+   ]
+  },
+  "zin_shared_venkir_clutch_sitting": {
+   "conditions": [
+    {
+     "raw": "# Enough eggs to spare some: at least 25.\ncheck_variable = { var = zin_venkir_eggs value = 25 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_venkir_clutch_full": {
+   "conditions": [
+    {
+     "raw": "# The ledges are full: at least 50 eggs.\ncheck_variable = { var = zin_venkir_eggs value = 50 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_venkir_clutch_teeming": {
+   "conditions": [
+    {
+     "raw": "# The halls are crowded: at least 75 eggs.\ncheck_variable = { var = zin_venkir_eggs value = 75 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_venkir_ties_knit": {
+   "conditions": [
+    {
+     "raw": "# A first knot of ties: at least 10 eggs in a neighbour's keeping.\ncheck_variable = { var = zin_venkir_ties value = 10 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_venkir_ties_wide": {
+   "conditions": [
+    {
+     "raw": "# A wide web of ties: at least 20 eggs in a neighbour's keeping.\ncheck_variable = { var = zin_venkir_ties value = 20 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_venkir_raid_ready": {
+   "conditions": [
+    {
+     "raw": "# A raid can fly: the season is open, a raid is left in it and at least 10 eggs lie in the home roosts.\nhas_country_flag = zin_venkir_raid_season\ncheck_variable = { zin_venkir_raids_left > 0 }\ncheck_variable = { var = zin_venkir_eggs value = 10 compare = greater_than_or_equals }"
+    }
+   ]
+  }
+ },
+ "opinion_modifiers": {
+  "egg_held": {
+   "value": -20,
+   "name": "Our Egg on a Harpy Ledge"
+  },
+  "egg_fostered": {
+   "value": 20,
+   "name": "An Egg in Our Keeping"
+  }
+ },
+ "ai_strategies": [
+  {
+   "country": "Otkrag",
+   "type": "antagonize",
+   "target": "Selen",
+   "value": 30,
+   "if": [
+    {
+     "flag": "zin_venkir_cliff_claims"
+    }
+   ]
+  },
+  {
+   "country": "The Gull Kingdom",
+   "type": "antagonize",
+   "target": "Belonton",
+   "value": 30,
+   "if": [
+    {
+     "flag": "zin_venkir_cliff_claims"
+    }
+   ]
+  },
+  {
+   "country": "Vengaron",
+   "type": "antagonize",
+   "target": "Olen",
+   "value": 30,
+   "if": [
+    {
+     "flag": "zin_venkir_cliff_claims"
+    }
+   ]
+  },
+  {
+   "country": "Yasohata",
+   "type": "antagonize",
+   "target": "Yongyong",
+   "value": 30,
+   "if": [
+    {
+     "flag": "zin_venkir_cliff_claims"
+    }
+   ]
+  },
+  {
+   "country": "Tariyyan",
+   "type": "befriend",
+   "target": "Ihuj",
+   "value": 30,
+   "if": [
+    {
+     "flag": "zin_venkir_fostered"
+    }
+   ]
+  },
+  {
+   "country": "Kitodolwai",
+   "type": "befriend",
+   "target": "Seite Islands",
+   "value": 30,
+   "if": [
+    {
+     "flag": "zin_venkir_fostered"
+    }
+   ]
+  }
+ ],
+ "focuses": [
+  {
+   "key": "the_first_clutch",
+   "name": "The First Clutch",
+   "icon": "birth_rolls",
+   "x": 11,
+   "y": 0,
+   "days": 35,
+   "filters": [
+    "political"
+   ],
+   "ai": {
+    "base": 100
+   },
+   "desc": "On the cliffs of [ROOT.GetName] a hen's wealth is her eggs and a ledge's wealth is the hens it will hold. The roost-mothers count the shells on the first warm morning, cut the number into the rock, and from that morning the realm keeps a clutch.",
+   "effects": [
+    {
+     "call": "zin_shared_venkir_start",
+     "args": {}
+    },
+    {
+     "add_spirit": "cliff_law"
+    },
+    {
+     "flag": "zin_venkir_decisions_open"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "Opens the Roost Book in the decision list. The eggs in the home roosts (up to the roost cap), the eggs in a neighbour's keeping and the raids left in the season are kept there. Eggs hatch into fledglings and levies. A storm, a raid or a spilled ledge takes them first, and below 15 eggs the realm takes the Bare Ledges."
+    }
+   ]
+  },
+  {
+   "key": "sheltered_ledges",
+   "name": "The Sheltered Ledges",
+   "icon": "cliff_edge",
+   "x": 2,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_first_clutch"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Otkrag"
+         },
+         {
+          "country": "Vindklev"
+         },
+         {
+          "country": "Neshil"
+         },
+         {
+          "country": "Tariyyan"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "desc": "The oldest hens know which shelves keep the rain off and the gulls out. [ROOT.GetName] gives those shelves to the hens with eggs and sends the idle wings to sit on the open rock.",
+   "effects": [
+    {
+     "flag": "zin_venkir_ledges"
+    },
+    {
+     "call": "zin_shared_venkir_roost_cap",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "call": "zin_shared_venkir_clutch",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "building": {
+      "type": "coastal_bunker",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "tooltip": "The roost cap rises by 10 and 10 eggs are laid at once."
+    }
+   ]
+  },
+  {
+   "key": "the_salt_wind_watch",
+   "name": "The Salt-Wind Watch",
+   "icon": "lake_town",
+   "x": 11,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_first_clutch"
+    ]
+   ],
+   "filters": [
+    "research"
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": []
+   },
+   "desc": "A wing is posted on the highest stone to read the wind, and the one thing it has to say is when the sea will run in with sails. Every ledge of [ROOT.GetName] learns the call, and every hen learns to tell a trader's wind from a raider's.",
+   "effects": [
+    {
+     "flag": "zin_venkir_watch"
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_skies"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "army_experience": 15
+    },
+    {
+     "tooltip": "A gale saves 5 eggs that would have been lost."
+    }
+   ]
+  },
+  {
+   "key": "first_storm_wing",
+   "name": "The First Storm-Wing",
+   "icon": "storm_veil",
+   "x": 18,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_first_clutch"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "The Gull Kingdom"
+         },
+         {
+          "country": "Vengaron"
+         },
+         {
+          "country": "Yasohata"
+         },
+         {
+          "country": "Kitodolwai"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "desc": "The strongest fliers are the ones who do not turn back when the sky goes black. [ROOT.GetName] gives them a ledge of their own, a name, and the right to be fed before the others.",
+   "effects": [
+    {
+     "flag": "zin_venkir_storm_wing"
+    },
+    {
+     "army_experience": 20
+    },
+    {
+     "manpower": 3000
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 1000
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_ledge_rolls",
+   "name": "The Ledge Rolls",
+   "icon": "heir_rolls",
+   "x": 2,
+   "y": 2,
+   "days": 70,
+   "prerequisite": [
+    [
+     "sheltered_ledges"
+    ]
+   ],
+   "filters": [
+    "political"
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": []
+   },
+   "desc": "Every ledge is cut with a mark and every mark is written on the roll: whose it was, whose it is, and who may lay there when the owner is dead. A dispute that used to be flown out in the open is now settled at the foot of the cliff by an old hen with a cord.",
+   "effects": [
+    {
+     "flag": "zin_venkir_rolls"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "cliff_law"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "cliff_law",
+         "ledge_law"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "call": "zin_shared_venkir_roost_cap",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "tooltip": "Cliff Law gives way to Ledge Law: more levy and fewer brawls. The roost cap rises by 10."
+    }
+   ]
+  },
+  {
+   "key": "brooding_caves",
+   "name": "The Brooding Caves",
+   "icon": "ice_cavern",
+   "x": 1,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_ledge_rolls"
+    ]
+   ],
+   "filters": [
+    "manpower"
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Otkrag"
+         },
+         {
+          "country": "Vindklev"
+         },
+         {
+          "country": "Neshil"
+         },
+         {
+          "country": "Tariyyan"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "desc": "The sea caves under the cliffs are warm in winter and no gull can reach them. The hens carry the late eggs down on rope slings, and the caves become the cleanest and loudest nurseries on the coast.",
+   "effects": [
+    {
+     "flag": "zin_venkir_caves"
+    },
+    {
+     "call": "zin_shared_venkir_roost_cap",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "call": "zin_shared_venkir_clutch",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "tooltip": "The roost cap rises by 10 and 15 eggs are laid in the caves."
+    }
+   ]
+  },
+  {
+   "key": "the_white_shelf",
+   "name": "The White Shelf",
+   "icon": "quarry_stone",
+   "x": 3,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_ledge_rolls"
+    ]
+   ],
+   "filters": [
+    "industry"
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "The Gull Kingdom"
+         },
+         {
+          "country": "Vengaron"
+         },
+         {
+          "country": "Yasohata"
+         },
+         {
+          "country": "Kitodolwai"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "desc": "The old shelves are white to the water with a hundred years of droppings, and the farmers of the lowland pay silver for it by the sack. [ROOT.GetName] sets rope-walkers to scrape it and sell it from the beach.",
+   "effects": [
+    {
+     "flag": "zin_venkir_shelf"
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "call": "zin_shared_venkir_clutch",
+     "args": {
+      "number": -5
+     }
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "tooltip": "Scraping disturbs the sitting hens: 5 eggs are lost."
+    }
+   ]
+  },
+  {
+   "key": "egg_wardens",
+   "name": "The Egg-Wardens",
+   "icon": "ranger_cloak",
+   "x": 2,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "brooding_caves",
+     "the_white_shelf"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_storm_book\n\thas_completed_focus = zin_shared_venkir_the_storm_book\n}"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "check": "zin_shared_venkir_clutch_thin"
+       }
+      ]
+     }
+    ]
+   },
+   "desc": "Gulls, rats and cousins take more eggs than any storm. [ROOT.GetName] posts sharp-eyed old hens with sling-stones on every shelf and pays them in the best eggs of the clutch.",
+   "effects": [
+    {
+     "flag": "zin_venkir_wardens"
+    },
+    {
+     "building": {
+      "type": "coastal_bunker",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "equipment": {
+      "type": "zin_bows_equipment",
+      "amount": 500
+     }
+    },
+    {
+     "tooltip": "A gale takes 10 eggs instead of 15."
+    }
+   ]
+  },
+  {
+   "key": "the_mothers_moot",
+   "name": "The Mothers' Moot",
+   "icon": "council_table",
+   "x": 1,
+   "y": 5,
+   "days": 35,
+   "prerequisite": [
+    [
+     "egg_wardens"
+    ]
+   ],
+   "mutually_exclusive": [
+    "right_of_the_wing"
+   ],
+   "filters": [
+    "political"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Otkrag"
+         },
+         {
+          "country": "Vindklev"
+         },
+         {
+          "country": "Neshil"
+         },
+         {
+          "country": "Tariyyan"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "The Gull Kingdom"
+         },
+         {
+          "country": "Vengaron"
+         },
+         {
+          "country": "Yasohata"
+         },
+         {
+          "country": "Kitodolwai"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "desc": "The old hens sit in a ring on the broadest ledge and decide, one at a time and at length, who may lay where and who may fly when. Nothing the moot decides is quick, and nothing it decides is overturned.",
+   "effects": [
+    {
+     "flag": "zin_venkir_mothers"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "ledge_law"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "ledge_law",
+         "mothers_law"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "call": "zin_shared_venkir_roost_cap",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "call": "zin_shared_venkir_clutch",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "event": {
+      "key": "roost_quarrel",
+      "days": 70
+     }
+    },
+    {
+     "tooltip": "Roost-Mothers Law: Tend the Roosts lays 5 more eggs, and a raid costs 5 more eggs."
+    }
+   ]
+  },
+  {
+   "key": "right_of_the_wing",
+   "name": "The Right of the Wing",
+   "icon": "griffin_rider",
+   "x": 3,
+   "y": 5,
+   "days": 35,
+   "prerequisite": [
+    [
+     "egg_wardens"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_mothers_moot"
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "The Gull Kingdom"
+         },
+         {
+          "country": "Vengaron"
+         },
+         {
+          "country": "Yasohata"
+         },
+         {
+          "country": "Kitodolwai"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Otkrag"
+         },
+         {
+          "country": "Vindklev"
+         },
+         {
+          "country": "Neshil"
+         },
+         {
+          "country": "Tariyyan"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "desc": "A ledge goes to the hen who can hold it in the air against all comers, and the contests are watched from every shelf. Few of the weak win and fewer of the strong lose, and a good many eggs are broken in the arguing.",
+   "effects": [
+    {
+     "flag": "zin_venkir_wing"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "ledge_law"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "ledge_law",
+         "wing_law"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "call": "zin_shared_venkir_clutch",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "event": {
+      "key": "roost_quarrel",
+      "days": 35
+     }
+    },
+    {
+     "tooltip": "Law of the Wing: every season holds one raid more, and the brawls on the ledges break 10 eggs."
+    }
+   ]
+  },
+  {
+   "key": "the_sitting_law",
+   "name": "The Sitting Law",
+   "icon": "feast_table",
+   "x": 1,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_mothers_moot"
+    ]
+   ],
+   "filters": [
+    "manpower"
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": []
+   },
+   "desc": "A hen on eggs may not be called to the wing, and every sitting hen is fed from the common store by the hens who are flying. A hall that is fed this way hatches more and quarrels less, and the wings put up with it.",
+   "effects": [
+    {
+     "flag": "zin_venkir_sitting"
+    },
+    {
+     "call": "zin_shared_venkir_clutch",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "call": "zin_shared_venkir_roost_cap",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "Tend the Roosts lays 5 more eggs."
+    }
+   ]
+  },
+  {
+   "key": "the_ledge_duels",
+   "name": "The Ledge Duels",
+   "icon": "sword_shield",
+   "x": 3,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "right_of_the_wing"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": []
+   },
+   "desc": "The duels for a ledge are held at dawn with the whole cliff for an audience, and every young wing learns more from watching one than from a season of drill. The hens who win are made captains and the hens who lose are made teachers.",
+   "effects": [
+    {
+     "flag": "zin_venkir_duels"
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "manpower": 3000
+    },
+    {
+     "tooltip": "A raid costs 5 fewer eggs."
+    }
+   ]
+  },
+  {
+   "key": "the_hatching_halls",
+   "name": "The Hatching Halls",
+   "icon": "granary",
+   "x": 1,
+   "y": 7,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_sitting_law"
+    ]
+   ],
+   "filters": [
+    "manpower"
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_clutch_full\n\tzin_shared_venkir_clutch_full = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": []
+   },
+   "desc": "Every ledge sends its eggs to the halls at the foot of the cliff, where the roost-mothers hatch them under one roof and teach each fledgling its ledge before it has found its wings. The realm has a great many young, and none of them is surprised by anything.",
+   "effects": [
+    {
+     "flag": "zin_venkir_halls"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "mothers_law"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "mothers_law",
+         "halls_law"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "call": "zin_shared_venkir_roost_cap",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "call": "zin_shared_venkir_clutch",
+     "args": {
+      "number": 20
+     }
+    },
+    {
+     "manpower": 5000
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "tooltip": "Law of the Halls. Fledge the Brood brings two thousand more levy."
+    }
+   ]
+  },
+  {
+   "key": "the_wing_courts",
+   "name": "The Wing-Courts",
+   "icon": "knight_lance",
+   "x": 3,
+   "y": 7,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_ledge_duels"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_calendar\n\thas_completed_focus = zin_shared_venkir_the_wind_calendar\n}"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": []
+   },
+   "desc": "The duels are given a court: a ring of stacks, a bench of old captains and a rule that nothing said in the air may be unsaid on the ledge. The raiders of [ROOT.GetName] fly out in the order the courts have written and come home in the same order.",
+   "effects": [
+    {
+     "flag": "zin_venkir_courts"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "wing_law"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "wing_law",
+         "courts_law"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "army_experience": 50
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 2000
+     }
+    },
+    {
+     "war_support": 0.1
+    },
+    {
+     "tooltip": "Law of the Courts. A raid brings 1000 more arms."
+    }
+   ]
+  },
+  {
+   "key": "the_wind_calendar",
+   "name": "The Wind Calendar",
+   "icon": "levy_muster",
+   "x": 8,
+   "y": 2,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_salt_wind_watch"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": [
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vindklev"
+         },
+         {
+          "country": "Neshil"
+         },
+         {
+          "country": "Tariyyan"
+         },
+         {
+          "country": "Kitodolwai"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "desc": "The wind brings the sails in at the same weeks every year, and the weeks are cut on a post at the cliff edge: the weeks of the long haul, the weeks of the high price, the weeks of the empty beach. [ROOT.GetName] raids by the post and never outside it.",
+   "effects": [
+    {
+     "flag": "zin_venkir_calendar"
+    },
+    {
+     "flag": "zin_venkir_raids_open"
+    },
+    {
+     "event": {
+      "key": "the_wind_turns",
+      "days": 35
+     }
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "Opens Strike a Coast in the decision list. Each year the raid season opens for 105 days and holds a few raids. A raid costs eggs and brings plunder, and the coast answers."
+    }
+   ]
+  },
+  {
+   "key": "the_stoop_drill",
+   "name": "The Stoop Drill",
+   "icon": "spear_levy",
+   "x": 8,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_wind_calendar"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": []
+   },
+   "desc": "A stoop is a fall with an aim. The young wings are taken to the high cliff and made to drop onto a floating cask until they hit it, and the cask is rowed a little farther out every month.",
+   "effects": [
+    {
+     "flag": "zin_venkir_drilled"
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 1500
+     }
+    },
+    {
+     "manpower": 3000
+    },
+    {
+     "tooltip": "A raid brings 15 experience to the army."
+    }
+   ]
+  },
+  {
+   "key": "the_dawn_stoop",
+   "name": "The Dawn Stoop",
+   "icon": "dragon_wing",
+   "x": 6,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_stoop_drill"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Otkrag"
+         },
+         {
+          "country": "The Gull Kingdom"
+         },
+         {
+          "country": "Vengaron"
+         },
+         {
+          "country": "Yasohata"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "desc": "The guard on a beach changes at first light and the new watch has not yet found its eyes. The wings go in with the sun behind them, strip the stores and are gone before the second horn.",
+   "effects": [
+    {
+     "flag": "zin_venkir_dawn"
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 500
+     }
+    },
+    {
+     "call": "zin_shared_venkir_clutch",
+     "args": {
+      "number": -5
+     }
+    },
+    {
+     "tooltip": "A raid brings 1000 more arms. The tired young cost 5 eggs now."
+    }
+   ]
+  },
+  {
+   "key": "the_salt_toll",
+   "name": "The Salt-Toll",
+   "icon": "ring_doors",
+   "x": 8,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_stoop_drill"
+    ]
+   ],
+   "filters": [
+    "political"
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": []
+   },
+   "desc": "A coast that has been struck three years running will pay to be left alone in the fourth, and the roost-mothers have put a price on it that is written in feathers. The wings collect it from the beach in the same week they would have raided it.",
+   "effects": [
+    {
+     "flag": "zin_venkir_salt_toll"
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "tooltip": "A raid brings 50 more weight at the moot."
+    }
+   ]
+  },
+  {
+   "key": "the_quiet_stoop",
+   "name": "The Quiet Stoop",
+   "icon": "scout_lantern",
+   "x": 10,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_stoop_drill"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vindklev"
+         },
+         {
+          "country": "Neshil"
+         },
+         {
+          "country": "Tariyyan"
+         },
+         {
+          "country": "Kitodolwai"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "desc": "The wings are taught to glide with the wings folded and the throat shut, and to take a cask from a cellar and leave the cellar door closed. A coast that was robbed this way does not know to whom to send its rider.",
+   "effects": [
+    {
+     "flag": "zin_venkir_quiet"
+    },
+    {
+     "call": "zin_shared_venkir_clutch",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "army_experience": 15
+    },
+    {
+     "tooltip": "A raid costs 5 fewer eggs, and the coast sends no answer."
+    }
+   ]
+  },
+  {
+   "key": "the_cliff_claims",
+   "name": "The Cliff Claims",
+   "icon": "grey_ford",
+   "x": 6,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_dawn_stoop"
+    ]
+   ],
+   "filters": [
+    "annexation"
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_clutch_sitting\n\tzin_shared_venkir_clutch_sitting = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Otkrag"
+         },
+         {
+          "country": "The Gull Kingdom"
+         },
+         {
+          "country": "Vengaron"
+         },
+         {
+          "country": "Yasohata"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vindklev"
+         },
+         {
+          "country": "Neshil"
+         },
+         {
+          "country": "Tariyyan"
+         },
+         {
+          "country": "Kitodolwai"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "desc": "The raiders of [ROOT.GetName] never keep what they take from a beach, only what they have named. The roost-mothers read the claims at the cliff edge, one coast at a time, and the neighbour hears them in the wind.",
+   "effects": [
+    {
+     "flag": "zin_venkir_cliff_claims"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Otkrag"
+       }
+      ],
+      "then": [
+       {
+        "raw": "SEL = {\n\tevery_owned_state = {\n\t\tlimit = { is_coastal = yes }\n\t\tadd_claim_by = PREV.PREV\n\t}\n}"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Vindklev"
+       }
+      ],
+      "then": [
+       {
+        "raw": "VND = {\n\tevery_owned_state = {\n\t\tlimit = { is_coastal = yes }\n\t\tadd_claim_by = PREV.PREV\n\t}\n}"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "The Gull Kingdom"
+       }
+      ],
+      "then": [
+       {
+        "raw": "BLN = {\n\tevery_owned_state = {\n\t\tlimit = { is_coastal = yes }\n\t\tadd_claim_by = PREV.PREV\n\t}\n}"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Vengaron"
+       }
+      ],
+      "then": [
+       {
+        "raw": "OLE = {\n\tevery_owned_state = {\n\t\tlimit = { is_coastal = yes }\n\t\tadd_claim_by = PREV.PREV\n\t}\n}"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Neshil"
+       }
+      ],
+      "then": [
+       {
+        "raw": "ISM = {\n\tevery_owned_state = {\n\t\tlimit = { is_coastal = yes }\n\t\tadd_claim_by = PREV.PREV\n\t}\n}"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Tariyyan"
+       }
+      ],
+      "then": [
+       {
+        "raw": "IHU = {\n\tevery_owned_state = {\n\t\tlimit = { is_coastal = yes }\n\t\tadd_claim_by = PREV.PREV\n\t}\n}"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Yasohata"
+       }
+      ],
+      "then": [
+       {
+        "raw": "YON = {\n\tevery_owned_state = {\n\t\tlimit = { is_coastal = yes }\n\t\tadd_claim_by = PREV.PREV\n\t}\n}"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Kitodolwai"
+       }
+      ],
+      "then": [
+       {
+        "raw": "SEI = {\n\tevery_owned_state = {\n\t\tlimit = { is_coastal = yes }\n\t\tadd_claim_by = PREV.PREV\n\t}\n}"
+       }
+      ]
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "event": {
+      "key": "coast_answers",
+      "days": 35
+     }
+    },
+    {
+     "tooltip": "Claims on the coastal states and isles of the nearest neighbour. The realm takes no land by conquest."
+    }
+   ]
+  },
+  {
+   "key": "the_tally_cords",
+   "name": "The Tally Cords",
+   "icon": "coin_chest",
+   "x": 8,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_salt_toll"
+    ]
+   ],
+   "filters": [
+    "political"
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_rolls\n\thas_completed_focus = zin_shared_venkir_the_ledge_rolls\n}"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": []
+   },
+   "desc": "A season's plunder is knotted onto cords by the hen who counted it, and the cords hang on the roost-mother's post until the next season, so that nobody can say a coast was struck for nothing. A realm that keeps its cords learns how many coasts it can strike before it must rest.",
+   "effects": [
+    {
+     "flag": "zin_venkir_second_season"
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "tooltip": "Every season holds one raid more."
+    }
+   ]
+  },
+  {
+   "key": "the_night_landings",
+   "name": "The Night Landings",
+   "icon": "corsair_raider",
+   "x": 10,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_quiet_stoop"
+    ]
+   ],
+   "filters": [
+    "manpower"
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": []
+   },
+   "desc": "The best wings carry rope and a lantern, land on a cliff top in the dark and let the fledglings down on a line. What the fledglings bring back is counted by the wing that stayed above, and some of it is the fledglings' friends.",
+   "effects": [
+    {
+     "flag": "zin_venkir_landings"
+    },
+    {
+     "army_experience": 15
+    },
+    {
+     "manpower": 5000
+    },
+    {
+     "tooltip": "A raid brings two thousand levy home with the plunder."
+    }
+   ]
+  },
+  {
+   "key": "the_shrieking_host",
+   "name": "The Shrieking Host",
+   "icon": "war_council_map",
+   "x": 8,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_cliff_claims",
+     "the_tally_cords",
+     "the_night_landings"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": []
+   },
+   "desc": "Once a season the whole coast rises at once: the fledglings, the hens off their eggs, the drill-wings and the old cliff-lords who have not flown in ten years. Where the host goes the sea goes quiet.",
+   "effects": [
+    {
+     "flag": "zin_venkir_host"
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 2000
+     }
+    },
+    {
+     "manpower": 5000
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "capital"
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_long_season",
+   "name": "The Long Season",
+   "icon": "crown_iron",
+   "x": 8,
+   "y": 7,
+   "days": 140,
+   "prerequisite": [
+    [
+     "the_shrieking_host"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_clutch_full\n\tzin_shared_venkir_clutch_full = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": []
+   },
+   "desc": "The post at the cliff edge gets a second notch, and a third, until the season is a season of the whole sea. The coasts learn to pay before the hens have finished stooping.",
+   "effects": [
+    {
+     "flag": "zin_venkir_long_season"
+    },
+    {
+     "political_power": 100
+    },
+    {
+     "war_support": 0.1
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 2000
+     }
+    },
+    {
+     "tooltip": "Every season holds one raid more, and a raid brings 25 more weight at the moot."
+    }
+   ]
+  },
+  {
+   "key": "the_egg_ledger",
+   "name": "The Egg-Ledger",
+   "icon": "scroll_sealed",
+   "x": 14,
+   "y": 2,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_salt_wind_watch"
+    ]
+   ],
+   "filters": [
+    "political"
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": []
+   },
+   "desc": "Every egg that leaves a ledge for someone else's care goes into a ledger kept by a hen with no children of her own, who is trusted because she has nothing to gain by lying. [ROOT.GetName] opens the ledger before it has a single entry.",
+   "effects": [
+    {
+     "flag": "zin_venkir_ledger"
+    },
+    {
+     "call": "zin_shared_venkir_tie_cap",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "tooltip": "Eggs in a neighbour's keeping are counted as ties. The tie cap rises by 10."
+    }
+   ]
+  },
+  {
+   "key": "hold_their_eggs",
+   "name": "Hold Their Eggs",
+   "icon": "tribute_chest",
+   "x": 13,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_egg_ledger"
+    ]
+   ],
+   "mutually_exclusive": [
+    "foster_our_eggs"
+   ],
+   "filters": [
+    "political"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Otkrag"
+         },
+         {
+          "country": "The Gull Kingdom"
+         },
+         {
+          "country": "Vengaron"
+         },
+         {
+          "country": "Yasohata"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vindklev"
+         },
+         {
+          "country": "Neshil"
+         },
+         {
+          "country": "Tariyyan"
+         },
+         {
+          "country": "Kitodolwai"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "desc": "The eggs of a neighbour's chiefs are brought up the cliff in baskets and set in the warmest roost. A hall that has an egg on a harpy ledge keeps its spears at home, and keeps its hands off the rope.",
+   "effects": [
+    {
+     "flag": "zin_venkir_hostage"
+    },
+    {
+     "flag": "zin_venkir_tribute_open"
+    },
+    {
+     "add_spirit": "held_eggs"
+    },
+    {
+     "call": "zin_shared_venkir_ties",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Otkrag"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Selen",
+         "modifier": "egg_held",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Vindklev"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Vindael",
+         "modifier": "egg_held",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "The Gull Kingdom"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Belonton",
+         "modifier": "egg_held",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Vengaron"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Olen",
+         "modifier": "egg_held",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Neshil"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Isemkei",
+         "modifier": "egg_held",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Tariyyan"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Ihuj",
+         "modifier": "egg_held",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Yasohata"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Yongyong",
+         "modifier": "egg_held",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Kitodolwai"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Seite Islands",
+         "modifier": "egg_held",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "Opens Seat an Egg in the decision list: neighbours' eggs are taken into the roosts and counted as ties."
+    }
+   ]
+  },
+  {
+   "key": "foster_our_eggs",
+   "name": "Foster Our Eggs",
+   "icon": "olive_branch",
+   "x": 15,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_egg_ledger"
+    ]
+   ],
+   "mutually_exclusive": [
+    "hold_their_eggs"
+   ],
+   "filters": [
+    "political"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Vindklev"
+         },
+         {
+          "country": "Neshil"
+         },
+         {
+          "country": "Tariyyan"
+         },
+         {
+          "country": "Kitodolwai"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Otkrag"
+         },
+         {
+          "country": "The Gull Kingdom"
+         },
+         {
+          "country": "Vengaron"
+         },
+         {
+          "country": "Yasohata"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "desc": "A clutch goes down the coast in a covered basket to the hall of a neighbour, to be hatched under the neighbour's roof and taught the neighbour's songs. A hall that raises a harpy's child does not raid her.",
+   "effects": [
+    {
+     "flag": "zin_venkir_fostered"
+    },
+    {
+     "flag": "zin_venkir_tribute_open"
+    },
+    {
+     "add_spirit": "fostered_brood"
+    },
+    {
+     "call": "zin_shared_venkir_clutch",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "call": "zin_shared_venkir_ties",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Otkrag"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Selen",
+         "modifier": "egg_fostered",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Vindklev"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Vindael",
+         "modifier": "egg_fostered",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "The Gull Kingdom"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Belonton",
+         "modifier": "egg_fostered",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Vengaron"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Olen",
+         "modifier": "egg_fostered",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Neshil"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Isemkei",
+         "modifier": "egg_fostered",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Tariyyan"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Ihuj",
+         "modifier": "egg_fostered",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Yasohata"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Yongyong",
+         "modifier": "egg_fostered",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Kitodolwai"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Seite Islands",
+         "modifier": "egg_fostered",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "Opens Seat an Egg in the decision list: the realm's eggs go to neighbours and are counted as ties. A raid now costs 5 ties."
+    }
+   ]
+  },
+  {
+   "key": "hall_of_held_eggs",
+   "name": "The Hall of Held Eggs",
+   "icon": "fort_wall",
+   "x": 13,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "hold_their_eggs"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": []
+   },
+   "desc": "A hall is cut into the rock for the held eggs, warm, dry and guarded by the oldest hens, who are told to feed the eggs well and to give them back to nobody.",
+   "effects": [
+    {
+     "flag": "zin_venkir_held_hall"
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_walls"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "call": "zin_shared_venkir_ties",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "Five more eggs are counted as ties."
+    }
+   ]
+  },
+  {
+   "key": "the_price_of_an_egg",
+   "name": "The Price of an Egg",
+   "icon": "ledger_coins",
+   "x": 13,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "hall_of_held_eggs"
+    ]
+   ],
+   "filters": [
+    "political"
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": []
+   },
+   "desc": "A hall that wants its egg back must pay in silver, in grain and in an oath to keep its hands from the cliff, and the price is cried at the foot of the rope. [ROOT.GetName] has never found a hall that would not pay.",
+   "effects": [
+    {
+     "flag": "zin_venkir_egg_price"
+    },
+    {
+     "political_power": 100
+    },
+    {
+     "event": {
+      "key": "egg_asked_back",
+      "days": 35
+     }
+    },
+    {
+     "tooltip": "Seat an Egg brings 50 more weight at the moot."
+    }
+   ]
+  },
+  {
+   "key": "the_levy_of_held_eggs",
+   "name": "The Levy of Held Eggs",
+   "icon": "war_drums",
+   "x": 13,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_price_of_an_egg"
+    ]
+   ],
+   "filters": [
+    "manpower"
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_ties_knit\n\tzin_shared_venkir_ties_knit = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": []
+   },
+   "desc": "A held egg hatches like any other, and a hatchling does not ask whose egg it was. [ROOT.GetName] raises them in the hall as its own fledglings and sends the first wing out in the spring.",
+   "effects": [
+    {
+     "flag": "zin_venkir_held_levy"
+    },
+    {
+     "call": "zin_shared_venkir_ties",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "manpower": 5000
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "tooltip": "Ten eggs leave the ties: they have hatched into the levy."
+    }
+   ]
+  },
+  {
+   "key": "the_basket_road",
+   "name": "The Basket Road",
+   "icon": "camel_rider",
+   "x": 15,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "foster_our_eggs"
+    ]
+   ],
+   "filters": [
+    "industry"
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": []
+   },
+   "desc": "Baskets of eggs go down the coast from hall to hall on the same road every spring, and the road grows an inn, a ferryman, a bell and the look of a path used by people who have something to lose.",
+   "effects": [
+    {
+     "flag": "zin_venkir_basket_road"
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "call": "zin_shared_venkir_tie_cap",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "call": "zin_shared_venkir_ties",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "tooltip": "The tie cap rises by 5 and 5 more eggs are counted as ties."
+    }
+   ]
+  },
+  {
+   "key": "egg_kin_oaths",
+   "name": "The Egg-Kin Oaths",
+   "icon": "handshake_oath",
+   "x": 15,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_basket_road"
+    ]
+   ],
+   "filters": [
+    "annexation"
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_calendar\n\thas_completed_focus = zin_shared_venkir_the_wind_calendar\n}"
+    }
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": []
+   },
+   "desc": "A hall that has fostered a harpy's egg is kin to the harpy's ledge for the length of one clutch, and the oath says so in words that every hen can recite. It is the shortest treaty on the coast, and it names the weeks of the raid calendar in which the hall is left alone.",
+   "effects": [
+    {
+     "flag": "zin_venkir_kin_oaths"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Otkrag"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Selen"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Vindklev"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Vindael"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "The Gull Kingdom"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Belonton"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Vengaron"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Olen"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Neshil"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Isemkei"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Tariyyan"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Ihuj"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Yasohata"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Yongyong"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Kitodolwai"
+       }
+      ],
+      "then": [
+       {
+        "non_aggression": "Seite Islands"
+       }
+      ]
+     }
+    },
+    {
+     "stability": 0.05
+    },
+    {
+     "event": {
+      "key": "foster_word",
+      "days": 35
+     }
+    },
+    {
+     "tooltip": "Seat an Egg brings 25 more weight at the moot."
+    }
+   ]
+  },
+  {
+   "key": "the_fostered_return",
+   "name": "The Fostered Return",
+   "icon": "river_ford",
+   "x": 15,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "egg_kin_oaths"
+    ]
+   ],
+   "filters": [
+    "research"
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_ties_knit\n\tzin_shared_venkir_ties_knit = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": []
+   },
+   "desc": "Fostered eggs come home at the first moult speaking the neighbour's tongue and knowing the neighbour's roads, and [ROOT.GetName] finds a use for both. They are the best-travelled hens on the cliff and the least willing to fly at a friend.",
+   "effects": [
+    {
+     "flag": "zin_venkir_fostered_return"
+    },
+    {
+     "call": "zin_shared_venkir_ties",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "call": "zin_shared_venkir_clutch",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "tooltip": "Ten eggs leave the ties and come home: 10 eggs are added to the home roosts."
+    }
+   ]
+  },
+  {
+   "key": "the_ledger_of_eggs",
+   "name": "The Ledger of Eggs",
+   "icon": "seal_royal",
+   "x": 14,
+   "y": 7,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_levy_of_held_eggs",
+     "the_fostered_return"
+    ]
+   ],
+   "filters": [
+    "political"
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_ties_knit\n\tzin_shared_venkir_ties_knit = yes\n}"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": []
+   },
+   "desc": "The hen with no children closes the ledger and reads it aloud on the broadest ledge: how many eggs are out, whose they are, and who owes whom. The coast learns the number and recalculates what a harpy is worth to it.",
+   "effects": [
+    {
+     "flag": "zin_venkir_ledger_closed"
+    },
+    {
+     "call": "zin_shared_venkir_tie_cap",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_venkir_hostage"
+       }
+      ],
+      "then": [
+       {
+        "political_power": 100
+       },
+       {
+        "war_support": 0.1
+       },
+       {
+        "equipment": {
+         "type": "zin_arms_equipment",
+         "amount": 2000
+        }
+       },
+       {
+        "tooltip": "The held eggs pay their last tribute: weight at the moot, arms and a hardened host."
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_venkir_fostered"
+       }
+      ],
+      "then": [
+       {
+        "stability": 0.1
+       },
+       {
+        "building": {
+         "type": "industrial_complex",
+         "level": 1,
+         "where": "random_owned"
+        }
+       },
+       {
+        "building": {
+         "type": "infrastructure",
+         "level": 1,
+         "where": "capital"
+        }
+       },
+       {
+        "research": {
+         "categories": [
+          "zin_cat_scholarship"
+         ],
+         "bonus": 0.5,
+         "uses": 1
+        }
+       },
+       {
+        "tooltip": "The fostered young bring home trade: new workshops, a better road and learning."
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "The tie cap rises by 10."
+    }
+   ]
+  },
+  {
+   "key": "the_storm_book",
+   "name": "The Storm-Book",
+   "icon": "storm_sea",
+   "x": 18,
+   "y": 2,
+   "days": 70,
+   "prerequisite": [
+    [
+     "first_storm_wing"
+    ]
+   ],
+   "filters": [
+    "research"
+   ],
+   "ai": {
+    "base": 55,
+    "modifiers": []
+   },
+   "desc": "Every storm that has hit the cliffs is cut on a slab with its date, its quarter and its dead, and the slabs are stacked in the order of the winds. A hen who can read them can say when the sea will empty and when it will rise.",
+   "effects": [
+    {
+     "flag": "zin_venkir_storm_book"
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_beacons"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "event": {
+      "key": "gale_on_the_ledges",
+      "days": 70
+     }
+    },
+    {
+     "tooltip": "A first gale comes in 70 days. Later gales return every 420 days."
+    }
+   ]
+  },
+  {
+   "key": "weather_perches",
+   "name": "The Weather Perches",
+   "icon": "lighthouse",
+   "x": 18,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_storm_book"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 50,
+    "modifiers": []
+   },
+   "desc": "A chain of perches runs along the cliff tops, each a day's flight from the last, and on each a watcher sits with a horn and a rock to throw at anyone who sleeps. A storm seen at the first perch is a day old by the last.",
+   "effects": [
+    {
+     "flag": "zin_venkir_perches"
+    },
+    {
+     "building": {
+      "type": "coastal_bunker",
+      "level": 2,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    }
+   ]
+  },
+  {
+   "key": "sea_wings",
+   "name": "The Sea-Wings",
+   "icon": "warship_sail",
+   "x": 17,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "weather_perches"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_cliff_guard"
+   ],
+   "filters": [
+    "navy"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "The Gull Kingdom"
+         },
+         {
+          "country": "Vengaron"
+         },
+         {
+          "country": "Tariyyan"
+         },
+         {
+          "country": "Kitodolwai"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Otkrag"
+         },
+         {
+          "country": "Vindklev"
+         },
+         {
+          "country": "Neshil"
+         },
+         {
+          "country": "Yasohata"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "desc": "A wing is given the sea: long flights over the grey water, landings on stacks to rest, and a nose for ships that have not yet been sighted. They go out with the first gale and come back with the last.",
+   "effects": [
+    {
+     "flag": "zin_venkir_sea_wings"
+    },
+    {
+     "add_spirit": "sea_wing"
+    },
+    {
+     "navy_experience": 25
+    },
+    {
+     "building": {
+      "type": "naval_base",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "tooltip": "Opens Strike the Sea Lanes in the decision list."
+    }
+   ]
+  },
+  {
+   "key": "the_cliff_guard",
+   "name": "The Cliff-Guard",
+   "icon": "pass_fort",
+   "x": 19,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "weather_perches"
+    ]
+   ],
+   "mutually_exclusive": [
+    "sea_wings"
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "Otkrag"
+         },
+         {
+          "country": "Vindklev"
+         },
+         {
+          "country": "Neshil"
+         },
+         {
+          "country": "Yasohata"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "or": [
+         {
+          "country": "The Gull Kingdom"
+         },
+         {
+          "country": "Vengaron"
+         },
+         {
+          "country": "Tariyyan"
+         },
+         {
+          "country": "Kitodolwai"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "desc": "The wing stays home. It keeps the high rock, the beacons and the ladders, and it is taught to let a landing party get halfway up before it speaks.",
+   "effects": [
+    {
+     "flag": "zin_venkir_cliff_guard"
+    },
+    {
+     "add_spirit": "cliff_guard"
+    },
+    {
+     "building": {
+      "type": "coastal_bunker",
+      "level": 2,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "tooltip": "Opens Raise a Ledge-Fort in the decision list."
+    }
+   ]
+  },
+  {
+   "key": "gale_runners",
+   "name": "The Gale-Runners",
+   "icon": "sea_charts",
+   "x": 17,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "sea_wings"
+    ]
+   ],
+   "filters": [
+    "navy"
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": []
+   },
+   "desc": "The sea-wings learn to ride the front edge of a gale, where the wind is fastest and the ships are slowest. Two days ahead of any storm they reach the lanes the sailors thought were safe.",
+   "effects": [
+    {
+     "flag": "zin_venkir_gale_runners"
+    },
+    {
+     "navy_experience": 25
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_galleys"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "building": {
+      "type": "naval_base",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_lane_hawks",
+   "name": "The Lane-Hawks",
+   "icon": "shipwreck",
+   "x": 17,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "gale_runners"
+    ]
+   ],
+   "filters": [
+    "navy"
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": []
+   },
+   "desc": "Every captain on the coast learns the name of the wing that holds his lane, and learns that it is cheaper to pay than to see it. [ROOT.GetName] takes the toll in coin and cargo and gives a feather in exchange.",
+   "effects": [
+    {
+     "flag": "zin_venkir_lane_hawks"
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "navy_experience": 15
+    },
+    {
+     "building": {
+      "type": "naval_base",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "tooltip": "Strike the Sea Lanes brings 50 more weight at the moot."
+    }
+   ]
+  },
+  {
+   "key": "the_far_stacks",
+   "name": "The Far Stacks",
+   "icon": "island_shrine",
+   "x": 17,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_lane_hawks"
+    ]
+   ],
+   "filters": [
+    "navy"
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": []
+   },
+   "desc": "The rock stacks a week out to sea become waystations: a ledge, a cistern, a post, a horn. The sea is no longer a gap but a string of resting places, and the realm's ledges are much farther apart than its neighbours believed.",
+   "effects": [
+    {
+     "flag": "zin_venkir_far_stacks"
+    },
+    {
+     "building": {
+      "type": "naval_base",
+      "level": 2,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "navy_experience": 25
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_warships"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "tooltip": "Strike the Sea Lanes brings 25 more navy experience."
+    }
+   ]
+  },
+  {
+   "key": "ladder_stones",
+   "name": "The Ladder-Stones",
+   "icon": "mountain_pass",
+   "x": 19,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_cliff_guard"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": []
+   },
+   "desc": "Every way up the cliff is cut with a gap, a counterweight or a loose slab, and the loose slabs are numbered so the hens know which to drop first. A landing party that reaches the top has been counted all the way.",
+   "effects": [
+    {
+     "flag": "zin_venkir_ladder_stones"
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "coastal_bunker",
+      "level": 2,
+      "where": "random_coastal"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_walls"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "tooltip": "Raise a Ledge-Fort builds one level more."
+    }
+   ]
+  },
+  {
+   "key": "the_beacon_chain",
+   "name": "The Beacon Chain",
+   "icon": "beacon",
+   "x": 19,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "ladder_stones"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 45,
+    "modifiers": []
+   },
+   "desc": "A fire on the lowest ledge is seen from the highest, and the highest passes it up the coast. A raid that lands at dusk is in the next realm's songs by dawn.",
+   "effects": [
+    {
+     "flag": "zin_venkir_beacon_chain"
+    },
+    {
+     "war_support": 0.1
+    },
+    {
+     "equipment": {
+      "type": "zin_bows_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_coastal"
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_wall_of_wings",
+   "name": "The Wall of Wings",
+   "icon": "bow_archers",
+   "x": 19,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_beacon_chain"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": []
+   },
+   "desc": "When a landing is called the whole guard rises at once, wing over wing, until the cliff is hidden behind its own defenders. The ones in front have been told not to look down.",
+   "effects": [
+    {
+     "flag": "zin_venkir_wall_of_wings"
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 2000
+     }
+    },
+    {
+     "manpower": 5000
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_gale_court",
+   "name": "The Gale Court",
+   "icon": "dragon_mountain",
+   "x": 18,
+   "y": 8,
+   "days": 140,
+   "prerequisite": [
+    [
+     "the_far_stacks",
+     "the_wall_of_wings"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_venkir_tip_ledger\n\thas_completed_focus = zin_shared_venkir_the_egg_ledger\n}"
+    }
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": []
+   },
+   "desc": "The storm-wings meet on the highest stack in the worst weather of the year and settle who flies where for the next ten years, in the one place in the realm where no one can be heard to lie. The keeper of the egg-ledger sits at the court, because every wing owes her an egg.",
+   "effects": [
+    {
+     "flag": "zin_venkir_gale_court"
+    },
+    {
+     "call": "zin_shared_venkir_roost_cap",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_beacons"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "war_support": 0.1
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "navy_experience": 25
+    },
+    {
+     "tooltip": "Gales no longer take eggs from the home roosts."
+    }
+   ]
+  }
+ ]
+}

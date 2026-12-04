@@ -1,0 +1,222 @@
+{
+  "tree": "shared_nuurlen",
+  "category": {
+    "id": "zin_kind_nuurlen_loom_and_lamp_book",
+    "icon": "GFX_idea_zin_lantern_chain",
+    "priority": 5,
+    "name": "The Loom and Lamp Book",
+    "desc": "The Silk-Mother keeps two ledgers. Silk in the store: [?zin_nuurlen_silk|0] of 100. Lamps lit: [?zin_nuurlen_flame|0] of 100. From 30 lamps the guests come, from 60 the swarm gathers, from 80 the grove is in danger, and past 100 it burns. Four tides turn the year, and the silk spun in one is spent in the next.",
+    "visible": [
+      "has_country_flag = zin_nuurlen_decisions_open"
+    ]
+  },
+  "loc": {
+    "zin_kind_nuurlen_tip_silk_stock": "At least 40 silk is in the store.",
+    "zin_kind_nuurlen_tip_flame_glow": "At least 20 lamps are lit.",
+    "zin_kind_nuurlen_tip_flame_lit": "At least 30 lamps are lit.",
+    "zin_kind_nuurlen_tip_flame_bright": "At least 60 lamps are lit.",
+    "zin_kind_nuurlen_tip_flame_up": "Fewer than 80 lamps are lit.",
+    "zin_kind_nuurlen_tip_dance_ready": "The lamps stand at 60 or more under the Bright Dance, or below 40 under the Dusk Ward.",
+    "zin_kind_nuurlen_tip_year_ready": "The store holds at least 40 silk, 30 or more and fewer than 80 lamps are lit, and the realm is not scorched.",
+    "zin_kind_nuurlen_tip_recent_spin": "Nothing was spun in the last 35 days.",
+    "zin_kind_nuurlen_tip_recent_light": "No lamp was lit in the last 35 days.",
+    "zin_kind_nuurlen_tip_recent_douse": "No lamp was put out in the last 35 days.",
+    "zin_kind_nuurlen_tip_recent_bolt": "No bolt was cut in the last 70 days.",
+    "zin_kind_nuurlen_tip_recent_swarm": "The swarm was not loosed in the last 105 days.",
+    "zin_kind_nuurlen_tip_recent_night": "No long night was kept in the last 140 days.",
+    "zin_kind_nuurlen_tip_spin": "Adds 15 silk to the store and burns 5 lamps down.",
+    "zin_kind_nuurlen_tip_spin_loft": "The Loom-Lofts add 5 silk.",
+    "zin_kind_nuurlen_tip_spin_guild": "The Guild of Looms adds 5 silk.",
+    "zin_kind_nuurlen_tip_spin_round": "The Spinning Round adds 5 silk.",
+    "zin_kind_nuurlen_tip_spin_grubs": "Fat grubs add 10 silk.",
+    "zin_kind_nuurlen_tip_light": "Raises the lamps by 20. Past 100 the grove burns.",
+    "zin_kind_nuurlen_tip_light_posts": "The Lantern Posts add 5 lamps.",
+    "zin_kind_nuurlen_tip_light_lanterns": "The Long Lanterns add 5 lamps.",
+    "zin_kind_nuurlen_tip_douse": "Lowers the lamps by 25.",
+    "zin_kind_nuurlen_tip_douse_veils": "The Grey Veils spin 5 silk by day.",
+    "zin_kind_nuurlen_tip_bolt": "Takes 30 silk from the store.",
+    "zin_kind_nuurlen_tip_bolt_guild": "The Guild of Looms takes only 20 silk.",
+    "zin_kind_nuurlen_tip_bolt_fair": "The bolt is sold at the lamp fairs. The vats, the roads and the stalls each raise the price.",
+    "zin_kind_nuurlen_tip_bolt_war": "The bolt is woven into arms for the levies. The wings and the barracks each weave more.",
+    "zin_kind_nuurlen_tip_swarm": "Raises the lamps by 15 and calls the swarm out for the realm.",
+    "zin_kind_nuurlen_tip_swarm_cloud": "The cloud over the road brings 5000 recruits and 20 experience.",
+    "zin_kind_nuurlen_tip_swarm_hive": "The hive in the wall brings 1000 arms and 10 experience.",
+    "zin_kind_nuurlen_tip_swarm_shield": "The Shield of Wings costs 5 fewer lamps and brings 3000 more recruits.",
+    "zin_kind_nuurlen_tip_night_bright": "A night of dancing: the lamps rise by 20 and guests come to the grove.",
+    "zin_kind_nuurlen_tip_night_ward": "A night of dark: the lamps fall by 20, 25 silk are spun and the realm is calmer."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_nuurlen_spin_by_lamplight",
+      "icon": "GFX_idea_zin_workshop_tools",
+      "name": "Spin by Lamplight",
+      "cost": 25,
+      "desc": "The spinners climb to the lofts at dusk and draw thread until the lamps are low. A loft cannot be worked in the dark, and a lamp that has been spun by is a lamp that has to be lit again.",
+      "visible": [
+        "has_country_flag = zin_nuurlen_decisions_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nuurlen_tip_flame_glow\n\tzin_shared_nuurlen_flame_glow = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nuurlen_tip_recent_spin\n\tNOT = { has_country_flag = zin_nuurlen_spun_recent }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_nuurlen_spin = yes",
+        "set_country_flag = { flag = zin_nuurlen_spun_recent days = 35 }",
+        "custom_effect_tooltip = zin_kind_nuurlen_tip_spin",
+        "if = {\n\tlimit = { has_country_flag = zin_nuurlen_loft }\n\tcustom_effect_tooltip = zin_kind_nuurlen_tip_spin_loft\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_nuurlen_guild_of_looms }\n\tcustom_effect_tooltip = zin_kind_nuurlen_tip_spin_guild\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_nuurlen_spinning_round }\n\tcustom_effect_tooltip = zin_kind_nuurlen_tip_spin_round\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_nuurlen_fat_grubs }\n\tcustom_effect_tooltip = zin_kind_nuurlen_tip_spin_grubs\n}"
+      ],
+      "days_remove": 35,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tzin_shared_nuurlen_silk_thin = yes\n}",
+        "modifier = {\n\tadd = 20\n\tNOT = { zin_shared_nuurlen_silk_stock = yes }\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_nuurlen_silk_rich = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_nuurlen_light_the_lamps",
+      "icon": "GFX_idea_zin_lighthouse",
+      "name": "Light the Lamps",
+      "cost": 25,
+      "desc": "The dancers go out along the canopy road with tapers and light every lamp that has gone cold. Each lamp draws a few more moths, and each moth draws somebody who wants to know why.",
+      "visible": [
+        "has_country_flag = zin_nuurlen_decisions_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nuurlen_tip_recent_light\n\tNOT = { has_country_flag = zin_nuurlen_lit_recent }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_nuurlen_light = yes",
+        "set_country_flag = { flag = zin_nuurlen_lit_recent days = 35 }",
+        "custom_effect_tooltip = zin_kind_nuurlen_tip_light",
+        "if = {\n\tlimit = { has_country_flag = zin_nuurlen_lantern_posts }\n\tcustom_effect_tooltip = zin_kind_nuurlen_tip_light_posts\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_nuurlen_long_lanterns }\n\tcustom_effect_tooltip = zin_kind_nuurlen_tip_light_lanterns\n}"
+      ],
+      "days_remove": 35,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tNOT = { zin_shared_nuurlen_flame_lit = yes }\n}",
+        "modifier = {\n\tadd = 30\n\tOR = {\n\t\thas_country_flag = zin_nuurlen_chasing_cloud\n\t\thas_country_flag = zin_nuurlen_sleeping_hives\n\t}\n\tNOT = { has_country_flag = zin_nuurlen_shield_of_wings }\n\tNOT = { zin_shared_nuurlen_flame_bright = yes }\n}",
+        "modifier = {\n\tadd = 20\n\thas_country_flag = zin_nuurlen_bright_dance\n\tNOT = { zin_shared_nuurlen_flame_bright = yes }\n}",
+        "modifier = {\n\tadd = 10\n\thas_country_flag = zin_nuurlen_shield_of_wings\n\tNOT = { zin_shared_nuurlen_flame_bright = yes }\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_nuurlen_flame_blaze = yes\n}",
+        "modifier = {\n\tfactor = 0\n\thas_country_flag = zin_nuurlen_dusk_ward\n\tzin_shared_nuurlen_flame_bright = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_nuurlen_douse_the_lamps",
+      "icon": "GFX_idea_zin_scout_lantern",
+      "name": "Douse the Lamps",
+      "cost": 25,
+      "desc": "The lamps are put out one by one from the edge of the grove inward, and the swarm goes back to the roost-trees grumbling. A forest that has been dark for a week is a forest that has not caught fire.",
+      "visible": [
+        "has_country_flag = zin_nuurlen_decisions_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nuurlen_tip_flame_glow\n\tzin_shared_nuurlen_flame_glow = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nuurlen_tip_recent_douse\n\tNOT = { has_country_flag = zin_nuurlen_doused_recent }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_nuurlen_douse = yes",
+        "set_country_flag = { flag = zin_nuurlen_doused_recent days = 35 }",
+        "custom_effect_tooltip = zin_kind_nuurlen_tip_douse",
+        "if = {\n\tlimit = { has_country_flag = zin_nuurlen_grey_veils }\n\tcustom_effect_tooltip = zin_kind_nuurlen_tip_douse_veils\n}"
+      ],
+      "days_remove": 35,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 60\n\tzin_shared_nuurlen_flame_blaze = yes\n}",
+        "modifier = {\n\tadd = 30\n\thas_country_flag = zin_nuurlen_dusk_ward\n\thas_country_flag = zin_nuurlen_unlit_watch\n\tNOT = { has_country_flag = zin_nuurlen_long_dance }\n\tNOT = { zin_shared_nuurlen_flame_low = yes }\n}",
+        "modifier = {\n\tfactor = 0\n\thas_country_flag = zin_nuurlen_shield_of_wings\n\tNOT = { zin_shared_nuurlen_flame_blaze = yes }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_nuurlen_cut_the_bolt",
+      "icon": "GFX_idea_zin_ledger_coins",
+      "name": "Cut the Bolt",
+      "cost": 50,
+      "desc": "The Silk-Mother takes down a bolt from the store and cuts it to the pattern the realm has chosen. What leaves the loft is a thing that was made to be spent.",
+      "visible": [
+        "OR = {\n\thas_country_flag = zin_nuurlen_fair_cloth\n\thas_country_flag = zin_nuurlen_war_silk\n}"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nuurlen_tip_silk_stock\n\tzin_shared_nuurlen_silk_stock = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nuurlen_tip_recent_bolt\n\tNOT = { has_country_flag = zin_nuurlen_bolt_recent }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_nuurlen_cut_bolt = yes",
+        "set_country_flag = { flag = zin_nuurlen_bolt_recent days = 70 }",
+        "custom_effect_tooltip = zin_kind_nuurlen_tip_bolt",
+        "if = {\n\tlimit = { has_country_flag = zin_nuurlen_guild_of_looms }\n\tcustom_effect_tooltip = zin_kind_nuurlen_tip_bolt_guild\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_nuurlen_fair_cloth }\n\tcustom_effect_tooltip = zin_kind_nuurlen_tip_bolt_fair\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_nuurlen_war_silk }\n\tcustom_effect_tooltip = zin_kind_nuurlen_tip_bolt_war\n}"
+      ],
+      "days_remove": 70,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tzin_shared_nuurlen_silk_stock = yes\n}",
+        "modifier = {\n\tadd = 30\n\tzin_shared_nuurlen_silk_rich = yes\n}",
+        "modifier = {\n\tadd = 20\n\thas_country_flag = zin_nuurlen_war_silk\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_nuurlen_loose_the_swarm",
+      "icon": "GFX_idea_zin_levy_muster",
+      "name": "Loose the Swarm",
+      "cost": 75,
+      "desc": "A lamp is lit in the right window and the roost-trees empty. The swarm goes where the Silk-Mother sends it and comes back by the lamps, and the lamps that call it home burn higher every time.",
+      "visible": [
+        "has_country_flag = zin_nuurlen_roost_trees"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nuurlen_tip_flame_bright\n\tzin_shared_nuurlen_flame_bright = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nuurlen_tip_recent_swarm\n\tNOT = { has_country_flag = zin_nuurlen_swarm_recent }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_nuurlen_loose_swarm = yes",
+        "set_country_flag = { flag = zin_nuurlen_swarm_recent days = 105 }",
+        "custom_effect_tooltip = zin_kind_nuurlen_tip_swarm",
+        "if = {\n\tlimit = { has_country_flag = zin_nuurlen_cloud_road }\n\tcustom_effect_tooltip = zin_kind_nuurlen_tip_swarm_cloud\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_nuurlen_hive_wall }\n\tcustom_effect_tooltip = zin_kind_nuurlen_tip_swarm_hive\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_nuurlen_shield_of_wings }\n\tcustom_effect_tooltip = zin_kind_nuurlen_tip_swarm_shield\n}"
+      ],
+      "days_remove": 105,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\thas_war = yes\n}",
+        "modifier = {\n\tadd = 10\n\thas_country_flag = zin_nuurlen_cloud_road\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_nuurlen_flame_blaze = yes\n\tNOT = { has_country_flag = zin_nuurlen_dusk_ward }\n}",
+        "modifier = {\n\tfactor = 0\n\tNOT = { has_war = yes }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_nuurlen_the_long_night",
+      "icon": "GFX_idea_zin_gala_sun",
+      "name": "The Long Night",
+      "cost": 50,
+      "desc": "Once the Long Dance has been danced, the realm may dance it again whenever the Silk-Mother names a night. A bright court fills the grove with guests, and a veiled one keeps its silence and spins by the dark.",
+      "visible": [
+        "has_country_flag = zin_nuurlen_long_dance"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nuurlen_tip_recent_night\n\tNOT = { has_country_flag = zin_nuurlen_night_recent }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_nuurlen_tip_flame_up\n\tNOT = { zin_shared_nuurlen_flame_blaze = yes }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_nuurlen_long_night = yes",
+        "set_country_flag = { flag = zin_nuurlen_night_recent days = 140 }",
+        "if = {\n\tlimit = { has_country_flag = zin_nuurlen_bright_dance }\n\tcustom_effect_tooltip = zin_kind_nuurlen_tip_night_bright\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_nuurlen_dusk_ward }\n\tcustom_effect_tooltip = zin_kind_nuurlen_tip_night_ward\n}"
+      ],
+      "days_remove": 140,
+      "ai_will_do": [
+        "base = 20",
+        "modifier = {\n\tadd = 20\n\thas_country_flag = zin_nuurlen_dusk_ward\n\tzin_shared_nuurlen_silk_thin = yes\n}",
+        "modifier = {\n\tadd = 20\n\thas_country_flag = zin_nuurlen_bright_dance\n\tNOT = { zin_shared_nuurlen_flame_bright = yes }\n}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,797 @@
+{
+ "about": "The top bar (interface round 3; owner decisions K152, K156, K172 and K174; docs/plans/interface_r3/05_topbar_rebuild.md): one carved bar in levels cut from generated sheets by modules/ui_topbar.mjs, at the kit's top bar height (data/ui/kit.json screen.topBarHeight, 92 px since K174). Source columns and boxes are in the sheets' own pixels. The three strips of the K174 sheet are cut at the same height, aligned on their gilded rule; the run is cut where its ends meet best (columns 109 -> 1420), so the repeat leaves no seam. Frame 2 of each window button is the emblem over the lit wood that fills its cell (the open window's button).",
+ "sheets": {
+  "segments": "ui/topbar/k188_topbar_segments.png",
+  "emblems": "ui/topbar/k156_window_button_icons.png",
+  "wings": "ui/topbar/k156_window_button_wings.png",
+  "lights": "ui/topbar/k156_button_light_and_pips.png",
+  "candles": "ui/topbar/k156_speed_candles.png",
+  "text1": "ui/reskin/icons-text-1.png",
+  "text2": "ui/reskin/icons-text-2.png",
+  "segmentsAlpha": "ui/topbar/k174_topbar_segments_alpha.png",
+  "topbarIcons": "ui/reskin/icons-topbar.png",
+  "topbarExtra": "ui/reskin/icons-topbar-extra.png",
+  "valueSheet": "ui/topbar/k174_value_icons.png",
+  "finial": "ui/topbar/k174_finial_plaques.png",
+  "market": "ui/topbar/k174_market_emblem.png",
+  "plaquesA": "ui/topbar/k188_plaques_a.png",
+  "plaquesB": "ui/topbar/k188_plaques_b.png",
+  "gdPlaque": "ui/topbar/k188_gd_plaque.png",
+  "gdLanterns": "ui/topbar/k188_gd_lanterns.png"
+ },
+ "bar": {
+  "width": 2346,
+  "runHeight": 92,
+  "niche": {
+   "left": 26,
+   "top": 85,
+   "width": 426,
+   "height": 225
+  },
+  "run": {
+   "left": 109,
+   "top": 404,
+   "width": 1311,
+   "height": 225
+  },
+  "end": {
+   "left": 982,
+   "top": 732,
+   "width": 517,
+   "height": 225
+  },
+  "nicheCuts": [
+   {
+    "left": 165,
+    "width": 8
+   },
+   {
+    "left": 316,
+    "width": 8
+   }
+  ],
+  "endShorten": {
+   "seam": 857,
+   "cut": {
+    "left": 1150,
+    "width": 34
+   },
+   "column": 1413
+  },
+  "endShortenAbout": "Finial C (the lead, 16 November 2026): the date plate 14 px shorter with its left end in place. Above sheet row 857 (under the plate's ledge, where the grain runs level) the 34 sheet columns 1150 to 1183 come out of the plate's even middle, and the plain-wood column 1413, between the plate's frame and the carving, is repeated 34 times; the carving keeps its place and the rows below (the shelf, its rail, the lower carving) stay whole.",
+  "nicheCutsAbout": "Two 8-column bands of plain wood (where the columns either side match best) are cut out of the niche so its opening takes the banner's proportion (82:52); the crest, the corners and the laurels stay whole.",
+  "endWiden": {
+   "at": 75,
+   "width": 10
+  },
+  "endWidenAbout": "K186.3 (the lead, 17 November 2026): the date in hoi_22tech (Alegreya bold 16) needs a 150 px field; the plate's 10 plain middle columns before column 75 of the cut end are repeated, so the plate is 10 px longer and the carved end 221 px wide, grown to the left into the cloth the Gathering Dark left; the finial plaques and their columns keep their places from the right edge."
+ },
+ "button": {
+  "cell": [56, 42],
+  "emblem": 40,
+  "lit": {
+   "left": 230,
+   "top": 750,
+   "width": 75,
+   "height": 62
+  },
+  "feather": 2,
+  "about": "One cell for every window button (K172, K174): frame 1 the 40 px emblem centred in the 56 x 42 cell; frame 2 the emblem over lit wood filling the cell (the open window's button)."
+ },
+ "speed": {
+  "about": "The speed control under the date plate: the candles' holder centres on the sheet, the bottoms of the unlit and lit rows (the top of each ledge), the span cut around each candle (the tallest flame), each candle fitted as large as its box allows (K174: one scale for its two frames, standing on the box's foot), and the two arrows.",
+  "sheet": "candles",
+  "box": [18, 28],
+  "span": 376,
+  "cellWidth": 170,
+  "matte": 60,
+  "rows": {
+   "unlit": 356,
+   "lit": 862
+  },
+  "candles": [249, 430, 602, 774, 945],
+  "arrow": 20,
+  "down": {
+   "left": 1095,
+   "top": 215,
+   "width": 170,
+   "height": 200
+  },
+  "up": {
+   "left": 1270,
+   "top": 215,
+   "width": 180,
+   "height": 200
+  }
+ },
+ "divider": {
+  "box": {
+   "left": 590,
+   "top": 880,
+   "width": 70,
+   "height": 320
+  },
+  "height": 28
+ },
+ "finial": {
+  "about": "The five buttons on the carved finial of the end piece (finial C, the lead, 16 November 2026): square plaques with canted corners, a dark ground inside a thin gilt rule and a light-gold emblem filling about 16 px (the book: the game menu; the scroll and quill: help; the bell: the dismissed messages; the lute: the music list; the laurel and crown: the deeds), resting and lit amber, each frame cut from a square of one size centred on its plaque and fitted to the 22 px cell.",
+  "sheet": "finial",
+  "size": 22,
+  "buttons": [
+   {
+    "name": "menu_button",
+    "key": "finial_menu",
+    "boxes": [
+     {
+      "left": 47,
+      "top": 160,
+      "width": 266,
+      "height": 266
+     },
+     {
+      "left": 47,
+      "top": 591,
+      "width": 266,
+      "height": 266
+     }
+    ]
+   },
+   {
+    "name": "help_button",
+    "key": "finial_help",
+    "boxes": [
+     {
+      "left": 340,
+      "top": 160,
+      "width": 266,
+      "height": 266
+     },
+     {
+      "left": 340,
+      "top": 591,
+      "width": 266,
+      "height": 266
+     }
+    ]
+   },
+   {
+    "name": "dismissed_alerts_button",
+    "key": "finial_dismissed",
+    "boxes": [
+     {
+      "left": 634,
+      "top": 160,
+      "width": 266,
+      "height": 266
+     },
+     {
+      "left": 634,
+      "top": 591,
+      "width": 266,
+      "height": 266
+     }
+    ]
+   },
+   {
+    "name": "playlist_button",
+    "key": "finial_music",
+    "boxes": [
+     {
+      "left": 929,
+      "top": 160,
+      "width": 266,
+      "height": 266
+     },
+     {
+      "left": 929,
+      "top": 591,
+      "width": 266,
+      "height": 266
+     }
+    ]
+   },
+   {
+    "name": "achievements_button",
+    "key": "finial_deeds",
+    "boxes": [
+     {
+      "left": 1224,
+      "top": 160,
+      "width": 266,
+      "height": 266
+     },
+     {
+      "left": 1224,
+      "top": 591,
+      "width": 266,
+      "height": 266
+     }
+    ]
+   }
+  ]
+ },
+ "alertGlows": [
+  {
+   "name": "alert_amber",
+   "box": {
+    "left": 462,
+    "top": 63,
+    "width": 330,
+    "height": 145
+   },
+   "size": [64, 44],
+   "about": "the decisions alert: the amber light of the lights sheet"
+  },
+  {
+   "name": "alert_red",
+   "box": {
+    "left": 804,
+    "top": 26,
+    "width": 403,
+    "height": 208
+   },
+   "size": [64, 44],
+   "about": "the production alert: the red light of the lights sheet"
+  }
+ ],
+ "emblems": [
+  {
+   "key": "decisions",
+   "plaque": ["plaquesA", 1]
+  },
+  {
+   "key": "faction",
+   "plaque": ["plaquesA", 0]
+  },
+  {
+   "key": "intelligence",
+   "plaque": ["plaquesA", 2]
+  },
+  {
+   "key": "technology",
+   "plaque": ["plaquesA", 3]
+  },
+  {
+   "key": "diplomacy",
+   "plaque": ["plaquesA", 4]
+  },
+  {
+   "key": "trade",
+   "plaque": ["plaquesA", 5]
+  },
+  {
+   "key": "construction",
+   "plaque": ["plaquesA", 6]
+  },
+  {
+   "key": "production",
+   "plaque": ["plaquesA", 7]
+  },
+  {
+   "key": "deployment",
+   "plaque": ["plaquesB", 0]
+  },
+  {
+   "key": "logistics",
+   "plaque": ["plaquesB", 1]
+  },
+  {
+   "key": "officer_corp",
+   "plaque": ["plaquesB", 2]
+  },
+  {
+   "key": "army",
+   "plaque": ["plaquesB", 3]
+  },
+  {
+   "key": "navy",
+   "plaque": ["plaquesB", 4]
+  },
+  {
+   "key": "market",
+   "engineTexture": "gfx/interface/topbar/toolbar/international_market_button.dds",
+   "cell": [55, 41],
+   "about": "the diplomacy button while the international market is open: the engine swaps that button to the base game sprite GFX_topbar_international_market, which no interface file names, so the bar writes its own emblem at that sprite texture path (resting and lit, as every window button) in the base file's own frame (two of 55 x 41, the file 110 x 41); its reskin row has the writer topbar, so the reskin writes nothing there",
+   "plaque": ["plaquesB", 6]
+  },
+  {
+   "key": "air",
+   "plaque": ["plaquesB", 5]
+  }
+ ],
+ "flag": {
+  "about": "The banner fills the niche opening exactly: a ZIN masked flag (GFX_zin_tb_flag) whose mask is the opening as measured on the cut bar (the dark panel reached from its centre, every row filled from its first to its last panel pixel). The build stops when the measured opening differs from this rectangle (bar pixels, the top bar window frame).",
+  "opening": {
+   "x": 47,
+   "y": 22,
+   "w": 79,
+   "h": 50
+  },
+  "threshold": 50
+ },
+ "layout": {
+  "about": "The top bar grid (owner decision K172), in the top bar window frame, which is the bar art frame: a bar pixel (x, y) is drawn at screen (x - 4, y - 1). Elements of the left side count from the left edge; the end piece, its controls and the cells before it count from the right edge (negative x). modules/ui_topbar_layout.mjs writes every position from these numbers; ui_topbar.test.mjs fails on any icon off this grid.",
+  "origin": [-4, -1],
+  "reference": [1600, 900],
+  "rows": {
+   "cloth": [6, 40],
+   "rail": [43, 85]
+  },
+  "values": {
+   "x": 176,
+   "box": 28,
+   "boxTop": 9,
+   "textY": 7,
+   "textHeight": 30,
+   "figureFace": "hoi_30header",
+   "gap": 14,
+   "barY": 33,
+   "groups": [
+    [
+     {
+      "key": "pol_power",
+      "icon": "pol_power_icon",
+      "size": [28, 28],
+      "widest": "9999",
+      "figure": 46,
+      "sprite": "GFX_zin_tb_val_pol_power",
+      "iconInk": [1, 27],
+      "figureInk": [1, 43]
+     },
+     {
+      "key": "stability",
+      "icon": "stability_icon",
+      "size": [28, 28],
+      "widest": "100%",
+      "figure": 48,
+      "sprite": "GFX_zin_tb_val_stability",
+      "iconInk": [1, 27],
+      "figureInk": [2, 46]
+     },
+     {
+      "key": "war_support",
+      "icon": "war_support_icon",
+      "size": [28, 28],
+      "widest": "100%",
+      "figure": 48,
+      "sprite": "GFX_zin_tb_val_war_support",
+      "iconInk": [1, 27],
+      "figureInk": [2, 46]
+     }
+    ],
+    [
+     {
+      "key": "manpower",
+      "icon": "manpower_icon",
+      "size": [28, 28],
+      "widest": "999.99K",
+      "figure": 78,
+      "sprite": "GFX_zin_tb_val_manpower",
+      "iconInk": [4, 24],
+      "figureInk": [1, 74]
+     },
+     {
+      "key": "industrial_capacity",
+      "icon": "industrial_capacity_icon",
+      "size": [28, 28],
+      "widest": "9999",
+      "bar": "industrial_ratio_bar",
+      "figure": 46,
+      "sprite": "GFX_zin_tb_val_factories",
+      "iconInk": [1, 27],
+      "figureInk": [1, 43]
+     }
+    ],
+    [
+     {
+      "key": "fuel_value",
+      "icon": "fuel_icon",
+      "size": [28, 28],
+      "widest": "11.9 m",
+      "bar": "fuel_ratio_bar",
+      "figure": 59,
+      "sprite": "GFX_zin_tb_val_fuel",
+      "iconInk": [2, 25],
+      "figureInk": [2, 56]
+     },
+     {
+      "key": "supply_value",
+      "icon": "supply_icon",
+      "size": [28, 28],
+      "widest": "100%",
+      "bar": "supply_ratio_bar",
+      "figure": 48,
+      "sprite": "GFX_zin_tb_val_supply",
+      "iconInk": [0, 28],
+      "figureInk": [2, 46]
+     },
+     {
+      "key": "convoys_count",
+      "icon": "convoys_icon",
+      "size": [28, 28],
+      "widest": "9999",
+      "bar": "convoys_ratio_bar",
+      "figure": 46,
+      "sprite": "GFX_zin_tb_val_convoys",
+      "iconInk": [0, 28],
+      "figureInk": [1, 43]
+     }
+    ],
+    [
+     {
+      "key": "command_power_value",
+      "icon": "command_power_icon",
+      "size": [28, 28],
+      "widest": "999",
+      "window": "cp",
+      "figure": 35,
+      "sprite": "GFX_zin_tb_val_command_power",
+      "iconInk": [1, 27],
+      "figureInk": [1, 32]
+     },
+     {
+      "key": "experience_value",
+      "icon": "experience_icon",
+      "size": [28, 28],
+      "widest": "999",
+      "window": "land",
+      "figure": 35,
+      "sprite": "GFX_zin_tb_xp_army",
+      "iconInk": [1, 27],
+      "figureInk": [1, 32]
+     },
+     {
+      "key": "navy_experience_value",
+      "icon": "navy_experience_icon",
+      "size": [28, 28],
+      "widest": "999",
+      "window": "navy",
+      "figure": 35,
+      "sprite": "GFX_zin_tb_xp_navy",
+      "iconInk": [1, 26],
+      "figureInk": [1, 32]
+     },
+     {
+      "key": "air_experience_value",
+      "icon": "air_experience_icon",
+      "size": [28, 28],
+      "widest": "999",
+      "window": "air",
+      "figure": 35,
+      "sprite": "GFX_zin_tb_xp_air",
+      "iconInk": [1, 27],
+      "figureInk": [1, 32]
+     }
+    ]
+   ],
+   "divider": 4,
+   "about": "One cell per value, measured on the ink (K188, accepted by the lead on 16 November 2026 from the measured table of the fifteenth build): each icon fitted to one box (box) and centred in it; iconInk is the icon's ink in its box and figureInk the ink of the value's widest real figure (widest) in the figure face, both measured from the textures (ui_topbar.test.mjs measures them again and fails on a change); the figure starts inkGap (6) from the icon's ink to its own; from the end of one widest figure's ink to the next icon's ink is gap (14) inside a group, and between groups groupGap (9), the divider (divider px), groupGap again; the figure box is figure wide (the widest real figure's advance, so the engine never cuts it). One centre line on the cloth row: the digits' ink (rows 8 to 24 of the face) from textY 7 is rows 15 to 31, centred on 23 with the icons; the ratio bars (barHeight 4, the kit's bar trough and fill) 2 px under the digits' feet, rows 33 to 37, 3 px off the cloth's rule at 40.",
+   "inkGap": 6,
+   "groupGap": 9,
+   "barHeight": 4
+  },
+  "buttons": {
+   "x": 176,
+   "y": 43,
+   "cell": [56, 42],
+   "pitch": 60,
+   "groupGap": 12,
+   "emblem": 40,
+   "groups": [
+    ["faction", "decisions", "intelligence"],
+    ["technology", "diplomacy", "trade"],
+    ["construction", "production", "deployment", "logistics"],
+    ["officer_corp", "army", "navy", "air"]
+   ],
+   "badge": {
+    "dx": 16,
+    "figureDx": 18,
+    "y": 0
+   },
+   "about": "The rail row: the fourteen window buttons in one cell (cell, the texture size; the emblem centred in it) at one pitch, a group gap between the four groups. Each button counts from its container's origin in the base game's nesting (origin; faction_button is the first cell itself); one counter per button at the cell's upper right (dx from its right edge); a button's second counter of the base game is parked (parkedCounters), its count stays in its window.",
+   "elements": {
+    "faction": {
+     "name": "faction_button",
+     "origin": null
+    },
+    "decisions": {
+     "name": "decisionview_button",
+     "origin": 17,
+     "glow": {
+      "name": "decision_view_alert_glow",
+      "size": [64, 44],
+      "sprite": "GFX_zin_tb_alert_amber"
+     },
+     "badges": [
+      {
+       "bg": "decisionview_amount_to_take_bg",
+       "figure": "decisionview_amount_to_take_items"
+      }
+     ]
+    },
+    "intelligence": {
+     "name": "intel_agency_button",
+     "origin": 17,
+     "badges": [
+      {
+       "bg": "intelview_ops_prepared_or_completed_bg",
+       "figure": "intelview_ops_prepared_or_completed_items"
+      }
+     ]
+    },
+    "technology": {
+     "name": "technology_button",
+     "origin": 72,
+     "badges": [
+      {
+       "bg": "prototype_rewards_aquired_bg",
+       "figure": "prototype_rewards_aquired"
+      }
+     ]
+    },
+    "diplomacy": {
+     "name": "diplomacy_button",
+     "origin": 72,
+     "badges": [
+      {
+       "bg": "non_delivering_contracts"
+      }
+     ]
+    },
+    "trade": {
+     "name": "trade_button",
+     "origin": 72
+    },
+    "construction": {
+     "name": "construction_button",
+     "origin": 72
+    },
+    "production": {
+     "name": "production_button",
+     "origin": 72,
+     "glow": {
+      "name": "production_button_glow",
+      "size": [64, 44],
+      "sprite": "GFX_zin_tb_alert_red"
+     }
+    },
+    "deployment": {
+     "name": "deployment_button",
+     "origin": 72
+    },
+    "logistics": {
+     "name": "logistics_button",
+     "origin": 72
+    },
+    "officer_corp": {
+     "name": "officer_corp_button",
+     "origin": 72
+    },
+    "army": {
+     "name": "army_button",
+     "origin": 0
+    },
+    "navy": {
+     "name": "navy_button",
+     "origin": 0
+    },
+    "air": {
+     "name": "air_button",
+     "origin": 0
+    }
+   }
+  },
+  "speed": {
+   "about": "On the shelf of the carved end, one row of 20 px cells (x in the end piece): the down arrow, the five candles, the up arrow, a 4 px gap either side of the candles, centred on the plate, every control standing on one baseline on the shelf.",
+   "plateCentre": 92,
+   "pitch": 20,
+   "gap": 4,
+   "baseline": 80,
+   "height": 28,
+   "candle": [18, 28],
+   "arrow": [20, 20]
+  },
+  "alerts": {
+   "about": "The alert row under the bar, from the bar's first value at the left to 8 px before the age strip, which is right-aligned under the carved end (K174, the lead's ruling: an open window covers the alerts, as in the base game, and never the strip); on one top and one height with the strip (both 38 px), on the base game's alert cells (43 x 38 at a 48 px pitch; a second row 44 px lower). x is the screen position of the first alert; endFromRight counts from the screen's right edge, as the base game's alerticon_endposition does.",
+   "x": 172,
+   "y": 95,
+   "pitch": [48, 44],
+   "cell": [43, 38],
+   "endFromRight": 544
+  },
+  "end": {
+   "about": "The carved end (its width is the cut end piece's, modules/ui_topbar.mjs): the pause plate behind the date scaled to the plate's inner field, the date centred in that field in zin_date_22 (the glyphs of hoi_22tech, Alegreya bold 16, at full strength, data/ui/textcolors.json; K186.3), the largest face that holds the longest real date (\"00:00, 30 Vaelei, 1748\", 119 px) with 8 px to spare in the plate shortened for finial C (zin_date_22 took 137 px and hoi_24header 154), the speed row on the shelf, and the finial buttons on the carved finial (x from the right edge; see buttons) (K174: off the rail, so the rail holds the fourteen window buttons at 1280).",
+   "width": 221,
+   "plate": {
+    "x": 23,
+    "y": 16,
+    "scale": 0.67
+   },
+   "date": {
+    "x": 18,
+    "y": 13,
+    "w": 148,
+    "h": 22
+   },
+   "centring": {
+    "frame": [6, 41],
+    "band": [0, 15],
+    "ink": [6, 16],
+    "about": "measured on the fourteenth build (d00, screen rows): the end piece's carved plate holds a dark field on rows 6 to 41; the pause plate's band covers its rows 0 to 15 from its y; the date's digits ink rows 6 to 16 from the text box's y in hoi_22tech (rows 5 to 13 in cg_18b, measured on the capture; the face's own texture puts them one row lower at alpha over 96, the same offset); the band and the digits are centred on the field"
+   },
+   "longestDate": "00:00, 30 Vaelei, 1748",
+   "dateFont": "zin_date_22",
+   "dateFontFile": "hoi_22tech",
+   "buttons": {
+    "about": "The finial plaques (data finial, finial C): 22 px cells in two columns from the right edge, 3 px apart and 3 px from the edge; the three-plaque column at -25, the two-plaque column at -50 top-aligned with it, so it ends 3 px above the speed-up arrow (rows 60 to 80); the shelf's rail ends at -54, 4 px left of it.",
+    "cell": 22,
+    "columns": [
+     {
+      "x": -25,
+      "rows": [9, 35, 61],
+      "names": ["menu_button", "help_button", "dismissed_alerts_button"]
+     },
+     {
+      "x": -50,
+      "rows": [9, 35],
+      "names": ["playlist_button", "achievements_button"]
+     }
+    ],
+    "native": {
+     "menu_button": 22,
+     "help_button": 22,
+     "dismissed_alerts_button": 22,
+     "playlist_button": 22,
+     "achievements_button": 22
+    }
+   },
+   "musicX": -260
+  },
+  "observerEye": [36, 30],
+  "parked": ["pol_power_value_bg", "sability_value_bg", "war_support_value_bg", "manpower_value_bg", "industrial_capacity_bg", "convoy_text_bg", "fuel_value_bg", "supply_value_bg", "nukes", "armyoverview_buttons_bg", "threat_button", "threat_icon_glow", "threat_value"],
+  "parkedCounters": ["decisionview_amount_timeout_bg", "decisionview_amount_timeout_items", "intelview_ops_available_bg", "intelview_ops_available_items", "delivering_contracts"]
+ },
+ "alphaOf": {
+  "segments": "segmentsAlpha"
+ },
+ "alphaOfAbout": "The K174 sheet's last version is the edit that removed the shelf's painted candles; the edit came back opaque, so its transparency is the version it edited (same geometry).",
+ "valueIcons": {
+  "about": "Every icon of the value row cut at the icon box's own size from its full-size source (K172, K174): a reskin sheet's cells, or a sheet drawn on transparency trimmed to the drawing; the supply and convoy icons are drawn free-standing (k174_value_icons), not on plaques. Icons with states keep them as frames.",
+  "size": 28,
+  "icons": [
+   {
+    "name": "val_pol_power",
+    "element": "pol_power_icon",
+    "sheet": "topbarIcons",
+    "sheetId": "icons-topbar",
+    "cells": ["val_pol_power"]
+   },
+   {
+    "name": "val_stability",
+    "element": "stability_icon",
+    "sheet": "topbarIcons",
+    "sheetId": "icons-topbar",
+    "cells": ["val_stability"]
+   },
+   {
+    "name": "val_war_support",
+    "element": "war_support_icon",
+    "sheet": "topbarIcons",
+    "sheetId": "icons-topbar",
+    "cells": ["val_war_support"]
+   },
+   {
+    "name": "val_manpower",
+    "element": "manpower_icon",
+    "sheet": "topbarIcons",
+    "sheetId": "icons-topbar",
+    "cells": ["val_manpower"]
+   },
+   {
+    "name": "val_factories",
+    "element": "industrial_capacity_icon",
+    "sheet": "topbarIcons",
+    "sheetId": "icons-topbar",
+    "cells": ["val_industrial_capacity_1", "val_industrial_capacity_2"]
+   },
+   {
+    "name": "val_fuel",
+    "element": "fuel_icon",
+    "sheet": "topbarExtra",
+    "sheetId": "icons-topbar-extra",
+    "cells": ["ex_fuel_state_icon_1", "ex_fuel_state_icon_2", "ex_fuel_state_icon_3"]
+   },
+   {
+    "name": "val_supply",
+    "element": "supply_icon",
+    "sheet": "valueSheet",
+    "boxes": [
+     {
+      "left": 104,
+      "top": 166,
+      "width": 554,
+      "height": 560
+     }
+    ]
+   },
+   {
+    "name": "val_convoys",
+    "element": "convoys_icon",
+    "sheet": "valueSheet",
+    "boxes": [
+     {
+      "left": 1078,
+      "top": 137,
+      "width": 600,
+      "height": 594
+     }
+    ]
+   },
+   {
+    "name": "val_command_power",
+    "element": "command_power_icon",
+    "sheet": "topbarIcons",
+    "sheetId": "icons-topbar",
+    "cells": ["val_command_power"]
+   },
+   {
+    "name": "xp_army",
+    "element": "experience_icon",
+    "sheet": "text1",
+    "sheetId": "icons-text-1",
+    "cells": ["tx_army_experience_20x20"]
+   },
+   {
+    "name": "xp_navy",
+    "element": "navy_experience_icon",
+    "sheet": "text2",
+    "sheetId": "icons-text-2",
+    "cells": ["tx_navy_experience_20x20"]
+   },
+   {
+    "name": "xp_air",
+    "element": "air_experience_icon",
+    "sheet": "text1",
+    "sheetId": "icons-text-1",
+    "cells": ["tx_air_experience_20x20"]
+   }
+  ]
+ },
+ "plaques": {
+  "about": "The window buttons' plaques (K187, K188: the owner chose the Craft plaques, the right, lighter half of econ_craft_lift_board_v2): two generated sheets, one picture per column, the states by row (states). Each plaque is cut by the sheet's gutters, trimmed to its drawing and fitted to the cell less inset on each side (50 x 36 in the 56 x 42 cell: 3 px from both rules of the rail); matte: the sheet is on black, the black reached from its border made transparent first.",
+  "sheets": {
+   "plaquesA": {
+    "grid": [8, 3]
+   },
+   "plaquesB": {
+    "grid": [7, 3],
+    "matte": 40
+   }
+  },
+  "inset": [3, 3],
+  "states": {
+   "rest": 0,
+   "hover": 1,
+   "open": 2
+  }
+ },
+ "gd": {
+  "about": "The Gathering Dark's plaque at the end of the value row beside the carved end (K186, the lead's ruling (a), 16 November 2026: one meter, one place): the engine's threat_value_button wears the plaque (three states: resting, hover, open) and keeps its click, which opens the engine's tension window; ZIN's meter (global.zin_gathering_dark) shows on it through the Aoaz bar's scripted window (modules/ui.mjs): the lantern of its tier in the niche and the figure in dark carved ink (zin_gd_ink, measured 4.6:1 on the resting face, 6.8:1 hover, 11.5:1 open). The plaque keeps its drawing's proportions (3.34:1) at 127 x 38, from y 3 to 41 over the cloth row, so its round niche stays round; the engine's own tension icon, glow and figure are parked.",
+  "sheet": "gdPlaque",
+  "size": [127, 38],
+  "gap": 6,
+  "y": 3,
+  "lanterns": {
+   "sheet": "gdLanterns",
+   "grid": [5, 2],
+   "size": [24, 30],
+   "at": [11, 4]
+  },
+  "figure": {
+   "at": [44, 4],
+   "w": 76,
+   "h": 30,
+   "face": "zin_gd_ink"
+  }
+ }
+}

@@ -1,0 +1,916 @@
+{
+ "land": "south_lands",
+ "source": "worker 3 for the South Lands lane (worker 6), 22 November 2026; south_lands.md sections 3, 5 and 6 for the realms",
+ "realms": {
+  "yawadhat": {
+   "advisors": [
+    {
+     "id": "zin_yawadhat_wahhu",
+     "name": "Wahhu, Keeper of the Springs",
+     "given": "Wahhu",
+     "office": "Keeper of the Springs",
+     "gender": "male",
+     "people": "men",
+     "born": 6740,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Keeps the roll of the oases along the buried river and which family may draw from which spring, as the keepers' line has since the Long Drying.",
+     "portrait": "A lean old man of the oases with a sun-cracked face and a white head-cloth, kneeling at a stone well-mouth with a rope in his hands.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_yawadhat_dhurru",
+     "name": "Dhurru, Reader of the Dunes",
+     "given": "Dhurru",
+     "office": "Reader of the Dunes",
+     "gender": "male",
+     "people": "men",
+     "born": 6752,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_weather_reader"
+     ],
+     "role": "Reads the dunes' walk and warns which spring the sand will bury next.",
+     "portrait": "A wiry man in a sand-coloured robe on a dune crest at dawn, one hand held flat against the wind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_yawadhat_sayyu",
+     "name": "Sayyu, Master of the Caravan Water",
+     "given": "Sayyu",
+     "office": "Master of the Caravan Water",
+     "gender": "male",
+     "people": "men",
+     "born": 6758,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Sells water to the caravans at the oases and keeps the price the same in a dry year, which is why they come back.",
+     "portrait": "A stout water-seller with a brass cup on a chain and a skin of water, palms and a well-house behind him.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_yawadhat_hassu",
+     "name": "Hassu of the Buried River",
+     "given": "Hassu",
+     "office": "Captain of the Spring Riders",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "desert_fox",
+      "cavalry_leader"
+     ],
+     "role": "Leads the riders who guard the springs from the dune clans who count them as theirs.",
+     "portrait": "A dark, sun-lined rider with a veil across his face and a long spear, on a camel against a white sky.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_yawadhat_tawwu",
+     "name": "Tawwu of Dhuwah",
+     "given": "Tawwu",
+     "office": "Warden of Dhuwah",
+     "gender": "male",
+     "people": "men",
+     "born": 6769,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 3,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the walls of the oasis town.",
+     "portrait": "A heavy guard in a quilted coat with a curved sword in a mud-brick gate.",
+     "canon": "P"
+    }
+   ]
+  },
+  "semmat": {
+   "advisors": [
+    {
+     "id": "zin_semmat_semmu",
+     "name": "Semmu, Master of the Blowers",
+     "given": "Semmu",
+     "office": "Master of the Blowers",
+     "gender": "male",
+     "people": "men",
+     "born": 6748,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Speaks for the glass-blowers' house and sells the South's glass to every caravan that comes down from the passes.",
+     "portrait": "A broad glass-blower with scarred hands and a long iron pipe, a glowing furnace mouth behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_semmat_bassu",
+     "name": "Bassu, Keeper of the Caravan Halls",
+     "given": "Bassu",
+     "office": "Keeper of the Caravan Halls",
+     "gender": "male",
+     "people": "men",
+     "born": 6755,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Keeps the halls where the caravans take their first water after the passes, and the tolls they pay for it.",
+     "portrait": "A thin, careful man in a white robe with a tally of knotted cords, camels resting in a courtyard behind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_semmat_shaddu",
+     "name": "Shaddu, Speaker to Miaed",
+     "given": "Shaddu",
+     "office": "Speaker to Miaed",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Goes up to Miaed's gorge-houses to argue down their tolls, every year, with gifts of glass.",
+     "portrait": "A soft-spoken envoy with a glass bowl wrapped in cloth, a gorge wall rising behind him.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_semmat_gabbu",
+     "name": "Gabbu of the White Dunes",
+     "given": "Gabbu",
+     "office": "Captain of the Caravan Guard",
+     "gender": "male",
+     "people": "men",
+     "born": 6762,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "desert_fox"
+     ],
+     "role": "Rides with the caravans down from the passes and drives off the raiders of the white dunes.",
+     "portrait": "A hard, sunburnt rider with glass beads in his beard and a bow, white dunes glaring behind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_semmat_lummu",
+     "name": "Lummu of Semmat",
+     "given": "Lummu",
+     "office": "Warden of the Furnaces",
+     "gender": "male",
+     "people": "men",
+     "born": 6771,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Keeps the city's guard at the furnace quarter.",
+     "portrait": "A young guard with a spear and a sooty face in a street of furnaces.",
+     "canon": "P"
+    }
+   ]
+  },
+  "wadduma": {
+   "advisors": [
+    {
+     "id": "zin_wadduma_nabbu",
+     "name": "Nabbu, Keeper of the River-Gold",
+     "given": "Nabbu",
+     "office": "Keeper of the River-Gold",
+     "gender": "male",
+     "people": "men",
+     "born": 6750,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Sells the river kingdom's gold to the sea traders, since the drowned kings may not touch salt water.",
+     "portrait": "A sleek harbour merchant with gold rings in his ears and a small chest of river-gold, sea-light on his face.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_wadduma_dawwu",
+     "name": "Dawwu, Master of the Harbour",
+     "given": "Dawwu",
+     "office": "Master of the Harbour",
+     "gender": "male",
+     "people": "men",
+     "born": 6744,
+     "slot": "navy_chief",
+     "traits": [
+      "zin_adv_master_of_ships"
+     ],
+     "role": "Keeps the harbour of the Iddun's mouth and the flood-drum that calls its ships home.",
+     "portrait": "A weathered harbour-master beside a great drum on a stone quay, river and sea meeting behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_wadduma_qammu",
+     "name": "Qammu, Speaker to Ommadu",
+     "given": "Qammu",
+     "office": "Speaker to Ommadu",
+     "gender": "male",
+     "people": "men",
+     "born": 6757,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Carries the harbour's word upriver to the drowned kings' court and keeps Ombarat's priests out of the harbour.",
+     "portrait": "A careful man in a river-blue robe with a reed staff, a river barge behind him.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_wadduma_barru",
+     "name": "Barru of the River Mouth",
+     "given": "Barru",
+     "office": "Captain of the Harbour Ships",
+     "gender": "male",
+     "people": "men",
+     "born": 6761,
+     "type": "navy_leader",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "maneuvering": 2,
+      "coordination": 2
+     },
+     "traits": [
+      "green_water_expert"
+     ],
+     "role": "Takes the harbour's ships out against the corsairs.",
+     "portrait": "A strong sea-captain in a short blue coat with a curved sword at a ship's rail.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_wadduma_nuddu",
+     "name": "Nuddu of the Quays",
+     "given": "Nuddu",
+     "office": "Captain of the Quay Guard",
+     "gender": "male",
+     "people": "men",
+     "born": 6770,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the quays and the drum-house.",
+     "portrait": "A broad guard with a spear and a drum-strap across his chest on a busy quay.",
+     "canon": "P"
+    }
+   ]
+  },
+  "ibbaru": {
+   "advisors": [
+    {
+     "id": "zin_ibbaru_bakku",
+     "name": "Bakku, Keeper of the Herds",
+     "given": "Bakku",
+     "office": "Keeper of the Herds",
+     "gender": "male",
+     "people": "men",
+     "born": 6749,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_treasurer"
+     ],
+     "role": "Counts the long-horned herds of the green rim and what they are worth in a drought.",
+     "portrait": "A tall, thin herdsman with a long staff and ochre on his arms, long-horned cattle behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_ibbaru_hammu",
+     "name": "Hammu, Speaker at the Wells",
+     "given": "Hammu",
+     "office": "Speaker at the Wells",
+     "gender": "male",
+     "people": "men",
+     "born": 6741,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_envoy"
+     ],
+     "role": "Argues with Tumo's wardens for grazing near the last wells, which their law forbids.",
+     "portrait": "A grave elder with a cattle-horn cup, standing at a well where wardens in grey robes wait.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_ibbaru_tummu",
+     "name": "Tummu, Reader of the Grass",
+     "given": "Tummu",
+     "office": "Reader of the Grass",
+     "gender": "male",
+     "people": "men",
+     "born": 6738,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_hedge_wise"
+     ],
+     "role": "Reads the grass and the sky for the drought, and the glow on the southern horizon.",
+     "portrait": "A wiry old man squatting in dry grass, a handful of it in his fingers, a red glow on the far horizon.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_ibbaru_dhabbu",
+     "name": "Dhabbu of the Long Horns",
+     "given": "Dhabbu",
+     "office": "Captain of the Herd-Riders",
+     "gender": "male",
+     "people": "men",
+     "born": 6762,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 3,
+      "defense": 1,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "cavalry_leader"
+     ],
+     "role": "Leads the herd-clans' riders when the clans must fight.",
+     "portrait": "A lean rider with a cattle-spear and a horned head-dress, dust behind him.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_ibbaru_ammu",
+     "name": "Ammu of the Rim",
+     "given": "Ammu",
+     "office": "Captain of the Rim",
+     "gender": "male",
+     "people": "men",
+     "born": 6773,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 2,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 2
+     },
+     "traits": [
+      "ranger"
+     ],
+     "role": "Keeps watch on the rim where the herds graze.",
+     "portrait": "A young herdsman with a sling and a short spear on a grassy rim.",
+     "canon": "P"
+    }
+   ]
+  },
+  "ussat": {
+   "advisors": [
+    {
+     "id": "zin_ussat_khellu",
+     "name": "Khellu, Keeper of the Thorn",
+     "given": "Khellu",
+     "office": "Keeper of the First Thorn",
+     "gender": "male",
+     "people": "men",
+     "born": 6737,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_hedge_wise"
+     ],
+     "role": "Keeps the oldest incense thorn and the craft of tapping it so the tree bleeds and does not die.",
+     "portrait": "An old man with resin-stained hands and a small knife, beside a twisted thorn tree on a red hillside.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_ussat_rabbu",
+     "name": "Rabbu, Master of the Pilgrim Road",
+     "given": "Rabbu",
+     "office": "Master of the Pilgrim Road",
+     "gender": "male",
+     "people": "men",
+     "born": 6754,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_road_warden"
+     ],
+     "role": "Keeps the road the pilgrims take south with the incense, and the Sunhot's custom on it.",
+     "portrait": "A dusty road-master with a staff and a pouch of resin, pilgrims on a hill road behind.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_ussat_yassu",
+     "name": "Yassu, Seller of Smoke",
+     "given": "Yassu",
+     "office": "Seller of the Smoke",
+     "gender": "male",
+     "people": "men",
+     "born": 6759,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Sells the incense to the Sunhot's sanctuaries and refuses Shindor's offers for the hills.",
+     "portrait": "A smooth merchant in a grey robe with a censer smoking at his side.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_ussat_sahhu",
+     "name": "Sahhu of the Red Cliffs",
+     "given": "Sahhu",
+     "office": "Captain of the Hill Clans",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 3,
+      "planning": 2,
+      "logistics": 2
+     },
+     "traits": [
+      "hill_fighter"
+     ],
+     "role": "Leads the hill clans along the red cliffs.",
+     "portrait": "A sun-dark hillman with a short bow and a resin-darkened cloak on a red cliff.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_ussat_hassu",
+     "name": "Hassu of the Thorn Groves",
+     "given": "Hassu",
+     "office": "Warden of the Groves",
+     "gender": "male",
+     "people": "men",
+     "born": 6774,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "ambusher"
+     ],
+     "role": "Keeps the thorn groves from blight-carriers and thieves.",
+     "portrait": "A young hillman with a spear crouched among thorn trees.",
+     "canon": "P"
+    }
+   ]
+  },
+  "zirqaal": {
+   "advisors": [],
+   "commanders": [
+    {
+     "id": "zin_zirqaal_zirru",
+     "name": "Zirru, the Wall of Wind",
+     "given": "Zirru",
+     "office": "The Wall of Wind",
+     "gender": "none",
+     "people": "zir",
+     "born": 3900,
+     "type": "corps_commander",
+     "skill": {
+      "level": 3,
+      "attack": 3,
+      "defense": 4,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "unyielding_defender",
+      "desert_fox"
+     ],
+     "role": "The wind that stands at the city's edge and lets the caravans by, or does not.",
+     "portrait": "A tall column of moving sand and wind with the shape of a man inside it, a buried palace roof beyond, no face.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_zirqaal_dhuzir",
+     "name": "Dhuzir, the Sand-Writer",
+     "given": "Dhuzir",
+     "office": "The Sand-Writer",
+     "gender": "none",
+     "people": "zir",
+     "born": 3900,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 3,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "ambusher"
+     ],
+     "role": "Writes the zir's answers in the sand at the wind's edge, and buries those who do not read them.",
+     "portrait": "A low whirl of sand drawing letters across a dune, the wind-wall rising behind it.",
+     "canon": "P"
+    }
+   ],
+   "note": "The zir keep no offices and give no counsel; they speak only in the sand. Two of them stand at the wall of wind where caravans ask leave, and the Wahatud read their names from the sand."
+  },
+  "hardfich": {
+   "people": "men",
+   "ruler": {
+    "name": "Forge-Master Dhakkuru",
+    "given": "Dhakkuru",
+    "gender": "male",
+    "bio": "Dhakkuru is the Forge-Master of Hardfich under the volcano, of the house of the lava's lip, whose smiths have tended the Hardtmuth Fire for generations.",
+    "canon": "P",
+    "house": "the house of the lava's lip"
+   },
+   "advisors": [
+    {
+     "id": "zin_hardfich_bassu",
+     "name": "Bassu, Master of the Gorge Trade",
+     "given": "Bassu",
+     "office": "Master of the Gorge Trade",
+     "gender": "male",
+     "people": "men",
+     "born": 6774,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Sells the forge-folk's blades down the gorge.",
+     "portrait": "A trader with soot in the creases of his face.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_hardfich_tawwu",
+     "name": "Tawwu, Keeper of the Fire",
+     "given": "Tawwu",
+     "office": "Keeper of the Fire",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_fire_speaker"
+     ],
+     "role": "Watches the volcano's moods and says when the forges must go cold.",
+     "portrait": "An old smith with burn-scarred hands.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_hardfich_gabbu",
+     "name": "Gabbu, Master of the Blades",
+     "given": "Gabbu",
+     "office": "Master of the Blades",
+     "gender": "male",
+     "people": "men",
+     "born": 6782,
+     "slot": "army_chief",
+     "traits": [
+      "zin_adv_quartermaster"
+     ],
+     "role": "Arms the gorge's men from the forges.",
+     "portrait": "A broad smith in a leather apron.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_hardfich_choreus",
+     "name": "Choreus, Captain of the Gorge",
+     "given": "Choreus",
+     "office": "Captain of the Gorge",
+     "gender": "male",
+     "people": "men",
+     "born": 6771,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "hill_fighter"
+     ],
+     "role": "Holds the narrow gorge below the forges.",
+     "portrait": "A scarred fighter with a forged blade.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_hardfich_wahhu",
+     "name": "Wahhu, Warden of the Lava Road",
+     "given": "Wahhu",
+     "office": "Warden of the Lava Road",
+     "gender": "male",
+     "people": "men",
+     "born": 6760,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine"
+     ],
+     "role": "Holds the only road up to the Fire.",
+     "portrait": "A hard-faced warden in blackened mail.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred cyclopes (answers 247, 253); today's court leaves with the barred people (roster v2 T3).",
+   "heir": {
+    "id": "zin_hardfich_dhakkesh",
+    "name": "Dhakkesh, heir of Hardfich",
+    "given": "Dhakkesh",
+    "house": "the house of the lava's lip",
+    "office": "Heir of Hardfich",
+    "gender": "male",
+    "people": "men",
+    "born": 6794,
+    "role": "The heir of the house of the lava's lip, raised to follow Dhakkuru.",
+    "portrait": "A young man of the house of the lava's lip.",
+    "canon": "P"
+   }
+  },
+  "selbaaz": {
+   "people": "men",
+   "ruler": {
+    "name": "Eyrie-Lord Baazuru",
+    "given": "Baazuru",
+    "gender": "male",
+    "bio": "Baazuru is the Eyrie-Lord of Selbaaz in the Hardtmuth's western foothills, of the eyrie of the gold eye, whose riders have flown the high eyrie for generations.",
+    "canon": "P",
+    "house": "the eyrie of the gold eye"
+   },
+   "advisors": [
+    {
+     "id": "zin_selbaaz_nurak",
+     "name": "Nurak, Keeper of the Bonds",
+     "given": "Nurak",
+     "office": "Keeper of the Bonds",
+     "gender": "male",
+     "people": "men",
+     "born": 6775,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_elder"
+     ],
+     "role": "Keeps the bonds of rider and bird in the eyrie.",
+     "portrait": "An old rider with a scarred forearm.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_selbaaz_sayyu",
+     "name": "Sayyu, Watcher of the Foothills",
+     "given": "Sayyu",
+     "office": "Watcher of the Foothills",
+     "gender": "male",
+     "people": "men",
+     "born": 6764,
+     "slot": "high_command",
+     "traits": [
+      "zin_adv_master_of_scouts"
+     ],
+     "role": "Flies the foothills to watch the plains.",
+     "portrait": "A lean rider in a wind-cloak.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_selbaaz_nael",
+     "name": "Nael, Master of the Eyrie's Trade",
+     "given": "Nael",
+     "office": "Master of the Eyrie's Trade",
+     "gender": "male",
+     "people": "men",
+     "born": 6753,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Trades the eyrie's feathers and eggs to the Hardtmuth towns.",
+     "portrait": "A trader with gold rings.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_selbaaz_norell",
+     "name": "Norell, First Rider of the Gold Eye",
+     "given": "Norell",
+     "office": "First Rider of the Gold Eye",
+     "gender": "male",
+     "people": "men",
+     "born": 6772,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 2,
+      "defense": 1,
+      "planning": 2,
+      "logistics": 1
+     },
+     "traits": [
+      "hill_fighter"
+     ],
+     "role": "Leads the riders who strike from above.",
+     "portrait": "A hard rider with braided feathers.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_selbaaz_yassu",
+     "name": "Yassu, Captain of the Foothill Ledges",
+     "given": "Yassu",
+     "office": "Captain of the Foothill Ledges",
+     "gender": "male",
+     "people": "men",
+     "born": 6761,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 2,
+      "planning": 1,
+      "logistics": 1
+     },
+     "traits": [
+      "trait_mountaineer"
+     ],
+     "role": "Holds the ledges below the eyrie.",
+     "portrait": "A climber with a short spear.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men in place of the barred eagle-headed roc riders (answers 247, 253); today's court leaves with the barred people (roster v2 T3).",
+   "heir": {
+    "id": "zin_selbaaz_baazen",
+    "name": "Baazen, heir of Selbaaz",
+    "given": "Baazen",
+    "house": "the eyrie of the gold eye",
+    "office": "Heir of Selbaaz",
+    "gender": "male",
+    "people": "men",
+    "born": 6794,
+    "role": "The heir of the eyrie of the gold eye, raised to follow Baazuru.",
+    "portrait": "A young man of the eyrie of the gold eye.",
+    "canon": "P"
+   }
+  },
+  "finingrenros": {
+   "people": "men",
+   "ruler": {
+    "name": "Spire-Lord Ennaru",
+    "given": "Ennaru",
+    "gender": "male",
+    "bio": "Ennaru of the house of the fork is Spire-Lord of Finingrenros and keeps the tallest watch-tower under the Hardtmuth Fire, from which the storm-watchers count the lightning and run to the strikes while the glass is warm.",
+    "canon": "P"
+   },
+   "advisors": [
+    {
+     "id": "zin_finingrenros_tassala",
+     "name": "Tassala, Mistress of the Glass Fields",
+     "given": "Tassala",
+     "office": "Mistress of the Glass Fields",
+     "gender": "female",
+     "people": "men",
+     "born": 6769,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_merchant_prince"
+     ],
+     "role": "Sells the forked glass to Semmat and the East as the clearest glass in the South.",
+     "portrait": "A woman with glass-scarred hands and a lot-stick of the harvest-houses.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_finingrenros_dhorran",
+     "name": "Dhorran, Counter of Lightning",
+     "given": "Dhorran",
+     "office": "Counter of Lightning",
+     "gender": "male",
+     "people": "men",
+     "born": 6763,
+     "slot": "theorist",
+     "traits": [
+      "zin_adv_weather_reader"
+     ],
+     "role": "Counts the lightning from the towers and says where the glass will form.",
+     "portrait": "An old watcher with a knotted counting-cord.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_finingrenros_qarrim",
+     "name": "Qarrim, Breaker of Forks",
+     "given": "Qarrim",
+     "office": "Breaker of Forks",
+     "gender": "male",
+     "people": "men",
+     "born": 6776,
+     "slot": "political_advisor",
+     "traits": [
+      "zin_adv_hedge_wise"
+     ],
+     "role": "Breaks a rising fork before it can walk, and carries the glass scar that proves it.",
+     "portrait": "A grim young man with a glass scar across both palms.",
+     "canon": "P"
+    }
+   ],
+   "commanders": [
+    {
+     "id": "zin_finingrenros_sahhad",
+     "name": "Sahhad, Captain of the Towers",
+     "given": "Sahhad",
+     "office": "Captain of the Towers",
+     "gender": "male",
+     "people": "men",
+     "born": 6765,
+     "type": "corps_commander",
+     "skill": {
+      "level": 2,
+      "attack": 1,
+      "defense": 2,
+      "planning": 2,
+      "logistics": 1
+     },
+     "traits": [
+      "defensive_doctrine",
+      "hill_fighter"
+     ],
+     "role": "Holds the forked spires and their watch-towers.",
+     "portrait": "A tall man in an ash-grey cloak with a long spear.",
+     "canon": "P"
+    },
+    {
+     "id": "zin_finingrenros_nurrek",
+     "name": "Nurrek, Warden of the Slope",
+     "given": "Nurrek",
+     "office": "Warden of the Slope",
+     "gender": "male",
+     "people": "men",
+     "born": 6772,
+     "type": "corps_commander",
+     "skill": {
+      "level": 1,
+      "attack": 1,
+      "defense": 1,
+      "planning": 1,
+      "logistics": 2
+     },
+     "traits": [
+      "desert_fox"
+     ],
+     "role": "Keeps the ash slope under the volcano, where storms come down black.",
+     "portrait": "A soot-streaked rider with a cloth over his face.",
+     "canon": "P"
+    }
+   ],
+   "note": "Returns with men, the storm-watchers of the forked spires, in place of the barred glass-born (the Hoolshiin; Lebshiin keeps the kind) (answer 299: one realm for each strange people; the realm file writes it so); today's court leaves with the barred people (roster v2 T3)."
+  }
+ }
+}

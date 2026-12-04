@@ -1,0 +1,41 @@
+{
+ "note": "Realms of the roster that hold no state at the start on purpose, each with its reason (map lane; tools/migrations/roster_state_assignment.mjs reads it). Their population target is 0. A member that is released in play keeps a history capital on the state it is released on (`releaseState`, its old seat); a realm folded away resolves no capital. A member folded into its crown is released in play; a realm folded away leaves the roster when the peoples lane removes it.",
+ "realms": {
+  "LEI": {
+   "why": "K143 and K162: Leimon starts inside Aenor and is released as a small realm in Aenor's fall.",
+   "releaseState": 745
+  },
+  "ARO": {
+   "why": "K143 and K162: Arcedor starts inside Aenor and is released as a small realm in Aenor's fall.",
+   "releaseState": 892
+  },
+  "IFO": {
+   "why": "K143 and K162: Infous starts inside Aenor and is released as a small realm in Aenor's fall.",
+   "releaseState": 656
+  },
+  "ERO": {
+   "why": "K143 and K162: Eronola starts inside Aenor and is released as a small realm in Aenor's fall.",
+   "releaseState": 939
+  },
+  "DOL": {
+   "why": "K178: Dolpar is held by Lerendor under the Lake Writ, 4A 1719; it starts without land and is released in play.",
+   "releaseState": 226
+  },
+  "MUS": {
+   "why": "K178: Mustnom is held by Lerendor under the road-rights of the southern hills, 4A 1722; it starts without land and is released in play.",
+   "releaseState": 322
+  },
+  "HRA": {
+   "why": "K178: Hrakbrund is held by Lerendor under the Gate Pledge of the High Gate, 4A 1727; it starts without land and is released in play.",
+   "releaseState": 221
+  },
+  "ISD": {
+   "why": "K178: Isdun is held by Lerendor under the Forest Writs over the Eagle Forest, 4A 1734; it starts without land and is released in play.",
+   "releaseState": 320
+  },
+  "DRN": {
+   "why": "K178: Dransel is held by Lerendor under the Forest Writs over the Swy Forest, 4A 1734; it starts without land and is released in play.",
+   "releaseState": 216
+  }
+ }
+}

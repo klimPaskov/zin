@@ -1,0 +1,3731 @@
+scripted_gui = {
+zin_council = {
+	context_type = player_context
+	window_name = "zin_council_window"
+	parent_window_token = top_bar
+	dirty = zin_ui_tick
+	ai_enabled = { always = no }
+	visible = {
+		zin_afrit_is_hub = yes
+		NOT = { has_global_flag = zin_afrit_dead }
+		has_country_flag = zin_ui_council_open
+	}
+	effects = {
+		zin_council_page_prev_click = {
+			if = {
+				limit = { check_variable = { zin_ui_page > 0 } }
+				subtract_from_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_page_next_click = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			if = {
+				limit = { check_variable = { zin_ui_page < zin_ui_last } }
+				add_to_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_click = {
+			set_variable = { zin_ui_tab = 1 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_click = {
+			set_variable = { zin_ui_tab = 2 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_click = {
+			set_variable = { zin_ui_tab = 3 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_click = {
+			set_variable = { zin_ui_tab = 4 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_close_click = {
+			clr_country_flag = zin_ui_council_open
+		}
+	}
+	triggers = {
+		zin_council_veil_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_veil_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_mark_1_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_plot_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_veil_note_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_seats_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_graces_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_necklace }
+		}
+		zin_council_art_ring_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_ring_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_ring }
+		}
+		zin_council_art_crown_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_crown_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_crown }
+		}
+		zin_council_art_bracelet_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_bracelet_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_bracelet }
+		}
+		zin_council_houses_n_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_1_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_2_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_3_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_4_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_5_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_6_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_page_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_next_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_click_enabled = {
+			check_variable = { zin_ui_page > 0 }
+		}
+		zin_council_page_next_click_enabled = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			check_variable = { zin_ui_page < zin_ui_last }
+		}
+		zin_council_tab_1_visible = {
+			NOT = { check_variable = { zin_ui_tab = 1 } }
+		}
+		zin_council_tab_1_on_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_tab_2_visible = {
+			NOT = { check_variable = { zin_ui_tab = 2 } }
+		}
+		zin_council_tab_2_on_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_tab_3_visible = {
+			NOT = { check_variable = { zin_ui_tab = 3 } }
+		}
+		zin_council_tab_3_on_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_tab_4_visible = {
+			NOT = { check_variable = { zin_ui_tab = 4 } }
+		}
+		zin_council_tab_4_on_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+	}
+	properties = {
+		zin_council_veil_meter_fill = {
+			x = zin_ui_veil_fill
+		}
+		zin_council_plot_meter_fill = {
+			x = zin_ui_plot_fill
+		}
+		zin_council_seat_seals_meter_fill = {
+			x = zin_ui_seat_seals_fill
+		}
+		zin_council_seat_censers_meter_fill = {
+			x = zin_ui_seat_censers_fill
+		}
+		zin_council_seat_whispers_meter_fill = {
+			x = zin_ui_seat_whispers_fill
+		}
+		zin_council_seat_relics_meter_fill = {
+			x = zin_ui_seat_relics_fill
+		}
+	}
+}
+	zin_council_over_politics_tab = {
+	context_type = player_context
+	window_name = "zin_council_window"
+	parent_window_token = politics_tab
+	dirty = zin_ui_tick
+	ai_enabled = { always = no }
+	visible = {
+		zin_afrit_is_hub = yes
+		NOT = { has_global_flag = zin_afrit_dead }
+		has_country_flag = zin_ui_council_open
+	}
+	effects = {
+		zin_council_page_prev_click = {
+			if = {
+				limit = { check_variable = { zin_ui_page > 0 } }
+				subtract_from_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_page_next_click = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			if = {
+				limit = { check_variable = { zin_ui_page < zin_ui_last } }
+				add_to_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_click = {
+			set_variable = { zin_ui_tab = 1 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_click = {
+			set_variable = { zin_ui_tab = 2 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_click = {
+			set_variable = { zin_ui_tab = 3 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_click = {
+			set_variable = { zin_ui_tab = 4 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_close_click = {
+			clr_country_flag = zin_ui_council_open
+		}
+	}
+	triggers = {
+		zin_council_veil_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_veil_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_mark_1_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_plot_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_veil_note_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_seats_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_graces_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_necklace }
+		}
+		zin_council_art_ring_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_ring_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_ring }
+		}
+		zin_council_art_crown_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_crown_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_crown }
+		}
+		zin_council_art_bracelet_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_bracelet_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_bracelet }
+		}
+		zin_council_houses_n_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_1_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_2_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_3_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_4_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_5_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_6_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_page_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_next_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_click_enabled = {
+			check_variable = { zin_ui_page > 0 }
+		}
+		zin_council_page_next_click_enabled = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			check_variable = { zin_ui_page < zin_ui_last }
+		}
+		zin_council_tab_1_visible = {
+			NOT = { check_variable = { zin_ui_tab = 1 } }
+		}
+		zin_council_tab_1_on_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_tab_2_visible = {
+			NOT = { check_variable = { zin_ui_tab = 2 } }
+		}
+		zin_council_tab_2_on_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_tab_3_visible = {
+			NOT = { check_variable = { zin_ui_tab = 3 } }
+		}
+		zin_council_tab_3_on_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_tab_4_visible = {
+			NOT = { check_variable = { zin_ui_tab = 4 } }
+		}
+		zin_council_tab_4_on_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+	}
+	properties = {
+		zin_council_veil_meter_fill = {
+			x = zin_ui_veil_fill
+		}
+		zin_council_plot_meter_fill = {
+			x = zin_ui_plot_fill
+		}
+		zin_council_seat_seals_meter_fill = {
+			x = zin_ui_seat_seals_fill
+		}
+		zin_council_seat_censers_meter_fill = {
+			x = zin_ui_seat_censers_fill
+		}
+		zin_council_seat_whispers_meter_fill = {
+			x = zin_ui_seat_whispers_fill
+		}
+		zin_council_seat_relics_meter_fill = {
+			x = zin_ui_seat_relics_fill
+		}
+	}
+}
+	zin_council_over_national_focus = {
+	context_type = player_context
+	window_name = "zin_council_window"
+	parent_window_token = national_focus
+	dirty = zin_ui_tick
+	ai_enabled = { always = no }
+	visible = {
+		zin_afrit_is_hub = yes
+		NOT = { has_global_flag = zin_afrit_dead }
+		has_country_flag = zin_ui_council_open
+	}
+	effects = {
+		zin_council_page_prev_click = {
+			if = {
+				limit = { check_variable = { zin_ui_page > 0 } }
+				subtract_from_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_page_next_click = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			if = {
+				limit = { check_variable = { zin_ui_page < zin_ui_last } }
+				add_to_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_click = {
+			set_variable = { zin_ui_tab = 1 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_click = {
+			set_variable = { zin_ui_tab = 2 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_click = {
+			set_variable = { zin_ui_tab = 3 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_click = {
+			set_variable = { zin_ui_tab = 4 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_close_click = {
+			clr_country_flag = zin_ui_council_open
+		}
+	}
+	triggers = {
+		zin_council_veil_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_veil_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_mark_1_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_plot_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_veil_note_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_seats_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_graces_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_necklace }
+		}
+		zin_council_art_ring_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_ring_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_ring }
+		}
+		zin_council_art_crown_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_crown_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_crown }
+		}
+		zin_council_art_bracelet_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_bracelet_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_bracelet }
+		}
+		zin_council_houses_n_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_1_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_2_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_3_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_4_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_5_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_6_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_page_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_next_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_click_enabled = {
+			check_variable = { zin_ui_page > 0 }
+		}
+		zin_council_page_next_click_enabled = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			check_variable = { zin_ui_page < zin_ui_last }
+		}
+		zin_council_tab_1_visible = {
+			NOT = { check_variable = { zin_ui_tab = 1 } }
+		}
+		zin_council_tab_1_on_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_tab_2_visible = {
+			NOT = { check_variable = { zin_ui_tab = 2 } }
+		}
+		zin_council_tab_2_on_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_tab_3_visible = {
+			NOT = { check_variable = { zin_ui_tab = 3 } }
+		}
+		zin_council_tab_3_on_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_tab_4_visible = {
+			NOT = { check_variable = { zin_ui_tab = 4 } }
+		}
+		zin_council_tab_4_on_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+	}
+	properties = {
+		zin_council_veil_meter_fill = {
+			x = zin_ui_veil_fill
+		}
+		zin_council_plot_meter_fill = {
+			x = zin_ui_plot_fill
+		}
+		zin_council_seat_seals_meter_fill = {
+			x = zin_ui_seat_seals_fill
+		}
+		zin_council_seat_censers_meter_fill = {
+			x = zin_ui_seat_censers_fill
+		}
+		zin_council_seat_whispers_meter_fill = {
+			x = zin_ui_seat_whispers_fill
+		}
+		zin_council_seat_relics_meter_fill = {
+			x = zin_ui_seat_relics_fill
+		}
+	}
+}
+	zin_council_over_technology_tab = {
+	context_type = player_context
+	window_name = "zin_council_window"
+	parent_window_token = technology_tab
+	dirty = zin_ui_tick
+	ai_enabled = { always = no }
+	visible = {
+		zin_afrit_is_hub = yes
+		NOT = { has_global_flag = zin_afrit_dead }
+		has_country_flag = zin_ui_council_open
+	}
+	effects = {
+		zin_council_page_prev_click = {
+			if = {
+				limit = { check_variable = { zin_ui_page > 0 } }
+				subtract_from_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_page_next_click = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			if = {
+				limit = { check_variable = { zin_ui_page < zin_ui_last } }
+				add_to_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_click = {
+			set_variable = { zin_ui_tab = 1 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_click = {
+			set_variable = { zin_ui_tab = 2 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_click = {
+			set_variable = { zin_ui_tab = 3 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_click = {
+			set_variable = { zin_ui_tab = 4 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_close_click = {
+			clr_country_flag = zin_ui_council_open
+		}
+	}
+	triggers = {
+		zin_council_veil_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_veil_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_mark_1_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_plot_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_veil_note_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_seats_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_graces_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_necklace }
+		}
+		zin_council_art_ring_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_ring_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_ring }
+		}
+		zin_council_art_crown_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_crown_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_crown }
+		}
+		zin_council_art_bracelet_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_bracelet_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_bracelet }
+		}
+		zin_council_houses_n_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_1_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_2_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_3_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_4_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_5_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_6_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_page_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_next_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_click_enabled = {
+			check_variable = { zin_ui_page > 0 }
+		}
+		zin_council_page_next_click_enabled = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			check_variable = { zin_ui_page < zin_ui_last }
+		}
+		zin_council_tab_1_visible = {
+			NOT = { check_variable = { zin_ui_tab = 1 } }
+		}
+		zin_council_tab_1_on_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_tab_2_visible = {
+			NOT = { check_variable = { zin_ui_tab = 2 } }
+		}
+		zin_council_tab_2_on_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_tab_3_visible = {
+			NOT = { check_variable = { zin_ui_tab = 3 } }
+		}
+		zin_council_tab_3_on_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_tab_4_visible = {
+			NOT = { check_variable = { zin_ui_tab = 4 } }
+		}
+		zin_council_tab_4_on_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+	}
+	properties = {
+		zin_council_veil_meter_fill = {
+			x = zin_ui_veil_fill
+		}
+		zin_council_plot_meter_fill = {
+			x = zin_ui_plot_fill
+		}
+		zin_council_seat_seals_meter_fill = {
+			x = zin_ui_seat_seals_fill
+		}
+		zin_council_seat_censers_meter_fill = {
+			x = zin_ui_seat_censers_fill
+		}
+		zin_council_seat_whispers_meter_fill = {
+			x = zin_ui_seat_whispers_fill
+		}
+		zin_council_seat_relics_meter_fill = {
+			x = zin_ui_seat_relics_fill
+		}
+	}
+}
+	zin_council_over_diplomacy_tab = {
+	context_type = player_context
+	window_name = "zin_council_window"
+	parent_window_token = diplomacy_tab
+	dirty = zin_ui_tick
+	ai_enabled = { always = no }
+	visible = {
+		zin_afrit_is_hub = yes
+		NOT = { has_global_flag = zin_afrit_dead }
+		has_country_flag = zin_ui_council_open
+	}
+	effects = {
+		zin_council_page_prev_click = {
+			if = {
+				limit = { check_variable = { zin_ui_page > 0 } }
+				subtract_from_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_page_next_click = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			if = {
+				limit = { check_variable = { zin_ui_page < zin_ui_last } }
+				add_to_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_click = {
+			set_variable = { zin_ui_tab = 1 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_click = {
+			set_variable = { zin_ui_tab = 2 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_click = {
+			set_variable = { zin_ui_tab = 3 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_click = {
+			set_variable = { zin_ui_tab = 4 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_close_click = {
+			clr_country_flag = zin_ui_council_open
+		}
+	}
+	triggers = {
+		zin_council_veil_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_veil_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_mark_1_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_plot_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_veil_note_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_seats_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_graces_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_necklace }
+		}
+		zin_council_art_ring_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_ring_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_ring }
+		}
+		zin_council_art_crown_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_crown_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_crown }
+		}
+		zin_council_art_bracelet_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_bracelet_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_bracelet }
+		}
+		zin_council_houses_n_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_1_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_2_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_3_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_4_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_5_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_6_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_page_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_next_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_click_enabled = {
+			check_variable = { zin_ui_page > 0 }
+		}
+		zin_council_page_next_click_enabled = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			check_variable = { zin_ui_page < zin_ui_last }
+		}
+		zin_council_tab_1_visible = {
+			NOT = { check_variable = { zin_ui_tab = 1 } }
+		}
+		zin_council_tab_1_on_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_tab_2_visible = {
+			NOT = { check_variable = { zin_ui_tab = 2 } }
+		}
+		zin_council_tab_2_on_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_tab_3_visible = {
+			NOT = { check_variable = { zin_ui_tab = 3 } }
+		}
+		zin_council_tab_3_on_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_tab_4_visible = {
+			NOT = { check_variable = { zin_ui_tab = 4 } }
+		}
+		zin_council_tab_4_on_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+	}
+	properties = {
+		zin_council_veil_meter_fill = {
+			x = zin_ui_veil_fill
+		}
+		zin_council_plot_meter_fill = {
+			x = zin_ui_plot_fill
+		}
+		zin_council_seat_seals_meter_fill = {
+			x = zin_ui_seat_seals_fill
+		}
+		zin_council_seat_censers_meter_fill = {
+			x = zin_ui_seat_censers_fill
+		}
+		zin_council_seat_whispers_meter_fill = {
+			x = zin_ui_seat_whispers_fill
+		}
+		zin_council_seat_relics_meter_fill = {
+			x = zin_ui_seat_relics_fill
+		}
+	}
+}
+	zin_council_over_trade_tab = {
+	context_type = player_context
+	window_name = "zin_council_window"
+	parent_window_token = trade_tab
+	dirty = zin_ui_tick
+	ai_enabled = { always = no }
+	visible = {
+		zin_afrit_is_hub = yes
+		NOT = { has_global_flag = zin_afrit_dead }
+		has_country_flag = zin_ui_council_open
+	}
+	effects = {
+		zin_council_page_prev_click = {
+			if = {
+				limit = { check_variable = { zin_ui_page > 0 } }
+				subtract_from_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_page_next_click = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			if = {
+				limit = { check_variable = { zin_ui_page < zin_ui_last } }
+				add_to_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_click = {
+			set_variable = { zin_ui_tab = 1 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_click = {
+			set_variable = { zin_ui_tab = 2 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_click = {
+			set_variable = { zin_ui_tab = 3 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_click = {
+			set_variable = { zin_ui_tab = 4 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_close_click = {
+			clr_country_flag = zin_ui_council_open
+		}
+	}
+	triggers = {
+		zin_council_veil_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_veil_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_mark_1_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_plot_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_veil_note_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_seats_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_graces_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_necklace }
+		}
+		zin_council_art_ring_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_ring_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_ring }
+		}
+		zin_council_art_crown_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_crown_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_crown }
+		}
+		zin_council_art_bracelet_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_bracelet_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_bracelet }
+		}
+		zin_council_houses_n_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_1_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_2_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_3_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_4_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_5_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_6_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_page_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_next_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_click_enabled = {
+			check_variable = { zin_ui_page > 0 }
+		}
+		zin_council_page_next_click_enabled = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			check_variable = { zin_ui_page < zin_ui_last }
+		}
+		zin_council_tab_1_visible = {
+			NOT = { check_variable = { zin_ui_tab = 1 } }
+		}
+		zin_council_tab_1_on_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_tab_2_visible = {
+			NOT = { check_variable = { zin_ui_tab = 2 } }
+		}
+		zin_council_tab_2_on_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_tab_3_visible = {
+			NOT = { check_variable = { zin_ui_tab = 3 } }
+		}
+		zin_council_tab_3_on_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_tab_4_visible = {
+			NOT = { check_variable = { zin_ui_tab = 4 } }
+		}
+		zin_council_tab_4_on_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+	}
+	properties = {
+		zin_council_veil_meter_fill = {
+			x = zin_ui_veil_fill
+		}
+		zin_council_plot_meter_fill = {
+			x = zin_ui_plot_fill
+		}
+		zin_council_seat_seals_meter_fill = {
+			x = zin_ui_seat_seals_fill
+		}
+		zin_council_seat_censers_meter_fill = {
+			x = zin_ui_seat_censers_fill
+		}
+		zin_council_seat_whispers_meter_fill = {
+			x = zin_ui_seat_whispers_fill
+		}
+		zin_council_seat_relics_meter_fill = {
+			x = zin_ui_seat_relics_fill
+		}
+	}
+}
+	zin_council_over_construction_tab = {
+	context_type = player_context
+	window_name = "zin_council_window"
+	parent_window_token = construction_tab
+	dirty = zin_ui_tick
+	ai_enabled = { always = no }
+	visible = {
+		zin_afrit_is_hub = yes
+		NOT = { has_global_flag = zin_afrit_dead }
+		has_country_flag = zin_ui_council_open
+	}
+	effects = {
+		zin_council_page_prev_click = {
+			if = {
+				limit = { check_variable = { zin_ui_page > 0 } }
+				subtract_from_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_page_next_click = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			if = {
+				limit = { check_variable = { zin_ui_page < zin_ui_last } }
+				add_to_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_click = {
+			set_variable = { zin_ui_tab = 1 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_click = {
+			set_variable = { zin_ui_tab = 2 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_click = {
+			set_variable = { zin_ui_tab = 3 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_click = {
+			set_variable = { zin_ui_tab = 4 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_close_click = {
+			clr_country_flag = zin_ui_council_open
+		}
+	}
+	triggers = {
+		zin_council_veil_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_veil_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_mark_1_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_plot_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_veil_note_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_seats_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_graces_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_necklace }
+		}
+		zin_council_art_ring_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_ring_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_ring }
+		}
+		zin_council_art_crown_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_crown_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_crown }
+		}
+		zin_council_art_bracelet_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_bracelet_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_bracelet }
+		}
+		zin_council_houses_n_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_1_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_2_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_3_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_4_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_5_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_6_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_page_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_next_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_click_enabled = {
+			check_variable = { zin_ui_page > 0 }
+		}
+		zin_council_page_next_click_enabled = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			check_variable = { zin_ui_page < zin_ui_last }
+		}
+		zin_council_tab_1_visible = {
+			NOT = { check_variable = { zin_ui_tab = 1 } }
+		}
+		zin_council_tab_1_on_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_tab_2_visible = {
+			NOT = { check_variable = { zin_ui_tab = 2 } }
+		}
+		zin_council_tab_2_on_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_tab_3_visible = {
+			NOT = { check_variable = { zin_ui_tab = 3 } }
+		}
+		zin_council_tab_3_on_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_tab_4_visible = {
+			NOT = { check_variable = { zin_ui_tab = 4 } }
+		}
+		zin_council_tab_4_on_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+	}
+	properties = {
+		zin_council_veil_meter_fill = {
+			x = zin_ui_veil_fill
+		}
+		zin_council_plot_meter_fill = {
+			x = zin_ui_plot_fill
+		}
+		zin_council_seat_seals_meter_fill = {
+			x = zin_ui_seat_seals_fill
+		}
+		zin_council_seat_censers_meter_fill = {
+			x = zin_ui_seat_censers_fill
+		}
+		zin_council_seat_whispers_meter_fill = {
+			x = zin_ui_seat_whispers_fill
+		}
+		zin_council_seat_relics_meter_fill = {
+			x = zin_ui_seat_relics_fill
+		}
+	}
+}
+	zin_council_over_production_tab = {
+	context_type = player_context
+	window_name = "zin_council_window"
+	parent_window_token = production_tab
+	dirty = zin_ui_tick
+	ai_enabled = { always = no }
+	visible = {
+		zin_afrit_is_hub = yes
+		NOT = { has_global_flag = zin_afrit_dead }
+		has_country_flag = zin_ui_council_open
+	}
+	effects = {
+		zin_council_page_prev_click = {
+			if = {
+				limit = { check_variable = { zin_ui_page > 0 } }
+				subtract_from_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_page_next_click = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			if = {
+				limit = { check_variable = { zin_ui_page < zin_ui_last } }
+				add_to_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_click = {
+			set_variable = { zin_ui_tab = 1 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_click = {
+			set_variable = { zin_ui_tab = 2 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_click = {
+			set_variable = { zin_ui_tab = 3 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_click = {
+			set_variable = { zin_ui_tab = 4 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_close_click = {
+			clr_country_flag = zin_ui_council_open
+		}
+	}
+	triggers = {
+		zin_council_veil_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_veil_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_mark_1_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_plot_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_veil_note_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_seats_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_graces_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_necklace }
+		}
+		zin_council_art_ring_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_ring_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_ring }
+		}
+		zin_council_art_crown_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_crown_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_crown }
+		}
+		zin_council_art_bracelet_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_bracelet_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_bracelet }
+		}
+		zin_council_houses_n_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_1_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_2_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_3_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_4_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_5_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_6_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_page_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_next_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_click_enabled = {
+			check_variable = { zin_ui_page > 0 }
+		}
+		zin_council_page_next_click_enabled = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			check_variable = { zin_ui_page < zin_ui_last }
+		}
+		zin_council_tab_1_visible = {
+			NOT = { check_variable = { zin_ui_tab = 1 } }
+		}
+		zin_council_tab_1_on_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_tab_2_visible = {
+			NOT = { check_variable = { zin_ui_tab = 2 } }
+		}
+		zin_council_tab_2_on_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_tab_3_visible = {
+			NOT = { check_variable = { zin_ui_tab = 3 } }
+		}
+		zin_council_tab_3_on_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_tab_4_visible = {
+			NOT = { check_variable = { zin_ui_tab = 4 } }
+		}
+		zin_council_tab_4_on_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+	}
+	properties = {
+		zin_council_veil_meter_fill = {
+			x = zin_ui_veil_fill
+		}
+		zin_council_plot_meter_fill = {
+			x = zin_ui_plot_fill
+		}
+		zin_council_seat_seals_meter_fill = {
+			x = zin_ui_seat_seals_fill
+		}
+		zin_council_seat_censers_meter_fill = {
+			x = zin_ui_seat_censers_fill
+		}
+		zin_council_seat_whispers_meter_fill = {
+			x = zin_ui_seat_whispers_fill
+		}
+		zin_council_seat_relics_meter_fill = {
+			x = zin_ui_seat_relics_fill
+		}
+	}
+}
+	zin_council_over_deployment_tab = {
+	context_type = player_context
+	window_name = "zin_council_window"
+	parent_window_token = deployment_tab
+	dirty = zin_ui_tick
+	ai_enabled = { always = no }
+	visible = {
+		zin_afrit_is_hub = yes
+		NOT = { has_global_flag = zin_afrit_dead }
+		has_country_flag = zin_ui_council_open
+	}
+	effects = {
+		zin_council_page_prev_click = {
+			if = {
+				limit = { check_variable = { zin_ui_page > 0 } }
+				subtract_from_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_page_next_click = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			if = {
+				limit = { check_variable = { zin_ui_page < zin_ui_last } }
+				add_to_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_click = {
+			set_variable = { zin_ui_tab = 1 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_click = {
+			set_variable = { zin_ui_tab = 2 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_click = {
+			set_variable = { zin_ui_tab = 3 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_click = {
+			set_variable = { zin_ui_tab = 4 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_close_click = {
+			clr_country_flag = zin_ui_council_open
+		}
+	}
+	triggers = {
+		zin_council_veil_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_veil_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_mark_1_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_plot_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_veil_note_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_seats_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_graces_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_necklace }
+		}
+		zin_council_art_ring_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_ring_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_ring }
+		}
+		zin_council_art_crown_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_crown_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_crown }
+		}
+		zin_council_art_bracelet_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_bracelet_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_bracelet }
+		}
+		zin_council_houses_n_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_1_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_2_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_3_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_4_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_5_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_6_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_page_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_next_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_click_enabled = {
+			check_variable = { zin_ui_page > 0 }
+		}
+		zin_council_page_next_click_enabled = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			check_variable = { zin_ui_page < zin_ui_last }
+		}
+		zin_council_tab_1_visible = {
+			NOT = { check_variable = { zin_ui_tab = 1 } }
+		}
+		zin_council_tab_1_on_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_tab_2_visible = {
+			NOT = { check_variable = { zin_ui_tab = 2 } }
+		}
+		zin_council_tab_2_on_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_tab_3_visible = {
+			NOT = { check_variable = { zin_ui_tab = 3 } }
+		}
+		zin_council_tab_3_on_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_tab_4_visible = {
+			NOT = { check_variable = { zin_ui_tab = 4 } }
+		}
+		zin_council_tab_4_on_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+	}
+	properties = {
+		zin_council_veil_meter_fill = {
+			x = zin_ui_veil_fill
+		}
+		zin_council_plot_meter_fill = {
+			x = zin_ui_plot_fill
+		}
+		zin_council_seat_seals_meter_fill = {
+			x = zin_ui_seat_seals_fill
+		}
+		zin_council_seat_censers_meter_fill = {
+			x = zin_ui_seat_censers_fill
+		}
+		zin_council_seat_whispers_meter_fill = {
+			x = zin_ui_seat_whispers_fill
+		}
+		zin_council_seat_relics_meter_fill = {
+			x = zin_ui_seat_relics_fill
+		}
+	}
+}
+	zin_council_over_logistics_tab = {
+	context_type = player_context
+	window_name = "zin_council_window"
+	parent_window_token = logistics_tab
+	dirty = zin_ui_tick
+	ai_enabled = { always = no }
+	visible = {
+		zin_afrit_is_hub = yes
+		NOT = { has_global_flag = zin_afrit_dead }
+		has_country_flag = zin_ui_council_open
+	}
+	effects = {
+		zin_council_page_prev_click = {
+			if = {
+				limit = { check_variable = { zin_ui_page > 0 } }
+				subtract_from_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_page_next_click = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			if = {
+				limit = { check_variable = { zin_ui_page < zin_ui_last } }
+				add_to_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_click = {
+			set_variable = { zin_ui_tab = 1 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_click = {
+			set_variable = { zin_ui_tab = 2 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_click = {
+			set_variable = { zin_ui_tab = 3 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_click = {
+			set_variable = { zin_ui_tab = 4 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_close_click = {
+			clr_country_flag = zin_ui_council_open
+		}
+	}
+	triggers = {
+		zin_council_veil_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_veil_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_mark_1_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_plot_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_veil_note_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_seats_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_graces_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_necklace }
+		}
+		zin_council_art_ring_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_ring_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_ring }
+		}
+		zin_council_art_crown_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_crown_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_crown }
+		}
+		zin_council_art_bracelet_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_bracelet_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_bracelet }
+		}
+		zin_council_houses_n_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_1_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_2_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_3_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_4_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_5_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_6_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_page_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_next_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_click_enabled = {
+			check_variable = { zin_ui_page > 0 }
+		}
+		zin_council_page_next_click_enabled = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			check_variable = { zin_ui_page < zin_ui_last }
+		}
+		zin_council_tab_1_visible = {
+			NOT = { check_variable = { zin_ui_tab = 1 } }
+		}
+		zin_council_tab_1_on_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_tab_2_visible = {
+			NOT = { check_variable = { zin_ui_tab = 2 } }
+		}
+		zin_council_tab_2_on_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_tab_3_visible = {
+			NOT = { check_variable = { zin_ui_tab = 3 } }
+		}
+		zin_council_tab_3_on_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_tab_4_visible = {
+			NOT = { check_variable = { zin_ui_tab = 4 } }
+		}
+		zin_council_tab_4_on_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+	}
+	properties = {
+		zin_council_veil_meter_fill = {
+			x = zin_ui_veil_fill
+		}
+		zin_council_plot_meter_fill = {
+			x = zin_ui_plot_fill
+		}
+		zin_council_seat_seals_meter_fill = {
+			x = zin_ui_seat_seals_fill
+		}
+		zin_council_seat_censers_meter_fill = {
+			x = zin_ui_seat_censers_fill
+		}
+		zin_council_seat_whispers_meter_fill = {
+			x = zin_ui_seat_whispers_fill
+		}
+		zin_council_seat_relics_meter_fill = {
+			x = zin_ui_seat_relics_fill
+		}
+	}
+}
+	zin_council_over_decision_tab = {
+	context_type = player_context
+	window_name = "zin_council_window"
+	parent_window_token = decision_tab
+	dirty = zin_ui_tick
+	ai_enabled = { always = no }
+	visible = {
+		zin_afrit_is_hub = yes
+		NOT = { has_global_flag = zin_afrit_dead }
+		has_country_flag = zin_ui_council_open
+	}
+	effects = {
+		zin_council_page_prev_click = {
+			if = {
+				limit = { check_variable = { zin_ui_page > 0 } }
+				subtract_from_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_page_next_click = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			if = {
+				limit = { check_variable = { zin_ui_page < zin_ui_last } }
+				add_to_variable = { zin_ui_page = 1 }
+			}
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_click = {
+			set_variable = { zin_ui_tab = 1 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_1_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_click = {
+			set_variable = { zin_ui_tab = 2 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_2_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_click = {
+			set_variable = { zin_ui_tab = 3 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_3_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_click = {
+			set_variable = { zin_ui_tab = 4 }
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_tab_4_on_click = {
+			set_variable = { zin_ui_page = 0 }
+			zin_afrit_ui_refresh = yes
+		}
+		zin_council_close_click = {
+			clr_country_flag = zin_ui_council_open
+		}
+	}
+	triggers = {
+		zin_council_veil_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_veil_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_veil_meter_mark_1_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			zin_afrit_secret_kept = yes
+		}
+		zin_council_plot_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_plot_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 1 }
+			NOT = { has_global_flag = zin_golden_king_dead }
+		}
+		zin_council_veil_note_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_seats_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_seals_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_censers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_whispers_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_groove_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_seat_relics_meter_fill_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_graces_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_necklace_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_necklace }
+		}
+		zin_council_art_ring_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_ring_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_ring }
+		}
+		zin_council_art_crown_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_crown_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_crown }
+		}
+		zin_council_art_bracelet_t_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_art_bracelet_visible = {
+			check_variable = { zin_ui_tab = 3 }
+			NOT = { has_global_flag = zin_afrit_lost_bracelet }
+		}
+		zin_council_houses_n_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_head_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+		zin_council_houses_1_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_1_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 0 }
+		}
+		zin_council_houses_2_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_2_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 1 }
+		}
+		zin_council_houses_3_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_3_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 2 }
+		}
+		zin_council_houses_4_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_4_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 3 }
+		}
+		zin_council_houses_5_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_5_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 4 }
+		}
+		zin_council_houses_6_1_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_2_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_houses_6_3_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_rows_shown > 5 }
+		}
+		zin_council_page_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_next_visible = {
+			check_variable = { zin_ui_tab = 4 }
+			check_variable = { zin_ui_pages > 1 }
+		}
+		zin_council_page_prev_click_enabled = {
+			check_variable = { zin_ui_page > 0 }
+		}
+		zin_council_page_next_click_enabled = {
+			set_temp_variable = { zin_ui_last = zin_ui_pages }
+			subtract_from_temp_variable = { zin_ui_last = 1 }
+			check_variable = { zin_ui_page < zin_ui_last }
+		}
+		zin_council_tab_1_visible = {
+			NOT = { check_variable = { zin_ui_tab = 1 } }
+		}
+		zin_council_tab_1_on_visible = {
+			check_variable = { zin_ui_tab = 1 }
+		}
+		zin_council_tab_2_visible = {
+			NOT = { check_variable = { zin_ui_tab = 2 } }
+		}
+		zin_council_tab_2_on_visible = {
+			check_variable = { zin_ui_tab = 2 }
+		}
+		zin_council_tab_3_visible = {
+			NOT = { check_variable = { zin_ui_tab = 3 } }
+		}
+		zin_council_tab_3_on_visible = {
+			check_variable = { zin_ui_tab = 3 }
+		}
+		zin_council_tab_4_visible = {
+			NOT = { check_variable = { zin_ui_tab = 4 } }
+		}
+		zin_council_tab_4_on_visible = {
+			check_variable = { zin_ui_tab = 4 }
+		}
+	}
+	properties = {
+		zin_council_veil_meter_fill = {
+			x = zin_ui_veil_fill
+		}
+		zin_council_plot_meter_fill = {
+			x = zin_ui_plot_fill
+		}
+		zin_council_seat_seals_meter_fill = {
+			x = zin_ui_seat_seals_fill
+		}
+		zin_council_seat_censers_meter_fill = {
+			x = zin_ui_seat_censers_fill
+		}
+		zin_council_seat_whispers_meter_fill = {
+			x = zin_ui_seat_whispers_fill
+		}
+		zin_council_seat_relics_meter_fill = {
+			x = zin_ui_seat_relics_fill
+		}
+	}
+}
+}

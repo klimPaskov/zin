@@ -1,0 +1,22 @@
+capture steps after write A (K212): written by commands.py; edit the script, never the files.
+d00 the start camera on Parim (mid zoom), default mode, paused. Assumes nothing; leaves the start camera.
+1 far zoom (the ceiling), default mode. Assumes: the start camera on Parim, paused. Leaves: the ceiling.
+2 the ceiling after b32's drag, default mode. Assumes: the ceiling. Leaves: the ceiling, moved as in b32.
+3 mid zoom, default mode: the centre on map (3489, 1500) (b36 measured b32 path from the start camera). Assumes: the ceiling, moved as in b32. Leaves: mid, centre as b32 d21.
+4 mid zoom over a wall coast in the Middle Lands (x 2400, y 1184), default mode. Assumes: mid, default mode, over the last place. Leaves: mid over a wall coast in the Middle Lands (x 2400, y 1184).
+5 near zoom over a wall coast in the Middle Lands (x 2400, y 1184) (one step out from the floor), default mode. Assumes: mid over a wall coast in the Middle Lands (x 2400, y 1184). Leaves: near over a wall coast in the Middle Lands (x 2400, y 1184).
+6 mid zoom over a wall coast in the Middle Lands (x 2400, y 1184) again. Assumes: near over a wall coast in the Middle Lands (x 2400, y 1184). Leaves: mid over a wall coast in the Middle Lands (x 2400, y 1184).
+7 mid zoom over the Long Ice's middle (x 1100, y 700), default mode. Assumes: mid, default mode, over the last place. Leaves: mid over the Long Ice's middle (x 1100, y 700).
+8 mid zoom over the Long Ice's middle (x 1100, y 700), map mode F2. Assumes: mid over the Long Ice's middle (x 1100, y 700). Leaves: mid over the Long Ice's middle (x 1100, y 700), F2.
+9 mid zoom over the Long Ice's middle (x 1100, y 700), default mode again. Assumes: mid over the Long Ice's middle (x 1100, y 700), F2. Leaves: mid over the Long Ice's middle (x 1100, y 700).
+10 near zoom over the Long Ice's middle (x 1100, y 700) (one step out from the floor), default mode. Assumes: mid over the Long Ice's middle (x 1100, y 700). Leaves: near over the Long Ice's middle (x 1100, y 700).
+11 mid zoom over the Long Ice's middle (x 1100, y 700) again. Assumes: near over the Long Ice's middle (x 1100, y 700). Leaves: mid over the Long Ice's middle (x 1100, y 700).
+12 mid zoom over the Long Ice's west end, where the water grows from the river (x 840, y 745), default mode. Assumes: mid, default mode, over the last place. Leaves: mid over the Long Ice's west end, where the water grows from the river (x 840, y 745).
+13 near zoom over the Long Ice's west end, where the water grows from the river (x 840, y 745) (one step out from the floor), default mode. Assumes: mid over the Long Ice's west end, where the water grows from the river (x 840, y 745). Leaves: near over the Long Ice's west end, where the water grows from the river (x 840, y 745).
+14 mid zoom over the Long Ice's west end, where the water grows from the river (x 840, y 745) again. Assumes: near over the Long Ice's west end, where the water grows from the river (x 840, y 745). Leaves: mid over the Long Ice's west end, where the water grows from the river (x 840, y 745).
+15 mid zoom over Gunwyn (x 940, y 1009), default mode: the Cold Lands grade box edge (map y 980) across the screen. Assumes: mid over the Long Ice west end. Leaves: mid over Gunwyn.
+16 mid zoom over a wall coast on the west shore (x 800, y 1376), default mode. Assumes: mid, default mode, over the last place. Leaves: mid over a wall coast on the west shore (x 800, y 1376).
+17 near zoom over a wall coast on the west shore (x 800, y 1376) (one step out from the floor), default mode. Assumes: mid over a wall coast on the west shore (x 800, y 1376). Leaves: near over a wall coast on the west shore (x 800, y 1376).
+18 mid zoom over a wall coast on the west shore (x 800, y 1376) again. Assumes: near over a wall coast on the west shore (x 800, y 1376). Leaves: mid over a wall coast on the west shore (x 800, y 1376).
+timing: 18 steps, 112 s of sleeps; about 5 minutes after d00.
+Reading: 3 must match b32 d21 (else later steps are off by the difference); the Long Ice steps show water with gentle banks, the necks at the crossings and the river growing broad in the west; the wall coasts show the cliffs as they stand (the eased coasts are a later write).

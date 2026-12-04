@@ -1,0 +1,721 @@
+{
+  "asset_id": "flags_v3.GRO_crown",
+  "family": "flag",
+  "generated_at": "2026-11-28T12:56:42Z",
+  "last_install": {
+    "approval_id": "apr-c3776d6dc442b72f",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/GRO_crown.tga",
+        "pixels_sha256": "cffb22a6a71c5fbdeacff81735597597b66c3a6998b6d24880f481881fd41bad",
+        "sha256": "331a658794e5966e8679dc7526210a889901b632512303637c983e407cc9a0e0"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/GRO_crown.tga",
+        "pixels_sha256": "e99b0b1e108f2b4bbd176a29a8c2eb104966c4e2591b6d80081b9336d39e02a3",
+        "sha256": "ea4025f5ff88d9c7839a26316162e750e55763a9279b3fc86d03ffb2ab0b6eb6"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/GRO_crown.tga",
+        "pixels_sha256": "0cd5426138d244506e2b41c3d9175c73428d72814dd0802746390fee70bcac01",
+        "sha256": "857bdf27c0896b28aefbb99bbbd9b3302aada83106d7b6c7654cfeecc5a0ada2"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.GRO_fascism-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.GRO_crown",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "736ec6ffa41121cac4db936be410234e8bfdf57bffdba0843370b4480e5c5e86",
+        "plan_id": "plan-736ec6ffa41121ca",
+        "provider": "chatgpt_login"
+      },
+      "hash": "f492b8ca14b0df092e95406df513d37af0f112d93c147f1fb2ef14a43396dc70",
+      "kind": "plan_created",
+      "prev": "a428f72ffd3a9e4b47a867d4645adff24d08c96fe17e3f97e54095cc29e6e7d4",
+      "seq": 28497,
+      "ts": "2026-11-27T16:21:17Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.GRO_crown",
+      "data": {
+        "asset_id": "flags_v3.GRO_crown",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-GRO_fascism-v1",
+        "job_id": "job-308f8447eec4",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Dominion flag of Gromkerm, a realm of The dwarf holds, painted in the manner of Assyrian reliefs and the glazed brick of the Ishtar Gate. Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. The flag: A deep-hold brown field with a broad dark red border of glazed squares. One large glaze-blue hound with its jaws shut, striding in the Ishtar Gate brick manner, beneath a gold horned tiara..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "c848512256402681d60917cd0db130ba059d2e0b2d48fc24e3c60445ddd8a568",
+        "template": {
+          "asset": "GRO_crown",
+          "asset_id": "flags_v3.GRO_crown",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-GRO_fascism-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "736ec6ffa41121cac4db936be410234e8bfdf57bffdba0843370b4480e5c5e86",
+          "plan_id": "plan-736ec6ffa41121ca",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "73c8b2ef24d74b28bc7551d8fdcafe56b6c2298a7dac95c71a61e6ffd7d0d733",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/scottish_lion_banner_manuscript.jpg",
+              "role": "style_anchor",
+              "sha256": "e304ac6166fe2d14c7fed7fc3f01ff4e4d5b7264ae1b9e4c32d66c3ce94afc3d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/jelling_stone_1.jpg",
+              "role": "style_anchor",
+              "sha256": "8fb47a03bf1fc8560edc7c9868ba6b70097dea3e4a9296dd3285b2173d48d485"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/jelling_stone_2.jpg",
+              "role": "style_anchor",
+              "sha256": "75ba7532023bac1b559fee9abb3e7fc617e425c8738bc0908f38e237c318d5aa"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/urnes_carving_portal.jpg",
+              "role": "style_anchor",
+              "sha256": "d818beec012eae6b40f683822185798bfe8957fcc540f2a5d150a01f5363cb3a"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/urnes_relief.jpg",
+              "role": "style_anchor",
+              "sha256": "9e0951f5def36a3c570b36c1e20e30eb0e13a6456cac8337d2e665d60554165d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/bayeux_norse_ship_scene06.png",
+              "role": "style_anchor",
+              "sha256": "3dc28590a7cf2015c0b732566955cccb93fda5460ac24b5864a9892748eee4ce"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/north/oseberg_textile_fragment.jpg",
+              "role": "style_anchor",
+              "sha256": "c5325f4fa22ec748cfa6d87650644ffe2e32830da3db17325d938ac5581350e5"
+            }
+          ],
+          "request_hash": "c848512256402681d60917cd0db130ba059d2e0b2d48fc24e3c60445ddd8a568",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "d0436267abbe80b97780798e5782ed6dd5d7e528e98df4abf0d0887c081b239c",
+      "kind": "job_intent",
+      "prev": "f2a84b83e5578dfc2f06a665a4fd796da11adf2a29569dd845e9120ae4bfd9d5",
+      "seq": 28504,
+      "ts": "2026-11-27T16:21:21Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_fascism-v1",
+      "asset_id": "flags_v3.GRO_crown",
+      "data": {
+        "asset": "GRO_crown",
+        "asset_id": "flags_v3.GRO_crown",
+        "candidate_id": "flags_v3.GRO_fascism-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-GRO_fascism-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: low; image background: opaque; image output_format: png; revised prompt: Create exactly one Hearts of Iron IV-style national flag, flat straight-on full bleed wide rectangle, 3:2 aspect ratio, edges all four sides. No pole, setting, margin, shadow, folds, cloth texture, damage, text, watermark. The entire field is deep-hold brown. A broad dark red border made of bold repeating glazed-brick squares runs along all four edges, continuous and geometrically clear. In the central field, a large single glaze-blue hound strides toward the right, jaws firmly shut, unmistakably a hound silhouette with powerful legs, long muzzle and curled raised tail; stylized like an Assyrian relief and Ishtar Gate glazed-brick animal, stepped brick-like blue body sections with restrained dark outlines and small turquoise highlights. Above the hound, prominently placed and clearly distinct, a gold horned tiara, simple bold heraldic shape with two upward-curving horns. Both charge and tiara large and readable at tiny icon size. Medieval manuscript/roll-of-arms banner drawing: lively hand-drawn outlines with varying weight, heraldic stylization, flat rich color, only light painted modeling, ancient monumental relief character. Match the reference's lively period art form and rich colors without copying any depicted arms or texture. Keep all visible areas filled with the specified deep brown field and dark red square border; no grey, empty holes, unintended elements.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/GRO_fascism-v1.png",
+        "pixels_sha256": "f863d68bee2667f7b9988e858f3855c1798d95f8abddc8a7e3d5442cba68b715",
+        "plan_hash": "736ec6ffa41121cac4db936be410234e8bfdf57bffdba0843370b4480e5c5e86",
+        "plan_id": "plan-736ec6ffa41121ca",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "73c8b2ef24d74b28bc7551d8fdcafe56b6c2298a7dac95c71a61e6ffd7d0d733",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_042eb29e1c9daa9d016b09ae026e2087d29084e949664a7862",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/scottish_lion_banner_manuscript.jpg",
+            "role": "style_anchor",
+            "sha256": "e304ac6166fe2d14c7fed7fc3f01ff4e4d5b7264ae1b9e4c32d66c3ce94afc3d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/jelling_stone_1.jpg",
+            "role": "style_anchor",
+            "sha256": "8fb47a03bf1fc8560edc7c9868ba6b70097dea3e4a9296dd3285b2173d48d485"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/jelling_stone_2.jpg",
+            "role": "style_anchor",
+            "sha256": "75ba7532023bac1b559fee9abb3e7fc617e425c8738bc0908f38e237c318d5aa"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/urnes_carving_portal.jpg",
+            "role": "style_anchor",
+            "sha256": "d818beec012eae6b40f683822185798bfe8957fcc540f2a5d150a01f5363cb3a"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/urnes_relief.jpg",
+            "role": "style_anchor",
+            "sha256": "9e0951f5def36a3c570b36c1e20e30eb0e13a6456cac8337d2e665d60554165d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/bayeux_norse_ship_scene06.png",
+            "role": "style_anchor",
+            "sha256": "3dc28590a7cf2015c0b732566955cccb93fda5460ac24b5864a9892748eee4ce"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/north/oseberg_textile_fragment.jpg",
+            "role": "style_anchor",
+            "sha256": "c5325f4fa22ec748cfa6d87650644ffe2e32830da3db17325d938ac5581350e5"
+          }
+        ],
+        "request_hash": "c848512256402681d60917cd0db130ba059d2e0b2d48fc24e3c60445ddd8a568",
+        "sha256": "f5fa6ba8dfc1f52950f39ece38440a6d1cf88c0f066701fc2578fdd713c95d6d",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 9781,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 300,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 10081
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "fe758f237e34e295586b0528e22c7ce1d64167fbd1b315e2032d7e4b24f94da2",
+      "kind": "generated",
+      "prev": "a9d85c1d8572f41525e379131bf6da5572d99c018f7729d810bcf45160e51a55",
+      "seq": 28563,
+      "ts": "2026-11-27T16:23:27Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_fascism-v1",
+      "asset_id": "flags_v3.GRO_crown",
+      "data": {
+        "candidate_id": "flags_v3.GRO_fascism-v1",
+        "job_id": "job-308f8447eec4",
+        "outcome": "completed"
+      },
+      "hash": "9a23aaa8eb5ab91df6213dc1cac9048fd4a2c0c689e4d3349ff82586bd45a724",
+      "kind": "job_ended",
+      "prev": "fe758f237e34e295586b0528e22c7ce1d64167fbd1b315e2032d7e4b24f94da2",
+      "seq": 28564,
+      "ts": "2026-11-27T16:23:28Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_fascism-v1-p1",
+      "asset_id": "flags_v3.GRO_crown",
+      "data": {
+        "artifact_id": "flags_v3.GRO_fascism-v1-p1",
+        "asset_id": "flags_v3.GRO_crown",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/GRO_fascism-v1-p1_medium.png",
+            "pixels_sha256": "e99b0b1e108f2b4bbd176a29a8c2eb104966c4e2591b6d80081b9336d39e02a3",
+            "sha256": "292329fd93447883fdf6a7764b548d44298c1674d2962e8c9dc8a5b515f17430",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/GRO_fascism-v1-p1_small.png",
+            "pixels_sha256": "0cd5426138d244506e2b41c3d9175c73428d72814dd0802746390fee70bcac01",
+            "sha256": "4a5f3377f5513c353f88aa0ebf0ed17be07436aa7e6cb59db5ccb6b1b5d463b5",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/GRO_fascism-v1-p1.png",
+        "pixels_sha256": "cffb22a6a71c5fbdeacff81735597597b66c3a6998b6d24880f481881fd41bad",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "f863d68bee2667f7b9988e858f3855c1798d95f8abddc8a7e3d5442cba68b715",
+              "name": "flag_ladder",
+              "output_sha256": "cffb22a6a71c5fbdeacff81735597597b66c3a6998b6d24880f481881fd41bad"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "d7091b0132da486b85c149d55f81d71e01f6cfac34b9367b4a2255ee8014f649",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.GRO_fascism-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "f863d68bee2667f7b9988e858f3855c1798d95f8abddc8a7e3d5442cba68b715",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "f863d68bee2667f7b9988e858f3855c1798d95f8abddc8a7e3d5442cba68b715",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "825947fafd8945b47f99fea73dd485c2965a19a5cb62811feb1ab8d75fb2234e",
+      "kind": "processed",
+      "prev": "14d12af6dc7dc0c22896e0ef3415c7dcb09cf5fadc1a5b2352279b04f2ad1b93",
+      "seq": 30235,
+      "ts": "2026-11-27T17:04:58Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_fascism-v1-p1",
+      "asset_id": "flags_v3.GRO_crown",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "lab_l_mean",
+                  "z": -1.948
+                },
+                {
+                  "dimension": "lab_l_std",
+                  "z": -1.767
+                },
+                {
+                  "dimension": "hue_red",
+                  "z": 1.689
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 0.953
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 0.95, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "13ee02707d31e03f086c878812a85ab1b104fd47d3ba3e4cedf5cd7749c02c31",
+        "status": "pass",
+        "target": "flags_v3.GRO_fascism-v1-p1",
+        "warnings": 0
+      },
+      "hash": "c9ec8a2fae0160e80b73eea71aada98368333a60db859b2f82ff9e1c823d5811",
+      "kind": "validated",
+      "prev": "6650b24046979edd27a8ae149bdf55b57da039c8ef8021987116c8a4395f338e",
+      "seq": 30239,
+      "ts": "2026-11-27T17:05:05Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_fascism-v1-p1",
+      "asset_id": "flags_v3.GRO_crown",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "13ee02707d31e03f086c878812a85ab1b104fd47d3ba3e4cedf5cd7749c02c31",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_GRO_fascism-v1-p1-preview-v1.png",
+        "sheet_sha256": "572a3772e282131b645902fa7c7254daa47434cb23b02640c001b1ed541fade2",
+        "target": "flags_v3.GRO_fascism-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "47ce55d6665eb8e3fbf9d2bd7bdd6ee5ab6e0f92bfa2c82bb5e920ee63e5c39b",
+      "kind": "previewed",
+      "prev": "66af292a23c96b4b5d18a3dd70f865104817b887caeb0c5610cf00b0b173d4ae",
+      "seq": 40315,
+      "ts": "2026-11-27T21:07:36Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_fascism-v1-p1",
+      "asset_id": "flags_v3.GRO_crown",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-737cd47f62c000f0",
+        "family": "flag",
+        "notes": "flags v3, page check passed",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "13ee02707d31e03f086c878812a85ab1b104fd47d3ba3e4cedf5cd7749c02c31",
+        "target": "flags_v3.GRO_fascism-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "40ec548362fc049517bb5fece7eba05a2b86fffcd03a0e5aa12a52041e26cfbb",
+      "kind": "reviewed",
+      "prev": "4ada82ad894de1915cf76c9349d9167844a6bc9d871285fdca368769b246be24",
+      "seq": 40317,
+      "ts": "2026-11-27T21:07:38Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_fascism-v1-p1",
+      "asset_id": "flags_v3.GRO_crown",
+      "data": {
+        "approval_id": "apr-737cd47f62c000f0",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/GRO_crown.tga",
+            "pixels_sha256": "cffb22a6a71c5fbdeacff81735597597b66c3a6998b6d24880f481881fd41bad",
+            "sha256": "331a658794e5966e8679dc7526210a889901b632512303637c983e407cc9a0e0"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/GRO_crown.tga",
+            "pixels_sha256": "e99b0b1e108f2b4bbd176a29a8c2eb104966c4e2591b6d80081b9336d39e02a3",
+            "sha256": "ea4025f5ff88d9c7839a26316162e750e55763a9279b3fc86d03ffb2ab0b6eb6"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/GRO_crown.tga",
+            "pixels_sha256": "0cd5426138d244506e2b41c3d9175c73428d72814dd0802746390fee70bcac01",
+            "sha256": "857bdf27c0896b28aefbb99bbbd9b3302aada83106d7b6c7654cfeecc5a0ada2"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.GRO_fascism-v1-p1"
+      },
+      "hash": "04e9c1d45b234480aca51e582a19d620273e02b921fb69fc55f33cb8efbe56ab",
+      "kind": "installed",
+      "prev": "bde99957d9200ee54b6742d8d6b47d3f937dd487ac4c37e1528320c788f1bf5a",
+      "seq": 40368,
+      "ts": "2026-11-27T21:08:28Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_fascism-v1-p1",
+      "asset_id": "flags_v3.GRO_crown",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "13ee02707d31e03f086c878812a85ab1b104fd47d3ba3e4cedf5cd7749c02c31",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_GRO_fascism-v1-p1-preview-v2.png",
+        "sheet_sha256": "572a3772e282131b645902fa7c7254daa47434cb23b02640c001b1ed541fade2",
+        "target": "flags_v3.GRO_fascism-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "8f2662de35ebabcba1d280a180c98aee7f788fee6489d49ab65170667813b99b",
+      "kind": "previewed",
+      "prev": "5ae9f47b39037271b07bac5e30153bd6e42f7875886af0b17d95275bf35a6cd0",
+      "seq": 52382,
+      "ts": "2026-11-28T12:53:18Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_fascism-v1-p1",
+      "asset_id": "flags_v3.GRO_crown",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-c3776d6dc442b72f",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "13ee02707d31e03f086c878812a85ab1b104fd47d3ba3e4cedf5cd7749c02c31",
+        "target": "flags_v3.GRO_fascism-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "1acb148cbe3923dc62213788e0791f5e6a9224ea42ede2c20b8e46379b4ad442",
+      "kind": "reviewed",
+      "prev": "8f2662de35ebabcba1d280a180c98aee7f788fee6489d49ab65170667813b99b",
+      "seq": 52383,
+      "ts": "2026-11-28T12:53:20Z"
+    },
+    {
+      "artifact_id": "flags_v3.GRO_fascism-v1-p1",
+      "asset_id": "flags_v3.GRO_crown",
+      "data": {
+        "approval_id": "apr-c3776d6dc442b72f",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/GRO_crown.tga",
+            "pixels_sha256": "cffb22a6a71c5fbdeacff81735597597b66c3a6998b6d24880f481881fd41bad",
+            "sha256": "331a658794e5966e8679dc7526210a889901b632512303637c983e407cc9a0e0"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/GRO_crown.tga",
+            "pixels_sha256": "e99b0b1e108f2b4bbd176a29a8c2eb104966c4e2591b6d80081b9336d39e02a3",
+            "sha256": "ea4025f5ff88d9c7839a26316162e750e55763a9279b3fc86d03ffb2ab0b6eb6"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/GRO_crown.tga",
+            "pixels_sha256": "0cd5426138d244506e2b41c3d9175c73428d72814dd0802746390fee70bcac01",
+            "sha256": "857bdf27c0896b28aefbb99bbbd9b3302aada83106d7b6c7654cfeecc5a0ada2"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.GRO_fascism-v1-p1"
+      },
+      "hash": "23165bb5ee78ec6769f49b39c004eefa3d36ca693b035a45a98f420e093e6c49",
+      "kind": "installed",
+      "prev": "50316486ecbf74672ae13bd83383d9e268e386d0782bbd2c8fa5333f80233ede",
+      "seq": 52399,
+      "ts": "2026-11-28T12:56:42Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

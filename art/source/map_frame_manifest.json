@@ -1,0 +1,87 @@
+{
+ "about": "The map frame (docs/plans/map_frame/README.md §8), written by docs/plans/map_frame/scripts/frame_build.py.",
+ "files": [
+  {
+   "out": "gfx/models/zin_map_frame/zin_map_frame_band_d.dds",
+   "source": "art/source/map_frame/frame7_band_repeat-v1.png",
+   "sources": [
+    "art/source/map_frame/frame7_band_repeat-v1.png"
+   ],
+   "sourceSha256": "05e875e431a2664c067e07ca95c9f1a725a91ea0db4a4c538e810ad835c2cadf",
+   "ops": [
+    "crop x 429 to 2056, full height (band_slice.py: the leaf row meets itself)",
+    "resize 2048 x 1024 (lanczos)",
+    "alpha set to full",
+    "dds A8R8G8B8, full mip chain"
+   ],
+   "sha256": "4e68470407e24ec263306a86b4c0b3e4f5dd9dc5ef2c15fc47bd7b7f1fed88d8"
+  },
+  {
+   "out": "gfx/models/zin_map_frame/zin_map_frame_band_n.dds",
+   "source": "art/source/map_frame/frame7_band_repeat-v1.png",
+   "sources": [
+    "art/source/map_frame/frame7_band_repeat-v1.png"
+   ],
+   "sourceSha256": "05e875e431a2664c067e07ca95c9f1a725a91ea0db4a4c538e810ad835c2cadf",
+   "ops": [
+    "the band diffuse's luminance gradient, strength 2.0, packed x in G and -y in A (UnpackRRxGNormal)",
+    "dds A8R8G8B8, full mip chain"
+   ],
+   "sha256": "0e1d618b0c96cdcff4915553e80f9a611636850b5a0f5f966e348a5272a332fa"
+  },
+  {
+   "out": "gfx/models/zin_map_frame/zin_map_frame_band_s.dds",
+   "source": "art/source/map_frame/frame7_band_repeat-v1.png",
+   "sources": [
+    "art/source/map_frame/frame7_band_repeat-v1.png"
+   ],
+   "sourceSha256": "05e875e431a2664c067e07ca95c9f1a725a91ea0db4a4c538e810ad835c2cadf",
+   "ops": [
+    "bronze and gilt (red over blue by 40, red over 120) metallic and glossy, the rest matte",
+    "dds A8R8G8B8, full mip chain"
+   ],
+   "sha256": "f4d5627a489785ad9ad1285a859f2945a68ab1b3fa4ed175495c29b7889aea91"
+  },
+  {
+   "out": "gfx/models/zin_map_frame/zin_map_frame_title_d.dds",
+   "source": "art/source/map_frame/frame7_zin_plate-v1.png",
+   "sources": [
+    "art/source/map_frame/frame7_zin_plate-v1.png"
+   ],
+   "sourceSha256": "b97fec33a4fbd8671c129d137756f1f35b54e8468988d5136447f4a564d1ca2d",
+   "ops": [
+    "the plate cut from its black ground (any channel over 40)",
+    "resize 1024 x 512 (lanczos)",
+    "alpha 255 on the plate and 0 off it (alpha test)",
+    "dds A8R8G8B8, full mip chain"
+   ],
+   "sha256": "429e7d6c755aa17af3702e1c219989888b048fc2049277a38ff1c0e21d23d2cd"
+  },
+  {
+   "out": "gfx/models/zin_map_frame/zin_map_frame_title_n.dds",
+   "source": "art/source/map_frame/frame7_zin_plate-v1.png",
+   "sources": [
+    "art/source/map_frame/frame7_zin_plate-v1.png"
+   ],
+   "sourceSha256": "b97fec33a4fbd8671c129d137756f1f35b54e8468988d5136447f4a564d1ca2d",
+   "ops": [
+    "the plate diffuse's luminance gradient, packed as UnpackRRxGNormal reads it",
+    "dds A8R8G8B8, full mip chain"
+   ],
+   "sha256": "f6f114386e163877350dc480899f28480526aa18922e3355b6f06d58370043d7"
+  },
+  {
+   "out": "gfx/models/zin_map_frame/zin_map_frame_title_s.dds",
+   "source": "art/source/map_frame/frame7_zin_plate-v1.png",
+   "sources": [
+    "art/source/map_frame/frame7_zin_plate-v1.png"
+   ],
+   "sourceSha256": "b97fec33a4fbd8671c129d137756f1f35b54e8468988d5136447f4a564d1ca2d",
+   "ops": [
+    "bronze and gilt metallic and glossy, the stone matte",
+    "dds A8R8G8B8, full mip chain"
+   ],
+   "sha256": "53b4be019d58595f05e7f7de74ce589858c407812d17c949163878e3433381ec"
+  }
+ ]
+}

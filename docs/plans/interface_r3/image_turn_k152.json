@@ -1,0 +1,166 @@
+{
+ "about": "The image turn of interface round 3 under the owner's K152 verdict (no circle frames, readable contrast, generated art only): up to 25 requests, one at a time, hoi4-imagegen on chatgpt_login with gpt-6-luna, in this order. The shape sheet goes to the owner first (his morning); the top bar's pieces are drawn in the lead's working shape (upright tablets with clipped corners) so they can be swapped by frame art alone if he picks another. Every piece: light text must hold 4.5 to 1 on its ground, so the grounds are truly dark (or light vellum for dark text); no lettering or real-world device in any picture (K126); flat, straight on, on a pure black ground for slicing.",
+ "style_anchors": [
+  "docs/plans/ui_overhaul/renders/assembled/windows/map_view_mockup-v1.png",
+  "art/source/ui/reskin/ui-chrome-banner-hall.png"
+ ],
+ "jobs": [
+  {
+   "asset": "k152_shape_language",
+   "family": "gui_texture",
+   "texture_kind": "panel",
+   "canvas": [
+    1536,
+    1024
+   ],
+   "idempotency_key": "zin-ui-k152-shape-language-20261115-v1",
+   "for": "the owner: one sheet, three shape languages compared",
+   "brief": "A design sheet for a medieval fantasy grand-strategy game interface, flat and straight on, on a pure black ground, laid out as an exact grid of 3 columns and 4 rows with wide black gutters. Each column is one shape language, used the same way for the same four objects. Column 1: upright tablets with clipped (chamfered) corners and a thin gold rule inset from the edge. Column 2: arched plaques, flat bottom and a round-headed arch top, with a thin gold rule. Column 3: shield plaques, flat top and a pointed shield bottom, with a thin gold rule. No circles, roundels, discs or round seals anywhere. Row 1, an icon frame: the frame holds a square painted picture (a small mountain fortress at dusk) that fills almost all of its inside, so the shape cuts as little of the picture as possible. Row 2, a value cell: a wide low dark woad-black tablet with a small icon space at its left and a long empty space for a number at its right. Row 3, a window button in two states side by side: normal (dark, quiet gold rule) and selected (brighter, full gold cord, a faint warm glow), the selected one clearly the strongest. Row 4, a date plate: a wide dark plate with an empty space for the date. All grounds are deep woad-black or dark walnut, so light text would read on them; materials are wool, walnut and gold cord as in the style references. No lettering, numbers or symbols of any real faith or state."
+  },
+  {
+   "asset": "k152_topbar_band",
+   "family": "gui_texture",
+   "texture_kind": "panel",
+   "canvas": [
+    1536,
+    128
+   ],
+   "idempotency_key": "zin-ui-k152-topbar-band-20261115-v1",
+   "brief": "A full-width top bar band of a medieval fantasy strategy game, flat and straight on, exactly 1536 wide and 128 tall, edge to edge: two horizontal rows of deep woad-black wool with a fine weave and soft light, a twisted gold cord running along the top edge, between the two rows and along the bottom edge, the bottom edge finished with a narrow dark walnut lip. No panels, frames, icons or ornaments inside: the band is a field that value cells and buttons are laid on. Seamless at the left and right edges."
+  },
+  {
+   "asset": "k152_value_cell",
+   "family": "gui_texture",
+   "texture_kind": "panel",
+   "canvas": [
+    1024,
+    1024
+   ],
+   "idempotency_key": "zin-ui-k152-value-cell-20261115-v1",
+   "brief": "A sheet of interface pieces on a pure black ground, flat and straight on, in an exact grid of 1 column and 4 rows with black gutters: (1) a wide low value cell, an upright tablet with clipped corners and a thin gold rule, its ground very dark woad-black so light numbers read on it, a small recessed square at its left for an icon; (2) the same cell without the icon recess; (3) a slim vertical divider, a gold-capped dark walnut post with clipped ends; (4) a narrow group end cap, a clipped-corner gold-ruled bracket. No circles. No lettering."
+  },
+  {
+   "asset": "k152_button_tablet",
+   "family": "gui_texture",
+   "texture_kind": "button",
+   "canvas": [
+    1024,
+    1024
+   ],
+   "idempotency_key": "zin-ui-k152-button-tablet-20261115-v1",
+   "brief": "A sheet of four square interface button frames on a pure black ground, flat and straight on, in an exact 2 by 2 grid with black gutters, each an upright square tablet with clipped corners, empty inside for an icon: normal (dark walnut face, thin gold rule), hover (the same, the rule brighter), pressed (the face sunk and darker), selected (a brighter face, a full twisted gold cord around it and a faint warm glow, clearly the strongest of the four). No circles, no icons, no lettering."
+  },
+  {
+   "asset": "k152_date_and_speed",
+   "family": "gui_texture",
+   "texture_kind": "panel",
+   "canvas": [
+    1024,
+    512
+   ],
+   "idempotency_key": "zin-ui-k152-date-speed-20261115-v1",
+   "brief": "Interface pieces on a pure black ground, flat and straight on, in an exact grid of 1 column and 3 rows with black gutters: (1) a wide date plate, a clipped-corner tablet with a thin gold rule, very dark woad-black inside and empty for the date; (2) a row of five small speed pips as tiny clipped-corner tablets, all unlit (dark); (3) the same five pips lit warm gold. No discs or circles. No lettering."
+  },
+  {
+   "asset": "k152_tray_rail_minimap",
+   "family": "gui_texture",
+   "texture_kind": "frame",
+   "canvas": [
+    1536,
+    1024
+   ],
+   "idempotency_key": "zin-ui-k152-tray-rail-minimap-20261115-v1",
+   "brief": "Three interface frames on a pure black ground, flat and straight on, with wide black gutters: (1) left, a low tray for two large square buttons, a clipped-corner dark walnut plate with a raised centre and a thin gold rule, empty; (2) middle, a tall narrow vertical rail for six square buttons, clipped corners, dark walnut with a gold rule, empty; (3) right, a frame for a small map, clipped corners, dark walnut with a gold rule, its opening empty black, with a shelf under it for four small square buttons. No circles, no lettering."
+  },
+  {
+   "asset": "k152_aoaz_tab",
+   "family": "gui_texture",
+   "texture_kind": "panel",
+   "canvas": [
+    1536,
+    256
+   ],
+   "idempotency_key": "zin-ui-k152-aoaz-tab-20261115-v1",
+   "brief": "A long low tab that hangs from a top bar, flat and straight on, on a pure black ground: a dark woad-black wool strip with a gold cord along its bottom and a clipped, gold-capped end piece at its right end, its top edge straight to meet the bar above. Empty inside. No circles, no lettering."
+  },
+  {
+   "asset": "k152_event_window_mockup",
+   "family": "gui_texture",
+   "texture_kind": "background",
+   "canvas": [
+    1024,
+    1024
+   ],
+   "idempotency_key": "zin-ui-k152-event-mockup-20261115-v1",
+   "brief": "A design mock-up of an event window of a medieval fantasy grand-strategy game, flat and straight on: a dark walnut window with a gold rule and clipped corners; a title band across the top; under it a wide painted picture across the full width; under the picture a page of cream vellum for the event text in dark ink; under the page two to three full-width option buttons as clipped-corner dark tablets with a thin gold rule; the window ends just under the last option. No circles. The text shown is illustrative only."
+  }
+ ],
+ "next_turn": {
+  "about": "The reworked pieces under K156 (14 November 2026), replacing the thin-rule jobs, which still framed every value and button alike. Briefed from the study of the base game's top bar in 05_topbar_rebuild.md (commit 1273abdf9): one painted picture rather than repeated boxes; a hierarchy of plates (flag niche, value band, stepped button rail, end piece); ornament only at the joins and ends; values and buttons sit on the plate unframed, lit on hover and when open. The generator's widest canvas is 1536 x 1024, so the bar is drawn as one picture in three segments on one sheet at twice game scale (left end, a seamless middle run, right end); the builder cuts them and joins them edge to edge and repeats the middle to any width, as the base game's 2346 px picture covers wide screens. Each family takes its own form: no piece repeats another's frame, and no circles except where the base game's family is round.",
+  "style_anchors": [
+   "docs/plans/ui_overhaul/renders/assembled/windows/map_view_mockup-v1.png",
+   "art/source/ui/reskin/ui-chrome-banner-hall.png"
+  ],
+  "jobs": [
+   {
+    "asset": "k156_topbar_segments",
+    "family": "gui_texture",
+    "texture_kind": "panel",
+    "canvas": [
+     1536,
+     1024
+    ],
+    "idempotency_key": "zin-ui-k156-topbar-segments-20261115-v1",
+    "for": "the whole top bar, 132 px tall in game, drawn at 264 px per row",
+    "brief": "The top bar of a medieval fantasy grand-strategy game, drawn as ONE continuous carved and upholstered object, shown in three horizontal rows on one sheet with black gutters, each row 1536 wide and about 264 tall, every row the same bar at the same height and lighting so they join edge to edge. Row 1, the LEFT END: at the far left a deep carved walnut niche, taller than it is wide, recessed and shadowed, to hold a realm's banner (empty inside, dark); from the niche two levels run to the right: an upper band of stretched deep woad-black wool, plain and quiet, and below it, stepped back and a little lower, a long rail of dark walnut, plain and smooth; a gilded bracket where the niche meets the two levels. Row 2, the MIDDLE RUN: the same two levels with no fittings at all, plain wool above and plain walnut rail below, seamless at its left and right edges so it can repeat. Row 3, the RIGHT END: the two levels end in a carved walnut end piece with an inset dark woad plate (empty, for a date) at the upper level and a gilded cap at the corner; the rail below ends in a short angled carved join. Ornament (gilding, carving) ONLY at the niche, the bracket and the right end piece; the long runs are plain. No cells, boxes, frames, tablets or medallions along the bands. Flat and straight on, on a pure black ground, no lettering, numbers or real-world devices (K126). Materials as the style anchors: dark carved walnut, deep woad-black wool with a fine weave, gilded fittings. Text will lie on the woad cloth, so the cloth is dark and quiet (luminance deviation under 0.06 where text sits)."
+   },
+   {
+    "asset": "k156_window_button_icons",
+    "family": "gui_texture",
+    "texture_kind": "icon",
+    "canvas": [
+     1536,
+     1024
+    ],
+    "idempotency_key": "zin-ui-k156-window-button-icons-20261115-v1",
+    "for": "the fourteen window buttons, 60 px in game, unframed",
+    "brief": "A sheet of fourteen small painted emblems for the window buttons of a medieval fantasy strategy game, in an exact grid of 5 columns and 3 rows (the last row four), each emblem standing free on the pure black ground with NO frame, plate, ring or border, drawn as a gilded and enamelled object seen straight on, readable at 48 pixels: (1) a sealed decree with a hanging seal, decisions; (2) clasped hands over a banner, alliance; (3) an eye in a hooded lantern, intelligence; (4) an open book with a compass, study; (5) a messenger's scroll case, envoys; (6) a merchant's balance, trade; (7) a mason's square and trowel, works; (8) an anvil and hammer, craft; (9) a camp tent with a pennant, muster; (10) a laden cart wheel and sack, carriage; (11) a commander's baton across a map, captains; (12) a sword and shield, host; (13) a ship's prow, fleet; (14) a hawk with spread wings, wings. Gold and warm enamel colours that stand out against dark walnut. Flat and straight on, on a pure black ground, no lettering, numbers or real-world devices (K126). Materials as the style anchors: dark carved walnut, deep woad-black wool with a fine weave, gilded fittings. Text will lie on the woad cloth, so the cloth is dark and quiet (luminance deviation under 0.06 where text sits)."
+   },
+   {
+    "asset": "k156_button_light_and_pips",
+    "family": "gui_texture",
+    "texture_kind": "button",
+    "canvas": [
+     1024,
+     1024
+    ],
+    "idempotency_key": "zin-ui-k156-button-light-pips-20261115-v1",
+    "for": "the lit states behind an unframed button, the speed steps and the group dividers",
+    "brief": "Interface pieces on a pure black ground in an exact grid of 1 column and 4 rows with black gutters: (1) three square soft glows to sit BEHIND a button emblem, no edge or frame, a soft fall-off to transparent black: a faint cool glow (hover), a warm candle glow (pressed), a strong crimson-madder and gold glow (open window, clearly the strongest); (2) five small rising gilded bars like a speed gauge, all dark and unlit; (3) the same five bars lit warm gold; (4) three slim carved walnut dividers with a small gilded cap at each end, upright, to separate groups of values. No circles, no boxes. Flat and straight on, on a pure black ground, no lettering, numbers or real-world devices (K126). Materials as the style anchors: dark carved walnut, deep woad-black wool with a fine weave, gilded fittings. Text will lie on the woad cloth, so the cloth is dark and quiet (luminance deviation under 0.06 where text sits)."
+   },
+   {
+    "asset": "k156_tray_rail_minimap",
+    "family": "gui_texture",
+    "texture_kind": "frame",
+    "canvas": [
+     1536,
+     1024
+    ],
+    "idempotency_key": "zin-ui-k156-tray-rail-minimap-20261115-v1",
+    "for": "the large frames, each its own form",
+    "brief": "Three different interface objects on a pure black ground with wide black gutters, each with its own form (they must not look like one frame repeated): (1) left, a low carved walnut ledge like a window sill, its front face bevelled, on which two large buttons will stand, gilded only at its two ends; (2) middle, a tall narrow upright hanging of deep woad-black wool on a gilded rod at its top, its lower end cut in a swallowtail, plain along its length, for a column of map-mode buttons; (3) right, a heavy carved walnut map table frame with an empty black opening for a small map and a shelf below it, carving at the corners only. No circles, no lettering. Flat and straight on, on a pure black ground, no lettering, numbers or real-world devices (K126). Materials as the style anchors: dark carved walnut, deep woad-black wool with a fine weave, gilded fittings. Text will lie on the woad cloth, so the cloth is dark and quiet (luminance deviation under 0.06 where text sits)."
+   },
+   {
+    "asset": "k156_aoaz_tab",
+    "family": "gui_texture",
+    "texture_kind": "panel",
+    "canvas": [
+     1536,
+     256
+    ],
+    "idempotency_key": "zin-ui-k156-aoaz-tab-20261115-v1",
+    "brief": "A long low strip of deep woad-black wool hanging from the underside of a walnut bar, flat and straight on, its top edge straight and tucked under a thin walnut lip, its right end gathered and held by a small gilded clasp, plain along its length, empty for a row of values. No cells, frames or circles. Flat and straight on, on a pure black ground, no lettering, numbers or real-world devices (K126). Materials as the style anchors: dark carved walnut, deep woad-black wool with a fine weave, gilded fittings. Text will lie on the woad cloth, so the cloth is dark and quiet (luminance deviation under 0.06 where text sits)."
+   }
+  ]
+ }
+}

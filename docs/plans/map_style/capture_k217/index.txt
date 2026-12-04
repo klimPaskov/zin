@@ -1,0 +1,16 @@
+capture steps for K217 (the map edges): written by commands.py; edit the script, never the files.
+d00 the start camera on Parim (mid zoom), default mode, paused. Assumes nothing; leaves the start camera.
+1 far zoom (the ceiling), default mode. Assumes: the start camera on Parim, paused. Leaves: the ceiling.
+2 the ceiling after b32's drag, default mode. Assumes: the ceiling. Leaves: the ceiling, moved as in b32.
+3 mid zoom, default mode: the centre on map (3489, 1500). Assumes: the ceiling, moved as in b32. Leaves: mid at START_MID.
+4 mid zoom over the wrap line at open sea (x 0, y 520), default mode. Assumes: mid, over the last place. Leaves: mid over the wrap line at open sea (x 0, y 520).
+5 far zoom (the ceiling) over the wrap line at open sea (x 0, y 520). Assumes: mid over the wrap line at open sea (x 0, y 520). Leaves: the ceiling over the wrap line at open sea (x 0, y 520).
+6 mid zoom over the wrap line at open sea (x 0, y 520) again. Assumes: the ceiling over the wrap line at open sea (x 0, y 520). Leaves: mid over the wrap line at open sea (x 0, y 520).
+7 mid zoom over the wrap line by the capes (x 0, y 2150), default mode. Assumes: mid, over the last place. Leaves: mid over the wrap line by the capes (x 0, y 2150).
+8 far zoom (the ceiling) over the wrap line by the capes (x 0, y 2150). Assumes: mid over the wrap line by the capes (x 0, y 2150). Leaves: the ceiling over the wrap line by the capes (x 0, y 2150).
+9 mid zoom over the wrap line by the capes (x 0, y 2150) again. Assumes: the ceiling over the wrap line by the capes (x 0, y 2150). Leaves: mid over the wrap line by the capes (x 0, y 2150).
+10 mid zoom over the south edge (x 3700, y 2440), default mode. Assumes: mid, over the last place. Leaves: mid over the south edge (x 3700, y 2440).
+11 far zoom (the ceiling) over the south edge (x 3700, y 2440). Assumes: mid over the south edge (x 3700, y 2440). Leaves: the ceiling over the south edge (x 3700, y 2440).
+12 mid zoom over the south edge (x 3700, y 2440) again. Assumes: the ceiling over the south edge (x 3700, y 2440). Leaves: mid over the south edge (x 3700, y 2440).
+timing: 12 steps, 121 s of sleeps; about 4 minutes after d00.
+Reading: at the wrap line the sea runs on through the line with no land wall and no straight cut; by the capes the land ends ragged short of the line, misted and without realm colour; at the ceiling no empty space shows past the south edge (else lower the camera defines below 0).

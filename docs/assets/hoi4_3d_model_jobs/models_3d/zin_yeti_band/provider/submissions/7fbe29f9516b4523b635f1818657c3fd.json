@@ -1,0 +1,34 @@
+{
+  "arguments": {
+    "action_id": 674,
+    "response_format": "json",
+    "rig_task_id": "01a1af1c-5c5f-7188-9168-2996673a96e8"
+  },
+  "automatic_retry": false,
+  "estimate_credits": 3,
+  "fingerprint": "E9669DC2F17B6E2411E9D8DB49EF402B20A2BBA11BBE93B98F108B85C0D3A919",
+  "lifecycle": {
+    "cleanup_inspection_error": null,
+    "owned_process_ids_at_cleanup": [],
+    "ownership": "windows_job_object",
+    "root_pid": 18080,
+    "surviving_process_ids": []
+  },
+  "reconciliation": {
+    "note": "Meshy refused retired library clip 674 (Stumble_Walk_inplace) with 400 Invalid request; no task was created",
+    "task_id": null,
+    "timestamp": "2026-11-06T04:42:21Z"
+  },
+  "response": {
+    "content": [
+      {
+        "text": "Error: Invalid request. This animation is no longer available. See https://docs.meshy.ai/en/api/animation-library for available animation IDs.",
+        "type": "text"
+      }
+    ],
+    "isError": true
+  },
+  "state": "reconciled",
+  "timestamp": "2026-11-06T04:39:39Z",
+  "tool": "meshy_animate"
+}

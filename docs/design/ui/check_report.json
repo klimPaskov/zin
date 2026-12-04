@@ -1,0 +1,4302 @@
+{
+ "ok": false,
+ "pending": [
+  3,
+  5,
+  6,
+  7
+ ],
+ "release": false,
+ "checks": [
+  {
+   "id": 1,
+   "name": "inventory freshness",
+   "status": "pass",
+   "problemCount": 0,
+   "problems": [],
+   "pending": 0,
+   "notes": {
+    "changedFiles": [],
+    "changedSprites": []
+   }
+  },
+  {
+   "id": 2,
+   "name": "coverage",
+   "status": "pass",
+   "problemCount": 0,
+   "problems": [],
+   "pending": 0,
+   "notes": {
+    "rows": 31983,
+    "sprites": 31983
+   }
+  },
+  {
+   "id": 3,
+   "name": "shape",
+   "status": "pending",
+   "problemCount": 0,
+   "problems": [],
+   "pending": 91,
+   "notes": {
+    "checked": 3501
+   }
+  },
+  {
+   "id": 4,
+   "name": "reachability",
+   "status": "fail",
+   "problemCount": 304,
+   "problems": [
+    {
+     "code": "reach.reachable",
+     "name": "GFX_BPT_area_defense_setting_tick",
+     "message": "GFX_BPT_area_defense_setting_tick is H (hidden_dlc) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_FOCUS_FILTER_AIR_XP",
+     "message": "GFX_FOCUS_FILTER_AIR_XP is U (content_filter) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_FOCUS_FILTER_ARMY_XP",
+     "message": "GFX_FOCUS_FILTER_ARMY_XP is U (content_filter) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_FOCUS_FILTER_COMPLETED_BY_EVENT",
+     "message": "GFX_FOCUS_FILTER_COMPLETED_BY_EVENT is U (content_filter) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_FOCUS_FILTER_CONSOLIDATION",
+     "message": "GFX_FOCUS_FILTER_CONSOLIDATION is U (content_filter) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_FOCUS_FILTER_NAVY_XP",
+     "message": "GFX_FOCUS_FILTER_NAVY_XP is U (content_filter) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_FOCUS_FILTER_PROPAGANDA",
+     "message": "GFX_FOCUS_FILTER_PROPAGANDA is U (content_filter) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_ability_deeper_dig_in",
+     "message": "GFX_ability_deeper_dig_in is U (content_ability) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_ability_defense_in_depth",
+     "message": "GFX_ability_defense_in_depth is U (content_ability) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_ability_extra_medics",
+     "message": "GFX_ability_extra_medics is U (content_ability) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_ability_extra_suplies",
+     "message": "GFX_ability_extra_suplies is U (content_ability) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_ability_front_overrun",
+     "message": "GFX_ability_front_overrun is U (content_ability) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_ability_last_stand",
+     "message": "GFX_ability_last_stand is U (content_ability) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_ability_makeshift_bridges",
+     "message": "GFX_ability_makeshift_bridges is U (content_ability) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_ability_probing_attack",
+     "message": "GFX_ability_probing_attack is U (content_ability) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_ability_requisition_winter_gear",
+     "message": "GFX_ability_requisition_winter_gear is U (content_ability) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_ability_rotating_reserves",
+     "message": "GFX_ability_rotating_reserves is U (content_ability) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_ability_siege_artillery",
+     "message": "GFX_ability_siege_artillery is U (content_ability) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_ability_staff_office_plan",
+     "message": "GFX_ability_staff_office_plan is U (content_ability) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_air_defence_medium",
+     "message": "GFX_air_defence_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_air_superiority_medium",
+     "message": "GFX_air_superiority_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_alert_tutorial_glow",
+     "message": "GFX_alert_tutorial_glow is H (hidden_dlc) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_amphibious",
+     "message": "GFX_amphibious is U (content_designer) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_anti_air",
+     "message": "GFX_anti_air is U (content_designer) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_anti_tank",
+     "message": "GFX_anti_tank is U (content_designer) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_archetype_convoy_medium",
+     "message": "GFX_archetype_convoy_medium is U (content_archetype) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_archetype_motorized_equipment_medium",
+     "message": "GFX_archetype_motorized_equipment_medium is U (content_archetype) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_army_deploy_button",
+     "message": "GFX_army_deploy_button is U (special_project) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_artillery",
+     "message": "GFX_artillery is U (content_designer) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_backhand_blow_medium",
+     "message": "GFX_backhand_blow_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_blocked_icon",
+     "message": "GFX_blocked_icon is U (content_designer) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_call_to_war_rule_independent_only",
+     "message": "GFX_call_to_war_rule_independent_only is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_canal_icon",
+     "message": "GFX_canal_icon is U (content_landmark) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_canal_icon_small",
+     "message": "GFX_canal_icon_small is U (content_landmark) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_career_profile_medal_bg",
+     "message": "GFX_career_profile_medal_bg is H (hidden_career) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_career_profile_medal_fg1",
+     "message": "GFX_career_profile_medal_fg1 is H (hidden_career) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_career_profile_medal_mg",
+     "message": "GFX_career_profile_medal_mg is H (hidden_career) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_career_profile_medal_missing",
+     "message": "GFX_career_profile_medal_missing is H (hidden_career) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_career_profile_ribbon_bg",
+     "message": "GFX_career_profile_ribbon_bg is H (hidden_career) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_career_profile_ribbon_fg1",
+     "message": "GFX_career_profile_ribbon_fg1 is H (hidden_career) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_career_profile_ribbon_fg2",
+     "message": "GFX_career_profile_ribbon_fg2 is H (hidden_career) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_career_profile_ribbon_fg3",
+     "message": "GFX_career_profile_ribbon_fg3 is H (hidden_career) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_career_profile_ribbon_missing",
+     "message": "GFX_career_profile_ribbon_missing is H (hidden_career) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_change_leader_rule_industry",
+     "message": "GFX_change_leader_rule_industry is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_change_leader_rule_influence",
+     "message": "GFX_change_leader_rule_influence is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_change_leader_rule_manifest_below_35",
+     "message": "GFX_change_leader_rule_manifest_below_35 is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_change_leader_rule_manpower",
+     "message": "GFX_change_leader_rule_manpower is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_change_leader_rule_never",
+     "message": "GFX_change_leader_rule_never is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_convoy_medium",
+     "message": "GFX_convoy_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_crypto",
+     "message": "GFX_crypto is U (country_mechanic) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_crypto_bar_small_bg",
+     "message": "GFX_crypto_bar_small_bg is U (country_mechanic) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_crypto_on_map_bg",
+     "message": "GFX_crypto_on_map_bg is U (country_mechanic) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_cryptology_add_new_country",
+     "message": "GFX_cryptology_add_new_country is U (country_mechanic) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_dam_icon",
+     "message": "GFX_dam_icon is U (content_landmark) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_daynight",
+     "message": "GFX_daynight is U (content_texticon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_decision_aluminium",
+     "message": "GFX_decision_aluminium is U (content_decision_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_decision_category_PLACEHOLDER",
+     "message": "GFX_decision_category_PLACEHOLDER is U (content_decision_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_decision_category_infiltration",
+     "message": "GFX_decision_category_infiltration is U (content_decision_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_decision_chromium",
+     "message": "GFX_decision_chromium is U (content_decision_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_decision_coal",
+     "message": "GFX_decision_coal is U (content_decision_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_decision_oil",
+     "message": "GFX_decision_oil is U (content_decision_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_decision_revolt",
+     "message": "GFX_decision_revolt is U (content_decision_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_decision_rubber",
+     "message": "GFX_decision_rubber is U (content_decision_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_decision_steel",
+     "message": "GFX_decision_steel is U (content_decision_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_decision_tungsten",
+     "message": "GFX_decision_tungsten is U (content_decision_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_delay_medium",
+     "message": "GFX_delay_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_dismissal_rule_ideology_communist",
+     "message": "GFX_dismissal_rule_ideology_communist is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_dismissal_rule_ideology_democratic",
+     "message": "GFX_dismissal_rule_ideology_democratic is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_dismissal_rule_ideology_fascist",
+     "message": "GFX_dismissal_rule_ideology_fascist is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_dismissal_rule_ideology_not_communism",
+     "message": "GFX_dismissal_rule_ideology_not_communism is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_dismissal_rule_ideology_not_democratic",
+     "message": "GFX_dismissal_rule_ideology_not_democratic is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_dismissal_rule_offensive_war",
+     "message": "GFX_dismissal_rule_offensive_war is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_dismissal_rule_world_tension",
+     "message": "GFX_dismissal_rule_world_tension is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_doctrine_mod",
+     "message": "GFX_doctrine_mod is U (content_texticon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_elastic_defence_medium",
+     "message": "GFX_elastic_defence_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_energy_consumption_texticon",
+     "message": "GFX_energy_consumption_texticon is U (content_texticon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_energy_texticon",
+     "message": "GFX_energy_texticon is U (content_texticon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_explosive_ammo_equipment_medium",
+     "message": "GFX_explosive_ammo_equipment_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_facility_icon",
+     "message": "GFX_facility_icon is U (content_landmark) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_faction_initiative_texticon",
+     "message": "GFX_faction_initiative_texticon is U (content_texticon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_faction_peace_rule_conquest_focus",
+     "message": "GFX_faction_peace_rule_conquest_focus is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_faction_peace_rule_ideology_focus",
+     "message": "GFX_faction_peace_rule_ideology_focus is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_faction_peace_rule_liberation_focus",
+     "message": "GFX_faction_peace_rule_liberation_focus is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_faction_peace_rule_no_puppeting",
+     "message": "GFX_faction_peace_rule_no_puppeting is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_faction_peace_rule_puppeting_focus",
+     "message": "GFX_faction_peace_rule_puppeting_focus is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_faction_peace_take_claimed_focus",
+     "message": "GFX_faction_peace_take_claimed_focus is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_flame",
+     "message": "GFX_flame is U (content_designer) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_focus_CHL_avenge_the_pacification_of_araucania",
+     "message": "GFX_focus_CHL_avenge_the_pacification_of_araucania is U (content_focus_icon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_focus_CHL_crown_antoine_as_sovereign_king",
+     "message": "GFX_focus_CHL_crown_antoine_as_sovereign_king is U (content_focus_icon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_focus_PLACEHOLDER",
+     "message": "GFX_focus_PLACEHOLDER is U (content_focus_icon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_focus_research",
+     "message": "GFX_focus_research is U (content_focus_icon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_frontend_banner_dlc018",
+     "message": "GFX_frontend_banner_dlc018 is H (hidden_dlc) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_fuel_medium",
+     "message": "GFX_fuel_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_generate_wargoal_threat_reduction_20",
+     "message": "GFX_generate_wargoal_threat_reduction_20 is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_generate_wargoal_threat_reduction_40",
+     "message": "GFX_generate_wargoal_threat_reduction_40 is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_goal_generic_trade",
+     "message": "GFX_goal_generic_trade is U (content_focus_icon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_government_in_exile_allowed",
+     "message": "GFX_government_in_exile_allowed is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_guarantee_threat_reduction_15",
+     "message": "GFX_guarantee_threat_reduction_15 is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_guarantee_threat_reduction_40",
+     "message": "GFX_guarantee_threat_reduction_40 is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_icon_padlock",
+     "message": "GFX_icon_padlock is H (hidden_career) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_all_adults_serve",
+     "message": "GFX_idea_all_adults_serve is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_avro",
+     "message": "GFX_idea_avro is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_bell",
+     "message": "GFX_idea_bell is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_civilian_economy",
+     "message": "GFX_idea_civilian_economy is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_closed_economy",
+     "message": "GFX_idea_closed_economy is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_disarmed_nation",
+     "message": "GFX_idea_disarmed_nation is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_export_focus",
+     "message": "GFX_idea_export_focus is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_extensive_conscription",
+     "message": "GFX_idea_extensive_conscription is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_free_trade",
+     "message": "GFX_idea_free_trade is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_henschel",
+     "message": "GFX_idea_henschel is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_isolation",
+     "message": "GFX_idea_isolation is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_limited_conscription",
+     "message": "GFX_idea_limited_conscription is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_limited_exports",
+     "message": "GFX_idea_limited_exports is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_low_economic_mobilisation",
+     "message": "GFX_idea_low_economic_mobilisation is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_mas",
+     "message": "GFX_idea_mas is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_partial_economic_mobilisation",
+     "message": "GFX_idea_partial_economic_mobilisation is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_received_attache",
+     "message": "GFX_idea_received_attache is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_scraping_the_barrel",
+     "message": "GFX_idea_scraping_the_barrel is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_service_by_requirement",
+     "message": "GFX_idea_service_by_requirement is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_slot_materiel_manufacturer",
+     "message": "GFX_idea_slot_materiel_manufacturer is U (content_designer) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_tot_economic_mobilisation",
+     "message": "GFX_idea_tot_economic_mobilisation is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_undisturbed_isolation",
+     "message": "GFX_idea_undisturbed_isolation is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_volunteer_only",
+     "message": "GFX_idea_volunteer_only is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_idea_war_economy",
+     "message": "GFX_idea_war_economy is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_manpower_contribution_disabled",
+     "message": "GFX_manpower_contribution_disabled is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_manpower_contribution_high",
+     "message": "GFX_manpower_contribution_high is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_manpower_contribution_medium",
+     "message": "GFX_manpower_contribution_medium is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_manpower_contribution_small",
+     "message": "GFX_manpower_contribution_small is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_mapicon_port_strike_result_text",
+     "message": "GFX_mapicon_port_strike_result_text is U (content_texticon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_marines_commandoes_medium",
+     "message": "GFX_marines_commandoes_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_marines_expeditionary_medium",
+     "message": "GFX_marines_expeditionary_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_marines_medium",
+     "message": "GFX_marines_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_motorized",
+     "message": "GFX_motorized is U (content_designer) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_motorized_equipment_0_medium",
+     "message": "GFX_motorized_equipment_0_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_motorized_equipment_1_medium",
+     "message": "GFX_motorized_equipment_1_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_nav_dockyard_texticon",
+     "message": "GFX_nav_dockyard_texticon is U (content_texticon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_naval_mission_small_btn_highlight",
+     "message": "GFX_naval_mission_small_btn_highlight is H (hidden_dlc) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_navprod_cost",
+     "message": "GFX_navprod_cost is U (content_texticon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_nuclear_reactor_medium",
+     "message": "GFX_nuclear_reactor_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_nukes_medium",
+     "message": "GFX_nukes_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_organization_modifier_icon",
+     "message": "GFX_organization_modifier_icon is U (content_organisation) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_pol_idea",
+     "message": "GFX_pol_idea is U (content_texticon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_pol_power",
+     "message": "GFX_pol_power is U (content_texticon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_prod_eff",
+     "message": "GFX_prod_eff is U (content_texticon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_prod_eff_cap",
+     "message": "GFX_prod_eff_cap is U (content_texticon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_profile_background_1_1",
+     "message": "GFX_profile_background_1_1 is H (hidden_career) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_profile_button_navigation_left",
+     "message": "GFX_profile_button_navigation_left is H (hidden_career) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_profile_button_navigation_right",
+     "message": "GFX_profile_button_navigation_right is H (hidden_career) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_profile_picture_bg_default",
+     "message": "GFX_profile_picture_bg_default is H (hidden_career) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_project_paper_clip",
+     "message": "GFX_project_paper_clip is U (special_project) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_project_progress_info_bg",
+     "message": "GFX_project_progress_info_bg is U (special_project) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_prototype_icon",
+     "message": "GFX_prototype_icon is U (special_project) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_railway_gun_medium",
+     "message": "GFX_railway_gun_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_rangers_jungle_training_medium",
+     "message": "GFX_rangers_jungle_training_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_rangers_medium",
+     "message": "GFX_rangers_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_resources_bg",
+     "message": "GFX_resources_bg is U (content_designer) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_right_arrow",
+     "message": "GFX_right_arrow is U (content_texticon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_rocket",
+     "message": "GFX_rocket is U (content_designer) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_ski_troops_medium",
+     "message": "GFX_ski_troops_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_sp_commercial_nuclear_reactor",
+     "message": "GFX_sp_commercial_nuclear_reactor is U (special_project) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_sp_nuclear_bomb",
+     "message": "GFX_sp_nuclear_bomb is U (special_project) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_sp_nuclear_reactor",
+     "message": "GFX_sp_nuclear_reactor is U (special_project) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_sp_thermo_nuclear_bomb",
+     "message": "GFX_sp_thermo_nuclear_bomb is U (special_project) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_special_forces_mountaineers_medium",
+     "message": "GFX_special_forces_mountaineers_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_specialization_air",
+     "message": "GFX_specialization_air is U (special_project) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_specialization_land",
+     "message": "GFX_specialization_land is U (special_project) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_specialization_naval",
+     "message": "GFX_specialization_naval is U (special_project) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_specialization_nuclear",
+     "message": "GFX_specialization_nuclear is U (special_project) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_tech_mod",
+     "message": "GFX_tech_mod is U (content_texticon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_temperature",
+     "message": "GFX_temperature is U (content_texticon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_territory_icon",
+     "message": "GFX_territory_icon is U (content_texticon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_the_great_wall_icon",
+     "message": "GFX_the_great_wall_icon is U (content_landmark) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_tiled_transparent_bg_light",
+     "message": "GFX_tiled_transparent_bg_light is H (hidden_career) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_tiled_widget_frame_ribbon",
+     "message": "GFX_tiled_widget_frame_ribbon is H (hidden_career) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_train_equipment_1_medium",
+     "message": "GFX_train_equipment_1_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_train_equipment_medium",
+     "message": "GFX_train_equipment_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_adaptable",
+     "message": "GFX_trait_adaptable is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_aggressive_assaulter",
+     "message": "GFX_trait_aggressive_assaulter is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_ambusher",
+     "message": "GFX_trait_ambusher is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_arctic_water_expert",
+     "message": "GFX_trait_arctic_water_expert is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_armor_officer",
+     "message": "GFX_trait_armor_officer is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_battleship_adherent",
+     "message": "GFX_trait_battleship_adherent is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_big_guns_expert",
+     "message": "GFX_trait_big_guns_expert is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_blockade_runner",
+     "message": "GFX_trait_blockade_runner is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_blue_water_expert",
+     "message": "GFX_trait_blue_water_expert is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_bold",
+     "message": "GFX_trait_bold is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_brave",
+     "message": "GFX_trait_brave is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_brilliant_strategist",
+     "message": "GFX_trait_brilliant_strategist is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_career_officer",
+     "message": "GFX_trait_career_officer is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_caustic_personality",
+     "message": "GFX_trait_caustic_personality is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_cavalry_expert",
+     "message": "GFX_trait_cavalry_expert is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_cavalry_leader",
+     "message": "GFX_trait_cavalry_leader is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_cavalry_officer",
+     "message": "GFX_trait_cavalry_officer is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_chief_engineer",
+     "message": "GFX_trait_chief_engineer is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_commando",
+     "message": "GFX_trait_commando is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_concealment_expert",
+     "message": "GFX_trait_concealment_expert is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_craven",
+     "message": "GFX_trait_craven is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_crisis_magician",
+     "message": "GFX_trait_crisis_magician is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_cuts_corners",
+     "message": "GFX_trait_cuts_corners is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_defensive_doctrine",
+     "message": "GFX_trait_defensive_doctrine is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_demoted",
+     "message": "GFX_trait_demoted is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_desert_fox",
+     "message": "GFX_trait_desert_fox is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_disgruntled",
+     "message": "GFX_trait_disgruntled is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_engineer_officer",
+     "message": "GFX_trait_engineer_officer is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_expert_delegator",
+     "message": "GFX_trait_expert_delegator is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_expert_improviser",
+     "message": "GFX_trait_expert_improviser is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_fast_planner",
+     "message": "GFX_trait_fast_planner is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_fleet_protector",
+     "message": "GFX_trait_fleet_protector is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_fortress_buster",
+     "message": "GFX_trait_fortress_buster is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_gentlemanly",
+     "message": "GFX_trait_gentlemanly is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_green_water_expert",
+     "message": "GFX_trait_green_water_expert is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_ground_pounder",
+     "message": "GFX_trait_ground_pounder is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_guerilla_fighter",
+     "message": "GFX_trait_guerilla_fighter is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_gunnery_expert",
+     "message": "GFX_trait_gunnery_expert is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_harsh_leader",
+     "message": "GFX_trait_harsh_leader is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_hill_fighter",
+     "message": "GFX_trait_hill_fighter is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_infantry_expert",
+     "message": "GFX_trait_infantry_expert is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_infantry_leader",
+     "message": "GFX_trait_infantry_leader is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_infantry_officer",
+     "message": "GFX_trait_infantry_officer is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_inflexible_strategist",
+     "message": "GFX_trait_inflexible_strategist is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_inshore_fighter",
+     "message": "GFX_trait_inshore_fighter is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_inspirational_leader",
+     "message": "GFX_trait_inspirational_leader is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_invader_ii",
+     "message": "GFX_trait_invader_ii is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_ironside",
+     "message": "GFX_trait_ironside is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_jaeger",
+     "message": "GFX_trait_jaeger is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_jungle_rat",
+     "message": "GFX_trait_jungle_rat is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_lancer",
+     "message": "GFX_trait_lancer is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_logistics_wizard",
+     "message": "GFX_trait_logistics_wizard is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_lone_wolf",
+     "message": "GFX_trait_lone_wolf is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_marksman",
+     "message": "GFX_trait_marksman is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_media_personality",
+     "message": "GFX_trait_media_personality is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_motivated",
+     "message": "GFX_trait_motivated is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_naval_invader",
+     "message": "GFX_trait_naval_invader is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_naval_liason",
+     "message": "GFX_trait_naval_liason is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_naval_lineage",
+     "message": "GFX_trait_naval_lineage is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_navy_career_officer",
+     "message": "GFX_trait_navy_career_officer is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_navy_media_personality",
+     "message": "GFX_trait_navy_media_personality is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_offensive_doctrine",
+     "message": "GFX_trait_offensive_doctrine is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_old_guard",
+     "message": "GFX_trait_old_guard is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_old_guard_navy",
+     "message": "GFX_trait_old_guard_navy is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_operative_commando",
+     "message": "GFX_trait_operative_commando is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_operative_demolition_expert",
+     "message": "GFX_trait_operative_demolition_expert is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_operative_double_agent",
+     "message": "GFX_trait_operative_double_agent is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_operative_escape_artist",
+     "message": "GFX_trait_operative_escape_artist is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_operative_infiltrator",
+     "message": "GFX_trait_operative_infiltrator is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_operative_linguist",
+     "message": "GFX_trait_operative_linguist is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_operative_master_interrogator",
+     "message": "GFX_trait_operative_master_interrogator is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_operative_natural_orator",
+     "message": "GFX_trait_operative_natural_orator is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_operative_safe_cracker",
+     "message": "GFX_trait_operative_safe_cracker is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_operative_seducer",
+     "message": "GFX_trait_operative_seducer is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_operative_tough",
+     "message": "GFX_trait_operative_tough is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_operative_well_groomed",
+     "message": "GFX_trait_operative_well_groomed is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_organisational_leader",
+     "message": "GFX_trait_organisational_leader is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_organizer",
+     "message": "GFX_trait_organizer is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_panzer_expert",
+     "message": "GFX_trait_panzer_expert is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_panzer_leader",
+     "message": "GFX_trait_panzer_leader is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_politically_connected",
+     "message": "GFX_trait_politically_connected is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_ranger",
+     "message": "GFX_trait_ranger is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_reassigned",
+     "message": "GFX_trait_reassigned is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_recently_promoted",
+     "message": "GFX_trait_recently_promoted is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_safety_first",
+     "message": "GFX_trait_safety_first is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_scavenger",
+     "message": "GFX_trait_scavenger is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_search_pattern_expert",
+     "message": "GFX_trait_search_pattern_expert is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_sick",
+     "message": "GFX_trait_sick is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_skilled_staffer",
+     "message": "GFX_trait_skilled_staffer is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_skirmisher",
+     "message": "GFX_trait_skirmisher is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_smoke_screen_expert",
+     "message": "GFX_trait_smoke_screen_expert is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_spotter",
+     "message": "GFX_trait_spotter is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_superior_tactician",
+     "message": "GFX_trait_superior_tactician is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_swamp_fox",
+     "message": "GFX_trait_swamp_fox is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_thorough_planner",
+     "message": "GFX_trait_thorough_planner is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_trait_cautious",
+     "message": "GFX_trait_trait_cautious is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_trait_engineer",
+     "message": "GFX_trait_trait_engineer is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_trait_mountaineer",
+     "message": "GFX_trait_trait_mountaineer is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_trait_reckless",
+     "message": "GFX_trait_trait_reckless is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_trickster",
+     "message": "GFX_trait_trickster is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_unyielding_defender",
+     "message": "GFX_trait_unyielding_defender is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_urban_assault_specialist",
+     "message": "GFX_trait_urban_assault_specialist is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_war_hero",
+     "message": "GFX_trait_war_hero is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_winter_expert",
+     "message": "GFX_trait_winter_expert is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_trait_winter_specialist",
+     "message": "GFX_trait_winter_specialist is U (content_trait) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_transport_medium",
+     "message": "GFX_transport_medium is U (content_technology_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_unit_category_all_infantry_icon_small",
+     "message": "GFX_unit_category_all_infantry_icon_small is U (content_texticon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_unit_details_line_bottomleft",
+     "message": "GFX_unit_details_line_bottomleft is U (content_designer) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_unit_details_line_bottomright",
+     "message": "GFX_unit_details_line_bottomright is U (content_designer) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_unit_details_line_topleft",
+     "message": "GFX_unit_details_line_topleft is U (content_designer) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_unit_details_line_topright",
+     "message": "GFX_unit_details_line_topright is U (content_designer) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_unit_navy_details_line_bottomleft",
+     "message": "GFX_unit_navy_details_line_bottomleft is U (content_designer) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_unit_navy_details_line_bottomright",
+     "message": "GFX_unit_navy_details_line_bottomright is U (content_designer) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_unit_navy_details_line_topleft",
+     "message": "GFX_unit_navy_details_line_topleft is U (content_designer) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_unit_navy_details_line_topright",
+     "message": "GFX_unit_navy_details_line_topright is U (content_designer) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_variant_entry_bg",
+     "message": "GFX_variant_entry_bg is U (content_designer) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_war_declaration_generated_tension_10",
+     "message": "GFX_war_declaration_generated_tension_10 is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_war_declaration_generated_tension_25",
+     "message": "GFX_war_declaration_generated_tension_25 is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_war_declaration_rule_any_country",
+     "message": "GFX_war_declaration_rule_any_country is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_war_declaration_rule_faction_leader_only",
+     "message": "GFX_war_declaration_rule_faction_leader_only is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_war_declaration_rule_independent_countries_only",
+     "message": "GFX_war_declaration_rule_independent_countries_only is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_war_declaration_rule_major_only",
+     "message": "GFX_war_declaration_rule_major_only is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_war_declaration_threat_25",
+     "message": "GFX_war_declaration_threat_25 is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_war_declaration_threat_50",
+     "message": "GFX_war_declaration_threat_50 is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_war_declaration_threat_75",
+     "message": "GFX_war_declaration_threat_75 is U (content_idea_picture) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_weather",
+     "message": "GFX_weather is U (content_texticon) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_widget_frame_medal",
+     "message": "GFX_widget_frame_medal is H (hidden_career) but is reached from a loaded script or text icon"
+    },
+    {
+     "code": "reach.reachable",
+     "name": "GFX_youtube_button",
+     "message": "GFX_youtube_button is H (hidden_dlc) but is reached from a loaded script or text icon"
+    }
+   ],
+   "pending": 0,
+   "notes": {}
+  },
+  {
+   "id": 5,
+   "name": "no vanilla pixels",
+   "status": "pending",
+   "problemCount": 0,
+   "problems": [],
+   "pending": 92,
+   "notes": {
+    "compared": 2505,
+    "inconclusive": 799
+   }
+  },
+  {
+   "id": 6,
+   "name": "provenance",
+   "status": "pending",
+   "problemCount": 0,
+   "problems": [],
+   "pending": 91,
+   "notes": {}
+  },
+  {
+   "id": 7,
+   "name": "luminance",
+   "status": "pending",
+   "problemCount": 0,
+   "problems": [],
+   "pending": 91,
+   "notes": {
+    "free": 1882
+   }
+  },
+  {
+   "id": 8,
+   "name": "overrides",
+   "status": "pass",
+   "problemCount": 0,
+   "problems": [],
+   "pending": 0,
+   "notes": {
+    "checked": 68
+   }
+  },
+  {
+   "id": 10,
+   "name": "icon.registry",
+   "status": "fail",
+   "problemCount": 439,
+   "problems": [
+    {
+     "code": "shares.stale",
+     "name": "general_focus:coastal_watch",
+     "message": "general_focus:coastal_watch names focus:zin_coldor_coastal_watch, which is not a concept of this build"
+    },
+    {
+     "code": "shares.stale",
+     "name": "general_focus:denounce_the_impostor",
+     "message": "general_focus:denounce_the_impostor names focus:zin_aenor_denounce_the_impostor, which is not a concept of this build"
+    },
+    {
+     "code": "shares.stale",
+     "name": "general_focus:fires_through_the_long_night",
+     "message": "general_focus:fires_through_the_long_night names focus:zin_coldor_fires_through_the_long_night, which is not a concept of this build"
+    },
+    {
+     "code": "shares.stale",
+     "name": "general_focus:neutral_waters",
+     "message": "general_focus:neutral_waters names focus:zin_regional_mora_neutral_waters, which is not a concept of this build"
+    },
+    {
+     "code": "shares.stale",
+     "name": "general_focus:rangers_of_selen",
+     "message": "general_focus:rangers_of_selen names focus:zin_aenor_rangers_of_selen, which is not a concept of this build"
+    },
+    {
+     "code": "shares.stale",
+     "name": "general_focus:the_clan_moot",
+     "message": "general_focus:the_clan_moot names focus:zin_regional_ostoroth_the_clan_moot, which is not a concept of this build"
+    },
+    {
+     "code": "shares.stale",
+     "name": "general_focus:the_highland_crown",
+     "message": "general_focus:the_highland_crown names focus:zin_regional_ostoroth_the_highland_crown, which is not a concept of this build"
+    },
+    {
+     "code": "shares.stale",
+     "name": "general_focus:the_iron_tithe",
+     "message": "general_focus:the_iron_tithe names focus:zin_regional_drak_the_iron_tithe, which is not a concept of this build"
+    },
+    {
+     "code": "shares.stale",
+     "name": "general_focus:the_passes_held",
+     "message": "general_focus:the_passes_held names focus:zin_regional_ostoroth_the_passes_held, which is not a concept of this build"
+    },
+    {
+     "code": "shares.stale",
+     "name": "general_focus:the_speakers_hall",
+     "message": "general_focus:the_speakers_hall names focus:zin_regional_mora_the_speakers_hall, which is not a concept of this build"
+    },
+    {
+     "code": "shares.stale",
+     "name": "general_focus:the_western_contracts",
+     "message": "general_focus:the_western_contracts names focus:zin_coldor_the_western_contracts, which is not a concept of this build"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/bulk/zin_aenor_250_outcome.dds",
+     "message": "gfx/event_pictures/zin/bulk/zin_aenor_250_outcome.dds serves 2 concepts (event: event:zin_aenor.260, event:zin_reign.70) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/bulk/zin_aenor_260_outcome.dds",
+     "message": "gfx/event_pictures/zin/bulk/zin_aenor_260_outcome.dds serves 2 concepts (event: event:zin_aenor.261, event:zin_reign.71) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/bulk/zin_dark_44_outcome.dds",
+     "message": "gfx/event_pictures/zin/bulk/zin_dark_44_outcome.dds serves 2 concepts (event, news_event: news_event:zin_dark.45, event:zin_dark.46) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/bulk/zin_deep_24_outcome.dds",
+     "message": "gfx/event_pictures/zin/bulk/zin_deep_24_outcome.dds serves 2 concepts (event: event:zin_deep.25, event:zin_deep.26) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/bulk/zin_deep_27_outcome.dds",
+     "message": "gfx/event_pictures/zin/bulk/zin_deep_27_outcome.dds serves 2 concepts (event: event:zin_deep.28, event:zin_deep.29) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/bulk/zin_einar_22_outcome.dds",
+     "message": "gfx/event_pictures/zin/bulk/zin_einar_22_outcome.dds serves 2 concepts (event: event:zin_einar.20, event:zin_einar.21) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/bulk/zin_einar_96_outcome.dds",
+     "message": "gfx/event_pictures/zin/bulk/zin_einar_96_outcome.dds serves 2 concepts (event: event:zin_dominion.16, event:zin_einar.97) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_beat_crowns_houses.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_beat_crowns_houses.dds serves 2 concepts (event: event:zin_lastwar.51, event:zin_lastwar.110) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_beat_crowns_levies.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_beat_crowns_levies.dds serves 3 concepts (event: event:zin_host.1, event:zin_lastwar.12, event:zin_lastwar.50) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_beat_crowns_western_quay.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_beat_crowns_western_quay.dds serves 2 concepts (event: event:zin_lastwar.20, event:zin_lastwar.21) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_beat_forest_bearer.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_beat_forest_bearer.dds serves 2 concepts (event: event:zin_einar.168, event:zin_einar.203) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_beat_grey_ford_b.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_beat_grey_ford_b.dds serves 2 concepts (event: event:zin_einar.154, event:zin_einar.155) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_beat_highest_bidder.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_beat_highest_bidder.dds serves 3 concepts (event: event:zin_einar.225, event:zin_host.4, event:zin_host.11) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_beat_impostor_chains_b.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_beat_impostor_chains_b.dds serves 3 concepts (event: event:zin_einar.166, event:zin_einar.202, event:zin_watch.26) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_beat_king_returns.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_beat_king_returns.dds serves 2 concepts (event: event:zin_einar.113, event:zin_einar.212) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_beat_knife_night.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_beat_knife_night.dds serves 2 concepts (event: event:zin_einar.231, event:zin_host.13) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_beat_lords_welcome.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_beat_lords_welcome.dds serves 2 concepts (event: event:zin_einar.232, event:zin_host.14) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_beat_lorien_gift.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_beat_lorien_gift.dds serves 2 concepts (event: event:zin_einar.54, event:zin_einar.160) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_beat_man_ice_b.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_beat_man_ice_b.dds serves 2 concepts (event: event:zin_einar.150, event:zin_einar.151) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_beat_notbuton_garrison.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_beat_notbuton_garrison.dds serves 2 concepts (event: event:zin_einar.214, event:zin_host.2) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_beat_raise_host.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_beat_raise_host.dds serves 2 concepts (event: event:zin_einar.92, event:zin_levy.1) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_beat_reef_shrine.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_beat_reef_shrine.dds serves 2 concepts (event: event:zin_einar.42, event:zin_einar.43) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_beat_traders_road.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_beat_traders_road.dds serves 2 concepts (event: event:zin_einar.200, event:zin_einar.204) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_black_isles_lights.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_black_isles_lights.dds serves 20 concepts (event: event:zin_lore.5, event:zin_mistake.3, event:zin_mistake.4, event:zin_mistake.5, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_black_ships_tale.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_black_ships_tale.dds serves 10 concepts (event: event:zin_leren.50, event:zin_lore.180, event:zin_lore.330, event:zin_lore.331, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_chronicle.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_chronicle.dds serves 2 concepts (event: event:zin_world.110, event:zin_world.112) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_cold_shore.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_cold_shore.dds serves 6 concepts (event: event:zin_glo.11, event:zin_long_ice.10, event:zin_long_ice.13, event:zin_long_ice.16, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_concord_council.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_concord_council.dds serves 44 concepts (event: event:zin_aenor.531, event:zin_aenor.533, event:zin_aenor.101, event:zin_aenor_rework.3, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_coronation.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_coronation.dds serves 5 concepts (event: event:zin_lore.401, event:zin_reign.40, event:zin_reign.41, event:zin_reign.65, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_council_chamber.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_council_chamber.dds serves 15 concepts (event: event:zin_ending.41, event:zin_lore.2, event:zin_lore.220, event:zin_lore.221, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_court_feast.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_court_feast.dds serves 8 concepts (event: event:zin_ending.40, event:zin_lore.101, event:zin_regional_drak.4, event:zin_regional_drak.14, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_crown_of_aen.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_crown_of_aen.dds serves 3 concepts (event: event:zin_ending.10, event:zin_ending.13, event:zin_ending.14) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_dragon_return.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_dragon_return.dds serves 2 concepts (event: event:zin_aenor.460, event:zin_war.2) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_ember_lands_storm.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_ember_lands_storm.dds serves 42 concepts (event: event:zin_ending.20, event:zin_ending.23, event:zin_glo.40, event:zin_glo.41, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_gala_court.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_gala_court.dds serves 8 concepts (event: event:zin_lore.7, event:zin_lore.210, event:zin_mistake.22, event:zin_shared_iselwen.5, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_generic_court.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_generic_court.dds serves 314 concepts (event: event:zin_aenor.521, event:zin_aenor.524, event:zin_aenor.525, event:zin_aenor.549, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_generic_peace.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_generic_peace.dds serves 93 concepts (event: event:zin_aenor.522, event:zin_coldor.12, event:zin_coldor.52, event:zin_deep.59, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_generic_sea.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_generic_sea.dds serves 76 concepts (event: event:zin_aenor.532, event:zin_aenor.530, event:zin_aenor.543, event:zin_aenor.544, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_generic_war.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_generic_war.dds serves 92 concepts (event: event:zin_aenor.536, event:zin_aenor.548, event:zin_aenor.558, event:zin_aenor.560, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_generic_wilds.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_generic_wilds.dds serves 134 concepts (event, news_event: event:zin_aenor.527, event:zin_aenor.562, event:zin_aenor.563, event:zin_aenor.568, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_glo_given.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_glo_given.dds serves 4 concepts (event: event:zin_glo.21, event:zin_glo.22, event:zin_glo.23, event:zin_glo.80) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_golden_court.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_golden_court.dds serves 21 concepts (event: event:zin_aenor.520, event:zin_aenor.523, event:zin_aenor.529, event:zin_aenor.539, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_grave_muster.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_grave_muster.dds serves 16 concepts (event: event:zin_ending.3, event:zin_ending.21, event:zin_red_wake.1, event:zin_regional_burrikkrit.7, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_grey_ford_truce.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_grey_ford_truce.dds serves 8 concepts (event: event:zin_first_wars.12, event:zin_lore.140, event:zin_regional_girdon.1, event:zin_regional_girdon.2, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_hermitage.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_hermitage.dds serves 29 concepts (event, news_event: event:zin_aenor.528, event:zin_lerendor.4, event:zin_lore.112, event:zin_lore.300, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_houses.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_houses.dds serves 39 concepts (event: event:zin_aenor.535, event:zin_aenor.547, event:zin_ending.15, event:zin_ending.31, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_king_is_dead.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_king_is_dead.dds serves 4 concepts (event: event:zin_lore.400, event:zin_reign.20, event:zin_reign.21, event:zin_reign.23) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_leren_envoys.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_leren_envoys.dds serves 21 concepts (event: event:zin_leren.11, event:zin_leren.72, event:zin_leren.31, event:zin_leren.36, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_lost_cause_triumph.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_lost_cause_triumph.dds serves 11 concepts (event: event:zin_aenor.526, event:zin_aenor.538, event:zin_ending.80, event:zin_glo.64, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_mirolon_passes.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_mirolon_passes.dds serves 30 concepts (event: event:zin_dark.21, event:zin_elves.7, event:zin_lore.13, event:zin_lore.170, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_southern_warning.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_southern_warning.dds serves 14 concepts (event: event:zin_goldoroth.19, event:zin_lore.161, event:zin_noris.9, event:zin_regional_blackton.5, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_strait_toll.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_strait_toll.dds serves 26 concepts (event: event:zin_aenor.534, event:zin_aenor.537, event:zin_aenor.545, event:zin_ending.60, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_thirty_days.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_thirty_days.dds serves 4 concepts (event: event:zin_reign.30, event:zin_reign.33, event:zin_reign.34, event:zin_reign.36) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_unmasking.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_unmasking.dds serves 6 concepts (event: event:zin_elves.60, event:zin_ending.4, event:zin_ending.30, event:zin_ending.32, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_vast_shadow.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_vast_shadow.dds serves 3 concepts (event: event:zin_mistake.21, event:zin_super_event.128, event:zin_zol.9) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_volgan_broken.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_volgan_broken.dds serves 3 concepts (event: event:zin_goldoroth.15, event:zin_shared_ember_lands.6, event:zin_volgan.17) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_war_king.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_war_king.dds serves 3 concepts (event: event:zin_lore.402, event:zin_west.72, event:zin_world.45) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_western_crossing.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_western_crossing.dds serves 2 concepts (event: event:zin_west.31, event:zin_west.40) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_yeldenne_hall.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_yeldenne_hall.dds serves 7 concepts (event: event:zin_glo.20, event:zin_glo.24, event:zin_glo.25, event:zin_glo.60, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_evt_zol_rising.dds",
+     "message": "gfx/event_pictures/zin/zin_evt_zol_rising.dds serves 2 concepts (event: event:zin_lore.406, event:zin_zol.6) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_news_crown_of_aen.dds",
+     "message": "gfx/event_pictures/zin/zin_news_crown_of_aen.dds serves 2 concepts (news_event: news_event:zin_aenor_rework.4, news_event:zin_aenor.401) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_news_ember_lands_storm.dds",
+     "message": "gfx/event_pictures/zin/zin_news_ember_lands_storm.dds serves 2 concepts (news_event: news_event:zin_glo.51, news_event:zin_world.11) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_news_generic_court.dds",
+     "message": "gfx/event_pictures/zin/zin_news_generic_court.dds serves 2 concepts (news_event: news_event:zin_glo.70, news_event:zin_world.10) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_news_generic_peace.dds",
+     "message": "gfx/event_pictures/zin/zin_news_generic_peace.dds serves 6 concepts (news_event: news_event:zin_first_wars.21, news_event:zin_first_wars.22, news_event:zin_first_wars.23, news_event:zin_first_wars.24, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_news_generic_sea.dds",
+     "message": "gfx/event_pictures/zin/zin_news_generic_sea.dds serves 2 concepts (news_event: news_event:zin_west.51, news_event:zin_west.66) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_news_generic_war.dds",
+     "message": "gfx/event_pictures/zin/zin_news_generic_war.dds serves 15 concepts (news_event: news_event:zin_dark.61, news_event:zin_elves.24, news_event:zin_first_wars.5, news_event:zin_first_wars.6, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_news_strait_toll.dds",
+     "message": "gfx/event_pictures/zin/zin_news_strait_toll.dds serves 4 concepts (news_event: news_event:zin_leren.55, news_event:zin_leren.60, news_event:zin_leren.32, news_event:zin_leren.33) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/event_pictures/zin/zin_news_vast_shadow.dds",
+     "message": "gfx/event_pictures/zin/zin_news_vast_shadow.dds serves 2 concepts (news_event: news_event:zin_mistake.23, news_event:zin_mistake.24) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/banner_league.dds",
+     "message": "gfx/interface/decisions/zin/banner_league.dds serves 2 concepts (decision: decision:zin_coldor_call_steadings, decision:zin_regional_mora_call_the_moot) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/beacon.dds",
+     "message": "gfx/interface/decisions/zin/beacon.dds serves 8 concepts (decision: decision:zin_aenor_beacon_town_charter, decision:zin_aenor_answer_the_lamp, decision:zin_levy_first, decision:zin_mirolon_light_fire, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/chain_broken.dds",
+     "message": "gfx/interface/decisions/zin/chain_broken.dds serves 4 concepts (decision: decision:zin_coldor_withhold_coal, decision:zin_coldor_guest_coal, decision:zin_regional_drak_no_masters_iron, decision:zin_regional_drak_embargo_the_iron) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/charter_free.dds",
+     "message": "gfx/interface/decisions/zin/charter_free.dds serves 3 concepts (decision: decision:zin_aenor_charters_offered, decision:zin_aenor_ring_charter, decision:zin_mirolon_lake_charter) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/charter_old.dds",
+     "message": "gfx/interface/decisions/zin/charter_old.dds serves 5 concepts (decision: decision:zin_mantle_law_leimon, decision:zin_mantle_law_arcedor, decision:zin_mantle_law_eronola, decision:zin_mantle_law_torenor, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/coin_chest.dds",
+     "message": "gfx/interface/decisions/zin/coin_chest.dds serves 9 concepts (decision: decision:zin_aenor_borrow_houses, decision:zin_aenor_redeem_pledge, decision:zin_aenor_beacon_silver, decision:zin_coldor_buy_lord, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/council_table.dds",
+     "message": "gfx/interface/decisions/zin/council_table.dds serves 2 concepts (decision: decision:zin_mirolon_march_council, decision:zin_regional_mora_shore_council) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/envoy.dds",
+     "message": "gfx/interface/decisions/zin/envoy.dds serves 2 concepts (decision: decision:zin_aenor_treaty_envoys, decision:zin_mirolon_send_envoy) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/eye_watchful.dds",
+     "message": "gfx/interface/decisions/zin/eye_watchful.dds serves 3 concepts (decision: decision:zin_aenor_heron_watch, decision:zin_mirolon_heron_to_nafeher, decision:zin_regional_mora_warn_the_lake) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/feast_table.dds",
+     "message": "gfx/interface/decisions/zin/feast_table.dds serves 2 concepts (decision: decision:zin_coldor_feast_lords, decision:zin_regional_ostoroth_keep_the_pilgrims) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/fort_wall.dds",
+     "message": "gfx/interface/decisions/zin/fort_wall.dds serves 6 concepts (decision: decision:zin_aenor_kingson_watch, decision:zin_aenor_ring_walls, decision:zin_coldor_man_march_forts, decision:zin_coldor_hold_fort_line, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/granary.dds",
+     "message": "gfx/interface/decisions/zin/granary.dds serves 5 concepts (decision: decision:zin_aenor_granaries, decision:zin_coldor_open_granaries, decision:zin_coldor_stock_stores, decision:zin_mirolon_fill_granaries, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/handshake_oath.dds",
+     "message": "gfx/interface/decisions/zin/handshake_oath.dds serves 5 concepts (decision: decision:zin_aenor_kin_oath, decision:zin_coldor_swear_lords, decision:zin_coldor_bread_for_oath, decision:zin_hire_add, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/hymn_choir.dds",
+     "message": "gfx/interface/decisions/zin/hymn_choir.dds serves 2 concepts (decision: decision:zin_regional_mora_long_song, decision:zin_regional_ostoroth_pay_the_song) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/ledger_coins.dds",
+     "message": "gfx/interface/decisions/zin/ledger_coins.dds serves 6 concepts (decision: decision:zin_aenor_repay_houses, decision:zin_coldor_hear_tally, decision:zin_coldor_bread_debt, decision:zin_coldor_bread_on_time, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/levy_muster.dds",
+     "message": "gfx/interface/decisions/zin/levy_muster.dds serves 10 concepts (decision: decision:zin_aenor_lake_levy, decision:zin_aenor_ring_levy, decision:zin_coldor_winter_host, decision:zin_coldor_penal_levies, ...) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/olive_branch.dds",
+     "message": "gfx/interface/decisions/zin/olive_branch.dds serves 4 concepts (decision: decision:zin_coldor_coal_to_vindklev, decision:zin_regional_mora_truce_on_the_water, decision:zin_regional_mora_keepers_truce, decision:zin_regional_ostoroth_buy_the_peace) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/pass_fort.dds",
+     "message": "gfx/interface/decisions/zin/pass_fort.dds serves 2 concepts (decision: decision:zin_mirolon_hold_stone, decision:zin_mirolon_pass_seat) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/scroll_sealed.dds",
+     "message": "gfx/interface/decisions/zin/scroll_sealed.dds serves 4 concepts (decision: decision:zin_hire_renew, decision:zin_mirolon_send_ledger, decision:zin_mirolon_hide_tithe_roll, decision:zin_regional_ostoroth_argue_the_deed) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/spear_levy.dds",
+     "message": "gfx/interface/decisions/zin/spear_levy.dds serves 2 concepts (decision: decision:zin_levy_whole, decision:zin_mirolon_pass_companies) without one deliberate share entry"
+    },
+    {
+     "code": "icon.unexplained_share",
+     "name": "gfx/interface/decisions/zin/toll_house.dds",
+     "message": "gfx/interface/decisions/zin/toll_house.dds serves 2 concepts (decision: decision:zin_mirolon_silent_toll, decision:zin_regional_ostoroth_raise_the_ferry_fees) without one deliberate share entry"
+    }
+   ],
+   "pending": 0,
+   "notes": {
+    "textures": 9006,
+    "sharedTextures": 570,
+    "unexplainedTextures": 428,
+    "conceptsOnUnexplained": 4097,
+    "explainedTextures": 142
+   }
+  },
+  {
+   "id": 11,
+   "name": "icon.placeholder",
+   "status": "fail",
+   "problemCount": 1,
+   "problems": [
+    {
+     "code": "icon.placeholder",
+     "name": "GFX_decision_cat_picture_zin_dev_learning",
+     "message": "GFX_decision_cat_picture_zin_dev_learning (interface/zin_development.gfx) draws the placeholder gfx/interface/zin/unknown/technology.dds"
+    }
+   ],
+   "pending": 0,
+   "notes": {
+    "placeholders": [
+     "gfx/interface/zin/frame.dds",
+     "gfx/interface/zin/unknown/technology.dds",
+     "gfx/interface/zin/unknown/doctrine.dds",
+     "gfx/interface/zin/unknown/unit.dds",
+     "gfx/interface/zin/unknown/equipment.dds"
+    ],
+    "byTexture": {
+     "gfx/interface/zin/unknown/technology.dds": 1
+    }
+   }
+  },
+  {
+   "id": 12,
+   "name": "icon.family_size",
+   "status": "fail",
+   "problemCount": 2025,
+   "problems": [
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/aenor_seventeen_centuries.dds",
+     "message": "spirit zin_aenor_seventeen_centuries: gfx/interface/ideas/zin/picture/aenor_seventeen_centuries.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/aenor_lost_cause_court.dds",
+     "message": "spirit zin_aenor_lost_cause_court: gfx/interface/ideas/zin/picture/aenor_lost_cause_court.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/aenor_kings_tasters.dds",
+     "message": "spirit zin_aenor_kings_tasters: gfx/interface/ideas/zin/picture/aenor_kings_tasters.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/aenor_interregnum.dds",
+     "message": "spirit zin_aenor_interregnum: gfx/interface/ideas/zin/picture/aenor_interregnum.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/aenor_free_dominion.dds",
+     "message": "spirit zin_aenor_free_dominion: gfx/interface/ideas/zin/picture/aenor_free_dominion.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/aenor_throne_abandoned.dds",
+     "message": "spirit zin_aenor_throne_abandoned: gfx/interface/ideas/zin/picture/aenor_throne_abandoned.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/aenor_hailed_king.dds",
+     "message": "spirit zin_aenor_hailed_king: gfx/interface/ideas/zin/picture/aenor_hailed_king.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/aenor_rightful_king.dds",
+     "message": "spirit zin_aenor_rightful_king: gfx/interface/ideas/zin/picture/aenor_rightful_king.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/concord_charter_old.dds",
+     "message": "spirit zin_concord_charter_old: gfx/interface/ideas/zin/picture/concord_charter_old.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/concord_charter_golden.dds",
+     "message": "spirit zin_concord_charter_golden: gfx/interface/ideas/zin/picture/concord_charter_golden.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/concord_charter_shield.dds",
+     "message": "spirit zin_concord_charter_shield: gfx/interface/ideas/zin/picture/concord_charter_shield.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/concord_charter_free.dds",
+     "message": "spirit zin_concord_charter_free: gfx/interface/ideas/zin/picture/concord_charter_free.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/concord_charter_wall.dds",
+     "message": "spirit zin_concord_charter_wall: gfx/interface/ideas/zin/picture/concord_charter_wall.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/crown_witnesses.dds",
+     "message": "spirit zin_fall_side_crown: gfx/interface/ideas/zin/crown_witnesses.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/chain_broken.dds",
+     "message": "spirit zin_fall_side_unsworn: gfx/interface/ideas/zin/chain_broken.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/throne_gold.dds",
+     "message": "spirit zin_fall_side_claimant: gfx/interface/ideas/zin/throne_gold.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/granary.dds",
+     "message": "spirit zin_aenor_granaries_open: gfx/interface/ideas/zin/granary.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/afrit_deliverer_rests.dds",
+     "message": "spirit zin_afrit_deliverer_rests: gfx/interface/ideas/zin/picture/afrit_deliverer_rests.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/afrit_unmasked.dds",
+     "message": "spirit zin_afrit_unmasked: gfx/interface/ideas/zin/picture/afrit_unmasked.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/afrit_necklace_drawn.dds",
+     "message": "spirit zin_afrit_necklace_drawn: gfx/interface/ideas/zin/picture/afrit_necklace_drawn.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/afrit_edict_of_arms.dds",
+     "message": "spirit zin_afrit_edict_of_arms: gfx/interface/ideas/zin/picture/afrit_edict_of_arms.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/afrit_aurevan_away.dds",
+     "message": "spirit zin_afrit_aurevan_away: gfx/interface/ideas/zin/picture/afrit_aurevan_away.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/cold_bread_from_fandanar.dds",
+     "message": "spirit zin_cold_bread_from_fandanar: gfx/interface/ideas/zin/picture/cold_bread_from_fandanar.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/cold_sworn_to_the_accord.dds",
+     "message": "spirit zin_cold_sworn_to_the_accord: gfx/interface/ideas/zin/picture/cold_sworn_to_the_accord.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/cold_neck_road_trade.dds",
+     "message": "spirit zin_cold_neck_road_trade: gfx/interface/ideas/zin/picture/cold_neck_road_trade.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/cold_harbour_compact.dds",
+     "message": "spirit zin_cold_harbour_compact: gfx/interface/ideas/zin/picture/cold_harbour_compact.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/cold_hall_guard.dds",
+     "message": "spirit zin_cold_hall_guard: gfx/interface/ideas/zin/picture/cold_hall_guard.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/cold_far_ice_charted_idea.dds",
+     "message": "spirit zin_cold_far_ice_charted_idea: gfx/interface/ideas/zin/picture/cold_far_ice_charted_idea.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/house_first_light.dds",
+     "message": "spirit zin_coldor_guest_fire_in_holds: gfx/interface/ideas/zin/house_first_light.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/fort_wall.dds",
+     "message": "spirit zin_coldor_forts_manned: gfx/interface/ideas/zin/fort_wall.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/pass_fort.dds",
+     "message": "spirit zin_coldor_through_the_vale: gfx/interface/ideas/zin/pass_fort.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/siege_trebuchet.dds",
+     "message": "spirit zin_coldor_giants_hands: gfx/interface/ideas/zin/siege_trebuchet.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/farm_sowing.dds",
+     "message": "spirit zin_coldor_rationed_winter: gfx/interface/ideas/zin/farm_sowing.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/zin/art/idea_spirit/idea_zin_company_walks_with_him.dds",
+     "message": "spirit zin_company_walks_with_him: gfx/interface/zin/art/idea_spirit/idea_zin_company_walks_with_him.dds is 60x68 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/zin/art/idea_spirit/idea_zin_company_remembered_dead.dds",
+     "message": "spirit zin_company_remembered_dead: gfx/interface/zin/art/idea_spirit/idea_zin_company_remembered_dead.dds is 60x68 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_lake_aenoran.dds",
+     "message": "spirit zin_culture_lake_aenoran: gfx/interface/ideas/zin/picture/culture_lake_aenoran.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_selen_ranger.dds",
+     "message": "spirit zin_culture_selen_ranger: gfx/interface/ideas/zin/picture/culture_selen_ranger.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_steppe_rider.dds",
+     "message": "spirit zin_culture_steppe_rider: gfx/interface/ideas/zin/picture/culture_steppe_rider.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_vale_folk.dds",
+     "message": "spirit zin_culture_vale_folk: gfx/interface/ideas/zin/picture/culture_vale_folk.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_isle_houses.dds",
+     "message": "spirit zin_culture_isle_houses: gfx/interface/ideas/zin/picture/culture_isle_houses.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_leren_sea_kings.dds",
+     "message": "spirit zin_culture_leren_sea_kings: gfx/interface/ideas/zin/picture/culture_leren_sea_kings.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_dondor_brutes.dds",
+     "message": "spirit zin_culture_dondor_brutes: gfx/interface/ideas/zin/picture/culture_dondor_brutes.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_mirolon_wardens.dds",
+     "message": "spirit zin_culture_mirolon_wardens: gfx/interface/ideas/zin/picture/culture_mirolon_wardens.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_winter_crown.dds",
+     "message": "spirit zin_culture_winter_crown: gfx/interface/ideas/zin/picture/culture_winter_crown.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_melkgard_warlords.dds",
+     "message": "spirit zin_culture_melkgard_warlords: gfx/interface/ideas/zin/picture/culture_melkgard_warlords.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_gunwyn_clans.dds",
+     "message": "spirit zin_culture_gunwyn_clans: gfx/interface/ideas/zin/picture/culture_gunwyn_clans.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_girdon_wardens.dds",
+     "message": "spirit zin_culture_girdon_wardens: gfx/interface/ideas/zin/picture/culture_girdon_wardens.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_chart_islanders.dds",
+     "message": "spirit zin_culture_chart_islanders: gfx/interface/ideas/zin/picture/culture_chart_islanders.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_noris_riders.dds",
+     "message": "spirit zin_culture_noris_riders: gfx/interface/ideas/zin/picture/culture_noris_riders.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_caravan_princes.dds",
+     "message": "spirit zin_culture_caravan_princes: gfx/interface/ideas/zin/picture/culture_caravan_princes.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_river_kings.dds",
+     "message": "spirit zin_culture_river_kings: gfx/interface/ideas/zin/picture/culture_river_kings.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_zilin_pilgrims.dds",
+     "message": "spirit zin_culture_zilin_pilgrims: gfx/interface/ideas/zin/picture/culture_zilin_pilgrims.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_forest_council_elves.dds",
+     "message": "spirit zin_culture_forest_council_elves: gfx/interface/ideas/zin/picture/culture_forest_council_elves.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_gala_court.dds",
+     "message": "spirit zin_culture_gala_court: gfx/interface/ideas/zin/picture/culture_gala_court.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_sunhot_light.dds",
+     "message": "spirit zin_culture_sunhot_light: gfx/interface/ideas/zin/picture/culture_sunhot_light.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_volcano_clans.dds",
+     "message": "spirit zin_culture_volcano_clans: gfx/interface/ideas/zin/picture/culture_volcano_clans.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_iron_clans.dds",
+     "message": "spirit zin_culture_iron_clans: gfx/interface/ideas/zin/picture/culture_iron_clans.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_troll_tribes.dds",
+     "message": "spirit zin_culture_troll_tribes: gfx/interface/ideas/zin/picture/culture_troll_tribes.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_hill_giants.dds",
+     "message": "spirit zin_culture_hill_giants: gfx/interface/ideas/zin/picture/culture_hill_giants.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_yeti_clans.dds",
+     "message": "spirit zin_culture_yeti_clans: gfx/interface/ideas/zin/picture/culture_yeti_clans.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_kilinti_ents.dds",
+     "message": "spirit zin_culture_kilinti_ents: gfx/interface/ideas/zin/picture/culture_kilinti_ents.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_grave_hosts.dds",
+     "message": "spirit zin_culture_grave_hosts: gfx/interface/ideas/zin/picture/culture_grave_hosts.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_zols_dead.dds",
+     "message": "spirit zin_culture_zols_dead: gfx/interface/ideas/zin/picture/culture_zols_dead.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_netherborn.dds",
+     "message": "spirit zin_culture_netherborn: gfx/interface/ideas/zin/picture/culture_netherborn.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_wall_delvers.dds",
+     "message": "spirit zin_culture_wall_delvers: gfx/interface/ideas/zin/picture/culture_wall_delvers.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_naamis_sea_crown.dds",
+     "message": "spirit zin_culture_naamis_sea_crown: gfx/interface/ideas/zin/picture/culture_naamis_sea_crown.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_miaed_pass_lords.dds",
+     "message": "spirit zin_culture_miaed_pass_lords: gfx/interface/ideas/zin/picture/culture_miaed_pass_lords.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/culture_nether_houses.dds",
+     "message": "spirit zin_culture_nether_houses: gfx/interface/ideas/zin/picture/culture_nether_houses.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/people_the_dead.dds",
+     "message": "spirit zin_culture_barrow_kings: gfx/interface/ideas/zin/picture/people_the_dead.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/people_ents.dds",
+     "message": "spirit zin_culture_grove_keepers: gfx/interface/ideas/zin/picture/people_ents.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/people_trolls.dds",
+     "message": "spirit zin_culture_glacier_trolls: gfx/interface/ideas/zin/picture/people_trolls.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/people_giants.dds",
+     "message": "spirit zin_culture_frost_giants: gfx/interface/ideas/zin/picture/people_giants.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/people_men.dds",
+     "message": "spirit zin_culture_reed_serpents: gfx/interface/ideas/zin/picture/people_men.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/people_orcs.dds",
+     "message": "spirit zin_culture_cliff_harpies: gfx/interface/ideas/zin/picture/people_orcs.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/people_elves.dds",
+     "message": "spirit zin_culture_night_libraries: gfx/interface/ideas/zin/picture/people_elves.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_deliverer.dds",
+     "message": "spirit zin_faith_deliverer: gfx/interface/ideas/zin/picture/faith_deliverer.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_lamp_furrow.dds",
+     "message": "spirit zin_faith_lamp_furrow: gfx/interface/ideas/zin/picture/faith_lamp_furrow.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_green_lords.dds",
+     "message": "spirit zin_faith_green_lords: gfx/interface/ideas/zin/picture/faith_green_lords.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_horse_oath.dds",
+     "message": "spirit zin_faith_horse_oath: gfx/interface/ideas/zin/picture/faith_horse_oath.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_pass_vigil.dds",
+     "message": "spirit zin_faith_pass_vigil: gfx/interface/ideas/zin/picture/faith_pass_vigil.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_isle_tide.dds",
+     "message": "spirit zin_faith_isle_tide: gfx/interface/ideas/zin/picture/faith_isle_tide.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_old_knots.dds",
+     "message": "spirit zin_faith_old_knots: gfx/interface/ideas/zin/picture/faith_old_knots.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_strait_litany.dds",
+     "message": "spirit zin_faith_strait_litany: gfx/interface/ideas/zin/picture/faith_strait_litany.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_winter_hearth.dds",
+     "message": "spirit zin_faith_winter_hearth: gfx/interface/ideas/zin/picture/faith_winter_hearth.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_storm_court.dds",
+     "message": "spirit zin_faith_storm_court: gfx/interface/ideas/zin/picture/faith_storm_court.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_clan_stones.dds",
+     "message": "spirit zin_faith_clan_stones: gfx/interface/ideas/zin/picture/faith_clan_stones.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_river_wardens.dds",
+     "message": "spirit zin_faith_river_wardens: gfx/interface/ideas/zin/picture/faith_river_wardens.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_guild_hall.dds",
+     "message": "spirit zin_faith_guild_hall: gfx/interface/ideas/zin/picture/faith_guild_hall.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_company_banner.dds",
+     "message": "spirit zin_faith_company_banner: gfx/interface/ideas/zin/picture/faith_company_banner.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_tide_charts.dds",
+     "message": "spirit zin_faith_tide_charts: gfx/interface/ideas/zin/picture/faith_tide_charts.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_ransom_tide.dds",
+     "message": "spirit zin_faith_ransom_tide: gfx/interface/ideas/zin/picture/faith_ransom_tide.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_well_oath.dds",
+     "message": "spirit zin_faith_well_oath: gfx/interface/ideas/zin/picture/faith_well_oath.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_scale_creed.dds",
+     "message": "spirit zin_faith_scale_creed: gfx/interface/ideas/zin/picture/faith_scale_creed.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_flood_stair.dds",
+     "message": "spirit zin_faith_flood_stair: gfx/interface/ideas/zin/picture/faith_flood_stair.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_lake_litany.dds",
+     "message": "spirit zin_faith_lake_litany: gfx/interface/ideas/zin/picture/faith_lake_litany.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_red_hearth.dds",
+     "message": "spirit zin_faith_red_hearth: gfx/interface/ideas/zin/picture/faith_red_hearth.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_wave_tally.dds",
+     "message": "spirit zin_faith_wave_tally: gfx/interface/ideas/zin/picture/faith_wave_tally.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_noon_pilgrimage.dds",
+     "message": "spirit zin_faith_noon_pilgrimage: gfx/interface/ideas/zin/picture/faith_noon_pilgrimage.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_kindred_song.dds",
+     "message": "spirit zin_faith_kindred_song: gfx/interface/ideas/zin/picture/faith_kindred_song.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    },
+    {
+     "code": "family.size",
+     "name": "gfx/interface/ideas/zin/picture/faith_rain_mirror.dds",
+     "message": "spirit zin_faith_rain_mirror: gfx/interface/ideas/zin/picture/faith_rain_mirror.dds is 65x67 with 1 frame(s); the family is 64x64 with 1"
+    }
+   ],
+   "pending": 0,
+   "notes": {
+    "checked": 9039,
+    "vanilla": 4
+   }
+  },
+  {
+   "id": 13,
+   "name": "chrome.family",
+   "status": "fail",
+   "problemCount": 25,
+   "problems": [
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/unitcontrol/air_priorities_tiled_bg.dds",
+     "message": "GFX_air_priorities_tiled_bg (gfx/interface/unitcontrol/air_priorities_tiled_bg.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/tiles/tiled_mini_dialog_with_header.dds",
+     "message": "GFX_construction_province_background (gfx/interface/tiles/tiled_mini_dialog_with_header.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/divisiondesigner/division_icon_bg_transp.dds",
+     "message": "GFX_division_3d_bg (gfx/interface/divisiondesigner/division_icon_bg_transp.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/tiles/tiled_insignia_window.dds",
+     "message": "GFX_equipment_role_selector_tiled_window (gfx/interface/tiles/tiled_insignia_window.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/event_report_tileable_midsection.dds",
+     "message": "GFX_event_report_tileable_bottom_section (gfx/interface/event_report_tileable_midsection.dds) is cut from ui-events, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/tiles/tiled_window_thin_border2.dds",
+     "message": "GFX_focus_shortcut_button (gfx/interface/tiles/tiled_window_thin_border2.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/tiles/tiles_dialog.dds",
+     "message": "GFX_focus_tooltip (gfx/interface/tiles/tiles_dialog.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/generic_box.dds",
+     "message": "GFX_generic_background (gfx/interface/generic_box.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/decisionview/on_map_cost_bg.dds",
+     "message": "GFX_mapicon_cost_bg (gfx/interface/decisionview/on_map_cost_bg.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/tiles/tiled_mini_dialog.dds",
+     "message": "GFX_mini_bg (gfx/interface/tiles/tiled_mini_dialog.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/scroll_track.dds",
+     "message": "GFX_scroll_track (gfx/interface/scroll_track.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/scroll_track_horisontal.dds",
+     "message": "GFX_scroll_track_horisontal (gfx/interface/scroll_track_horisontal.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/scrollbar_vertical_bg.dds",
+     "message": "GFX_scrollbar_vertical_bg (gfx/interface/scrollbar_vertical_bg.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/career_profile/tiled_frame_selected.dds",
+     "message": "GFX_tiled_frame_selected (gfx/interface/career_profile/tiled_frame_selected.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/tiles/tiled_generic_overlay_bg1_small.dds",
+     "message": "GFX_tiled_generic_overlay_bg1_small (gfx/interface/tiles/tiled_generic_overlay_bg1_small.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/tiles/tiled_header_1.dds",
+     "message": "GFX_tiled_header_1 (gfx/interface/tiles/tiled_header_1.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/tiles/tiled_peace_upper_bar.dds",
+     "message": "GFX_tiled_peace_upper_bar (gfx/interface/tiles/tiled_peace_upper_bar.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/tiles/tiled_plain_bg.dds",
+     "message": "GFX_tiled_plain_bg (gfx/interface/tiles/tiled_plain_bg.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/tiles/tiled_plain_bg_small.dds",
+     "message": "GFX_tiled_plain_bg_small (gfx/interface/tiles/tiled_plain_bg_small.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/tiles/tiled_window.dds",
+     "message": "GFX_tiled_window (gfx/interface/tiles/tiled_window.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/tiles/tiled_window2_1b_border.dds",
+     "message": "GFX_tiled_window2_1b_border (gfx/interface/tiles/tiled_window2_1b_border.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/tiles/tiled_window_1b_border.dds",
+     "message": "GFX_tiled_window_1b_border (gfx/interface/tiles/tiled_window_1b_border.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/tiles/tiled_window_1b_thin_border.dds",
+     "message": "GFX_tiled_window_1b_thin_border (gfx/interface/tiles/tiled_window_1b_thin_border.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/tiles/tiled_window_small_small.dds",
+     "message": "GFX_tiled_window_small_small (gfx/interface/tiles/tiled_window_small_small.dds) is cut from no sheet, not an accepted chrome sheet"
+    },
+    {
+     "code": "chrome.sheet",
+     "name": "gfx/interface/tiles/tiling_sort_button.dds",
+     "message": "GFX_tiling_sort_button (gfx/interface/tiles/tiling_sort_button.dds) is cut from no sheet, not an accepted chrome sheet"
+    }
+   ],
+   "pending": 0,
+   "notes": {
+    "accepted": 10,
+    "level0": 116
+   }
+  },
+  {
+   "id": 14,
+   "name": "texture.noise",
+   "status": "fail",
+   "problemCount": 4,
+   "problems": [
+    {
+     "code": "texture.noise",
+     "name": "gfx/interface/placeholder_bordered2.dds",
+     "message": "gfx/interface/placeholder_bordered2.dds: body luminance deviation 0.073 (limit 0.05)"
+    },
+    {
+     "code": "texture.noise",
+     "name": "gfx/interface/scrollbar_vertical_bg.dds",
+     "message": "gfx/interface/scrollbar_vertical_bg.dds: body luminance deviation 0.081 (limit 0.05)"
+    },
+    {
+     "code": "texture.noise",
+     "name": "gfx/interface/tiles/tiled_window_small_selectable.dds",
+     "message": "gfx/interface/tiles/tiled_window_small_selectable.dds: body luminance deviation 0.095 (limit 0.05)"
+    },
+    {
+     "code": "texture.noise",
+     "name": "gfx/interface/tiles/tiling_sort_button_2frames.dds",
+     "message": "gfx/interface/tiles/tiling_sort_button_2frames.dds: body luminance deviation 0.101 (limit 0.05)"
+    }
+   ],
+   "pending": 1,
+   "notes": {
+    "checked": 107
+   }
+  },
+  {
+   "id": 15,
+   "name": "texture.seam",
+   "status": "fail",
+   "problemCount": 43,
+   "problems": [
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/deploy_priority_icon_bg.dds",
+     "message": "gfx/interface/deploy_priority_icon_bg.dds: seam step 0.030 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/deployment_item_bg.dds",
+     "message": "gfx/interface/deployment_item_bg.dds: seam step 0.025 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/minimap/focus_minimap_bg.dds",
+     "message": "gfx/minimap/focus_minimap_bg.dds: seam step 0.028 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiles_dialog.dds",
+     "message": "gfx/interface/tiles/tiles_dialog.dds: seam step 0.024 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/generic_bg2.dds",
+     "message": "gfx/interface/generic_bg2.dds: seam step 0.029 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/navalcombat/tiled_fex_bg.dds",
+     "message": "gfx/interface/navalcombat/tiled_fex_bg.dds: seam step 0.030 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/no_frame_bg.dds",
+     "message": "gfx/interface/no_frame_bg.dds: seam step 0.031 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/no_frame_special_bg.dds",
+     "message": "gfx/interface/no_frame_special_bg.dds: seam step 0.030 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/placeholder_pink.dds",
+     "message": "gfx/interface/placeholder_pink.dds: seam step 0.021 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/placeholder_bg.dds",
+     "message": "gfx/interface/placeholder_bg.dds: seam step 0.058 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/placeholder_bordered.dds",
+     "message": "gfx/interface/placeholder_bordered.dds: seam step 0.043 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/placeholder_bordered2.dds",
+     "message": "gfx/interface/placeholder_bordered2.dds: seam step 0.028 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/placeholder_checked.dds",
+     "message": "gfx/interface/placeholder_checked.dds: seam step 0.023 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/popup_window/popup_window_corners_bd_x79_y119.dds",
+     "message": "gfx/interface/popup_window/popup_window_corners_bd_x79_y119.dds: seam step 0.031 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/popup_window/popup_window_texture_bd_x12_y12.dds",
+     "message": "gfx/interface/popup_window/popup_window_texture_bd_x12_y12.dds: seam step 0.021 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/popup_window/popup_window_top_bottom_bd_x20_y80.dds",
+     "message": "gfx/interface/popup_window/popup_window_top_bottom_bd_x20_y80.dds: seam step 0.021 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/raids_filter_tiled_bg.dds",
+     "message": "gfx/interface/tiles/raids_filter_tiled_bg.dds: seam step 0.032 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/scrollbar_vertical_bg.dds",
+     "message": "gfx/interface/scrollbar_vertical_bg.dds: seam step 0.035 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/officer_corp/spirit_banner_decoration_air.dds",
+     "message": "gfx/interface/officer_corp/spirit_banner_decoration_air.dds: seam step 0.052 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/officer_corp/spirit_banner_decoration_army.dds",
+     "message": "gfx/interface/officer_corp/spirit_banner_decoration_army.dds: seam step 0.029 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/officer_corp/spirit_banner_decoration_navy.dds",
+     "message": "gfx/interface/officer_corp/spirit_banner_decoration_navy.dds: seam step 0.040 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiled_bg.dds",
+     "message": "gfx/interface/tiles/tiled_bg.dds: seam step 0.029 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiled_bg_1_scrollbar.dds",
+     "message": "gfx/interface/tiles/tiled_bg_1_scrollbar.dds: seam step 0.031 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiled_frontend_upper_bar.dds",
+     "message": "gfx/interface/tiles/tiled_frontend_upper_bar.dds: seam step 0.020 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiled_generic_overlay_bg1.dds",
+     "message": "gfx/interface/tiles/tiled_generic_overlay_bg1.dds: seam step 0.023 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiled_header_1.dds",
+     "message": "gfx/interface/tiles/tiled_header_1.dds: seam step 0.076 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/officer_corp/officer_corp_bg.dds",
+     "message": "gfx/interface/officer_corp/officer_corp_bg.dds: seam step 0.031 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiled_paper_flat_bg.dds",
+     "message": "gfx/interface/tiles/tiled_paper_flat_bg.dds: seam step 0.022 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiled_paper_w_frame_one_border.dds",
+     "message": "gfx/interface/tiles/tiled_paper_w_frame_one_border.dds: seam step 0.060 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiled_paper_w_frame_one_border_2.dds",
+     "message": "gfx/interface/tiles/tiled_paper_w_frame_one_border_2.dds: seam step 0.049 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiled_plain_bg2.dds",
+     "message": "gfx/interface/tiles/tiled_plain_bg2.dds: seam step 0.022 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiled_progress_bar_color.dds",
+     "message": "gfx/interface/tiles/tiled_progress_bar_color.dds: seam step 0.021 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiled_special_cut_bg.dds",
+     "message": "gfx/interface/tiles/tiled_special_cut_bg.dds: seam step 0.033 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiled_window2_2b_border.dds",
+     "message": "gfx/interface/tiles/tiled_window2_2b_border.dds: seam step 0.023 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiled_window_1_scrollbar.dds",
+     "message": "gfx/interface/tiles/tiled_window_1_scrollbar.dds: seam step 0.020 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiled_window_1_scrollbar_glow.dds",
+     "message": "gfx/interface/tiles/tiled_window_1_scrollbar_glow.dds: seam step 0.044 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiled_window_small_selectable.dds",
+     "message": "gfx/interface/tiles/tiled_window_small_selectable.dds: seam step 0.034 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiled_window_thin_border.dds",
+     "message": "gfx/interface/tiles/tiled_window_thin_border.dds: seam step 0.040 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiled_window_w_close.dds",
+     "message": "gfx/interface/tiles/tiled_window_w_close.dds: seam step 0.021 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiling_sort_button_2frames.dds",
+     "message": "gfx/interface/tiles/tiling_sort_button_2frames.dds: seam step 0.034 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/tiles/tiling_sort_button_thin.dds",
+     "message": "gfx/interface/tiles/tiling_sort_button_thin.dds: seam step 0.033 where the engine tiling joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/topbar/background.dds",
+     "message": "gfx/interface/topbar/background.dds: seam step 0.200 where the repeat joins (limit 0.02)"
+    },
+    {
+     "code": "texture.seam",
+     "name": "gfx/interface/topbar/background_extended.dds",
+     "message": "gfx/interface/topbar/background_extended.dds: seam step 0.114 where the repeat joins (limit 0.02)"
+    }
+   ],
+   "pending": 3,
+   "notes": {
+    "checked": 111
+   }
+  },
+  {
+   "id": 16,
+   "name": "fit.scale",
+   "status": "fail",
+   "problemCount": 5,
+   "problems": [
+    {
+     "code": "fit.scale",
+     "name": "gfx/interface/land_battle_leader_frame.dds",
+     "message": "gfx/interface/land_battle_leader_frame.dds: its cell is enlarged 1.09 times (limit 1)"
+    },
+    {
+     "code": "fit.scale",
+     "name": "gfx/interface/research_line_bg.dds",
+     "message": "gfx/interface/research_line_bg.dds: its cell is enlarged 1.06 times (limit 1)"
+    },
+    {
+     "code": "fit.scale",
+     "name": "gfx/interface/topbar/background.dds",
+     "message": "gfx/interface/topbar/background.dds: its cell is enlarged 1.12 times (limit 1)"
+    },
+    {
+     "code": "fit.scale",
+     "name": "gfx/interface/unitcontrol/group_leader_portrait_frame.dds",
+     "message": "gfx/interface/unitcontrol/group_leader_portrait_frame.dds: its cell is enlarged 1.04 times (limit 1)"
+    },
+    {
+     "code": "fit.scale",
+     "name": "gfx/interface/unitcontrol/marshal_group_frame_unselected.dds",
+     "message": "gfx/interface/unitcontrol/marshal_group_frame_unselected.dds: its cell is enlarged 1.16 times (limit 1)"
+    }
+   ],
+   "pending": 4,
+   "notes": {
+    "entries": 3001
+   }
+  },
+  {
+   "id": 17,
+   "name": "button.states",
+   "status": "fail",
+   "problemCount": 253,
+   "problems": [
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/naviesview/btn_refit_ship.dds",
+     "message": "gfx/interface/naviesview/btn_refit_ship.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/naviesview/btn_refit_ship.dds",
+     "message": "gfx/interface/naviesview/btn_refit_ship.dds: normal and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/naviesview/btn_refit_ship.dds",
+     "message": "gfx/interface/naviesview/btn_refit_ship.dds: hover and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/naviesview/btn_repair_now.dds",
+     "message": "gfx/interface/naviesview/btn_repair_now.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/naviesview/btn_repair_now.dds",
+     "message": "gfx/interface/naviesview/btn_repair_now.dds: normal and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/naviesview/btn_repair_now.dds",
+     "message": "gfx/interface/naviesview/btn_repair_now.dds: hover and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/naviesview/repair_symbol.dds",
+     "message": "gfx/interface/naviesview/repair_symbol.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/naviesview/btn_select.dds",
+     "message": "gfx/interface/naviesview/btn_select.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/mic_btn_frames.dds",
+     "message": "gfx/interface/mic_btn_frames.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/add_national_goal_button.dds",
+     "message": "gfx/interface/add_national_goal_button.dds: normal and pressed differ by 2.6% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/buttons/advisor_category_filter_button.dds",
+     "message": "gfx/interface/buttons/advisor_category_filter_button.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/breakthrough_icon.dds",
+     "message": "gfx/interface/breakthrough_icon.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/building_repair.dds",
+     "message": "gfx/interface/building_repair.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.disabled_colour",
+     "name": "gfx/interface/peace_conference/conference_action_entry_bg.dds",
+     "message": "gfx/interface/peace_conference/conference_action_entry_bg.dds: the disabled frame has saturation 58% (at most 15%)"
+    },
+    {
+     "code": "button.disabled_colour",
+     "name": "gfx/interface/priority_strip.dds",
+     "message": "gfx/interface/priority_strip.dds: the disabled frame has saturation 91% (at most 15%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/diplo_goal_button.dds",
+     "message": "gfx/interface/diplo_goal_button.dds: normal and pressed differ by 2.8% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/div_unit_item_bg.dds",
+     "message": "gfx/interface/div_unit_item_bg.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/div_unit_item_bg_noline.dds",
+     "message": "gfx/interface/div_unit_item_bg_noline.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/empty_research_slot_glow.dds",
+     "message": "gfx/interface/empty_research_slot_glow.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/exercise_btn.dds",
+     "message": "gfx/interface/exercise_btn.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/factions/ui/factions_button.dds",
+     "message": "gfx/interface/factions/ui/factions_button.dds: normal and pressed differ by 2.5% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_exlusive_link_line2.dds",
+     "message": "gfx/interface/focusview/focus_exlusive_link_line2.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_exlusive_link_line2.dds",
+     "message": "gfx/interface/focusview/focus_exlusive_link_line2.dds: normal and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_exlusive_link_line2.dds",
+     "message": "gfx/interface/focusview/focus_exlusive_link_line2.dds: hover and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.disabled_colour",
+     "name": "gfx/interface/focusview/focus_exlusive_link_line2.dds",
+     "message": "gfx/interface/focusview/focus_exlusive_link_line2.dds: the disabled frame has saturation 85% (at most 15%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_down_left.dds",
+     "message": "gfx/interface/focusview/focus_link_down_left.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_down_left.dds",
+     "message": "gfx/interface/focusview/focus_link_down_left.dds: normal and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_down_left.dds",
+     "message": "gfx/interface/focusview/focus_link_down_left.dds: hover and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.disabled_colour",
+     "name": "gfx/interface/focusview/focus_link_down_left.dds",
+     "message": "gfx/interface/focusview/focus_link_down_left.dds: the disabled frame has saturation 62% (at most 15%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_down_left_right.dds",
+     "message": "gfx/interface/focusview/focus_link_down_left_right.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_down_left_right.dds",
+     "message": "gfx/interface/focusview/focus_link_down_left_right.dds: normal and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_down_left_right.dds",
+     "message": "gfx/interface/focusview/focus_link_down_left_right.dds: hover and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.disabled_colour",
+     "name": "gfx/interface/focusview/focus_link_down_left_right.dds",
+     "message": "gfx/interface/focusview/focus_link_down_left_right.dds: the disabled frame has saturation 62% (at most 15%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_down_right.dds",
+     "message": "gfx/interface/focusview/focus_link_down_right.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_down_right.dds",
+     "message": "gfx/interface/focusview/focus_link_down_right.dds: normal and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_down_right.dds",
+     "message": "gfx/interface/focusview/focus_link_down_right.dds: hover and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.disabled_colour",
+     "name": "gfx/interface/focusview/focus_link_down_right.dds",
+     "message": "gfx/interface/focusview/focus_link_down_right.dds: the disabled frame has saturation 62% (at most 15%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_left_right.dds",
+     "message": "gfx/interface/focusview/focus_link_left_right.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_left_right.dds",
+     "message": "gfx/interface/focusview/focus_link_left_right.dds: normal and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_left_right.dds",
+     "message": "gfx/interface/focusview/focus_link_left_right.dds: hover and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.disabled_colour",
+     "name": "gfx/interface/focusview/focus_link_left_right.dds",
+     "message": "gfx/interface/focusview/focus_link_left_right.dds: the disabled frame has saturation 62% (at most 15%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_down.dds",
+     "message": "gfx/interface/focusview/focus_link_up_down.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_down.dds",
+     "message": "gfx/interface/focusview/focus_link_up_down.dds: normal and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_down.dds",
+     "message": "gfx/interface/focusview/focus_link_up_down.dds: hover and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.disabled_colour",
+     "name": "gfx/interface/focusview/focus_link_up_down.dds",
+     "message": "gfx/interface/focusview/focus_link_up_down.dds: the disabled frame has saturation 62% (at most 15%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_down_left.dds",
+     "message": "gfx/interface/focusview/focus_link_up_down_left.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_down_left.dds",
+     "message": "gfx/interface/focusview/focus_link_up_down_left.dds: normal and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_down_left.dds",
+     "message": "gfx/interface/focusview/focus_link_up_down_left.dds: hover and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.disabled_colour",
+     "name": "gfx/interface/focusview/focus_link_up_down_left.dds",
+     "message": "gfx/interface/focusview/focus_link_up_down_left.dds: the disabled frame has saturation 62% (at most 15%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_down_left_right.dds",
+     "message": "gfx/interface/focusview/focus_link_up_down_left_right.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_down_left_right.dds",
+     "message": "gfx/interface/focusview/focus_link_up_down_left_right.dds: normal and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_down_left_right.dds",
+     "message": "gfx/interface/focusview/focus_link_up_down_left_right.dds: hover and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.disabled_colour",
+     "name": "gfx/interface/focusview/focus_link_up_down_left_right.dds",
+     "message": "gfx/interface/focusview/focus_link_up_down_left_right.dds: the disabled frame has saturation 62% (at most 15%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_down_right.dds",
+     "message": "gfx/interface/focusview/focus_link_up_down_right.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_down_right.dds",
+     "message": "gfx/interface/focusview/focus_link_up_down_right.dds: normal and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_down_right.dds",
+     "message": "gfx/interface/focusview/focus_link_up_down_right.dds: hover and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.disabled_colour",
+     "name": "gfx/interface/focusview/focus_link_up_down_right.dds",
+     "message": "gfx/interface/focusview/focus_link_up_down_right.dds: the disabled frame has saturation 62% (at most 15%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_left.dds",
+     "message": "gfx/interface/focusview/focus_link_up_left.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_left.dds",
+     "message": "gfx/interface/focusview/focus_link_up_left.dds: normal and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_left.dds",
+     "message": "gfx/interface/focusview/focus_link_up_left.dds: hover and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.disabled_colour",
+     "name": "gfx/interface/focusview/focus_link_up_left.dds",
+     "message": "gfx/interface/focusview/focus_link_up_left.dds: the disabled frame has saturation 62% (at most 15%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_left_right.dds",
+     "message": "gfx/interface/focusview/focus_link_up_left_right.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_left_right.dds",
+     "message": "gfx/interface/focusview/focus_link_up_left_right.dds: normal and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_left_right.dds",
+     "message": "gfx/interface/focusview/focus_link_up_left_right.dds: hover and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.disabled_colour",
+     "name": "gfx/interface/focusview/focus_link_up_left_right.dds",
+     "message": "gfx/interface/focusview/focus_link_up_left_right.dds: the disabled frame has saturation 62% (at most 15%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_right.dds",
+     "message": "gfx/interface/focusview/focus_link_up_right.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_right.dds",
+     "message": "gfx/interface/focusview/focus_link_up_right.dds: normal and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/focusview/focus_link_up_right.dds",
+     "message": "gfx/interface/focusview/focus_link_up_right.dds: hover and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.disabled_colour",
+     "name": "gfx/interface/focusview/focus_link_up_right.dds",
+     "message": "gfx/interface/focusview/focus_link_up_right.dds: the disabled frame has saturation 62% (at most 15%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/foreign_templates_dropdown_button.dds",
+     "message": "gfx/interface/foreign_templates_dropdown_button.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/foreign_templates_dropdown_button.dds",
+     "message": "gfx/interface/foreign_templates_dropdown_button.dds: normal and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/foreign_templates_dropdown_button.dds",
+     "message": "gfx/interface/foreign_templates_dropdown_button.dds: hover and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.disabled_colour",
+     "name": "gfx/interface/logistic_fuel_types.dds",
+     "message": "gfx/interface/logistic_fuel_types.dds: the disabled frame has saturation 65% (at most 15%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/unitcontrol/garr_borders.dds",
+     "message": "gfx/interface/unitcontrol/garr_borders.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.disabled_colour",
+     "name": "gfx/interface/doctrines/UI/grand_doctrine_frame.dds",
+     "message": "gfx/interface/doctrines/UI/grand_doctrine_frame.dds: the disabled frame has saturation 26% (at most 15%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/hard_attack_icon.dds",
+     "message": "gfx/interface/hard_attack_icon.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/buttons/icon_button_32x32.dds",
+     "message": "gfx/interface/buttons/icon_button_32x32.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/buttons/icon_button_46x46.dds",
+     "message": "gfx/interface/buttons/icon_button_46x46.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/land_unit_stat_equip_entry.dds",
+     "message": "gfx/interface/land_unit_stat_equip_entry.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/unitcontrol/leader_rank_strip.dds",
+     "message": "gfx/interface/unitcontrol/leader_rank_strip.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/unitcontrol/leader_rank_strip.dds",
+     "message": "gfx/interface/unitcontrol/leader_rank_strip.dds: normal and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/unitcontrol/leader_rank_strip.dds",
+     "message": "gfx/interface/unitcontrol/leader_rank_strip.dds: hover and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/lobby_country_mapmode_strip_selected.dds",
+     "message": "gfx/interface/lobby_country_mapmode_strip_selected.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/mapicons/mapicon_air_mission_bg_more_ground_crews.dds",
+     "message": "gfx/interface/mapicons/mapicon_air_mission_bg_more_ground_crews.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/mapicons/mapicon_air_mission_bg_more_ground_crews.dds",
+     "message": "gfx/interface/mapicons/mapicon_air_mission_bg_more_ground_crews.dds: normal and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/mapicons/mapicon_air_mission_bg_more_ground_crews.dds",
+     "message": "gfx/interface/mapicons/mapicon_air_mission_bg_more_ground_crews.dds: hover and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/mapicons/mapicon_frame_strip.dds",
+     "message": "gfx/interface/mapicons/mapicon_frame_strip.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/mapicons/mapicon_frame_strip.dds",
+     "message": "gfx/interface/mapicons/mapicon_frame_strip.dds: normal and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/mapicons/mapicon_frame_strip.dds",
+     "message": "gfx/interface/mapicons/mapicon_frame_strip.dds: hover and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/minimap/defensive_ping_btn.dds",
+     "message": "gfx/minimap/defensive_ping_btn.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/minimap/offensive_ping_btn.dds",
+     "message": "gfx/minimap/offensive_ping_btn.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/navalcombat/screening_bg.dds",
+     "message": "gfx/interface/navalcombat/screening_bg.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/navalcombat/screening_bg.dds",
+     "message": "gfx/interface/navalcombat/screening_bg.dds: normal and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/navalcombat/screening_bg.dds",
+     "message": "gfx/interface/navalcombat/screening_bg.dds: hover and pressed differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/nuke_progress_frame.dds",
+     "message": "gfx/interface/nuke_progress_frame.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/observer_button_overlay.dds",
+     "message": "gfx/interface/observer_button_overlay.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/topbar/observer_flag_overlay.dds",
+     "message": "gfx/interface/topbar/observer_flag_overlay.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/occupation/select_law_button.dds",
+     "message": "gfx/interface/occupation/select_law_button.dds: normal and pressed differ by 2.7% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/onmap_naval_unit_counter.dds",
+     "message": "gfx/interface/onmap_naval_unit_counter.dds: normal and hover differ by 0.0% (at least 3%)"
+    },
+    {
+     "code": "button.same_frames",
+     "name": "gfx/interface/onmap_naval_unit_counter.dds",
+     "message": "gfx/interface/onmap_naval_unit_counter.dds: normal and pressed differ by 0.0% (at least 3%)"
+    }
+   ],
+   "pending": 56,
+   "notes": {
+    "checked": 429
+   }
+  },
+  {
+   "id": 18,
+   "name": "layout.grid",
+   "status": "fail",
+   "problemCount": 1738,
+   "problems": [
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:special_project_tech_icon_offset",
+     "message": "interface/countrytechtreeview.gui special_project_tech_icon_offset: position.x = -10 is off the 4 px grid (line 4)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:subunit_icon_entry",
+     "message": "interface/countrytechtreeview.gui subunit_icon_entry: size.width = 30 is off the 4 px grid (line 10)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:subunit_icon_entry",
+     "message": "interface/countrytechtreeview.gui subunit_icon_entry: size.height = 30 is off the 4 px grid (line 10)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:subunit_label",
+     "message": "interface/countrytechtreeview.gui subunit_label: position.y = 5 is off the 4 px grid (line 19)"
+    },
+    {
+     "code": "layout.font",
+     "name": "interface/countrytechtreeview.gui:subunit_label",
+     "message": "interface/countrytechtreeview.gui subunit_label: font hoi_33 has no role in the design system (line 20)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:countrytechtreeview",
+     "message": "interface/countrytechtreeview.gui countrytechtreeview: position.x = -3 is off the 4 px grid (line 31)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_arms_folder",
+     "message": "interface/countrytechtreeview.gui zin_arms_folder: position.y = 47 is off the 4 px grid (line 41)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_arms_folder_size_filler",
+     "message": "interface/countrytechtreeview.gui zin_arms_folder_size_filler: size.width = 3150 is off the 4 px grid (line 57)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_hedge_fighting_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_hedge_fighting_tree: position.x = 175 is off the 4 px grid (line 243)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_hedge_fighting_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_hedge_fighting_tree: position.y = 70 is off the 4 px grid (line 243)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_hedge_fighting_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_hedge_fighting_tree: size.height = 2730 is off the 4 px grid (line 244)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_elven_arms_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_elven_arms_tree: position.x = 175 is off the 4 px grid (line 250)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_elven_arms_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_elven_arms_tree: position.y = 70 is off the 4 px grid (line 250)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_elven_arms_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_elven_arms_tree: size.height = 2730 is off the 4 px grid (line 251)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_clan_muster_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_clan_muster_tree: position.x = 175 is off the 4 px grid (line 257)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_clan_muster_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_clan_muster_tree: position.y = 70 is off the 4 px grid (line 257)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_clan_muster_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_clan_muster_tree: size.height = 2730 is off the 4 px grid (line 258)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_iron_arms_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_iron_arms_tree: position.x = 175 is off the 4 px grid (line 264)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_iron_arms_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_iron_arms_tree: position.y = 70 is off the 4 px grid (line 264)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_iron_arms_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_iron_arms_tree: size.height = 2730 is off the 4 px grid (line 265)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_hunting_bows_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_hunting_bows_tree: position.x = 175 is off the 4 px grid (line 271)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_hunting_bows_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_hunting_bows_tree: position.y = 70 is off the 4 px grid (line 271)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_hunting_bows_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_hunting_bows_tree: size.height = 2730 is off the 4 px grid (line 272)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_warband_iron_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_warband_iron_tree: position.x = 175 is off the 4 px grid (line 278)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_warband_iron_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_warband_iron_tree: position.y = 70 is off the 4 px grid (line 278)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_warband_iron_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_warband_iron_tree: size.height = 2730 is off the 4 px grid (line 279)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_warlord_retinues_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_warlord_retinues_tree: position.x = 175 is off the 4 px grid (line 285)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_warlord_retinues_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_warlord_retinues_tree: position.y = 70 is off the 4 px grid (line 285)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_warlord_retinues_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_warlord_retinues_tree: size.height = 2730 is off the 4 px grid (line 286)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_valley_wardens_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_valley_wardens_tree: position.x = 175 is off the 4 px grid (line 292)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_valley_wardens_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_valley_wardens_tree: position.y = 70 is off the 4 px grid (line 292)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_valley_wardens_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_valley_wardens_tree: size.height = 2730 is off the 4 px grid (line 293)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_shield_wall_drill_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_shield_wall_drill_tree: position.x = 175 is off the 4 px grid (line 299)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_shield_wall_drill_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_shield_wall_drill_tree: position.y = 70 is off the 4 px grid (line 299)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_shield_wall_drill_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_shield_wall_drill_tree: size.height = 2730 is off the 4 px grid (line 300)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_hill_companies_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_hill_companies_tree: position.x = 175 is off the 4 px grid (line 306)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_hill_companies_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_hill_companies_tree: position.y = 70 is off the 4 px grid (line 306)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_hill_companies_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_hill_companies_tree: size.height = 2730 is off the 4 px grid (line 307)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_ranger_craft_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_ranger_craft_tree: position.x = 175 is off the 4 px grid (line 313)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_ranger_craft_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_ranger_craft_tree: position.y = 70 is off the 4 px grid (line 313)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_ranger_craft_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_ranger_craft_tree: size.height = 2730 is off the 4 px grid (line 314)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_sea_soldiers_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_sea_soldiers_tree: position.x = 175 is off the 4 px grid (line 320)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_sea_soldiers_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_sea_soldiers_tree: position.y = 70 is off the 4 px grid (line 320)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_sea_soldiers_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_sea_soldiers_tree: size.height = 2730 is off the 4 px grid (line 321)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_kalioth_forge_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_kalioth_forge_tree: position.x = 175 is off the 4 px grid (line 327)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_kalioth_forge_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_kalioth_forge_tree: position.y = 70 is off the 4 px grid (line 327)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_kalioth_forge_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_kalioth_forge_tree: size.height = 2730 is off the 4 px grid (line 328)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_hand_guns_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_hand_guns_tree: position.x = 175 is off the 4 px grid (line 334)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_hand_guns_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_hand_guns_tree: position.y = 70 is off the 4 px grid (line 334)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_hand_guns_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_hand_guns_tree: size.height = 2730 is off the 4 px grid (line 335)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_mounts_folder",
+     "message": "interface/countrytechtreeview.gui zin_mounts_folder: position.y = 47 is off the 4 px grid (line 343)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_mounts_folder_size_filler",
+     "message": "interface/countrytechtreeview.gui zin_mounts_folder_size_filler: size.width = 2170 is off the 4 px grid (line 359)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_old_horse_lines_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_old_horse_lines_tree: position.x = 175 is off the 4 px grid (line 491)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_old_horse_lines_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_old_horse_lines_tree: position.y = 70 is off the 4 px grid (line 491)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_old_horse_lines_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_old_horse_lines_tree: size.height = 1890 is off the 4 px grid (line 492)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_elven_steeds_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_elven_steeds_tree: position.x = 175 is off the 4 px grid (line 498)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_elven_steeds_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_elven_steeds_tree: position.y = 70 is off the 4 px grid (line 498)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_elven_steeds_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_elven_steeds_tree: size.height = 1890 is off the 4 px grid (line 499)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_giant_kin_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_giant_kin_tree: position.x = 175 is off the 4 px grid (line 505)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_giant_kin_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_giant_kin_tree: position.y = 70 is off the 4 px grid (line 505)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_giant_kin_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_giant_kin_tree: size.height = 1890 is off the 4 px grid (line 506)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_ent_moots_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_ent_moots_tree: position.x = 175 is off the 4 px grid (line 512)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_ent_moots_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_ent_moots_tree: position.y = 70 is off the 4 px grid (line 512)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_ent_moots_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_ent_moots_tree: size.height = 1890 is off the 4 px grid (line 513)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_great_herds_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_great_herds_tree: position.x = 175 is off the 4 px grid (line 519)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_great_herds_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_great_herds_tree: position.y = 70 is off the 4 px grid (line 519)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_great_herds_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_great_herds_tree: size.height = 1890 is off the 4 px grid (line 520)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_oasis_wells_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_oasis_wells_tree: position.x = 175 is off the 4 px grid (line 526)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_oasis_wells_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_oasis_wells_tree: position.y = 70 is off the 4 px grid (line 526)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_oasis_wells_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_oasis_wells_tree: size.height = 1890 is off the 4 px grid (line 527)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_riding_horses_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_riding_horses_tree: position.x = 175 is off the 4 px grid (line 533)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_riding_horses_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_riding_horses_tree: position.y = 70 is off the 4 px grid (line 533)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_riding_horses_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_riding_horses_tree: size.height = 1890 is off the 4 px grid (line 534)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_troll_brood_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_troll_brood_tree: position.x = 175 is off the 4 px grid (line 540)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_troll_brood_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_troll_brood_tree: position.y = 70 is off the 4 px grid (line 540)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_troll_brood_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_troll_brood_tree: size.height = 1890 is off the 4 px grid (line 541)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_yeti_hunts_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_yeti_hunts_tree: position.x = 175 is off the 4 px grid (line 547)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_yeti_hunts_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_yeti_hunts_tree: position.y = 70 is off the 4 px grid (line 547)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_yeti_hunts_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_yeti_hunts_tree: size.height = 1890 is off the 4 px grid (line 548)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_raider_mounts_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_raider_mounts_tree: position.x = 175 is off the 4 px grid (line 554)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_raider_mounts_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_raider_mounts_tree: position.y = 70 is off the 4 px grid (line 554)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_raider_mounts_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_raider_mounts_tree: size.height = 1890 is off the 4 px grid (line 555)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_ogre_pacts_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_ogre_pacts_tree: position.x = 175 is off the 4 px grid (line 561)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_ogre_pacts_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_ogre_pacts_tree: position.y = 70 is off the 4 px grid (line 561)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_ogre_pacts_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_ogre_pacts_tree: size.height = 1890 is off the 4 px grid (line 562)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_kin_harness_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_kin_harness_tree: position.x = 175 is off the 4 px grid (line 568)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_kin_harness_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_kin_harness_tree: position.y = 70 is off the 4 px grid (line 568)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_kin_harness_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_kin_harness_tree: size.height = 1890 is off the 4 px grid (line 569)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_engines_folder",
+     "message": "interface/countrytechtreeview.gui zin_engines_folder: position.y = 47 is off the 4 px grid (line 577)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_engines_folder_size_filler",
+     "message": "interface/countrytechtreeview.gui zin_engines_folder_size_filler: size.width = 1890 is off the 4 px grid (line 593)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_old_wall_craft_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_old_wall_craft_tree: position.x = 175 is off the 4 px grid (line 761)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_old_wall_craft_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_old_wall_craft_tree: position.y = 70 is off the 4 px grid (line 761)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_old_wall_craft_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_old_wall_craft_tree: size.height = 2450 is off the 4 px grid (line 762)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_pass_forts_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_pass_forts_tree: position.x = 175 is off the 4 px grid (line 768)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_pass_forts_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_pass_forts_tree: position.y = 70 is off the 4 px grid (line 768)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_pass_forts_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_pass_forts_tree: size.height = 2450 is off the 4 px grid (line 769)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_catapults_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_catapults_tree: position.x = 175 is off the 4 px grid (line 775)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_catapults_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_catapults_tree: position.y = 70 is off the 4 px grid (line 775)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_catapults_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_catapults_tree: size.height = 2450 is off the 4 px grid (line 776)"
+    },
+    {
+     "code": "layout.grid",
+     "name": "interface/countrytechtreeview.gui:zin_tech_stone_forts_tree",
+     "message": "interface/countrytechtreeview.gui zin_tech_stone_forts_tree: position.x = 175 is off the 4 px grid (line 782)"
+    }
+   ],
+   "pending": 0,
+   "notes": {
+    "files": 15,
+    "byFile": {
+     "interface/countrytechtreeview.gui": 771,
+     "interface/zin_aenor_court.gui": 8,
+     "interface/zin_aoaz_bar.gui": 249,
+     "interface/zin_chronicle.gui": 157,
+     "interface/zin_interim_inlay.gui": 2,
+     "interface/zin_kit.gui": 13,
+     "interface/zin_mantle_display.gui": 112,
+     "interface/zin_realm.gui": 1,
+     "interface/zin_road.gui": 425
+    }
+   }
+  }
+ ],
+ "iconRegistry": {
+  "focus": {
+   "concepts": 7071,
+   "textures": 5172,
+   "onShared": 2185,
+   "max": 46
+  },
+  "spirit": {
+   "concepts": 2182,
+   "textures": 1688,
+   "onShared": 621,
+   "max": 25
+  },
+  "law": {
+   "concepts": 18,
+   "textures": 18,
+   "onShared": 0,
+   "max": 1
+  },
+  "officer_spirit": {
+   "concepts": 27,
+   "textures": 27,
+   "onShared": 0,
+   "max": 1
+  },
+  "decision": {
+   "concepts": 749,
+   "textures": 617,
+   "onShared": 195,
+   "max": 10
+  },
+  "decision_category": {
+   "concepts": 129,
+   "textures": 120,
+   "onShared": 15,
+   "max": 3
+  },
+  "decision_category_picture": {
+   "concepts": 22,
+   "textures": 21,
+   "onShared": 2,
+   "max": 2
+  },
+  "event": {
+   "concepts": 1727,
+   "textures": 614,
+   "onShared": 1172,
+   "max": 314
+  },
+  "news_event": {
+   "concepts": 99,
+   "textures": 72,
+   "onShared": 35,
+   "max": 15
+  },
+  "technology": {
+   "concepts": 292,
+   "textures": 292,
+   "onShared": 0,
+   "max": 1
+  },
+  "equipment": {
+   "concepts": 117,
+   "textures": 117,
+   "onShared": 0,
+   "max": 1
+  },
+  "equipment_archetype": {
+   "concepts": 36,
+   "textures": 36,
+   "onShared": 0,
+   "max": 1
+  },
+  "subunit": {
+   "concepts": 85,
+   "textures": 65,
+   "onShared": 0,
+   "max": 1
+  },
+  "trait": {
+   "concepts": 319,
+   "textures": 0,
+   "onShared": 0,
+   "max": 0
+  },
+  "special_project": {
+   "concepts": 9,
+   "textures": 9,
+   "onShared": 0,
+   "max": 1
+  },
+  "operation": {
+   "concepts": 26,
+   "textures": 24,
+   "onShared": 3,
+   "max": 3
+  },
+  "agency_upgrade": {
+   "concepts": 21,
+   "textures": 21,
+   "onShared": 0,
+   "max": 1
+  },
+  "agency_logo": {
+   "concepts": 15,
+   "textures": 15,
+   "onShared": 0,
+   "max": 1
+  },
+  "mio": {
+   "concepts": 12,
+   "textures": 12,
+   "onShared": 0,
+   "max": 1
+  },
+  "mio_trait": {
+   "concepts": 120,
+   "textures": 14,
+   "onShared": 118,
+   "max": 24
+  },
+  "scholar_trait": {
+   "concepts": 9,
+   "textures": 9,
+   "onShared": 0,
+   "max": 1
+  },
+  "doctrine": {
+   "concepts": 61,
+   "textures": 61,
+   "onShared": 0,
+   "max": 1
+  },
+  "faction": {
+   "concepts": 18,
+   "textures": 18,
+   "onShared": 0,
+   "max": 1
+  },
+  "map_mode": {
+   "concepts": 1,
+   "textures": 1,
+   "onShared": 0,
+   "max": 1
+  },
+  "resource": {
+   "concepts": 7,
+   "textures": 7,
+   "onShared": 0,
+   "max": 1
+  },
+  "super_event": {
+   "concepts": 34,
+   "textures": 34,
+   "onShared": 0,
+   "max": 1
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "batch": "b136",
+ "sheets": {
+  "state-modifier-03": {
+   "raw": "docs/assets/assets_bulk/source_png/state_modifier_03-v2.png",
+   "dir": "docs/assets/assets_bulk/batches/b136/state-modifier-03",
+   "gate": "fail",
+   "fails": [
+    "zin_hab_home_rudthel: style: brightness 54 is under the first ten's 56",
+    "zin_hab_home_streimai: style: near-white sheen 0.14 is over the first ten's 0.11",
+    "zin_hab_home_tiruun: style: near-white sheen 0.17 is over the first ten's 0.11"
+   ],
+   "reviewed": {
+    "by": "assets-lead",
+    "form": "icon (answer 179 first ten)",
+    "note": "read at full size beside the approved first-ten page",
+    "result": "pass with holds"
+   },
+   "hold": [
+    {
+     "key": "zin_hab_home_rudthel",
+     "reason": "gate: style: brightness 54 is under the first ten's 56"
+    },
+    {
+     "key": "zin_hab_home_streimai",
+     "reason": "gate: style: near-white sheen 0.14 is over the first ten's 0.11"
+    },
+    {
+     "key": "zin_hab_home_tiruun",
+     "reason": "gate: style: near-white sheen 0.17 is over the first ten's 0.11"
+    }
+   ]
+  },
+  "state-modifier-01": {
+   "raw": "docs/assets/assets_bulk/source_png/state_modifier_01-v1.png",
+   "dir": "docs/assets/assets_bulk/batches/b136/state-modifier-01",
+   "gate": "fail",
+   "fails": [
+    "zin_hab_home_esiroth: style: brightness 152 is over the first ten's 143",
+    "zin_hab_home_esiroth: style: near-white sheen 0.20 is over the first ten's 0.11"
+   ],
+   "reviewed": {
+    "by": "assets-lead",
+    "form": "icon (answer 179 first ten)",
+    "result": "pass with holds",
+    "note": "read at full size beside the approved first-ten page"
+   },
+   "hold": [
+    {
+     "key": "zin_hab_home_esiroth",
+     "reason": "style gate: brightness 152 is over the first ten's 143; style gate: near-white sheen 0.20 is over the first ten's 0.11"
+    }
+   ]
+  },
+  "state-modifier-02": {
+   "raw": "docs/assets/assets_bulk/source_png/state_modifier_02-v2.png",
+   "dir": "docs/assets/assets_bulk/batches/b136/state-modifier-02",
+   "gate": "fail",
+   "fails": [
+    "zin_hab_home_hoolshiin: style: brightness 173 is over the first ten's 143",
+    "zin_hab_home_hoolshiin: style: near-white sheen 0.16 is over the first ten's 0.11",
+    "zin_hab_home_koldrok: style: near-white sheen 0.12 is over the first ten's 0.11",
+    "zin_hab_home_kuthar: style: brightness 173 is over the first ten's 143",
+    "zin_hab_home_kuthar: style: near-white sheen 0.19 is over the first ten's 0.11",
+    "style: the sheet's mean near-white sheen 0.07 has drifted from the first ten's 0.03 (by more than 1.5 standard deviations)"
+   ],
+   "reviewed": {
+    "by": "assets-lead",
+    "form": "icon (answer 179 first ten)",
+    "note": "read at full size beside the approved first-ten page; the sheet sheen drift comes from its three white subjects, held instead of a third draw",
+    "result": "pass with holds"
+   },
+   "hold": [
+    {
+     "key": "zin_hab_home_hoolshiin",
+     "reason": "gate: style: brightness 173 is over the first ten's 143; gate: style: near-white sheen 0.16 is over the first ten's 0.11"
+    },
+    {
+     "key": "zin_hab_home_koldrok",
+     "reason": "gate: style: near-white sheen 0.12 is over the first ten's 0.11"
+    },
+    {
+     "key": "zin_hab_home_kuthar",
+     "reason": "gate: style: brightness 173 is over the first ten's 143; gate: style: near-white sheen 0.19 is over the first ten's 0.11"
+    }
+   ]
+  }
+ }
+}

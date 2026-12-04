@@ -1,0 +1,218 @@
+{
+  "tree": "shared_suunaq",
+  "category": {
+    "id": "zin_kind_suunaq_toll_ledger",
+    "icon": "GFX_idea_zin_coin_chest",
+    "priority": 5,
+    "name": "The Toll Ledger",
+    "desc": "The caravan roads of the realm are written in one book. Toll Chest: [?zin_suunaq_toll|0] of 100. Dread: [?zin_suunaq_fear|0] of 100. Moons kept: [?zin_suunaq_moons|0]. Selling passage fills the chest and eases dread, robbing fills it faster and raises dread, and dread past 100 closes the roads.",
+    "visible": [
+      "has_country_flag = zin_suunaq_decisions_open"
+    ]
+  },
+  "loc": {
+    "zin_kind_suunaq_tip_toll_rich": "At least 50 toll lies in the Toll Chest.",
+    "zin_kind_suunaq_tip_robs": "The realm has chosen to rob the road.",
+    "zin_kind_suunaq_tip_sells": "The realm has chosen to sell the road.",
+    "zin_kind_suunaq_tip_fear_low": "Dread is below 30.",
+    "zin_kind_suunaq_tip_fear_high": "Dread is at least 60.",
+    "zin_kind_suunaq_tip_moon_oath_held": "The Cold-Moon Oath still binds the realm.",
+    "zin_kind_suunaq_tip_moons_kept": "At least 3 full moons have been kept.",
+    "zin_kind_suunaq_tip_no_new_moon": "The realm has not raised the New-Moon Hosts.",
+    "zin_kind_suunaq_tip_unlit_way": "The realm has broken the oath or walks the trail.",
+    "zin_kind_suunaq_tip_no_oath_stone": "The realm has not raised the Oath-Stone.",
+    "zin_kind_suunaq_tip_tail_guard_raised": "The Tail-Guard has been raised.",
+    "zin_kind_suunaq_tip_road_chosen_end": "The realm has opened its hand or closed its fist.",
+    "zin_kind_suunaq_tip_moon_vigil_kept": "The Cold-Moon Vigil has been kept.",
+    "zin_kind_suunaq_tip_toll_reserve": "At least 30 toll lies in the Toll Chest.",
+    "zin_kind_suunaq_tip_toll_room": "The Toll Chest holds fewer than 100 toll.",
+    "zin_kind_suunaq_tip_fear_open": "Dread is below 85.",
+    "zin_kind_suunaq_tip_fear_known": "Dread is at least 30.",
+    "zin_kind_suunaq_tip_captives_held": "A caravan was struck in the last 70 days, or the realm is at war.",
+    "zin_kind_suunaq_tip_sell": "Brings 15 toll (5 while dread is at least 60) and takes 10 dread off.",
+    "zin_kind_suunaq_tip_sell_sold": "The sold road adds 10 toll and takes 5 more dread off.",
+    "zin_kind_suunaq_tip_sell_open": "The Open Hand adds 10 toll.",
+    "zin_kind_suunaq_tip_sell_wells": "The Wellkeepers add 5 toll.",
+    "zin_kind_suunaq_tip_sell_trail": "The Trail Walkers lose 5 toll.",
+    "zin_kind_suunaq_tip_strike": "Brings 25 toll and 20 dread (10 more toll while dread is at least 60) and takes captives.",
+    "zin_kind_suunaq_tip_strike_robbed": "The robbed road adds 10 toll and 10 dread.",
+    "zin_kind_suunaq_tip_strike_fist": "The Closed Fist adds 10 toll.",
+    "zin_kind_suunaq_tip_strike_trail": "The Trail Walkers add 5 toll.",
+    "zin_kind_suunaq_tip_strike_wells": "The Wellkeepers lose 5 toll.",
+    "zin_kind_suunaq_tip_truce": "Takes 20 dread off, costs 5 toll and keeps one moon. Empty roads fill again once dread is below 60.",
+    "zin_kind_suunaq_tip_truce_ledger": "The Moon-Ledger brings 5 toll back.",
+    "zin_kind_suunaq_tip_dig": "Spends 20 toll and raises one work of the roads.",
+    "zin_kind_suunaq_tip_dig_wells": "The Wellkeepers raise a second work.",
+    "zin_kind_suunaq_tip_dig_road": "The Dune Road raises a third work.",
+    "zin_kind_suunaq_tip_captives_clean": "The clean sting ransoms the numbed: 20 toll and 5 less dread.",
+    "zin_kind_suunaq_tip_captives_ledger": "The Ransom Ledger adds 10 toll.",
+    "zin_kind_suunaq_tip_captives_venom": "The long venom sends a warning: 10 dread, 5 toll and 10 experience for the host.",
+    "zin_kind_suunaq_tip_muster": "Spends 30 toll for 5000 warriors and 1000 arms, and raises dread 5.",
+    "zin_kind_suunaq_tip_muster_vials": "The Black Vials add 1000 arms."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_suunaq_sell_safe_passage",
+      "icon": "GFX_idea_zin_handshake_oath",
+      "name": "Sell Safe Passage",
+      "cost": 25,
+      "desc": "A token of sealed clay, a night's guard and a stretch of sand with nothing in it, sold to the first master who asks. The price is fair and the guard is real, which is more than most roads can say.",
+      "visible": [
+        "has_country_flag = zin_suunaq_decisions_open",
+        "NOT = { has_country_flag = zin_suunaq_robs }"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_toll_room\n\tcheck_variable = { zin_suunaq_toll < 100 }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_suunaq_sell_passage = yes",
+        "custom_effect_tooltip = zin_kind_suunaq_tip_sell",
+        "if = {\n\tlimit = { has_country_flag = zin_suunaq_sells }\n\tcustom_effect_tooltip = zin_kind_suunaq_tip_sell_sold\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_suunaq_open_hand }\n\tcustom_effect_tooltip = zin_kind_suunaq_tip_sell_open\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_suunaq_well_bands }\n\tcustom_effect_tooltip = zin_kind_suunaq_tip_sell_wells\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_suunaq_trail_walkers }\n\tcustom_effect_tooltip = zin_kind_suunaq_tip_sell_trail\n}"
+      ],
+      "days_remove": 35,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tzin_shared_suunaq_fear_high = yes\n}",
+        "modifier = {\n\tadd = 20\n\tzin_shared_suunaq_toll_poor = yes\n}",
+        "modifier = {\n\tadd = 10\n\thas_country_flag = zin_suunaq_sells\n}",
+        "modifier = {\n\tadd = 10\n\toriginal_tag = ATS\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_suunaq_toll_hoard = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_suunaq_strike_a_caravan",
+      "icon": "GFX_idea_zin_corsair_raider",
+      "name": "Strike a Caravan",
+      "cost": 50,
+      "desc": "The tails come up an hour after the last guard has drunk. By dawn the beasts are walking home unladen, and the next caravan on the road is a great deal more polite.",
+      "visible": [
+        "has_country_flag = zin_suunaq_decisions_open",
+        "NOT = { has_country_flag = zin_suunaq_sells }"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_fear_open\n\tNOT = { zin_shared_suunaq_fear_danger = yes }\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_suunaq_strip_caravan = yes",
+        "custom_effect_tooltip = zin_kind_suunaq_tip_strike",
+        "if = {\n\tlimit = { has_country_flag = zin_suunaq_robs }\n\tcustom_effect_tooltip = zin_kind_suunaq_tip_strike_robbed\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_suunaq_closed_fist }\n\tcustom_effect_tooltip = zin_kind_suunaq_tip_strike_fist\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_suunaq_trail_walkers }\n\tcustom_effect_tooltip = zin_kind_suunaq_tip_strike_trail\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_suunaq_well_bands }\n\tcustom_effect_tooltip = zin_kind_suunaq_tip_strike_wells\n}"
+      ],
+      "days_remove": 70,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 20\n\tzin_shared_suunaq_toll_poor = yes\n}",
+        "modifier = {\n\tadd = 20\n\thas_country_flag = zin_suunaq_robs\n}",
+        "modifier = {\n\tadd = 10\n\toriginal_tag = RAK\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_suunaq_fear_high = yes\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_suunaq_toll_hoard = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_suunaq_keep_the_moon_truce",
+      "icon": "GFX_idea_zin_lantern_chain",
+      "name": "Keep the Moon Truce",
+      "cost": 50,
+      "desc": "The tails are laid flat for a night and no band leaves its burrow. The roads breathe out, and the headmen write the night in the ledger.",
+      "visible": [
+        "has_country_flag = zin_suunaq_moon_counted"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_fear_known\n\tzin_shared_suunaq_fear_known = yes\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_suunaq_keep_truce = yes",
+        "custom_effect_tooltip = zin_kind_suunaq_tip_truce",
+        "if = {\n\tlimit = { has_country_flag = zin_suunaq_moon_ledger }\n\tcustom_effect_tooltip = zin_kind_suunaq_tip_truce_ledger\n}"
+      ],
+      "days_remove": 35,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tzin_shared_suunaq_fear_danger = yes\n}",
+        "modifier = {\n\tadd = 20\n\tzin_shared_suunaq_fear_high = yes\n}",
+        "modifier = {\n\tadd = 10\n\toriginal_tag = SHN\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_suunaq_dig_a_deep_well",
+      "icon": "GFX_idea_zin_canal_lock",
+      "name": "Dig a Deep Well",
+      "cost": 25,
+      "desc": "The diggers go down seven spears through red sand and grey clay until the rope comes up wet. A well that deep outlasts the band that dug it, and everyone who drinks from it knows whose sign is on the rim.",
+      "visible": [
+        "has_country_flag = zin_suunaq_wells_marked"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_toll_reserve\n\tzin_shared_suunaq_toll_reserve = yes\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_suunaq_dig_well = yes",
+        "custom_effect_tooltip = zin_kind_suunaq_tip_dig",
+        "if = {\n\tlimit = { has_country_flag = zin_suunaq_well_bands }\n\tcustom_effect_tooltip = zin_kind_suunaq_tip_dig_wells\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_suunaq_dune_road }\n\tcustom_effect_tooltip = zin_kind_suunaq_tip_dig_road\n}"
+      ],
+      "days_remove": 105,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 20\n\tzin_shared_suunaq_toll_rich = yes\n}",
+        "modifier = {\n\tadd = 10\n\tzin_shared_suunaq_toll_hoard = yes\n}",
+        "modifier = {\n\tadd = 10\n\thas_country_flag = zin_suunaq_well_bands\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_suunaq_work_the_captives",
+      "icon": "GFX_idea_zin_chain_broken",
+      "name": "Work the Captives",
+      "cost": 25,
+      "desc": "A numbed guard is a purse with legs, and a poisoned one is a message. The headmen decide which to send, and to whom.",
+      "visible": [
+        "OR = {\n\thas_country_flag = zin_suunaq_clean_sting\n\thas_country_flag = zin_suunaq_long_venom\n}"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_captives_held\n\tOR = {\n\t\thas_country_flag = zin_suunaq_captives\n\t\thas_war = yes\n\t}\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_suunaq_work_captives = yes",
+        "if = {\n\tlimit = { has_country_flag = zin_suunaq_clean_sting }\n\tcustom_effect_tooltip = zin_kind_suunaq_tip_captives_clean\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_suunaq_ransom_book }\n\tcustom_effect_tooltip = zin_kind_suunaq_tip_captives_ledger\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_suunaq_long_venom }\n\tcustom_effect_tooltip = zin_kind_suunaq_tip_captives_venom\n}"
+      ],
+      "days_remove": 70,
+      "ai_will_do": [
+        "base = 10",
+        "modifier = {\n\tadd = 20\n\tzin_shared_suunaq_toll_poor = yes\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_suunaq_fear_danger = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_suunaq_muster_the_tail_guard",
+      "icon": "GFX_idea_zin_sword_shield",
+      "name": "Muster the Tail-Guard",
+      "cost": 75,
+      "desc": "The headman's own band is called to the camp, picked by sting and by silence and fed from the chest. They come with their own tents and their own opinion of the chest.",
+      "visible": [
+        "has_country_flag = zin_suunaq_tail_guard"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_toll_rich\n\tzin_shared_suunaq_toll_rich = yes\n}"
+      ],
+      "complete_effect": [
+        "zin_shared_suunaq_muster_tail_guard = yes",
+        "custom_effect_tooltip = zin_kind_suunaq_tip_muster",
+        "if = {\n\tlimit = { has_country_flag = zin_suunaq_venom_craft }\n\tcustom_effect_tooltip = zin_kind_suunaq_tip_muster_vials\n}"
+      ],
+      "days_remove": 140,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tzin_shared_suunaq_toll_hoard = yes\n}",
+        "modifier = {\n\tadd = 10\n\thas_war = yes\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_suunaq_fear_danger = yes\n}"
+      ]
+    }
+  ]
+}

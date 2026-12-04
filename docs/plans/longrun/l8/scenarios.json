@@ -1,0 +1,278 @@
+{
+ "schema": "l8-baseline-fixture/1",
+ "source": "common/ai_templates/zin_ai_templates.txt (role-level upgrade_prio factors, constant per entry)",
+ "method": "per country: total = sum of role-level factor over entries whose available_for contains the tag, or (men entries) whose blocked_for does not contain it",
+ "conditions_evaluated": "none: role-level upgrade_prio carries no modifier, if, or enable (grep count 0 at one-tab depth)",
+ "scenarios": [
+  {
+   "id": "S1",
+   "tag": "ZOL",
+   "label": "Umbravel",
+   "tier": "A",
+   "people_profile": "country:Umbravel",
+   "note": "The crash realm; listed in zin_ai_is_tier_a.",
+   "entries": [
+    {
+     "entry": "zin_ai_umbravel_infantry",
+     "role": "infantry",
+     "factor": 0,
+     "probability": null
+    },
+    {
+     "entry": "zin_ai_umbravel_garrison",
+     "role": "garrison",
+     "factor": 0,
+     "probability": null
+    },
+    {
+     "entry": "zin_ai_umbravel_marines",
+     "role": "marines",
+     "factor": 0,
+     "probability": null
+    }
+   ],
+   "total_weight": 0,
+   "crash_condition": true,
+   "exact": true
+  },
+  {
+   "id": "S2",
+   "tag": "D01",
+   "label": "Dynamic civil-war tag (men, tier C)",
+   "tier": "C",
+   "people_profile": "men",
+   "note": "Dynamic tags are men by default and tier C (zin_ai_tiers.txt header). Stands in for a men tier C realm.",
+   "entries": [
+    {
+     "entry": "zin_ai_men_infantry",
+     "role": "infantry",
+     "factor": 1,
+     "probability": 0.142857
+    },
+    {
+     "entry": "zin_ai_men_garrison",
+     "role": "garrison",
+     "factor": 1,
+     "probability": 0.142857
+    },
+    {
+     "entry": "zin_ai_men_mobile",
+     "role": "mobile",
+     "factor": 1,
+     "probability": 0.142857
+    },
+    {
+     "entry": "zin_ai_men_armor",
+     "role": "armor",
+     "factor": 1,
+     "probability": 0.142857
+    },
+    {
+     "entry": "zin_ai_men_siege_role",
+     "role": "siege_role",
+     "factor": 1,
+     "probability": 0.142857
+    },
+    {
+     "entry": "zin_ai_men_marines",
+     "role": "marines",
+     "factor": 1,
+     "probability": 0.142857
+    },
+    {
+     "entry": "zin_ai_men_rangers_role",
+     "role": "rangers_role",
+     "factor": 1,
+     "probability": 0.142857
+    }
+   ],
+   "total_weight": 7,
+   "crash_condition": false,
+   "exact": true
+  },
+  {
+   "id": "S3",
+   "tag": "AEN",
+   "label": "Aenor (men, tier A)",
+   "tier": "A",
+   "people_profile": "men",
+   "note": "Men (absent from men blocked_for), listed in zin_ai_is_tier_a.",
+   "entries": [
+    {
+     "entry": "zin_ai_men_infantry",
+     "role": "infantry",
+     "factor": 1,
+     "probability": 0.142857
+    },
+    {
+     "entry": "zin_ai_men_garrison",
+     "role": "garrison",
+     "factor": 1,
+     "probability": 0.142857
+    },
+    {
+     "entry": "zin_ai_men_mobile",
+     "role": "mobile",
+     "factor": 1,
+     "probability": 0.142857
+    },
+    {
+     "entry": "zin_ai_men_armor",
+     "role": "armor",
+     "factor": 1,
+     "probability": 0.142857
+    },
+    {
+     "entry": "zin_ai_men_siege_role",
+     "role": "siege_role",
+     "factor": 1,
+     "probability": 0.142857
+    },
+    {
+     "entry": "zin_ai_men_marines",
+     "role": "marines",
+     "factor": 1,
+     "probability": 0.142857
+    },
+    {
+     "entry": "zin_ai_men_rangers_role",
+     "role": "rangers_role",
+     "factor": 1,
+     "probability": 0.142857
+    }
+   ],
+   "total_weight": 7,
+   "crash_condition": false,
+   "exact": true
+  },
+  {
+   "id": "S4",
+   "tag": "ELD",
+   "label": "Elf realm",
+   "tier": "not evaluated",
+   "people_profile": "elves",
+   "note": "Listed in zin_ai_elves_infantry available_for; tier not checked in this pass.",
+   "entries": [
+    {
+     "entry": "zin_ai_elves_infantry",
+     "role": "infantry",
+     "factor": 1,
+     "probability": 0.2
+    },
+    {
+     "entry": "zin_ai_elves_garrison",
+     "role": "garrison",
+     "factor": 1,
+     "probability": 0.2
+    },
+    {
+     "entry": "zin_ai_elves_mobile",
+     "role": "mobile",
+     "factor": 1,
+     "probability": 0.2
+    },
+    {
+     "entry": "zin_ai_elves_siege_role",
+     "role": "siege_role",
+     "factor": 1,
+     "probability": 0.2
+    },
+    {
+     "entry": "zin_ai_elves_rangers_role",
+     "role": "rangers_role",
+     "factor": 1,
+     "probability": 0.2
+    }
+   ],
+   "total_weight": 5,
+   "crash_condition": false,
+   "exact": true
+  },
+  {
+   "id": "S5a",
+   "tag": "GOL",
+   "label": "Goldoroth without zin_tech_black_powder",
+   "tier": "A",
+   "people_profile": "country:Goldoroth host",
+   "note": "Role entries available_for GOL; the tech gate sits in target enable, not role upgrade_prio.",
+   "entries": [
+    {
+     "entry": "zin_ai_goldoroth_host_infantry",
+     "role": "infantry",
+     "factor": 1,
+     "probability": 0.2
+    },
+    {
+     "entry": "zin_ai_goldoroth_host_garrison",
+     "role": "garrison",
+     "factor": 1,
+     "probability": 0.2
+    },
+    {
+     "entry": "zin_ai_goldoroth_host_mobile",
+     "role": "mobile",
+     "factor": 1,
+     "probability": 0.2
+    },
+    {
+     "entry": "zin_ai_goldoroth_host_armor",
+     "role": "armor",
+     "factor": 1,
+     "probability": 0.2
+    },
+    {
+     "entry": "zin_ai_goldoroth_host_siege_role",
+     "role": "siege_role",
+     "factor": 1,
+     "probability": 0.2
+    }
+   ],
+   "total_weight": 5,
+   "crash_condition": false,
+   "exact": true
+  },
+  {
+   "id": "S5b",
+   "tag": "GOL",
+   "label": "Goldoroth with zin_tech_black_powder",
+   "tier": "A",
+   "people_profile": "country:Goldoroth host",
+   "note": "Same role entries; black powder adds no role-level condition, so the totals must match S5a.",
+   "entries": [
+    {
+     "entry": "zin_ai_goldoroth_host_infantry",
+     "role": "infantry",
+     "factor": 1,
+     "probability": 0.2
+    },
+    {
+     "entry": "zin_ai_goldoroth_host_garrison",
+     "role": "garrison",
+     "factor": 1,
+     "probability": 0.2
+    },
+    {
+     "entry": "zin_ai_goldoroth_host_mobile",
+     "role": "mobile",
+     "factor": 1,
+     "probability": 0.2
+    },
+    {
+     "entry": "zin_ai_goldoroth_host_armor",
+     "role": "armor",
+     "factor": 1,
+     "probability": 0.2
+    },
+    {
+     "entry": "zin_ai_goldoroth_host_siege_role",
+     "role": "siege_role",
+     "factor": 1,
+     "probability": 0.2
+    }
+   ],
+   "total_weight": 5,
+   "crash_condition": false,
+   "exact": true
+  }
+ ]
+}

@@ -1,0 +1,586 @@
+{
+  "asset_id": "flags_v3.IGA_wild",
+  "family": "flag",
+  "generated_at": "2026-11-28T14:37:36Z",
+  "last_install": {
+    "approval_id": "apr-08f9ee695e33a308",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/IGA_wild.tga",
+        "pixels_sha256": "03b66e98683cd9cc132e22412b7d516c90e9ae985da50b16519e17a3f9226788",
+        "sha256": "b1deb2debad3e4ee1a47aa152ed4db0221cbf3edda8d374e1b87082e6d5de75f"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/IGA_wild.tga",
+        "pixels_sha256": "10a1cf2a8b64e94a68d521c7f4b2c1e312fca655acc20222a0a819e2c5d4c3be",
+        "sha256": "44bb4660bfec2977abc270d63beddc5dd73636124fecd1bd4b174cf5427eaba1"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/IGA_wild.tga",
+        "pixels_sha256": "c9f2f14801732e677c90e8b8c4cb8b11d3b32eb5c9eaa7b4a9b5207f1bc34a88",
+        "sha256": "a4aedf352ed5225da3afe4acb3481713012ccaf581a75f71df528fe28bdc1411"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.IGA_neutrality-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.IGA_wild",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "53522a123f236e79030222bd8afdc9d9317eece28457b963daeeab743a3afd55",
+        "plan_id": "plan-53522a123f236e79",
+        "provider": "chatgpt_login"
+      },
+      "hash": "c12212e54bbd871693f4ab62626d194c98f37cabcb86409a44302bb899f3569f",
+      "kind": "plan_created",
+      "prev": "192932de314dd3ca2e8cdf2a48c14a901b37f85275b830e5ab135cce216c2507",
+      "seq": 32549,
+      "ts": "2026-11-27T18:01:26Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.IGA_wild",
+      "data": {
+        "asset_id": "flags_v3.IGA_wild",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-IGA_neutrality-v1",
+        "job_id": "job-1d5b619fdcb0",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Wild flag of Igara, a realm of The Sunhot elves of the Lands of the Sun, painted in the manner of Rajput and Mughal processional standards (alam) and Indian silk banners. Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. Paint flat, even colours exactly as named, edge to edge: no glow, halo, light rays or vignette, no darkening toward the edges, and no black where the flag names another colour. The flag:Ember-red field with a broad noon-gold border; at the centre a great gold dance-fire rising as one solid flame..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "56ad30ced357f6e7fcefe6d1ecf6e0ecce7646bcf2d25ff037c4816d2b9a3f8e",
+        "template": {
+          "asset": "IGA_wild",
+          "asset_id": "flags_v3.IGA_wild",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-IGA_neutrality-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "53522a123f236e79030222bd8afdc9d9317eece28457b963daeeab743a3afd55",
+          "plan_id": "plan-53522a123f236e79",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "c7d1395a448242ef0663b6af8b995f92ff19ff37a910ce9b23564ba6d0f4f612",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/zafarnama_1436_china_campaign.jpg",
+              "role": "style_anchor",
+              "sha256": "2d9fb5f1d60f975f884c2c47a97a7412ba9910c0ddf04b6edb0bdbad62e0f862"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/zafarnama_1533_amlu_khan.jpg",
+              "role": "style_anchor",
+              "sha256": "1d44235123bcce9d399f43552ff24948ae295b315c9d1f941419a9740df4e2bc"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/mongol_banner_redraw_c1310.png",
+              "role": "style_anchor",
+              "sha256": "d5408fd94d45ed253a80999ec61e6449eb713244cdedd791c54ee94bacd87a95"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f022.jpg",
+              "role": "style_anchor",
+              "sha256": "947fb8c49de5ccb776300644b24c4560b43386429293f315d7ffb92b0c315adf"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f053.jpg",
+              "role": "style_anchor",
+              "sha256": "60fcb3c1bbbb3f793f9817eaeca7af53df1b359c2bc86a3bedce8a4461b7a0e1"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_flag_c1490_1701_redraw.png",
+              "role": "style_anchor",
+              "sha256": "aa2dbcb3ab8c0426892ee38f16f139824fcd93a2ea811d3d5653ff37497c640d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/golden_horde_catalan_1375.png",
+              "role": "style_anchor",
+              "sha256": "9a60b92828ca782f74ca99117544cfced8f94909c611be33f3fb1aeb059b98c1"
+            }
+          ],
+          "request_hash": "56ad30ced357f6e7fcefe6d1ecf6e0ecce7646bcf2d25ff037c4816d2b9a3f8e",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "aec497b996321abbfdc86f4d7410710da99b8952e9095e1b4e038a87406a37c0",
+      "kind": "job_intent",
+      "prev": "0ebf9793f9ae2b6f403c1b960e77175b2dda9b4fe3591d80391a84c4e7b2ace2",
+      "seq": 32552,
+      "ts": "2026-11-27T18:01:30Z"
+    },
+    {
+      "artifact_id": "flags_v3.IGA_neutrality-v1",
+      "asset_id": "flags_v3.IGA_wild",
+      "data": {
+        "asset": "IGA_wild",
+        "asset_id": "flags_v3.IGA_wild",
+        "candidate_id": "flags_v3.IGA_neutrality-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-IGA_neutrality-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: low; image background: opaque; image output_format: png; revised prompt: Create exactly one image: a straight-on, flat, full wide rectangular national flag filling every pixel edge to edge, aspect ratio 3:2. The flag has a perfectly even ember-red field and a broad noon-gold border running continuously along all four edges, rectangular corners, around 8% of flag height in width. At the center, a large, clearly readable gold dance-fire: one unified solid heraldic flame rising vertically, broad lower base and lively curling tongues at the top, no holes or separate detached pieces. Keep flame centered and prominent, taking roughly 45% of flag height and 30% of its width. Paint it as a richly colored Indian silk processional alam or medieval manuscript heraldic banner, inspired by Rajput and Mughal miniature drawing: lively hand-drawn outlines of varied fine weight, elegant stylized organic curves, flat even colors, subtle sparse painted detailing only in the gold flame, no gradients. Strict palette only: ember-red field, noon-gold border and charge, fine dark red-brown outline if needed. Fully opaque, no gaps. No shadows, lighting, glow, rays, vignette, cloth folds, perspective, texture, wear, lettering, icons, scenery, extra charges, pole, frame, margin, or background. Flag alone, squarely framed, all edges visible and touching image boundaries.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/IGA_neutrality-v1.png",
+        "pixels_sha256": "74b1f46f2b94df1818da62a6f2908324a2aa7a82347c29c382c015ec8a8e9ee9",
+        "plan_hash": "53522a123f236e79030222bd8afdc9d9317eece28457b963daeeab743a3afd55",
+        "plan_id": "plan-53522a123f236e79",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "c7d1395a448242ef0663b6af8b995f92ff19ff37a910ce9b23564ba6d0f4f612",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_04177c690f008229016b09c57c16b487d2bd04cb7342f2fa17",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/zafarnama_1436_china_campaign.jpg",
+            "role": "style_anchor",
+            "sha256": "2d9fb5f1d60f975f884c2c47a97a7412ba9910c0ddf04b6edb0bdbad62e0f862"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/zafarnama_1533_amlu_khan.jpg",
+            "role": "style_anchor",
+            "sha256": "1d44235123bcce9d399f43552ff24948ae295b315c9d1f941419a9740df4e2bc"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/mongol_banner_redraw_c1310.png",
+            "role": "style_anchor",
+            "sha256": "d5408fd94d45ed253a80999ec61e6449eb713244cdedd791c54ee94bacd87a95"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f022.jpg",
+            "role": "style_anchor",
+            "sha256": "947fb8c49de5ccb776300644b24c4560b43386429293f315d7ffb92b0c315adf"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f053.jpg",
+            "role": "style_anchor",
+            "sha256": "60fcb3c1bbbb3f793f9817eaeca7af53df1b359c2bc86a3bedce8a4461b7a0e1"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_flag_c1490_1701_redraw.png",
+            "role": "style_anchor",
+            "sha256": "aa2dbcb3ab8c0426892ee38f16f139824fcd93a2ea811d3d5653ff37497c640d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/golden_horde_catalan_1375.png",
+            "role": "style_anchor",
+            "sha256": "9a60b92828ca782f74ca99117544cfced8f94909c611be33f3fb1aeb059b98c1"
+          }
+        ],
+        "request_hash": "56ad30ced357f6e7fcefe6d1ecf6e0ecce7646bcf2d25ff037c4816d2b9a3f8e",
+        "sha256": "69c23052d6fb38c14ba7e1362d0cd59c6657e20ca55d163518412129602a235f",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 12141,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 292,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 12433
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "06cc68e971637b8ddea765d48aa6fe83677ce0d7460dc5305a8fb477862b4cab",
+      "kind": "generated",
+      "prev": "19d39b631fa639dca5e14fac992723bb3806f62dc7b41a049a27ae0073c700e7",
+      "seq": 32596,
+      "ts": "2026-11-27T18:03:20Z"
+    },
+    {
+      "artifact_id": "flags_v3.IGA_neutrality-v1",
+      "asset_id": "flags_v3.IGA_wild",
+      "data": {
+        "candidate_id": "flags_v3.IGA_neutrality-v1",
+        "job_id": "job-1d5b619fdcb0",
+        "outcome": "completed"
+      },
+      "hash": "0a2f21226e3cdc29942501c03830b79414bcaf3c9a54f805e51b9acca758e204",
+      "kind": "job_ended",
+      "prev": "06cc68e971637b8ddea765d48aa6fe83677ce0d7460dc5305a8fb477862b4cab",
+      "seq": 32597,
+      "ts": "2026-11-27T18:03:20Z"
+    },
+    {
+      "artifact_id": "flags_v3.IGA_neutrality-v1-p1",
+      "asset_id": "flags_v3.IGA_wild",
+      "data": {
+        "artifact_id": "flags_v3.IGA_neutrality-v1-p1",
+        "asset_id": "flags_v3.IGA_wild",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/IGA_neutrality-v1-p1_medium.png",
+            "pixels_sha256": "10a1cf2a8b64e94a68d521c7f4b2c1e312fca655acc20222a0a819e2c5d4c3be",
+            "sha256": "0631c2d7fb5def7ae59c106e9a9ca3c7c4ceb360b4c03fd6498f5020fa3b2e8a",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/IGA_neutrality-v1-p1_small.png",
+            "pixels_sha256": "c9f2f14801732e677c90e8b8c4cb8b11d3b32eb5c9eaa7b4a9b5207f1bc34a88",
+            "sha256": "808bf96bf30df9a67fc3bea71eb24a6e38d22ce84d45d1142f15472c3625ef09",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/IGA_neutrality-v1-p1.png",
+        "pixels_sha256": "03b66e98683cd9cc132e22412b7d516c90e9ae985da50b16519e17a3f9226788",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "74b1f46f2b94df1818da62a6f2908324a2aa7a82347c29c382c015ec8a8e9ee9",
+              "name": "flag_ladder",
+              "output_sha256": "03b66e98683cd9cc132e22412b7d516c90e9ae985da50b16519e17a3f9226788"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "638049f309ec19ae0e5d989f85346fa75f0619e5bbbc446d22846b18f3f1a094",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.IGA_neutrality-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "74b1f46f2b94df1818da62a6f2908324a2aa7a82347c29c382c015ec8a8e9ee9",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "74b1f46f2b94df1818da62a6f2908324a2aa7a82347c29c382c015ec8a8e9ee9",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "f128c21669db569de5c924794e306695a9726da3389221c3d907dd35d6379cb6",
+      "kind": "processed",
+      "prev": "0a2f21226e3cdc29942501c03830b79414bcaf3c9a54f805e51b9acca758e204",
+      "seq": 32598,
+      "ts": "2026-11-27T18:03:22Z"
+    },
+    {
+      "artifact_id": "flags_v3.IGA_neutrality-v1-p1",
+      "asset_id": "flags_v3.IGA_wild",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "lab_b_mean",
+                  "z": 1.698
+                },
+                {
+                  "dimension": "hue_red",
+                  "z": 1.566
+                },
+                {
+                  "dimension": "saturation_mean",
+                  "z": 1.413
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 0.967
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 0.97, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "71b516081653eae58200282cf895964d46bc9a3f5c6565c498407914db3b2733",
+        "status": "pass",
+        "target": "flags_v3.IGA_neutrality-v1-p1",
+        "warnings": 0
+      },
+      "hash": "0c81428bb13a82f29f4a5ca88832c186cc931bfa14d4a991e77ded7de190f4ff",
+      "kind": "validated",
+      "prev": "52469d1c06324d2bfad24a5952267477a2ddf0ebd61f18cab6c47dc57a2f9fe5",
+      "seq": 32605,
+      "ts": "2026-11-27T18:03:30Z"
+    },
+    {
+      "artifact_id": "flags_v3.IGA_neutrality-v1-p1",
+      "asset_id": "flags_v3.IGA_wild",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "71b516081653eae58200282cf895964d46bc9a3f5c6565c498407914db3b2733",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_IGA_neutrality-v1-p1-preview-v1.png",
+        "sheet_sha256": "356257bb8ecafd20be00ad485ecea669c9b44cbd0bba3a31e807e27b4587d9f2",
+        "target": "flags_v3.IGA_neutrality-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "acbbbbe5b82ecd81cef426d3dd9d606bc94443b002cc87937449e18690ec5083",
+      "kind": "previewed",
+      "prev": "5b127e5e5861d28d75886cc1ec874122c278fce6cbe7867045bc87059c618dd2",
+      "seq": 52763,
+      "ts": "2026-11-28T14:33:23Z"
+    },
+    {
+      "artifact_id": "flags_v3.IGA_neutrality-v1-p1",
+      "asset_id": "flags_v3.IGA_wild",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-08f9ee695e33a308",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "71b516081653eae58200282cf895964d46bc9a3f5c6565c498407914db3b2733",
+        "target": "flags_v3.IGA_neutrality-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "b1aa2cf0d2d3f4aa5be66aa619a9735df8009029bc5672598be4fed6efd5eb24",
+      "kind": "reviewed",
+      "prev": "56facb7da7cfc9bbf06b2eed13b7974c09e049f4421f303313b21dfba3e4283a",
+      "seq": 52768,
+      "ts": "2026-11-28T14:33:27Z"
+    },
+    {
+      "artifact_id": "flags_v3.IGA_neutrality-v1-p1",
+      "asset_id": "flags_v3.IGA_wild",
+      "data": {
+        "approval_id": "apr-08f9ee695e33a308",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/IGA_wild.tga",
+            "pixels_sha256": "03b66e98683cd9cc132e22412b7d516c90e9ae985da50b16519e17a3f9226788",
+            "sha256": "b1deb2debad3e4ee1a47aa152ed4db0221cbf3edda8d374e1b87082e6d5de75f"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/IGA_wild.tga",
+            "pixels_sha256": "10a1cf2a8b64e94a68d521c7f4b2c1e312fca655acc20222a0a819e2c5d4c3be",
+            "sha256": "44bb4660bfec2977abc270d63beddc5dd73636124fecd1bd4b174cf5427eaba1"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/IGA_wild.tga",
+            "pixels_sha256": "c9f2f14801732e677c90e8b8c4cb8b11d3b32eb5c9eaa7b4a9b5207f1bc34a88",
+            "sha256": "a4aedf352ed5225da3afe4acb3481713012ccaf581a75f71df528fe28bdc1411"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.IGA_neutrality-v1-p1"
+      },
+      "hash": "539da84548d08ff031f0dd32a2e5a24e9acbe11de4e2a851cb1724ffb44a4c75",
+      "kind": "installed",
+      "prev": "450ffc0bd4933d7259fe9a7f3ce366c95667f0439bff15dfa614d2c2223338a7",
+      "seq": 52780,
+      "ts": "2026-11-28T14:37:35Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

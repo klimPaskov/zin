@@ -1,0 +1,1752 @@
+[
+  {
+    "tag": "GAA",
+    "key": "gala",
+    "name": "Gala",
+    "stance": "zin_kinship_elder",
+    "court": "great",
+    "ruler": {
+      "id": "zin_lorien",
+      "name": "High Lord Lerion",
+      "given": "Lerion",
+      "house": "the court of Gala",
+      "title": {
+        "native": "Eal Arano",
+        "english": "High Lord of Gala"
+      },
+      "gender": "male",
+      "people": "elves",
+      "stance": "zin_kinship_elder",
+      "traits": [
+        "zin_trait_memory_of_dardan",
+        "zin_trait_ancient_king"
+      ],
+      "bio": "Lerion has held the crown of Gala for as long as he has willed it, and no other High Lord of Gala is named in any record men have seen. He led the Gala in King Edran's Grand Alliance, remembers the War of Men, Dardan, the fall of Aenor and the Necromancer's reign, and speaks of Dardan as if it were last year. He advised Edran against the Ember Lands campaign, buried his dead in the Garden of the Dead at Sodoli when the advice was not taken, and has been courteous to Aenor and distrustful of kings who turn victories into crowns ever since.",
+      "portrait": {
+        "appearance": "An elf king of immeasurable age and calm power, ageless face, gold hair, eyes that have seen a great deal.",
+        "dress": "White robes worked with sun-gold, a slender crown of white gold, an old sword at his side.",
+        "colours": "Sun gold (#e0c36a), white (#f2eedc), sea blue (#8aa8c9)."
+      },
+      "canon": "E",
+      "definedBy": "characters spec (zin_lorien; ruler id is the contract id)",
+      "note": "No birth year or age (V23). Lerion's later deeds (Einar, the servant of the black north) are story events and appear nowhere in his start text."
+    },
+    "heir": {
+      "note": "No heir is named in any record: Lerion holds the crown for as long as he wills. Who follows him after zin_lerion_dead is left to the owner and the Gala tree.",
+      "succession": "Open."
+    },
+    "advisors": [
+      {
+        "id": "zin_gala_caleon",
+        "name": "Caleon, Keeper of the Mirror",
+        "given": "Caleon",
+        "office": "Keeper of the Mirror of First Rain",
+        "gender": "male",
+        "people": "elves",
+        "slot": "theorist",
+        "traits": [
+          "zin_trait_keeper_of_the_mirror"
+        ],
+        "role": "Keeps the spring of the Mirror Vigil and its bowl of rain, and trusts no vision that shows itself too plainly.",
+        "portrait": "An elf-man holding a water-filled bowl of white stone.",
+        "canon": "S",
+        "definedBy": "Gala tree (zin_gala_recruit)"
+      },
+      {
+        "id": "zin_gala_calien",
+        "name": "Calien, Steward of the Shore",
+        "given": "Calien",
+        "office": "Steward of the Sunfolk Shore",
+        "gender": "male",
+        "people": "elves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_trait_warden_of_the_fields"
+        ],
+        "role": "Looks after the Sunfolk villages that farm the shore below the dormant Good Volcanoes, and knows every village elder by name.",
+        "portrait": "An elf in plain white with a farmer's straw hat in his hand.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_gala_caliel",
+        "name": "Caliel, Envoy to the Noon Council",
+        "given": "Caliel",
+        "office": "Envoy to the Noon Council",
+        "gender": "male",
+        "people": "elves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Sits in the guest's seat the Noon Council keeps for Gala, and owes the Sunhot nothing but courtesy, which he pays in full.",
+        "portrait": "An elf-man in sun-gold with a guest's white sash.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_gala_calion",
+        "name": "Calion of the Garden",
+        "given": "Calion",
+        "office": "Keeper of the Garden of the Dead",
+        "gender": "male",
+        "people": "elves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_high_priest"
+        ],
+        "role": "Keeps the garden at Sodoli where the Gala dead of Dardan and the Ember Lands are remembered, far from both places.",
+        "portrait": "An elf-man among white stone and flowering trees.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_gala_ondion",
+        "name": "Ondion, Master of the White Ships' Yards",
+        "given": "Ondion",
+        "office": "Master of the King's Yards",
+        "gender": "male",
+        "people": "elves",
+        "slot": "navy_chief",
+        "traits": [
+          "zin_adv_master_of_ships"
+        ],
+        "role": "Keeps the court's white ships, built by the shipwrights of Ossi Luni and the fastest in the south.",
+        "portrait": "An elf with a shipwright's rule beside a white hull.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_gala_venion",
+        "name": "Venion of the Ancient Blades",
+        "given": "Venion",
+        "office": "Captain of the King's Swordsmen",
+        "gender": "male",
+        "people": "elves",
+        "type": "field_marshal",
+        "skill": {
+          "level": 4,
+          "attack": 4,
+          "defense": 4,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "old_guard",
+          "brilliant_strategist"
+        ],
+        "role": "Captain of the ancient swordsmen of the court, who fought at Dardan beside his king and has not hurried since.",
+        "portrait": "A tall elf in white-gold mail with a long two-handed sword.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_gala_tangsiel",
+        "name": "Tangsiel of the Sunward Guard",
+        "given": "Tangsiel",
+        "office": "Captain of the Sunward Guard",
+        "gender": "male",
+        "people": "elves",
+        "type": "corps_commander",
+        "skill": {
+          "level": 4,
+          "attack": 3,
+          "defense": 4,
+          "planning": 3,
+          "logistics": 3
+        },
+        "traits": [
+          "desert_fox"
+        ],
+        "role": "Commands the Sunward Guard of the court and its watch on the dry shore.",
+        "portrait": "An elf guard captain in sun-gold mail.",
+        "canon": "S",
+        "definedBy": "Gala tree (zin_gala_recruit)"
+      },
+      {
+        "id": "zin_gala_sulestien",
+        "name": "Sulestien, Master of the King's Ships",
+        "given": "Sulestien",
+        "office": "Master of the King's Ships",
+        "gender": "male",
+        "people": "elves",
+        "type": "navy_leader",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 3,
+          "maneuvering": 4,
+          "coordination": 3
+        },
+        "traits": [
+          "blue_water_expert"
+        ],
+        "role": "Commands the court's white ships, the fastest in the south.",
+        "portrait": "An elf captain in sea-white.",
+        "canon": "S",
+        "definedBy": "Gala tree (zin_gala_recruit)"
+      }
+    ],
+    "figures": [
+      {
+        "id": "zin_gala_caloth",
+        "name": "Caloth of the Mirror",
+        "given": "Caloth",
+        "office": "Reader of the Mirror of First Rain",
+        "gender": "male",
+        "people": "elves",
+        "traits": [
+          "zin_trait_keeper_of_the_mirror"
+        ],
+        "role": "Gala's named wizard, who has kept the spring since before the Fourth Age and reads it for the king; a reading costs his days of sleep, and he does not explain what he reads.",
+        "portrait": "A pale elf-man with water-dark eyes beside a still spring.",
+        "canon": "P",
+        "definedBy": "magic_and_wizards.md 4.5 (proposed practitioner)",
+        "recruit": "Story figure of the Mirror Vigil for events; Heveneya holds the advisor seat. The owner may wish to merge the two.",
+        "note": "What the Mirror shows is belief (V18) and is never stated as fact."
+      }
+    ]
+  },
+  {
+    "tag": "LIG",
+    "key": "lands_of_light",
+    "name": "The Lands of Light",
+    "stance": "zin_temple_sanctuary",
+    "court": "standard",
+    "ruler": {
+      "id": "LIG_zin_ruler",
+      "name": "Radiant Speaker Salin of Eldoga",
+      "given": "Salin",
+      "house": "of Eldoga",
+      "title": {
+        "native": null,
+        "english": "Radiant Speaker"
+      },
+      "gender": "male",
+      "people": "sun_elves",
+      "stance": "zin_temple_sanctuary",
+      "traits": [
+        "zin_trait_radiant_speaker",
+        "zin_trait_sanctuary_speaker"
+      ],
+      "bio": "Salin of Eldoga was chosen Radiant Speaker by the sanctuaries and will serve until he lays the office down, and he chairs the Noon Council of the Sunhot realms. He leads the eastern lowland and the Sun Grasslands, the largest realm of the region, peaceful and prosperous, where the elves of the Light are few among a great many Sunfolk farmers. Since the pirates of the Bright Sea raided the grassland coast, the Radiant Speaker must ask the villages for every levy, and the villages may refuse; Salin has never yet had to ask.",
+      "portrait": {
+        "appearance": "A tall, gold-skinned elf with bright amber eyes and a serene, sunlit face; no visible age.",
+        "dress": "White and gold sanctuary robes, a sunburst collar of beaten gold, an open hand raised in greeting.",
+        "colours": "Sun gold (#e0a02a), noon white (#f2e6c4), clay red (#b04a2a)."
+      },
+      "canon": "H",
+      "formerName": "Radiant Speaker Soyan (characters spec; superseded by the histories)",
+      "note": "His name is one letter from the sanctuary of Sali inside his realm; kept as the histories name him. See the owner questions."
+    },
+    "heir": {
+      "note": "No heir: the sanctuaries choose the next Radiant Speaker when the present one lays the office down.",
+      "succession": "Elective (the sanctuaries)."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_the_lands_of_light_elang",
+        "name": "Elang of the Villages",
+        "given": "Elang",
+        "office": "Speaker of the Sunfolk villages",
+        "gender": "male",
+        "people": "men",
+        "born": 6766,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "A Sunfolk village elder who speaks for the villages that must be asked for the levies, and who reminds the Radiant Speaker that they may say no.",
+        "portrait": "A sun-browned farmer-man with a staff of woven grass.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_the_lands_of_light_helang",
+        "name": "Helang of the Sanctuary Roads",
+        "given": "Helang",
+        "office": "Keeper of the Sanctuary Roads",
+        "gender": "male",
+        "people": "sun_elves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Keeps the sanctuary roads open for the pilgrims and the Noon Council's couriers.",
+        "portrait": "A tall elf in a white travelling cloak with a sun-staff.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_the_lands_of_light_elan",
+        "name": "Elan, Clerk of the Noon Council",
+        "given": "Elan",
+        "office": "Clerk of the Noon Council",
+        "gender": "male",
+        "people": "sun_elves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_trait_lawspeaker"
+        ],
+        "role": "Keeps the council's rolls of quarrels settled, including the weaving contest that both Elvana and Igara walked out of.",
+        "portrait": "An elf-man with a scroll of the council and a reed pen.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_the_lands_of_light_poyan",
+        "name": "Poyan of the Sun Guard",
+        "given": "Poyan",
+        "office": "Captain of the Sun Guard",
+        "gender": "male",
+        "people": "sun_elves",
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 2,
+          "defense": 4,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "desert_fox",
+          "defensive_doctrine"
+        ],
+        "role": "Commands the tall elven guards of the sanctuaries, who have not fought since the pirates of the Bright Sea.",
+        "portrait": "A very tall elf guard in gilded scale with a long spear.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_the_lands_of_light_hele",
+        "name": "Hele of the Grasslands",
+        "given": "Hele",
+        "office": "Captain of the Grassland Levies",
+        "gender": "male",
+        "people": "men",
+        "born": 6776,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "organizer"
+        ],
+        "role": "A Sunfolk man who leads the grassland levies when the villages agree to send them.",
+        "portrait": "A Sunfolk man with a spear and a sun-bleached cloak.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "IGA",
+    "key": "igara",
+    "name": "Igara",
+    "stance": "zin_temple_sanctuary",
+    "court": "standard",
+    "ruler": {
+      "id": "IGA_zin_ruler",
+      "name": "Speaker Ranin of Repgin",
+      "given": "Ranin",
+      "house": "of Repgin",
+      "title": {
+        "native": null,
+        "english": "Speaker of Igara"
+      },
+      "gender": "male",
+      "people": "sun_elves",
+      "stance": "zin_temple_sanctuary",
+      "traits": [
+        "zin_trait_sanctuary_speaker",
+        "zin_trait_war_party"
+      ],
+      "bio": "Ranin was chosen Speaker by the sanctuary of Repgin, keeper of the shrine of the shallows, and he answers every petition of Elvana with two of his own. Igara is the smallest sanctuary realm, proud of its shrine and its sun-cranes, and it measures its standing at the Noon Council by how often it can outvote Elvana. The only time the two have ever agreed was when the council judged their weavings equal and both Speakers walked out together.",
+      "portrait": {
+        "appearance": "A tall, sharp-featured gold-skinned elf with a stubborn chin and bright eyes; no visible age.",
+        "dress": "White robes edged with crane-grey, a shrine-key of gold, a stack of petitions under one arm.",
+        "colours": "Terrace gold (#d89a2a), noon white (#f2e6c4), clay red (#a8452a)."
+      },
+      "canon": "P",
+      "formerName": "Igan (named after the realm; renamed under the place-name rule)"
+    },
+    "heir": {
+      "note": "No heir: the sanctuary of Repgin chooses each Speaker.",
+      "succession": "Elective (the sanctuary of Repgin)."
+    },
+    "advisors": [
+      {
+        "id": "zin_igara_shrine",
+        "name": "Elan of the Shallows",
+        "given": "Elan",
+        "office": "Keeper of the Shrine of the Shallows",
+        "gender": "male",
+        "people": "sun_elves",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_high_priest"
+        ],
+        "role": "Keeps the shrine of the shallows and its cranes, which he calls the shrine's birds and not Elvana's.",
+        "portrait": "An elf-man feeding a sun-crane in the reeds.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_igara_petitions",
+        "name": "Helin the Petition-Writer",
+        "given": "Helin",
+        "office": "Writer of Petitions",
+        "gender": "male",
+        "people": "sun_elves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_trait_lawspeaker"
+        ],
+        "role": "Writes Igara's petitions to the Noon Council, two for every one of Elvana's.",
+        "portrait": "An elf with ink on his fingers and a basket of scrolls.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_igara_cranes",
+        "name": "Yungi the Crane-Keeper",
+        "given": "Yungi",
+        "office": "Keeper of the Sun-Cranes",
+        "gender": "male",
+        "people": "sun_elves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Counts the sun-cranes every spring and tells the council how many of them nested on Igara's side.",
+        "portrait": "An old elf among tall grey cranes.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_igara_guard",
+        "name": "Sengan of the Shrine Guard",
+        "given": "Sengan",
+        "office": "Captain of the Shrine Guard",
+        "gender": "male",
+        "people": "sun_elves",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine"
+        ],
+        "role": "Commands the few tall guards of the shrine.",
+        "portrait": "A tall elf guard with a crane-feathered spear.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_igara_levy",
+        "name": "Elang of the Lake Levy",
+        "given": "Elang",
+        "office": "Captain of the Lake Levy",
+        "gender": "male",
+        "people": "men",
+        "born": 6783,
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "organizer"
+        ],
+        "role": "A Sunfolk captain of the levy of the Sun Lake shore.",
+        "portrait": "A Sunfolk man with a reed shield.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "YEN",
+    "key": "yeni_alang",
+    "name": "Yeni Alang",
+    "stance": "zin_temple_sanctuary",
+    "court": "standard",
+    "ruler": {
+      "id": "YEN_zin_ruler",
+      "name": "Eldest Watcher Wenang of Sudoni",
+      "given": "Wenang",
+      "house": "of Sudoni",
+      "title": {
+        "native": null,
+        "english": "Eldest Watcher of the Roll of Wings"
+      },
+      "gender": "male",
+      "people": "sun_elves",
+      "stance": "zin_temple_sanctuary",
+      "traits": [
+        "zin_trait_sanctuary_speaker",
+        "zin_trait_elder_memory"
+      ],
+      "bio": "Wenang is Eldest Watcher of Sudoni and keeps the Roll of Wings, the record of every sighting of angels over the western terraces, with the hour, the weather and the watcher's name. Yeni Alang is a quiet house that farms, sings and watches, and it adds a line to the Roll a few times in a good year. When no watcher saw wings for a whole year the house fasted until the next spring, and the Sunfolk of the terraces still count a sighting as a blessing on the harvest.",
+      "portrait": {
+        "appearance": "A tall, slender gold-skinned elf with far-seeing grey eyes, always looking up; no visible age.",
+        "dress": "Pale sky-blue robes over white, the bound Roll of Wings at his side, a reed pen behind the ear.",
+        "colours": "Terrace gold (#d89a2a), noon white (#f2e6c4), clay red (#a8452a)."
+      },
+      "canon": "H"
+    },
+    "heir": {
+      "note": "No heir: the house is led by its eldest watcher.",
+      "succession": "By age among the watchers."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_heaven_roll",
+        "name": "Elan, Keeper of the Roll",
+        "given": "Elan",
+        "office": "Keeper of the Roll of Wings",
+        "gender": "male",
+        "people": "sun_elves",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_sage"
+        ],
+        "role": "Copies each sighting into the Roll and checks the watcher's account against the weather.",
+        "portrait": "An elf-man bent over a great book with a sky-blue cover.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_heaven_terraces",
+        "name": "Ranga of the Terraces",
+        "given": "Ranga",
+        "office": "Elder of the terrace-farmers",
+        "gender": "male",
+        "people": "men",
+        "born": 6763,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Speaks for the Sunfolk terrace-farmers and their harvest, which a sighting is said to bless.",
+        "portrait": "A Sunfolk farmer with a hoe and a sun-hat.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_heaven_watch",
+        "name": "Elang of the High Watch",
+        "given": "Elang",
+        "office": "Captain of the High Watch",
+        "gender": "male",
+        "people": "sun_elves",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_warden_of_beacons"
+        ],
+        "role": "Keeps the watch-posts on the highest terraces, where the watchers sit through the still days.",
+        "portrait": "An elf seated on a high terrace with his face to the sky.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_heaven_guard",
+        "name": "Elin of Sudoni",
+        "given": "Elin",
+        "office": "Captain of the Sudoni Guard",
+        "gender": "male",
+        "people": "sun_elves",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "trait_mountaineer"
+        ],
+        "role": "Commands the guards of the terraces.",
+        "portrait": "A tall elf guard on a terrace stair.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_heaven_levy",
+        "name": "Hele of the Terrace Levy",
+        "given": "Hele",
+        "office": "Captain of the Terrace Levy",
+        "gender": "male",
+        "people": "men",
+        "born": 6779,
+        "type": "corps_commander",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "hill_fighter"
+        ],
+        "role": "A Sunfolk captain of the terrace levy.",
+        "portrait": "A Sunfolk man with a sling on a stepped field.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "TOR",
+    "key": "tor_luni",
+    "name": "Tor Luni",
+    "stance": "zin_temple_sanctuary",
+    "court": "standard",
+    "ruler": {
+      "id": "TOR_zin_ruler",
+      "name": "Keeper Tangin of Wefolen",
+      "given": "Tangin",
+      "house": "of Wefolen",
+      "title": {
+        "native": null,
+        "english": "Keeper of the Stones"
+      },
+      "gender": "male",
+      "people": "sun_elves",
+      "stance": "zin_temple_sanctuary",
+      "traits": [
+        "zin_trait_sanctuary_speaker",
+        "zin_trait_guild_master"
+      ],
+      "bio": "Tangin is Keeper of the Stones of Tor Luni and decides what may be cut, in a sanctuary that quarries the white stone of half the realms of the region and leaves its standing stones uncut. Since a Keeper once ordered a block cut from the foot of a standing stone and the chisels broke, no Keeper has given that order again, and Tangin has no intention of being the second. He receives the pilgrims who come by sea to look out over the Sea of Gods from the high places by Wefolen.",
+      "portrait": {
+        "appearance": "A broad, strong-handed gold-skinned elf with white stone-dust in his hair; no visible age.",
+        "dress": "A quarry-keeper's pale robe tied at the waist, a mallet of white stone, a pilgrim's sun-token.",
+        "colours": "Terrace gold (#d89a2a), noon white (#f2e6c4), clay red (#a8452a)."
+      },
+      "canon": "H"
+    },
+    "heir": {
+      "note": "No heir: the sanctuary chooses its Keeper of the Stones.",
+      "succession": "Elective (the sanctuary)."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_godland_hele",
+        "name": "Hele of the Noon",
+        "given": "Hele",
+        "office": "Sanctuary-Warden of the Sea of Gods",
+        "gender": "male",
+        "people": "sun_elves",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_sun_healer"
+        ],
+        "role": "Tor Luni's named wizard, a sanctuary-warden who heals with warmth and keeps lamps of gathered sun for night surgery; he grows cold and sick when he gives too much.",
+        "portrait": "An elf-man in white holding a lamp that glows like noon.",
+        "canon": "P",
+        "definedBy": "magic_and_wizards.md 4.5 (proposed practitioner; at Godland, the former label of Tor Luni)"
+      },
+      {
+        "id": "zin_regional_godland_quarry",
+        "name": "Elang, Master of the Quarries",
+        "given": "Elang",
+        "office": "Master of the Quarries",
+        "gender": "male",
+        "people": "sun_elves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Runs the white-stone quarries and the four small quarry-sanctuaries that joined Tor Luni.",
+        "portrait": "An elf-man with a measuring cord and white dust on his arms.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_godland_stones",
+        "name": "Lovang of the Standing Stones",
+        "given": "Lovang",
+        "office": "Keeper of the Standing Stones",
+        "gender": "male",
+        "people": "sun_elves",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_high_priest"
+        ],
+        "role": "Keeps the standing stones uncut and the pilgrims' paths among them.",
+        "portrait": "An old elf beside a tall white standing stone.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_godland_guard",
+        "name": "Hengin of the Quarry Guard",
+        "given": "Hengin",
+        "office": "Captain of the Quarry Guard",
+        "gender": "male",
+        "people": "sun_elves",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "trait_mountaineer"
+        ],
+        "role": "Commands the guards of the high places.",
+        "portrait": "A tall elf with a stone-headed spear.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_godland_boats",
+        "name": "Heng of the Pilgrim Boats",
+        "given": "Heng",
+        "office": "Captain of the Pilgrim Boats",
+        "gender": "male",
+        "people": "men",
+        "born": 6780,
+        "type": "navy_leader",
+        "skill": {
+          "level": 1,
+          "attack": 1,
+          "defense": 2,
+          "maneuvering": 3,
+          "coordination": 2
+        },
+        "traits": [
+          "green_water_expert"
+        ],
+        "role": "A Sunfolk fisher-captain who brings the sea pilgrims to the high places and takes them home again.",
+        "portrait": "A Sunfolk man at the steering oar of a white boat.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "GOO",
+    "key": "goodin",
+    "name": "Goodin",
+    "stance": "zin_wild_freeholds",
+    "court": "standard",
+    "ruler": {
+      "id": "GOO_zin_ruler",
+      "name": "Senan of Elgagen",
+      "given": "Senan",
+      "house": "of Elgagen",
+      "title": {
+        "native": null,
+        "english": "Elder of the Guest-Towns"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6764,
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_elected_speaker",
+        "zin_trait_war_party"
+      ],
+      "bio": "Senan is a farmer's son who became spokesman of the guest-towns of Goodin by settling a water quarrel without a single steading leaving the moot. He speaks for the Sunfolk of the western grass, with Goodton and Guuden, and his is the only realm of the Lands of the Sun that raises levies freely, which makes it the strongest arm the Noon Council has. Goodin sits at the council only as a guest, and Senan means to ask for a full seat before he dies; he has not yet decided how.",
+      "portrait": {
+        "appearance": "A tall, sun-browned Sunfolk man with a broad weathered face and grey-streaked hair.",
+        "dress": "A plain farmer's tunic and a guest-town elder's yellow sash, a staff of grassland oak.",
+        "colours": "Grass gold (#e0b23a), field green (#5a8a4a), straw (#f2e6b8)."
+      },
+      "canon": "H"
+    },
+    "heir": {
+      "note": "No heir: the guest-towns choose their elders, and the elders one to speak for them.",
+      "succession": "Elective (the elders of the guest-towns)."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_goodin_goodton",
+        "name": "Elan of Goodton",
+        "given": "Elan",
+        "office": "Elder of Goodton",
+        "gender": "male",
+        "people": "men",
+        "born": 6767,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Elder of the steadings of Goodton, which joined the guest-towns and still likes its own way.",
+        "portrait": "A grey-haired farmer-man with a yellow sash.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_goodin_levy",
+        "name": "Rangin, Master of the Levy",
+        "given": "Rangin",
+        "office": "Master of the Levy",
+        "gender": "male",
+        "people": "men",
+        "born": 6772,
+        "slot": "army_chief",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Raises the levies of the western grass, which come when they are called.",
+        "portrait": "A broad farmer with a spear and a horn.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_goodin_reckoner",
+        "name": "Hele the Reckoner",
+        "given": "Hele",
+        "office": "Keeper of the Taveron",
+        "gender": "male",
+        "people": "men",
+        "born": 6760,
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_high_priest"
+        ],
+        "role": "Keeps the Taveron for the guest-towns and the wells the council granted every steading.",
+        "portrait": "An old man with a calendar-cord of twelve knots and a lamp.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_goodin_captain",
+        "name": "Captain Hengan of the Grass",
+        "given": "Hengan",
+        "office": "Captain of the Grassland Levies",
+        "gender": "male",
+        "people": "men",
+        "born": 6769,
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 2,
+          "planning": 3,
+          "logistics": 3
+        },
+        "traits": [
+          "organizer",
+          "career_officer"
+        ],
+        "role": "Leads the Sunfolk levies of the western grass, the only host in the region raised without asking twice.",
+        "portrait": "A tall Sunfolk captain with a long spear and a yellow sash.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_goodin_guuden",
+        "name": "Heli of Guuden",
+        "given": "Heli",
+        "office": "Captain of the Guuden Bows",
+        "gender": "male",
+        "people": "men",
+        "born": 6782,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "ranger"
+        ],
+        "role": "Leads the bowmen of Guuden.",
+        "portrait": "A Sunfolk archer with a grass-woven quiver.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "GOF",
+    "key": "god_forest",
+    "name": "God Forest",
+    "stance": "zin_wild_seclusion",
+    "stanceNote": "No row in countries.csv; a closed wood whose keepers decline the Noon Council reads as Seclusion. Owner to confirm.",
+    "court": "open",
+    "ruler": {
+      "id": "GOF_zin_ruler",
+      "name": "The Keepers of the God Forest",
+      "house": "the Keepers' household",
+      "title": {
+        "native": null,
+        "english": "the Keepers' Household"
+      },
+      "gender": "none",
+      "people": "elves",
+      "stance": "zin_wild_seclusion",
+      "traits": [
+        "zin_trait_secluded_eldest",
+        "zin_trait_unknown_counsel"
+      ],
+      "bio": "A small household of secluded elves keeps the God Forest, and no ruler of it is named; the Keepers speak to outsiders only through whoever meets them at the wood's edge. They closed the wood to every outsider after Dardan, and when the Noon Council was founded they sent the Radiant Speaker's invitation back tied with a living vine. The Sunhot treat their silence as holy, and the Sunfolk avoid the forest edge after dark.",
+      "portrait": {
+        "appearance": "An emblem, not a figure: a dark wood seen from its edge, a single lantern hung on a branch.",
+        "dress": "None.",
+        "colours": "Forest dark (#1f4a3a), lantern gold (#e8d070), pale light (#f0f0e0)."
+      },
+      "canon": "H",
+      "note": "No Keeper is named and their kin is open (Sunhot, Gala or their own); the leader is an emblem. No advisors or commanders are named for the same reason."
+    },
+    "heir": {
+      "note": "Not applicable: no ruler is named.",
+      "succession": "Open."
+    },
+    "advisors": [],
+    "commanders": [],
+    "figures": [],
+    "notes": "Advisors and commanders stay generated (emblem portraits) until the owner rules on the Keepers' kin."
+  },
+  {
+    "tag": "HLS",
+    "key": "hailasang",
+    "name": "Hailasang",
+    "stance": "zin_wild_freeholds",
+    "stanceNote": "No countries.csv row. A ring of vents, each ruled by its own first-hatched under the oldest law of the coast, so Freeholds.",
+    "court": "standard",
+    "ruler": {
+      "id": "HLS_zin_ruler",
+      "name": "Hearth-Lord Ulthenth Ishenioth",
+      "given": "Ulthenth",
+      "house": "the Ishenioth, a line of the deep fire",
+      "title": {
+        "native": "Ishenithor",
+        "english": "Hearth-Lord of the Slow Vents"
+      },
+      "gender": "male",
+      "people": "nurioth",
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_caravan_master",
+        "zin_trait_treaty_keeper"
+      ],
+      "bio": "Ulthenth hatched nearer the heart of the largest vent under the Good Volcanoes than any Nurioth now living, so by the oldest law of the coast he rules it, and the trading hall beside it with it. He sells the cinder-cloth of the slow vents to the Sunhot sanctuaries and the Goodin boat-folk, and gives his line's embers to nobody but the looms. He deals with the Gala as a neighbour, asks no questions about the Mirror and is asked none, and the arrangement has outlasted every court that tried to improve on it.",
+      "portrait": {
+        "appearance": "A salamander Nurioth with a broad flat head, smooth wet-looking skin mottled red and black, glowing lava-orange cracks along the cheeks, frilled orange gills and round ember eyes in a suspicious squint.",
+        "dress": "A dark circlet and a charcoal mantle of cinder-cloth.",
+        "colours": "Ember orange (#d0602a), pool blue (#3a7a9a), ash-garden green (#5a7046)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_hailasang_sketenth",
+      "name": "Sketenth Feskitush",
+      "given": "Sketenth",
+      "house": "the Feskitush, a line of the shore stones",
+      "office": "Keeper of the Loom-Embers",
+      "gender": "male",
+      "people": "nurioth",
+      "role": "Lays the embers in the shuttle boxes of the cinder-cloth looms, and hatched nearest the heart of the second vent of the ring.",
+      "succession": "By the vent-rule the one who hatched nearest the heart of a vent rules it, and the realm follows the first-hatched of the largest vent.",
+      "portrait": "A salamander Nurioth with charcoal skin mottled orange, frilled orange gills and lava cracks on the cheeks, in a dark high-collared coat.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_hailasang_kothun",
+        "name": "Kothun the Weaver",
+        "given": "Kothun",
+        "office": "Master of the Cinder-Looms",
+        "gender": "male",
+        "people": "nurioth",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Keeps the looms where the cloth that holds its warmth for a season is woven, and the tally of everyone who has bought it.",
+        "portrait": "A Nurioth with orange and black mottled skin and a bolt of dark cloth glowing faintly at the edges.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_hailasang_toskioth",
+        "name": "Toskioth Ash-Warden",
+        "given": "Toskioth",
+        "office": "Ash-Warden of the Vents",
+        "gender": "male",
+        "people": "nurioth",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Watches the slow vents and the warm pools where the young hatch, and is the first to say when a vent breathes harder than it should.",
+        "portrait": "A Nurioth with dark red skin spotted black and soot on the brow, looking down into a pool.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_hailasang_ukonenth",
+        "name": "Ukonenth of the Trading Hall",
+        "given": "Ukonenth",
+        "office": "Keeper of the Trading Hall",
+        "gender": "male",
+        "people": "nurioth",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Receives the buyers of the Sunhot sanctuaries and the Gala's neighbours at the trading hall, and asks them nothing about anything.",
+        "portrait": "A Nurioth with torn frilled gills and a stern stare, in a dark high-collared coat.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_hailasang_ferkenth",
+        "name": "Ferkenth Lava-Walker",
+        "given": "Ferkenth",
+        "office": "Captain of the Lava Paths",
+        "gender": "male",
+        "people": "nurioth",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "trait_mountaineer",
+          "desert_fox"
+        ],
+        "role": "Leads the warriors of the vents along the lava paths, where heat that would stop an army is home ground.",
+        "portrait": "A Nurioth on cracked black rock with orange light rising from the cracks.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_hailasang_nithos",
+        "name": "Nithos the Kindled",
+        "given": "Nithos",
+        "office": "Warden of the Ring",
+        "gender": "male",
+        "people": "nurioth",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine",
+          "hill_fighter"
+        ],
+        "role": "Holds the ring of vents under the two quiet volcanoes, and keeps a watch for the day that either of them wakes.",
+        "portrait": "A Nurioth with charcoal skin and frilled gills, gazing up at a quiet volcano.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "ALN",
+    "key": "alangsol",
+    "name": "Alangsol",
+    "stance": "zin_wild_clans",
+    "stanceNote": "No countries.csv row. The riders of the eyrie choose their Eyrie-Lord from the oldest bonded pairs, so Clan Moot; its bond to the Gala is the vassal behaviour (V GAA), not the stance.",
+    "court": "standard",
+    "ruler": {
+      "id": "ALN_zin_ruler",
+      "name": "Eyrie-Lord Khadiluz Durnbaaz",
+      "given": "Khadiluz",
+      "house": "the Durnbaaz, named for their first roc",
+      "title": {
+        "native": "Baaruz",
+        "english": "Eyrie-Lord of Alangsol"
+      },
+      "gender": "male",
+      "people": "baazir",
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_horse_lord",
+        "zin_trait_treaty_keeper"
+      ],
+      "bio": "Khadiluz and his raabaaz are the oldest bonded pair of the eyrie of Alangsol, so its riders chose him Eyrie-Lord, and neither he nor the bird has taken another since the egg. He keeps the pledge of the dry year, when an Eyrie-Lord set an empty perch beside the Mirror after the eyrie's birds took the white hinds of the Gala's hills, and no bird of his has touched a deer of the court's land. The Gala's ships carry his grain and its keepers heal his birds, and in return his riders scout the mountains and the sea for the court and carry its letters where no boat can go.",
+      "portrait": {
+        "appearance": "An eagle-headed Baazir with a fierce raptor head of windblown white feathers above brown, a hooked gold beak and hard amber eyes under a grim brow.",
+        "dress": "A cloak of brown roc feathers, a riding harness hung with bronze, bone and shell charms, and a roc feather as long as a spear lying across the lower edge.",
+        "colours": "Sky blue (#6aa0c8), saddle brown (#6a4a2a), cord pale (#e6dcc6)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_alangsol_irulaaz",
+      "name": "Irulaaz daa Bulan",
+      "given": "Irulaaz",
+      "office": "Master of the Eyrie",
+      "gender": "male",
+      "people": "baazir",
+      "role": "Rides the second-oldest bonded bird of the eyrie and keeps its perches, its eggs and the grain that the Gala's ships bring up.",
+      "succession": "The riders of an eyrie choose their Eyrie-Lord from the oldest bonded pairs; a rider who loses his bird walks for the rest of his life, and walks out of the choosing.",
+      "portrait": "An eagle-headed Baazir with golden-brown feathers, a bronze-banded hooked beak and amber eyes, in a leather harness.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_alangsol_luzanad",
+        "name": "Luzanad the Wind-Speaker",
+        "given": "Luzanad",
+        "office": "Wind-Speaker of the Eyrie",
+        "gender": "male",
+        "people": "baazir",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_star_reader"
+        ],
+        "role": "Reads the winds over the Sun Mountains and the sea, and tells the riders which way to fly and when to stay on the perch.",
+        "portrait": "An eagle-headed Baazir with grey-brown streaked feathers and a chipped beak, facing into the wind.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_alangsol_dalanir",
+        "name": "Dalanir Sky-Scout",
+        "given": "Dalanir",
+        "office": "First of the Sky-Scouts",
+        "gender": "male",
+        "people": "baazir",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_master_of_scouts"
+        ],
+        "role": "Leads the riders who scout the passes and the sea for the Gala's court, and comes back with what he saw and nothing that he guessed.",
+        "portrait": "An eagle-headed Baazir with a white head and a hooked yellow beak, in a dark harness.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_alangsol_zadirbaaz",
+        "name": "Zadirbaaz the Letter-Bearer",
+        "given": "Zadirbaaz",
+        "office": "Bearer of the Court's Letters",
+        "gender": "male",
+        "people": "baazir",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Carries the Gala court's letters where no boat can go, and once flew one over the Sun Mountains between dawn and dusk.",
+        "portrait": "An eagle-headed Baazir with a sealed letter-case strapped to his harness.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_alangsol_sarunaaz",
+        "name": "Sarunaaz of the High Wind",
+        "given": "Sarunaaz",
+        "office": "Captain of the Riders",
+        "gender": "male",
+        "people": "baazir",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "cavalry_leader",
+          "bold"
+        ],
+        "role": "Leads the riders of Alangsol in the air over the passes, and once scattered a raiding party's horses by flying low over them until they bolted.",
+        "portrait": "An eagle-headed Baazir with a roc feather and a lance across his saddle.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_alangsol_azhelun",
+        "name": "Azhelun the Perch-Keeper",
+        "given": "Azhelun",
+        "office": "Warden of the Passes",
+        "gender": "male",
+        "people": "baazir",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "trait_mountaineer",
+          "hill_fighter"
+        ],
+        "role": "Holds the passes of the Sun Mountains below the eyries, where an enemy is seen a day before he arrives.",
+        "portrait": "An eagle-headed Baazir with grey-brown feathers standing on a mountain perch.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "YAI",
+    "key": "yailanga",
+    "name": "Yailanga",
+    "stance": "zin_wild_clans",
+    "stanceNote": "No countries.csv row. The herds meet at the spring grazing and follow the herd whose lead mare has led the longest season, so Clan Moot.",
+    "court": "standard",
+    "ruler": {
+      "id": "YAI_zin_ruler",
+      "name": "Herd-Lord Thelire Lorneroth",
+      "given": "Thelire",
+      "house": "the Lorneroth herd-line",
+      "title": {
+        "native": "Ishasarothe",
+        "english": "Herd-Lord of the Western Grass"
+      },
+      "gender": "male",
+      "people": "esiroth",
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_horse_lord",
+        "zin_trait_refuser_of_crowns"
+      ],
+      "bio": "Thelire speaks for the herd whose lead mare has led the longest season on the western Sun Grasslands, so when the herds of Yailanga meet at the spring grazing it is his word they wait for. He holds that no fence holds a herd and no herd fences the grass, and every autumn his riders pull up the Goodin posts, drive off the cattle and trample the barley without killing anyone, which he regards as patience. He takes the Sunhot sanctuaries' payment to ride around their fields, and he has sold his lances to no prince, since no prince has promised him grass.",
+      "portrait": {
+        "appearance": "A horse-bodied Esiroth with a long grey dappled horse face, large horse ears and flared nostrils, a long black braided mane strung with bone beads and ochre stripes painted on the cheeks, set on a bare, muscular dappled chest and shoulders.",
+        "dress": "A single bronze circlet across the brow and nothing else above the waist.",
+        "colours": "Grass green (#6a9a40), bell bronze (#b07a3a), strap brown (#5a3a22)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_yailanga_tesire",
+      "name": "Tesire Hasiresi",
+      "given": "Tesire",
+      "house": "the Hasiresi herd-line",
+      "office": "Rider of the Bell",
+      "gender": "male",
+      "people": "esiroth",
+      "role": "Rides at the head of the spring march beside the lead mare's bell, and leads the autumn raids on the fences when Thelire stays with the herds.",
+      "succession": "The herds follow the herd whose lead mare has led the longest season, and its rider speaks for them all at the spring grazing.",
+      "portrait": "A horse-headed rider with a rust-red mane tied in a tail, ochre cheek stripes and a bare muscular chest.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_yailanga_sarihroth",
+        "name": "Sarihroth the Herd-Singer",
+        "given": "Sarihroth",
+        "office": "First of the Herd-Singers",
+        "gender": "male",
+        "people": "esiroth",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_star_reader"
+        ],
+        "role": "Leads the herd-singers who know by the sound of the bell in the dark which way the grass has gone, and buries the dead standing, facing the next pasture.",
+        "portrait": "A horse-headed rider with a white dust-streaked mane and a scarred nose.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_yailanga_lorire",
+        "name": "Lorire Hoof-Elder",
+        "given": "Lorire",
+        "office": "Hoof-Elder of the Spring Grazing",
+        "gender": "male",
+        "people": "esiroth",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_elder"
+        ],
+        "role": "Keeps the lanes between the herds and settles which herd grazes where at the spring meeting.",
+        "portrait": "An old horse-headed rider with a grey dappled face and a braided black mane with bone beads.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_yailanga_estath",
+        "name": "Estath Toll-Rider",
+        "given": "Estath",
+        "office": "Rider to the Sanctuaries",
+        "gender": "male",
+        "people": "esiroth",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Collects the payment of the Sunhot sanctuaries for riding around their fields, and counts it in barley, which the herds prefer.",
+        "portrait": "A horse-headed rider with a torn ear and saddlebags of barley.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_yailanga_rasheth",
+        "name": "Rasheth the Fence-Breaker",
+        "given": "Rasheth",
+        "office": "Captain of the Autumn Raids",
+        "gender": "male",
+        "people": "esiroth",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "cavalry_leader",
+          "trickster"
+        ],
+        "role": "Leads the autumn raids on the farmers' fences, and has pulled up more posts than any rider of the western herds.",
+        "portrait": "A horse-bodied rider with a fence-post hooked on his lance.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_yailanga_nereth",
+        "name": "Nereth of the Long Gallop",
+        "given": "Nereth",
+        "office": "Warden of the Herd Lanes",
+        "gender": "male",
+        "people": "esiroth",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 2,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "cavalry_leader",
+          "organizer"
+        ],
+        "role": "Keeps the lanes between the herds open across the whole of the western grass, and has never once been fenced in.",
+        "portrait": "A horse-bodied rider with a grey mane cut short, at the gallop.",
+        "canon": "P"
+      }
+    ],
+    "figures": [],
+    "notes": "The roots give the realm to whichever lead mare has led the longest season, and the accepted picture is of a male rider, so the ruler is the rider who speaks for that mare's herd."
+  },
+  {
+    "tag": "LAI",
+    "key": "laisura",
+    "name": "Laisura",
+    "stance": "zin_wild_clans",
+    "stanceNote": "No countries.csv row. The summer revel chooses the revel-master, who leads the autumn raids, so Clan Moot.",
+    "court": "standard",
+    "ruler": {
+      "id": "LAI_zin_ruler",
+      "name": "Tyrochi Rochoro",
+      "given": "Tyrochi",
+      "house": "the Rochoro flock",
+      "title": {
+        "native": "Tyoro",
+        "english": "Horn-Elder of the Hot Forest"
+      },
+      "gender": "male",
+      "people": "chorwyn",
+      "stance": "zin_wild_clans",
+      "traits": [
+        "zin_trait_guest_right",
+        "zin_trait_warband_chief"
+      ],
+      "bio": "Tyrochi danced the longest at the summer revel, so he is revel-master of the Hot Forest and will lead the autumn raids on the Goodin vineyards for the wine of the Wine Night. He keeps the woods' guests against all comers, the debtor and the runaway, the girl who will not marry and the sailor who jumped ship, and none of them has ever been given back. He pays for the wine he takes in fruit and feathers, which the farmers accept and do not mention, and he plays a note on the seven pipes with every guest before the guest is fed.",
+      "portrait": {
+        "appearance": "A goat-legged Chorwyn with a long dark goat face, short curved horns, drooping goat ears, slit-pupil eyes and a shaggy black beard, grinning round a clay pipe.",
+        "dress": "A torque of bone, pale stones and a scallop shell over the shaggy fur of the chest.",
+        "colours": "Jungle green (#2f5a2a), thread red (#b03028), reed yellow (#d0b060)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_laisura_chalipo",
+      "name": "Chalipo Pyarlat",
+      "given": "Chalipo",
+      "house": "the Pyarlat flock",
+      "office": "First Piper of the Revel",
+      "gender": "male",
+      "people": "chorwyn",
+      "role": "Cut the fresh reeds for this summer's pipes and danced the second longest at the revel, and the forest expects him to dance the longest next year.",
+      "succession": "The realm follows the one who danced the longest at the summer revel, who is revel-master until the next.",
+      "portrait": "A Chorwyn of the ram-folk with curled ram horns, a curly red fleece beard and a string of bells at the neck.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_laisura_pilyal",
+        "name": "Pilyal Cliff-Warden",
+        "given": "Pilyal",
+        "office": "Cliff-Warden of the Flock",
+        "gender": "male",
+        "people": "chorwyn",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_warden_of_beacons"
+        ],
+        "role": "Watches the edge of the Hot Forest that the Sunhot sanctuaries have never mapped, and knows which paths a stranger can find and which he cannot.",
+        "portrait": "A Chorwyn with short goat horns, a vine-leaf wreath and a knowing smirk.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_laisura_pochato",
+        "name": "Pochato the Guest-Keeper",
+        "given": "Pochato",
+        "office": "Keeper of the Woods' Guests",
+        "gender": "male",
+        "people": "chorwyn",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_trait_pilgrim_steward"
+        ],
+        "role": "Feeds and hides whoever flees into the Hot Forest, and keeps the list of the guests that no king will ever get back.",
+        "portrait": "A grey shaggy goat-faced Chorwyn with a broken, ribboned horn and a long grey goatee.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_laisura_lotipo",
+        "name": "Lotipo Wine-Taker",
+        "given": "Lotipo",
+        "office": "Master of the Wine Night",
+        "gender": "male",
+        "people": "chorwyn",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Plans which cellars on the forest's edge give up their wine for the Wine Night, and what fruit and feathers to leave behind in payment.",
+        "portrait": "A Chorwyn with a curly fleece beard and a wineskin under each arm.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_laisura_pitaroro",
+        "name": "Pitaroro the Red",
+        "given": "Pitaroro",
+        "office": "Leader of the Autumn Raids",
+        "gender": "male",
+        "people": "chorwyn",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 1,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "trickster",
+          "skirmisher"
+        ],
+        "role": "Leads the revellers out of the forest each autumn and back into it before the farmers have found their boots.",
+        "portrait": "A red-bearded Chorwyn with curled ram horns and a set of pipes on a cord.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_laisura_yorlat",
+        "name": "Yorlat the Piper",
+        "given": "Yorlat",
+        "office": "Warden of the Hot Forest",
+        "gender": "male",
+        "people": "chorwyn",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 1
+        },
+        "traits": [
+          "ranger",
+          "ambusher"
+        ],
+        "role": "Holds the jungle that no spear of the sanctuaries has ever entered, since they know it would find only pipers.",
+        "portrait": "A goat-legged Chorwyn in deep jungle shade with pipes at his lips.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "ILM",
+    "key": "ilamola",
+    "name": "Ilamola",
+    "stance": "zin_wild_freeholds",
+    "stanceNote": "No countries.csv row. The largest shell of the shallows keeps the ferry toll under the custom of the shell-folk, so Freeholds.",
+    "court": "standard",
+    "ruler": {
+      "id": "ILM_zin_ruler",
+      "name": "Ekkeq of Rolen's Shell",
+      "given": "Ekkeq",
+      "title": {
+        "native": "Qoraqorrat",
+        "english": "Shell-Warden of the Sun Lake Shallows"
+      },
+      "gender": "none",
+      "people": "meqqar",
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_port_master",
+        "zin_trait_lord_of_the_boats"
+      ],
+      "bio": "Ekkeq wears the largest shell of the Sun Lake shallows, which by the custom of the shell-folk makes the ferry toll its own: salt, hot-lake crabs and Goodin barley all cross the flats on its ferry, and none of it crosses free. It wears a carved wooden bowl now, but still calls itself by the shell before the bowl, which Rolen found and which was the largest the shallows had seen. It has never asked a toll of the keepers of the cranes' shrine, who have never asked one of it, and it lets nobody hunt the cranes of the shallows.",
+      "portrait": {
+        "appearance": "Living steam, flushed rose at its edges and beaded white, housed in a carved wooden bowl, with small bronze bands about its rim and two long glowing hands of vapour raised at its face of beaded condensation.",
+        "dress": "A dark coat hung about the bowl, its collar turned up against the salt wind.",
+        "colours": "Lake teal (#2f7a7a), shell cream (#efe2c6), salt white (#f6f4ee)."
+      },
+      "canon": "P",
+      "note": "The picture is of no clear sex, so the court gives Ekkeq none and the text says \"it\"."
+    },
+    "heir": {
+      "id": "zin_ilamola_teqam",
+      "name": "Teqam Who Carries",
+      "given": "Teqam",
+      "office": "Keeper of the Moult Crossing",
+      "gender": "none",
+      "people": "meqqar",
+      "role": "Carries the shell-less across the flats in the week of the Great Moult, when nobody crosses without being carried, and wears the second-largest shell of the shallows.",
+      "succession": "The largest shell of a shore keeps its toll; when a Meqqar grows into a larger shell than the keeper's, the toll goes with it.",
+      "portrait": "Living steam, flushed rose at its edges and beaded white, housed in a spiral sea-shell, with long amber-lit hands of vapour raised at its face.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_ilamola_qarok",
+        "name": "Qarok Ferry-Master",
+        "given": "Qarok",
+        "office": "Master of the Shallows Ferry",
+        "gender": "none",
+        "people": "meqqar",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Runs the ferry across the shallows between the lake's two coasts, and sets the toll on salt, crabs and barley by the load.",
+        "portrait": "Living steam tinted orange, housed in an earthen pot, a ferry pole held in one hand of vapour.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ilamola_nemeq",
+        "name": "Nemeq Shell-Seller",
+        "given": "Nemeq",
+        "office": "Seller of the Shells of the Dead",
+        "gender": "none",
+        "people": "meqqar",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Sells the shells of the dead that no Meqqar of the shallows has grown into, and only to buyers who promise not to break them.",
+        "portrait": "A weary Sulvaith thinned at one side, beside a stack of empty shells.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ilamola_rakkam",
+        "name": "Rakkam the Pool-Keeper",
+        "given": "Rakkam",
+        "office": "Pool-Keeper of the Moulting Ground",
+        "gender": "none",
+        "people": "meqqar",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Guards the moulting ground and its warm pools, and keeps watch over every Meqqar of the shallows through the week between shells.",
+        "portrait": "Blue-grey living steam housed in a carved bowl, rising from a warm pool.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_ilamola_attor",
+        "name": "Attor the Unbroken",
+        "given": "Attor",
+        "office": "Captain of the Shell-Guard",
+        "gender": "none",
+        "people": "meqqar",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "unyielding_defender"
+        ],
+        "role": "Leads the shell-guard of the moulting ground, who stand in their heaviest borrowed shells round those who have none.",
+        "portrait": "A Sulvaith in a great heavy spiral shell with both hands of vapour raised.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_ilamola_koteq",
+        "name": "Koteq of the Flats",
+        "given": "Koteq",
+        "office": "Warden of the Salt Flats",
+        "gender": "none",
+        "people": "meqqar",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine",
+          "desert_fox"
+        ],
+        "role": "Holds the salt-bright flats where the lake meets the marsh, which an army crosses slowly and in plain sight.",
+        "portrait": "An orange Sulvaith on white salt flats, its vapour raised high.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "SUK",
+    "key": "sukro",
+    "name": "Sukro",
+    "stance": "zin_wild_freeholds",
+    "stanceNote": "No countries.csv row. The master of the hottest forge rules forge-holds that work to commission and fight for no land, so Freeholds.",
+    "court": "standard",
+    "ruler": {
+      "id": "SUK_zin_ruler",
+      "name": "Haaloron of the Hottest Forge",
+      "given": "Haaloron",
+      "title": {
+        "native": "Pyrunoronar",
+        "english": "Master of the Hottest Forge"
+      },
+      "gender": "male",
+      "people": "dunorar",
+      "stance": "zin_wild_freeholds",
+      "traits": [
+        "zin_trait_forge_prince",
+        "zin_trait_hold_lord"
+      ],
+      "bio": "Haaloron keeps the hottest forge of the Sukro Mountains, and by the custom of the range the master of the hottest forge rules it, so the other forge-holds bring him their quarrels along with their iron. He works to commission and keeps the price of every blade in his head, and the Sunhot buy his plough-iron, the Goodin his hooks and nails and the smiths of the mainland his blades. Each Kerun he quenches the oldest blade of the range in the lake water the whole realm carries down, and the realm stands to watch the three white plumes of vapour rise.",
+      "portrait": {
+        "appearance": "A one-eyed forge giant with a single amber eye glowing with forge light under a heavy iron band, a broad flat nose, a massive underbite with lower tusks and rust-brown skin seamed with burn scars, plainly not a man.",
+        "dress": "A scorched leather apron over a bare chest, with a smith at an anvil by his shoulder no taller than his hand.",
+        "colours": "Ash grey (#6e6c68), blade black (#1a1a1c), pool blue (#3a6e9a)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_sukro_heluron",
+      "name": "Heluron of the Second Forge",
+      "given": "Heluron",
+      "office": "Master of the Second Forge",
+      "gender": "male",
+      "people": "dunorar",
+      "role": "Keeps the second-hottest forge of the range and has twice nearly outdone Haaloron's, which the range talks about more than anything else.",
+      "succession": "The master of the hottest forge rules the range; a forge that burns hotter than his makes a new master.",
+      "portrait": "A one-eyed forge giant with a single amber eye in the brow, underbite tusks and a scorched beard, in a leather apron.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_sukro_aeronum",
+        "name": "Aeronum the Forge-Elder",
+        "given": "Aeronum",
+        "office": "Forge-Elder of the Oldest Forge",
+        "gender": "male",
+        "people": "dunorar",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_high_priest"
+        ],
+        "role": "Keeps the oldest forge of the range, lit from a spark of the giants' first quarrel with the mountain, and has never let it go cold.",
+        "portrait": "A one-eyed forge giant with soot-black skin and burn scars, tending a great fire.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_sukro_tarmonos",
+        "name": "Tarmonos Price-Keeper",
+        "given": "Tarmonos",
+        "office": "Keeper of the Commissions",
+        "gender": "male",
+        "people": "dunorar",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_merchant_prince"
+        ],
+        "role": "Holds every commission of the range in his head with its price and its buyer, and has never written one down or forgotten one.",
+        "portrait": "A one-eyed forge giant with a single red-orange eye under a leather brow strap.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_sukro_embaroon",
+        "name": "Embaroon Ore-Breaker",
+        "given": "Embaroon",
+        "office": "Master of the Ore Roads",
+        "gender": "male",
+        "people": "dunorar",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_road_warden"
+        ],
+        "role": "Brings the ore down from the dark rock of the range and the lake water down for the Quenching, and keeps the roads that both travel on.",
+        "portrait": "A one-eyed forge giant with a basket of ore on his back, a tiny figure beside him for scale.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_sukro_galuuron",
+        "name": "Galuuron the Hammer",
+        "given": "Galuuron",
+        "office": "Captain of the Forge-Holds",
+        "gender": "male",
+        "people": "dunorar",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 3,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "trait_mountaineer",
+          "offensive_doctrine"
+        ],
+        "role": "Led the forge-holds in the one war of Sukro anyone remembers, which was fought over a commission that was refused, and still keeps the hammer he fought it with.",
+        "portrait": "A one-eyed forge giant with a hammer the size of a cart.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_sukro_rhumelon",
+        "name": "Rhumelon of the Dark Rock",
+        "given": "Rhumelon",
+        "office": "Warden of the Range",
+        "gender": "male",
+        "people": "dunorar",
+        "type": "field_marshal",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 4,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "hill_fighter",
+          "unyielding_defender"
+        ],
+        "role": "Holds the narrow range between the western jungle and the eastern grass, where an army must climb past every forge to reach the next.",
+        "portrait": "A one-eyed forge giant on a ridge of dark rock.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  }
+]

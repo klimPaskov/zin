@@ -1,0 +1,488 @@
+{
+ "schema": 1,
+ "written": "tools/migrations/roster_migration.mjs",
+ "world": {
+  "cultures": {
+   "added": [
+    "wall_delvers",
+    "west_delvers",
+    "north_delvers",
+    "hearth_folk",
+    "holt_gnomes",
+    "road_warrens",
+    "baelim",
+    "mycid_rings",
+    "kingdom_forest_elves",
+    "roost_keepers",
+    "god_forest_keepers",
+    "vale_folk",
+    "strait_folk",
+    "hilofrim_herders",
+    "teste_valley_folk",
+    "quay_folk",
+    "reindeer_clans",
+    "woqood_sealers",
+    "naamis_sea_crown",
+    "orato_fishers",
+    "miaed_pass_lords",
+    "wahatud_oasis_folk",
+    "king_warrens",
+    "spring_warrens",
+    "ogre_clans",
+    "plateau_soldiery",
+    "cairn_giants",
+    "height_yeti",
+    "nether_houses",
+    "veshazel_court"
+   ],
+   "faiths": [
+    "deep_reckoning",
+    "hearth_table",
+    "full_pot",
+    "road_due",
+    "standing_silence",
+    "pass_vigil",
+    "flood_stair",
+    "pass_fires",
+    "water_share"
+   ],
+   "renames": [
+    "culture isengard_warlords -> melkgard_warlords",
+    "culture windwaith_seafarers -> vindael_seafarers",
+    "culture gunwaith_clans -> gunwyn_clans",
+    "culture wall_folk -> vale_folk",
+    "culture ember_lands_freeholds -> ember_freeholds",
+    "faith stone_vigil -> pass_vigil",
+    "faith river_temples -> flood_stair"
+   ],
+   "dialects": [
+    "gigantic:titanos -> nivaros",
+    "gigantic:hiloron -> hirolon"
+   ],
+   "peopleChanges": [
+    "goblin_warrens.people: orcs -> goblins"
+   ]
+  },
+  "culturesInput": "tools/content/data/world/cultures_new.json stays: the heraldry generator (tools/content/heraldry/build_heraldry.mjs) reads its grammars and renames"
+ },
+ "renames": [],
+ "tags": [],
+ "names": [],
+ "keys": [],
+ "deduped": [],
+ "dropped": [],
+ "unresolved": [
+  {
+   "where": "docs/design/focus/shared_arcanists.json",
+   "ref": "shared_arcanists",
+   "why": "no realm of the roster takes this tree (folded into another tree by the roster)"
+  },
+  {
+   "where": "docs/design/focus/shared_chalgwyn.json",
+   "ref": "shared_chalgwyn",
+   "why": "no realm of the roster takes this tree (folded into another tree by the roster)"
+  },
+  {
+   "where": "docs/design/focus/shared_giant_holds.json",
+   "ref": "shared_giant_holds",
+   "why": "no realm of the roster takes this tree (folded into another tree by the roster)"
+  },
+  {
+   "where": "docs/design/focus/shared_kuthar.json",
+   "ref": "shared_kuthar",
+   "why": "no realm of the roster takes this tree (folded into another tree by the roster)"
+  },
+  {
+   "where": "docs/design/focus/shared_lone_powers.json",
+   "ref": "shared_lone_powers",
+   "why": "no realm of the roster takes this tree (folded into another tree by the roster)"
+  },
+  {
+   "where": "docs/design/focus/shared_nyelith.json",
+   "ref": "shared_nyelith",
+   "why": "no realm of the roster takes this tree (folded into another tree by the roster)"
+  },
+  {
+   "where": "docs/design/focus/shared_orc_warbands.json",
+   "ref": "shared_orc_warbands",
+   "why": "no realm of the roster takes this tree (folded into another tree by the roster)"
+  },
+  {
+   "where": "docs/design/focus/shared_taxum.json",
+   "ref": "shared_taxum",
+   "why": "no realm of the roster takes this tree (folded into another tree by the roster)"
+  },
+  {
+   "where": "docs/design/focus/shared_warrens.json",
+   "ref": "shared_warrens",
+   "why": "no realm of the roster takes this tree (folded into another tree by the roster)"
+  },
+  {
+   "where": "docs/design/focus/shared_yeti_clans.json",
+   "ref": "shared_yeti_clans",
+   "why": "no realm of the roster takes this tree (folded into another tree by the roster)"
+  }
+ ],
+ "focusCountries": [],
+ "special": [],
+ "code": {
+  "tags": [],
+  "names": [],
+  "tests": [
+   {
+    "where": "tools/content/assets.test.mjs:85",
+    "tag": "Y01"
+   },
+   {
+    "where": "tools/content/assets.test.mjs:86",
+    "tag": "Y01"
+   },
+   {
+    "where": "tools/content/assets.test.mjs:152",
+    "tag": "Y0A"
+   },
+   {
+    "where": "tools/content/assets.test.mjs:152",
+    "tag": "Y0A"
+   },
+   {
+    "where": "tools/content/assets.test.mjs:353",
+    "tag": "Y02"
+   },
+   {
+    "where": "tools/content/assets.test.mjs:354",
+    "tag": "Y02"
+   },
+   {
+    "where": "tools/content/assets.test.mjs:359",
+    "tag": "Y09"
+   },
+   {
+    "where": "tools/content/assets.test.mjs:360",
+    "tag": "Y09"
+   },
+   {
+    "where": "tools/content/assets.test.mjs:364",
+    "tag": "Y01"
+   },
+   {
+    "where": "tools/content/assets.test.mjs:365",
+    "tag": "Y01"
+   },
+   {
+    "where": "tools/content/assets.test.mjs:369",
+    "tag": "Y02"
+   },
+   {
+    "where": "tools/content/assets.test.mjs:369",
+    "tag": "Y01"
+   },
+   {
+    "where": "tools/content/assets.test.mjs:371",
+    "tag": "Y01"
+   },
+   {
+    "where": "tools/content/assets.test.mjs:375",
+    "tag": "Y02"
+   },
+   {
+    "where": "tools/content/assets.test.mjs:375",
+    "tag": "Y01"
+   },
+   {
+    "where": "tools/content/assets.test.mjs:381",
+    "tag": "Y02"
+   },
+   {
+    "where": "tools/content/calendar.test.mjs:281",
+    "tag": "Y60"
+   },
+   {
+    "where": "tools/content/calendar.test.mjs:282",
+    "tag": "Y60"
+   },
+   {
+    "where": "tools/content/focus_major_b.test.mjs:178",
+    "name": "Volgan"
+   },
+   {
+    "where": "tools/content/focus_regional_a.test.mjs:23",
+    "name": "Isengard"
+   },
+   {
+    "where": "tools/content/focus_regional_a.test.mjs:25",
+    "name": "Windwaith"
+   },
+   {
+    "where": "tools/content/focus_regional_a.test.mjs:27",
+    "name": "Titanos"
+   },
+   {
+    "where": "tools/content/focus_regional_a.test.mjs:36",
+    "name": "Demon"
+   },
+   {
+    "where": "tools/content/focus_regional_a.test.mjs:247",
+    "name": "Volgan"
+   },
+   {
+    "where": "tools/content/focus_regional_a.test.mjs:272",
+    "name": "Volgan"
+   },
+   {
+    "where": "tools/content/focus_regional_a.test.mjs:273",
+    "name": "Volgan"
+   },
+   {
+    "where": "tools/content/focus_regional_a.test.mjs:461",
+    "name": "Demon"
+   },
+   {
+    "where": "tools/content/focus_regional_b.test.mjs:54",
+    "name": "Gondolin"
+   },
+   {
+    "where": "tools/content/focus_regional_b.test.mjs:54",
+    "name": "Avalon"
+   },
+   {
+    "where": "tools/content/focus_regional_b.test.mjs:55",
+    "name": "Godland"
+   },
+   {
+    "where": "tools/content/focus_regional_b.test.mjs:56",
+    "name": "Hengyang"
+   },
+   {
+    "where": "tools/content/focus_regional_b.test.mjs:56",
+    "name": "Heaven"
+   },
+   {
+    "where": "tools/content/focus_regional_c.test.mjs:30",
+    "name": "The End"
+   },
+   {
+    "where": "tools/content/focus_regional_c.test.mjs:41",
+    "name": "Hiloron"
+   },
+   {
+    "where": "tools/content/focus_regional_c.test.mjs:44",
+    "name": "Asgard"
+   },
+   {
+    "where": "tools/content/focus_shared_a.test.mjs:382",
+    "name": "Volgan"
+   },
+   {
+    "where": "tools/content/focus_shared_a.test.mjs:468",
+    "name": "Volgan"
+   },
+   {
+    "where": "tools/content/focus_shared_a.test.mjs:468",
+    "name": "Zol"
+   },
+   {
+    "where": "tools/content/focus_shared_a.test.mjs:706",
+    "name": "Volgan"
+   },
+   {
+    "where": "tools/content/focus_shared_b.test.mjs:288",
+    "name": "Poyang"
+   },
+   {
+    "where": "tools/content/focus_shared_b.test.mjs:401",
+    "name": "Poyang"
+   },
+   {
+    "where": "tools/content/forces.test.mjs:540",
+    "name": "Yeldenne"
+   },
+   {
+    "where": "tools/content/forces.test.mjs:600",
+    "name": "Yeldenne"
+   },
+   {
+    "where": "tools/content/geography/geography_steps.test.mjs:242",
+    "name": "Asgard"
+   },
+   {
+    "where": "tools/content/geography/geography_steps.test.mjs:248",
+    "name": "Asgard"
+   },
+   {
+    "where": "tools/content/geography/geography_steps.test.mjs:273",
+    "name": "Isengard"
+   },
+   {
+    "where": "tools/content/geography/geography_steps.test.mjs:293",
+    "name": "Asgard"
+   },
+   {
+    "where": "tools/content/geography/geography_steps.test.mjs:317",
+    "name": "Isengard"
+   },
+   {
+    "where": "tools/content/heraldry/build_heraldry.test.mjs:103",
+    "tag": "Y6A"
+   },
+   {
+    "where": "tools/content/heraldry/build_heraldry.test.mjs:321",
+    "tag": "Y0L"
+   },
+   {
+    "where": "tools/content/institutions.test.mjs:154",
+    "name": "Yeldenne"
+   },
+   {
+    "where": "tools/content/names.test.mjs:91",
+    "name": "Titanos"
+   },
+   {
+    "where": "tools/content/names.test.mjs:92",
+    "name": "Titanos"
+   },
+   {
+    "where": "tools/content/names.test.mjs:159",
+    "name": "Volgan"
+   },
+   {
+    "where": "tools/content/names.test.mjs:159",
+    "name": "Zol"
+   },
+   {
+    "where": "tools/content/roster.test.mjs:57",
+    "tag": "Y0L"
+   },
+   {
+    "where": "tools/content/roster.test.mjs:58",
+    "name": "Isengard"
+   },
+   {
+    "where": "tools/content/roster.test.mjs:59",
+    "name": "Tieri"
+   },
+   {
+    "where": "tools/content/roster.test.mjs:60",
+    "name": "Tieri"
+   },
+   {
+    "where": "tools/content/roster.test.mjs:61",
+    "tag": "Y8D"
+   },
+   {
+    "where": "tools/content/roster.test.mjs:62",
+    "name": "Volgan"
+   },
+   {
+    "where": "tools/content/roster.test.mjs:63",
+    "tag": "Y7Y"
+   },
+   {
+    "where": "tools/content/roster.test.mjs:136",
+    "tag": "Y0L"
+   },
+   {
+    "where": "tools/content/roster.test.mjs:137",
+    "tag": "Y01"
+   },
+   {
+    "where": "tools/content/tags.test.mjs:46",
+    "tag": "Y01"
+   },
+   {
+    "where": "tools/content/technologies.test.mjs:23",
+    "name": "Volgan"
+   },
+   {
+    "where": "tools/content/technologies.test.mjs:23",
+    "name": "Zol"
+   },
+   {
+    "where": "tools/content/technologies.test.mjs:109",
+    "name": "Volgan"
+   }
+  ]
+ },
+ "retired": [],
+ "summary": {
+  "files": 1,
+  "world": {
+   "cultures": {
+    "added": [
+     "wall_delvers",
+     "west_delvers",
+     "north_delvers",
+     "hearth_folk",
+     "holt_gnomes",
+     "road_warrens",
+     "baelim",
+     "mycid_rings",
+     "kingdom_forest_elves",
+     "roost_keepers",
+     "god_forest_keepers",
+     "vale_folk",
+     "strait_folk",
+     "hilofrim_herders",
+     "teste_valley_folk",
+     "quay_folk",
+     "reindeer_clans",
+     "woqood_sealers",
+     "naamis_sea_crown",
+     "orato_fishers",
+     "miaed_pass_lords",
+     "wahatud_oasis_folk",
+     "king_warrens",
+     "spring_warrens",
+     "ogre_clans",
+     "plateau_soldiery",
+     "cairn_giants",
+     "height_yeti",
+     "nether_houses",
+     "veshazel_court"
+    ],
+    "faiths": [
+     "deep_reckoning",
+     "hearth_table",
+     "full_pot",
+     "road_due",
+     "standing_silence",
+     "pass_vigil",
+     "flood_stair",
+     "pass_fires",
+     "water_share"
+    ],
+    "renames": [
+     "culture isengard_warlords -> melkgard_warlords",
+     "culture windwaith_seafarers -> vindael_seafarers",
+     "culture gunwaith_clans -> gunwyn_clans",
+     "culture wall_folk -> vale_folk",
+     "culture ember_lands_freeholds -> ember_freeholds",
+     "faith stone_vigil -> pass_vigil",
+     "faith river_temples -> flood_stair"
+    ],
+    "dialects": [
+     "gigantic:titanos -> nivaros",
+     "gigantic:hiloron -> hirolon"
+    ],
+    "peopleChanges": [
+     "goblin_warrens.people: orcs -> goblins"
+    ]
+   },
+   "culturesInput": "tools/content/data/world/cultures_new.json stays: the heraldry generator (tools/content/heraldry/build_heraldry.mjs) reads its grammars and renames"
+  },
+  "idRenames": 0,
+  "tagsMigrated": 0,
+  "namesMigrated": 0,
+  "keysMigrated": 0,
+  "deduped": 0,
+  "dropped": 0,
+  "unresolved": 10,
+  "focusTrees": 0,
+  "special": 0,
+  "codeTags": 0,
+  "codeNames": 0,
+  "testRefs": 68,
+  "retired": [],
+  "byFate": {}
+ }
+}

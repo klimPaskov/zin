@@ -1,0 +1,984 @@
+{
+ "generator": "tools/content/modules/ui_topbar.mjs",
+ "files": [
+  {
+   "out": "gfx/interface/topbar/toolbar/international_market_button.dds",
+   "sources": [
+    "art/source/ui/topbar/k188_plaques_b.png"
+   ],
+   "source": "art/source/ui/topbar/k188_plaques_b.png",
+   "sourceSha256": "3e20b6ab9bf564f4dfc8d595be4eccc7952d39dedd3e31071c9df2197abec08f",
+   "ops": [
+    "plaque column 7 of ui/topbar/k188_plaques_b.png (the black ground reached from the border made transparent, under 40): frame 1 the resting row (1519,109 241 x 203), frame 2 the open row (1518,601 243 x 206)",
+    "each cut to its drawing (trim), resized to 49 x 35 (lanczos3), at 3,3 in the 55 x 41 cell",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "2dc97fd45d49fbd384348ba335051cfc33fa55d03cf357f349315c5fc830989f"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/air.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png",
+    "art/source/ui/topbar/k156_window_button_icons.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 47 x 39 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized)",
+    "the sign: crop 1082,678,1504,1013 of ui/topbar/k156_window_button_icons.png, trim, fit 29 x 29 (contain, lanczos3), centred",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "e942778bdada2fc3f1e4688bd377f3b41039f10ed71de5a83ac33c2b78ba954e"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/alert_amber.dds",
+   "sources": [
+    "art/source/ui/topbar/k156_button_light_and_pips.png"
+   ],
+   "source": "art/source/ui/topbar/k156_button_light_and_pips.png",
+   "sourceSha256": "5a928d9fd68d94fc6692fcebc6a3ce862b301652f3620b152e50bb9daa8aa369",
+   "ops": [
+    "crop 462,63 330 x 145",
+    "resize 64 x 44 (lanczos3)",
+    "alpha from the brightest channel (a light on black)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "6bd92fb09969a669190e7a8a598e747432efe5915fc4c03a63a50d72d02c4f74"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/alert_cap_left.dds",
+   "sources": [
+    "art/source/ui/map_chrome/chrome_e_sheet.png"
+   ],
+   "source": "art/source/ui/map_chrome/chrome_e_sheet.png",
+   "sourceSha256": "2afe52e32a11f7413af31d28b7b48968d8ba99b423f547547e3a4e03eb8fe128",
+   "ops": [
+    "the scroll's roller: crop 1410,58,1491,219, resize 23 x 46 (lanczos3), alpha under 40 cleared, mirrored",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "003f991762b3302dcecfb1367863edb13af4f0765996597762e4940b1a6364b4"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/alert_cap.dds",
+   "sources": [
+    "art/source/ui/map_chrome/chrome_e_sheet.png"
+   ],
+   "source": "art/source/ui/map_chrome/chrome_e_sheet.png",
+   "sourceSha256": "2afe52e32a11f7413af31d28b7b48968d8ba99b423f547547e3a4e03eb8fe128",
+   "ops": [
+    "the scroll's roller: crop 1410,58,1491,219, resize 23 x 46 (lanczos3), alpha under 40 cleared",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "2266277eeaea897ad3e828ec33aa80e78c493b6899cd8ab714de910a096a08ff"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/alert_plank.dds",
+   "sources": [
+    "art/source/ui/map_chrome/chrome_e_sheet.png"
+   ],
+   "source": "art/source/ui/map_chrome/chrome_e_sheet.png",
+   "sourceSha256": "2afe52e32a11f7413af31d28b7b48968d8ba99b423f547547e3a4e03eb8fe128",
+   "ops": [
+    "the scroll's strip: crop 300,58,473,219, resize 49 x 46 (lanczos3), alpha 40 or more made opaque",
+    "its left 24 columns, then the same mirrored: one 48 px tile whose ends meet themselves",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "362696f7cc7025c97f63b742199b0a81a59ea920db8a700ca6be86ad0cf078ae"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/alert_red.dds",
+   "sources": [
+    "art/source/ui/topbar/k156_button_light_and_pips.png"
+   ],
+   "source": "art/source/ui/topbar/k156_button_light_and_pips.png",
+   "sourceSha256": "5a928d9fd68d94fc6692fcebc6a3ce862b301652f3620b152e50bb9daa8aa369",
+   "ops": [
+    "crop 804,26 403 x 208",
+    "resize 64 x 44 (lanczos3)",
+    "alpha from the brightest channel (a light on black)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "cdbd014454f137502f90ac01a7961303238407741df1b44f76fdf4a7a4b0e286"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/army.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png",
+    "art/source/ui/topbar/k156_window_button_icons.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 47 x 39 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized)",
+    "the sign: crop 416,680,680,1012 of ui/topbar/k156_window_button_icons.png, trim, fit 29 x 29 (contain, lanczos3), centred",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "ff78aebf2036ca12e72a9baa976da113a630052e3db0a668325e4d9d1904fd5d"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/bar_end.dds",
+   "sources": [
+    "art/source/ui/topbar/b13_sheet_corner_deep.png",
+    "art/source/ui/topbar/b13_lantern_ring.png",
+    "art/source/ui/topbar/b232_navy_plate.png"
+   ],
+   "source": "art/source/ui/topbar/b13_sheet_corner_deep.png",
+   "sourceSha256": "2363f7b096a6b22a3634fa753a1c1a610ca02981156b4f5ddb7db59de8a1487d",
+   "ops": [
+    "the corner panel (ui/topbar/b224_sheet_corner.png): its left end (crop 25,323,300,675) at 0, 42, its middle (crop 400,323,900,675) stretched to 377, its right end (crop 1100,323,1457,675) at 478, at the scale 0.369",
+    "the date cartouche (ui/topbar/b232_date_cartouche.png): its ends (crops 70,399,330,627 and 1206,399,1466,627) and recess (crop 500,399,1000,627) to 363 x 50 at 312, 0; the navy well (crop 63,337,1470,686 in nine) 212 x 34 at 326, 8; a navy seat (crop 341,137,1190,892) 26 x 30 under each speed arrow at 535 and 639, 10",
+    "the lantern ring: crop 194,39,1329,950 of art/source/ui/topbar/b13_lantern_ring.png, resized to 147 x 118, at 525, 47",
+    "the date well: the navy plate (crop 63,337,1470,686 of ui/topbar/b232_navy_plate.png) cut in nine at 175,60,175,60 px, to 212 px wide",
+    "alpha under 40 cleared",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "1a12df15a7ad9211fab7e2fd3a7f240c77e6562ae20bd6d55e720e0b8141f5ff"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/bar.dds",
+   "sources": [
+    "art/source/ui/topbar/b13_sheet_pieces.png",
+    "art/source/ui/topbar/b1_sheet_tiers.png",
+    "art/source/ui/topbar/b232_value_channel.png",
+    "art/source/ui/topbar/b232_button_channel.png"
+   ],
+   "source": "art/source/ui/topbar/b13_sheet_pieces.png",
+   "sourceSha256": "2f0df31bdb07f495ee551a4016ae70329ebf994049eb5a5a921ab02a3bd2944d",
+   "ops": [
+    "the value channel: its left cap (crop 31,397,140,613), middle (crop 400,397,1000,613, stretched to 686) and right end (crop 1355,397,1505,613) of ui/topbar/b232_value_channel.png, at 200, 6 to 940, 45 px tall",
+    "the button channel: its left cap (crop 28,393,170,631), middle (crop 400,393,1000,631, stretched to 664) and right end (crop 1365,393,1507,631) of ui/topbar/b232_button_channel.png, at 200, 56 to 920, 47 px tall",
+    "housing: its own sprite (housing.dds)",
+    "upper tier: crop 66,43,1471,197, resize 456 x 50, laid 6 times from x 0, every other tile mirrored",
+    "lower tier: crop 66,256,1471,409, resize 551 x 60, laid 5 times from x 0 to 2346 (every other tile mirrored, the last cut short), at y 50",
+    "its end: crop 836,79,1129,359 of ui/topbar/b13_sheet_pieces.png, resize 63 x 60, at x 914 (a boss over the running tier)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "250b2dc91f9562b4b854980a7b2407ca80ccfa2e699169d3f7059af917da16a9"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/construction.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png",
+    "art/source/ui/topbar/k156_window_button_icons.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 47 x 39 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized)",
+    "the sign: crop 328,384,592,648 of ui/topbar/k156_window_button_icons.png, trim, fit 29 x 29 (contain, lanczos3), centred",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "0ae088e87f4da593a7f76a74df787abd289b9c275f40df41bb3ef79af96415fa"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/decisions.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png",
+    "art/source/ui/topbar/k156_window_button_icons.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 47 x 39 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized)",
+    "the sign: crop 20,64,296,332 of ui/topbar/k156_window_button_icons.png, trim, fit 29 x 29 (contain, lanczos3), centred",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "96e0ea85161a2766aac38f61186ed1fe5abe6d0551f09f3486aab40267955b97"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/deployment.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png",
+    "art/source/ui/topbar/k156_window_button_icons.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 47 x 39 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized)",
+    "the sign: crop 912,356,1220,652 of ui/topbar/k156_window_button_icons.png, trim, fit 29 x 29 (contain, lanczos3), centred",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "4dc489183b609a798091c50f5ca9c82c13f8d4aee3fd89ecea9329e064b3663a"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/diplomacy.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png",
+    "art/source/ui/topbar/k156_window_button_icons.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 47 x 39 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized)",
+    "the sign: crop 1268,44,1488,332 of ui/topbar/k156_window_button_icons.png, trim, fit 29 x 29 (contain, lanczos3), centred",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "7893f211a73b71a6da8f08acf3aa2b51a0c2e6455ae5a93f45b68703e6264272"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/divider.dds",
+   "sources": [
+    "art/source/ui/topbar/b13_sheet_pieces.png"
+   ],
+   "source": "art/source/ui/topbar/b13_sheet_pieces.png",
+   "sourceSha256": "2f0df31bdb07f495ee551a4016ae70329ebf994049eb5a5a921ab02a3bd2944d",
+   "ops": [
+    "clear 4 x 4: the value groups stand on plaques"
+   ],
+   "sha256": "47413a90e90e72875c2c1144dadc23b2879db19961a69459b37704a0cc0faad4"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/faction.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png",
+    "art/source/ui/topbar/k156_window_button_icons.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 47 x 39 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized)",
+    "the sign: crop 316,64,636,348 of ui/topbar/k156_window_button_icons.png, trim, fit 29 x 29 (contain, lanczos3), centred",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "be26ff22699e1ef9ec64aa9f8e9c054064bd855bc54caa2be805473d1bcacee0"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/finial_deeds.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png",
+    "art/source/ui/topbar/x10_sheet_e.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 51 x 41 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized)",
+    "the sign: crop 1169,553,1514,860 of ui/topbar/x10_sheet_e.png, trim, fit 36 x 36 (contain, lanczos3), alpha under 40 cleared, centred",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "c66ecc57d13c4f051791a37b7cd179d2080fea74b25842d4da049906e6606f31"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/finial_dismissed.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png",
+    "art/source/ui/topbar/x10_sheet_e.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 51 x 41 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized)",
+    "the sign: crop 657,525,868,867 of ui/topbar/x10_sheet_e.png, trim, fit 36 x 36 (contain, lanczos3), alpha under 40 cleared, centred",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "907622b534c4714ba91bfd47831b9548ef5853c8205c3e3cf377c4b52c62282a"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/finial_help.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png",
+    "art/source/ui/topbar/x10_sheet_e.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 51 x 41 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized)",
+    "the sign: crop 349,554,628,864 of ui/topbar/x10_sheet_e.png, trim, fit 36 x 36 (contain, lanczos3), alpha under 40 cleared, centred",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "1df8339b67be19ab0ee75651e2be80fb6a20eb2e8ea133fbd163ff5d9b8fb743"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/finial_menu.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png",
+    "art/source/ui/topbar/x10_sheet_e.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 51 x 41 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized)",
+    "the sign: crop 51,560,299,861 of ui/topbar/x10_sheet_e.png, trim, fit 36 x 36 (contain, lanczos3), alpha under 40 cleared, centred",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "f7f8a358f9e5655108a88367d4014ecf7fdb763b494db5cbc06de42587217288"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/finial_music.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png",
+    "art/source/ui/topbar/x10_sheet_e.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 51 x 41 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized)",
+    "the sign: crop 935,522,1126,884 of ui/topbar/x10_sheet_e.png, trim, fit 36 x 36 (contain, lanczos3), alpha under 40 cleared, centred",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "2bd2d4ce0bcfa76a8f5dcb8f5b2fe31dd3a302cafa0d752fc769a8d62b2e1ff5"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/finial_seat.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 51 x 41 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized), no sign",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "472a56f4dce6b566107c5b93ba3d6bad4cf6d1618a66287510ca8cedc3bafbb6"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/flag_mask.dds",
+   "sources": [
+    "art/source/ui/topbar/b224_flag_housing_gilt.png"
+   ],
+   "source": "art/source/ui/topbar/b224_flag_housing_gilt.png",
+   "sourceSha256": "3cb1e0a4b7fb45874e6e6c0e736a86877aeb7d6f98ead4a1404c5993bcc4d237",
+   "ops": [
+    "the flag's box, 115 x 73: white over the housing's opening (111 x 73 at 2, 0), clear outside it",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "b3bc97e3819675ad7daa7d5cfe6a92948467ffe0ee680a1c2b09027f63abce66"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/flag_overlay.dds",
+   "sources": [
+    "art/source/ui/topbar/b224_flag_housing_gilt.png"
+   ],
+   "source": "art/source/ui/topbar/b224_flag_housing_gilt.png",
+   "sourceSha256": "3cb1e0a4b7fb45874e6e6c0e736a86877aeb7d6f98ead4a1404c5993bcc4d237",
+   "ops": [
+    "the flag's box, 115 x 73: clear",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "57cdf7de2b3589eecc5eedea28f272d076c0330c2f375d19c87b94dba3f37066"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/gd_lantern.dds",
+   "sources": [
+    "art/source/ui/topbar/k188_gd_lanterns.png"
+   ],
+   "source": "art/source/ui/topbar/k188_gd_lanterns.png",
+   "sourceSha256": "54dcfeb8684d2bc7631320fff920fd45a34d16cb2598b40c78577f4c75fb839a",
+   "ops": [
+    "the 10 lanterns of ui/topbar/k188_gd_lanterns.png in reading order (a 5 x 2 grid), each cut to its drawing and fitted inside 40 x 56 (contain, lanczos3)",
+    "dds A8R8G8B8, 10 frames, no mipmaps"
+   ],
+   "sha256": "ebec424e2c495012c62fc23ae034446b7b8061ffe1de5d849c8472ac8d8ca887"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/gd_plaque.dds",
+   "sources": [
+    "art/source/ui/topbar/b13_sheet_pieces.png"
+   ],
+   "source": "art/source/ui/topbar/b13_sheet_pieces.png",
+   "sourceSha256": "2f0df31bdb07f495ee551a4016ae70329ebf994049eb5a5a921ab02a3bd2944d",
+   "ops": [
+    "clear, 95 x 78, 3 frames: the lantern stands in the corner's niche"
+   ],
+   "sha256": "888250fa8fad1f40e731bb21e0b5918d4f079bf4c3bf569ae43b36fe29b7de97"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/housing.dds",
+   "sources": [
+    "art/source/ui/topbar/b224_flag_housing_gilt.png"
+   ],
+   "source": "art/source/ui/topbar/b224_flag_housing_gilt.png",
+   "sourceSha256": "3cb1e0a4b7fb45874e6e6c0e736a86877aeb7d6f98ead4a1404c5993bcc4d237",
+   "ops": [
+    "crop 89,34,1447,991, resize 197 x 139 (lanczos3), alpha under 40 cleared",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "1cb1a8a1128400453a47690ec98568dd0e6296bcbe92c9dd146dc9075321e532"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/intelligence.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png",
+    "art/source/ui/topbar/k156_window_button_icons.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 47 x 39 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized)",
+    "the sign: crop 656,16,880,328 of ui/topbar/k156_window_button_icons.png, trim, fit 29 x 29 (contain, lanczos3), centred",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "8de77daf2723d939468cd576c121d8df2b01ed0f8684db38625020b83121a3f5"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/logistics.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png",
+    "art/source/ui/topbar/k156_window_button_icons.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 47 x 39 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized)",
+    "the sign: crop 1224,364,1520,660 of ui/topbar/k156_window_button_icons.png, trim, fit 29 x 29 (contain, lanczos3), centred",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "bde828c1ce7af7fea555630b9379d4dd12e4ae94b1069633471204343b75e106"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/navy.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png",
+    "art/source/ui/topbar/k156_window_button_icons.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 47 x 39 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized)",
+    "the sign: crop 720,692,1064,996 of ui/topbar/k156_window_button_icons.png, trim, fit 29 x 29 (contain, lanczos3), centred",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "8fdc82ec20e5f8366af812effe7354a7207dbd008df99e710e5d533eb8be3d2a"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/officer_corp.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png",
+    "art/source/ui/topbar/k156_window_button_icons.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 47 x 39 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized)",
+    "the sign: crop 24,700,368,1004 of ui/topbar/k156_window_button_icons.png, trim, fit 29 x 29 (contain, lanczos3), centred",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "8746129be74ba9639473f31031156c6e61396d6768f47f10d7e4289786d42ff8"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/production.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png",
+    "art/source/ui/topbar/k156_window_button_icons.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 47 x 39 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized)",
+    "the sign: crop 600,364,916,652 of ui/topbar/k156_window_button_icons.png, trim, fit 29 x 29 (contain, lanczos3), centred",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "336fb52861581444edfd8cc06e2831c4d75e84511e46599365536999ab013b02"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/speed_1.dds",
+   "sources": [
+    "art/source/ui/topbar/k156_speed_candles.png"
+   ],
+   "source": "art/source/ui/topbar/k156_speed_candles.png",
+   "sourceSha256": "e8432a7352d077def993759aa232b9f8831cefff4cd7136b3d2da38201a7f84e",
+   "ops": [
+    "frame 1: crop the unlit candle at x 249 (170 wide, 376 high to y 356); frames 2 and 3: the lit candle to y 862",
+    "the black ground reached from the border (every channel under 60) made transparent",
+    "the lit candle's drawing (flame to foot) and the same columns and rows of the unlit one",
+    "resize 18 x 17 (lanczos3), standing on the foot of a 18 x 28 box, centred across it",
+    "dds A8R8G8B8, 3 frames, no mipmaps"
+   ],
+   "sha256": "6f12ee6befd8e8ca5a6002ada0664a1ff81923d0099c2a08af71460fb7b1cf88"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/speed_2.dds",
+   "sources": [
+    "art/source/ui/topbar/k156_speed_candles.png"
+   ],
+   "source": "art/source/ui/topbar/k156_speed_candles.png",
+   "sourceSha256": "e8432a7352d077def993759aa232b9f8831cefff4cd7136b3d2da38201a7f84e",
+   "ops": [
+    "frame 1: crop the unlit candle at x 430 (170 wide, 376 high to y 356); frames 2 and 3: the lit candle to y 862",
+    "the black ground reached from the border (every channel under 60) made transparent",
+    "the lit candle's drawing (flame to foot) and the same columns and rows of the unlit one",
+    "resize 18 x 24 (lanczos3), standing on the foot of a 18 x 28 box, centred across it",
+    "dds A8R8G8B8, 3 frames, no mipmaps"
+   ],
+   "sha256": "1e0164053ec54ffaa2412099d2cc3913c247d7c34063f25da54121ae148f6450"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/speed_3.dds",
+   "sources": [
+    "art/source/ui/topbar/k156_speed_candles.png"
+   ],
+   "source": "art/source/ui/topbar/k156_speed_candles.png",
+   "sourceSha256": "e8432a7352d077def993759aa232b9f8831cefff4cd7136b3d2da38201a7f84e",
+   "ops": [
+    "frame 1: crop the unlit candle at x 602 (170 wide, 376 high to y 356); frames 2 and 3: the lit candle to y 862",
+    "the black ground reached from the border (every channel under 60) made transparent",
+    "the lit candle's drawing (flame to foot) and the same columns and rows of the unlit one",
+    "resize 18 x 28 (lanczos3), standing on the foot of a 18 x 28 box, centred across it",
+    "dds A8R8G8B8, 3 frames, no mipmaps"
+   ],
+   "sha256": "4ed1d577e4580f9226c09c6cf3a34880b6d601643806a66f995e9096542dd5e6"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/speed_4.dds",
+   "sources": [
+    "art/source/ui/topbar/k156_speed_candles.png"
+   ],
+   "source": "art/source/ui/topbar/k156_speed_candles.png",
+   "sourceSha256": "e8432a7352d077def993759aa232b9f8831cefff4cd7136b3d2da38201a7f84e",
+   "ops": [
+    "frame 1: crop the unlit candle at x 774 (170 wide, 376 high to y 356); frames 2 and 3: the lit candle to y 862",
+    "the black ground reached from the border (every channel under 60) made transparent",
+    "the lit candle's drawing (flame to foot) and the same columns and rows of the unlit one",
+    "resize 15 x 28 (lanczos3), standing on the foot of a 18 x 28 box, centred across it",
+    "dds A8R8G8B8, 3 frames, no mipmaps"
+   ],
+   "sha256": "95317ba2fd7a4eb311d1fe493a81bea69fe28078a66d26eeb6e5de24b83c6bdf"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/speed_5.dds",
+   "sources": [
+    "art/source/ui/topbar/k156_speed_candles.png"
+   ],
+   "source": "art/source/ui/topbar/k156_speed_candles.png",
+   "sourceSha256": "e8432a7352d077def993759aa232b9f8831cefff4cd7136b3d2da38201a7f84e",
+   "ops": [
+    "frame 1: crop the unlit candle at x 945 (170 wide, 376 high to y 356); frames 2 and 3: the lit candle to y 862",
+    "the black ground reached from the border (every channel under 60) made transparent",
+    "the lit candle's drawing (flame to foot) and the same columns and rows of the unlit one",
+    "resize 13 x 28 (lanczos3), standing on the foot of a 18 x 28 box, centred across it",
+    "dds A8R8G8B8, 3 frames, no mipmaps"
+   ],
+   "sha256": "ddcb493eaac1ac7c236ec169b12cbfff1596b22de2924f94ed45a4b649e216d1"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/speed_down.dds",
+   "sources": [
+    "art/source/ui/topbar/k156_speed_candles.png"
+   ],
+   "source": "art/source/ui/topbar/k156_speed_candles.png",
+   "sourceSha256": "e8432a7352d077def993759aa232b9f8831cefff4cd7136b3d2da38201a7f84e",
+   "ops": [
+    "crop 1095,215 170 x 200",
+    "the black ground reached from the border (every channel under 60) made transparent",
+    "trim (threshold 12)",
+    "fit 20 x 20 (lanczos3)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "178d22f2e3b457e723bdf228960f544a9af0f76c7e4db8a277e9471eddb83b42"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/speed_up.dds",
+   "sources": [
+    "art/source/ui/topbar/k156_speed_candles.png"
+   ],
+   "source": "art/source/ui/topbar/k156_speed_candles.png",
+   "sourceSha256": "e8432a7352d077def993759aa232b9f8831cefff4cd7136b3d2da38201a7f84e",
+   "ops": [
+    "crop 1270,215 180 x 200",
+    "the black ground reached from the border (every channel under 60) made transparent",
+    "trim (threshold 12)",
+    "fit 20 x 20 (lanczos3)",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "f2a676f0846dae0bfb25e7cfb5a3daea25db310370b797b45287f5195f0b3060"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/technology.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png",
+    "art/source/ui/topbar/k156_window_button_icons.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 47 x 39 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized)",
+    "the sign: crop 908,60,1244,324 of ui/topbar/k156_window_button_icons.png, trim, fit 29 x 29 (contain, lanczos3), centred",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "18a5b4440ce58fd396ce0efffe240661a894600622783225ea2fbb397a4d0dbd"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/trade.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_seat_rest.png",
+    "art/source/ui/topbar/b232_seat_lit.png",
+    "art/source/ui/topbar/k156_window_button_icons.png"
+   ],
+   "source": "art/source/ui/topbar/b232_seat_rest.png",
+   "sourceSha256": "889074845b7bb150a012f2d6b7d6f35efe7042e86957ed1a485b3ef7a3c5b8c3",
+   "ops": [
+    "seat 47 x 39 (crop 341,137,1190,892 at rest, 340,136,1191,893 lit, resized)",
+    "the sign: crop 8,368,316,652 of ui/topbar/k156_window_button_icons.png, trim, fit 29 x 29 (contain, lanczos3), centred",
+    "dds A8R8G8B8, 2 frames, no mipmaps"
+   ],
+   "sha256": "10c1a7aec19e6b9b71e82d840523f141543493f3c80fd4e833c4876575abe3a2"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/val_command_power.dds",
+   "sources": [
+    "art/source/ui/reskin/icons-topbar.png"
+   ],
+   "source": "art/source/ui/reskin/icons-topbar.png",
+   "sourceSha256": "e985daaffc4d0f9c6f7dbd42b6b4953c0ee56b1035e9416f0ec5e57e389b8b22",
+   "ops": [
+    "cells val_command_power of icons-topbar (their outline as alpha)",
+    "fit 28 x 28 each (contain)",
+    "dds A8R8G8B8, 1 frame, no mipmaps",
+    "x10: every colour channel lifted (gamma 0.75, gain 1.25), alpha kept"
+   ],
+   "sha256": "f20eade0ae1d8ec66821a1f18c02d1942206f36b8ccb4549e9f00b2d8c1918b0"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/val_convoys.dds",
+   "sources": [
+    "art/source/ui/topbar/k174_value_icons.png"
+   ],
+   "source": "art/source/ui/topbar/k174_value_icons.png",
+   "sourceSha256": "b29c5001560a5560b259addce83df08abe7fc57ec68e99ddfa6af7d3266c4684",
+   "ops": [
+    "boxes 1078,137 600 x 594, trimmed to the drawing",
+    "fit 28 x 28 each (contain)",
+    "dds A8R8G8B8, 1 frame, no mipmaps",
+    "x10: every colour channel lifted (gamma 0.75, gain 1.25), alpha kept"
+   ],
+   "sha256": "b2a4f33274d06436c90b937052b3c2e6d3d00ff340271b2d4907e396b77c7b48"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/val_factories.dds",
+   "sources": [
+    "art/source/ui/reskin/icons-topbar.png"
+   ],
+   "source": "art/source/ui/reskin/icons-topbar.png",
+   "sourceSha256": "e985daaffc4d0f9c6f7dbd42b6b4953c0ee56b1035e9416f0ec5e57e389b8b22",
+   "ops": [
+    "cells val_industrial_capacity_1, val_industrial_capacity_2 of icons-topbar (their outline as alpha)",
+    "fit 28 x 28 each (contain)",
+    "dds A8R8G8B8, 2 frames, no mipmaps",
+    "x10: every colour channel lifted (gamma 0.75, gain 1.25), alpha kept"
+   ],
+   "sha256": "0840e56e9b3b1f498f4869715626222172fc145e77ed48c367ceb572a2bf67e4"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/val_fuel.dds",
+   "sources": [
+    "art/source/ui/reskin/icons-topbar-extra.png"
+   ],
+   "source": "art/source/ui/reskin/icons-topbar-extra.png",
+   "sourceSha256": "5b2643b58e8afb01a96f310ac9aa53277a3c0ef77e3dea50434959e1e25a7187",
+   "ops": [
+    "cells ex_fuel_state_icon_1, ex_fuel_state_icon_2, ex_fuel_state_icon_3 of icons-topbar-extra (their outline as alpha)",
+    "fit 28 x 28 each (contain)",
+    "dds A8R8G8B8, 3 frames, no mipmaps",
+    "x10: every colour channel lifted (gamma 0.75, gain 1.25), alpha kept"
+   ],
+   "sha256": "6187ef7c9b142cc1997683f3d647210ac050636e3e2f63ad632377da1f3e7365"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/val_manpower.dds",
+   "sources": [
+    "art/source/ui/reskin/icons-topbar.png"
+   ],
+   "source": "art/source/ui/reskin/icons-topbar.png",
+   "sourceSha256": "e985daaffc4d0f9c6f7dbd42b6b4953c0ee56b1035e9416f0ec5e57e389b8b22",
+   "ops": [
+    "cells val_manpower of icons-topbar (their outline as alpha)",
+    "fit 28 x 28 each (contain)",
+    "dds A8R8G8B8, 1 frame, no mipmaps",
+    "x10: every colour channel lifted (gamma 0.75, gain 1.25), alpha kept"
+   ],
+   "sha256": "1cbc87e9b2845d1ce13a16a2818af14453a90fa4b484192f38a4c7a975990125"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/val_pol_power.dds",
+   "sources": [
+    "art/source/ui/reskin/icons-topbar.png"
+   ],
+   "source": "art/source/ui/reskin/icons-topbar.png",
+   "sourceSha256": "e985daaffc4d0f9c6f7dbd42b6b4953c0ee56b1035e9416f0ec5e57e389b8b22",
+   "ops": [
+    "cells val_pol_power of icons-topbar (their outline as alpha)",
+    "fit 28 x 28 each (contain)",
+    "dds A8R8G8B8, 1 frame, no mipmaps",
+    "x10: every colour channel lifted (gamma 0.75, gain 1.25), alpha kept"
+   ],
+   "sha256": "d46ef2b3260119a24203ffed17f161f39171b23b04837ae93bfb88219d95f14d"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/val_stability.dds",
+   "sources": [
+    "art/source/ui/reskin/icons-topbar.png"
+   ],
+   "source": "art/source/ui/reskin/icons-topbar.png",
+   "sourceSha256": "e985daaffc4d0f9c6f7dbd42b6b4953c0ee56b1035e9416f0ec5e57e389b8b22",
+   "ops": [
+    "cells val_stability of icons-topbar (their outline as alpha)",
+    "fit 28 x 28 each (contain)",
+    "dds A8R8G8B8, 1 frame, no mipmaps",
+    "x10: every colour channel lifted (gamma 0.75, gain 1.25), alpha kept"
+   ],
+   "sha256": "a7c70ad95e37b25e5bb08c784ece5a3be7390958011f4dbd7090903abbbbc3b1"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/val_supply.dds",
+   "sources": [
+    "art/source/ui/topbar/k174_value_icons.png"
+   ],
+   "source": "art/source/ui/topbar/k174_value_icons.png",
+   "sourceSha256": "b29c5001560a5560b259addce83df08abe7fc57ec68e99ddfa6af7d3266c4684",
+   "ops": [
+    "boxes 104,166 554 x 560, trimmed to the drawing",
+    "fit 28 x 28 each (contain)",
+    "dds A8R8G8B8, 1 frame, no mipmaps",
+    "x10: every colour channel lifted (gamma 0.75, gain 1.25), alpha kept"
+   ],
+   "sha256": "7a38ca48eda369e39be7ac7d12649cee1fb1c6ade26c7089e82583abd5a65543"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/val_war_support.dds",
+   "sources": [
+    "art/source/ui/reskin/icons-topbar.png"
+   ],
+   "source": "art/source/ui/reskin/icons-topbar.png",
+   "sourceSha256": "e985daaffc4d0f9c6f7dbd42b6b4953c0ee56b1035e9416f0ec5e57e389b8b22",
+   "ops": [
+    "cells val_war_support of icons-topbar (their outline as alpha)",
+    "fit 28 x 28 each (contain)",
+    "dds A8R8G8B8, 1 frame, no mipmaps",
+    "x10: every colour channel lifted (gamma 0.75, gain 1.25), alpha kept"
+   ],
+   "sha256": "e9271e4c102cd76376f8fdc22256ad2e845999323e63b183fdb371881d2626fb"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/x10_label_102x30.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_value_plate.png"
+   ],
+   "source": "art/source/ui/topbar/b232_value_plate.png",
+   "sourceSha256": "a12e46ce97df73fbf7f7b49e9af0f33d9652c1f480302edbe79a0c8be4c813d3",
+   "ops": [
+    "the label: crop 166,217,1369,805, cut in nine at 100 px, corners resized to 5 px, edges and field stretched to 102 x 30 (lanczos3), alpha under 40 cleared",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "fd8bf7491ee93b1487317197ca9c24f62e3408ca2e1017184226d566b2371a18"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/x10_label_114x28.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_value_plate.png"
+   ],
+   "source": "art/source/ui/topbar/b232_value_plate.png",
+   "sourceSha256": "a12e46ce97df73fbf7f7b49e9af0f33d9652c1f480302edbe79a0c8be4c813d3",
+   "ops": [
+    "the label: crop 166,217,1369,805, cut in nine at 100 px, corners resized to 5 px, edges and field stretched to 114 x 28 (lanczos3), alpha under 40 cleared",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "e1526e7bf2252aa31a7e49f6d127c2ad059e7be0403f08bba60c8af109a713e8"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/x10_label_34x23.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_value_plate.png"
+   ],
+   "source": "art/source/ui/topbar/b232_value_plate.png",
+   "sourceSha256": "a12e46ce97df73fbf7f7b49e9af0f33d9652c1f480302edbe79a0c8be4c813d3",
+   "ops": [
+    "the label: crop 166,217,1369,805, cut in nine at 100 px, corners resized to 4 px, edges and field stretched to 34 x 23 (lanczos3), alpha under 40 cleared",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "bbba90edb9bbe7916eb6a39c170a3dd1531dc78d870709db70c3b7d7359708cb"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/x10_label_36x23.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_value_plate.png"
+   ],
+   "source": "art/source/ui/topbar/b232_value_plate.png",
+   "sourceSha256": "a12e46ce97df73fbf7f7b49e9af0f33d9652c1f480302edbe79a0c8be4c813d3",
+   "ops": [
+    "the label: crop 166,217,1369,805, cut in nine at 100 px, corners resized to 4 px, edges and field stretched to 36 x 23 (lanczos3), alpha under 40 cleared",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "a045f8f6c569d007871b9b657f13d9442394b01af16cd97bb1d039817aeec39b"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/x10_label_46x28.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_value_plate.png"
+   ],
+   "source": "art/source/ui/topbar/b232_value_plate.png",
+   "sourceSha256": "a12e46ce97df73fbf7f7b49e9af0f33d9652c1f480302edbe79a0c8be4c813d3",
+   "ops": [
+    "the label: crop 166,217,1369,805, cut in nine at 100 px, corners resized to 5 px, edges and field stretched to 46 x 28 (lanczos3), alpha under 40 cleared",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "49a03036c37e8095a5bbe7e58e781f15e121b3952deb22202014b073591b45bf"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/x10_label_48x28.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_value_plate.png"
+   ],
+   "source": "art/source/ui/topbar/b232_value_plate.png",
+   "sourceSha256": "a12e46ce97df73fbf7f7b49e9af0f33d9652c1f480302edbe79a0c8be4c813d3",
+   "ops": [
+    "the label: crop 166,217,1369,805, cut in nine at 100 px, corners resized to 5 px, edges and field stretched to 48 x 28 (lanczos3), alpha under 40 cleared",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "bb8137b1d4f3937d1f4635086f8c1c108794c1ebd56c0abe029bc101b90dad53"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/x10_label_52x29.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_value_plate.png"
+   ],
+   "source": "art/source/ui/topbar/b232_value_plate.png",
+   "sourceSha256": "a12e46ce97df73fbf7f7b49e9af0f33d9652c1f480302edbe79a0c8be4c813d3",
+   "ops": [
+    "the label: crop 166,217,1369,805, cut in nine at 100 px, corners resized to 5 px, edges and field stretched to 52 x 29 (lanczos3), alpha under 40 cleared",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "5c12720289f3ab5df6b68afe5f882bed9f98d1639fd4a39fa46e6ac64a07e580"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/x10_label_54x29.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_value_plate.png"
+   ],
+   "source": "art/source/ui/topbar/b232_value_plate.png",
+   "sourceSha256": "a12e46ce97df73fbf7f7b49e9af0f33d9652c1f480302edbe79a0c8be4c813d3",
+   "ops": [
+    "the label: crop 166,217,1369,805, cut in nine at 100 px, corners resized to 5 px, edges and field stretched to 54 x 29 (lanczos3), alpha under 40 cleared",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "5272ecad924feba33b43f6312a6220309d845e5eade663c83e76d3ce94398976"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/x10_label_57x29.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_value_plate.png"
+   ],
+   "source": "art/source/ui/topbar/b232_value_plate.png",
+   "sourceSha256": "a12e46ce97df73fbf7f7b49e9af0f33d9652c1f480302edbe79a0c8be4c813d3",
+   "ops": [
+    "the label: crop 166,217,1369,805, cut in nine at 100 px, corners resized to 5 px, edges and field stretched to 57 x 29 (lanczos3), alpha under 40 cleared",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "5b7c96d2172f8ee1293e9a0e5eb4d382564904aba301c407a74a7942c543b416"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/x10_label_59x29.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_value_plate.png"
+   ],
+   "source": "art/source/ui/topbar/b232_value_plate.png",
+   "sourceSha256": "a12e46ce97df73fbf7f7b49e9af0f33d9652c1f480302edbe79a0c8be4c813d3",
+   "ops": [
+    "the label: crop 166,217,1369,805, cut in nine at 100 px, corners resized to 5 px, edges and field stretched to 59 x 29 (lanczos3), alpha under 40 cleared",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "64da63a19afe835956ba134e9a5abdfb6adadd53d60d4f70c2cac9c88f2588d9"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/x10_label_68x29.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_value_plate.png"
+   ],
+   "source": "art/source/ui/topbar/b232_value_plate.png",
+   "sourceSha256": "a12e46ce97df73fbf7f7b49e9af0f33d9652c1f480302edbe79a0c8be4c813d3",
+   "ops": [
+    "the label: crop 166,217,1369,805, cut in nine at 100 px, corners resized to 5 px, edges and field stretched to 68 x 29 (lanczos3), alpha under 40 cleared",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "483e081ed75590b066ffd466eb53ac38683864c93f70ccd6351d851daf963460"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/x10_label_80x29.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_value_plate.png"
+   ],
+   "source": "art/source/ui/topbar/b232_value_plate.png",
+   "sourceSha256": "a12e46ce97df73fbf7f7b49e9af0f33d9652c1f480302edbe79a0c8be4c813d3",
+   "ops": [
+    "the label: crop 166,217,1369,805, cut in nine at 100 px, corners resized to 5 px, edges and field stretched to 80 x 29 (lanczos3), alpha under 40 cleared",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "e8eaeb9cb63fb2b4ce649efb3b7c8ec948f58b0862ebbf69cc20611cf3c82d36"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/x10_navy_102x30.dds",
+   "sources": [
+    "art/source/ui/topbar/b232_navy_plate.png"
+   ],
+   "source": "art/source/ui/topbar/b232_navy_plate.png",
+   "sourceSha256": "9ad2c30e1dd545fa8d548ba02a0c454de9eb710bf6e6daf2c959435d5897f191",
+   "ops": [
+    "the label: crop 63,337,1470,686, cut in nine at 60 px, corners resized to 5 px, edges and field stretched to 102 x 30 (lanczos3), alpha under 40 cleared",
+    "dds A8R8G8B8, no mipmaps"
+   ],
+   "sha256": "bd47014660cd0a013821844bb93864121463a79c82174fdb9110ab6456c3c2d9"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/xp_air.dds",
+   "sources": [
+    "art/source/ui/reskin/icons-text-1.png"
+   ],
+   "source": "art/source/ui/reskin/icons-text-1.png",
+   "sourceSha256": "c6b889a79938fe697ae49dc8cd1235099e53627532cbea60a500987c42ae8850",
+   "ops": [
+    "cells tx_air_experience_20x20 of icons-text-1 (their outline as alpha)",
+    "fit 28 x 28 each (contain)",
+    "dds A8R8G8B8, 1 frame, no mipmaps",
+    "x10: every colour channel lifted (gamma 0.75, gain 1.25), alpha kept"
+   ],
+   "sha256": "52a04ba7ecc4bc17ef587200437b21334de073f648e1345706cd3f91bfc0e888"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/xp_army.dds",
+   "sources": [
+    "art/source/ui/reskin/icons-text-1.png"
+   ],
+   "source": "art/source/ui/reskin/icons-text-1.png",
+   "sourceSha256": "c6b889a79938fe697ae49dc8cd1235099e53627532cbea60a500987c42ae8850",
+   "ops": [
+    "cells tx_army_experience_20x20 of icons-text-1 (their outline as alpha)",
+    "fit 28 x 28 each (contain)",
+    "dds A8R8G8B8, 1 frame, no mipmaps",
+    "x10: every colour channel lifted (gamma 0.75, gain 1.25), alpha kept"
+   ],
+   "sha256": "d59d08d13f82d6634e903231c8b0905c419195d692a7f0170addcbca87ff87b4"
+  },
+  {
+   "out": "gfx/interface/zin/topbar/xp_navy.dds",
+   "sources": [
+    "art/source/ui/reskin/icons-text-2.png"
+   ],
+   "source": "art/source/ui/reskin/icons-text-2.png",
+   "sourceSha256": "3b57b63aae88e4fccf446bef21ef803985806a4584008e85c7abf50b171507e4",
+   "ops": [
+    "cells tx_navy_experience_20x20 of icons-text-2 (their outline as alpha)",
+    "fit 28 x 28 each (contain)",
+    "dds A8R8G8B8, 1 frame, no mipmaps",
+    "x10: every colour channel lifted (gamma 0.75, gain 1.25), alpha kept"
+   ],
+   "sha256": "9bb7bcae812ea0ed7f21fd4135fc28aee96421d44b69aa8890445e34345df904"
+  }
+ ]
+}

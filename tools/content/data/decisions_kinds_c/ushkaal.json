@@ -1,0 +1,125 @@
+{
+ "schema": 1,
+ "groups": [
+  {
+   "tree": "shared_ushkaal",
+   "category": {
+    "id": "zin_kind_ushkaal_web",
+    "icon": "GFX_idea_zin_ward_circle",
+    "priority": 5,
+    "name": "The Brood and the Web",
+    "desc": "The brood-mothers keep their year by the clutch and the strand: nurseries to fill, roads to string, venom to harvest and the web to cast a little wider. Each deed is open once its focus is taken, and each one adds to the reach of the web.",
+    "visible": [
+     "has_country_flag = zin_shared_ushkaal_hatched"
+    ]
+   },
+   "loc": {
+    "zin_kind_ushkaal_clutch_rested_tt": "No clutch has been laid in the last six months.",
+    "zin_kind_ushkaal_strand_rested_tt": "No strand has been strung in the last six months.",
+    "zin_kind_ushkaal_milk_rested_tt": "The halls have not been harvested in the last six months.",
+    "zin_kind_ushkaal_cast_rested_tt": "The web has not been cast wide in the last six months.",
+    "zin_kind_ushkaal_reach_tt": "The web reaches more than twenty strands."
+   },
+   "decisions": [
+    {
+     "id": "zin_kind_ushkaal_lay_a_clutch",
+     "icon": "GFX_idea_zin_heir_rolls",
+     "name": "Spin a Clutch",
+     "desc": "The brood-mother spins in the deep nursery, and the nurses count the threads by lamplight. It is a great labour, and the web is quieter for a month while she recovers.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_ushkaal_brood_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ushkaal_clutch_rested_tt\n\tNOT = { has_country_flag = zin_kind_ushkaal_clutch_laid }\n}"
+     ],
+     "complete_effect": [
+      "add_manpower = 200",
+      "add_stability = -0.05",
+      "add_to_variable = { zin_ushkaal_threads = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_ushkaal_one_mother_spirit }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_ushkaal_many_mothers }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_ushkaal_brood_in_order }\n\tadd_to_variable = { zin_ushkaal_threads = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_ushkaal_clutch_laid\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 5",
+      "modifier = {\n\tadd = 15\n\thas_war = yes\n}"
+     ]
+    },
+    {
+     "id": "zin_kind_ushkaal_string_a_strand",
+     "icon": "GFX_idea_zin_roads_paved",
+     "name": "String a Strand",
+     "desc": "A new strand is run between two nests, and the brood tests it by sending the youngest over it with a message. The message is usually about lunch.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_ushkaal_roads_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ushkaal_strand_rested_tt\n\tNOT = { has_country_flag = zin_kind_ushkaal_strand_strung }\n}"
+     ],
+     "complete_effect": [
+      "random_owned_state = {\n\tadd_building_construction = {\n\t\ttype = infrastructure\n\t\tlevel = 1\n\t\tinstant_build = no\n\t}\n}",
+      "add_to_variable = { zin_ushkaal_threads = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_ushkaal_canopy_roads }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_ushkaal_floor_snares }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_ushkaal_web_roads_spirit }\n\tadd_to_variable = { zin_ushkaal_threads = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_ushkaal_strand_strung\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8"
+     ]
+    },
+    {
+     "id": "zin_kind_ushkaal_milk_the_halls",
+     "icon": "GFX_idea_zin_healer_herbs",
+     "name": "Harvest the Halls",
+     "desc": "The frogs, vines and thorns are brought to the bowls in their turn, the venom is sorted into its jars, and the hall-mothers argue about the ratio of fast to slow until it is time to seal them.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_ushkaal_venom_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ushkaal_milk_rested_tt\n\tNOT = { has_country_flag = zin_kind_ushkaal_halls_milked }\n}"
+     ],
+     "complete_effect": [
+      "add_equipment_to_stockpile = {\n\ttype = zin_arms_equipment\n\tamount = 50\n}",
+      "army_experience = 5",
+      "if = {\n\tlimit = { has_idea = zin_shared_ushkaal_venom_physicians }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_ushkaal_poisoned_tips }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_ushkaal_venom_masters }\n\tadd_to_variable = { zin_ushkaal_threads = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_ushkaal_halls_milked\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 6",
+      "modifier = {\n\tadd = 10\n\thas_war = yes\n}"
+     ]
+    },
+    {
+     "id": "zin_kind_ushkaal_cast_the_web_wide",
+     "icon": "GFX_idea_zin_map_unrolled",
+     "name": "Cast the Web Wide",
+     "desc": "Every nest lets out a little silk at once, and the web spreads a hand's width in every direction. The web is a hand wider, and the brood knows a little more of its own edge.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_ushkaal_web_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ushkaal_cast_rested_tt\n\tNOT = { has_country_flag = zin_kind_ushkaal_web_cast }\n}",
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_ushkaal_reach_tt\n\tcheck_variable = { zin_ushkaal_threads > 20 }\n}"
+     ],
+     "complete_effect": [
+      "add_war_support = 0.05",
+      "add_to_variable = { zin_ushkaal_threads = 5 }",
+      "set_country_flag = {\n\tflag = zin_kind_ushkaal_web_cast\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 5",
+      "modifier = {\n\tadd = 10\n\tNOT = { has_war = yes }\n}"
+     ]
+    }
+   ]
+  }
+ ]
+}

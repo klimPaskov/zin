@@ -1,0 +1,44 @@
+schema = 1
+name = "zin_event_single"
+description = "ZIN event pictures one per request (owner answer 223): one full-bleed painted scene on the landscape canvas, centre-cropped to the event window by tools/content/assets_bulk/event_single.mjs, which gates its light and colour against the mod's own event art. Every non-human people comes first in the brief with its anatomy, its must-not-look line and two accepted portraits."
+
+[families.gui_texture]
+look = "weathered, gritty fantasy painting with visible brushwork like the mod's own event art and the approved first ten (answer 221): earthy colour, deep shadow, and light true to each scene, overcast, dusk, firelight or moonlight as often as day"
+form = [
+    "One full-bleed painted event scene filling the whole {w}x{h} canvas edge to edge.",
+    "No frame, border, panel, caption, gutter or second picture; the scene is one continuous painting.",
+    "Keep the subject and every figure that matters inside the middle four fifths of the width.",
+]
+negative = [
+    "text, letters, numbers, runes or writing of any kind",
+    "watermark or signature",
+    "rounded corners",
+    "a drawn checkerboard pattern",
+    "a glossy, bright, polished costume-drama render: gleaming gold, shining marble, sunlit halls and clean new finery (answer 221)",
+    "pretty young humans with pointed ears or horns standing in for elves, demons or other peoples; handsome generic court folk",
+    "a green-skinned or bulky heroic World of Warcraft orc, or any non-human people drawn as a human with features added (answer 223)",
+    "a frame, border, panel, split picture or second picture",
+    "lanterns other than horn, pierced tin or candle cages",
+    "a glass-globe oil lantern",
+    "a priest breaking bread for a kneeling crowd, monks in habits, or a robed choir in stalls",
+    "a church bell tower, belfry, steeple or campanile, or church bells hung in a tower (K126)",
+    "a draped altar table with an offering bowl, or a chalice raised at a long feast table (the communion)",
+    "a figure raising both arms over a kneeling or praying crowd",
+    "fleur-de-lis patterns on cloth, banners, hangings or tapestries",
+    "binoculars, a spyglass or a telescope held to the eye (scouts watch with the naked eye, a hand shading their brow)",
+    "monks in saffron or orange robes (a real-world faith)",
+    "a halo, nimbus or ring of light behind a head, or a radiant saint-like giver over a kneeling figure (K126: the gods never have halos)",
+    "a scallop shell carved over a door or arch",
+    "a built wall with watch-towers running along a mountain ridge (the Great Wall of Aenor is a natural mountain range, K2)",
+    "elven spires, a white tree or a flaming eye",
+    "a basin of water gazed into as a mirror",
+    "colossal statues flanking a road or river",
+    "a band of small curly-haired youths as the heroes",
+    "a generic robed old man with a staff standing in for a named figure",
+    "a grey pointed hat with long grey robes, a long grey beard and a staff together",
+    "elves with long braided hair and leaf-trimmed grey-green cloaks",
+    "a Great Spirit shown as an ordinary-looking person",
+]
+
+[families.gui_texture.processing]
+fill_canvas = true

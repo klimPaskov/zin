@@ -1,0 +1,1929 @@
+{
+ "schema": 1,
+ "owner": "modules/focus_compiler.mjs (owner ruling of 21 November 2026: unavailable focuses explain why they cannot be selected; CLAUDE.md section 2 rule 7). Every condition of a focus's available or bypass block that the engine would show as a raw identifier (a country or global flag, a variable, a scripted trigger, a raw snippet, a story date) is written as a custom_trigger_tooltip with the sentence below; the real test stays inside it. A pair is [the sentence when the condition holds, the sentence when it is negated]; the second is needed only where a tree negates the condition. A variable is a noun phrase; the compiler writes 'is above N', 'is below N' or 'is N' after it ('are' for a noun listed in plural). Sentences speak in the world's public voice: no secret name before its reveal (lib/mech_court_lib.mjs SECRET_WORDS).",
+ "voices": [
+  {
+   "trees": "^regional_",
+   "why": "K56 and focus_regional_d.test.mjs: no regional focus text names the Deliverer; the regional trees speak of the temples' lord",
+   "replace": [
+    [
+     "the Deliverer's",
+     "the temple lord's"
+    ],
+    [
+     "The Deliverer's",
+     "The temple lord's"
+    ],
+    [
+     "The Deliverer",
+     "The temple lord"
+    ],
+    [
+     "the Deliverer",
+     "the temple lord"
+    ]
+   ]
+  },
+  {
+   "trees": "^shared_cold_lands$",
+   "why": "The Cold Lands never name the stranger before their two hidden focuses (focus_shared_a.test.mjs)",
+   "replace": [
+    [
+     "The stranger's",
+     "The southern wanderer's"
+    ],
+    [
+     "the stranger's",
+     "the southern wanderer's"
+    ],
+    [
+     "The stranger",
+     "The southern wanderer"
+    ],
+    [
+     "the stranger",
+     "the southern wanderer"
+    ]
+   ]
+  }
+ ],
+ "flags": {
+  "zin_noris_client_road": [
+   "The Client's Road lies open to us",
+   "The Client's Road does not lie open to us"
+  ],
+  "zin_noris_saltpetre_found": [
+   "We have found the saltpetre seams",
+   "We have not found the saltpetre seams"
+  ],
+  "zin_noris_sulphur_contract": [
+   "A family of the cone sells us its sulphur",
+   "No family of the cone sells us its sulphur"
+  ],
+  "zin_noris_thunder_salt_made": [
+   "The star-reader has made the thunder salt",
+   "The thunder salt has not been made"
+  ],
+  "zin_noris_turns_sworn_offer": [
+   "The keepers of the Turns offer to swear to the oath",
+   "The keepers of the Turns have not offered to swear to the oath"
+  ],
+  "zin_regional_ostoroth_house_leads": [
+   "The Lantern House leads the court",
+   "The Lantern House does not lead the court"
+  ],
+  "zin_regional_drak_runaways_taken": [
+   "We have taken in the runaways",
+   "We have not taken in the runaways"
+  ],
+  "zin_regional_drak_diadem_oath": [
+   "We have sworn to keep the diadem walled",
+   "We have not sworn to keep the diadem walled"
+  ],
+  "zin_regional_drak_rose": [
+   "We have risen against the league in the Forge-Rising",
+   "We have not risen against the league"
+  ],
+  "zin_east_pledged": [
+   "We have taken the temple lord's bread",
+   "We have not taken the temple lord's bread"
+  ],
+  "zin_cold_open_hand": [
+   "The crown holds out the Open Hand to Melkgard",
+   "The crown has not held out the Open Hand to Melkgard"
+  ],
+  "zin_coldor_suns_measure": [
+   "The fire-keepers measure the crown by its embers",
+   "The fire-keepers do not yet measure the crown by its embers"
+  ],
+  "zin_deep_sun_crown_route": [
+   "The songs of the Sun Crown are sung again",
+   "The songs of the Sun Crown are not sung"
+  ],
+  "zin_coldor_open_greefe_pilots": [
+   "Greefe's steersmen serve the crown",
+   "Greefe's steersmen do not serve the crown"
+  ],
+  "zin_mirolon_passes_shut": [
+   "The passes are shut",
+   "The passes are not shut"
+  ],
+  "zin_mirolon_swamp_exile": [
+   "Mirolon's Hall went into the Great Swamp",
+   "Mirolon's Hall never went into the Great Swamp"
+  ],
+  "zin_mirolon_old_bargain": [
+   "Mohelin's old bargain stands",
+   "Mohelin has made no bargain with Mirolon"
+  ],
+  "zin_mirolon_kneeled": [
+   "Mirolon has knelt to Nafeher",
+   "Mirolon has not knelt to Nafeher"
+  ],
+  "zin_reign_eronel_crowned": [
+   "Prince Eronel has been crowned in Parim",
+   "Prince Eronel has not been crowned"
+  ],
+  "zin_west_pledged": [
+   "Our realm has pledged ships and men to the Western Council",
+   "Our realm has made no pledge to the Western Council"
+  ],
+  "zin_afrit_eastern_client": [
+   "Our realm is sworn to the Deliverer's eastern crown",
+   "Our realm is not sworn to the Deliverer's eastern crown"
+  ],
+  "zin_aenor_hailed_king": [
+   "The stranger has been hailed king in Parim",
+   null
+  ],
+  "zin_west_stranded": [
+   "Our host is stranded on the far side of the sea",
+   null
+  ],
+  "zin_east_coalition_member": [
+   "Our realm stands in the Upturned Diadem of the free eastern crowns",
+   "Our realm is not in the Upturned Diadem of the free eastern crowns"
+  ],
+  "zin_dark_moot_member": [
+   "Our hold sits in the free holds' moot",
+   "Our hold does not sit in the free holds' moot"
+  ],
+  "zin_afrit_suspicious": [
+   "Our court has grown suspicious of the temples",
+   null
+  ],
+  "zin_afrit_refused_east": [
+   "Our realm has refused the Deliverer's eastern crown",
+   "Our realm has not refused the Deliverer's eastern crown"
+  ],
+  "zin_dark_refused_yoke": [
+   "Our hold has refused Goldoroth's yoke",
+   null
+  ],
+  "zin_aenor_free_dominion": [
+   "Our realm is a Free Dominion, outside the Oath",
+   "Our realm is not a Free Dominion"
+  ],
+  "zin_dominion_own_road": [
+   "Our realm has taken its own road, apart from Volgan",
+   null
+  ],
+  "zin_lost_cause_member": [
+   "Our realm has joined the Golden Cause",
+   "Our realm has not joined the Golden Cause"
+  ],
+  "zin_nether_refused_nafeher": [
+   "Our realm has refused Nafeher's bargain",
+   "Our realm has not refused Nafeher's bargain"
+  ],
+  "zin_afrit_houses_purged": [
+   "The Houses of the First Light have been driven from our realm",
+   "The Houses of the First Light still stand in our realm"
+  ],
+  "zin_concord_charter_recent": [
+   "Our charter was rewritten not long ago",
+   "Our charter has not been rewritten lately"
+  ],
+  "zin_dominion_tributary_friend": [
+   "Our realm pays tribute to Volgan as a friend",
+   null
+  ],
+  "zin_arcanists_first_warden": [
+   "Our order has named its first warden",
+   null
+  ],
+  "zin_volgan_gate_pact": [
+   "Our realm has sworn the pact of the gate",
+   null
+  ],
+  "zin_volgan_abyss_answered": [
+   "The abyss has answered our descent",
+   null
+  ],
+  "zin_aenor_hidden_hand_seen": [
+   "Our court has seen the hidden hand behind the temples",
+   null
+  ],
+  "zin_fall_way_law": [
+   "Our realm keeps the law of the way",
+   "Our realm does not keep the law of the way"
+  ],
+  "zin_cold_march_war_fought": [
+   "The march war on the cold border has been fought",
+   null
+  ],
+  "zin_cold_hall_respected": [
+   "The clans respect our hall",
+   null
+  ],
+  "zin_holds_necromancer_came": [
+   "A necromancer has come to the holds",
+   null
+  ],
+  "zin_holds_mines_open": [
+   "Our deep mines are open",
+   null
+  ],
+  "zin_goldoroth_envoy_heard": [
+   "Our court has heard Goldoroth's envoy",
+   null
+  ],
+  "zin_mirolon_herez_friend": [
+   "Mirolon counts Herez a friend",
+   null
+  ],
+  "zin_mirolon_lost_cause_friend": [
+   "Mirolon stands with the Golden Cause",
+   null
+  ],
+  "zin_mirolon_holds": [
+   "Mirolon still holds its passes",
+   null
+  ],
+  "zin_east_rift_talk": [
+   "Our realm has spoken with the crowns across the Rift",
+   null
+  ],
+  "zin_deep_keeps_tide": [
+   "Our realm keeps the old tide-stone",
+   null
+  ],
+  "zin_bloody_forest_took_gifts": [
+   "The Bloody Forest took our gifts",
+   "The Bloody Forest has taken no gifts from us"
+  ],
+  "zin_regional_corogon_charter_signed": [
+   "Corogon has signed its charter",
+   null
+  ],
+  "zin_dark_petitioned_parim": [
+   "Our hold has petitioned Parim for aid",
+   "Our hold has not petitioned Parim"
+  ],
+  "zin_regional_girdon_brothers": [
+   "Girdon has sworn brotherhood with its neighbours",
+   null
+  ],
+  "zin_regional_girdon_parims_friend": [
+   "Girdon has made itself Parim's friend",
+   null
+  ],
+  "zin_regional_girdon_council_pact": [
+   "Girdon has made a pact with the Western Council",
+   null
+  ],
+  "zin_einar_heeded": [
+   "Our realm heeded the stranger's warning",
+   null
+  ],
+  "zin_sun_heeded_south": [
+   "Our realm heeded the warning from the south",
+   null
+  ],
+  "zin_einar_reef_island": [
+   "The stranger came ashore on our reef island",
+   null
+  ],
+  "zin_nether_rings_lit": [
+   "The rings of the nether have been lit",
+   null
+  ],
+  "zin_mirolon_league_friend": [
+   "Our realm is a friend of Mirolon's league",
+   null
+  ],
+  "zin_selen_genealogies": [
+   "Selen has searched the old genealogies",
+   null
+  ],
+  "zin_regional_varnondor_parims_friend": [
+   "Varnondor has made itself Parim's friend",
+   null
+  ],
+  "zin_arcanists_lean_open": [
+   "Our order has chosen to teach openly",
+   null
+  ],
+  "zin_arcanists_lean_silent": [
+   "Our order has chosen silence",
+   null
+  ],
+  "zin_arcanists_lean_hire": [
+   "Our order has chosen to hire out its craft",
+   null
+  ],
+  "zin_tradition_middle_kingdom": [
+   "Our realm keeps the tradition of the Middle Kingdom",
+   null
+  ],
+  "zin_shared_giant_holds_toll_open": [
+   "Our pass toll is open",
+   null
+  ],
+  "zin_shared_kuthar_host_faded": [
+   "The sleeping host has faded back into the hill",
+   null
+  ],
+  "zin_shared_taxum_levies_open": [
+   "The levies of the roots have been opened",
+   null
+  ],
+  "zin_shared_taxum_exposure_forced": [
+   "Our secret has been forced into the open",
+   null
+  ],
+  "zin_shared_taxum_reader_seen": [
+   "The reader of the roots has been seen",
+   null
+  ],
+  "zin_shared_taxum_ledger_found": [
+   "The hidden ledger has been found",
+   null
+  ],
+  "zin_shared_taxum_chain_open": [
+   "The chain of the roots has been opened",
+   null
+  ],
+  "zin_shared_taxum_chain_laid": [
+   "The chain of the roots has been laid",
+   null
+  ],
+  "zin_shared_taxum_warranted": [
+   "Our realm holds a warrant against the roots",
+   "Our realm holds no warrant against the roots"
+  ],
+  "zin_west_ships_only": [
+   "Our realm sends ships to the crossing but no host",
+   null
+  ]
+ },
+ "global": {
+  "zin_kaar_caves_blasted": [
+   "The Kaar caves have been blasted open",
+   "The Kaar caves have not been blasted open"
+  ],
+  "zin_regional_ostoroth_second_cut": [
+   "Ostoroth has dug its second cut toward the grass",
+   null
+  ],
+  "zin_ending_children_of_volgan": [
+   "The Children of Volgan rule the south",
+   "The Children of Volgan do not rule the south"
+  ],
+  "zin_ending_ashen_throne": [
+   "The Ashen Throne rules the south",
+   "The Ashen Throne does not rule the south"
+  ],
+  "zin_mirolon_halia_defied": [
+   "Halia has defied the silent tolls",
+   "Halia still pays the silent tolls"
+  ],
+  "zin_einar_s8_mirolon_fired": [
+   "The stranger has come to Mirolon",
+   "The stranger has not come to Mirolon"
+  ],
+  "zin_mirolon_fallen": [
+   "Mirolon has fallen",
+   "Mirolon still stands"
+  ],
+  "zin_reign_councils_war": [
+   "The temples have raised their banners against the King",
+   "The temples have not risen against the King"
+  ],
+  "zin_aenor_eronel_heir": [
+   "Prince Eronel is written in the Ledger of Heirs",
+   "Prince Eronel is not the named heir"
+  ],
+  "zin_light_viceroy": [
+   "Aenor rules as the Kingdom of Light's viceroy",
+   "Aenor is no viceroy of the Kingdom of Light"
+  ],
+  "zin_war_of_last_crowns": [
+   "The War of the Last Crowns has begun",
+   null
+  ],
+  "zin_zol_rising": [
+   "The dead of the north have risen",
+   "The dead of the north have not risen"
+  ],
+  "zin_afrit_dead": [
+   "The Deliverer has fallen",
+   "The Deliverer still lives"
+  ],
+  "zin_einar_returned": [
+   "The stranger has returned to the Middle Lands",
+   null
+  ],
+  "zin_western_crossing": [
+   "The West has crossed the sea",
+   "The West has not crossed the sea"
+  ],
+  "zin_volgan_marches": [
+   "Volgan's hosts are marching",
+   null
+  ],
+  "zin_einar_crowned": [
+   "The stranger has been crowned",
+   "The stranger has not been crowned"
+  ],
+  "zin_fall_great_crack": [
+   "The great crack has broken Aenor",
+   "The great crack has not come"
+  ],
+  "zin_einar_named": [
+   "The stranger has been named",
+   null
+  ],
+  "zin_eastern_invasion": [
+   "The East has invaded the West of the world",
+   null
+  ],
+  "zin_golden_king_dead": [
+   "The Golden King is dead",
+   "The Golden King still lives"
+  ],
+  "zin_volgan_body_destroyed": [
+   "Volgan's body has been destroyed",
+   "Volgan's body has not been destroyed"
+  ],
+  "zin_afrit_revealed": [
+   "The Deliverer's true face has been revealed",
+   "The Deliverer's true face is still hidden"
+  ],
+  "zin_afrit_king_of_east": [
+   "The Deliverer has been crowned king of the East",
+   null
+  ],
+  "zin_leren_withdrawal": [
+   "Lerendor has withdrawn from the Treaty of the Narrow Strait",
+   "Lerendor still keeps the Treaty of the Narrow Strait"
+  ],
+  "zin_west_route_crossing": [
+   "The Western Council has chosen to cross the sea",
+   null
+  ],
+  "zin_west_route_relief": [
+   "The Western Council has chosen to send relief",
+   null
+  ],
+  "zin_west_council": [
+   "The Western Council has met",
+   null
+  ],
+  "zin_einar_awake": [
+   "The stranger has woken",
+   null
+  ],
+  "zin_kusven_withdrawn": [
+   "The master of the dead has withdrawn",
+   null
+  ],
+  "zin_einar_war_king": [
+   "The stranger leads the war as its king",
+   null
+  ],
+  "zin_dark_free_moot": [
+   "The free holds' moot has gathered",
+   "The free holds' moot has not gathered"
+  ],
+  "zin_west_truce_broken": [
+   "The Truce of the Grey Ford has been broken",
+   "The Truce of the Grey Ford still holds"
+  ],
+  "zin_kingdom_of_light": [
+   "The Kingdom of Light has been proclaimed",
+   "No Kingdom of Light has been proclaimed"
+  ],
+  "zin_einar_lost": [
+   "The stranger is lost",
+   "The stranger is not lost"
+  ],
+  "zin_tritons_banks_accord": [
+   "The Accord of the Banks has been sealed",
+   "The Accord of the Banks has not been sealed"
+  ],
+  "zin_sun_noon_council": [
+   "The Noon Council has met",
+   null
+  ],
+  "zin_west_evacuated": [
+   "The West's host has been brought home",
+   "The West's host has not been brought home"
+  ],
+  "zin_west_grey_ford_war": [
+   "War has broken out at the Grey Ford",
+   "There is no war at the Grey Ford"
+  ],
+  "zin_west_evacuation": [
+   "The West is bringing its host home",
+   null
+  ],
+  "zin_wall_accord_broken": [
+   "The Wall Accord has been broken",
+   "The Wall Accord still holds"
+  ],
+  "zin_afrit_returned": [
+   "The Deliverer has returned",
+   null
+  ],
+  "zin_afrit_at_yeldenne": [
+   "The Deliverer has come to Yeldenne",
+   null
+  ],
+  "zin_glo_with_einar": [
+   "Glo rides with the stranger",
+   null
+  ],
+  "zin_cold_isengard_sworn": [
+   "Melkgard has sworn to Coldor",
+   "Melkgard has not sworn to Coldor"
+  ],
+  "zin_horos_dead": [
+   "Horos is dead",
+   "Horos still lives"
+  ],
+  "zin_afrit_claims_aoaz": [
+   "The Deliverer has claimed all of Aoaz",
+   null
+  ],
+  "zin_east_turns_west": [
+   "The East has turned its eyes west",
+   null
+  ],
+  "zin_sun_noon_league": [
+   "The Shadowless Noon has been founded",
+   null
+  ],
+  "zin_west_route_divided": [
+   "The Western Council is divided over the sea",
+   null
+  ],
+  "zin_black_compact": [
+   "The Black Compact has been sworn",
+   "The Black Compact has not been sworn"
+  ],
+  "zin_kusven_forth": [
+   "The master of the dead has come forth",
+   null
+  ],
+  "zin_golden_king_plot_exposed": [
+   "The scheme against the Golden King has been laid bare",
+   "The scheme against the Golden King is still hidden"
+  ],
+  "zin_lerion_dead": [
+   "Lerion is dead",
+   null
+  ],
+  "zin_deep_cord_burned": [
+   "The deep cord has burned",
+   "The deep cord has not burned"
+  ],
+  "zin_lost_cause_shield": [
+   "The Golden Cause has become the kingdom's shield",
+   null
+  ],
+  "zin_wall_accord": [
+   "The Wall Accord has been sealed",
+   null
+  ],
+  "zin_einar_cast_down": [
+   "The stranger has been cast down",
+   null
+  ],
+  "zin_afrit_abandoned_aenor": [
+   "The Deliverer has abandoned Aenor",
+   "The Deliverer has not abandoned Aenor"
+  ],
+  "zin_lost_cause_old_line": [
+   "The Golden Cause stands for the old line",
+   null
+  ],
+  "zin_golden_king_survives": [
+   "The Golden King has survived the scheme against him",
+   null
+  ],
+  "zin_lost_cause_with_einar": [
+   "The Golden Cause stands with the stranger",
+   null
+  ],
+  "zin_west_route_hold": [
+   "The Western Council has chosen to hold its shores",
+   null
+  ],
+  "zin_west_remembers_war_king": [
+   "The West remembers the war-king",
+   null
+  ],
+  "zin_einar_restored": [
+   "The stranger has been restored",
+   null
+  ],
+  "zin_varner_dead": [
+   "Varner is dead",
+   null
+  ],
+  "zin_east_caravan_war": [
+   "The Caravan War has begun",
+   null
+  ],
+  "zin_west_ford_commission": [
+   "The Ford Commission sits",
+   "The Ford Commission does not sit"
+  ],
+  "zin_mirror_stilled": [
+   "The mirror has been stilled",
+   "The mirror has not been stilled"
+  ],
+  "zin_glo_sealed": [
+   "Glo has been sealed away",
+   null
+  ],
+  "zin_tritons_charter_founded": [
+   "The island charter has been founded",
+   "No island charter has been founded"
+  ],
+  "zin_cold_neck_road": [
+   "The Neck Road is open",
+   null
+  ],
+  "zin_elves_wall_roads_closed": [
+   "The Wall roads are closed",
+   "The Wall roads are open"
+  ],
+  "zin_elves_roost_sickness": [
+   "A sickness has come to the dragon roosts",
+   null
+  ],
+  "zin_volgan_zol_clash": [
+   "Volgan and the dead of the north have clashed",
+   null
+  ],
+  "zin_black_compact_ended": [
+   "The Black Compact has ended",
+   "The Black Compact has not ended"
+  ],
+  "zin_afrit_kingdom_behind_throne": [
+   "The Deliverer rules from behind a throne",
+   null
+  ],
+  "zin_afrit_stand_in_parim": [
+   "The Deliverer has made a stand in Parim",
+   null
+  ]
+ },
+ "variables": {
+  "zin_noris_governors": "Governors' votes won",
+  "zin_noris_tribes_heard": "Tribes heard at the Seven Wells",
+  "zin_ostoroth_deed": "Pleadings on the deed of the silting year",
+  "zin_ostoroth_divinity": "Belief in the Saraun",
+  "zin_mora_breath": "The lake's breath",
+  "zin_drak_rising_will": "The talk of rising among the forge-houses",
+  "global.zin_gathering_dark": "The Gathering Dark",
+  "global.zin_einar_stage": "The stage of the stranger's journey",
+  "zin_volgan_pact": "Our pact with Volgan",
+  "zin_leren_lean": "Our leaning towards Lerendor",
+  "zin_shared_taxum_roots": "The reach of our roots",
+  "global.zin_elves_rivalry": "The rivalry of the elven realms",
+  "zin_arcanists_craft": "Our order's craft",
+  "zin_footholds": "The number of temple footholds in our realm",
+  "zin_dominion_oath": "Our oath to Volgan",
+  "zin_arcanists_counters": "Our order's counter-wards",
+  "zin_shared_chalgwyn_favour": "The grove's favour",
+  "zin_strait_standing": "Our standing on the strait",
+  "zin_east_dominance": "Our dominance in the East",
+  "zin_shared_chalgwyn_flow": "The flow of the spring",
+  "zin_shared_lone_powers_wrong": "The wrong done to our lair",
+  "zin_goldoroth_unity": "The unity of Goldoroth's clans",
+  "global.zin_elves_kinship": "The kinship of the elven realms",
+  "global.zin_dragons_free": "The number of free dragons",
+  "zin_mirolon_proof": "Mirolon's proof of the danger",
+  "zin_cold_lean": "Our leaning between Coldor and Melkgard",
+  "zin_shared_troll_lands_nights": "The long nights we have kept",
+  "zin_cold_accord_reach": "The reach of the Kept Fire",
+  "zin_cold_yeti_pact": "Our pact with the yeti",
+  "zin_cold_giant_pact": "Our pact with the giants",
+  "zin_leren_hegemony": "Lerendor's hegemony over the north",
+  "zin_world_dragon_pacts": "Our dragon pacts",
+  "zin_mirolon_passes": "Our hold on the passes",
+  "zin_east_lean": "Our leaning between Noris and Stabilo",
+  "zin_shared_lone_powers_favours": "The favours owed to our lair",
+  "zin_shared_nyelith_names_kept": "The names we keep",
+  "zin_shared_taxum_cover": "Our cover",
+  "zin_shared_taxum_names": "The names in our register",
+  "zin_court_corruption": "The court's corruption",
+  "zin_aenor_lost_cause": "The strength of the Golden Cause",
+  "zin_council_influence": "Temple Favour at court",
+  "zin_goldoroth_favour_volcano": "The favour of the Volcano clans",
+  "zin_goldoroth_favour_iron": "The favour of the Iron clans",
+  "zin_goldoroth_favour_war": "The favour of the War clans",
+  "zin_goldoroth_favour_warrens": "The favour of the Warren clans",
+  "global.zin_west_truce": "The strength of the Truce of the Grey Ford",
+  "global.zin_elves_wall_grievance": "The grievance over the Wall",
+  "global.zin_elves_roost_bond": "The bond of the dragon roosts",
+  "global.zin_dark_accord_resolve": "The resolve of the Hearth-Iron",
+  "zin_stabilo_debt": "Our debt to Stabilo",
+  "global.zin_world_dragon_pacts": "The dragon pacts of the world",
+  "zin_cold_isengard_defiance": "Melkgard's defiance of Coldor",
+  "global.zin_einar_renown": "The stranger's renown",
+  "zin_shared_giant_holds_cairns": "Our cairns",
+  "zin_shared_lone_powers_hold": "Our hold on our lair",
+  "zin_shared_lone_powers_servants": "Our servants",
+  "zin_shared_nyelith_stillness": "The stillness",
+  "zin_shared_nyelith_released": "The names released",
+  "zin_shared_nyelith_quiet": "The quiet of our shore",
+  "zin_shared_orc_warbands_hired": "The warbands we have hired",
+  "zin_shared_orc_warbands_seasons": "The seasons of war we have sung",
+  "zin_shared_orc_warbands_spoils": "Our spoils",
+  "zin_small_folk_stores": "Our stores",
+  "zin_dominion_strength": "The strength of the Dominion",
+  "zin_nether_pact": "Our pact with the nether",
+  "zin_afrit_regicide_plot": "The progress of the King's death",
+  "global.zin_fall_stage": "The stage of Aenor's fall",
+  "zin_afrit_artifacts": "The relics in our keeping",
+  "zin_afrit_seat_censers": "The censers of our seat",
+  "zin_mistake_power": "Our power",
+  "zin_zol_convergence": "Our convergence",
+  "zin_chorwyn_revel": "The fervour of our revel",
+  "zin_dunorar_heat": "The heat of our forges",
+  "zin_esiroth_mares": "The wealth of our herds",
+  "zin_kaar_waking": "The waking of the Kaar",
+  "zin_lumwen_glow": "The glow of our hive",
+  "zin_rudthel_veil": "The veil over our houses",
+  "zin_rundhrem_depth": "The depth of our roads",
+  "zin_selaar_tines": "The standing of our herds",
+  "zin_shemaar_pride": "The standing of our pride",
+  "zin_tzorrin_gaze": "Our mastery of the gaze",
+  "zin_tzurkan_turnings": "The size of our maze",
+  "zin_ulvkarn_bond": "The moon's hold on us",
+  "zin_ushkaal_threads": "The reach of our web"
+ },
+ "plural": ["zin_arcanists_counters", "zin_shared_troll_lands_nights", "zin_world_dragon_pacts", "global.zin_world_dragon_pacts", "zin_shared_lone_powers_favours", "zin_shared_lone_powers_servants", "zin_shared_nyelith_names_kept", "zin_shared_nyelith_released", "zin_shared_taxum_names", "zin_shared_giant_holds_cairns", "zin_shared_orc_warbands_hired", "zin_shared_orc_warbands_seasons", "zin_shared_orc_warbands_spoils", "zin_small_folk_stores", "zin_afrit_artifacts", "zin_afrit_seat_censers"],
+ "checks": {
+  "zin_regional_herez_before_the_march": [
+   "The host of Volgan has not yet marched",
+   "The host of Volgan has already marched"
+  ],
+  "zin_regional_herez_fifth_open": [
+   "The Fifth Age has come",
+   "The Fifth Age has not come"
+  ],
+  "zin_regional_herez_arvez_held": [
+   "We hold Arvez and are not at war with Puvulan",
+   "We do not hold Arvez, or are still at war with Puvulan"
+  ],
+  "zin_regional_herez_south_agreed": [
+   "The south has agreed to our terms",
+   "The south has not agreed to our terms"
+  ],
+  "zin_regional_herez_guard_ours": [
+   "The Klungori Guard has sworn to us, or is no more",
+   "The Klungori Guard has not sworn to us"
+  ],
+  "zin_regional_herez_binding_three": [
+   "We know at least three of the things that bind the barrow-king",
+   "We know fewer than three of the things that bind the barrow-king"
+  ],
+  "zin_regional_ostoroth_mouth_ours": [
+   "Delbiz is gone or is our subject",
+   null
+  ],
+  "zin_regional_ostoroth_stair_ours": [
+   "Alerhia is gone or is our subject",
+   null
+  ],
+  "zin_regional_ostoroth_three_bound": [
+   "At least three of the locks of Chaelis, Saelia, the salt guilds, Ithmar and Mora are bound to us",
+   null
+  ],
+  "zin_regional_ostoroth_fifth_open": [
+   "The Fifth Age has begun",
+   null
+  ],
+  "zin_coldor_fifth_age_open": [
+   "The Fifth Age has begun",
+   "The Fifth Age has not begun"
+  ],
+  "zin_coldor_dark_ending": [
+   "The south's new master is the Children of Volgan or the Ashen Throne",
+   "The south has no dark master"
+  ],
+  "zin_mirolon_fifth_age_open": [
+   "The Fifth Age has begun",
+   "The Fifth Age has not begun"
+  ],
+  "zin_mirolon_in_the_swamp": [
+   "Mirolon governs from exile in the Great Swamp",
+   "Mirolon does not govern from the Great Swamp"
+  ],
+  "zin_mirolon_bent_crown_open": [
+   "Nafeher's envoys may come to Mirolon",
+   "Nafeher's envoys will not come to Mirolon"
+  ],
+  "zin_mirolon_volgan_beset": [
+   "Volgan is at war with three great powers",
+   "Volgan is not at war with three great powers"
+  ],
+  "zin_aenor_mirolon_beset": [
+   "Mirolon is at war with Volgan's realm",
+   "Mirolon is not at war with Volgan's realm"
+  ],
+  "zin_aenor_strait_hostile": [
+   "Lerendor holds Aenor in contempt on the strait",
+   "Lerendor does not hold Aenor in contempt on the strait"
+  ],
+  "zin_shared_dark_lands_has_ogre_pacts": [
+   "We have sworn pacts with the ogres",
+   "We have sworn no pacts with the ogres"
+  ],
+  "zin_shared_orc_warbands_has_ogre_pacts": [
+   "We have sworn pacts with the ogres",
+   "We have sworn no pacts with the ogres"
+  ],
+  "zin_shared_magical_lands_has_elven_arms": [
+   "Our smiths forge the elven arms",
+   "Our smiths do not forge the elven arms"
+  ],
+  "zin_shared_taxum_has_grave_binding": [
+   "We have learned the grave binding",
+   "We have not learned the grave binding"
+  ],
+  "zin_aenor_is_concord_dominion": [
+   "Our realm is a dominion of the Oath of Parim",
+   "Our realm is not a dominion of the Oath of Parim"
+  ],
+  "zin_einar_friend": [
+   "The stranger counts our realm a friend",
+   null
+  ],
+  "zin_aenor_ruled_by_host": [
+   "The Stranger's Host rules in Parim",
+   null
+  ],
+  "zin_aenor_ruled_by_faithful": [
+   "The Faithful rule in Parim",
+   "The Faithful do not rule in Parim"
+  ],
+  "zin_shared_has_coast": [
+   "Our realm has a coast",
+   "Our realm has no coast"
+  ],
+  "zin_aenor_ruled_by_court": [
+   "The Golden Court rules in Parim",
+   null
+  ],
+  "zin_aenor_parim_lost": [
+   "No crown of Aenor holds Parim",
+   "A crown of Aenor holds Parim"
+  ],
+  "zin_goldoroth_war_open": [
+   "War has come to the Dark Lands",
+   null
+  ],
+  "zin_einar_is_host": [
+   "The stranger is our guest",
+   null
+  ],
+  "zin_aenor_ruled_by_captains": [
+   "The Captains' Regency rules in Parim",
+   null
+  ],
+  "zin_elves_eastern_threat": [
+   "An eastern host threatens the Magical Lands",
+   "No eastern host threatens the Magical Lands"
+  ],
+  "zin_elves_refusal_question_open": [
+   "The elves must answer the question of the refusal",
+   null
+  ],
+  "zin_volgan_war_open": [
+   "Volgan has gone to war",
+   null
+  ],
+  "zin_gala_stage_5": [
+   "The stranger's journey has reached its fifth stage",
+   null
+  ],
+  "zin_east_question_open": [
+   "The East must choose whom to follow",
+   null
+  ],
+  "zin_tritons_ship_has_sailed": [
+   "The stranger's ship has sailed",
+   null
+  ],
+  "zin_elves_is_rift_realm": [
+   "Our realm lies on the Rift",
+   null
+  ],
+  "zin_dark_is_tributary": [
+   "Our hold pays tribute to Goldoroth",
+   "Our hold pays no tribute to Goldoroth"
+  ],
+  "zin_north_with_lerendor": [
+   "Our realm stands in the Sounding Whale, Lerendor's alliance",
+   "Our realm does not stand in the Sounding Whale"
+  ],
+  "zin_aenor_council_dominant": [
+   "Temple Favour at court is 70 or more",
+   "Temple Favour at court is below 70"
+  ],
+  "zin_aenor_king_alive": [
+   "The Golden King still lives",
+   null
+  ],
+  "zin_gala_clarity_30": [
+   "The mirror's clarity is 30 or more",
+   null
+  ],
+  "zin_sun_league_needed": [
+   "The south needs a league: the Gathering Dark is above 60 or a foreign power holds the Lands of the Sun",
+   null
+  ],
+  "zin_gala_stage_6": [
+   "The stranger's journey has reached its sixth stage",
+   "The stranger's journey has not yet reached its sixth stage"
+  ],
+  "zin_west_holds_aenor_states": [
+   "The West's host holds land of Aenor",
+   null
+  ],
+  "zin_west_controls_parim": [
+   "The West's host holds Parim",
+   null
+  ],
+  "zin_shared_east_lands_in_treaty": [
+   "Our realm stands in the Eighth Well, the alliance of Noris",
+   null
+  ],
+  "zin_north_can_ask_compact": [
+   "Our realm stands in no alliance, and Lerendor leads one",
+   null
+  ],
+  "zin_people_is_common_folk": [
+   "Our people are of the Common Folk",
+   null
+  ],
+  "zin_shared_yeti_clans_songs_known": [
+   "Our songs are known: more than 39",
+   null
+  ],
+  "zin_aenor_free_dominions_exist": [
+   "Free Dominions have broken from the Oath",
+   null
+  ],
+  "zin_aenor_einar_rules": [
+   "The stranger rules our realm",
+   null
+  ],
+  "zin_cold_march_war_allowed": [
+   "A march war may be fought on the cold border",
+   null
+  ],
+  "zin_leren_treaty_in_force": [
+   "The Treaty of the Narrow Strait is in force",
+   null
+  ],
+  "zin_elves_dragon_need": [
+   "The Magical Lands need dragons against an enemy",
+   null
+  ],
+  "zin_magical_forest_hosts_bearer": [
+   "The stranger is our guest",
+   null
+  ],
+  "zin_elves_kindred_exists": [
+   "The Kindred of the Woods has been formed",
+   null
+  ],
+  "zin_magical_forest_dark_war_open": [
+   "A dark power is at war with the Middle or Magical Lands",
+   null
+  ],
+  "zin_east_caravan_war_open": [
+   "The Caravan War has begun",
+   null
+  ],
+  "zin_dark_is_accord_member": [
+   "Our realm stands in the Hearth-Iron, Dondor's alliance",
+   null
+  ],
+  "zin_shared_east_lands_in_pact": [
+   "Our realm stands in the Bronze Ox, Stabilo's alliance",
+   null
+  ],
+  "zin_elves_is_wall_realm": [
+   "Our realm keeps the Wall",
+   null
+  ],
+  "zin_regional_isengard_march_fought": [
+   "The march war with Coldor has been fought, or Coldor is gone",
+   null
+  ],
+  "zin_elves_is_pilgrim_road_realm": [
+   "Our realm lies on the pilgrim road",
+   null
+  ],
+  "zin_aenor_dominion_restless": [
+   "Our loyalty to the Oath is restless, between 25 and 49",
+   null
+  ],
+  "zin_aenor_dominion_defiant": [
+   "Our loyalty to the Oath is defiant, below 25",
+   null
+  ],
+  "zin_regional_pertolor_glo_dormant": [
+   "Glo lies dormant",
+   null
+  ],
+  "zin_aenor_host_available": [
+   "The stranger has been named and his journey has reached its eighth stage",
+   null
+  ],
+  "zin_shared_cold_lands_unaligned": [
+   "Our realm stands in no alliance",
+   null
+  ],
+  "zin_people_includes_giants": [
+   "Our people are giants",
+   null
+  ],
+  "zin_dark_is_free_hold": [
+   "Our hold is free, subject to no one",
+   null
+  ],
+  "zin_shared_east_lands_at_war_west": [
+   "We are at war with a realm of the Magical or Middle Lands",
+   null
+  ],
+  "zin_shared_giant_holds_cairns_many": [
+   "Our cairns are many: more than 49",
+   null
+  ],
+  "zin_shared_giant_holds_cairns_high": [
+   "Our cairns stand high: more than 74",
+   null
+  ],
+  "zin_shared_giant_holds_sleepers_some": [
+   "Some of our sleepers have woken: more than 24",
+   null
+  ],
+  "zin_shared_kuthar_hold_thin": [
+   "Our hold on the hill is thin: below 25",
+   "Our hold on the hill is 25 or more"
+  ],
+  "zin_shared_lands_of_the_sun_can_join_league": [
+   "The Shadowless Noon stands, and our elven realm of the Lands of the Sun is in no alliance",
+   null
+  ],
+  "zin_shared_orc_warbands_moot_roaring": [
+   "The warband moot roars for us: its loyalty is above 69",
+   null
+  ],
+  "zin_shared_yeti_clans_songs_deep": [
+   "Our songs run deep: more than 59",
+   null
+  ],
+  "zin_shared_yeti_clans_songs_whole": [
+   "Our songs are whole: more than 69",
+   null
+  ],
+  "zin_shared_yeti_clans_hum_gathered": [
+   "The hum has gathered: its pitch is above 59",
+   null
+  ],
+  "zin_stabilo_at_war_with_rift_lands": [
+   "We are at war with a realm of the Magical or Middle Lands",
+   null
+  ],
+  "zin_aenor_ruled_by_dominions": [
+   "The Free Dominions rule in Parim",
+   null
+  ],
+  "zin_coldor_dark_rising": [
+   "The Gathering Dark is above 29",
+   null
+  ],
+  "zin_aenor_fifth_age_open": [
+   "The Fifth Age has begun",
+   "The Fifth Age has not begun"
+  ],
+  "zin_cold_isengard_settled": [
+   "Melkgard has sworn to Coldor or is held by it",
+   null
+  ],
+  "zin_coldor_march_is_subject": [
+   "Melkgard kneels as Coldor's subject",
+   "Melkgard does not kneel as Coldor's subject"
+  ],
+  "zin_coldor_before_stage_3": [
+   "The stranger's journey has not reached its third stage",
+   null
+  ],
+  "zin_deep_holds_hearth_stone": [
+   "Our hold keeps the hearth-stone",
+   null
+  ],
+  "zin_gala_dark_40": [
+   "The Gathering Dark is 40 or more",
+   null
+  ],
+  "zin_gala_dark_50": [
+   "The Gathering Dark is 50 or more",
+   null
+  ],
+  "zin_goldoroth_dondor_war_over": [
+   "The Hearth-Iron war with Dondor is over",
+   null
+  ],
+  "zin_dark_tension_band_bloody": [
+   "The border of the Dark Lands runs bloody: its tension is between 60 and 79",
+   null
+  ],
+  "zin_dark_tension_band_brink": [
+   "The border of the Dark Lands is on the brink of war: its tension is 80 or more",
+   null
+  ],
+  "zin_goldoroth_sworn_hold_at_war": [
+   "A hold sworn to Volgan is at war",
+   null
+  ],
+  "zin_goldoroth_kneel_possible": [
+   "Volgan's hosts are marching, or its veil is thinning",
+   null
+  ],
+  "zin_goldoroth_at_war_middle_lands": [
+   "We are at war with a realm of the Middle Lands",
+   null
+  ],
+  "zin_dark_is_sea_master": [
+   "Our realm is master of the Dark Sea",
+   null
+  ],
+  "zin_goldoroth_may_war_dondor": [
+   "Goldoroth has a cause for war against Dondor, and no truce against the dead binds it",
+   null
+  ],
+  "zin_goldoroth_at_war_with_hold": [
+   "We are at war with a hold of the Dark Lands",
+   null
+  ],
+  "zin_goldoroth_no_free_neighbour": [
+   "No free realm of orcs or trolls borders us",
+   null
+  ],
+  "zin_goldoroth_dark_sea_won": [
+   "Dondor has fallen or we hold Notbuton",
+   null
+  ],
+  "zin_goldoroth_dondor_bowed": [
+   "Dondor has fallen, is gone, or we hold Notbuton",
+   null
+  ],
+  "zin_west_council_can_meet": [
+   "The Western Council can meet: no war at the Grey Ford, and the time has come",
+   null
+  ],
+  "zin_west_question_open": [
+   "The Western Council sits and the West's unity is above 39",
+   null
+  ],
+  "zin_gunwaith_relief_possible": [
+   "The stranger has been named, the Deliverer revealed, or the Gathering Dark is above 39",
+   null
+  ],
+  "zin_west_crossing_ready": [
+   "The crossing is ready: three realms pledged, the fleet and the West's resolve are strong",
+   null
+  ],
+  "zin_leren_question_open": [
+   "The question of the strait has been put to Lerendor",
+   null
+  ],
+  "zin_lerendor_aenor_attacked": [
+   "A crown of Aenor has been attacked",
+   null
+  ],
+  "zin_lerendor_parim_lost": [
+   "Parim is held by neither Aenor nor its allies",
+   null
+  ],
+  "zin_lerendor_aenor_at_peace": [
+   "A crown of Aenor is at peace",
+   null
+  ],
+  "zin_leren_holds_strait": [
+   "Lerendor guards the strait and holds every gateway of it",
+   null
+  ],
+  "zin_elves_kindred_ready": [
+   "The elven realms are ready to form the Kindred",
+   null
+  ],
+  "zin_magical_forest_keeper_friend": [
+   "The dragon keeper is our realm or counts us a friend",
+   null
+  ],
+  "zin_elves_march_allowed": [
+   "The elves may march: the Gathering Dark is strong and a dark power holds their land",
+   null
+  ],
+  "zin_mirolon_occupied": [
+   "Volgan holds land of Mirolon",
+   null
+  ],
+  "zin_noris_at_war_with_free_crown": [
+   "We are at war with a free crown of the East",
+   null
+  ],
+  "zin_noris_no_eastern_client": [
+   "No realm is sworn to the Deliverer's eastern crown",
+   null
+  ],
+  "zin_noris_holds_gold_road": [
+   "We or our subjects hold three states of the Gold Road",
+   null
+  ],
+  "zin_noris_at_war_with_magical": [
+   "We are at war with a realm of the Magical Lands",
+   null
+  ],
+  "zin_noris_at_war_with_magical_middle": [
+   "We are at war with a realm of the Magical or Middle Lands",
+   null
+  ],
+  "zin_regional_adel_unaligned": [
+   "Our realm stands in no alliance",
+   null
+  ],
+  "zin_regional_alerhia_holds_far_shore": [
+   "We or our subjects hold three states on the far shore of the Rift",
+   null
+  ],
+  "zin_regional_andos_enda_rival_in_kindred": [
+   "Herrodon stands in our alliance",
+   "Herrodon does not stand in our alliance"
+  ],
+  "zin_regional_andos_enda_may_join_kindred": [
+   "The Kindred stands and our realm is in no alliance",
+   null
+  ],
+  "zin_regional_andos_enda_herrodon_in_a_faction": [
+   "Herrodon stands in an alliance",
+   "Herrodon stands in no alliance"
+  ],
+  "zin_regional_andos_enda_war_gate": [
+   "Our woods are invaded, or the East has invaded and we fight it",
+   null
+  ],
+  "zin_regional_blackton_unbound": [
+   "Our realm is free and in no alliance",
+   null
+  ],
+  "zin_regional_bordon_unbound": [
+   "Our realm is free and in no alliance",
+   null
+  ],
+  "zin_regional_bordon_goldoroth_busy": [
+   "Goldoroth is at war with someone other than us",
+   null
+  ],
+  "zin_regional_buldor_dark_above_24": [
+   "The Gathering Dark is above 24",
+   null
+  ],
+  "zin_regional_burrikkrit_holds_galleries": [
+   "We hold a state of Kunhrim's galleries",
+   null
+  ],
+  "zin_regional_corogon_can_break": [
+   "Our realm is free, or the Golden King is dead or our loyalty defiant",
+   null
+  ],
+  "zin_deep_two_counts_done": [
+   "The low country has been charted",
+   null
+  ],
+  "zin_regional_demon_volgan_bargained": [
+   "Volgan has bargained with the nether",
+   null
+  ],
+  "zin_regional_demon_volgan_gate_pact": [
+   "Volgan has sworn the pact of the gate",
+   null
+  ],
+  "zin_regional_dolon_is_coastal": [
+   "Our realm has a coast",
+   null
+  ],
+  "zin_regional_dondor_belonton_in_accord": [
+   "Belonton stands in our alliance",
+   null
+  ],
+  "zin_regional_dondor_blackton_unbound": [
+   "Blackton is free and in no alliance",
+   null
+  ],
+  "zin_lost_cause_exists": [
+   "The Golden Cause stands with a crown that leads an alliance",
+   null
+  ],
+  "zin_regional_dondor_leren_shield": [
+   "Lerendor guarantees us or our leaning towards it is above 29",
+   null
+  ],
+  "zin_regional_dondor_cores_held": [
+   "We hold every one of our core states",
+   null
+  ],
+  "zin_regional_mora_fifth_open": [
+   "The Fifth Age has begun",
+   null
+  ],
+  "zin_regional_mora_reeds_sworn": [
+   "Melmeq is sworn to our law",
+   null
+  ],
+  "zin_regional_drak_fifth_open": [
+   "The Fifth Age has begun",
+   null
+  ],
+  "zin_regional_dreson_is_coastal": [
+   "Our realm has a coast",
+   null
+  ],
+  "zin_regional_dulundur_moot_allowed": [
+   "Our hold is free, not sworn to Volgan, and the moot can be called",
+   null
+  ],
+  "zin_regional_dulundur_moot_threatened": [
+   "Goldoroth threatens a hold of the moot that refused its yoke",
+   null
+  ],
+  "zin_regional_dulundur_cores_held": [
+   "We hold every one of our core states",
+   null
+  ],
+  "zin_regional_eekedor_lerendor_grieves": [
+   "Lerendor nurses an old grievance",
+   null
+  ],
+  "zin_regional_enhis_is_rond_holds_shrine": [
+   "We hold the southern shrine",
+   null
+  ],
+  "zin_deep_halls_opened": [
+   "We have opened the shafts and hold the halls of Kalioth",
+   null
+  ],
+  "zin_regional_fearno_in_accord": [
+   "Our realm stands in the Kept Fire, Coldor's alliance",
+   null
+  ],
+  "zin_regional_fearno_unbound": [
+   "Our realm stands in no alliance",
+   null
+  ],
+  "zin_regional_fearno_steadings_gathered": [
+   "We lead an alliance of three or more realms",
+   null
+  ],
+  "zin_regional_girdon_truce_strong": [
+   "The Truce of the Grey Ford holds and is above 59",
+   null
+  ],
+  "zin_regional_girdon_episodes_past": [
+   "The stranger's journey is past its second stage",
+   null
+  ],
+  "zin_regional_halenor_has_subject": [
+   "We have a subject",
+   null
+  ],
+  "zin_regional_halenor_dark_above_39": [
+   "The Gathering Dark is above 39",
+   null
+  ],
+  "zin_regional_halenor_has_three_subjects": [
+   "We have three subjects or more",
+   null
+  ],
+  "zin_regional_herez_mirolon_friend": [
+   "Mirolon stands and counts Herez a friend",
+   null
+  ],
+  "zin_regional_herez_league_exists": [
+   "Mirolon stands and leads an alliance",
+   null
+  ],
+  "zin_regional_herez_cores_occupied": [
+   "An enemy holds one of our core states",
+   null
+  ],
+  "zin_regional_herrodon_rival_in_kindred": [
+   "Andos Enda stands in our alliance",
+   "Andos Enda does not stand in our alliance"
+  ],
+  "zin_regional_herrodon_keeper_friend": [
+   "The dragon keeper is our realm or counts us a friend",
+   null
+  ],
+  "zin_regional_herrodon_may_join_kindred": [
+   "The Kindred stands and our realm is in no alliance",
+   null
+  ],
+  "zin_regional_herrodon_andos_enda_in_a_faction": [
+   "Andos Enda stands in an alliance",
+   "Andos Enda stands in no alliance"
+  ],
+  "zin_regional_herrodon_war_gate": [
+   "Our woods are invaded, or the East has invaded and we fight it",
+   null
+  ],
+  "zin_regional_horidor_in_accord": [
+   "Our realm stands in the Kept Fire, Coldor's alliance",
+   null
+  ],
+  "zin_regional_horidor_coldor_took_companies": [
+   "Coldor has taken on our companies",
+   null
+  ],
+  "zin_regional_isengard_march_war_running": [
+   "The march war with Coldor is being fought",
+   null
+  ],
+  "zin_cold_historical": [
+   "Coldor follows its history",
+   "Coldor does not follow its history"
+  ],
+  "zin_regional_isengard_has_oath_brothers": [
+   "A neighbouring clan leans firmly to Melkgard",
+   null
+  ],
+  "zin_regional_kradlon_is_coastal": [
+   "Our realm has a coast",
+   null
+  ],
+  "zin_regional_lccimio_may_join_kindred": [
+   "The Kindred stands and our realm is in no alliance",
+   null
+  ],
+  "zin_regional_lccimio_east_quiet": [
+   "We are at war with no realm of the East",
+   null
+  ],
+  "zin_regional_nan_exiles_road_open": [
+   "Mirolon has fallen or fights Volgan",
+   null
+  ],
+  "zin_regional_nether_kin_unsworn": [
+   "One of our nether kin is still free",
+   null
+  ],
+  "zin_regional_nolorim_may_join_kindred": [
+   "The Kindred stands and our realm is in no alliance",
+   null
+  ],
+  "zin_regional_nolorim_war_gate": [
+   "A realm of another people makes war on us, or the East has invaded",
+   null
+  ],
+  "zin_regional_nondondor_dark_above_39": [
+   "The Gathering Dark is above 39",
+   null
+  ],
+  "zin_regional_nondondor_dark_above_49": [
+   "The Gathering Dark is above 49",
+   null
+  ],
+  "zin_regional_olen_is_coastal": [
+   "Our realm has a coast",
+   null
+  ],
+  "zin_regional_olen_mirolon_leads_faction": [
+   "Mirolon leads an alliance",
+   null
+  ],
+  "zin_regional_pollos_unaligned": [
+   "Our realm stands in no alliance",
+   null
+  ],
+  "zin_regional_seite_islands_dark_above_24": [
+   "The Gathering Dark is above 24",
+   null
+  ],
+  "zin_regional_selen_employs_luisa": [
+   "Luisa serves our court",
+   null
+  ],
+  "zin_regional_the_end_faces_the_mistake": [
+   "Our land faces Zol's Mistake",
+   null
+  ],
+  "zin_regional_the_end_may_join_kindred": [
+   "The Kindred stands and our realm is in no alliance",
+   null
+  ],
+  "zin_regional_the_end_woods_invaded": [
+   "A realm of another people holds part of our woods",
+   null
+  ],
+  "zin_regional_titanos_pact_two": [
+   "Coldor's pact with the giants has reached its second step",
+   null
+  ],
+  "zin_regional_titanos_pact_three": [
+   "Coldor's pact with the giants has reached its third step",
+   null
+  ],
+  "zin_regional_tolvael_unaligned": [
+   "Our realm stands in no alliance",
+   null
+  ],
+  "zin_regional_yeti_lands_pact_two": [
+   "Coldor's pact with the yeti has reached its second step",
+   null
+  ],
+  "zin_regional_yeti_lands_pact_three": [
+   "Coldor's pact with the yeti has reached its third step",
+   null
+  ],
+  "zin_cold_is_clan_realm": [
+   "Our realm is a clan of the Cold Lands",
+   null
+  ],
+  "zin_shared_cold_lands_accord_open": [
+   "Coldor leads an alliance",
+   null
+  ],
+  "zin_shared_cold_lands_free_steadings_exist": [
+   "Fearno leads the Bound Spears",
+   null
+  ],
+  "zin_shared_cold_lands_is_coastal": [
+   "Our realm has a coast",
+   null
+  ],
+  "zin_shared_cold_lands_owns_far_ice": [
+   "We hold land on the far north-western ice",
+   null
+  ],
+  "zin_shared_cold_lands_near_the_castle": [
+   "We hold land on the approach to Yeldenne",
+   null
+  ],
+  "zin_shared_cold_lands_has_light_partner": [
+   "A realm of the Kingdom of Light stands beside us",
+   null
+  ],
+  "zin_shared_cold_lands_on_the_neck": [
+   "We hold land on the Neck Road",
+   null
+  ],
+  "zin_cold_winter_is_hard": [
+   "The winter is hard",
+   null
+  ],
+  "zin_people_includes_yeti": [
+   "Our people are yeti",
+   null
+  ],
+  "zin_concord_has_golden_charter": [
+   "Our realm holds a Golden Charter",
+   "Our realm holds no Golden Charter"
+  ],
+  "zin_concord_parim_takes_charters": [
+   "A crown of Aenor not ruled by the Faithful holds Parim",
+   null
+  ],
+  "zin_concord_can_join_free_dominions": [
+   "The Free Dominions lead an alliance and our realm is in none",
+   null
+  ],
+  "zin_shared_borders_ember_lands": [
+   "We border a realm of the Ember Lands",
+   null
+  ],
+  "zin_shared_borders_magical_lands": [
+   "We border a realm of the Magical Lands",
+   null
+  ],
+  "zin_people_includes_ents": [
+   "Our people are ents",
+   null
+  ],
+  "zin_shared_dark_lands_goldoroth_busy": [
+   "Goldoroth is at war, but not with us",
+   null
+  ],
+  "zin_shared_dark_lands_moot_allowed": [
+   "Our hold is free, not sworn to Volgan, and the moot can be called",
+   null
+  ],
+  "zin_shared_dark_lands_on_dark_sea": [
+   "We hold a coast of the Dark Sea",
+   null
+  ],
+  "zin_shared_dark_lands_faces_the_north": [
+   "We hold a shore facing the north",
+   null
+  ],
+  "zin_people_includes_goblins": [
+   "Our people are goblins",
+   null
+  ],
+  "zin_people_includes_trolls": [
+   "Our people are trolls",
+   null
+  ],
+  "zin_people_includes_ogres": [
+   "Our people are ogres",
+   null
+  ],
+  "zin_shared_east_lands_can_ask_treaty": [
+   "Noris leads an alliance, is not at war with us, and we lean towards it",
+   null
+  ],
+  "zin_shared_east_lands_can_ask_pact": [
+   "Stabilo leads an alliance, is not at war with us, and we lean towards it",
+   null
+  ],
+  "zin_shared_east_lands_can_borrow": [
+   "Stabilo's ledger is open to us",
+   null
+  ],
+  "zin_east_free_crown": [
+   "Our realm is a free crown of the East",
+   null
+  ],
+  "zin_shared_east_lands_at_war_magical": [
+   "We are at war with a realm of the Magical Lands",
+   null
+  ],
+  "zin_shared_ember_lands_league_open": [
+   "Mirolon leads a league that would take us",
+   null
+  ],
+  "zin_shared_ember_lands_is_coastal": [
+   "Our realm has a coast",
+   null
+  ],
+  "zin_shared_ember_lands_core_occupied": [
+   "An enemy holds one of our core states",
+   null
+  ],
+  "zin_shared_giant_holds_sleepers_many": [
+   "Many of our sleepers have woken: more than 49",
+   null
+  ],
+  "zin_shared_islands_of_the_south_large": [
+   "Our realm holds more than one island state",
+   null
+  ],
+  "zin_einar_has_host": [
+   "Some realm is the stranger's host",
+   null
+  ],
+  "zin_shared_kuthar_oaths_three": [
+   "Three oaths or more have been sworn to us",
+   null
+  ],
+  "zin_shared_kuthar_hold_full": [
+   "Our hold on the hill is full: above 59",
+   null
+  ],
+  "zin_shared_lands_of_the_sun_dark_gathering": [
+   "The Gathering Dark is above 49",
+   null
+  ],
+  "zin_shared_lands_of_the_sun_lost_ground": [
+   "An enemy holds land of ours",
+   null
+  ],
+  "zin_shared_lone_powers_favoured": [
+   "More than four favours are owed to us",
+   null
+  ],
+  "zin_shared_lone_powers_hold_firm": [
+   "Our hold on our lair is firm: above 30",
+   null
+  ],
+  "zin_shared_magical_lands_kinship_high": [
+   "The kinship of the elven realms is above 39",
+   null
+  ],
+  "zin_shared_magical_lands_may_join_kindred": [
+   "The Kindred stands and our realm is in no alliance",
+   null
+  ],
+  "zin_shared_magical_lands_wall_grievance_high": [
+   "The grievance over the Wall is above 29",
+   null
+  ],
+  "zin_shared_magical_lands_dark_stirring": [
+   "The Gathering Dark is above 29",
+   null
+  ],
+  "zin_shared_magical_lands_faces_the_mistake": [
+   "Our land faces Zol's Mistake",
+   null
+  ],
+  "zin_world_is_dragon_keeper": [
+   "Our realm keeps the dragon roosts",
+   null
+  ],
+  "zin_shared_magical_lands_woods_invaded": [
+   "An enemy of another people holds part of our woods",
+   null
+  ],
+  "zin_north_free_crowns_open": [
+   "Our realm is in no alliance, and Tolvael leads the Pine Crowns",
+   null
+  ],
+  "zin_shared_is_island_realm": [
+   "Our capital lies on an island",
+   null
+  ],
+  "zin_shared_north_in_compact": [
+   "Our realm stands in the Sounding Whale, Lerendor's alliance without being its subject",
+   null
+  ],
+  "zin_shared_borders_dark_lands": [
+   "We border a realm of the Dark Lands",
+   null
+  ],
+  "zin_shared_warrens_luck_high": [
+   "The warrens' luck is above 59",
+   null
+  ],
+  "zin_shared_west_lands_by_the_ford": [
+   "We border Gunwyn or Girdon at the ford",
+   null
+  ],
+  "zin_shared_west_lands_holds_three_oaths": [
+   "We hold the Three Oaths",
+   null
+  ],
+  "zin_shared_west_lands_is_coastal": [
+   "Our realm has a coast",
+   null
+  ],
+  "zin_shared_west_lands_has_light_partner": [
+   "A realm of the Kingdom of Light stands beside us",
+   null
+  ],
+  "zin_shared_yeti_clans_hum_high": [
+   "The hum is high: its pitch is above 69",
+   null
+  ],
+  "zin_shared_yeti_clans_hum_low": [
+   "The hum is low: its pitch is below 31",
+   null
+  ],
+  "zin_stabilo_at_war_with_free_crown": [
+   "We are at war with a free crown of the East",
+   null
+  ],
+  "zin_stabilo_no_eastern_client": [
+   "No realm is sworn to the Deliverer's eastern crown",
+   null
+  ],
+  "zin_stabilo_holds_salt_road": [
+   "We or our subjects hold three states of the Salt Road",
+   null
+  ],
+  "zin_volgan_may_break_veil": [
+   "Volgan is strong enough and at peace to break its veil",
+   null
+  ],
+  "zin_volgan_hosts_ready": [
+   "Volgan's strength is 50 or more",
+   null
+  ],
+  "zin_volgan_mirolon_taken": [
+   "Mirolon is gone, bound to Volgan, or its seat is held by Volgan",
+   null
+  ],
+  "zin_volgan_mirolon_clientable": [
+   "Mirolon is gone or has fallen",
+   null
+  ],
+  "zin_volgan_great_host": [
+   "Volgan's strength is 70 or more",
+   null
+  ],
+  "zin_volgan_tree_at_war_for_parim": [
+   "Parim is held by an enemy of Volgan",
+   null
+  ],
+  "zin_volgan_tree_holds_parim": [
+   "Volgan or its subjects hold Parim",
+   null
+  ],
+  "zin_volgan_children_ready": [
+   "Volgan has more than three subjects and its strength is above 60",
+   null
+  ],
+  "zin_volgan_tree_compact_open": [
+   "Volgan's body stands and the stranger's realm is at war with it",
+   null
+  ],
+  "zin_worshipdom_at_war_with_einar": [
+   "We are at war with the stranger's realm",
+   null
+  ],
+  "zin_afrit_holds_parim": [
+   "The Deliverer or his realms hold Parim",
+   null
+  ],
+  "zin_afrit_ashen_throne_ready": [
+   "The Deliverer holds Parim and the Ashen Throne can be raised",
+   null
+  ],
+  "zin_zol_can_rise": [
+   "The dead are strong enough to rise",
+   null
+  ],
+  "zin_gourd_lance": [
+   "The hall leans to the Lance",
+   "The hall does not lean to the Lance"
+  ],
+  "zin_noris_fifth_age_open": [
+   "The Fifth Age has begun",
+   "The Fifth Age has not begun"
+  ],
+  "zin_noris_holds_saab_biir": [
+   "We hold the Saab-Biir, the wells of the march",
+   "We do not hold the Saab-Biir"
+  ],
+  "zin_noris_holds_saab_biir_from": [
+   "Ushqaar holds the Saab-Biir, the wells of the march",
+   "Ushqaar does not hold the Saab-Biir"
+  ],
+  "zin_noris_naamis_ready": [
+   "Naamis is in our league, holds us in high regard, and the harbour-mothers' oath is five years old",
+   "Naamis is not yet ready to share a crown with us"
+  ],
+  "zin_noris_half_of_east": [
+   "We and our sworn courts hold half the East",
+   "We and our sworn courts do not hold half the East"
+  ],
+  "zin_noris_third_of_east": [
+   "We and our sworn courts hold a third of the East",
+   "We and our sworn courts do not hold a third of the East"
+  ]
+ },
+ "raw": {
+  "is_in_faction = no": [
+   "Our realm stands in no alliance",
+   null
+  ],
+  "shadow > 0.29": [
+   "The Shadow has more than 29% support in our realm",
+   null
+  ],
+  "is_government_in_exile = yes": [
+   "Our crown rules from exile",
+   null
+  ],
+  "NOT = { controls_state = 192 }": [
+   "We no longer hold [192.GetName]",
+   null
+  ],
+  "STA = { has_war_with = NRS }": [
+   "Stabilo is at war with Noris",
+   null
+  ],
+  "controls_state = 73": [
+   "We hold [73.GetName]",
+   null
+  ],
+  "STA = { is_faction_leader = yes }": [
+   "Stabilo leads an alliance",
+   null
+  ],
+  "GAA = { has_war = yes }": [
+   "Gala is at war",
+   null
+  ],
+  "has_tech = zin_tech_black_powder": [
+   "Our powder-masters have found black powder",
+   null
+  ],
+  "has_tech = zin_tech_elven_arms": [
+   "Our smiths forge the elven arms",
+   "Our smiths do not forge the elven arms"
+  ],
+  "has_tech = zin_tech_grave_binding": [
+   "We have learned the grave binding",
+   "We have not learned the grave binding"
+  ],
+  "has_tech = zin_tech_ogre_pacts": [
+   "We have sworn pacts with the ogres",
+   "We have sworn no pacts with the ogres"
+  ],
+  "has_equipment = { zin_arms_equipment > 199 }": [
+   "We have more than 199 arms in store",
+   null
+  ]
+ }
+}

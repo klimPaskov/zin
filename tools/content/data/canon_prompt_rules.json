@@ -1,0 +1,231 @@
+{
+  "note": "Canon terms an image prompt must not ask for (canon-art audit of 9 November 2026, root cause in docs/plans/canon_art_audit/findings.md section 10). Read by tools/content/checks/canon_prompts.mjs. A rule fires when one of its patterns matches outside a negated clause ('no crosses', 'never a built wall') and, when it has 'with', when the prompt also names that subject. 'unless' excuses a match whose prompt also says that. Severity 'error' is a canon contradiction; 'review' is a word that usually leads to one and needs a look. Patterns are JavaScript regular expressions, matched case-insensitively.",
+  "rules": [
+    {
+      "id": "built_great_wall",
+      "severity": "error",
+      "canon": "K2: the Great Wall of Aenor is a natural mountain range, never a built wall; fortified passes and watchtowers only where history explains them.",
+      "patterns": [
+        "\\b(great|massive|long|endless|border|frontier|curtain)\\s+(\\w+\\s+){0,3}wall\\b(?!\\s+of\\s+aenor)(?![- ](paint|hanging|niche|lamp|relief|texture))",
+        "\\bwall\\b[^.]{0,60}\\b(runs?|running|stretch(es|ing)?|winds?|winding|snakes?|snaking|march(es|ing)?)\\b[^.]{0,40}\\b(over|across|along|into|to the horizon)\\b",
+        "\\b(great wall|wall of aenor|kingson wall)\\b(?![^.]{0,80}\\b(mountains?|range|peaks?|summits?|massif)\\b)"
+      ],
+      "unless": [
+        "\\bcity walls?\\b",
+        "\\btown walls?\\b"
+      ]
+    },
+    {
+      "id": "cross",
+      "severity": "error",
+      "canon": "K53 and K26: no crosses of any kind, no cross-like seals, posts or emblems (demon art may use the pentagram, never the cross).",
+      "patterns": [
+        "\\b(celtic|ring|high|stone|wayside|grave|wooden|iron|gold(en)?|carved|tall|small|equal-armed)[- ]crosse?s?\\b",
+        "\\b(a|the|one)\\s+crosse?s?\\b(?![-\\w])(?!\\s+(the|a|over|into|through|from|to|of the river|the river))",
+        "\\bcrucifix(es)?\\b",
+        "\\bcruciform\\b",
+        "\\bcross-shaped\\b",
+        "\\bcrossbar\\b",
+        "\\bquatrefoil\\b",
+        "\\bankh\\b",
+        "\\bfour-lobed\\b"
+      ]
+    },
+    {
+      "id": "real_world_emblem",
+      "severity": "error",
+      "canon": "K53: nothing like real-world heraldry or religious emblems.",
+      "patterns": [
+        "\\bfleur[- ]de[- ]lis\\b",
+        "\\btriquetra\\b",
+        "\\btrinity knot\\b",
+        "\\bceltic knot\\b",
+        "\\binterlaced knot\\b",
+        "\\bchi[- ]rho\\b",
+        "\\bstar of david\\b"
+      ]
+    },
+    {
+      "id": "rails",
+      "severity": "error",
+      "canon": "K100: no trains, rails or railways in Aoaz; the engine's railways are the High Roads.",
+      "patterns": [
+        "\\brail(way|ways|road|roads)\\b",
+        "\\b(on|along|iron|steel|wooden|mine) rails\\b",
+        "\\brails? ?(tracks?|lines?)\\b",
+        "\\btrains?\\b(?!\\s+of\\b)",
+        "\\bmine ?carts?\\b",
+        "\\bminecarts?\\b",
+        "\\bsleepers\\b",
+        "\\btram(way)?s?\\b",
+        "\\btracks?\\b(?=[^.]{0,40}\\b(cart|wagon|tunnel|mine)\\b)"
+      ],
+      "unless": [
+        "\\bhand-?rails?\\b"
+      ]
+    },
+    {
+      "id": "church_object",
+      "severity": "error",
+      "canon": "K126 (with K38 and K53): real-world church objects and buildings are replaced by Aoaz's own sacred objects and buildings; the gods never have halos or icon panels.",
+      "patterns": [
+        "\\bchurch(es)?\\b",
+        "\\bchapels?\\b",
+        "\\bcathedrals?\\b",
+        "\\bmonaster(y|ies)\\b",
+        "\\babbe(y|ys)\\b",
+        "\\bpriory\\b",
+        "\\bbell[- ]?towers?\\b",
+        "\\bbelfr(y|ies)\\b",
+        "\\bsteeples?\\b",
+        "\\bcampanile\\b",
+        "\\bcensers?\\b",
+        "\\bthuribles?\\b",
+        "\\bincense burners?\\b",
+        "\\breliquar(y|ies)\\b",
+        "\\bconfessionals?\\b(?! booth)",
+        "\\bconfession booths?\\b",
+        "\\bhymn ?books?\\b",
+        "\\bhymnals?\\b",
+        "\\bprayer books?\\b",
+        "\\brosar(y|ies)\\b",
+        "\\bhalos?\\b",
+        "\\bnimbus\\b",
+        "\\bicon panels?\\b",
+        "\\bgold-ground\\b",
+        "\\baltarpieces?\\b",
+        "\\bstained[- ]glass\\b",
+        "\\bnave\\b",
+        "\\bcloisters?\\b",
+        "\\bnuns?\\b",
+        "\\bpews?\\b"
+      ]
+    },
+    {
+      "id": "church_word_review",
+      "severity": "review",
+      "canon": "K126: words that tend to draw a real-world church; name Aoaz's own sacred object instead (a twelve-house of niches, a rain-stone, an anvil-shrine, a road-shrine, a lamp of the First Light, a vigil hill, the Hall of the Twelve).",
+      "patterns": [
+        "\\baltars?\\b",
+        "\\bhermitage\\b",
+        "\\bmonks?\\b",
+        "\\bpriests?\\b",
+        "\\bhymns?\\b",
+        "\\bpilgrims?\\b",
+        "\\bcandles?\\b",
+        "\\bgothic\\b",
+        "\\bpointed arch(es)?\\b",
+        "\\bdomed? temple\\b",
+        "\\btemple dome\\b"
+      ]
+    },
+    {
+      "id": "goldoroth_orcs",
+      "severity": "error",
+      "canon": "K79: Goldoroth is a realm of men under a dark king of the First Men, not the Volcano Clans' orc realm.",
+      "with": [
+        "\\bgoldoroth\\b"
+      ],
+      "patterns": [
+        "\\borcs?\\b",
+        "\\borcish\\b",
+        "\\bgoblins?\\b",
+        "\\bwarlords?\\b",
+        "\\bvolcano clans?\\b",
+        "\\bhorned\\b"
+      ]
+    },
+    {
+      "id": "dark_skinned_elves",
+      "severity": "error",
+      "canon": "K54 and K126: elves never have dark skin; Sunhot elves may be sun-golden, a warm tan.",
+      "with": [
+        "\\belf\\b",
+        "\\belves\\b",
+        "\\belven\\b",
+        "\\bsunhot\\b"
+      ],
+      "patterns": [
+        "\\b(dark|brown|bronze|bronzed|black|ebony|deep brown|copper|umber)[- ]skin(ned)?\\b",
+        "\\bskin\\s+(of\\s+)?(dark|brown|bronze|black|ebony)\\b"
+      ]
+    },
+    {
+      "id": "dark_yeti",
+      "severity": "error",
+      "canon": "Yeti anatomy (portrait_anatomy.json): shaggy pale ash-white fur, calm dark eyes; never a black beast with red or glowing eyes.",
+      "with": [
+        "\\byetis?\\b"
+      ],
+      "patterns": [
+        "\\b(dark|black|brown|grey-black)[- ]fur(red)?\\b",
+        "\\b(red|glowing|amber|ember)\\s+eyes\\b"
+      ]
+    },
+    {
+      "id": "manlike_giants",
+      "severity": "review",
+      "canon": "K54 and K57: giants are primeval, with craggy stone-like hide and moss, more than 10 m tall, the scale shown in every picture; never big furred men (K125's giant men of the isles are the exception).",
+      "with": [
+        "\\bgiants?\\b"
+      ],
+      "patterns": [
+        "\\bfur(s|-clad| cloaks?| clothes)?\\b",
+        "\\bhairy\\b",
+        "\\bshaggy\\b",
+        "\\bbearded\\b",
+        "\\b(two|three|twice|three times)\\s+(the\\s+)?(height|size|as tall)\\b"
+      ],
+      "unless": [
+        "\\bgiant men\\b",
+        "\\bgiant-men\\b",
+        "\\bisle of the giant men\\b"
+      ]
+    },
+    {
+      "id": "aurevan_dark_face",
+      "severity": "error",
+      "canon": "K126: Aurevan's public face is radiant white and gold; ember eyes belong only to Afrit's true form.",
+      "with": [
+        "\\baurevan\\b",
+        "\\bthe deliverer\\b"
+      ],
+      "patterns": [
+        "\\b(ember|red|crimson|burning)[- ](red\\s+)?eyes\\b",
+        "\\bblack hair\\b",
+        "\\bcrimson collar\\b",
+        "\\bblack and crimson\\b"
+      ],
+      "unless": [
+        "\\btrue form\\b",
+        "\\bunmask"
+      ]
+    },
+    {
+      "id": "volgan_knight",
+      "severity": "error",
+      "canon": "K104 and K126: Volgan's manifested body is never drawn as an armoured knight; he is his smoke cloak with a floating crown and the black-bone staff with one red gem.",
+      "with": [
+        "\\bvolgan\\b"
+      ],
+      "patterns": [
+        "\\barmou?red (knight|giant|body|colossus)\\b",
+        "\\bplate[- ]armou?r\\b",
+        "\\bknight\\b"
+      ]
+    },
+    {
+      "id": "golbran_purple",
+      "severity": "error",
+      "canon": "K126: Golbran is slate-grey (the K44 pick), never purple, never a human.",
+      "with": [
+        "\\bgolbran\\b"
+      ],
+      "patterns": [
+        "\\bpurple\\b",
+        "\\bviolet\\b",
+        "\\bhuman servant\\b"
+      ]
+    }
+  ]
+}

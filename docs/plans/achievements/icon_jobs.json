@@ -1,0 +1,977 @@
+{
+ "about": "Achievement icons after the owner passed the first ten (answer 262): one icon per request, the route lane 5 used for the ten. Each lane draws its own list in order and reports in groups of about ten with the ids, the artifact ids and anything that reads badly at 64 px. Nothing is imported by the lanes; the assets lead reviews and imports.",
+ "route": {
+  "cli": ".tools/image_generation/hoi4-imagegen/0.4.8/hoi4-imagegen.exe --project-root . --json call hoi4.image_picture @<request.json>",
+  "request": {
+   "family": "achievement",
+   "provider": "chatgpt_login",
+   "model": "gpt-6-luna",
+   "feature_slug": "achievements",
+   "asset": "<id>",
+   "idempotency_key": "<id>-v1",
+   "approve": true
+  },
+  "references": [
+   "art/source/achievement/imagegen/zin_ach_sun_crown.png",
+   "art/source/achievement/imagegen/zin_ach_mothers_moot.png",
+   "art/source/achievement/imagegen/zin_ach_the_lamp_over_the_lake.png"
+  ],
+  "brief": "One achievement emblem for a fantasy grand-strategy game, in the painted hand of the style references: <subject>, one bold centred subject that reads at 64 by 64 pixels, on a fully transparent background; no text, letters, runes or numbers, no frame, border, ring or disc behind it, no glow, halo or rays, no cross.",
+  "then": "hoi4.image_process on the candidate (the family makes the grey and not-eligible layers), hoi4.image_validate on the processed artifact, hoi4.image_preview. Look at the processed 64 px picture: if the subject does not read (small objects merge, a crown reads as a lamp), redraw once at <id>-v2 with fewer, larger objects.",
+  "rules": "A subject with a person or creature: draw it as an object or a hand or a silhouette where possible; a people with a figure follows its approved look (tools/content/data/event_figures.json). No purple, violet or pink. Stop and report on any sign-in or 429 message. A ship has oars and a smooth hull with no rows of ports or windows in its sides (they read as gunports; ZIN has no firearms). A crown or finial ends in plain points, leaves or a flame, never a cross. No fleur-de-lis anywhere (a real-world emblem, and at 64 px it reads as a cross)."
+ },
+ "lanes": {
+  "assets-h4": [
+   {
+    "id": "zin_ach_ashes_make_a_throne",
+    "name": "Ashes Make a Throne",
+    "realm": "the Worshipdom",
+    "subject": "a tall throne of grey ash with a sunburst halo behind it"
+   },
+   {
+    "id": "zin_ach_both_shores_of_the_strait",
+    "name": "Both Shores of the Strait",
+    "realm": "Lerendor",
+    "subject": "a whale-prowed ship between two cliff towers, a chain across the water"
+   },
+   {
+    "id": "zin_ach_one_east_no_false_god",
+    "name": "One East, No False God",
+    "realm": "Noris or Stabilo",
+    "subject": "two caravan roads meeting under one well-crown, a broken sun mask in the sand"
+   },
+   {
+    "id": "zin_ach_the_mask_before_the_feast",
+    "name": "The Mask Before the Feast",
+    "realm": "Aenor",
+    "subject": "a golden sun mask split in two on a feast table"
+   },
+   {
+    "id": "zin_ach_no_crack_in_the_gilt",
+    "name": "No Crack in the Gilt",
+    "realm": "Aenor",
+    "subject": "a gilded seal of the union, whole, on a ribbon of many colours"
+   },
+   {
+    "id": "zin_ach_died_in_his_bed",
+    "name": "Died in His Bed",
+    "realm": "Aenor",
+    "subject": "a royal bed with drawn curtains and a single candle burnt down"
+   },
+   {
+    "id": "zin_ach_the_prince_who_waited",
+    "name": "The Prince Who Waited",
+    "realm": "Arcedor",
+    "subject": "a young prince in plain armour at a lake gate, a lamp smashed at his feet"
+   },
+   {
+    "id": "zin_ach_kneeling_without_a_blow",
+    "name": "Kneeling Without a Blow",
+    "realm": "the Worshipdom",
+    "subject": "an empty crown laid on temple steps, a sheathed sword beside it"
+   },
+   {
+    "id": "zin_ach_a_voice_for_the_oath",
+    "name": "A Voice for the Oath",
+    "realm": "Selen",
+    "subject": "a ranger's green cloak over a speaking-staff"
+   },
+   {
+    "id": "zin_ach_out_of_the_shadow",
+    "name": "Out of the Shadow",
+    "realm": "Goldoroth",
+    "subject": "a dark iron crown with green light breaking through its cracks"
+   },
+   {
+    "id": "zin_ach_lerion_sees_the_crowning",
+    "name": "Lerion Sees the Crowning",
+    "realm": "Gala",
+    "subject": "an elven circlet resting on a rain-wet stone under a pale sun"
+   },
+   {
+    "id": "zin_ach_the_old_alliance_kept",
+    "name": "The Old Alliance Kept",
+    "realm": "Lerendor",
+    "subject": "two hands clasped across a narrow sea, a whale and a lake gull above them"
+   },
+   {
+    "id": "zin_ach_the_plain_goes_dark",
+    "name": "The Plain Goes Dark",
+    "realm": "Goldoroth",
+    "subject": "black banners over a burning plain at dusk"
+   },
+   {
+    "id": "zin_ach_the_houseless_king",
+    "name": "The King Without a House",
+    "realm": "Coldor",
+    "subject": "a fur cloak and a loaf left by a hearth for a traveller"
+   },
+   {
+    "id": "zin_ach_the_road_oath",
+    "name": "The Road-Oath",
+    "realm": "Noris or Stabilo",
+    "subject": "two caravan leaders' staffs crossed over a shared well"
+   },
+   {
+    "id": "zin_ach_the_mirror_still_speaks",
+    "name": "The Mirror Still Speaks",
+    "realm": "Gala",
+    "subject": "a round pool reflecting rain that falls upward"
+   },
+   {
+    "id": "zin_ach_kingson_never_falls",
+    "name": "Kingson Never Falls",
+    "realm": "Kingson",
+    "subject": "a mountain gate with its doors shut and a lit lamp above them"
+   },
+   {
+    "id": "zin_ach_from_one_hearth",
+    "name": "From One Hearth",
+    "realm": "any realm of one state",
+    "subject": "a single hearth fire with twenty sparks rising from it"
+   },
+   {
+    "id": "zin_ach_master_of_the_crown_sea",
+    "name": "Master of the Crown Sea",
+    "realm": "any realm",
+    "subject": "a fleet in a ring around a lake city on a sea"
+   },
+   {
+    "id": "zin_ach_the_great_wall_walker",
+    "name": "Walker on the Wall",
+    "realm": "any realm",
+    "subject": "a banner on every peak of a mountain range"
+   },
+   {
+    "id": "zin_ach_every_lake_port",
+    "name": "Every Lake Port",
+    "realm": "any realm without a lake port",
+    "subject": "a ring of harbour lamps around a great lake"
+   },
+   {
+    "id": "zin_ach_a_hundred_states",
+    "name": "A Hundred Holds",
+    "realm": "any realm of fewer than thirty states",
+    "subject": "a hundred tiny banners on a map table"
+   },
+   {
+    "id": "zin_ach_the_seats_of_the_great",
+    "name": "Seats of the Great",
+    "realm": "any realm",
+    "subject": "five capital seals on a single chain"
+   },
+   {
+    "id": "zin_ach_the_cliff_never_came",
+    "name": "The Cliff Never Came",
+    "realm": "any realm that crowns Einar",
+    "subject": "a sheer cliff over a palace, its edge untouched by any footprint"
+   },
+   {
+    "id": "zin_ach_the_false_god_falls",
+    "name": "The False God Falls",
+    "realm": "any realm",
+    "subject": "a hunting spear through a golden sun mask"
+   },
+   {
+    "id": "zin_ach_a_harbour_in_the_storm",
+    "name": "A Harbour in the Storm",
+    "realm": "Adel",
+    "subject": "a lantern on a breakwater in a storm, a small boat inside the wall"
+   },
+   {
+    "id": "zin_ach_leren_steel_for_the_heir",
+    "name": "Leren Steel for the Heir",
+    "realm": "Lerendor",
+    "subject": "a whale-prowed ship unloading spears on a southern quay"
+   },
+   {
+    "id": "zin_ach_the_war_king_lays_it_down",
+    "name": "The War-King Lays It Down",
+    "realm": "Gunwyn",
+    "subject": "a war-king's torc laid on a ford stone"
+   },
+   {
+    "id": "zin_ach_not_his_seat",
+    "name": "Not His Seat",
+    "realm": "Noris",
+    "subject": "a sun mask turned face down on a desert throne"
+   },
+   {
+    "id": "zin_ach_the_ember_shields_the_living",
+    "name": "The Ember Shields the Living",
+    "realm": "Puvulan",
+    "subject": "a red-gemmed staff planted between living men and a grey tide of the dead"
+   },
+   {
+    "id": "zin_ach_nothing_lands_at_lorvik",
+    "name": "Nothing Lands at Lorvik",
+    "realm": "Lerendor",
+    "subject": "a lit beacon tower on a cliff over a black, empty sea"
+   },
+   {
+    "id": "zin_ach_the_hall_unbroken",
+    "name": "The Hall Unbroken",
+    "realm": "Pertolor",
+    "subject": "a frozen hall door with a blue sword-mark burned across it"
+   },
+   {
+    "id": "zin_ach_a_stolen_heart",
+    "name": "A Stolen Heart",
+    "realm": "any realm",
+    "subject": "a green crystal torn from a giant suit of armour"
+   },
+   {
+    "id": "zin_ach_the_refusal_broken",
+    "name": "The Refusal Broken",
+    "realm": "the Magical Forest",
+    "subject": "an elven war horn raised over a road out of the forest"
+   },
+   {
+    "id": "zin_ach_cinders_owe_no_one",
+    "name": "Cinders Owe No One",
+    "realm": "Khorvrath",
+    "subject": "a demon court's throne of cooling cinders, chains broken at its foot"
+   },
+   {
+    "id": "zin_ach_a_crown_not_a_chain",
+    "name": "A Crown, Not a Chain",
+    "realm": "Nezer",
+    "subject": "a crown resting on a broken chain on volcanic sand"
+   },
+   {
+    "id": "zin_ach_the_forest_follows_the_heir",
+    "name": "The Forest Follows the Heir",
+    "realm": "the Bloody Forest",
+    "subject": "a red-leaved forest parting around a lone rider"
+   },
+   {
+    "id": "zin_ach_the_grey_ford_is_ours",
+    "name": "The Grey Ford Is Ours",
+    "realm": "Gunwyn",
+    "subject": "a clan spear planted mid-river on a grey ford"
+   },
+   {
+    "id": "zin_ach_the_eighth_well_runs_dry",
+    "name": "The Eighth Well Runs Dry",
+    "realm": "Stabilo",
+    "subject": "a bronze ox drinking from a desert well, the well-house banner torn"
+   },
+   {
+    "id": "zin_ach_the_runaway_crown",
+    "name": "The Runaway Crown",
+    "realm": "Melkgard",
+    "subject": "an iron crown over a hearth fire that has gone out"
+   },
+   {
+    "id": "zin_ach_the_forges_of_kradlon",
+    "name": "Arms for the West",
+    "realm": "Kradlon",
+    "subject": "a smith's hammer over a stack of spearheads"
+   },
+   {
+    "id": "zin_ach_the_highest_bidder",
+    "name": "The Highest Bidder",
+    "realm": "Buldor",
+    "subject": "a purse of coins on a company's drum"
+   },
+   {
+    "id": "zin_ach_the_five_towns_stand",
+    "name": "The Five Towns Stand",
+    "realm": "Blackton",
+    "subject": "five lanterns on a dark quay"
+   },
+   {
+    "id": "zin_ach_bordags_feast",
+    "name": "Bordag's Feast",
+    "realm": "Bordon",
+    "subject": "an iron milestone with a feast table beside it"
+   },
+   {
+    "id": "zin_ach_the_court_of_the_north",
+    "name": "The Court of the North",
+    "realm": "Eekedor",
+    "subject": "a ledger and a crown on one table"
+   },
+   {
+    "id": "zin_ach_tolvael_answers_to_no_crown",
+    "name": "Tolvael Answers to No Crown",
+    "realm": "Tolvael",
+    "subject": "a hall with many hearths and no throne"
+   },
+   {
+    "id": "zin_ach_the_free_harbours",
+    "name": "The Free Harbours Endure",
+    "realm": "Vindael",
+    "subject": "a harbour mouth with a free-flag on each tower"
+   },
+   {
+    "id": "zin_ach_the_cairn_crown",
+    "name": "The Cairn Crown",
+    "realm": "Horidor",
+    "subject": "a stone cairn with a crown of white stones"
+   },
+   {
+    "id": "zin_ach_the_groves_shared",
+    "name": "The Groves Shared",
+    "realm": "Andos Enda",
+    "subject": "two trees with their branches grown together"
+   },
+   {
+    "id": "zin_ach_the_forest_heals",
+    "name": "The Forest Heals",
+    "realm": "Kilinti",
+    "subject": "a young shoot growing from an old ent's stump"
+   },
+   {
+    "id": "zin_ach_the_southern_passes",
+    "name": "Hold the Southern Passes",
+    "realm": "Miaed",
+    "subject": "a pass fort between two dunes"
+   },
+   {
+    "id": "zin_ach_free_of_the_ledger",
+    "name": "Free of the Ledger",
+    "realm": "Drak",
+    "subject": "a ledger torn in half on a desert wind"
+   },
+   {
+    "id": "zin_ach_the_great_levy",
+    "name": "The Great Levy",
+    "realm": "Plutondo",
+    "subject": "a column of porters under a levy banner"
+   },
+   {
+    "id": "zin_ach_the_union_endures",
+    "name": "The Union Endures",
+    "realm": "Elvana",
+    "subject": "a sun-elf market under tall white arches"
+   },
+   {
+    "id": "zin_ach_masters_of_the_sun_sea",
+    "name": "Masters of the Sun-Sea",
+    "realm": "Soyano",
+    "subject": "a golden-sailed ship on a bright sea"
+   },
+   {
+    "id": "zin_ach_a_crown_over_the_isles",
+    "name": "A Crown Over the Isles",
+    "realm": "Halenor",
+    "subject": "a storm crown over a ring of islands"
+   },
+   {
+    "id": "zin_ach_the_neutral_market",
+    "name": "The Neutral Market",
+    "realm": "Pollos",
+    "subject": "a pearl on a scale with two equal weights"
+   },
+   {
+    "id": "zin_ach_the_silent_reef",
+    "name": "The Silent Reef",
+    "realm": "Nara",
+    "subject": "a still reef under moonlight with no waves"
+   },
+   {
+    "id": "zin_ach_the_mound_at_low_water",
+    "name": "The Mound at Low Water",
+    "realm": "Aenoro",
+    "subject": "a stone mound on wet sand at low tide"
+   },
+   {
+    "id": "zin_ach_the_veil_mended",
+    "name": "The Veil Mended",
+    "realm": "the Cursed Lands",
+    "subject": "a torn grey veil being stitched over a barrow"
+   },
+   {
+    "id": "zin_ach_the_man_who_walked_from_the_ice",
+    "name": "The Man Who Walked from the Ice",
+    "realm": "the Yeti Lands",
+    "subject": "a yeti looking down at human footprints leading out of the ice"
+   },
+   {
+    "id": "zin_ach_sung_home_across_the_ice",
+    "name": "Sung Home Across the Ice",
+    "realm": "the Yeti Lands",
+    "subject": "a yeti's horn raised over a line of shaggy herd beasts on blue ice"
+   },
+   {
+    "id": "zin_ach_the_quiet_web",
+    "name": "The Quiet Web",
+    "realm": "any Ushkaal realm",
+    "subject": "a whole spider web hung with dew, no spider in it"
+   },
+   {
+    "id": "zin_ach_the_bright_hill",
+    "name": "The Bright Hill",
+    "realm": "any Lumwen realm",
+    "subject": "a hill glowing with a thousand small lanterns"
+   },
+   {
+    "id": "zin_ach_the_green_peace",
+    "name": "The Green Peace",
+    "realm": "any Esiroth realm",
+    "subject": "a hoofprint in spring grass with a flower growing in it"
+   },
+   {
+    "id": "zin_ach_the_vine_crown",
+    "name": "The Vine Crown",
+    "realm": "any Chorwyn realm",
+    "subject": "a crown of vines and pipes on a goat-horned skull"
+   },
+   {
+    "id": "zin_ach_the_unmasked_house",
+    "name": "The Unmasked House",
+    "realm": "any Rudthel realm",
+    "subject": "a porcelain mask lying on an open window sill in daylight"
+   },
+   {
+    "id": "zin_ach_the_first_free_word",
+    "name": "The First Free Word",
+    "realm": "any Kaar realm",
+    "subject": "a clay guardian with a broken seal on its mouth"
+   },
+   {
+    "id": "zin_ach_the_last_stone_of_the_age",
+    "name": "The Last Stone of the Age",
+    "realm": "any giant realm",
+    "subject": "a giant setting the top stone of a great cairn"
+   },
+   {
+    "id": "zin_ach_the_luckiest_warren",
+    "name": "The Luckiest Warren in Aoaz",
+    "realm": "any goblin realm",
+    "subject": "a goblin holding up a four-leafed clover in a tunnel"
+   },
+   {
+    "id": "zin_ach_one_voice_at_the_gate",
+    "name": "One Voice at the Gate",
+    "realm": "any dwarven hold",
+    "subject": "a great carved door under a mountain with one horn above it"
+   },
+   {
+    "id": "zin_ach_the_name_on_the_kerb",
+    "name": "The Name on the Kerb",
+    "realm": "any Kuthar realm",
+    "subject": "a name chiselled into a well kerb"
+   },
+   {
+    "id": "zin_ach_the_shore_that_does_not_end",
+    "name": "The Shore That Does Not End",
+    "realm": "any Nyelith realm",
+    "subject": "a grey shore curving away into mist forever"
+   },
+   {
+    "id": "zin_ach_the_quenching",
+    "name": "The Quenching",
+    "realm": "any Zhavesh realm",
+    "subject": "glowing glass hissing in a water trough"
+   },
+   {
+    "id": "zin_ach_the_unbroken_belt",
+    "name": "The Unbroken Belt",
+    "realm": "any Nurioth realm",
+    "subject": "a belt of ember-coloured stones circling a mountain"
+   },
+   {
+    "id": "zin_ach_the_last_night_road",
+    "name": "The Last Night Road",
+    "realm": "any Suunaq realm",
+    "subject": "a road of moonlit sand with tail-marks along it"
+   },
+   {
+    "id": "zin_ach_the_undertow_charter",
+    "name": "The Undertow Charter",
+    "realm": "any Streimai realm",
+    "subject": "a sealed charter drifting in a pull of water"
+   },
+   {
+    "id": "zin_ach_the_year_book",
+    "name": "The Year Book",
+    "realm": "any Iselwen realm",
+    "subject": "an open book of years on a reading desk by night"
+   },
+   {
+    "id": "zin_ach_the_unbroken_roads",
+    "name": "The Unbroken Roads",
+    "realm": "any Gwyrrith realm",
+    "subject": "a causeway of bound reeds across a fen"
+   }
+  ],
+  "assets-h5": [
+   {
+    "id": "zin_ach_the_gilt_never_fades",
+    "name": "The Gilt Never Fades",
+    "realm": "Aenor",
+    "subject": "a gilded crown on a velvet cushion, a little gold leaf flaking off"
+   },
+   {
+    "id": "zin_ach_a_western_hand_on_parim",
+    "name": "A Western Hand on Parim",
+    "realm": "Gunwyn",
+    "subject": "a western clan spear planted beside a lake city's gate"
+   },
+   {
+    "id": "zin_ach_the_long_summer_of_parim",
+    "name": "The Long Summer of Parim",
+    "realm": "Aenor",
+    "subject": "a lake city under a late golden sun, its banners hanging still"
+   },
+   {
+    "id": "zin_ach_parim_alone",
+    "name": "Parim Alone",
+    "realm": "Aenor",
+    "subject": "a single lake city on its island, every bridge to the shore burned"
+   },
+   {
+    "id": "zin_ach_the_king_who_lived",
+    "name": "The King Who Lived",
+    "realm": "Aenor",
+    "subject": "a poisoned cup knocked over on a golden table"
+   },
+   {
+    "id": "zin_ach_the_remount_paid",
+    "name": "The Remount Paid",
+    "realm": "Konori",
+    "subject": "a grass-plains horse with a new saddle and an old brand"
+   },
+   {
+    "id": "zin_ach_two_fields_and_a_crown",
+    "name": "Two Fields and a Crown",
+    "realm": "an Oath dominion of two states",
+    "subject": "two small fields under one oak, a little crown hung on a low branch"
+   },
+   {
+    "id": "zin_ach_the_free_dominions",
+    "name": "The Free Dominions",
+    "realm": "Noleksun",
+    "subject": "eight small banners planted in a ring on a hill"
+   },
+   {
+    "id": "zin_ach_not_a_step_north",
+    "name": "Not a Step North",
+    "realm": "Mirolon",
+    "subject": "a watchtower on a pass, a red ember stopped at its foot"
+   },
+   {
+    "id": "zin_ach_the_runaways_come_home",
+    "name": "The Runaways Come Home",
+    "realm": "Coldor",
+    "subject": "a white banner over a fire kept in a stone ring of snow"
+   },
+   {
+    "id": "zin_ach_the_servant_stays",
+    "name": "The Servant Stays",
+    "realm": "Umbravel",
+    "subject": "a tall black-robed spirit standing in a field of grey grass, unmoving"
+   },
+   {
+    "id": "zin_ach_ships_for_the_old_enemy",
+    "name": "Ships for the Old Enemy",
+    "realm": "Gunwyn",
+    "subject": "western sails crossing toward a lake city, Aenor's banner on their mast"
+   },
+   {
+    "id": "zin_ach_master_of_the_clans",
+    "name": "Master of the Clans",
+    "realm": "Goldoroth",
+    "subject": "four clan totems bound together under one dark crown"
+   },
+   {
+    "id": "zin_ach_fire_and_charter",
+    "name": "Fire and Charter",
+    "realm": "Coldor",
+    "subject": "a charter sealed with soot under a white fire banner"
+   },
+   {
+    "id": "zin_ach_the_east_turns_west",
+    "name": "The East Turns West",
+    "realm": "any eastern realm",
+    "subject": "a coalition standard on a ship's prow facing a western sunset"
+   },
+   {
+    "id": "zin_ach_the_shadowless_noon",
+    "name": "The Shadowless Noon",
+    "realm": "the Lands of Light",
+    "subject": "a golden sun at noon with no shadow beneath it"
+   },
+   {
+    "id": "zin_ach_shield_of_the_fallen_south",
+    "name": "Shield of the Fallen South",
+    "realm": "Herez",
+    "subject": "a marcher shield over a refugee column on a mountain road"
+   },
+   {
+    "id": "zin_ach_four_seats_in_one_hand",
+    "name": "Four Seats in One Hand",
+    "realm": "any realm",
+    "subject": "four city seals of four lands gathered in one gauntlet"
+   },
+   {
+    "id": "zin_ach_every_road_pays_toll",
+    "name": "Every Road Pays Toll",
+    "realm": "any realm",
+    "subject": "five road-stones in a row, each with a toll coin"
+   },
+   {
+    "id": "zin_ach_both_shores_of_the_rift",
+    "name": "Both Shores of the Rift",
+    "realm": "any realm",
+    "subject": "a bridge of ships across a wide sea"
+   },
+   {
+    "id": "zin_ach_the_dragon_mountain",
+    "name": "The Dragon Mountain",
+    "realm": "any realm",
+    "subject": "a banner on a mountain peak with dragons wheeling around it"
+   },
+   {
+    "id": "zin_ach_a_small_realm_to_the_end",
+    "name": "Small and Unbowed",
+    "realm": "any realm of three states or fewer",
+    "subject": "a small shield standing in front of a great storm"
+   },
+   {
+    "id": "zin_ach_none_left_on_the_road",
+    "name": "None Left on the Road",
+    "realm": "any realm that crowns Einar",
+    "subject": "a long table with every chair filled, one crown in the middle"
+   },
+   {
+    "id": "zin_ach_the_banner_without_a_king",
+    "name": "The Banner Without a King",
+    "realm": "any realm",
+    "subject": "a torn war banner on a broken spear, no crown above it"
+   },
+   {
+    "id": "zin_ach_the_giants_stood_with_him",
+    "name": "The Giants Stood With Him",
+    "realm": "Hirolon",
+    "subject": "a giant's hand resting on a man's shoulder"
+   },
+   {
+    "id": "zin_ach_the_door_of_rain_stays_shut",
+    "name": "The Door of Rain Stays Shut",
+    "realm": "Gala",
+    "subject": "a closed elven door with rain running down its carvings"
+   },
+   {
+    "id": "zin_ach_caravans_for_the_heir",
+    "name": "Caravans for the Heir",
+    "realm": "any eastern realm",
+    "subject": "a camel caravan carrying shields toward a western sunset"
+   },
+   {
+    "id": "zin_ach_the_seat_stays_empty",
+    "name": "The Seat Stays Empty",
+    "realm": "Oxur",
+    "subject": "a bone-white high-backed chair, empty, on oxblood red"
+   },
+   {
+    "id": "zin_ach_nafeher_never_burns",
+    "name": "Nafeher Never Burns",
+    "realm": "Puvulan",
+    "subject": "a black citadel in a sea of embers, untouched"
+   },
+   {
+    "id": "zin_ach_the_dead_reach_lorvik",
+    "name": "The Dead Reach Lorvik",
+    "realm": "Umbravel",
+    "subject": "grey ships at a northern harbour, its lamps all out"
+   },
+   {
+    "id": "zin_ach_two_foes_one_wall",
+    "name": "Two Foes, One Wall",
+    "realm": "Goldoroth",
+    "subject": "two crossed banners, dark iron and hearth-iron, on one rampart"
+   },
+   {
+    "id": "zin_ach_the_green_heart_sleeps",
+    "name": "The Green Heart Sleeps",
+    "realm": "Coldor",
+    "subject": "a green crystal sealed in clear ice"
+   },
+   {
+    "id": "zin_ach_varner_walks_home",
+    "name": "Varner Walks Home",
+    "realm": "the Magical Forest",
+    "subject": "a hooded spirit walking under silver trees at dawn"
+   },
+   {
+    "id": "zin_ach_nafeher_burns",
+    "name": "Nafeher Burns",
+    "realm": "any realm but Puvulan",
+    "subject": "a black citadel with its gate broken open and smoke rising"
+   },
+   {
+    "id": "zin_ach_dolon_for_dolon",
+    "name": "Dolon for Dolon",
+    "realm": "Dolon",
+    "subject": "a salt-crusted harbour chain hanging slack"
+   },
+   {
+    "id": "zin_ach_every_bargain_kept",
+    "name": "Every Bargain Kept",
+    "realm": "the Nether",
+    "subject": "a demon's clawed hand and a mortal hand clasped over a burning seal"
+   },
+   {
+    "id": "zin_ach_the_iron_road_ends_at_notbuton",
+    "name": "The Iron Road Ends at Notbuton",
+    "realm": "Goldoroth",
+    "subject": "a dark iron road running straight into a burning gate"
+   },
+   {
+    "id": "zin_ach_the_river_will_not_bend",
+    "name": "The River Will Not Bend",
+    "realm": "Girdon",
+    "subject": "a warden's shield standing on the far bank of a river"
+   },
+   {
+    "id": "zin_ach_the_bronze_ox_falls",
+    "name": "The Bronze Ox Falls",
+    "realm": "Noris",
+    "subject": "a bronze ox statue toppled in a market square"
+   },
+   {
+    "id": "zin_ach_the_iron_hall_rules_the_ice",
+    "name": "The Iron Hall Rules the Ice",
+    "realm": "Melkgard",
+    "subject": "an iron hall standing on a glacier, a white banner kneeling before it"
+   },
+   {
+    "id": "zin_ach_bread_for_the_host",
+    "name": "Bread for the Host",
+    "realm": "Lambin",
+    "subject": "a sheaf of wheat bound with a war-king's ribbon"
+   },
+   {
+    "id": "zin_ach_under_parims_charter",
+    "name": "Under Parim's Charter",
+    "realm": "Corogon",
+    "subject": "a harbour seal of Aenor on a western quay"
+   },
+   {
+    "id": "zin_ach_the_silver_hoard",
+    "name": "The Silver Hoard",
+    "realm": "the Troll Forest",
+    "subject": "a troll squatting on a heap of silver under roots"
+   },
+   {
+    "id": "zin_ach_the_strait_watch",
+    "name": "One Shore, One Watch",
+    "realm": "Dondor",
+    "subject": "a hearth-iron bar set into a sea wall"
+   },
+   {
+    "id": "zin_ach_the_gateway_endures",
+    "name": "The Gateway Endures",
+    "realm": "R'en",
+    "subject": "a stone bastion over a narrow sea gate"
+   },
+   {
+    "id": "zin_ach_no_crown_above_the_snow",
+    "name": "No Crown Above the Snow",
+    "realm": "Nivaros",
+    "subject": "a giant's footprint in deep snow on a southern road"
+   },
+   {
+    "id": "zin_ach_neither_crown_nor_iron",
+    "name": "Neither Crown nor Iron",
+    "realm": "Fearno",
+    "subject": "a steading gate barred against two banners"
+   },
+   {
+    "id": "zin_ach_one_crown_of_the_woods",
+    "name": "One Crown of the Woods",
+    "realm": "Herrodon",
+    "subject": "two elven circlets twined into one"
+   },
+   {
+    "id": "zin_ach_hold_every_pass",
+    "name": "Hold Every Pass",
+    "realm": "Nolorim",
+    "subject": "an elven beacon on a high pass in snow"
+   },
+   {
+    "id": "zin_ach_lord_of_the_rift_shores",
+    "name": "Lord of the Rift Shores",
+    "realm": "Alerhia",
+    "subject": "a river crown over a wide sea with two shores"
+   },
+   {
+    "id": "zin_ach_the_richest_lake",
+    "name": "The Richest Lake in the East",
+    "realm": "Mora",
+    "subject": "a lake full of trading boats under a golden sky"
+   },
+   {
+    "id": "zin_ach_ships_against_the_black_sails",
+    "name": "Ships Against the Black Sails",
+    "realm": "Naamis",
+    "subject": "a white-sailed ship ramming a black-sailed one"
+   },
+   {
+    "id": "zin_ach_masters_of_the_heights",
+    "name": "Masters of the Heights",
+    "realm": "Ostoroth",
+    "subject": "a mountain fort over a mine entrance"
+   },
+   {
+    "id": "zin_ach_the_long_sight",
+    "name": "The Long Sight",
+    "realm": "Yeni Alang",
+    "subject": "a tall elf on a tower looking through a crystal lens"
+   },
+   {
+    "id": "zin_ach_the_tall_folks_trust",
+    "name": "The Tall Folk's Trust",
+    "realm": "Goodin",
+    "subject": "a small farmer and a towering sun-elf shaking hands"
+   },
+   {
+    "id": "zin_ach_corsair_kings",
+    "name": "Corsair Kings",
+    "realm": "Nondondor",
+    "subject": "a corsair's cutlass through a fishing-rights charter"
+   },
+   {
+    "id": "zin_ach_the_name_is_answered",
+    "name": "The Name Is Answered",
+    "realm": "Enhis Is Rond",
+    "subject": "a small island shrine with a carved name glowing"
+   },
+   {
+    "id": "zin_ach_the_road_to_gala",
+    "name": "The Road to Gala",
+    "realm": "Howan",
+    "subject": "a rice boat on a long sea road toward elven towers"
+   },
+   {
+    "id": "zin_ach_the_great_ride",
+    "name": "The Great Ride",
+    "realm": "Hunhun",
+    "subject": "a herd of riders on an endless grass plain"
+   },
+   {
+    "id": "zin_ach_the_end_keeps_the_refusal",
+    "name": "The End Keeps the Refusal",
+    "realm": "Eldafaen",
+    "subject": "an elven watchtower at the edge of a misty sea"
+   },
+   {
+    "id": "zin_ach_no_masters_in_the_hills",
+    "name": "No Masters in the Hills",
+    "realm": "any orc realm",
+    "subject": "a ring of standing stones with a broken iron yoke in its middle"
+   },
+   {
+    "id": "zin_ach_shed_and_send",
+    "name": "Shed and Send",
+    "realm": "any Selaar realm",
+    "subject": "a shed antler wrapped in a trade-cord"
+   },
+   {
+    "id": "zin_ach_the_open_stair",
+    "name": "The Open Stair",
+    "realm": "any Rundhrem realm",
+    "subject": "a stone stair climbing out of the dark into daylight"
+   },
+   {
+    "id": "zin_ach_the_guest_right",
+    "name": "The Guest-Right",
+    "realm": "any Tzurkan realm",
+    "subject": "an open maze gate with a bowl of bread in it"
+   },
+   {
+    "id": "zin_ach_the_unbanked_fire",
+    "name": "The Unbanked Fire",
+    "realm": "any Dunorar realm",
+    "subject": "a giant's forge roaring under one great eye"
+   },
+   {
+    "id": "zin_ach_the_clean_dawn",
+    "name": "The Clean Dawn",
+    "realm": "any Ulvkarn realm",
+    "subject": "a wolf's shadow fading as the sun rises"
+   },
+   {
+    "id": "zin_ach_the_mothers_return",
+    "name": "The Mothers' Return",
+    "realm": "any Tzorrin realm",
+    "subject": "a garden of statues with one statue stepping down"
+   },
+   {
+    "id": "zin_ach_the_tomb_opened",
+    "name": "The Tomb Opened",
+    "realm": "any Shemaar realm",
+    "subject": "a winged lion standing aside from an open tomb door"
+   },
+   {
+    "id": "zin_ach_what_the_song_is_for",
+    "name": "What the Song Is For",
+    "realm": "any yeti realm",
+    "subject": "a yeti singing to a white mountain"
+   },
+   {
+    "id": "zin_ach_the_fire_that_is_kept",
+    "name": "The Fire That Is Kept",
+    "realm": "any orc warband",
+    "subject": "an orc warband's fire burning in a ring of shields"
+   },
+   {
+    "id": "zin_ach_come_home_safe",
+    "name": "Come Home Safe",
+    "realm": "any small folk realm",
+    "subject": "a round door with a lamp in the window"
+   },
+   {
+    "id": "zin_ach_the_year_entire",
+    "name": "The Year Entire",
+    "realm": "any Nuurlen realm",
+    "subject": "a ring of twelve carved stones, each a season mark"
+   },
+   {
+    "id": "zin_ach_the_last_stroke",
+    "name": "The Last Stroke",
+    "realm": "any Hoolshiin realm",
+    "subject": "a single oar stroke leaving a long wake"
+   },
+   {
+    "id": "zin_ach_the_last_binding",
+    "name": "The Last Binding",
+    "realm": "any Ulazek realm",
+    "subject": "a ring of reeds knotted shut over black water"
+   },
+   {
+    "id": "zin_ach_the_house_of_many_doors",
+    "name": "The House of Many Doors",
+    "realm": "any Meqqar realm",
+    "subject": "a shell house with dozens of round doors"
+   },
+   {
+    "id": "zin_ach_the_hatching_halls",
+    "name": "The Hatching Halls",
+    "realm": "any Venkir realm",
+    "subject": "a nest-hall carved in a cliff full of eggs"
+   },
+   {
+    "id": "zin_ach_the_full_register",
+    "name": "The Full Register",
+    "realm": "any Taxum realm",
+    "subject": "a heavy register book with every line filled"
+   },
+   {
+    "id": "zin_ach_the_great_brood",
+    "name": "The Great Brood",
+    "realm": "any Baazir realm",
+    "subject": "a cliff eyrie full of hatchlings"
+   },
+   {
+    "id": "zin_ach_the_power_stands",
+    "name": "The Power Stands",
+    "realm": "any lone power",
+    "subject": "a single dark tower on a wide plain"
+   }
+  ]
+ }
+}

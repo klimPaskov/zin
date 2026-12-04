@@ -1,0 +1,155 @@
+{
+ "schema": 1,
+ "groups": [
+  {
+   "tree": "shared_selaar",
+   "category": {
+    "id": "zin_kind_selaar_deeds",
+    "icon": "GFX_idea_zin_white_deer",
+    "priority": 5,
+    "name": "The Moot and the Shed",
+    "desc": "The herds keep their year by the crowns: the moot at the shed, the duels of the rut, the peace of the thaw and the crown that is laid down each winter. Each deed below is open once its focus has been taken, and each is paid for in the standing of the herds.",
+    "visible": [
+     "has_country_flag = zin_shared_selaar_shed_held"
+    ]
+   },
+   "loc": {
+    "zin_kind_selaar_moot_rested_tt": "The moot has not sat in the last six months.",
+    "zin_kind_selaar_duel_rested_tt": "No rut duel has been held in the last six months.",
+    "zin_kind_selaar_peace_rested_tt": "No herd peace has been bound in the last six months.",
+    "zin_kind_selaar_crown_rested_tt": "The crown has not been worn in the last year.",
+    "zin_kind_selaar_chase_rested_tt": "No raiders have been hunted in the last six months.",
+    "zin_kind_selaar_tines_tt": "The herds stand at the number of points this deed asks for."
+   },
+   "decisions": [
+    {
+     "id": "zin_kind_selaar_call_the_moot",
+     "icon": "GFX_idea_zin_rune_stone",
+     "name": "Call the Moot",
+     "desc": "The speakers walk into the ring and the herds settle what they have let pile up since the last shed. It is slow work and it keeps the knives in their sheaths.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_selaar_moot_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_selaar_moot_rested_tt\n\tNOT = { has_country_flag = zin_kind_selaar_moot_called }\n}"
+     ],
+     "complete_effect": [
+      "add_to_variable = { zin_selaar_tines = 5 }",
+      "add_stability = 0.05",
+      "if = {\n\tlimit = { has_idea = zin_shared_selaar_speaking_stones }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_selaar_loud_moot }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_selaar_great_moot }\n\tadd_to_variable = { zin_selaar_tines = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_selaar_moot_called\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 5",
+      "modifier = {\n\tadd = 20\n\thas_stability < 0.55\n}"
+     ]
+    },
+    {
+     "id": "zin_kind_selaar_hold_a_rut_duel",
+     "icon": "GFX_idea_zin_lone_sword",
+     "name": "Hold a Rut Duel",
+     "desc": "Two champions meet at the stones and the herds watch. The loser goes home sore, the winner goes home proud, and the young champions learn how a fight is meant to end.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_selaar_rut_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_selaar_duel_rested_tt\n\tNOT = { has_country_flag = zin_kind_selaar_duel_held }\n}",
+      "has_manpower > 400"
+     ],
+     "complete_effect": [
+      "army_experience = 10",
+      "add_to_variable = { zin_selaar_tines = 5 }",
+      "add_manpower = -100",
+      "if = {\n\tlimit = { has_idea = zin_shared_selaar_duel_law }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_selaar_charging_herd }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_selaar_veterans_of_the_rut }\n\tadd_to_variable = { zin_selaar_tines = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_selaar_duel_held\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 5",
+      "modifier = {\n\tadd = 25\n\thas_war = yes\n}"
+     ]
+    },
+    {
+     "id": "zin_kind_selaar_hunt_the_raiders",
+     "icon": "GFX_idea_zin_footprints_snow",
+     "name": "Hunt the Raiders",
+     "desc": "A band that crossed the poles has to be followed to the border and a good deal further, until it understands the forest does not forget a trespass. The herds come back thinner and better fed.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_selaar_chase_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_selaar_chase_rested_tt\n\tNOT = { has_country_flag = zin_kind_selaar_chase_held }\n}",
+      "has_manpower > 600"
+     ],
+     "complete_effect": [
+      "add_war_support = 0.05",
+      "army_experience = 15",
+      "add_manpower = -200",
+      "set_country_flag = {\n\tflag = zin_kind_selaar_chase_held\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 0",
+      "modifier = {\n\tadd = 30\n\thas_war = yes\n}"
+     ]
+    },
+    {
+     "id": "zin_kind_selaar_bind_a_herd_peace",
+     "icon": "GFX_idea_zin_olive_branch",
+     "name": "Bind a Herd Peace",
+     "desc": "A keeper carries the birch branch to a herd that has been fighting its neighbour, and the herd that takes it agrees to keep its crowns out of the rut until the grass is high.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_selaar_peace_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_selaar_peace_rested_tt\n\tNOT = { has_country_flag = zin_kind_selaar_peace_bound }\n}",
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_selaar_tines_tt\n\tcheck_variable = { zin_selaar_tines > 20 }\n}"
+     ],
+     "complete_effect": [
+      "add_stability = 0.05",
+      "add_war_support = -0.05",
+      "add_to_variable = { zin_selaar_tines = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_selaar_birch_branch }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_selaar_closed_forest }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_selaar_peace_of_the_shed }\n\tadd_to_variable = { zin_selaar_tines = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_selaar_peace_bound\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 5",
+      "modifier = {\n\tadd = 15\n\tNOT = { has_war = yes }\n}"
+     ]
+    },
+    {
+     "id": "zin_kind_selaar_wear_the_shed_crown",
+     "icon": "GFX_idea_zin_warden_crown",
+     "name": "Wear the Shed-Crown",
+     "desc": "The crown of the year is lifted onto the chief's head, and for a winter the herds have someone to blame and someone to thank.",
+     "cost": 75,
+     "visible": [
+      "has_country_flag = zin_shared_selaar_crown_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_selaar_crown_rested_tt\n\tNOT = { has_country_flag = zin_kind_selaar_crown_worn }\n}",
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_selaar_tines_tt\n\tcheck_variable = { zin_selaar_tines > 25 }\n}"
+     ],
+     "complete_effect": [
+      "add_stability = 0.1",
+      "add_war_support = 0.05",
+      "add_to_variable = { zin_selaar_tines = 5 }",
+      "set_country_flag = {\n\tflag = zin_kind_selaar_crown_worn\n\tdays = 365\n}"
+     ],
+     "ai_will_do": [
+      "base = 10",
+      "modifier = {\n\tadd = 10\n\thas_stability < 0.5\n}"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "note": "The realms and places Mirolon's reworked tree needs that today's map and roster do not have (docs/plans/mirolon_rework/plan.md, approved by the lead under owner answer 286). The roster v2 owner fills a realm's tag once it is on the roster; the world lane fills a place's site once tools/content/data/sites.json names it. A row of the tree or its decisions that needs an entry still empty is left out of the compiled game (lib/focus_model.mjs dropPending); focus_pending.test.mjs lists them and fails on any entry left empty once its realm or site exists. Nothing here invents a stand-in state.",
+  "pending_until": ["roster_v2"],
+  "realms": {
+    "luminor": { "name": "Luminor", "tag": null, "source": "roster v2 (LMN)", "role": "the march lordship of the lamps; the first tower of the Long Fire; the beacon-silver" },
+    "gialven": { "name": "Gialven", "tag": "NAN", "source": "roster v2 renames Nan to Gialven (NAN); the tag exists today", "role": "the march lordship of the wayfinders; the Petrel Routes" },
+    "fornoro": { "name": "Fornoro", "tag": null, "source": "roster v2 (the beacon isle, from Vengaron's Dolgarunon)", "role": "the outer watch; Valimon's Wall" },
+    "gelon": { "name": "Gelon", "tag": null, "source": "roster v2 (GEL)", "role": "the granaries that feed Dumoro; the Green Coast levy" },
+    "mirodor": { "name": "Mirodor", "tag": null, "source": "roster v2", "role": "the crown-lords who claim the hung crown" },
+    "bennen": { "name": "Bennen", "tag": null, "source": "roster v2", "role": "a free realm of the south, invited by the wardens" },
+    "mencnon": { "name": "Mencnon", "tag": null, "source": "roster v2", "role": "the charts of the Sea of Deaths" },
+    "gornlur": { "name": "Gornlur", "tag": null, "source": "roster v2 (GOU)", "role": "the Dark Knights' commandery; Turn a Knight" }
+  },
+  "places": {
+    "luminor_lamps": { "name": "Luminor's lamps (Fornlum)", "kind": "state", "site": null, "source": "roster v2 (Luminor's seat)", "role": "the first tower of the Long Fire" },
+    "valimon": { "name": "Valimon", "kind": "state", "site": null, "source": "roster v2 (Fornoro)", "role": "Man Valimon's Wall" },
+    "gelon_granaries": { "name": "Gelon's granary state", "kind": "state", "site": null, "source": "roster v2 (Gelon)", "role": "Seize Gelon's Granaries" },
+    "the_horn": { "name": "the Horn", "kind": "state", "site": null, "source": "the world lane (the wreckers' coast across the Sound)", "role": "Put Out the Wreckers' Lights" }
+  }
+}

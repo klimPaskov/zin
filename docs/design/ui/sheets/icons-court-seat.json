@@ -1,0 +1,27 @@
+{
+ "id": "icons-court-seat",
+ "family": "military",
+ "kind": "grid",
+ "aspect": "1:1",
+ "grid": [
+  1,
+  1
+ ],
+ "ground": "black",
+ "matte": "outline",
+ "group": "court_seat",
+ "needs": [],
+ "note": "Court lane (interface round 3, K182): the plain empty seat of every council office that has no tile of its own, at gfx/interface/officer_corp/select_advisor.dds (63 x 66). The six offices' empty-slot sprites are redefined with their own tiles in interface/zin_court.gfx (modules/ui_court.mjs); this tile is what they show if the engine keeps the base game's definitions, and what GFX_select_advisor shows in the officer corps view. It replaces the hooded advisor pictogram (data/ui/pictograms.json, unused).",
+ "references": [
+  "ui/court/empty_seat_emblems.png"
+ ],
+ "cells": [
+  {
+   "key": "seat_plain",
+   "subject": "an empty seat: a square of plain dark woad-blue wool cloth sunk in a carved walnut frame with a fine gilt rule and a small gilt bead at each corner, nothing on the cloth",
+   "luma": 42.8,
+   "lum": "dark"
+  }
+ ],
+ "tranche": 9
+}

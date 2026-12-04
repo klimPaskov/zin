@@ -1,0 +1,49 @@
+{
+ "id": "ui-focus-laurel",
+ "family": "focus",
+ "kind": "grid",
+ "aspect": "3:2",
+ "grid": [
+  2,
+  2
+ ],
+ "ground": "black",
+ "matte": "outline",
+ "group": "focus_plaques",
+ "needs": [],
+ "note": "Art-first lane: the owner's pick of 21 November 2026 (family 07 of the plaque field, answer \"7\"): carved walnut plaques with a gilt bead and an upright laurel sprig at each end, at the three plaque textures of the focus view (focus_can_start_bg, focus_unavailable_bg and focus_completed_bg, 164 x 50, routed in data/ui/w4_icons.json), and the two masks the engine turns its light through over a focus in progress (focus_ongoing_mask2 and focus_ongoing_mask4). Can start lit pale gold over a gold-amber field, cannot start unlit grey-brown, completed with bright gold sprigs and green berries over a green field and no check mark; in progress the can-start plaque whose two laurel sprigs catch the turning light. The mask cell is cut in the can-start plaque's own box (box) and turned white with its brightness as alpha (alphaFrom luma), as the base game's masks are drawn, so the light falls on the sprigs pixel for pixel. The lit fields are bright, so the focus names take the dark-edged face zin_focus_name (data/ui/fonts.json). Measured in docs/plans/art_first/README.md.",
+ "references": [
+  "ui/kit/kit_tablet_lit.png",
+  "ui/kit/kit_frame.png",
+  "ui/kit/kit_tablet.png"
+ ],
+ "cells": [
+  {
+   "key": "plaque_available",
+   "subject": "a focus that can start: lit pale gold, carved walnut with a gilt bead, gleaming pale gold laurel sprigs at both ends and a warm gold-amber field",
+   "luma": 96.2,
+   "lum": "mid"
+  },
+  {
+   "key": "plaque_unavailable",
+   "subject": "a focus that cannot start: the same plaque unlit, dark grey-brown walnut leaves, dull bronze and a dark grey field",
+   "luma": 65,
+   "lum": "dark"
+  },
+  {
+   "key": "plaque_completed",
+   "subject": "a completed focus: no check mark, the laurel sprigs bright burnished gold with tiny green berries over a deep green field",
+   "luma": 65.7,
+   "lum": "dark"
+  },
+  {
+   "key": "ongoing_mask",
+   "box": "plaque_available",
+   "alphaFrom": "luma",
+   "subject": "the in-progress mask: the two laurel sprigs alone in white on black, where the turning light falls",
+   "luma": 255,
+   "lum": "light"
+  }
+ ],
+ "tranche": 7
+}

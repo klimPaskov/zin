@@ -1,0 +1,281 @@
+{
+  "source": "docs/specs/04_mechanics/the_waking.md. Owner: brief of 21 November 2026 section 12 (Umbravel), answers 25 (bound until it wakes), 49 (cruelty and dishonour feed Zol more; the peoples do not know it), 50 (deaths in the East count), 10 (the Bloody Forest's beasts invade the south more as the dark gathers) and the ruling relayed by the lead on 21 November (the forest is at war with nobody at the start; its beasts are a fear, and when they come at night they eat everyone in a village). Every number is the lane's proposal, balanced in the spec's section 6. Counts are in thousands of dead (the engine's casualties_k). Text never says what the dead are to Zol or that anyone knows the rule.",
+  "realm": "Umbravel",
+  "beasts": "Bloody Forest",
+  "constants": {
+    "need_waking": 1000,
+    "need_servant": 3000,
+    "need_stillness": 7000,
+    "need_silent": 15000,
+    "hasten_share": 0.75,
+    "weight_base": 1,
+    "weight_dark": 1.5,
+    "weight_dishonour": 2,
+    "share_burned": 0.5,
+    "share_quarter": 0.75,
+    "lump_sack": 20,
+    "lump_annex": 10,
+    "lump_kinwar": 15,
+    "lump_oath": 25,
+    "lump_ship": 2,
+    "lump_raid": 0.5,
+    "flow_share": 0.25,
+    "manpower_per_dead": 2,
+    "bonds_per_dead": 10,
+    "power_per_dead": 0.01,
+    "power_month_cap": 2,
+    "host_dead": 100,
+    "first_eshbein_free": 2,
+    "dark_waking": 5,
+    "dark_servant": 8,
+    "dark_stillness": 10,
+    "dark_silent": 15,
+    "raid_chance_0": 3,
+    "raid_chance_1": 6,
+    "raid_chance_2": 10,
+    "raid_chance_3": 16,
+    "raid_chance_4": 25,
+    "invasion_chance_1": 3,
+    "invasion_chance_2": 6,
+    "invasion_chance_3": 10,
+    "invasion_chance_4": 15,
+    "village_people": -1500,
+    "abandon_people": -1000,
+    "dread_stability": -0.01,
+    "lump_reprisal": 3
+  },
+  "days": {
+    "dishonour": 730,
+    "burn": 180,
+    "quarter": 180,
+    "beasts_night": 120,
+    "deathfield": 1095,
+    "raid_gap": 120,
+    "watched": 365,
+    "edge_burned": 365
+  },
+  "silentStates": 120,
+  "whisperOpinion": -30,
+  "whisperStrategy": 40,
+  "costs": {
+    "whisper": 50,
+    "grudge": 35,
+    "ship": 25,
+    "burn": 25,
+    "quarter": 25
+  },
+  "cooldowns": {
+    "whisper": 120,
+    "grudge": 90,
+    "ship": 60
+  },
+  "warSupport": {
+    "whisper": 0.03,
+    "grudge": 0.05,
+    "grudge_foe": 0.03,
+    "burn": -0.02
+  },
+  "stages": [
+    {
+      "n": 0,
+      "key": "binding",
+      "name": "The Binding"
+    },
+    {
+      "n": 1,
+      "key": "waking",
+      "need": "need_waking",
+      "dark": "dark_waking",
+      "flag": "zin_waking_1",
+      "name": "The Waking",
+      "event": 1
+    },
+    {
+      "n": 2,
+      "key": "servant",
+      "need": "need_servant",
+      "dark": "dark_servant",
+      "flag": "zin_waking_2",
+      "name": "The Servant's Hour",
+      "event": 3
+    },
+    {
+      "n": 3,
+      "key": "stillness",
+      "need": "need_stillness",
+      "dark": "dark_stillness",
+      "flag": "zin_waking_3",
+      "name": "The Long Stillness",
+      "event": 4
+    },
+    {
+      "n": 4,
+      "key": "silent",
+      "need": "need_silent",
+      "dark": "dark_silent",
+      "flag": "zin_waking_4",
+      "name": "The Last Stirring",
+      "event": 6
+    }
+  ],
+  "text": {
+    "category_dead": {
+      "title": "The Dead Below",
+      "desc": "Every war of the living sends its dead into the ground, and the ground of the north answers. Since the first day the world's wars have buried §Y[?global.zin_waking_dead|0]§! thousand. The host stands in [GetWakingStage]; the next stirring comes at §Y[?global.zin_waking_next|0]§! thousand. Held in the black ground and not yet given to the hosts: §Y[?ROOT.zin_waking_hoard|0]§! thousand."
+    },
+    "category_living": {
+      "title": "The Fallen of This War",
+      "desc": "The dead of this war lie in fields and ditches. What is done with them is the crown's to decide, and every people has its own counsel on it."
+    },
+    "stage_binding": "the Binding, unable to leave the dead north",
+    "stage_waking": "the Waking, free to march",
+    "stage_servant": "the Servant's Hour",
+    "stage_stillness": "the Long Stillness",
+    "stage_silent": "the Last Stirring",
+    "feed_tt": "A share of the dead held in the black ground goes to the hosts: the Eshbein gain bonds and ranks.",
+    "host_cost_tt": "§Y100§! thousand dead held in the black ground",
+    "burn_tt": "For half a year the dead of this war are burned on pyres instead of buried.",
+    "quarter_tt": "For half a year the hosts give quarter, spare the wounded and leave the towns standing.",
+    "whisper_tt": "A guest comes to the court of [FROM.GetName]. Afterwards it trusts one of its neighbours less, and its lords speak of old wrongs.",
+    "grudge_tt": "The court of [FROM.GetName] and its enemies remember why they took up arms, and grow less willing to lay them down.",
+    "ship_tt": "A boat of [FROM.GetName] does not come home from the northern waters."
+  },
+  "decisions": {
+    "whisper": {
+      "title": "A Guest at the Court of [FROM.GetName]",
+      "desc": "A traveller with cold hands sits at a court that is at peace, eats nothing, and leaves before dawn. The lords remember afterwards that he spoke of their neighbours."
+    },
+    "grudge": {
+      "title": "The Old Grudge of [FROM.GetName]",
+      "desc": "A war that might have ended is reminded of its reasons. Nobody in that court can say who reminded them."
+    },
+    "ship": {
+      "title": "A Boat That Does Not Come Home",
+      "desc": "A fishing boat strays into the still water of the Kusmeel and is not seen again. Its people will talk of black hulls, and few will listen."
+    },
+    "burn": {
+      "title": "Pyres for the Fallen",
+      "desc": "The fire-keepers of the Cold Lands say that a body given to the fire does not walk north. The temples call it heathen custom and the soldiers call it a waste of good earth."
+    },
+    "quarter": {
+      "title": "Give Quarter",
+      "desc": "Some captains hold that a war fought without cruelty leaves less behind it. Others say mercy only lengthens a war. The crown may order quarter given, and the hosts will grumble."
+    }
+  },
+  "ideas": {
+    "zin_waking_quarter": {
+      "name": "Quarter Given",
+      "desc": "The hosts spare the wounded and leave the towns standing. The captains grumble that it costs them battles.",
+      "picture": "beacon",
+      "mods": {
+        "army_attack_factor": -0.05,
+        "war_support_factor": -0.05
+      }
+    }
+  },
+  "dynamicModifier": {
+    "id": "zin_waking_beasts_night",
+    "name": "Beasts in the Night",
+    "desc": "Something came out of the Bloody Forest in the dark. The villages lock their doors at dusk and the roads are empty.",
+    "art": "ashen_waste",
+    "mods": {
+      "local_manpower": -0.25,
+      "local_supplies": -0.5,
+      "state_production_speed_buildings_factor": -0.25
+    }
+  },
+  "opinion": {
+    "id": "zin_waking_whispered",
+    "name": "Old Wrongs Remembered"
+  },
+  "events": {
+    "1": {
+      "title": "The Waking",
+      "desc": "The dead of the world's wars have gone into the ground, and the ground of the north has filled. The host that stood in its valleys since the first day turns its face south. Nothing holds it here any more.",
+      "option": "Let them march."
+    },
+    "2": {
+      "title": "The Still Sea",
+      "desc": "Fishers coming home from the north tell of a sea gone flat as slate and of lights on the black isles that are not fires. The harbour priests bless the boats twice. Nobody at court believes them.",
+      "option": "Fishers' tales."
+    },
+    "3": {
+      "title": "The Servant's Hour",
+      "desc": "The fields of the south are full of dead, and the north is louder for it. The one who rules Umbravel in the Old God's name may now go out among the living himself.",
+      "option": "The hour has come."
+    },
+    "4": {
+      "title": "The Long Stillness",
+      "desc": "Whole realms have died in the wars of the living. Where the dead now stand, nothing grows and nobody stays. The land itself falls silent behind the hosts.",
+      "option": "Let it be still."
+    },
+    "6": {
+      "title": "The Last Stirring",
+      "desc": "So many have died in this age that every field of the south is a grave. The north has nothing left to wait for. If the hosts hold enough of the world, the living will not rule it again.",
+      "option": "Then let them hold it."
+    },
+    "10": {
+      "title": "A Guest Who Did Not Eat",
+      "desc": "A traveller sat at our board last night, ate nothing and left before dawn. The lords cannot agree on what he said, only that it was about our neighbour, and that it was true.",
+      "option": "Our neighbour has much to answer for."
+    },
+    "11": {
+      "title": "Old Wrongs Remembered",
+      "desc": "There was talk of peace in the halls this month. Then the names of the fallen were read out, and the talk stopped. Nobody remembers who asked for the names.",
+      "option": "The war goes on."
+    },
+    "20": {
+      "title": "The Village by the Forest",
+      "desc": "In the night something came out of the Bloody Forest into a village of [zin_beast_village.GetName]. In the morning the doors stood open and there was nobody in the houses, the folds or the fields. The neighbours bar their doors at dusk, and the hunters will not follow the tracks.",
+      "option": "Set night watches on the forest road.",
+      "b": "Burn back the forest's edge.",
+      "c": "Bring the hamlets in from the forest's edge."
+    }
+  },
+  "ai": {
+    "whisper": {
+      "base": 6,
+      "noPowerBelow": 100
+    },
+    "grudge": {
+      "base": 4,
+      "noPowerBelow": 70
+    },
+    "ship": {
+      "base": 3,
+      "noPowerBelow": 50
+    },
+    "burn": {
+      "base": 0,
+      "waking": 4,
+      "cold": 6,
+      "dark": 3,
+      "darkAt": 25
+    },
+    "quarter": {
+      "base": 0,
+      "waking": 2,
+      "dark": 2,
+      "darkAt": 50
+    }
+  },
+  "oob": {
+    "minDivisions": 24,
+    "subunits": [
+      "zin_zol_deathless",
+      "zin_zol_deathless_crews"
+    ]
+  },
+  "invasionStage": 1,
+  "raidChoices": {
+    "watch_pp": 25,
+    "burn_stability": -0.02,
+    "abandon_infrastructure": 1,
+    "ai": {
+      "watch": 40,
+      "burn": 25,
+      "abandon": 35
+    }
+  },
+  "restDays": 540
+}

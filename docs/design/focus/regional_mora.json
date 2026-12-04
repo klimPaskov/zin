@@ -1,0 +1,4167 @@
+{
+ "id": "regional_mora",
+ "tier": "regional",
+ "countries": [
+  "Mora"
+ ],
+ "pending": "tier_b_east_places.json",
+ "summary": "The singers of the Hot Lake: eel-fishers and reed-builders who sing low so as not to wake the water, bought their freedom with harvests and fear the Saraunate.",
+ "spirits": {
+  "elders_robe": {
+   "name": "The Elder's Robe",
+   "desc": "No stranger sits in the singers' house while the robe is worn, and the shore trusts what is said there.",
+   "modifier": {
+    "stability_factor": 0.05,
+    "enemy_operative_detection_chance_factor": 0.2
+   }
+  },
+  "lake_republic": {
+   "name": "The Council of the Shore",
+   "desc": "The houses of the shore rule through a council that answers to the boats.",
+   "modifier": {
+    "political_power_gain": 0.1,
+    "trade_opinion_factor": 0.1
+   }
+  },
+  "salt_pact": {
+   "name": "Salt of the Pans",
+   "desc": "The hot pans send salt along every road, and the towns buy less of what they once had to buy.",
+   "modifier": {
+    "consumer_goods_factor": -0.04
+   }
+  },
+  "war_boats": {
+   "name": "War Boats on the Lake",
+   "desc": "Men and grain cross the water in a night that once took a week by the shore road.",
+   "modifier": {
+    "army_speed_factor": 0.1,
+    "supply_consumption_factor": -0.05
+   }
+  },
+  "lake_toll": {
+   "name": "Masters of the Lake",
+   "desc": "Nothing crosses the water without Mora's leave.",
+   "modifier": {
+    "army_attack_factor": 0.05,
+    "war_support_factor": 0.05
+   }
+  },
+  "shallow_galleys": {
+   "name": "Shallow Galleys",
+   "desc": "Low boats strike from the reeds where no one thought a boat could come.",
+   "modifier": {
+    "army_speed_factor": 0.05,
+    "army_attack_factor": 0.05
+   }
+  },
+  "eel_guilds": {
+   "name": "The Eel Guilds",
+   "desc": "The guilds count the catch and share it out.",
+   "modifier": {
+    "monthly_population": 0.05,
+    "consumer_goods_factor": -0.02
+   }
+  },
+  "full_stores": {
+   "name": "Full Eel Stores",
+   "desc": "No bad season frightens a town with a year's food in its vaults.",
+   "modifier": {
+    "stability_factor": 0.03,
+    "monthly_population": 0.05
+   }
+  },
+  "floating_villages": {
+   "name": "Floating Villages",
+   "desc": "The villages move before an army reaches them.",
+   "modifier": {
+    "army_core_defence_factor": 0.05,
+    "army_defence_factor": 0.05
+   }
+  },
+  "reed_maze": {
+   "name": "The Reed Maze",
+   "desc": "An enemy in the reeds sees nothing but reeds.",
+   "modifier": {
+    "army_core_defence_factor": 0.1
+   }
+  },
+  "boats_for_wounded": {
+   "name": "Boats for the Wounded",
+   "desc": "The wounded go home by water and many of them live to fight again.",
+   "modifier": {
+    "experience_loss_factor": -0.1
+   }
+  },
+  "one_shore": {
+   "name": "The Singers' Shore",
+   "desc": "One song-law binds the towns and the reeds, and both defend it.",
+   "modifier": {
+    "army_core_defence_factor": 0.05,
+    "trade_opinion_factor": 0.1
+   }
+  },
+  "keepers_seat": {
+   "name": "The Keepers' Seat",
+   "desc": "Every lake court hears a singer before it hears its captains.",
+   "modifier": {
+    "political_power_gain": 0.1,
+    "stability_factor": 0.05
+   }
+  },
+  "new_gonnois": {
+   "name": "A New Gonnois",
+   "desc": "The singers build on dry ground and build well.",
+   "modifier": {
+    "production_speed_buildings_factor": 0.1
+   }
+  },
+  "kept_the_lake": {
+   "name": "The Singers Who Kept the Lake",
+   "desc": "They sang through the waking, and nothing since has seemed too hard.",
+   "modifier": {
+    "stability_factor": 0.1,
+    "drift_defence_factor": 0.2
+   }
+  },
+  "long_singing": {
+   "name": "The Long Singing",
+   "desc": "The whole town sings for a year, and the looms go slow.",
+   "modifier": {
+    "industrial_capacity_factory": -0.1
+   },
+   "icon": "censer"
+  },
+  "water_truce": {
+   "name": "Quiet on the Water",
+   "desc": "For a season the lake is held quiet, and our shore is hard to take.",
+   "modifier": {
+    "army_core_defence_factor": 0.15
+   },
+   "icon": "olive_branch"
+  }
+ },
+ "events": {
+  "year_of_steam": {
+   "n": 1,
+   "title": "A Year of Steam",
+   "desc": "The lake boils along the shore. The water is white from one end to the other, the nets come up empty and the singers' throats are raw.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Sing through it.",
+     "effects": [
+      {
+       "call": "zin_regional_mora_steam_year"
+      },
+      {
+       "call": "zin_regional_mora_add_song",
+       "args": {
+        "value": 10
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 70
+     }
+    },
+    {
+     "name": "Take the salt it leaves.",
+     "effects": [
+      {
+       "call": "zin_regional_mora_steam_year"
+      },
+      {
+       "political_power": 75
+      },
+      {
+       "call": "zin_regional_mora_add_song",
+       "args": {
+        "value": -5
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    }
+   ]
+  },
+  "singers_hear": {
+   "n": 2,
+   "title": "The Singers Hear It",
+   "desc": "The oldest voices say that the water is changing its note. It has not turned yet, and there is still time to sing.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Sing now.",
+     "effects": [
+      {
+       "call": "zin_regional_mora_add_breath",
+       "args": {
+        "value": -10
+       }
+      },
+      {
+       "political_power": -25
+      }
+     ],
+     "ai_chance": {
+      "base": 80
+     }
+    },
+    {
+     "name": "Wait a little.",
+     "effects": [],
+     "ai_chance": {
+      "base": 20
+     }
+    }
+   ]
+  },
+  "houses_choose": {
+   "n": 3,
+   "title": "The Houses Choose Again",
+   "desc": "The singers' standing has fallen so low that the houses of the shore will no longer follow the old voice.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Let a new voice lead.",
+     "effects": [
+      {
+       "raw": "set_variable = { zin_mora_song = 50 }"
+      },
+      {
+       "stability": -0.03
+      }
+     ],
+     "ai_chance": {
+      "base": 70
+     }
+    },
+    {
+     "name": "Keep the old Elder.",
+     "effects": [
+      {
+       "stability": -0.05
+      },
+      {
+       "call": "zin_regional_mora_add_song",
+       "args": {
+        "value": 5
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    }
+   ]
+  },
+  "contest_of_voices": {
+   "n": 4,
+   "title": "The Contest of Voices",
+   "desc": "Three nights the singers stand on the quay and answer one another. On the third night two voices remain.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "The deepest voice.",
+     "effects": [
+      {
+       "call": "zin_regional_mora_add_song",
+       "args": {
+        "value": 10
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 70
+     }
+    },
+    {
+     "name": "The voice the town loves.",
+     "effects": [
+      {
+       "stability": 0.03
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    }
+   ]
+  },
+  "temple_findings": {
+   "n": 5,
+   "title": "The Temples' Books",
+   "desc": "The clerks have read the loan books to the end. The loans are generous past reason, and the lenders know too much about the town.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Keep the findings in the council's chest.",
+     "effects": [
+      {
+       "political_power": 25
+      }
+     ],
+     "ai_chance": {
+      "base": 60
+     }
+    },
+    {
+     "name": "Read them out in the fish-hall.",
+     "effects": [
+      {
+       "flag": {
+        "name": "zin_afrit_suspicious",
+        "days": 730
+       }
+      },
+      {
+       "call": "zin_afrit_add_veil",
+       "args": {
+        "value": -2
+       }
+      },
+      {
+       "stability": -0.02
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    }
+   ]
+  },
+  "reeds_council": {
+   "n": 6,
+   "title": "The Reed Houses Speak",
+   "desc": "The war has come near the shore, and the reed houses ask the fish-hall what the shore should do.",
+   "picture": "generic_war",
+   "options": [
+    {
+     "name": "Build.",
+     "effects": [
+      {
+       "building": {
+        "type": "bunker",
+        "level": 2,
+        "where": "capital"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Hide the villages.",
+     "effects": [
+      {
+       "stability": 0.03
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    },
+    {
+     "name": "Fight.",
+     "effects": [
+      {
+       "war_support": 0.05
+      },
+      {
+       "army_experience": 10
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    }
+   ]
+  },
+  "war_elder_choice": {
+   "n": 7,
+   "title": "The War-Elder and the Faith",
+   "desc": "The temples offer to bless the war boats. The war-elder must decide whether to take a blessing the singers would refuse.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Take their blessing.",
+     "effects": [
+      {
+       "call": "zin_afrit_add_footholds",
+       "args": {
+        "value": 1
+       }
+      },
+      {
+       "war_support": 0.05
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    },
+    {
+     "name": "Send them away.",
+     "effects": [
+      {
+       "call": "zin_afrit_add_footholds",
+       "args": {
+        "value": -1
+       }
+      },
+      {
+       "army_experience": 10
+      }
+     ],
+     "ai_chance": {
+      "base": 60
+     }
+    }
+   ]
+  },
+  "asked_porrenva": {
+   "n": 8,
+   "title": "The Lake Asks for a Shield",
+   "desc": "A deputation from the Hot Lake asks for a guarantee of its freedom, with three sheaves and a fine song.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "The lake has our word.",
+     "effects": [
+      {
+       "guarantee": "FROM"
+      }
+     ],
+     "ai_chance": {
+      "base": 60,
+      "modifiers": [
+       {
+        "factor": 3,
+        "if": [
+         {
+          "rule": {
+           "name": "zin_rule_historical_path",
+           "option": "HISTORICAL"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "We cannot spare the strength.",
+     "effects": [],
+     "ai_chance": {
+      "base": 40
+     }
+    }
+   ]
+  },
+  "asked_noris": {
+   "n": 9,
+   "title": "The Lake Asks for a Shield",
+   "desc": "A deputation from the Hot Lake comes to the wells with salt and smoked eel and asks for the riders' protection.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "The lake has our word.",
+     "effects": [
+      {
+       "guarantee": "FROM"
+      }
+     ],
+     "ai_chance": {
+      "base": 60
+     }
+    },
+    {
+     "name": "The wells are enough to guard.",
+     "effects": [],
+     "ai_chance": {
+      "base": 40
+     }
+    }
+   ]
+  },
+  "freedom_refused": {
+   "n": 10,
+   "title": "Mora Returns Our Letter",
+   "desc": "The lake towns have sent back our offer unopened, with three sheaves tied to it.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Let them keep their harvests.",
+     "effects": [
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "let_be"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 60
+     }
+    },
+    {
+     "name": "Remember the insult.",
+     "effects": [
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "mora_is_not_for_sale"
+       }
+      },
+      {
+       "political_power": 25
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    }
+   ]
+  },
+  "moult_guard": {
+   "n": 11,
+   "title": "Boats Off the Reeds",
+   "desc": "Boats from Gonnois have lain off the reeds all through the moult, and no raider has come near.",
+   "picture": "generic_peace",
+   "options": [
+    {
+     "name": "We will remember it.",
+     "effects": [
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "guarded_the_moult"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 90
+     }
+    },
+    {
+     "name": "We did not ask for them.",
+     "effects": [],
+     "ai_chance": {
+      "base": 10
+     }
+    }
+   ]
+  },
+  "reed_oath": {
+   "n": 12,
+   "title": "The Reed Oath",
+   "desc": "The Reed-Eldest asks whether the reed shore should swear itself under the singers' law and keep its own boats and customs.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "We will swear it.",
+     "effects": [
+      {
+       "raw": "FROM = { puppet = PREV }"
+      }
+     ],
+     "ai_chance": {
+      "base": 70,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "rule": {
+           "name": "zin_rule_historical_path",
+           "option": "HISTORICAL"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "The reeds swear to no one.",
+     "effects": [
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "reeds_refused"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    }
+   ]
+  },
+  "drak_letter": {
+   "n": 13,
+   "title": "A Letter from the Lake",
+   "desc": "The singers of Mora ask, politely and at length, that the furnace be sunk no deeper.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "The furnace will go no deeper.",
+     "effects": [
+      {
+       "raw": "FROM = { set_country_flag = zin_regional_mora_furnace_treaty }"
+      },
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "furnace_kept_shallow"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 50,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "rule": {
+           "name": "zin_rule_historical_path",
+           "option": "HISTORICAL"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "The forges are our own affair.",
+     "effects": [
+      {
+       "raw": "FROM = { add_opinion_modifier = { target = PREV modifier = zin_regional_mora_furnace_named } }"
+      }
+     ],
+     "ai_chance": {
+      "base": 50
+     }
+    }
+   ]
+  },
+  "plutondo_vents": {
+   "n": 14,
+   "title": "The Vents and the Lake",
+   "desc": "Mora asks that our ploughs leave the warm vents alone, for the sake of the lake.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Leave the vents.",
+     "effects": [
+      {
+       "raw": "FROM = { set_country_flag = zin_regional_mora_vent_treaty }"
+      },
+      {
+       "political_power": -25
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "factor": 2,
+        "if": [
+         {
+          "rule": {
+           "name": "zin_rule_historical_path",
+           "option": "HISTORICAL"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "The granaries come first.",
+     "effects": [],
+     "ai_chance": {
+      "base": 60
+     }
+    }
+   ]
+  },
+  "lake_moot": {
+   "n": 15,
+   "title": "The Lake Moot",
+   "desc": "The envoys of the shore sit on the benches of the fish-hall. The first question, as always, is whether the quiet still holds.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Renew the quiet.",
+     "effects": [
+      {
+       "call": "zin_regional_mora_add_breath",
+       "args": {
+        "value": -10
+       }
+      },
+      {
+       "call": "zin_regional_mora_add_song",
+       "args": {
+        "value": 10
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 80
+     }
+    },
+    {
+     "name": "Let it lapse.",
+     "effects": [
+      {
+       "political_power": 50
+      }
+     ],
+     "ai_chance": {
+      "base": 20
+     }
+    }
+   ]
+  },
+  "heirship_song": {
+   "n": 16,
+   "title": "A Verse Sung at the Gate",
+   "desc": "Singers from Mora have sung a verse that names the lords of the drowned road. Our scribes cannot say it is false.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Hear it with honour.",
+     "effects": [
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "heirship_song"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 60
+     }
+    },
+    {
+     "name": "Songs are not rolls.",
+     "effects": [
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "mora_is_not_for_sale"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    }
+   ]
+  },
+  "breath_warning": {
+   "n": 17,
+   "title": "The Lake Wakes",
+   "desc": "The note of the water has changed. The singers have no doubt of it, and ask who is to be told.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Warn every shore.",
+     "effects": [
+      {
+       "stability": -0.02
+      },
+      {
+       "raw": "every_other_country = {\n\tlimit = { OR = { tag = MLM tag = KRS tag = OST tag = DRA } }\n\tadd_opinion_modifier = { target = ROOT modifier = zin_regional_mora_warned_by_singers }\n}"
+      }
+     ],
+     "ai_chance": {
+      "base": 80
+     }
+    },
+    {
+     "name": "Keep it in the house.",
+     "effects": [
+      {
+       "political_power": 50
+      }
+     ],
+     "ai_chance": {
+      "base": 20
+     }
+    }
+   ]
+  },
+  "lakes_due": {
+   "n": 18,
+   "title": "The Lake's Due",
+   "desc": "Mora asks every realm on the water for its share of the song, as each year.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Pay the song.",
+     "effects": [
+      {
+       "political_power": -25
+      },
+      {
+       "raw": "FROM = {\n\tadd_political_power = 25\n\tif = { limit = { has_country_flag = zin_regional_mora_due_paid } add_political_power = 15 }\n}"
+      },
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "friends_of_the_song"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 70
+     }
+    },
+    {
+     "name": "We owe no singer.",
+     "effects": [
+      {
+       "raw": "set_country_flag = { flag = zin_regional_mora_due_refused days = 730 }"
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    }
+   ]
+  },
+  "harvests_read": {
+   "n": 19,
+   "title": "The Price Read Aloud",
+   "desc": "In the fish-hall the clerk reads the weight of three harvests, sheaf by sheaf, and the benches are silent to the end.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Never again at that price.",
+     "effects": [
+      {
+       "war_support": 0.03
+      }
+     ],
+     "ai_chance": {
+      "base": 60
+     }
+    },
+    {
+     "name": "Better grain than blood.",
+     "effects": [
+      {
+       "stability": 0.03
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    }
+   ]
+  },
+  "riders_return": {
+   "n": 20,
+   "title": "The Riders Return",
+   "desc": "The Hesmar riders are back on the lake's grass, and ask what it is worth to the town to see them go.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Pay them again.",
+     "effects": [
+      {
+       "political_power": -25
+      },
+      {
+       "stability": 0.02
+      }
+     ],
+     "ai_chance": {
+      "base": 60
+     }
+    },
+    {
+     "name": "Drive them off.",
+     "effects": [
+      {
+       "army_experience": 10
+      },
+      {
+       "manpower": -1000
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    }
+   ]
+  },
+  "reed_paths_shown": {
+   "n": 21,
+   "title": "Shown the Channels",
+   "desc": "The singers of Mora have led our boatmen through the reeds by night, a courtesy not shown to anyone in living memory.",
+   "picture": "generic_peace",
+   "options": [
+    {
+     "name": "Swear friendship on it.",
+     "effects": [
+      {
+       "non_aggression": "FROM"
+      }
+     ],
+     "ai_chance": {
+      "base": 80
+     }
+    },
+    {
+     "name": "Thank them and go home.",
+     "effects": [],
+     "ai_chance": {
+      "base": 20
+     }
+    }
+   ]
+  },
+  "jar_welcomed": {
+   "n": 22,
+   "title": "The Jar at Gonnois",
+   "desc": "Singers meet us on the quay and carry the sealed jar into the fish-hall on their own shoulders, under a cloth.",
+   "picture": "generic_peace",
+   "options": [
+    {
+     "name": "Teach them what we know of wards.",
+     "effects": [
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "exiles_welcomed"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 80
+     }
+    },
+    {
+     "name": "Keep our own counsel.",
+     "effects": [
+      {
+       "political_power": 25
+      }
+     ],
+     "ai_chance": {
+      "base": 20
+     }
+    }
+   ]
+  },
+  "oldest_verses": {
+   "n": 23,
+   "title": "The Oldest Verses",
+   "desc": "An old woman of the house remembers a verse that nobody else has. It names a place under the lake that no map shows.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Write it down.",
+     "effects": [
+      {
+       "research": {
+        "categories": [
+         "zin_cat_scholarship"
+        ],
+        "bonus": 0.3,
+        "uses": 1
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 60
+     }
+    },
+    {
+     "name": "Keep it in the mouth.",
+     "effects": [
+      {
+       "call": "zin_regional_mora_add_song",
+       "args": {
+        "value": 5
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 40
+     }
+    }
+   ]
+  },
+  "debt_sung_out": {
+   "n": 24,
+   "title": "The Last Verse",
+   "desc": "The temples' clerk closes the book while the singers are still holding the last note.",
+   "picture": "generic_peace",
+   "options": [
+    {
+     "name": "Ring no bell. Sing.",
+     "effects": [
+      {
+       "call": "zin_regional_mora_add_song",
+       "args": {
+        "value": 10
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 70
+     }
+    },
+    {
+     "name": "Give the town a feast.",
+     "effects": [
+      {
+       "political_power": -25
+      },
+      {
+       "stability": 0.05
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    }
+   ]
+  },
+  "pieces_answer": {
+   "n": 25,
+   "title": "Mora Will Not Be Bought",
+   "desc": "Our factors report that the lake towns will sell nothing and buy nothing from us on those terms.",
+   "picture": "generic_court",
+   "options": [
+    {
+     "name": "Let the lake be.",
+     "effects": [
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "let_be"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 50
+     }
+    },
+    {
+     "name": "Every piece has a price.",
+     "effects": [
+      {
+       "political_power": 25
+      },
+      {
+       "opinion": {
+        "target": "FROM",
+        "modifier": "mora_is_not_for_sale"
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 50
+     }
+    }
+   ]
+  }
+ },
+ "scripted_effects": {
+  "zin_regional_mora_open": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { NOT = { has_variable = zin_mora_song } }\n\tset_variable = { zin_mora_song = 60 }\n}\nif = {\n\tlimit = { NOT = { has_variable = zin_mora_breath } }\n\tset_variable = { zin_mora_breath = 20 }\n}"
+    }
+   ]
+  },
+  "zin_regional_mora_add_song": {
+   "args": {
+    "value": "number"
+   },
+   "effects": [
+    {
+     "raw": "add_to_variable = { zin_mora_song = zin_arg_value }\nclamp_variable = { var = zin_mora_song min = 0 max = 100 }"
+    }
+   ]
+  },
+  "zin_regional_mora_add_breath": {
+   "args": {
+    "value": "number"
+   },
+   "effects": [
+    {
+     "raw": "add_to_variable = { zin_mora_breath = zin_arg_value }\nclamp_variable = { var = zin_mora_breath min = 0 max = 100 }\nif = {\n\tlimit = { has_country_flag = zin_regional_mora_song_holds check_variable = { zin_mora_song > 70 } check_variable = { zin_mora_breath > 79 } }\n\tset_variable = { zin_mora_breath = 79 }\n}"
+    }
+   ]
+  },
+  "zin_regional_mora_raise_militia": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { NOT = { has_template = \"Shore Militia\" } }\n\tdivision_template = {\n\t\tname = \"Shore Militia\"\n\t\tregiments = {\n\t\t\tzin_men_infantry = { x = 0 y = 0 }\n\t\t\tzin_men_infantry = { x = 0 y = 1 }\n\t\t\tzin_men_archers = { x = 1 y = 0 }\n\t\t}\n\t}\n}\ncapital_scope = {\n\tcreate_unit = {\n\t\tdivision = \"name = \\\"Shore Militia\\\" division_template = \\\"Shore Militia\\\" start_experience_factor = 0.1 start_equipment_factor = 1\"\n\t\towner = ROOT\n\t\tcount = 2\n\t}\n}"
+    }
+   ]
+  },
+  "zin_regional_mora_steam_year": {
+   "effects": [
+    {
+     "raw": "set_variable = { zin_mora_breath = 30 }\nif = {\n\tlimit = { NOT = { has_country_flag = zin_regional_mora_shore_left } }\n\tadd_stability = -0.05\n\tif = { limit = { NOT = { has_country_flag = zin_regional_mora_eels_stored } } add_manpower = -3000 }\n\tif = { limit = { NOT = { has_country_flag = zin_regional_mora_reed_builders } } capital_scope = { damage_building = { type = infrastructure damage = 1 } } }\n\tif = { limit = { has_country_flag = zin_regional_mora_famine_stores } add_stability = 0.02 }\n}\nif = {\n\tlimit = { capital_scope = { is_owned_and_controlled_by = ROOT } }\n\tset_country_flag = zin_regional_mora_steam_outlived\n}\nif = {\n\tlimit = { has_country_flag = zin_regional_mora_unleashed }\n\tclr_country_flag = zin_regional_mora_unleashed\n\tevery_enemy_country = {\n\t\tadd_stability = -0.1\n\t\tadd_war_support = -0.05\n\t}\n}\nevery_other_country = {\n\tlimit = { has_country_flag = zin_regional_mora_due_refused }\n\tadd_stability = -0.05\n}"
+    }
+   ]
+  },
+  "zin_regional_mora_monthly": {
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_mora_low_song_open }\n\tzin_regional_mora_open = yes\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_variable = zin_mora_breath }\n\tif = {\n\t\tlimit = { OR = { has_global_flag = zin_war_of_last_crowns OST = { has_war = yes } } }\n\t\tif = { limit = { has_country_flag = zin_regional_mora_far_shore } add_to_variable = { zin_mora_breath = 0.5 } }\n\t\telse = { add_to_variable = { zin_mora_breath = 1 } }\n\t}\n\telse = { add_to_variable = { zin_mora_breath = -0.5 } }\n\tif = {\n\t\tlimit = { country_exists = DRA DRA = { NOT = { has_country_flag = zin_regional_mora_furnace_treaty } check_variable = { zin_drak_furnace_heat > 20 } } }\n\t\tadd_to_variable = { zin_mora_breath = 1 }\n\t}\n\tif = { limit = { has_country_flag = zin_regional_mora_lake_fleet } add_to_variable = { zin_mora_breath = 1 } }\n\tif = { limit = { country_exists = PLO PLO = { has_country_flag = zin_regional_mora_vent_treaty } } add_to_variable = { zin_mora_breath = -0.25 } }\n\tif = { limit = { has_country_flag = zin_regional_mora_marks_read } add_to_variable = { zin_mora_breath = -0.1 } }\n\tif = { limit = { has_country_flag = zin_regional_mora_one_song_law MLM = { is_subject_of = ROOT } } add_to_variable = { zin_mora_breath = -0.25 } }\n\tif = { limit = { has_country_flag = zin_regional_mora_song_taught country_exists = MLM } add_to_variable = { zin_mora_breath = -0.25 } }\n\tclamp_variable = { var = zin_mora_breath min = 0 max = 100 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_regional_mora_song_holds check_variable = { zin_mora_song > 70 } check_variable = { zin_mora_breath > 79 } }\n\t\tset_variable = { zin_mora_breath = 79 }\n\t}\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { check_variable = { zin_mora_breath > 79 } NOT = { has_country_flag = zin_regional_mora_steam_recent } }\n\tset_country_flag = { flag = zin_regional_mora_steam_recent days = 3650 }\n\tcountry_event = zin_regional_mora.1\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_mora_chronicle_kept check_variable = { zin_mora_breath > 65 } NOT = { has_country_flag = zin_regional_mora_heard_recently } NOT = { has_country_flag = zin_regional_mora_steam_recent } }\n\tset_country_flag = { flag = zin_regional_mora_heard_recently days = 1825 }\n\tcountry_event = zin_regional_mora.2\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_variable = zin_mora_song check_variable = { zin_mora_song < 30 } NOT = { has_country_flag = zin_regional_mora_houses_chose } NOT = { has_country_flag = zin_regional_mora_war_elder } }\n\tset_country_flag = { flag = zin_regional_mora_houses_chose days = 1825 }\n\tcountry_event = zin_regional_mora.3\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_mora_furnace_protest check_variable = { zin_mora_song > 60 } country_exists = DRA DRA = { check_variable = { zin_drak_furnace_heat > 20 } } }\n\tDRA = { add_political_power = -3 }\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_mora_road_share check_variable = { global.zin_east_road_lake > 0 } }\n\tadd_political_power = 3\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_mora_warm_catch check_variable = { zin_mora_breath > 39 } check_variable = { zin_mora_breath < 71 } }\n\tadd_political_power = 3\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_mora_singers_at_war has_war = yes check_variable = { zin_mora_song > 50 } }\n\tadd_stability = 0.005\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_mora_reed_voice has_war = yes NOT = { has_country_flag = zin_regional_mora_reeds_spoke } }\n\tset_country_flag = { flag = zin_regional_mora_reeds_spoke days = 1095 }\n\tcountry_event = zin_regional_mora.6\n}"
+    },
+    {
+     "raw": "if = { limit = { has_country_flag = zin_regional_mora_elder_robed has_country_flag = zin_regional_mora_deepest_song } add_to_variable = { zin_mora_song = 0.25 } clamp_variable = { var = zin_mora_song min = 0 max = 100 } }"
+    },
+    {
+     "raw": "if = { limit = { has_country_flag = zin_regional_mora_eel_guilds } add_political_power = 1 }\nif = { limit = { has_country_flag = zin_regional_mora_new_gonnois } add_political_power = 2 }"
+    },
+    {
+     "raw": "if = { limit = { has_country_flag = zin_regional_mora_floating surrender_progress > 0 } add_manpower = 300 }\nif = { limit = { has_country_flag = zin_regional_mora_wounded_boats has_war = yes } add_manpower = 200 }"
+    },
+    {
+     "raw": "if = {\n\tlimit = { has_country_flag = zin_regional_mora_riders_paid NOT = { has_country_flag = zin_regional_mora_riders_asked } }\n\tset_country_flag = { flag = zin_regional_mora_riders_asked days = 1095 }\n\tcountry_event = { id = zin_regional_mora.20 days = 360 }\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { check_variable = { zin_mora_breath < 40 } }\n\tadd_to_variable = { zin_mora_quiet_months = 1 }\n}\nelse = {\n\tset_variable = { zin_mora_quiet_months = 0 }\n}"
+    },
+    {
+     "raw": "if = {\n\tlimit = { zin_regional_mora_fifth_open = yes NOT = { has_country_flag = zin_regional_mora_band_seen } }\n\tset_country_flag = zin_regional_mora_band_seen\n\tmark_focus_tree_layout_dirty = yes\n}"
+    }
+   ]
+  }
+ },
+ "scripted_triggers": {
+  "zin_regional_mora_reeds_sworn": {
+   "conditions": [
+    {
+     "raw": "MLM = { is_subject_of = ROOT }"
+    }
+   ]
+  },
+  "zin_regional_mora_fifth_open": {
+   "conditions": [
+    {
+     "or": [
+      {
+       "global_flag": "zin_pp_fifth_age"
+      },
+      {
+       "global_flag": "zin_ending_lost_cause"
+      },
+      {
+       "global_flag": "zin_ending_children_of_volgan"
+      },
+      {
+       "global_flag": "zin_ending_ashen_throne"
+      },
+      {
+       "after": "1760.3.1"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "opinion_modifiers": {
+  "mora_is_not_for_sale": {
+   "value": -10,
+   "decay": 0.5,
+   "name": "Mora Is Not for Sale"
+  },
+  "bought_its_clan": {
+   "value": -10,
+   "decay": 0.5,
+   "name": "Our Riders, Bought Twice"
+  },
+  "let_be": {
+   "value": 10,
+   "decay": 0.5,
+   "name": "The Lake Let Be"
+  },
+  "furnace_named": {
+   "value": -10,
+   "decay": 0.5,
+   "name": "Named Before the Road"
+  },
+  "furnace_kept_shallow": {
+   "value": 20,
+   "decay": 0.5,
+   "name": "The Furnace Kept Shallow"
+  },
+  "open_council": {
+   "value": 10,
+   "decay": 0.5,
+   "name": "An Open Council"
+  },
+  "rim_friends": {
+   "value": 15,
+   "decay": 0.5,
+   "name": "Friends on the Rim"
+  },
+  "marks_bought": {
+   "value": 20,
+   "decay": 0.5,
+   "name": "The Marks Shared"
+  },
+  "salt_sold": {
+   "value": 15,
+   "decay": 0.5,
+   "name": "Salt Sold Fairly"
+  },
+  "guarded_the_moult": {
+   "value": 30,
+   "decay": 0.5,
+   "name": "Guarded the Moult"
+  },
+  "reeds_refused": {
+   "value": -5,
+   "decay": 0.5,
+   "name": "The Reeds Refused"
+  },
+  "reed_paths": {
+   "value": 20,
+   "decay": 0.5,
+   "name": "Shown the Reed Paths"
+  },
+  "exiles_welcomed": {
+   "value": 25,
+   "decay": 0.5,
+   "name": "Welcomed at Gonnois"
+  },
+  "warned_by_singers": {
+   "value": 10,
+   "decay": 0.5,
+   "name": "Warned by the Singers"
+  },
+  "heirship_song": {
+   "value": 10,
+   "decay": 0.5,
+   "name": "The Song of the Drowned Road"
+  },
+  "friends_of_the_song": {
+   "value": 20,
+   "decay": 0.5,
+   "name": "Friends of the Song"
+  },
+  "debt_ended": {
+   "value": 10,
+   "decay": 0.5,
+   "name": "A Debt Honestly Ended"
+  }
+ },
+ "ai_strategies": [
+  {
+   "country": "Mora",
+   "type": "befriend",
+   "target": "Melmeq",
+   "value": 10
+  },
+  {
+   "country": "Mora",
+   "type": "befriend",
+   "target": "Alerhia",
+   "value": 10
+  },
+  {
+   "country": "Mora",
+   "type": "befriend",
+   "target": "Kersian",
+   "value": 5
+  }
+ ],
+ "focuses": [
+  {
+   "key": "the_singers_house",
+   "name": "The Singers' House",
+   "desc": "In the singers' house at Gonnois the oldest voices count who sings well and who has only a loud throat. The realm has always listened to the count.",
+   "icon": "lantern_chain",
+   "x": 12,
+   "y": 0,
+   "days": 35,
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_mora_open"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "The singers' standing is counted from this day, and the lake's breath with it."
+    }
+   ]
+  },
+  {
+   "key": "the_low_song",
+   "name": "The Low Song",
+   "desc": "The Litany is sung low, so that the water does not hear it as a challenge. The singers take their places along the shore at dusk and read how the lake answers.",
+   "icon": "censer",
+   "x": 16,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_singers_house"
+    ]
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political",
+    "stability"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_mora_open"
+    },
+    {
+     "flag": "zin_regional_mora_low_song_open"
+    },
+    {
+     "tooltip": "We may Sing the Litany Low and The Long Song, and we alone read the lake's breath."
+    }
+   ]
+  },
+  {
+   "key": "three_harvests_remembered",
+   "name": "Three Harvests Remembered",
+   "desc": "The price of the lake's freedom was paid in grain, and the fish-hall keeps the count. Every child of Gonnois can say what three harvests weigh.",
+   "icon": "granary",
+   "x": 35,
+   "y": 0,
+   "days": 35,
+   "ai": {
+    "base": 70
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_harvests_counted"
+    },
+    {
+     "event": "harvests_read"
+    },
+    {
+     "for_country": {
+      "country": "Ostoroth",
+      "effects": [
+       {
+        "opinion": {
+         "target": "ROOT",
+         "modifier": "mora_is_not_for_sale"
+        }
+       }
+      ]
+     }
+    }
+   ],
+   "available": [
+    {
+     "focus_done": "the_singers_house"
+    }
+   ]
+  },
+  {
+   "key": "the_quiet_lake_law",
+   "name": "The Quiet-Lake Law",
+   "desc": "No drum, no bell and no war-keel on the water. The law is old and was never written, until a clerk of the fish-hall sets it down in a plain hand.",
+   "icon": "charter_old",
+   "x": 16,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_low_song"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_law_sworn"
+    },
+    {
+     "stability": 0.03
+    },
+    {
+     "call": "zin_regional_mora_add_song",
+     "args": {
+      "value": 5
+     }
+    },
+    {
+     "tooltip": "While the law holds, no war boats are built on the lake."
+    }
+   ]
+  },
+  {
+   "key": "the_steam_eels",
+   "name": "The Steam-Eels",
+   "desc": "The smoking-houses along the shore keep enough eel for a hard year. When the water boils and the fishing stops, no family of the lake has to leave it.",
+   "icon": "fishing_boats",
+   "x": 26,
+   "y": 0,
+   "days": 35,
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_eels_stored"
+    },
+    {
+     "tooltip": "A Year of Steam takes no people from us."
+    }
+   ],
+   "available": [
+    {
+     "focus_done": "the_singers_house"
+    }
+   ]
+  },
+  {
+   "key": "the_year_of_steam_remembered",
+   "name": "The Year of Steam Remembered",
+   "desc": "The singers read the chronicle of the year the lake turned over in its sleep. They mark the first signs of it on the walls of the fish-hall.",
+   "icon": "book_lore",
+   "x": 19,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_low_song"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_chronicle_kept"
+    },
+    {
+     "raw": "activate_mission = zin_regional_mora_the_song_holds_mission"
+    },
+    {
+     "tooltip": "The singers will give warning when the lake begins to turn."
+    }
+   ]
+  },
+  {
+   "key": "a_choir_in_every_town",
+   "name": "A Choir in Every Town",
+   "desc": "Each town of the shore sends its best voices to learn the Litany at Gonnois, and takes them home again to teach the rest.",
+   "icon": "guild_hall",
+   "x": 12,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_low_song"
+    ]
+   ],
+   "ai": {
+    "base": 45
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_choirs"
+    },
+    {
+     "call": "zin_regional_mora_add_song",
+     "args": {
+      "value": 5
+     }
+    },
+    {
+     "tooltip": "Singing the Litany Low lowers the breath by fifteen, not ten."
+    }
+   ]
+  },
+  {
+   "key": "the_song_to_the_far_shore",
+   "name": "The Song to the Far Shore",
+   "desc": "The singers put out in flat boats and sing across the water to the far shore, where the Saraunate's diggers work. The lake hears them first.",
+   "icon": "shipwright_yard",
+   "x": 11,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "a_choir_in_every_town"
+    ]
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_far_shore"
+    },
+    {
+     "tooltip": "The lake's breath rises only half as fast while the great powers are at war."
+    }
+   ]
+  },
+  {
+   "key": "the_singers_warning",
+   "name": "The Singers' Warning",
+   "desc": "A house that can read the lake owes its neighbours the reading. Messengers are chosen who can carry a warning without frightening anyone more than they must.",
+   "icon": "eye_watchful",
+   "x": 13,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "a_choir_in_every_town"
+    ]
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_warning_open"
+    },
+    {
+     "tooltip": "We may Warn the Lake when its breath runs high."
+    }
+   ]
+  },
+  {
+   "key": "the_furnace_protested",
+   "name": "The Furnace Protested",
+   "desc": "Letters go to Drak and to Plutondo before every city of the road, naming the furnaces and the vents by which the lake is woken.",
+   "icon": "scroll_sealed",
+   "x": 12,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_song_to_the_far_shore"
+    ],
+    [
+     "the_singers_warning"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_furnace_protest"
+    },
+    {
+     "for_country": {
+      "country": "Drak",
+      "effects": [
+       {
+        "opinion": {
+         "target": "ROOT",
+         "modifier": "furnace_named"
+        }
+       },
+       {
+        "political_power": -25
+       }
+      ]
+     }
+    },
+    {
+     "for_country": {
+      "country": "Plutondo",
+      "effects": [
+       {
+        "opinion": {
+         "target": "ROOT",
+         "modifier": "furnace_named"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_long_song_kept",
+   "name": "The Long Song Kept",
+   "desc": "The long singing no longer stops the smoking-houses and the looms. The singers have learned to take it in turns, so that the voice never fails and the work never stops.",
+   "icon": "hymn_choir",
+   "x": 11,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_furnace_protested"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_long_song_kept"
+    },
+    {
+     "call": "zin_regional_mora_add_song",
+     "args": {
+      "value": 5
+     }
+    },
+    {
+     "tooltip": "The Long Song no longer stills our workshops."
+    }
+   ]
+  },
+  {
+   "key": "the_quiet_lake_kept",
+   "name": "The Quiet Lake Kept",
+   "desc": "The law is sworn again on the water, each town with its own words. A new smoking-house rises at Gonnois on the strength of it.",
+   "icon": "charter_free",
+   "x": 15,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_quiet_lake_law"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_lake_fleet"
+   ],
+   "ai": {
+    "base": 80
+   },
+   "filters": [
+    "industry",
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_law_kept"
+    },
+    {
+     "call": "zin_regional_mora_add_song",
+     "args": {
+      "value": 10
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "raw": "activate_mission = zin_regional_mora_a_quiet_year"
+    }
+   ]
+  },
+  {
+   "key": "the_song_holds",
+   "name": "The Song Holds",
+   "desc": "For a long age the lake has not been sung to with such skill. Those who live by it sleep soundly, and say so.",
+   "icon": "olive_branch",
+   "x": 11,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_long_song_kept"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_song_holds"
+    },
+    {
+     "tooltip": "While the singers' standing is above seventy, the lake's breath cannot reach a Year of Steam."
+    }
+   ]
+  },
+  {
+   "key": "the_deepest_song",
+   "name": "The Deepest Song",
+   "desc": "The head of the house is chosen for the depth of the song, and for nothing else. The contest lasts three nights and nobody sleeps through it.",
+   "icon": "handshake_oath",
+   "x": 0,
+   "y": 0,
+   "days": 35,
+   "mutually_exclusive": [
+    "the_shores_vote"
+   ],
+   "ai": {
+    "base": 70
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_deepest_song"
+    },
+    {
+     "call": "zin_regional_mora_add_song",
+     "args": {
+      "value": 15
+     }
+    },
+    {
+     "event": {
+      "key": "contest_of_voices",
+      "days": 10
+     }
+    }
+   ],
+   "available": [
+    {
+     "focus_done": "the_singers_house"
+    }
+   ]
+  },
+  {
+   "key": "the_shores_vote",
+   "name": "The Shore's Vote",
+   "desc": "The houses and boat-holders of the shore choose the head of the singers by painted tokens. The best singer does not always win, and the losers are not shy to say so.",
+   "icon": "birth_rolls",
+   "x": 2,
+   "y": 0,
+   "days": 35,
+   "mutually_exclusive": [
+    "the_deepest_song"
+   ],
+   "ai": {
+    "base": 10,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_shore_vote"
+    },
+    {
+     "political_power": 100
+    },
+    {
+     "call": "zin_regional_mora_add_song",
+     "args": {
+      "value": -10
+     }
+    }
+   ],
+   "available": [
+    {
+     "focus_done": "the_singers_house"
+    }
+   ]
+  },
+  {
+   "key": "the_elders_robe",
+   "name": "The Elder's Robe",
+   "desc": "The robe of the Elder is set apart from other cloth, and no foreign envoy is let into the house while it is worn.",
+   "icon": "ranger_cloak",
+   "x": 0,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_deepest_song"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "add_spirit": "elders_robe"
+    },
+    {
+     "flag": "zin_regional_mora_elder_robed"
+    },
+    {
+     "tooltip": "Under the robe the singers' standing rises a little each month."
+    }
+   ]
+  },
+  {
+   "key": "the_lake_republic",
+   "name": "The Council of Boats",
+   "desc": "A council of the shore's houses sits in the fish-hall and answers to the boats that sent it. Merchants find it easy to deal with and hard to bribe.",
+   "icon": "council_table",
+   "x": 2,
+   "y": 1,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_shores_vote"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "add_spirit": "lake_republic"
+    },
+    {
+     "flag": "zin_regional_mora_lake_republic"
+    },
+    {
+     "tooltip": "We may call a Council of the Shore."
+    },
+    {
+     "opinion": {
+      "target": "Stabilo",
+      "modifier": "open_council",
+      "both_ways": true
+     }
+    },
+    {
+     "opinion": {
+      "target": "Noris",
+      "modifier": "open_council",
+      "both_ways": true
+     }
+    }
+   ]
+  },
+  {
+   "key": "ledgers_of_the_temples",
+   "name": "The Temples' Ledgers",
+   "desc": "The temples lend freely and ask for little. The fish-hall asks to see their books, and sets two clerks to copy every loan.",
+   "icon": "ledger_coins",
+   "x": 35,
+   "y": 2,
+   "days": 35,
+   "ai": {
+    "base": 25,
+    "modifiers": [
+     {
+      "factor": 3,
+      "if": [
+       {
+        "or": [
+         {
+          "check": "zin_rules_ai_branch_east_refuse_afrit"
+         },
+         {
+          "check": "zin_rules_ai_branch_east_unite_without_afrit"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_east_court_audit"
+    },
+    {
+     "call": "zin_afrit_add_footholds",
+     "args": {
+      "value": -1
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "event": "temple_findings"
+    }
+   ],
+   "available": [
+    {
+     "focus_done": "the_singers_house"
+    }
+   ],
+   "prerequisite": [
+    [
+     "hesilek_paid"
+    ]
+   ]
+  },
+  {
+   "key": "a_shield_from_porrenva",
+   "name": "A Shield from Porrenva",
+   "desc": "The Saraunate is large and the lake is small. A deputation climbs the long road to Porrenva to ask for a guarantee.",
+   "icon": "fort_wall",
+   "x": 31,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "three_harvests_remembered"
+    ]
+   ],
+   "mutually_exclusive": [
+    "a_shield_from_ushqaar"
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_asked_porrenva"
+    },
+    {
+     "event_for": {
+      "country": "realm:kethria",
+      "key": "asked_porrenva"
+     },
+     "needs": [
+      "realm:kethria"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a_shield_from_ushqaar",
+   "name": "A Shield from the Camel Lords",
+   "desc": "The riders of Noris are as far from the Saraunate's mind as any friend could be. A deputation takes lake salt and smoked eel to their wells.",
+   "icon": "camel_rider",
+   "x": 33,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "three_harvests_remembered"
+    ]
+   ],
+   "mutually_exclusive": [
+    "a_shield_from_porrenva"
+   ],
+   "ai": {
+    "base": 20
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "call": "zin_east_add_lean",
+     "args": {
+      "value": 10
+     }
+    },
+    {
+     "event_for": {
+      "country": "Noris",
+      "key": "asked_noris"
+     }
+    }
+   ]
+  },
+  {
+   "key": "hesilek_paid",
+   "name": "The Riders Paid",
+   "desc": "The Hesmar riders who graze the lake's grass are paid to graze somewhere else. The Saraunate hears that its paid clan can be bought twice.",
+   "icon": "coin_chest",
+   "x": 35,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "three_harvests_remembered"
+    ]
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_riders_paid"
+    },
+    {
+     "political_power": -50
+    },
+    {
+     "for_country": {
+      "country": "Ostoroth",
+      "effects": [
+       {
+        "opinion": {
+         "target": "ROOT",
+         "modifier": "bought_its_clan"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "non_aggression": "realm:hesilek",
+     "needs": [
+      "realm:hesilek"
+     ]
+    },
+    {
+     "stability": 0.03
+    }
+   ]
+  },
+  {
+   "key": "friends_on_the_rim",
+   "name": "Friends on the Rim",
+   "desc": "The old realm of the lake has fallen away by sale and by pay, piece after piece. The pieces send word to one another.",
+   "icon": "handshake_oath",
+   "x": 38,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "three_harvests_remembered"
+    ]
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_rim_friends"
+    },
+    {
+     "non_aggression": "Melmeq"
+    },
+    {
+     "opinion": {
+      "target": "Kersian",
+      "modifier": "rim_friends",
+      "both_ways": true
+     }
+    },
+    {
+     "non_aggression": "realm:saelia",
+     "needs": [
+      "realm:saelia"
+     ]
+    },
+    {
+     "opinion": {
+      "target": "realm:aiseth",
+      "modifier": "rim_friends",
+      "both_ways": true
+     },
+     "needs": [
+      "realm:aiseth"
+     ]
+    },
+    {
+     "tooltip": "Boats may be sent round the rim to renew our friendships."
+    }
+   ]
+  },
+  {
+   "key": "the_freedom_unsold",
+   "name": "The Freedom Unsold",
+   "desc": "Let the Saraunate offer any price. The fish-hall sends back its answer unopened, with three sheaves tied to it.",
+   "icon": "chain_broken",
+   "x": 37,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "friends_on_the_rim"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_mora_add_song",
+     "args": {
+      "value": 10
+     }
+    },
+    {
+     "flag": "zin_regional_mora_freedom_unsold"
+    },
+    {
+     "event_for": {
+      "country": "Ostoroth",
+      "key": "freedom_refused"
+     }
+    }
+   ]
+  },
+  {
+   "key": "faith_in_the_deliverers_friends",
+   "name": "Faith in the Deliverer's Friends",
+   "desc": "A king in the East offers the lake his protection. Nobody in the singers' house loves him, and nobody can say what the Saraunate would do without him.",
+   "icon": "censer",
+   "x": 8,
+   "y": 1,
+   "days": 14,
+   "mutually_exclusive": [
+    "our_court_kneels_to_no_god"
+   ],
+   "available": [
+    {
+     "focus_done": "the_singers_house"
+    },
+    {
+     "global_flag": "zin_afrit_king_of_east"
+    }
+   ],
+   "ai": {
+    "base": 60,
+    "modifiers": [
+     {
+      "factor": 0.3,
+      "if": [
+       {
+        "or": [
+         {
+          "check": "zin_rules_ai_branch_east_refuse_afrit"
+         },
+         {
+          "check": "zin_rules_ai_branch_east_unite_without_afrit"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_east_pledged"
+    },
+    {
+     "call": "zin_afrit_add_footholds",
+     "args": {
+      "value": 1
+     }
+    },
+    {
+     "call": "zin_regional_mora_add_song",
+     "args": {
+      "value": -15
+     }
+    }
+   ],
+   "prerequisite": [
+    [
+     "the_singers_house"
+    ]
+   ]
+  },
+  {
+   "key": "the_kings_shield",
+   "name": "The King's Shield",
+   "desc": "While the King lives the Saraunate may not touch the lake. The temples offer to lend at half what they ask elsewhere.",
+   "icon": "charter_shield",
+   "x": 8,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "faith_in_the_deliverers_friends"
+    ]
+   ],
+   "available": [
+    {
+     "global_flag": "zin_afrit_king_of_east"
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "non_aggression": "Ostoroth"
+    },
+    {
+     "flag": "zin_regional_mora_kings_shield"
+    },
+    {
+     "political_power": 75
+    }
+   ]
+  },
+  {
+   "key": "carry_the_kings_debt",
+   "name": "Carry the King's Debt",
+   "desc": "The King is gone and his tallies are not. The singers set them to a slow tune, and the town pays them a verse at a time.",
+   "icon": "dead_crown",
+   "x": 8,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_kings_shield"
+    ]
+   ],
+   "available": [
+    {
+     "global_flag": "zin_afrit_dead"
+    }
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political",
+    "stability"
+   ],
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { has_idea = zin_east_kings_debt }\n\tremove_ideas = zin_east_kings_debt\n\tadd_timed_idea = { idea = zin_east_kings_debt days = 365 }\n}"
+    },
+    {
+     "flag": "zin_regional_mora_debt_sung"
+    },
+    {
+     "call": "zin_regional_mora_add_song",
+     "args": {
+      "value": 10
+     }
+    },
+    {
+     "tooltip": "The King's Debt lasts only a year longer for us."
+    }
+   ]
+  },
+  {
+   "key": "our_court_kneels_to_no_god",
+   "name": "Our Court Kneels to No God",
+   "desc": "The lake has sung to no god and will not start. The singers know what the Saraunate may make of the refusal.",
+   "icon": "banner_plain",
+   "x": 10,
+   "y": 1,
+   "days": 14,
+   "mutually_exclusive": [
+    "faith_in_the_deliverers_friends"
+   ],
+   "available": [
+    {
+     "focus_done": "the_singers_house"
+    },
+    {
+     "global_flag": "zin_afrit_king_of_east"
+    }
+   ],
+   "ai": {
+    "base": 10,
+    "modifiers": [
+     {
+      "factor": 4,
+      "if": [
+       {
+        "or": [
+         {
+          "check": "zin_rules_ai_branch_east_refuse_afrit"
+         },
+         {
+          "check": "zin_rules_ai_branch_east_unite_without_afrit"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "factor": 0.2,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_east_route_resist"
+    },
+    {
+     "call": "zin_afrit_add_footholds",
+     "args": {
+      "value": -1
+     }
+    }
+   ],
+   "prerequisite": [
+    [
+     "the_singers_house"
+    ]
+   ]
+  },
+  {
+   "key": "the_song_alone",
+   "name": "The Song Alone",
+   "desc": "Refusal is sung as a vow along the whole shore. The road to Nethisar is walled where it runs by the water.",
+   "icon": "banner_black",
+   "x": 10,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "our_court_kneels_to_no_god"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "army",
+    "war_support"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_mora_add_song",
+     "args": {
+      "value": 20
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "war_support": 0.05
+    }
+   ]
+  },
+  {
+   "key": "the_moult_guarded",
+   "name": "The Moult Guarded",
+   "desc": "In the crabs' moult year the reed shore is crowded and open to raiders. Mora's boats stand off the reeds until the shells are hard again.",
+   "icon": "fishing_boats",
+   "x": 21,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_low_song"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event_for": {
+      "country": "Melmeq",
+      "key": "moult_guard"
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_reed_oath",
+   "name": "The Reed Oath",
+   "desc": "The Reed-Eldest comes to the fish-hall with a bundle of cut reeds, and asks whether the singers will take the reed shore under their law.",
+   "icon": "bridge_oaths",
+   "x": 21,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_moult_guarded"
+    ]
+   ],
+   "available": [
+    {
+     "exists": "Melmeq"
+    }
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event_for": {
+      "country": "Melmeq",
+      "key": "reed_oath"
+     }
+    }
+   ]
+  },
+  {
+   "key": "esiorath_marks",
+   "name": "The Steam-Marks",
+   "desc": "The keepers of the north-west shallows cut a mark on a stone post each year at the height the steam reaches. A copy of every mark comes to Gonnois.",
+   "icon": "birth_rolls",
+   "x": 21,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_reed_oath"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_marks_read"
+    },
+    {
+     "tooltip": "The marks let us read the lake early: its breath rises more slowly."
+    },
+    {
+     "opinion": {
+      "target": "realm:esiorath",
+      "modifier": "marks_bought",
+      "both_ways": true
+     },
+     "needs": [
+      "realm:esiorath"
+     ]
+    },
+    {
+     "political_power": -25
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_wards"
+      ],
+      "bonus": 0.4,
+      "uses": 1
+     }
+    }
+   ]
+  },
+  {
+   "key": "one_song_law",
+   "name": "One Song-Law",
+   "desc": "The reed shore swears the same quiet as the singers' shore. Where two realms are bound to one song, the lake is quieter for both.",
+   "icon": "scroll_treaty",
+   "x": 21,
+   "y": 5,
+   "days": 35,
+   "prerequisite": [
+    [
+     "esiorath_marks"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_one_song_law"
+    },
+    {
+     "call": "zin_regional_mora_add_song",
+     "args": {
+      "value": 5
+     }
+    },
+    {
+     "tooltip": "While Melmeq is ours, the lake's breath rises more slowly."
+    }
+   ]
+  },
+  {
+   "key": "the_singers_shore",
+   "name": "The Singers' Shore",
+   "desc": "The towns and the reeds hang the same lamp over their doors. The shore is spoken of as one place, with one law on its water.",
+   "icon": "banner_league",
+   "x": 21,
+   "y": 6,
+   "days": 105,
+   "prerequisite": [
+    [
+     "one_song_law"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_mora_reeds_sworn"
+    }
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { is_in_faction = no }\n\tcreate_faction = zin_regional_mora_singers_shore_faction\n}\nif = {\n\tlimit = { country_exists = MLM is_faction_leader = yes MLM = { is_in_faction = no } }\n\tadd_to_faction = MLM\n}"
+    },
+    {
+     "add_spirit": "one_shore"
+    },
+    {
+     "political_power": 50
+    }
+   ]
+  },
+  {
+   "key": "the_lake_roads_share",
+   "name": "The Lake Road's Share",
+   "desc": "The Lake Road runs past Mora's quays. Whoever holds the road pays the towns for the use of them, and the towns keep the count.",
+   "icon": "caravan",
+   "x": 24,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_steam_eels"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_road_share"
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "tooltip": "While the road is held, our share of its traffic brings us standing each month."
+    }
+   ]
+  },
+  {
+   "key": "eel_for_the_caravans",
+   "name": "Eel for the Caravans",
+   "desc": "A bale of smoked eel keeps a month on the road. The caravan-masters learn to ask for it by the town that cured it.",
+   "icon": "fishing_boats",
+   "x": 23,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_lake_roads_share"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_eel_trade"
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "tooltip": "We may Sell Smoked Eel to the caravans."
+    }
+   ]
+  },
+  {
+   "key": "salt_by_the_reeds",
+   "name": "Salt by the Reeds",
+   "desc": "The salt the hot water leaves in the pans is rich and plentiful. A pact with the boilers of the far shore sends it where it is wanted.",
+   "icon": "quarry_stone",
+   "x": 23,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "eel_for_the_caravans"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "add_spirit": "salt_pact"
+    },
+    {
+     "flag": "zin_regional_mora_salt_pact"
+    },
+    {
+     "tooltip": "Salt goes up the road with our eel."
+    },
+    {
+     "opinion": {
+      "target": "realm:aiseth",
+      "modifier": "salt_sold",
+      "both_ways": true
+     },
+     "needs": [
+      "realm:aiseth"
+     ]
+    },
+    {
+     "opinion": {
+      "target": "Kersian",
+      "modifier": "salt_sold",
+      "both_ways": true
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_reed_builders",
+   "name": "The Reed-Builders",
+   "desc": "Quays on reed rafts ride the water up and down. The builders say that a house which floats has never been drowned.",
+   "icon": "workshop_tools",
+   "x": 25,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_lake_roads_share"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_reed_builders"
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "tooltip": "A Year of Steam does no harm to our roads."
+    }
+   ]
+  },
+  {
+   "key": "the_lake_fleet",
+   "name": "The Lake Fleet",
+   "desc": "The law is broken in the open. War boats are laid on the stocks at Gonnois, and the singers' house sends nobody to bless them.",
+   "icon": "shipwright_yard",
+   "x": 17,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_quiet_lake_law"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_quiet_lake_kept"
+   ],
+   "ai": {
+    "base": 5,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     },
+     {
+      "factor": 2,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_lake_fleet"
+    },
+    {
+     "call": "zin_regional_mora_add_breath",
+     "args": {
+      "value": 15
+     }
+    },
+    {
+     "call": "zin_regional_mora_add_song",
+     "args": {
+      "value": -30
+     }
+    },
+    {
+     "building": {
+      "type": "arms_factory",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "add_spirit": "war_boats"
+    }
+   ]
+  },
+  {
+   "key": "the_war_elder",
+   "name": "The War-Elder",
+   "desc": "A captain of boats takes the Elder's place until the war is done, or longer. The singers say that nobody who sang would take it.",
+   "icon": "sword_shield",
+   "x": 17,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_lake_fleet"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_war_elder"
+    },
+    {
+     "army_experience": 20
+    },
+    {
+     "event": "war_elder_choice"
+    }
+   ]
+  },
+  {
+   "key": "masters_of_the_lake",
+   "name": "Masters of the Lake",
+   "desc": "The war boats take their toll of every keel on the water. The shore under the Saraunate learns to count them.",
+   "icon": "great_warship",
+   "x": 16,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_war_elder"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "war_support",
+    "army"
+   ],
+   "effects": [
+    {
+     "add_spirit": "lake_toll"
+    },
+    {
+     "raw": "every_state = {\n\tlimit = { is_owned_by = OST any_neighbor_state = { is_owned_by = ROOT } }\n\tadd_claim_by = ROOT\n}"
+    },
+    {
+     "tooltip": "We claim the Saraunate's states that border ours."
+    }
+   ]
+  },
+  {
+   "key": "steam_shallow_galleys",
+   "name": "Steam-Shallow Galleys",
+   "desc": "Boats built low and flat go where no deep keel can, over the steaming shallows and into the reed channels.",
+   "icon": "fishing_boats",
+   "x": 18,
+   "y": 5,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_war_elder"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "add_spirit": "shallow_galleys"
+    },
+    {
+     "flag": "zin_regional_mora_galleys"
+    },
+    {
+     "tooltip": "At war we may Raid from the Shallows."
+    }
+   ]
+  },
+  {
+   "key": "the_eel_guilds",
+   "name": "The Eel Guilds",
+   "desc": "The fishers charter their own guilds, and seat a guild council beside the singers. The catch is counted for the first time since the old lords.",
+   "icon": "guild_hall",
+   "x": 28,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_steam_eels"
+    ]
+   ],
+   "ai": {
+    "base": 40
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_eel_guilds"
+    },
+    {
+     "add_spirit": "eel_guilds"
+    }
+   ]
+  },
+  {
+   "key": "the_warm_catch",
+   "name": "The Warm Catch",
+   "desc": "A lake that is a little warm fills the nets; a lake that is cold or boiling empties them. The guilds learn to follow the breath.",
+   "icon": "fishing_boats",
+   "x": 27,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_eel_guilds"
+    ]
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_warm_catch"
+    },
+    {
+     "tooltip": "While the breath stands between forty and seventy, the catch brings us standing each month."
+    }
+   ]
+  },
+  {
+   "key": "the_eel_famine_stores",
+   "name": "The Eel-Famine Stores",
+   "desc": "Stores of smoked eel are laid up in dry vaults, enough for the whole shore through a bad year.",
+   "icon": "granary",
+   "x": 29,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_eel_guilds"
+    ]
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_eels_stored"
+    },
+    {
+     "flag": "zin_regional_mora_famine_stores"
+    },
+    {
+     "add_spirit": "full_stores"
+    }
+   ]
+  },
+  {
+   "key": "the_guilds_and_the_song",
+   "name": "The Guilds and the Song",
+   "desc": "The guilds take on the cost of the litany. The fishers say it is only fair, since they are the ones who eat when it works.",
+   "icon": "alms_bread",
+   "x": 28,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_warm_catch"
+    ],
+    [
+     "the_eel_famine_stores"
+    ]
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_guild_sings"
+    },
+    {
+     "tooltip": "Singing the Litany Low costs us nothing."
+    }
+   ]
+  },
+  {
+   "key": "the_reed_houses",
+   "name": "The Reed Houses",
+   "desc": "The reed-builders' houses are given a voice of their own. In a time of war they say whether the shore will fight, hide or build.",
+   "icon": "council_table",
+   "x": 5,
+   "y": 0,
+   "days": 35,
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_reed_voice"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "In each war the reed houses ask what the shore should do."
+    }
+   ],
+   "available": [
+    {
+     "focus_done": "the_singers_house"
+    }
+   ]
+  },
+  {
+   "key": "the_floating_villages",
+   "name": "The Floating Villages",
+   "desc": "Whole villages can be cut loose from their moorings and poled away in the night. An army that takes the shore finds nothing but posts.",
+   "icon": "lake_town",
+   "x": 4,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_reed_houses"
+    ]
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "add_spirit": "floating_villages"
+    },
+    {
+     "flag": "zin_regional_mora_floating"
+    },
+    {
+     "tooltip": "When our land is taken, families slip away to join us."
+    }
+   ]
+  },
+  {
+   "key": "the_reed_maze",
+   "name": "The Reed Maze",
+   "desc": "The channels of the reeds are known to those born in them and to nobody else. No chart of them has ever been drawn.",
+   "icon": "canal_lock",
+   "x": 6,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_reed_houses"
+    ]
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "army"
+   ],
+   "effects": [
+    {
+     "add_spirit": "reed_maze"
+    },
+    {
+     "flag": "zin_regional_mora_maze"
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "tooltip": "In a war of defence we may Draw Them into the Reeds."
+    }
+   ]
+  },
+  {
+   "key": "the_reed_paths_shared",
+   "name": "The Reed Paths Shared",
+   "desc": "A friend of the shore is led through the channels by night and shown where the water is deep enough to stand in.",
+   "icon": "mountain_pass",
+   "x": 5,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_floating_villages"
+    ],
+    [
+     "the_reed_maze"
+    ]
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "raw": "if = {\n\tlimit = { country_exists = MLM }\n\tgive_military_access = MLM\n}"
+    },
+    {
+     "opinion": {
+      "target": "Melmeq",
+      "modifier": "reed_paths",
+      "both_ways": true
+     }
+    },
+    {
+     "opinion": {
+      "target": "realm:kethria",
+      "modifier": "reed_paths",
+      "both_ways": true
+     },
+     "needs": [
+      "realm:kethria"
+     ]
+    },
+    {
+     "event_for": {
+      "country": "Melmeq",
+      "key": "reed_paths_shown"
+     }
+    }
+   ]
+  },
+  {
+   "key": "kersians_jar",
+   "name": "Kersian's Jar",
+   "desc": "The Aenoran exiles of Osrale are made welcome at Gonnois. They bring their sealed jar, their old manners and what they know of wards.",
+   "icon": "reliquary",
+   "x": 39,
+   "y": 2,
+   "days": 35,
+   "prerequisite": [
+    [
+     "friends_on_the_rim"
+    ]
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "event_for": {
+      "country": "Kersian",
+      "key": "jar_welcomed"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_wards"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_drak_letter",
+   "name": "The Letter to Castronuro",
+   "desc": "A letter goes to the forge-houses asking that the furnace be sunk no deeper. It is polite and it is not short.",
+   "icon": "seal_wax",
+   "x": 14,
+   "y": 5,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_furnace_protested"
+    ]
+   ],
+   "available": [
+    {
+     "exists": "Drak"
+    }
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event_for": {
+      "country": "Drak",
+      "key": "drak_letter"
+     }
+    }
+   ]
+  },
+  {
+   "key": "plutondos_vents",
+   "name": "Plutondo's Vents",
+   "desc": "The same letter is sent to the granary kings whose ploughs turn over the vents. A vent that is ploughed warms the lake.",
+   "icon": "scroll_treaty",
+   "x": 13,
+   "y": 6,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_drak_letter"
+    ]
+   ],
+   "available": [
+    {
+     "exists": "Plutondo"
+    }
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event_for": {
+      "country": "Plutondo",
+      "key": "plutondo_vents"
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_lake_moot",
+   "name": "The Lake Moot",
+   "desc": "Once in a decade the realms of the lake are asked to Gonnois to renew what they have promised the water.",
+   "icon": "banner_league",
+   "x": 15,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_drak_letter"
+    ]
+   ],
+   "ai": {
+    "base": 35
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_moot_open"
+    },
+    {
+     "event": "lake_moot"
+    },
+    {
+     "tooltip": "We may call the Lake Moot once in a decade."
+    }
+   ]
+  },
+  {
+   "key": "the_shore_militia",
+   "name": "The Shore Militia",
+   "desc": "Every boat-holder keeps a spear by the tiller. The singers' house raises no objection, which surprises everyone.",
+   "icon": "levy_muster",
+   "x": 16,
+   "y": 8,
+   "days": 21,
+   "available": [
+    {
+     "at_war": true
+    }
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "army",
+    "manpower"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_mora_raise_militia"
+    },
+    {
+     "flag": "zin_regional_mora_militia"
+    },
+    {
+     "war_support": 0.05
+    },
+    {
+     "tooltip": "While at war we may Call the Boat-Holders again."
+    }
+   ]
+  },
+  {
+   "key": "the_singers_at_war",
+   "name": "The Singers at War",
+   "desc": "The Litany is sung for the dead before the living. While the singers stand high, the town bears its losses.",
+   "icon": "grave_field",
+   "x": 15,
+   "y": 9,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_shore_militia"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_singers_at_war"
+    },
+    {
+     "stability": 0.03
+    },
+    {
+     "tooltip": "While at war and the singers' standing is above fifty, our people hold steadier each month."
+    }
+   ]
+  },
+  {
+   "key": "boats_for_the_wounded",
+   "name": "Boats for the Wounded",
+   "desc": "The reed boats carry the wounded home by water, where the road would kill them.",
+   "icon": "healer_herbs",
+   "x": 17,
+   "y": 9,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_shore_militia"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "manpower"
+   ],
+   "effects": [
+    {
+     "add_spirit": "boats_for_wounded"
+    },
+    {
+     "flag": "zin_regional_mora_wounded_boats"
+    },
+    {
+     "tooltip": "While at war the boats bring men home each month."
+    }
+   ]
+  },
+  {
+   "key": "a_truce_on_the_water",
+   "name": "A Truce on the Water",
+   "desc": "The singers offer both sides a season's quiet on the lake. Those who refuse are sung against by name.",
+   "icon": "olive_branch",
+   "x": 16,
+   "y": 10,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_singers_at_war"
+    ],
+    [
+     "boats_for_the_wounded"
+    ]
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_truce_open"
+    },
+    {
+     "tooltip": "We may once call a Truce on the Water."
+    }
+   ]
+  },
+  {
+   "key": "the_steam_unleashed",
+   "name": "The Steam Unleashed",
+   "desc": "The singers stop in the middle of the verse and do not take it up again. Whatever is under the water is left to wake.",
+   "icon": "foundry_fire",
+   "x": 16,
+   "y": 11,
+   "days": 35,
+   "prerequisite": [
+    [
+     "a_truce_on_the_water"
+    ]
+   ],
+   "available": [
+    {
+     "variable": {
+      "name": "zin_mora_breath",
+      "above": 59
+     }
+    }
+   ],
+   "ai": {
+    "base": 10,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_unleashed"
+    },
+    {
+     "call": "zin_regional_mora_add_breath",
+     "args": {
+      "value": 20
+     }
+    },
+    {
+     "call": "zin_regional_mora_add_song",
+     "args": {
+      "value": -20
+     }
+    },
+    {
+     "tooltip": "The next Year of Steam falls on our enemies as well."
+    }
+   ]
+  },
+  {
+   "key": "the_memory_of_the_breaking",
+   "name": "The Memory of the Breaking",
+   "desc": "The oldest verses of the Litany tell how the cool water grew hot. The singers work out which places under the lake they name.",
+   "icon": "book_lore",
+   "x": 19,
+   "y": 3,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_year_of_steam_remembered"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "research"
+   ],
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_wards",
+       "zin_cat_scholarship"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "opinion": {
+      "target": "realm:kethria",
+      "modifier": "heirship_song",
+      "both_ways": true
+     },
+     "needs": [
+      "realm:kethria"
+     ]
+    },
+    {
+     "event": "oldest_verses"
+    }
+   ]
+  },
+  {
+   "key": "the_drowned_road_sung",
+   "name": "The Drowned Road Sung",
+   "desc": "One verse names a road beneath the water and the lords who walked it. Whoever claims to be heir of the old bridge will have to hear the singers.",
+   "icon": "traders_road",
+   "x": 19,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_memory_of_the_breaking"
+    ]
+   ],
+   "ai": {
+    "base": 30
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_drowned_road"
+    },
+    {
+     "political_power": 75
+    },
+    {
+     "event_for": {
+      "country": "Ostoroth",
+      "key": "heirship_song"
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_breath_below",
+   "name": "The Breath Below",
+   "desc": "The lake stirs as no living singer has felt it stir. Mora knows before anyone else, and must decide what to tell.",
+   "icon": "foundry_fire",
+   "x": 22,
+   "y": 8,
+   "days": 14,
+   "available": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    },
+    {
+     "after": "1762.1.1"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "event": "breath_warning"
+    }
+   ]
+  },
+  {
+   "key": "the_lake_keepers",
+   "name": "The Lake-Keepers",
+   "desc": "Mora will sing for the whole of the lake and every shore of it, and ask the shores to pay for the singing.",
+   "icon": "lantern_chain",
+   "x": 21,
+   "y": 9,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_breath_below"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_shore_left"
+   ],
+   "available": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 80
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_keepers"
+    },
+    {
+     "tooltip": "We may ask The Lake's Due of every realm on the water."
+    }
+   ]
+  },
+  {
+   "key": "the_due_paid",
+   "name": "The Due Paid",
+   "desc": "Those who pay are named as friends of the song, and their envoys are given seats in the fish-hall.",
+   "icon": "tribute_chest",
+   "x": 21,
+   "y": 10,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_lake_keepers"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 80
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_due_paid"
+    },
+    {
+     "tooltip": "Each realm that pays the Lake's Due now pays us more."
+    },
+    {
+     "opinion": {
+      "target": "Melmeq",
+      "modifier": "friends_of_the_song",
+      "both_ways": true
+     }
+    },
+    {
+     "opinion": {
+      "target": "Kersian",
+      "modifier": "friends_of_the_song",
+      "both_ways": true
+     }
+    },
+    {
+     "opinion": {
+      "target": "Ostoroth",
+      "modifier": "friends_of_the_song",
+      "both_ways": true
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_keepers_seat",
+   "name": "The Keepers' Seat",
+   "desc": "No lake court sits without a seat for a singer, and no war on the lake begins without one asking for quiet.",
+   "icon": "council_table",
+   "x": 21,
+   "y": 11,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_due_paid"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 80
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_keepers_seat"
+    },
+    {
+     "add_spirit": "keepers_seat"
+    },
+    {
+     "tooltip": "We may call a truce on the water once in a decade."
+    }
+   ]
+  },
+  {
+   "key": "the_shore_left",
+   "name": "The Shore Left",
+   "desc": "The singers climb into the hills with the old books and leave the quays to the reeds. Whatever the water does now, it does not do it to them.",
+   "icon": "footprints_snow",
+   "x": 23,
+   "y": 9,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_breath_below"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_lake_keepers"
+   ],
+   "available": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 5,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "rule": {
+         "name": "zin_rule_historical_path",
+         "option": "HISTORICAL"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_shore_left"
+    },
+    {
+     "raw": "random_owned_controlled_state = {\n\tlimit = { NOT = { is_capital = yes } }\n\tPREV = { set_capital = { state = PREV } }\n}"
+    },
+    {
+     "tooltip": "Our seat moves inland, and no Year of Steam can reach it."
+    }
+   ]
+  },
+  {
+   "key": "a_new_gonnois",
+   "name": "A New Gonnois",
+   "desc": "A new hall of singers is raised on dry ground, and the people who followed are given houses round it.",
+   "icon": "hermitage_hills",
+   "x": 23,
+   "y": 10,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_shore_left"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 50
+   },
+   "filters": [
+    "industry"
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "add_spirit": "new_gonnois"
+    },
+    {
+     "flag": "zin_regional_mora_new_gonnois"
+    },
+    {
+     "tooltip": "The new hall brings us standing each month."
+    }
+   ]
+  },
+  {
+   "key": "the_kings_debt_ended",
+   "name": "The King's Debt Ended",
+   "desc": "The last verse of the debt is sung, and the temples' clerks close the book without a word.",
+   "icon": "book_lore",
+   "x": 8,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "carry_the_kings_debt"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    },
+    {
+     "after": "1765.1.1"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 100
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "stability": 0.05
+    },
+    {
+     "event": "debt_sung_out"
+    },
+    {
+     "opinion": {
+      "target": "Noris",
+      "modifier": "debt_ended",
+      "both_ways": true
+     }
+    },
+    {
+     "opinion": {
+      "target": "Stabilo",
+      "modifier": "debt_ended",
+      "both_ways": true
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_pieces_refused",
+   "name": "The Pieces Refused",
+   "desc": "The Saraunate is buying back what was lost, a piece at a time. Mora answers that it was sold once and has paid for itself.",
+   "icon": "banner_plain",
+   "x": 40,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "three_harvests_remembered"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    },
+    {
+     "after": "1760.1.1"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 80
+   },
+   "filters": [
+    "war_support"
+   ],
+   "effects": [
+    {
+     "event_for": {
+      "country": "Ostoroth",
+      "key": "pieces_answer"
+     }
+    },
+    {
+     "war_support": 0.05
+    }
+   ]
+  },
+  {
+   "key": "the_second_cut_answered",
+   "name": "The Second Cut Answered",
+   "desc": "The Saraunate's second cut is dug toward the lake. The Moot is called to say what that will do to the breath, and who will pay.",
+   "icon": "mine_cart",
+   "x": 19,
+   "y": 9,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_breath_below"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    },
+    {
+     "global_flag": "zin_regional_ostoroth_second_cut"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political"
+   ],
+   "needs": [
+    "hook:second_cut"
+   ],
+   "effects": [
+    {
+     "for_country": {
+      "country": "Ostoroth",
+      "effects": [
+       {
+        "political_power": -75
+       }
+      ]
+     }
+    },
+    {
+     "call": "zin_regional_mora_add_breath",
+     "args": {
+      "value": -10
+     }
+    }
+   ]
+  },
+  {
+   "key": "the_song_taught",
+   "name": "The Song Taught",
+   "desc": "The singers of the reed shore and the north-west shallows are taught the Litany, so that the song does not end if the shore is left.",
+   "icon": "university_hall",
+   "x": 25,
+   "y": 9,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_breath_below"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    },
+    {
+     "or": [
+      {
+       "focus_done": "the_lake_keepers"
+      },
+      {
+       "focus_done": "the_shore_left"
+      }
+     ]
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "political"
+   ],
+   "effects": [
+    {
+     "flag": "zin_regional_mora_song_taught"
+    },
+    {
+     "call": "zin_regional_mora_add_song",
+     "args": {
+      "value": 10
+     }
+    },
+    {
+     "tooltip": "While Melmeq stands, the breath falls with our singing there too."
+    }
+   ]
+  },
+  {
+   "key": "the_waking_outlived",
+   "name": "The Waking Outlived",
+   "desc": "The water boiled and the voice did not stop. From that night the singers are called the ones who kept the lake.",
+   "icon": "miracle_light",
+   "x": 25,
+   "y": 10,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_song_taught"
+    ]
+   ],
+   "available": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    }
+   ],
+   "allow_branch": [
+    {
+     "check": "zin_regional_mora_fifth_open"
+    }
+   ],
+   "ai": {
+    "base": 60
+   },
+   "filters": [
+    "stability"
+   ],
+   "effects": [
+    {
+     "call": "zin_regional_mora_add_song",
+     "args": {
+      "value": 30
+     }
+    },
+    {
+     "add_spirit": "kept_the_lake"
+    }
+   ]
+  }
+ ]
+}

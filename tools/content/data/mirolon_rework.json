@@ -1,0 +1,144 @@
+{
+  "note": "Mirolon's tree rework (docs/plans/mirolon_rework/plan.md, approved by the lead under owner answer 286). Tuning of the mechanics written by modules/mirolon_rework.mjs; every number here is the one place it is set. Soldier counts (the keys ending in manpower) are written in men for a 1,000-man battalion; the decisions scale them to the 200-man company with withSoldiers() (lib/manpower.mjs).",
+  "belief": { "start": 20, "cap": 100, "false_lamp_cap": -5, "true_lamp_cap": 10, "lamps_false_start": 4, "lamps_true_start": 0 },
+  "towers": [
+    { "n": 1, "key": "luminor", "name": "Luminor's lamps", "start": 2 },
+    { "n": 2, "key": "miherta", "name": "Miherta", "start": 2 },
+    { "n": 3, "key": "east_pass", "name": "the East Pass", "start": 2 },
+    { "n": 4, "key": "herez", "name": "Herez's tower", "start": 1 },
+    { "n": 5, "key": "parim", "name": "Parim's tower", "start": 2 }
+  ],
+  "fire": {
+    "cost": 50, "seal_less": 25, "fast_bridge": 25, "test_days": 180, "tick_days": 30,
+    "true_belief": 30, "false_belief": -20, "false_belief_proved": -10, "proved_at": 60,
+    "true_opinion": 25, "false_opinion": -15, "false_war_support": -0.05, "arms_sent": 500, "cooldown": 365,
+    "relight_cost": 50, "relight_cooldown": 90, "unbidden_days": 730
+  },
+  "council": {
+    "id": "zin_warden_council", "category": "zin_mirolon_cat_council", "start": 0.1,
+    "push": { "tool": 0.05, "focus_small": 0.1, "focus_large": 0.15, "focus_jump": 0.2 },
+    "sides": { "lake": { "id": "zin_council_lake_side", "art": "harbour_lake" }, "pass": { "id": "zin_council_pass_side", "art": "pass_fort" } },
+    "ranges": [
+      { "id": "zin_council_quiet_hall", "side": "lake", "min": -1, "max": -0.6, "modifier": { "consumer_goods_factor": -0.03, "army_defence_factor": -0.05 } },
+      { "id": "zin_council_lake_hall", "side": "lake", "min": -0.6, "max": -0.2, "modifier": { "political_power_factor": 0.05 } },
+      { "id": "zin_council_hall_agreed", "side": null, "min": -0.2, "max": 0.2, "modifier": { "stability_factor": 0.03 } },
+      { "id": "zin_council_pass_hall", "side": "pass", "min": 0.2, "max": 0.6, "modifier": { "army_defence_factor": 0.05 } },
+      { "id": "zin_council_unbending_hall", "side": "pass", "min": 0.6, "max": 1, "modifier": { "army_defence_factor": 0.1, "war_support_factor": 0.05 } }
+    ],
+    "text": {
+      "name": "The Warden's Council", "desc": "The pass-lords and the lake towns sit together in the Wardens' Hall. Which of them leads decides what the Watch costs, how the Fire is lit and who will follow the High Warden.",
+      "lake": "The Lake Towns", "pass": "The Pass-Lords",
+      "quiet": "The Quiet Hall", "lake_hall": "The Lake Towns' Hall", "agreed": "The Hall Agreed", "pass_hall": "The Pass-Lords' Hall", "unbending": "The Unbending Hall"
+    }
+  },
+  "watch_year": { "cost": 75, "cooldown": 180, "doubled_proof": 50,
+    "levels": {
+      "kept": { "modifier": { "recon_factor": 0.1, "conscription_factor": -0.01 } },
+      "shortened": { "modifier": { "production_speed_buildings_factor": 0.05, "recon_factor": -0.05 }, "belief": -5 },
+      "doubled": { "modifier": { "conscription": 0.03, "dig_in_speed_factor": 0.1, "recon_factor": 0.1, "stability_factor": -0.05 } }
+    } },
+  "decisions": {
+    "silent_toll_defied_opinion": 25,
+    "season_veil": { "pp": 25, "manpower": 1000, "days": 120, "proof": 15, "veil": -10, "fail_proof": 2, "cooldown": 365, "veil_below": 80, "veil_return": 70 },
+    "send_ledger": { "pp": 50, "arms": 500, "belief": 5, "cooldown": 180 },
+    "root_out": { "pp": 35, "veil": 2, "cooldown": 120, "plot_chance": 10 },
+    "pass_seat": { "pp": 50, "passes": 5, "cooldown": 120 },
+    "lake_charter": { "pp": 50, "cooldown": 120 },
+    "pass_companies": { "manpower": 2000, "arms": 500, "cooldown": 180, "times": 3 },
+    "call_march": { "pp": 25 },
+    "hunt_warrens": { "xp": 25, "passes": 10 },
+    "petrel_fleet": { "navy_xp": 25, "days": 90, "cooldown": 180 },
+    "raise_towns": { "pp": 50, "resistance": 20, "compliance": -10, "cooldown": 90 },
+    "herons_night": { "pp": 25, "manpower": 500, "damage": 0.2, "resistance": 10, "cooldown": 60 },
+    "smuggle_young": { "pp": 25, "manpower": 3000, "cooldown": 120 },
+    "petition_host": { "pp": 50, "cooldown": 180, "arms": 1000 },
+    "strike_silver": { "pp": 100, "cooldown": 365 },
+    "keep_beacon": { "pp": 25, "manpower": 500, "cooldown": 180 },
+    "send_envoy": { "pp": 25, "belief": 5, "opinion": 10, "cooldown": 90 },
+    "prepare_bridges": { "pp": 50 },
+    "silent_toll": { "pp_monthly": 10 },
+    "ready_storm": { "passes": 60, "date": "1754.1.1" },
+    "hold_stone": { "days": 365 },
+    "fill_granaries": { "days": 365, "cost_pp": 150 },
+    "repay_houses": { "days": 730, "pp": 300, "fail_belief": -20 },
+    "guard_salt": { "days": 365 }
+  },
+  "bent": { "tithe_manpower": 2000 },
+  "mending": { "bury_compliance": 10, "free_south_opinion": 30 },
+  "restructure": {
+    "fire_turn": {
+      "early_less": 20,
+      "early_false_belief": -30,
+      "dark_proof": 40,
+      "dark_false_belief": -8
+    },
+    "pay_keepers": {
+      "pp": 30,
+      "belief": 2,
+      "cooldown": 180
+    },
+    "drill_lighting": {
+      "pp": 25,
+      "belief": 3,
+      "cooldown": 240
+    },
+    "keep_hill_towers": {
+      "pp": 35,
+      "cooldown": 365
+    },
+    "free_march_compact": {
+      "pp": 50,
+      "cooldown": 365
+    },
+    "march_council": {
+      "pp": 25,
+      "stability": 0.02,
+      "cooldown": 180
+    },
+    "march_levies": {
+      "pp": 30,
+      "passes": 5,
+      "cooldown": 180
+    },
+    "swamp_gifts": {
+      "pp": 25,
+      "belief": 1,
+      "cooldown": 180
+    },
+    "serpents_tithe": {
+      "pp": 40,
+      "stability": 0.02,
+      "cooldown": 365
+    },
+    "walk_reed_paths": {
+      "pp": 20,
+      "army_xp": 5,
+      "cooldown": 180
+    },
+    "watch_swamp_edge": {
+      "pp": 30,
+      "passes": 3,
+      "cooldown": 240
+    },
+    "hide_tithe_roll": {
+      "pp": 20,
+      "belief": 2,
+      "cooldown": 180
+    },
+    "pay_tithe_in_full": {
+      "pp": 10,
+      "stability": 0.03,
+      "cooldown": 365
+    },
+    "count_bent_lords": {
+      "pp": 25,
+      "cooldown": 180
+    },
+    "heron_to_nafeher": {
+      "pp": 35,
+      "belief": 3,
+      "proof": 5,
+      "cooldown": 240
+    }
+  }
+}

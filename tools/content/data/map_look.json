@@ -1,0 +1,188 @@
+{
+  "note": "The map's look (K201: direction C, the bright storybook map, the owner's choice of 18 November 2026; K198: no visible parallel lines). Read by modules/map_look.mjs. c1 is the trial the game showed in run b31; c2 its correction from those pictures; c3 round 3 from runs b32 and b33 (docs/plans/map_style/c1/README.md): fine-grain tiles with little colour of their own, see-through realm tints (fill), an ink border strip (borderStrip), the map names in the title face (mapFont). `enabled` turns the look on in the build once the game has shown the active one. The colour map and the water colour maps are map outputs and are not set here.",
+  "enabled": true,
+  "active": "c3",
+  "tileSize": 512,
+  "looks": {
+    "c1": {
+      "tilesDir": "art/source/map_look/c1/tiles",
+      "normalStrength": 1.1,
+      "gloss": 40,
+      "spec": 28,
+      "grades": {
+        "zin_c1_day": {
+          "gain": 1.1,
+          "knee": 0.78,
+          "sat": 1.1,
+          "warm": [
+            1.0,
+            0.99,
+            0.95
+          ]
+        },
+        "zin_c1_mid": {
+          "gain": 1.08,
+          "knee": 0.78,
+          "sat": 1.06,
+          "warm": [
+            1.0,
+            0.99,
+            0.96
+          ]
+        },
+        "zin_c1_far": {
+          "gain": 1.06,
+          "knee": 0.8,
+          "sat": 1.02,
+          "warm": [
+            1.0,
+            0.995,
+            0.97
+          ]
+        }
+      },
+      "gradeBlocks": {
+        "default": "zin_c1_day",
+        "mid_distance": "zin_c1_mid",
+        "max_distance": "zin_c1_far"
+      },
+      "night": {
+        "FEATHER_MIN": -0.25,
+        "FEATHER_MAX": 0.25,
+        "NIGHT_OPACITY": 0.6,
+        "NIGHT_DARKNESS": 0.7,
+        "GMT_OFFSET": 2560
+      },
+      "graphicsDefines": {}
+    },
+    "c2": {
+      "tilesDir": "art/source/map_look/c2/tiles",
+      "normalStrength": 1.1,
+      "gloss": 40,
+      "spec": 28,
+      "grades": {
+        "zin_c1_day": {
+          "gain": 1.1,
+          "knee": 0.78,
+          "sat": 1.1,
+          "warm": [
+            1.0,
+            0.99,
+            0.95
+          ]
+        },
+        "zin_c1_mid": {
+          "gain": 1.08,
+          "knee": 0.78,
+          "sat": 1.06,
+          "warm": [
+            1.0,
+            0.99,
+            0.96
+          ]
+        },
+        "zin_c1_far": {
+          "gain": 1.06,
+          "knee": 0.8,
+          "sat": 1.02,
+          "warm": [
+            1.0,
+            0.995,
+            0.97
+          ]
+        }
+      },
+      "gradeBlocks": {
+        "default": "zin_c1_day",
+        "mid_distance": "zin_c1_mid",
+        "max_distance": "zin_c1_far"
+      },
+      "night": {
+        "FEATHER_MIN": -0.25,
+        "FEATHER_MAX": 0.25,
+        "NIGHT_OPACITY": 0.6,
+        "NIGHT_DARKNESS": 0.7,
+        "GMT_OFFSET": 2560
+      },
+      "graphicsDefines": {},
+      "fullMips": true
+    },
+    "c3": {
+      "tilesDir": "art/source/map_look/c3/tiles",
+      "normalStrength": 1.1,
+      "gloss": 40,
+      "spec": 28,
+      "grades": {
+        "zin_c1_day": {
+          "gain": 1.1,
+          "knee": 0.78,
+          "sat": 1.1,
+          "warm": [
+            1.0,
+            0.99,
+            0.95
+          ]
+        },
+        "zin_c1_mid": {
+          "gain": 1.08,
+          "knee": 0.78,
+          "sat": 1.06,
+          "warm": [
+            1.0,
+            0.99,
+            0.96
+          ]
+        },
+        "zin_c1_far": {
+          "gain": 1.06,
+          "knee": 0.8,
+          "sat": 1.02,
+          "warm": [
+            1.0,
+            0.995,
+            0.97
+          ]
+        }
+      },
+      "gradeBlocks": {
+        "default": "zin_c1_day",
+        "mid_distance": "zin_c1_mid",
+        "max_distance": "zin_c1_far"
+      },
+      "night": {
+        "FEATHER_MIN": -0.25,
+        "FEATHER_MAX": 0.25,
+        "NIGHT_OPACITY": 0.6,
+        "NIGHT_DARKNESS": 0.7,
+        "GMT_OFFSET": 2560
+      },
+      "graphicsDefines": {
+        "BORDER_COLOR_CUSTOM_HIGHLIGHTS": [
+          0.0, 0.61, 0.75, 1.0,
+          1.0, -1.6, -1.6, 1.3,
+          0.1, 0.6, 0.2, 1.0,
+          0.8, -0.75, -1.6, 1.3,
+          0.0, 0.4, 0.8, 1.0,
+          0.3, 0.9, 0.3, 0.8,
+          0.7, 0.7, 0.0, 1.0,
+          0.1, 0.6, 0.2, 1.0,
+          1.0, -1.6, -1.6, 1.3,
+          0.3, 0.9, 0.3, 0.8,
+          0.0, 0.4, 0.8, 1.0,
+          0.8, -0.75, -1.6, 1.3,
+          0.7, 0.7, 0.0, 1.0,
+          0.2, 0.61, 0.75, 1.0,
+          0.2, 0.61, 0.75, 1.0
+        ]
+      },
+      "redBorderNote": "docs/plans/ui_fixes/README.md, section 2: the selection colour is added to the border strip (gfx/FX/border.shader), so the negative green and blue cancel the pale halo of the c3 country strip and the line reads red; the demilitarised line is the base game's own colour again (owner answer 230, 27 November 2026: \"just reuse vanilla\"; no ZIN define overrides it). Entries 1, 3, 8 and 11 of the highlights (bad while active, bad while passive, invalid build targets) take the same rule; the rest are the base game's.",
+      "fullMips": true,
+      "fill": {
+        "GB_OPACITY_NEAR": 0.78,
+        "GB_OPACITY_FAR": 0.62
+      },
+      "borderStrip": "art/source/map_look/c3/border_country.png",
+      "mapFont": "gfx/fonts/zin_title"
+    }
+  }
+}

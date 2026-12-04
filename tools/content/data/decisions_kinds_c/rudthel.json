@@ -1,0 +1,122 @@
+{
+ "schema": 1,
+ "groups": [
+  {
+   "tree": "shared_rudthel",
+   "category": {
+    "id": "zin_kind_rudthel_court",
+    "icon": "GFX_idea_zin_palace_wards",
+    "priority": 5,
+    "name": "The Court of Candles",
+    "desc": "The houses keep their year behind drawn curtains: the court at midnight, the pledges of the households, the masks sent abroad and the elder houses called to the table. Each deed is open once its focus is taken, and each one keeps the veil thick or lets it thin.",
+    "visible": [
+     "has_country_flag = zin_shared_rudthel_curtained"
+    ]
+   },
+   "loc": {
+    "zin_kind_rudthel_court_rested_tt": "The night court has not sat in the last six months.",
+    "zin_kind_rudthel_pledge_rested_tt": "No pledge has been taken in the last six months.",
+    "zin_kind_rudthel_mask_rested_tt": "No mask has been sent abroad in the last six months.",
+    "zin_kind_rudthel_house_rested_tt": "No elder house has been called in the last six months.",
+    "zin_kind_rudthel_veil_tt": "The veil is thicker than twenty."
+   },
+   "decisions": [
+    {
+     "id": "zin_kind_rudthel_hold_the_night_court",
+     "icon": "GFX_idea_zin_palace_wards",
+     "name": "Hold the Night Court",
+     "desc": "The candles are lit in the great hall at midnight, the houses file in by seniority, and the grievances of the quarter are heard in a voice so low that the clerks lean on their elbows to hear.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_rudthel_court_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_rudthel_court_rested_tt\n\tNOT = { has_country_flag = zin_kind_rudthel_court_held }\n}"
+     ],
+     "complete_effect": [
+      "add_stability = 0.05",
+      "add_to_variable = { zin_rudthel_veil = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_rudthel_midnight_court }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_rudthel_daylight_facade }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_rudthel_night_court_seated }\n\tadd_to_variable = { zin_rudthel_veil = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_rudthel_court_held\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8",
+      "modifier = {\n\tadd = 12\n\thas_stability < 0.55\n}"
+     ]
+    },
+    {
+     "id": "zin_kind_rudthel_take_the_pledge",
+     "icon": "GFX_idea_zin_alms_bread",
+     "name": "Take the Pledge",
+     "desc": "A household is received in the steward's parlour, offered a seat and a cup, and asked to sign the roll. The household signs, and the grain-cart rolls out of the great house's yard before the ink is dry.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_rudthel_thralls_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_rudthel_pledge_rested_tt\n\tNOT = { has_country_flag = zin_kind_rudthel_pledge_taken }\n}"
+     ],
+     "complete_effect": [
+      "add_manpower = 1000",
+      "add_to_variable = { zin_rudthel_veil = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_rudthel_willing_pledge }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_rudthel_bound_households }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_rudthel_household_host }\n\tadd_to_variable = { zin_rudthel_veil = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_rudthel_pledge_taken\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8"
+     ]
+    },
+    {
+     "id": "zin_kind_rudthel_send_a_mask",
+     "icon": "GFX_idea_zin_envoy",
+     "name": "Send a Mask",
+     "desc": "A younger son is given a name, a coat and a purse, and sent down the road to a town where nobody knows his family. He will write every month and the letters will be very cheerful.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_rudthel_masks_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_rudthel_mask_rested_tt\n\tNOT = { has_country_flag = zin_kind_rudthel_mask_sent }\n}"
+     ],
+     "complete_effect": [
+      "add_to_variable = { zin_rudthel_veil = 5 }",
+      "add_stability = 0.05",
+      "if = {\n\tlimit = { has_idea = zin_shared_rudthel_merchant_masks }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_rudthel_healer_masks }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_rudthel_masks_hold }\n\tadd_to_variable = { zin_rudthel_veil = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_rudthel_mask_sent\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 6"
+     ]
+    },
+    {
+     "id": "zin_kind_rudthel_call_the_elder_house",
+     "icon": "GFX_idea_zin_charter_old",
+     "name": "Call the Elder House",
+     "desc": "The oldest house is asked to take its seat at the head of the table, and the others rise as one. She sits, says nothing and looks at each in turn, and the whole table leaves feeling remarkably well examined.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_rudthel_houses_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_rudthel_house_rested_tt\n\tNOT = { has_country_flag = zin_kind_rudthel_house_called }\n}",
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_rudthel_veil_tt\n\tcheck_variable = { zin_rudthel_veil > 20 }\n}"
+     ],
+     "complete_effect": [
+      "add_stability = 0.05",
+      "add_to_variable = { zin_rudthel_veil = 5 }",
+      "set_country_flag = {\n\tflag = zin_kind_rudthel_house_called\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 5"
+     ]
+    }
+   ]
+  }
+ ]
+}

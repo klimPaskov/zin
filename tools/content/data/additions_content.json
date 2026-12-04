@@ -1,0 +1,735 @@
+{
+  "schema": "zin-additions-content-1",
+  "spec": "docs/zin_additions_content.md",
+  "note": "The game content of the roster additions that the builder reads when a row becomes a realm (wave W5 of docs/plans/owner_review_20261105/additions_content_plan.md): per kind the player-facing text, the political form, the people per state, the order-of-battle character and the start research extras. The behaviour code (data/behaviour.json) adjusts them. Every number is a proposal; tools/migrations/additions_content.mjs merges it with each row into data/world/additions_content.json.",
+  "codes": {
+    "H": {
+      "war": 0.1,
+      "stability": 0,
+      "garrison": 0.15,
+      "xp": 0
+    },
+    "R": {
+      "war": 0.05,
+      "stability": 0,
+      "garrison": -0.05,
+      "xp": 0.05
+    },
+    "T": {
+      "war": -0.05,
+      "stability": 0.05,
+      "garrison": 0.05,
+      "xp": 0
+    },
+    "V": {
+      "war": 0,
+      "stability": 0,
+      "garrison": 0.05,
+      "xp": 0
+    },
+    "X": {
+      "war": 0.05,
+      "stability": 0,
+      "garrison": 0,
+      "xp": 0.05
+    }
+  },
+  "defaults": {
+    "slots": 3,
+    "stability": 0.6,
+    "war": 0.2
+  },
+  "byKey": {
+    "talsel": {
+      "seat": "Izetume"
+    },
+    "liotus": {
+      "form": "kingdom",
+      "pop": 160000
+    },
+    "luthuus": {
+      "form": "kingdom",
+      "pop": 160000
+    },
+    "hornans_kos": {
+      "form": "clan",
+      "pop": 90000
+    },
+    "perlona": {
+      "form": "march"
+    },
+    "abyss": {
+      "seat": "Roka's Hall",
+      "adjective": "Abyssal"
+    },
+    "gull_kingdom": {
+      "adjective": "Gullish",
+      "seat": "Tirenterrek"
+    },
+    "lunts": {
+      "adjective": "Luntish",
+      "seat": "Drikhatik"
+    },
+    "hullbrum": {
+      "seat": "Nuunrug"
+    },
+    "tinton": {
+      "seat": "Lyrim"
+    },
+    "wulgruk": {
+      "seat": "Noalbur"
+    },
+    "torrum": {
+      "seat": "Blegrok"
+    },
+    "noquis": {
+      "seat": "Xulaul"
+    },
+    "glimzit": {
+      "seat": "Glintburrik"
+    },
+    "yaalkhoor": {
+      "seat": "Nomgar"
+    },
+    "vengaron": {
+      "seat": "Kivensitre"
+    },
+    "nerivaellora": {
+      "seat": "Nethaleth"
+    },
+    "skurmoroth": {
+      "seat": "Ghorzurk"
+    },
+    "skribik": {
+      "seat": "Blikdip"
+    },
+    "kvitloch": {
+      "seat": "Jokulhalv"
+    },
+    "naitalor": {
+      "seat": "Litemur"
+    },
+    "zarghoroth": {
+      "seat": "Braghratz"
+    },
+    "living_forest": {
+      "seat": "Aelsarnion"
+    },
+    "vardorn": {
+      "seat": "Ornilond"
+    },
+    "lebsahia": {
+      "seat": "Sendumis"
+    },
+    "rikskrit": {
+      "seat": "Upitkrick"
+    },
+    "glitritik": {
+      "seat": "Gribzwick"
+    },
+    "eldalaeth": {
+      "seat": "Neriryniel"
+    },
+    "gloam_rings": {
+      "seat": "the Heart Ring"
+    },
+    "luniwelo": {
+      "seat": "Kaeralond"
+    },
+    "naelmora": {
+      "seat": "Lunithamion"
+    },
+    "nurlaeth": {
+      "seat": "Umbethaleth"
+    },
+    "burndrik": {
+      "seat": "Murkaer"
+    },
+    "sempos": {
+      "form": "commune",
+      "pop": 23000
+    }
+  },
+  "focusTreeByKey": {
+    "arcedor": "shared_concord_dominions",
+    "leimon": "shared_concord_dominions",
+    "infous": "shared_concord_dominions",
+    "eronola": "shared_concord_dominions",
+    "perlona": "shared_concord_dominions",
+    "hornans_kos": "shared_middle_free",
+    "liotus": "shared_east_lands",
+    "luthuus": "shared_east_lands",
+    "nerivaellora": "shared_middle_free",
+    "skurmoroth": "shared_orc_warbands",
+    "skribik": "shared_warrens",
+    "kvitloch": "shared_magical_lands",
+    "naitalor": "shared_magical_lands",
+    "zarghoroth": "shared_orc_warbands",
+    "living_forest": "shared_magical_lands",
+    "vardorn": "shared_magical_lands",
+    "lebsahia": "shared_magical_lands",
+    "rikskrit": "shared_warrens",
+    "glitritik": "shared_warrens",
+    "eldalaeth": "shared_magical_lands",
+    "gloam_rings": "shared_magical_lands",
+    "luniwelo": "shared_magical_lands",
+    "naelmora": "shared_magical_lands",
+    "nurlaeth": "shared_magical_lands",
+    "eilaar": "shared_north_lands",
+    "sempos": "shared_west_lands"
+  },
+  "kinds": {
+    "kuthar": {
+      "desc": "Dead kings of fallen realms who still hold court in their barrow-fields; their hosts fight beside the mound and fade beyond its last stone.",
+      "form": "kingdom",
+      "pop": 30000,
+      "army": {
+        "martial": 1.2,
+        "sea": 0,
+        "garrison": 0.2,
+        "xp": 0.1,
+        "share": 0.3
+      },
+      "start": {
+        "land": "zin_gd_grave_muster"
+      }
+    },
+    "nyelith": {
+      "desc": "The ghosts of the Lost Lands, held back from Zol by the stillness of the black sea; they keep the old shore and fade where the stillness ends.",
+      "form": "council",
+      "pop": 20000,
+      "army": {
+        "martial": 0.8,
+        "sea": 0,
+        "garrison": 0.25,
+        "share": 0.3
+      },
+      "start": {
+        "land": "zin_gd_grave_muster"
+      }
+    },
+    "taxum": {
+      "desc": "A quiet school of readers, physicians and archivists that serves a crown and keeps its own counsel.",
+      "form": "order",
+      "pop": 15000,
+      "army": {
+        "martial": 0.5,
+        "mult": {
+          "siege": 1.5,
+          "knights": 0
+        },
+        "sea": 0.5
+      },
+      "start": {
+        "extras": [
+          "libraries"
+        ]
+      }
+    },
+    "chalgwyn": {
+      "desc": "Spring groves kept by wardens and the spirits of the water, who favour those that honour the spring and refuse trappers.",
+      "form": "wardenship",
+      "pop": 6000,
+      "army": {
+        "martial": 0.7,
+        "sea": 0,
+        "garrison": 0.1
+      }
+    },
+    "trolls": {
+      "desc": "Forest trolls of the old woods: they walk by night, turn to stone at dawn and sell their silence for tribute.",
+      "form": "clan",
+      "pop": 30000,
+      "army": {
+        "martial": 1.1,
+        "sea": 0,
+        "xp": 0.05
+      }
+    },
+    "koldrok": {
+      "desc": "Ice trolls of the northern coasts, who come with the deep winter and are hired by those who can pay in meat.",
+      "form": "clan",
+      "pop": 25000,
+      "army": {
+        "martial": 1.1,
+        "sea": 0.5,
+        "xp": 0.05
+      }
+    },
+    "yeti": {
+      "desc": "Yeti clans of the high snows, who keep their songlines and herd-roads and want nothing from the lowlands.",
+      "form": "clan",
+      "pop": 12000,
+      "army": {
+        "martial": 0.9,
+        "sea": 0,
+        "garrison": 0.1
+      }
+    },
+    "tiruun": {
+      "desc": "Frost and glacier giants who count cairns, toll the high roads and sleep through the worst of the winter.",
+      "form": "hold",
+      "pop": 4000,
+      "army": {
+        "martial": 1,
+        "sea": 0
+      }
+    },
+    "groonar": {
+      "desc": "Stone giants of the bare mountains, who keep their holds to themselves and throw back what is thrown at them.",
+      "form": "hold",
+      "pop": 4000,
+      "army": {
+        "martial": 1.1,
+        "sea": 0,
+        "garrison": 0.1
+      }
+    },
+    "goblins": {
+      "desc": "Goblin warrens of tunnels, hot springs and wolf-saddles: swift to raid, quick to trade and never long in one place.",
+      "form": "clan",
+      "pop": 60000,
+      "army": {
+        "martial": 1.3,
+        "mult": {
+          "riders": 2,
+          "siege": 1.5
+        },
+        "sea": 0.5,
+        "garrison": -0.05
+      }
+    },
+    "dwarves": {
+      "desc": "Dwarf holds that keep the memory of the Stone Road, the deep forges and doors that stay shut to most.",
+      "form": "hold",
+      "pop": 40000,
+      "army": {
+        "martial": 1.1,
+        "mult": {
+          "heavy": 3,
+          "siege": 1.5,
+          "hill": 2,
+          "riders": 0.2,
+          "knights": 0.2
+        },
+        "sea": 0.3,
+        "garrison": 0.1
+      },
+      "start": {
+        "land": "zin_gd_shield_wall",
+        "extras": [
+          "hall_delving",
+          "deep_forges"
+        ]
+      }
+    },
+    "gnomes": {
+      "desc": "Gnome holts of round doors and unspent gold, where luck is weighed and sold by measure.",
+      "form": "moot",
+      "pop": 20000,
+      "army": {
+        "martial": 0.6,
+        "mult": {
+          "hill": 1,
+          "siege": 0.5,
+          "riders": 0.3,
+          "knights": 0
+        },
+        "sea": 0,
+        "garrison": 0.1
+      },
+      "start": {
+        "extras": []
+      }
+    },
+    "dwarf_goblins": {
+      "desc": "Dwarf goblins of the northern hills, tinkers and traders who sell what the deep forges cannot spare.",
+      "form": "league",
+      "pop": 30000,
+      "army": {
+        "martial": 0.9,
+        "mult": {
+          "hill": 2,
+          "heavy": 1.5,
+          "siege": 1.5
+        },
+        "sea": 0,
+        "garrison": 0.05
+      }
+    },
+    "orcs": {
+      "desc": "Orc warbands under a moot, who raid in season, hire ogres for the hard work and keep their forge-pits burning.",
+      "form": "clan",
+      "pop": 60000,
+      "army": {
+        "martial": 1.2,
+        "mult": {
+          "riders": 1.5,
+          "siege": 1
+        },
+        "sea": 0.5,
+        "xp": 0.05
+      }
+    },
+    "lone_powers": {
+      "desc": "A single great power with its lair, its thralls and its bargains: it answers to no council and forgives no theft.",
+      "form": "household",
+      "pop": 5000,
+      "army": {
+        "martial": 0.8,
+        "sea": 0,
+        "garrison": 0.15
+      }
+    },
+    "arcanists": {
+      "desc": "Arcanists who keep their craft and their name reserved, and sell wards and clay-work to those who ask no questions.",
+      "form": "council",
+      "pop": 4000,
+      "army": {
+        "martial": 0.5,
+        "mult": {
+          "siege": 1,
+          "knights": 0
+        },
+        "sea": 0,
+        "garrison": 0.15
+      }
+    },
+    "gwyrrith": {
+      "desc": "Reed-serpent folk of the fens: ferrymen, healers and venom-sellers on paths no one else can find.",
+      "form": "league",
+      "pop": 25000,
+      "army": {
+        "martial": 0.9,
+        "mult": {
+          "rangers": 3,
+          "sea": 0.5,
+          "knights": 0
+        },
+        "sea": 1
+      }
+    },
+    "streimai": {
+      "desc": "Tide-dwellers who keep the tide halls, claim what the sea brings in and pilot ships for hire.",
+      "form": "league",
+      "pop": 30000,
+      "army": {
+        "martial": 0.9,
+        "mult": {
+          "sea": 3,
+          "knights": 0
+        },
+        "sea": 2
+      }
+    },
+    "ulazek": {
+      "desc": "Bog witches in covens who sell cures and curses by the cord and keep the bog fed.",
+      "form": "council",
+      "pop": 12000,
+      "army": {
+        "martial": 0.6,
+        "mult": {
+          "rangers": 1.5,
+          "knights": 0
+        },
+        "sea": 0.3,
+        "garrison": 0.1
+      }
+    },
+    "meqqar": {
+      "desc": "The Sulvaith, living vapour in borrowed shells and borrowed houses, who take toll on the lake and trade its salt.",
+      "form": "league",
+      "pop": 15000,
+      "army": {
+        "martial": 0.9,
+        "mult": {
+          "heavy": 2,
+          "sea": 1
+        },
+        "sea": 1
+      }
+    },
+    "venkir": {
+      "desc": "Cliff harpies who roost on the storm-side rims and raid in the shrieking season for eggs and tribute.",
+      "form": "clan",
+      "pop": 15000,
+      "army": {
+        "martial": 1,
+        "mult": {
+          "riders": 3
+        },
+        "sea": 0,
+        "xp": 0.05
+      },
+      "start": {
+        "land": "zin_gd_warband"
+      }
+    },
+    "iselwen": {
+      "desc": "The Orveil, hoods of living night who keep the night library, sell counsel, read the stars and keep their silences.",
+      "form": "council",
+      "pop": 5000,
+      "army": {
+        "martial": 0.6,
+        "sea": 0,
+        "garrison": 0.1
+      }
+    },
+    "nuurlen": {
+      "desc": "Moth-folk of the silk season, who dance round flame and shield their forests with swarms.",
+      "form": "commune",
+      "pop": 10000,
+      "army": {
+        "martial": 0.7,
+        "sea": 0,
+        "garrison": 0.1
+      }
+    },
+    "baazir": {
+      "desc": "Roc riders of the great eyries, who ride the wind, scout for hire and fight over eggs.",
+      "form": "clan",
+      "pop": 6000,
+      "army": {
+        "martial": 1,
+        "mult": {
+          "riders": 2,
+          "knights": 1.5,
+          "hill": 0
+        },
+        "sea": 0,
+        "xp": 0.05
+      },
+      "start": {
+        "land": "zin_gd_horse_and_lance"
+      }
+    },
+    "nurioth": {
+      "desc": "Salamander folk who moult in fire, spin cinder cloth and follow the lava paths; their fire spreads when its time comes.",
+      "form": "confederation",
+      "pop": 25000,
+      "army": {
+        "martial": 1.1,
+        "mult": {
+          "heavy": 1.5
+        },
+        "sea": 0.3,
+        "xp": 0.05
+      }
+    },
+    "suunaq": {
+      "desc": "Scorpion dune nomads who march by night, collect caravan tribute and sting what they cannot buy.",
+      "form": "clan",
+      "pop": 20000,
+      "army": {
+        "martial": 1.1,
+        "mult": {
+          "riders": 3
+        },
+        "sea": 0,
+        "xp": 0.05
+      },
+      "start": {
+        "land": "zin_gd_warband"
+      }
+    },
+    "zhavesh": {
+      "desc": "Ash wraiths that hunger on the cooled slopes, veil themselves in smoke and are bound to the fire that made them.",
+      "form": "hold",
+      "pop": 10000,
+      "army": {
+        "martial": 1,
+        "sea": 0,
+        "garrison": 0.1
+      },
+      "start": {
+        "land": "zin_gd_grave_muster"
+      }
+    },
+    "hoolshiin": {
+      "desc": "The glass-born of the storm slopes, made by lightning in the ash: hard, bright and turned inward.",
+      "form": "hold",
+      "pop": 3000,
+      "army": {
+        "martial": 1,
+        "sea": 0,
+        "garrison": 0.1
+      }
+    },
+    "selaar": {
+      "desc": "The Ossaruun, thickets of living bone who hold moots, fight rut wars and keep the herd peace.",
+      "form": "moot",
+      "pop": 15000,
+      "army": {
+        "martial": 0.9,
+        "mult": {
+          "riders": 2,
+          "rangers": 1
+        },
+        "sea": 0,
+        "garrison": 0.1
+      }
+    },
+    "ushkaal": {
+      "desc": "The Kaathrel, living threads spun from their Brood-Mother, who string the web roads and harvest venom.",
+      "form": "household",
+      "pop": 20000,
+      "army": {
+        "martial": 1,
+        "sea": 0,
+        "garrison": 0.1
+      }
+    },
+    "rundhrem": {
+      "desc": "Deep-moles who dig the under-roads, trade ore and undermine whatever stands above.",
+      "form": "commune",
+      "pop": 30000,
+      "army": {
+        "martial": 0.9,
+        "mult": {
+          "hill": 3,
+          "siege": 1.5,
+          "riders": 0.2,
+          "knights": 0
+        },
+        "sea": 0,
+        "garrison": 0.1
+      }
+    },
+    "lumwen": {
+      "desc": "A lantern-bug hive that lights the ferrymen's way and shares its spores with its neighbours.",
+      "form": "commune",
+      "pop": 20000,
+      "army": {
+        "martial": 0.7,
+        "sea": 0,
+        "garrison": 0.1
+      }
+    },
+    "tzurkan": {
+      "desc": "Bull-headed labyrinth folk who build mazes, keep a horn court and take a toll of the lost.",
+      "form": "house",
+      "pop": 15000,
+      "army": {
+        "martial": 1,
+        "sea": 0,
+        "garrison": 0.1
+      }
+    },
+    "esiroth": {
+      "desc": "Horse-bodied plains riders who move with the herds, hire out their spears and fight over grazing.",
+      "form": "confederation",
+      "pop": 35000,
+      "army": {
+        "martial": 1.1,
+        "mult": {
+          "riders": 4,
+          "knights": 0.3,
+          "siege": 0
+        },
+        "sea": 0,
+        "xp": 0.05
+      },
+      "start": {
+        "land": "zin_gd_horse_and_lance"
+      }
+    },
+    "dunorar": {
+      "desc": "One-eyed forge giants who work the eye-fire and take commissions in blades and iron.",
+      "form": "hold",
+      "pop": 3000,
+      "army": {
+        "martial": 1,
+        "sea": 0
+      }
+    },
+    "chorwyn": {
+      "desc": "Goat-legged wild folk of the revel: wine raids, pipe-song and sanctuaries where no iron may enter.",
+      "form": "fellowship",
+      "pop": 20000,
+      "army": {
+        "martial": 0.9,
+        "mult": {
+          "rangers": 2,
+          "hill": 1.5,
+          "riders": 1,
+          "knights": 0
+        },
+        "sea": 0.5,
+        "xp": 0.05
+      },
+      "start": {
+        "land": "zin_gd_warband"
+      }
+    },
+    "ulvkarn": {
+      "desc": "Wolf-cursed clans who run with the moon; the curse spreads, and silver is feared.",
+      "form": "clan",
+      "pop": 15000,
+      "army": {
+        "martial": 1.1,
+        "mult": {
+          "rangers": 2.5,
+          "hill": 1.5,
+          "knights": 0
+        },
+        "sea": 0.3,
+        "xp": 0.05
+      },
+      "start": {
+        "land": "zin_gd_warband"
+      }
+    },
+    "rudthel": {
+      "desc": "Blood nobles of the old houses, who keep a night court and walk among men in masks.",
+      "form": "house",
+      "pop": 8000,
+      "army": {
+        "martial": 0.7,
+        "mult": {
+          "knights": 2,
+          "riders": 0.5,
+          "siege": 0
+        },
+        "sea": 0.3,
+        "garrison": 0.1
+      }
+    },
+    "tzorrin": {
+      "desc": "Stone-gaze matriarchs who keep the memory of the low country in their statue gardens and veils.",
+      "form": "household",
+      "pop": 4000,
+      "army": {
+        "martial": 0.6,
+        "sea": 0,
+        "garrison": 0.2
+      }
+    },
+    "kaar": {
+      "desc": "Golems of the last order, who keep their gold-hoards, wait to be woken and obey only their old words.",
+      "form": "order",
+      "pop": 5000,
+      "army": {
+        "martial": 1,
+        "sea": 0,
+        "garrison": 0.2
+      }
+    },
+    "shemaar": {
+      "desc": "Winged lion-guardians of a sealed tomb, who ask riddles for toll and wait for the opening.",
+      "form": "order",
+      "pop": 4000,
+      "army": {
+        "martial": 1,
+        "sea": 0,
+        "garrison": 0.15
+      }
+    },
+    "men": {
+      "form": "lordship",
+      "pop": 120000,
+      "army": {
+        "martial": 1
+      }
+    }
+  }
+}

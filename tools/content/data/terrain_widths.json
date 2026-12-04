@@ -1,0 +1,15 @@
+{
+ "version": 1,
+ "spec": "docs/zin_defines.md",
+ "note": "Land frontages of common/terrain/00_terrain.txt (owner answer 229: \"Cut to suit hosts\"). Aoaz hosts are a median 12 wide (the middle half 8 to 16, at most 20): a plain takes four median hosts or three of the wider ones, as the base game's 70 took three or four 1936 divisions. Every width is the base value times about 0.69, rounded; flanks (combat_support_width) stay half the front. vanilla is the installed value; the build refuses the file if the game's value moved.",
+ "terrains": [
+  { "terrain": "plains", "combat_width": 48, "combat_support_width": 24, "vanilla": [70, 35] },
+  { "terrain": "desert", "combat_width": 48, "combat_support_width": 24, "vanilla": [70, 35] },
+  { "terrain": "hills", "combat_width": 48, "combat_support_width": 24, "vanilla": [70, 35] },
+  { "terrain": "forest", "combat_width": 40, "combat_support_width": 20, "vanilla": [60, 30] },
+  { "terrain": "jungle", "combat_width": 40, "combat_support_width": 20, "vanilla": [60, 30] },
+  { "terrain": "mountain", "combat_width": 34, "combat_support_width": 17, "vanilla": [50, 25] },
+  { "terrain": "marsh", "combat_width": 34, "combat_support_width": 17, "vanilla": [50, 25] },
+  { "terrain": "urban", "combat_width": 56, "combat_support_width": 28, "vanilla": [80, 40] }
+ ]
+}

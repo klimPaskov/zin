@@ -1,0 +1,309 @@
+{
+ "id": "k82-03",
+ "grid": [
+  5,
+  5
+ ],
+ "model": "gpt-6-luna",
+ "provider": "chatgpt_login",
+ "candidate": "interface_pictograms.sheet_k82_03-v1",
+ "artifact": "interface_pictograms.sheet_k82_03-v1-p1",
+ "processed": "docs/assets/interface_pictograms/processed_png/sheet_k82_03-v1-p1.png",
+ "sha256": "b681f21f14fd643cd3fb0ce5b50fa06f96474e786d810ea05eed440fa79c8c8d",
+ "providerRequest": "resp_0a99faa8c88df6a3016aeda3212e9c87d2b5786912c10d7dbb",
+ "idempotencyKey": "k82-sheet-03",
+ "anchors": [
+  "art/source/ui/reskin/icons-w4-war.png",
+  "art/source/ui/reskin/icons-w4-craft.png",
+  "art/source/ui/reskin/ui-chrome-chancery.png",
+  "art/source/ui/pictograms/sheets/k82-01.png",
+  "art/source/ui/pictograms/sheets/k82-02.png"
+ ],
+ "approval": "apr-8dca7c7a396e58f2",
+ "reviewer": "claude-k82-pictograms",
+ "reviewedAt": "2026-11-06T09:54:24.000Z",
+ "cells": [
+  {
+   "key": "exec_advance",
+   "subject": "a bold green-bronze arrow pointing right"
+  },
+  {
+   "key": "exec_advance_group",
+   "subject": "two green-bronze arrows pointing right, one above the other"
+  },
+  {
+   "key": "exec_halt",
+   "subject": "a raised gauntlet, palm out, halting"
+  },
+  {
+   "key": "exec_halt_group",
+   "subject": "two raised gauntlets side by side, palms out"
+  },
+  {
+   "key": "pace_fast",
+   "subject": "a hare running at full stretch"
+  },
+  {
+   "key": "pace_mid",
+   "subject": "a horse walking"
+  },
+  {
+   "key": "pace_slow",
+   "subject": "an ox plodding with lowered head"
+  },
+  {
+   "key": "essence_full",
+   "subject": "a wooden rack of four glass vials full of glowing amber essence"
+  },
+  {
+   "key": "essence_low",
+   "subject": "a wooden rack of four glass vials, only one holding a little dim essence"
+  },
+  {
+   "key": "essence_empty",
+   "subject": "a wooden rack of four empty cracked glass vials with a red drip beneath"
+  },
+  {
+   "key": "garrison_coast",
+   "subject": "a sea cliff with breaking waves at its foot"
+  },
+  {
+   "key": "garrison_works",
+   "subject": "an anvil with a hammer and tongs"
+  },
+  {
+   "key": "garrison_fort",
+   "subject": "a squat stone redoubt with a wooden gate"
+  },
+  {
+   "key": "garrison_harbour",
+   "subject": "a wooden quay with a small moored boat"
+  },
+  {
+   "key": "garrison_high_road",
+   "subject": "a paved stone road with a milestone beside it"
+  },
+  {
+   "key": "garrison_unrest",
+   "subject": "a raised fist holding a burning torch"
+  },
+  {
+   "key": "garrison_keep",
+   "subject": "a stone keep tower with a pennant on top"
+  },
+  {
+   "key": "role_helm_dull",
+   "subject": "a plumed commander's helm in dull grey iron (drawn in colour: rejected)"
+  },
+  {
+   "key": "role_helm_plus",
+   "subject": "a plumed commander's helm with a small green plus mark"
+  },
+  {
+   "key": "supply_mule",
+   "subject": "a pack mule laden with sacks"
+  },
+  {
+   "key": "supply_oxcart",
+   "subject": "an ox-drawn supply cart"
+  },
+  {
+   "key": "supply_wagons",
+   "subject": "two heavy covered wagons one behind the other"
+  },
+  {
+   "key": "order_hold_area",
+   "subject": "a kite shield with a small pennant above it"
+  },
+  {
+   "key": "order_assign",
+   "subject": "a foot soldier with a green plus and a green arrow beside him"
+  },
+  {
+   "key": "order_spearpoints",
+   "subject": "three sharp spear-points thrusting forward together"
+  }
+ ],
+ "reject": [
+  "role_helm_dull"
+ ],
+ "textures": {
+  "gfx/interface/unitcontrol/execute_btn_play.dds": [
+   "exec_advance",
+   [
+    "plate_hover",
+    "exec_advance"
+   ]
+  ],
+  "gfx/interface/unitcontrol/execute_btn_play_small.dds": [
+   "exec_advance",
+   [
+    "plate_hover",
+    "exec_advance"
+   ],
+   [
+    "plate_press",
+    "exec_advance"
+   ],
+   "exec_advance"
+  ],
+  "gfx/interface/unitcontrol/execute_btn_play_small_ag.dds": [
+   "exec_advance_group",
+   [
+    "plate_hover",
+    "exec_advance_group"
+   ],
+   [
+    "plate_press",
+    "exec_advance_group"
+   ],
+   "exec_advance_group"
+  ],
+  "gfx/interface/unitcontrol/execute_btn_stop_small.dds": [
+   "exec_halt",
+   [
+    "plate_hover",
+    "exec_halt"
+   ],
+   [
+    "plate_press",
+    "exec_halt"
+   ],
+   "exec_halt"
+  ],
+  "gfx/interface/unitcontrol/execute_btn_stop_small_ag.dds": [
+   "exec_halt_group",
+   [
+    "plate_hover",
+    "exec_halt_group"
+   ],
+   [
+    "plate_press",
+    "exec_halt_group"
+   ],
+   "exec_halt_group"
+  ],
+  "gfx/interface/unitcontrol/execute_fast.dds": [
+   [
+    "plate_select",
+    "pace_fast"
+   ],
+   "pace_fast"
+  ],
+  "gfx/interface/unitcontrol/execute_mid.dds": [
+   [
+    "plate_select",
+    "pace_mid"
+   ],
+   "pace_mid"
+  ],
+  "gfx/interface/unitcontrol/execute_slow.dds": [
+   [
+    "plate_select",
+    "pace_slow"
+   ],
+   "pace_slow"
+  ],
+  "gfx/interface/unitcontrol/fuel_extended_strip.dds": [
+   "essence_full",
+   "essence_full",
+   "essence_full",
+   "essence_full",
+   "essence_low",
+   "essence_low",
+   "essence_low",
+   "essence_low",
+   "essence_empty",
+   "essence_empty",
+   "essence_empty",
+   "essence_empty"
+  ],
+  "gfx/interface/unitcontrol/fuel_strip.dds": [
+   "essence_full",
+   "essence_low",
+   "essence_empty"
+  ],
+  "gfx/interface/unitcontrol/garr_coastline.dds": [
+   [
+    "plate_select",
+    "garrison_coast"
+   ],
+   "garrison_coast"
+  ],
+  "gfx/interface/unitcontrol/garr_facility.dds": [
+   [
+    "plate_select",
+    "garrison_works"
+   ],
+   "garrison_works"
+  ],
+  "gfx/interface/unitcontrol/garr_fort.dds": [
+   [
+    "plate_select",
+    "garrison_fort"
+   ],
+   "garrison_fort"
+  ],
+  "gfx/interface/unitcontrol/garr_port.dds": [
+   [
+    "plate_select",
+    "garrison_harbour"
+   ],
+   "garrison_harbour"
+  ],
+  "gfx/interface/unitcontrol/garr_rail.dds": [
+   [
+    "plate_select",
+    "garrison_high_road"
+   ],
+   "garrison_high_road"
+  ],
+  "gfx/interface/unitcontrol/garr_resistance.dds": [
+   [
+    "plate_select",
+    "garrison_unrest"
+   ],
+   "garrison_unrest"
+  ],
+  "gfx/interface/unitcontrol/garr_vp.dds": [
+   [
+    "plate_select",
+    "garrison_keep"
+   ],
+   "garrison_keep"
+  ],
+  "gfx/interface/unitcontrol/give_role_leader_strip.dds": [
+   "role_helm_plus",
+   [
+    "plate_hover",
+    "role_helm_plus"
+   ]
+  ],
+  "gfx/interface/unitcontrol/motorization_level_toggle_strip.dds": [
+   "supply_mule",
+   "supply_oxcart",
+   "supply_wagons"
+  ],
+  "gfx/interface/unitcontrol/order_area_defense_btn.dds": [
+   "order_hold_area",
+   [
+    "plate_select",
+    "order_hold_area"
+   ]
+  ],
+  "gfx/interface/unitcontrol/order_assign_units_btn.dds": [
+   "order_assign",
+   [
+    "plate_select",
+    "order_assign"
+   ]
+  ],
+  "gfx/interface/unitcontrol/order_draw_blitz_btn.dds": [
+   "order_spearpoints",
+   [
+    "plate_select",
+    "order_spearpoints"
+   ]
+  ]
+ }
+}

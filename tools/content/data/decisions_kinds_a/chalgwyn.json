@@ -1,0 +1,216 @@
+{
+  "tree": "shared_chalgwyn",
+  "category": {
+    "id": "zin_kind_chalgwyn_the_spring_and_its_keepers",
+    "icon": "GFX_idea_zin_tree_silver",
+    "priority": 5,
+    "name": "The Spring and Its Keepers",
+    "desc": "The spring runs at [?zin_shared_chalgwyn_flow|0] of a hundred, and the grove has returned [?zin_shared_chalgwyn_favour|0] in favour. Below thirty the spring runs thin and the realm weakens, and above seventy it runs clear. Honouring and the wards raise it, and trappers, axes and bled stones bring it down.",
+    "visible": [
+      "has_country_flag = zin_shared_chalgwyn_keeping"
+    ]
+  },
+  "loc": {
+    "zin_kind_chalgwyn_tip_honoured": "The Spring's Flow rises by 10, by 5 more once the springs are tended and by 5 more once the great honouring is held. Favour rises by 5.",
+    "zin_kind_chalgwyn_tip_honour_secure": "Once the spring is secure the keepers carry the water themselves, and the honouring costs 15 less authority.",
+    "zin_kind_chalgwyn_tip_flow_thin": "The Spring's Flow stands below 50.",
+    "zin_kind_chalgwyn_tip_favour_ten": "The grove has returned at least 10 Favour.",
+    "zin_kind_chalgwyn_tip_sit": "The Spring's Flow rises by 20 and Favour falls by 10.",
+    "zin_kind_chalgwyn_tip_trappers": "The Spring's Flow rises by 5, or by 10 once the wardens hold the Axe and the Snare, which costs 5 Favour.",
+    "zin_kind_chalgwyn_tip_trappers_wardens": "Once the wardens' huts stand at the road, every meeting there gives 5 army experience.",
+    "zin_kind_chalgwyn_tip_sempos_stall": "A factor of Gektor's household still keeps a stall.",
+    "zin_kind_chalgwyn_tip_stone_break": "The Spring's Flow rises by 20 and Favour by 15. Unless a stone was once taken unpaid, Sempos thinks the better of the keepers.",
+    "zin_kind_chalgwyn_tip_stone_keep": "The Spring's Flow falls by 15 and Favour by 10, and the caged stone stands guard for a year, in the place of the spring's clear water and of any other season, unless the spring runs thin. Unless a stone was once taken unpaid, Sempos thinks the better of the keepers.",
+    "zin_kind_chalgwyn_tip_loaf": "The realm's friends along the rivers and roads think the better of the keepers, both ways. Favour rises by 5.",
+    "zin_kind_chalgwyn_tip_speakers_abroad": "The keepers have chosen to send speakers abroad.",
+    "zin_kind_chalgwyn_tip_speaker": "The realm's friends think the better of the keepers, both ways. Favour rises by 5, or by 10 once the Green Embassy stands.",
+    "zin_kind_chalgwyn_tip_tongue_home": "The keepers have chosen to keep the tongue at home.",
+    "zin_kind_chalgwyn_tip_speak_spring": "Favour rises by 10 and the Spring's Flow by 5."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_chalgwyn_honour_the_spring",
+      "icon": "GFX_idea_zin_mirror_rain",
+      "name": "Honour the Spring",
+      "desc": "The keepers go down to the pool at dawn with water, silence and a share of the harvest, and come back up the same way, without being thanked. The old folk say the spring notices who skips a year.",
+      "cost": 25,
+      "visible": [
+        "has_country_flag = zin_shared_chalgwyn_honour_the_spring_open",
+        "check_variable = { zin_shared_chalgwyn_flow < 100 }"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tzin_shared_chalgwyn_honoured = yes\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_chalgwyn_spring_secure }\n\t\tadd_political_power = 15\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_chalgwyn_tip_honour_secure",
+        "custom_effect_tooltip = zin_kind_chalgwyn_tip_honoured"
+      ],
+      "days_remove": 90,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tcheck_variable = { zin_shared_chalgwyn_flow < 70 }\n}",
+        "modifier = {\n\tadd = 60\n\tzin_shared_chalgwyn_spring_thin = yes\n}",
+        "modifier = {\n\tfactor = 0\n\tNOT = { has_political_power > 49 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_chalgwyn_sit_with_the_thin_spring",
+      "icon": "GFX_idea_zin_healer_herbs",
+      "name": "Sit with the Thin Spring",
+      "desc": "A keeper sits by the pool for a week with her hands in the water and says nothing, and the grove, which has heard every kind of keeper, takes it as an apology. The keepers lose a good deal of sleep and the grove a little of its goodwill.",
+      "cost": 25,
+      "visible": [
+        "has_country_flag = zin_shared_chalgwyn_honour_the_spring_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_chalgwyn_tip_flow_thin\n\tcheck_variable = { zin_shared_chalgwyn_flow < 50 }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_chalgwyn_tip_favour_ten\n\tcheck_variable = { zin_shared_chalgwyn_favour > 9 }\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_value = 20 }\n\tzin_shared_chalgwyn_flow_move = yes\n\tset_temp_variable = { zin_arg_value = -10 }\n\tzin_shared_chalgwyn_favour_move = yes\n}",
+        "custom_effect_tooltip = zin_kind_chalgwyn_tip_sit"
+      ],
+      "days_remove": 180,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 60\n\tzin_shared_chalgwyn_spring_thin = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_chalgwyn_meet_the_trappers_at_the_road",
+      "icon": "GFX_idea_zin_ranger_cloak",
+      "name": "Meet the Trappers at the Road",
+      "desc": "When the trappers come up the road with their snares and their sacks of salt, the wardens are waiting at the ford with a lantern, a loaf and the plain statement that the wood is not for sale. It works more often than anyone expected.",
+      "cost": 10,
+      "visible": [
+        "has_country_flag = zin_shared_chalgwyn_trapline_open"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_value = 5 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_chalgwyn_trapline_hard }\n\t\tset_temp_variable = { zin_arg_value = 10 }\n\t}\n\tzin_shared_chalgwyn_flow_move = yes\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_chalgwyn_trapline_hard }\n\t\tset_temp_variable = { zin_arg_value = -5 }\n\t\tzin_shared_chalgwyn_favour_move = yes\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_chalgwyn_wardens }\n\t\tarmy_experience = 5\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_chalgwyn_tip_trappers",
+        "custom_effect_tooltip = zin_kind_chalgwyn_tip_trappers_wardens"
+      ],
+      "days_remove": 120,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tcheck_variable = { zin_shared_chalgwyn_flow < 90 }\n}",
+        "modifier = {\n\tadd = 20\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_chalgwyn_break_a_bought_stone_at_the_spring",
+      "icon": "GFX_idea_zin_crystal_green",
+      "name": "Break a Bought Stone at the Spring",
+      "desc": "The stone comes out of Gektor's sack with a spirit in it, sulking, and the keepers carry it down to the pool in a basket lined with moss. They break it on the lip of the spring, which the spirit has been waiting some time for someone to do.",
+      "cost": 50,
+      "visible": [
+        "has_country_flag = zin_shared_chalgwyn_gektor_stone_open",
+        "NOT = { has_country_flag = zin_shared_chalgwyn_stones_refused }"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_chalgwyn_tip_sempos_stall\n\tcountry_exists = SMP\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_value = 20 }\n\tzin_shared_chalgwyn_flow_move = yes\n\tset_temp_variable = { zin_arg_value = 15 }\n\tzin_shared_chalgwyn_favour_move = yes\n\tif = {\n\t\tlimit = {\n\t\t\tcountry_exists = SMP\n\t\t\tNOT = { has_country_flag = zin_shared_chalgwyn_stone_taken }\n\t\t}\n\t\tadd_opinion_modifier = { target = SMP modifier = zin_shared_chalgwyn_stone_sold }\n\t\tSMP = { add_opinion_modifier = { target = PREV modifier = zin_shared_chalgwyn_stone_sold } }\n\t}\n}",
+        "custom_effect_tooltip = zin_kind_chalgwyn_tip_stone_break"
+      ],
+      "days_remove": 180,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tzin_shared_chalgwyn_is_trader = yes\n\tcheck_variable = { zin_shared_chalgwyn_flow < 80 }\n\thas_political_power > 74\n}",
+        "modifier = {\n\tadd = 10\n\tzin_shared_chalgwyn_is_vassal = yes\n\tcheck_variable = { zin_shared_chalgwyn_flow < 60 }\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_chalgwyn_keep_a_bought_stone_shut",
+      "icon": "GFX_idea_zin_reliquary",
+      "name": "Keep a Bought Stone Shut",
+      "desc": "The stone is carried home in a sealed box and shut in the warden-house, where it sulks. The wardens say a caged spirit fights harder for its keepers than a free one, which is hard to argue with and a little shameful.",
+      "cost": 25,
+      "visible": [
+        "has_country_flag = zin_shared_chalgwyn_gektor_stone_open",
+        "NOT = { has_country_flag = zin_shared_chalgwyn_stones_refused }"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_chalgwyn_tip_sempos_stall\n\tcountry_exists = SMP\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_value = -15 }\n\tzin_shared_chalgwyn_flow_move = yes\n\tset_temp_variable = { zin_arg_value = -10 }\n\tzin_shared_chalgwyn_favour_move = yes\n\tif = {\n\t\tlimit = {\n\t\t\tcountry_exists = SMP\n\t\t\tNOT = { has_country_flag = zin_shared_chalgwyn_stone_taken }\n\t\t}\n\t\tadd_opinion_modifier = { target = SMP modifier = zin_shared_chalgwyn_stone_sold }\n\t\tSMP = { add_opinion_modifier = { target = PREV modifier = zin_shared_chalgwyn_stone_sold } }\n\t}\n}",
+        "zin_shared_chalgwyn_season_caged_stone = yes",
+        "custom_effect_tooltip = zin_kind_chalgwyn_tip_stone_keep"
+      ],
+      "days_remove": 180,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\thas_war = yes\n}",
+        "modifier = {\n\tfactor = 0\n\thas_war = no\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_chalgwyn_spring_thin = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_chalgwyn_send_the_wardens_loaf",
+      "icon": "GFX_idea_zin_alms_bread",
+      "name": "Send the Wardens' Loaf",
+      "desc": "At the flood the river wardens leave a loaf on the ford for whoever is stranded, and nobody asks whose it was. A loaf sent to a neighbour in the same spirit is understood the same way, which is the whole of the diplomacy.",
+      "cost": 25,
+      "visible": [
+        "has_country_flag = zin_shared_chalgwyn_wardens_loaf_open"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tzin_shared_chalgwyn_loaf_friends = yes\n\tset_temp_variable = { zin_arg_value = 5 }\n\tzin_shared_chalgwyn_favour_move = yes\n}",
+        "custom_effect_tooltip = zin_kind_chalgwyn_tip_loaf"
+      ],
+      "days_remove": 120,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tzin_shared_chalgwyn_is_vassal = yes\n}",
+        "modifier = {\n\tadd = 30\n\tzin_shared_chalgwyn_is_trader = yes\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_chalgwyn_is_hostile = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_chalgwyn_send_a_speaker",
+      "icon": "GFX_idea_zin_hymn_choir",
+      "name": "Send a Speaker",
+      "desc": "A keeper who speaks Haelosh well enough to be understood by a spring is sent to a neighbour's court to be understood by a steward, which is the harder task. She has been told to be patient with the steward and to keep her boots out of the fountain.",
+      "cost": 25,
+      "visible": [
+        "has_country_flag = zin_shared_chalgwyn_speakers_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_chalgwyn_tip_speakers_abroad\n\thas_country_flag = zin_shared_chalgwyn_speakers_abroad\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tzin_shared_chalgwyn_speech_friends = yes\n\tset_temp_variable = { zin_arg_value = 5 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_shared_chalgwyn_green_embassy }\n\t\tset_temp_variable = { zin_arg_value = 10 }\n\t}\n\tzin_shared_chalgwyn_favour_move = yes\n}",
+        "custom_effect_tooltip = zin_kind_chalgwyn_tip_speaker"
+      ],
+      "days_remove": 90,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tzin_shared_chalgwyn_is_outward = yes\n}",
+        "modifier = {\n\tfactor = 0\n\tzin_shared_chalgwyn_is_hostile = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_chalgwyn_speak_to_the_spring",
+      "icon": "GFX_idea_zin_forest_ancient",
+      "name": "Speak to the Spring",
+      "desc": "Within the grove the old tongue is spoken aloud, in long evenings that outsiders mistake for sulking. The spring is known to answer, though never on the first night.",
+      "cost": 25,
+      "visible": [
+        "has_country_flag = zin_shared_chalgwyn_speakers_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_chalgwyn_tip_tongue_home\n\thas_country_flag = zin_shared_chalgwyn_tongue_home\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_value = 10 }\n\tzin_shared_chalgwyn_favour_move = yes\n\tset_temp_variable = { zin_arg_value = 5 }\n\tzin_shared_chalgwyn_flow_move = yes\n}",
+        "custom_effect_tooltip = zin_kind_chalgwyn_tip_speak_spring"
+      ],
+      "days_remove": 90,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tzin_shared_chalgwyn_is_hostile = yes\n}",
+        "modifier = {\n\tadd = 20\n\tcheck_variable = { zin_shared_chalgwyn_flow < 70 }\n}"
+      ]
+    }
+  ]
+}

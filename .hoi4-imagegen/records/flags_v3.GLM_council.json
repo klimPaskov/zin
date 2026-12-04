@@ -1,0 +1,755 @@
+{
+  "asset_id": "flags_v3.GLM_council",
+  "family": "flag",
+  "generated_at": "2026-11-28T15:07:45Z",
+  "last_install": {
+    "approval_id": "apr-428e759e8a5ce9e9",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/GLM_council.tga",
+        "pixels_sha256": "3a2d772fd77a97a4bb21aa8133348f361bcb879491f3877f9152f83c8e71534a",
+        "sha256": "3601435dcfbfa92cee9578a8ff205d2c81c85f3baafb4a8e41291d0f73bddbfc"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/GLM_council.tga",
+        "pixels_sha256": "996c30b31010c3c2ecc85dd3f088e4d3cdd4f25d31758be15a5093d83fe5ba7a",
+        "sha256": "fb249fdc7183e7f88a8d216feed31678da8b73d4ed25a74487711075c67b1acd"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/GLM_council.tga",
+        "pixels_sha256": "ee6d063057948c75a1346215fe31618094ea1b7fdd06ef53d36a070b52867ba3",
+        "sha256": "6bedc8abe0904435845b30413116cbe0ebe7beb3c983cda567c18dd6a19064c6"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.GLM_democratic-v1-p2"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.GLM_council",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "e34a131d7f075b02126eac2625e9d101165ef5f4f825e9b3f571d1adaba9a461",
+        "plan_id": "plan-e34a131d7f075b02",
+        "provider": "chatgpt_login"
+      },
+      "hash": "fd907a2d1067b66c24937f70538fe513d182bec524147a298df86e2c7ed54196",
+      "kind": "plan_created",
+      "prev": "ae3c62c54f79807e24f656ba6a22dad20f6a42f0afbdedf8cf15a54b89662f13",
+      "seq": 31972,
+      "ts": "2026-11-27T17:44:40Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.GLM_council",
+      "data": {
+        "asset_id": "flags_v3.GLM_council",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-GLM_democratic-v1",
+        "job_id": "job-f5da96b50ccd",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Light flag of Glimzit, a realm of Goblin warrens, painted in the manner of late medieval folk woodcuts (the goblin warrens' manner in banner_language_188), with the spring warrens' curling scroll-work. Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. Paint flat, even colours exactly as named, edge to edge: no glow, halo, light rays or vignette, no darkening toward the edges, and no black where the flag names another colour. The flag:A lamp-yellow field. Two large soot-brown keys crossed, and between their bows a large warren-green round lamp-oil jar..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "30e3740859558f3d7f7dc8530876a35b9c2f47be81f928f5f9f0bc66e6607b54",
+        "template": {
+          "asset": "GLM_council",
+          "asset_id": "flags_v3.GLM_council",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-GLM_democratic-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "e34a131d7f075b02126eac2625e9d101165ef5f4f825e9b3f571d1adaba9a461",
+          "plan_id": "plan-e34a131d7f075b02",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "06baf435b08b215276ab12c8707b9b2474d0bd392bee9ec6cc3b8994aaf5374e",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/zafarnama_1436_china_campaign.jpg",
+              "role": "style_anchor",
+              "sha256": "2d9fb5f1d60f975f884c2c47a97a7412ba9910c0ddf04b6edb0bdbad62e0f862"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/zafarnama_1533_amlu_khan.jpg",
+              "role": "style_anchor",
+              "sha256": "1d44235123bcce9d399f43552ff24948ae295b315c9d1f941419a9740df4e2bc"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/mongol_banner_redraw_c1310.png",
+              "role": "style_anchor",
+              "sha256": "d5408fd94d45ed253a80999ec61e6449eb713244cdedd791c54ee94bacd87a95"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f022.jpg",
+              "role": "style_anchor",
+              "sha256": "947fb8c49de5ccb776300644b24c4560b43386429293f315d7ffb92b0c315adf"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f053.jpg",
+              "role": "style_anchor",
+              "sha256": "60fcb3c1bbbb3f793f9817eaeca7af53df1b359c2bc86a3bedce8a4461b7a0e1"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/ottoman_flag_c1490_1701_redraw.png",
+              "role": "style_anchor",
+              "sha256": "aa2dbcb3ab8c0426892ee38f16f139824fcd93a2ea811d3d5653ff37497c640d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/steppe/golden_horde_catalan_1375.png",
+              "role": "style_anchor",
+              "sha256": "9a60b92828ca782f74ca99117544cfced8f94909c611be33f3fb1aeb059b98c1"
+            }
+          ],
+          "request_hash": "30e3740859558f3d7f7dc8530876a35b9c2f47be81f928f5f9f0bc66e6607b54",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "979855b20bdab185584eb24e0b3fdabcbbd8e839c9e267b96ae5e76b9dad713a",
+      "kind": "job_intent",
+      "prev": "900465478d8ca5584222d0e44cad4367799cec9fada12cade1c2627490d6a309",
+      "seq": 31977,
+      "ts": "2026-11-27T17:44:47Z"
+    },
+    {
+      "artifact_id": "flags_v3.GLM_democratic-v1",
+      "asset_id": "flags_v3.GLM_council",
+      "data": {
+        "asset": "GLM_council",
+        "asset_id": "flags_v3.GLM_council",
+        "candidate_id": "flags_v3.GLM_democratic-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-GLM_democratic-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: low; image background: opaque; image output_format: png; revised prompt: Create exactly one Hearts of Iron IV-style national flag, flat straight-on full-bleed rectangle in wide 3:2 format, image filled edge to edge entirely by a uniform lamp-yellow field. No margins, setting, pole, folds, cloth texture, shadows, borders, gradients, vignette, glow, or aging. Center a large heraldic composition occupying most of the flag: two large soot-brown antique keys crossed diagonally in an X, with clear circular openwork bows and distinctive simple toothed bits, and a large round warren-green lamp-oil jar placed prominently between their bows at the crossing/center. The jar is a simple rounded medieval vessel with short neck and small handles, clearly readable silhouette, tasteful spring-warren curling scrollwork ornament in a lighter green, but keep the main color warren-green. Keys and jar should remain distinct and legible at tiny icon size. Late medieval folk woodcut / manuscript roll-of-arms painting manner: lively hand-drawn outlines of varying weight, stylized heraldic forms, flat rich color and only very light painted modeling; inspired by old folk woodcuts and manuscript heraldry, but no parchment look or texture. Use only lamp-yellow, soot-brown, and warren-green for the field and charges, small line accents in these named colors only. No other symbols, text, letters, numbers, characters, or scenery. Balanced, elegant, medieval-fantasy heraldic composition.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/GLM_democratic-v1.png",
+        "pixels_sha256": "29c9266f7e984b3d7e4073f9b5d32af502e92d1680ac8ba205f4dc8ee109e0a4",
+        "plan_hash": "e34a131d7f075b02126eac2625e9d101165ef5f4f825e9b3f571d1adaba9a461",
+        "plan_id": "plan-e34a131d7f075b02",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "06baf435b08b215276ab12c8707b9b2474d0bd392bee9ec6cc3b8994aaf5374e",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_0ec2c9b0255420d1016b09c191077087d29b4a20ec2f00634d",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/zafarnama_1436_china_campaign.jpg",
+            "role": "style_anchor",
+            "sha256": "2d9fb5f1d60f975f884c2c47a97a7412ba9910c0ddf04b6edb0bdbad62e0f862"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/zafarnama_1533_amlu_khan.jpg",
+            "role": "style_anchor",
+            "sha256": "1d44235123bcce9d399f43552ff24948ae295b315c9d1f941419a9740df4e2bc"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/mongol_banner_redraw_c1310.png",
+            "role": "style_anchor",
+            "sha256": "d5408fd94d45ed253a80999ec61e6449eb713244cdedd791c54ee94bacd87a95"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f022.jpg",
+            "role": "style_anchor",
+            "sha256": "947fb8c49de5ccb776300644b24c4560b43386429293f315d7ffb92b0c315adf"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_enseigne_f053.jpg",
+            "role": "style_anchor",
+            "sha256": "60fcb3c1bbbb3f793f9817eaeca7af53df1b359c2bc86a3bedce8a4461b7a0e1"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/ottoman_flag_c1490_1701_redraw.png",
+            "role": "style_anchor",
+            "sha256": "aa2dbcb3ab8c0426892ee38f16f139824fcd93a2ea811d3d5653ff37497c640d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/steppe/golden_horde_catalan_1375.png",
+            "role": "style_anchor",
+            "sha256": "9a60b92828ca782f74ca99117544cfced8f94909c611be33f3fb1aeb059b98c1"
+          }
+        ],
+        "request_hash": "30e3740859558f3d7f7dc8530876a35b9c2f47be81f928f5f9f0bc66e6607b54",
+        "sha256": "43db3bfde7b4d3f7f3048723591850bf7533c108874df82c97ca238c8ec77052",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 12171,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 313,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 12484
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "f11b1b9bfd43897a06fa5f17413efb5691a8a59ba0b939f69305b890db4143fc",
+      "kind": "generated",
+      "prev": "9f57b49611822e019e56a1de12b66b9de4b5e1e959e3c9bec2eb7ad39b95fc05",
+      "seq": 32083,
+      "ts": "2026-11-27T17:48:08Z"
+    },
+    {
+      "artifact_id": "flags_v3.GLM_democratic-v1",
+      "asset_id": "flags_v3.GLM_council",
+      "data": {
+        "candidate_id": "flags_v3.GLM_democratic-v1",
+        "job_id": "job-f5da96b50ccd",
+        "outcome": "completed"
+      },
+      "hash": "881fdfc0b02771988ace6dbfcda8c733ac7991eadaa8e1ea84c3ef4d7608c1b3",
+      "kind": "job_ended",
+      "prev": "f11b1b9bfd43897a06fa5f17413efb5691a8a59ba0b939f69305b890db4143fc",
+      "seq": 32084,
+      "ts": "2026-11-27T17:48:08Z"
+    },
+    {
+      "artifact_id": "flags_v3.GLM_democratic-v1-p1",
+      "asset_id": "flags_v3.GLM_council",
+      "data": {
+        "artifact_id": "flags_v3.GLM_democratic-v1-p1",
+        "asset_id": "flags_v3.GLM_council",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/GLM_democratic-v1-p1_medium.png",
+            "pixels_sha256": "996c30b31010c3c2ecc85dd3f088e4d3cdd4f25d31758be15a5093d83fe5ba7a",
+            "sha256": "ad011f41999cb2192823828df4ee17a0147a18ab3656ca65c31ed94f631f0573",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/GLM_democratic-v1-p1_small.png",
+            "pixels_sha256": "ee6d063057948c75a1346215fe31618094ea1b7fdd06ef53d36a070b52867ba3",
+            "sha256": "90b491c2c74ee0d37fde3145965e5edba1d5e0ecebb25ca72f39a75495a51917",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/GLM_democratic-v1-p1.png",
+        "pixels_sha256": "3a2d772fd77a97a4bb21aa8133348f361bcb879491f3877f9152f83c8e71534a",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "29c9266f7e984b3d7e4073f9b5d32af502e92d1680ac8ba205f4dc8ee109e0a4",
+              "name": "flag_ladder",
+              "output_sha256": "3a2d772fd77a97a4bb21aa8133348f361bcb879491f3877f9152f83c8e71534a"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "c25dcfe9733b2d0ad733f481ae142184d5ee0f7db075edfc980ae912e2d7f08f",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.GLM_democratic-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "29c9266f7e984b3d7e4073f9b5d32af502e92d1680ac8ba205f4dc8ee109e0a4",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "29c9266f7e984b3d7e4073f9b5d32af502e92d1680ac8ba205f4dc8ee109e0a4",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "ab9b89c5290b84b5fa8d52a7ac336f89d6593bbc8ed083fa331d0d58e78bc9c9",
+      "kind": "processed",
+      "prev": "f2bd9c0ecd1bafd5211fb5c41eb29de9bb6da1ffdcf4cd9f4de5ed211ab7c1fb",
+      "seq": 32089,
+      "ts": "2026-11-27T17:48:10Z"
+    },
+    {
+      "artifact_id": "flags_v3.GLM_democratic-v1-p1",
+      "asset_id": "flags_v3.GLM_council",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "hue_yellow",
+                  "z": 4.966
+                },
+                {
+                  "dimension": "edge_density",
+                  "z": 2.087
+                },
+                {
+                  "dimension": "lab_b_mean",
+                  "z": 1.908
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.558
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.56, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "a7e5f281319f17e0ef718d6fd8fd65df22945513e825894561782283bb25f3a0",
+        "status": "pass",
+        "target": "flags_v3.GLM_democratic-v1-p1",
+        "warnings": 0
+      },
+      "hash": "7723d329e3a47bf690b0712a4198acf9f7ede5beb64e4c60b5d623388417e21a",
+      "kind": "validated",
+      "prev": "dd77ee3d191f4aeb98d55855da5f5e0898b8bfa749f6fd030ac44a68b96c1baa",
+      "seq": 32095,
+      "ts": "2026-11-27T17:48:18Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.GLM_council",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "52f5b334d1e27ff92484e90283d1376604fdc5667fe05a82ba6d6ee8d36d3f1d",
+        "plan_id": "plan-52f5b334d1e27ff9",
+        "provider": "chatgpt_login"
+      },
+      "hash": "22debd0ed21448fabec1b4e2d72182a7d3e49ecad4f201f917947aa44d3f376e",
+      "kind": "plan_created",
+      "prev": "8391e659a5d87b4f57005a2e5599327212ce482dfafd8c6fc7a6ab2cb16000a6",
+      "seq": 35784,
+      "ts": "2026-11-27T19:24:40Z"
+    },
+    {
+      "artifact_id": "flags_v3.GLM_democratic-v1-p2",
+      "asset_id": "flags_v3.GLM_council",
+      "data": {
+        "artifact_id": "flags_v3.GLM_democratic-v1-p2",
+        "asset_id": "flags_v3.GLM_council",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/GLM_democratic-v1-p2_medium.png",
+            "pixels_sha256": "996c30b31010c3c2ecc85dd3f088e4d3cdd4f25d31758be15a5093d83fe5ba7a",
+            "sha256": "ad011f41999cb2192823828df4ee17a0147a18ab3656ca65c31ed94f631f0573",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/GLM_democratic-v1-p2_small.png",
+            "pixels_sha256": "ee6d063057948c75a1346215fe31618094ea1b7fdd06ef53d36a070b52867ba3",
+            "sha256": "90b491c2c74ee0d37fde3145965e5edba1d5e0ecebb25ca72f39a75495a51917",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/GLM_democratic-v1-p2.png",
+        "pixels_sha256": "3a2d772fd77a97a4bb21aa8133348f361bcb879491f3877f9152f83c8e71534a",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "29c9266f7e984b3d7e4073f9b5d32af502e92d1680ac8ba205f4dc8ee109e0a4",
+              "name": "flag_ladder",
+              "output_sha256": "3a2d772fd77a97a4bb21aa8133348f361bcb879491f3877f9152f83c8e71534a"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 2,
+        "sha256": "c25dcfe9733b2d0ad733f481ae142184d5ee0f7db075edfc980ae912e2d7f08f",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.GLM_democratic-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "29c9266f7e984b3d7e4073f9b5d32af502e92d1680ac8ba205f4dc8ee109e0a4",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "29c9266f7e984b3d7e4073f9b5d32af502e92d1680ac8ba205f4dc8ee109e0a4",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "d9179110a38812847537c04b4c15888c8eaf786349f474cc5d129fdaf783ecc9",
+      "kind": "processed",
+      "prev": "cb342bd2d7a934f2c931f648ef4bd6efb6c73f04279d77cde152c4b40c3b3d8f",
+      "seq": 35787,
+      "ts": "2026-11-27T19:24:45Z"
+    },
+    {
+      "artifact_id": "flags_v3.GLM_democratic-v1-p2",
+      "asset_id": "flags_v3.GLM_council",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "hue_yellow",
+                  "z": 4.966
+                },
+                {
+                  "dimension": "edge_density",
+                  "z": 2.087
+                },
+                {
+                  "dimension": "lab_b_mean",
+                  "z": 1.908
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.558
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.56, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "a7e5f281319f17e0ef718d6fd8fd65df22945513e825894561782283bb25f3a0",
+        "status": "pass",
+        "target": "flags_v3.GLM_democratic-v1-p2",
+        "warnings": 0
+      },
+      "hash": "64d457a93b8772c3c86d4c5516c31581955a9b49485aaeddfbbcd4fa35ae966a",
+      "kind": "validated",
+      "prev": "d4853baa981086a883a0fe9396f1c4a8666197fb76abc83aa50a7fabb0348112",
+      "seq": 35797,
+      "ts": "2026-11-27T19:24:53Z"
+    },
+    {
+      "artifact_id": "flags_v3.GLM_democratic-v1-p2",
+      "asset_id": "flags_v3.GLM_council",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "a7e5f281319f17e0ef718d6fd8fd65df22945513e825894561782283bb25f3a0",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_GLM_democratic-v1-p2-preview-v1.png",
+        "sheet_sha256": "21ba45e1cd570f07b12a8e745c71906c78631cfc06f81b86a8ac831875a25c41",
+        "target": "flags_v3.GLM_democratic-v1-p2",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "5f31e1c34802b2f7f80eb42476dc45e2420fda899e3f0a1dbfb9e48f0702ad2c",
+      "kind": "previewed",
+      "prev": "d5a63bec84148e7b3785cb421b71717d40a9f1a490ebe201277fb44413db6cf8",
+      "seq": 52901,
+      "ts": "2026-11-28T15:04:51Z"
+    },
+    {
+      "artifact_id": "flags_v3.GLM_democratic-v1-p2",
+      "asset_id": "flags_v3.GLM_council",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-428e759e8a5ce9e9",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "a7e5f281319f17e0ef718d6fd8fd65df22945513e825894561782283bb25f3a0",
+        "target": "flags_v3.GLM_democratic-v1-p2",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "5323d3162c5a6ef5e4fa4ab23769b6cd64121cbab4ecafc136665490ac9ce029",
+      "kind": "reviewed",
+      "prev": "5f31e1c34802b2f7f80eb42476dc45e2420fda899e3f0a1dbfb9e48f0702ad2c",
+      "seq": 52902,
+      "ts": "2026-11-28T15:04:54Z"
+    },
+    {
+      "artifact_id": "flags_v3.GLM_democratic-v1-p2",
+      "asset_id": "flags_v3.GLM_council",
+      "data": {
+        "approval_id": "apr-428e759e8a5ce9e9",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/GLM_council.tga",
+            "pixels_sha256": "3a2d772fd77a97a4bb21aa8133348f361bcb879491f3877f9152f83c8e71534a",
+            "sha256": "3601435dcfbfa92cee9578a8ff205d2c81c85f3baafb4a8e41291d0f73bddbfc"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/GLM_council.tga",
+            "pixels_sha256": "996c30b31010c3c2ecc85dd3f088e4d3cdd4f25d31758be15a5093d83fe5ba7a",
+            "sha256": "fb249fdc7183e7f88a8d216feed31678da8b73d4ed25a74487711075c67b1acd"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/GLM_council.tga",
+            "pixels_sha256": "ee6d063057948c75a1346215fe31618094ea1b7fdd06ef53d36a070b52867ba3",
+            "sha256": "6bedc8abe0904435845b30413116cbe0ebe7beb3c983cda567c18dd6a19064c6"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.GLM_democratic-v1-p2"
+      },
+      "hash": "da6bd5e9c5888e5beecc36fe0d597048d6af34847be44c3463c9e40956b979a9",
+      "kind": "installed",
+      "prev": "01bb3c09cb708f46aa61483877dd08b6c70bf93aee724a96c5c32159e1d0bdbd",
+      "seq": 52918,
+      "ts": "2026-11-28T15:07:44Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

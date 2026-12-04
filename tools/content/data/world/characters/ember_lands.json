@@ -1,0 +1,1848 @@
+[
+  {
+    "tag": "PUV",
+    "key": "puvulan",
+    "name": "Puvulan",
+    "stance": "zin_shadow_dread",
+    "court": "great",
+    "ruler": {
+      "id": "zin_volgan",
+      "name": "Volgan",
+      "given": "Volgan",
+      "title": {
+        "native": "Arx",
+        "english": "the Crowned Lord of Nafeher"
+      },
+      "gender": "male",
+      "people": "spirits",
+      "stance": "zin_shadow_dread",
+      "traits": [
+        "zin_trait_dread_lord",
+        "zin_trait_ancient_great_spirit"
+      ],
+      "bio": "Volgan, the principal dark lord of Aoaz, rules the Ember Lands from Nafeher through his captains, the necromantic orders and the realms sworn to him. At Dardan the spirits stripped him of his strength and threw him into the Void, the Great Necromancer brought him back, and through the long Third Age he was too weak to leave his own lands. Mirolon's songs give him a crown, a purple cloak, eyes that burn green and a wizard's green fire, and Mirolon's scouts are the only people in the north who believe he is mustering again.",
+      "portrait": {
+        "appearance": "A tall, crowned wizard of terrible calm, his eyes glowing green, green fire gathered at his fingers.",
+        "dress": "A crown of dark metal, a heavy purple cloak over dark robes, a wizard's staff.",
+        "colours": "Royal purple, glowing green, dark iron; grave-host night (#2a2530) behind."
+      },
+      "canon": "E",
+      "definedBy": "Volgan mechanic (zin_volgan; mech_powers_volgan_text.json, which still lists people the_dead)",
+      "note": "A Great Spirit: no birth year. Appearance established by the owner on 24 October 2026 (K37); the mechanic's portrait people should move from the_dead to the established look. Field marshal in person on the historical path.",
+      "secret": "Once served a New God and overcame it (C11, sealed); whether his spirit survives the destruction of his body is open (C23)."
+    },
+    "heir": {
+      "note": "No heir: a Great Spirit has no successor. When his body is destroyed (zin_volgan_body_destroyed) the Volgan mechanic makes the Ember Herald Steward of Nafeher and country leader; Volgan is neither killed nor retired.",
+      "succession": "None (the Volgan mechanic's steward)."
+    },
+    "advisors": [
+      {
+        "id": "zin_volgan_palux",
+        "name": "Palux, Gera of the Gate",
+        "given": "Palux",
+        "office": "Gera of the Gate of Nafeher",
+        "gender": "male",
+        "people": "the_dead",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_grave_binder"
+        ],
+        "role": "The Dominion's named necromancer, a man of the coast who took the orders long ago and whose life-name has shrunk to a binding-name; he keeps the gate-names and the readiness of the grave hosts.",
+        "portrait": "A hooded, grey-skinned figure in black and rust, holding a chain of name-tablets.",
+        "canon": "P",
+        "definedBy": "magic_and_wizards.md 4.5 (proposed practitioner)",
+        "note": "Named only in Volgan's own text; elsewhere the orders are a rumour. No birth year."
+      },
+      {
+        "id": "zin_volgan_dexar",
+        "name": "Dexar, Judge of the Muster",
+        "given": "Dexar",
+        "office": "Dex of the Muster of Names",
+        "gender": "male",
+        "people": "the_dead",
+        "slot": "army_chief",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Keeps the Muster of Names, by which the dead of the grave-fields are counted and called, and has never once miscounted.",
+        "portrait": "A skull-faced judge in a stiff black robe with a ledger of bone.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_volgan_dexis",
+        "name": "Dexis, Herald of Nafeher",
+        "given": "Dexis",
+        "office": "Hera of Nafeher",
+        "gender": "male",
+        "people": "the_dead",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Carries Nafeher's words to the sworn realms and to the Halls of the Nether, calmly, and always to the letter.",
+        "portrait": "A veiled herald in grey with a staff topped by a dark crown.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_volgan_ostul",
+        "name": "Ostul, Keeper of the Tolls",
+        "given": "Ostul",
+        "office": "Qeper of the Tolls",
+        "gender": "male",
+        "people": "the_dead",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Counts the salt of Halia, the pilots of Nan and the toll of Olen, and the tribute the demon realms send to Nafeher.",
+        "portrait": "A gaunt hooded clerk with scales of black iron.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_volgan_urgash",
+        "name": "Urgash of the Iron Companies",
+        "given": "Urgash",
+        "office": "Chief of the orc iron companies",
+        "gender": "male",
+        "people": "orcs",
+        "born": 6779,
+        "slot": "army_chief",
+        "traits": [
+          "zin_adv_siege_master"
+        ],
+        "role": "Chief of the orc companies that Dolon arms with lava-hardened iron, who boasts that no gate in the north will hold him an afternoon.",
+        "portrait": "A scarred orc in blackened iron with obsidian-edged axes slung across his back.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_volgan_snikrix",
+        "name": "Snikrix the Cask-Counter",
+        "given": "Snikrix",
+        "office": "Quartermaster of the plateau",
+        "gender": "male",
+        "people": "goblins",
+        "born": 6790,
+        "slot": "army_chief",
+        "traits": [
+          "zin_adv_quartermaster"
+        ],
+        "role": "The goblin who counts the casks, the rations and the slaves of the plateau oases, and steals only a little of each.",
+        "portrait": "A sly goblin with an abacus of finger-bones and a lamp.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_volgan_halqex",
+        "name": "Halqex, the Red Voice of the Gate",
+        "given": "Halqex",
+        "office": "Red Voice of the Gate",
+        "gender": "male",
+        "people": "spirits",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_red_necromancer",
+          "zin_adv_speaker_at_the_gate"
+        ],
+        "role": "A Lesser Spirit of the Red Wake who speaks for the red necromancers at the Gate of Nafeher and lends the Dominion the robed of the tower.",
+        "portrait": "A Lesser Spirit with no face and no body of its own: the red robe stands as if worn, the deep hood holds two points of dull ember-red light, its hands are drifting ash and smoke shaped like fingers; never purple, never crowned, never green-eyed.",
+        "canon": "P",
+        "definedBy": "K107 (docs/plans/k107_red_necromancers/design.md)"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_volgan_ember_herald",
+        "name": "The Ember Herald",
+        "office": "Captain of Nafeher",
+        "gender": "male",
+        "people": "spirits",
+        "type": "field_marshal",
+        "skill": {
+          "level": 5,
+          "attack": 5,
+          "defense": 3,
+          "planning": 4,
+          "logistics": 3
+        },
+        "traits": [
+          "brilliant_strategist"
+        ],
+        "role": "A Great Spirit of Volgan's court and the first of his captains, faceless, made of embers; Steward of Nafeher if the lord's body ever breaks.",
+        "portrait": "A faceless figure of embers in a black mantle.",
+        "canon": "S",
+        "definedBy": "Volgan mechanic (common/characters/zin_dominion.txt)",
+        "note": "Recruited by the Volgan tree's The Captains Assemble; mirrored here, not redefined."
+      },
+      {
+        "id": "zin_volgan_grave_warden",
+        "name": "Dexos Grave-Warden",
+        "office": "Head of the necromantic orders",
+        "gender": "male",
+        "people": "the_dead",
+        "type": "corps_commander",
+        "skill": {
+          "level": 4,
+          "attack": 3,
+          "defense": 4,
+          "planning": 4,
+          "logistics": 3
+        },
+        "traits": [
+          "inflexible_strategist"
+        ],
+        "role": "Heads the necromantic orders and keeps the barrows of the grave-fields, knowing every name and every grievance of the dead.",
+        "portrait": "A hooded grave-lord in black and bone.",
+        "canon": "S",
+        "definedBy": "Volgan mechanic (common/characters/zin_dominion.txt)",
+        "note": "Dexos mechanic data makes the Grave-Warden female; the Volgan tree text says \"his order\". Owner to settle."
+      },
+      {
+        "id": "zin_volgan_ghorvak",
+        "name": "Ghorvak of the Hundred Clubs",
+        "given": "Ghorvak",
+        "office": "Chief of the ogre clans",
+        "gender": "male",
+        "people": "ogres",
+        "born": null,
+        "type": "corps_commander",
+        "skill": {
+          "level": 4,
+          "attack": 6,
+          "defense": 3,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "brave"
+        ],
+        "role": "Ogre clan chief of the Ember Lands, who carries a ring of clubs and has broken most of them.",
+        "portrait": "An ogre chief with a ring of clubs at his belt.",
+        "canon": "S",
+        "definedBy": "Volgan mechanic (common/characters/zin_dominion.txt)",
+        "note": "Defined by the Volgan mechanic; no birth year is set here."
+      },
+      {
+        "id": "zin_volgan_xarul",
+        "name": "Xarul of the Grey Galleys",
+        "given": "Xarul",
+        "office": "Master of the Grey Galleys",
+        "gender": "male",
+        "people": "the_dead",
+        "type": "navy_leader",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 3,
+          "maneuvering": 3,
+          "coordination": 2
+        },
+        "traits": [
+          "naval_invader"
+        ],
+        "role": "Commands the Dominion's galleys rowed by the dead, which go out only with Nan's storm-pilots aboard.",
+        "portrait": "A grey-skinned captain in a rotting sea-cloak at the stern of a black galley.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_volgan_branox",
+        "name": "Branox Bone-Staff",
+        "given": "Branox",
+        "office": "Red Necromancer of the Grave Host",
+        "gender": "male",
+        "people": "men",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 3,
+          "planning": 3,
+          "logistics": 3
+        },
+        "traits": [
+          "zin_trait_robed_in_red",
+          "trickster"
+        ],
+        "role": "A red necromancer of the plateau who keeps a legion of the Grave Host standing through a whole campaign.",
+        "portrait": "A man of the grey plateau, withered by the red art: skin drawn tight and greyed over the bones, hollow cheeks, blackened fingertips, eyes clouded to a dull red rim; a long oxblood-red robe with a deep hood over grave black, a cord of bone beads, a staff of pale bone bound with red thread and no gem.",
+        "canon": "P",
+        "definedBy": "K107 (docs/plans/k107_red_necromancers/design.md)"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "KHO",
+    "key": "khorvrath",
+    "name": "Khorvrath",
+    "stance": "zin_shadow_dread",
+    "court": "standard",
+    "ruler": {
+      "id": "KHO_zin_ruler",
+      "name": "Lord Morvath of Khorvazel",
+      "given": "Morvath",
+      "house": "the Horned Court",
+      "title": {
+        "native": null,
+        "english": "Lord of the Horned Court"
+      },
+      "gender": "male",
+      "people": "demons",
+      "stance": "zin_shadow_dread",
+      "traits": [
+        "zin_trait_pact_lord",
+        "zin_trait_war_party"
+      ],
+      "bio": "Morvath took the horn-seat of Khorvazel when his predecessor fell at the Burning Gate of Nezer, and he keeps a name of two beats for the world and another for the court, which only the pact knows. He rules the Nether foothills of the island, a few demons over many thousands of thralls, orc and goblin labourers and men of the old coast. He keeps his oath to Nafeher while Volgan's strength stands, and every year he demands back the three hundred thralls who stole boats and fled to Olen.",
+      "portrait": {
+        "appearance": "A towering horned demon with ember-red eyes and cracked, ash-dark skin.",
+        "dress": "Black iron plates riveted to the hide, a horned circlet, chains of the thrall-roll at the belt.",
+        "colours": "Ember red (#9b2a2a), soot (#2a1a1a), fire gold (#d8a060)."
+      },
+      "canon": "H",
+      "formerName": "the characters spec used Morvath for Dolon's ruler and Hazarel the Horned for Demon (now Khorvrath); the histories settle Morvath here"
+    },
+    "heir": {
+      "note": "No heir: the horn-seat is taken, not inherited; whoever holds it when the lord falls keeps it if the court accepts the pact.",
+      "succession": "By seizure and pact."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_demon_hazarel",
+        "name": "Hazarel, Herald of the Horned Court",
+        "given": "Hazarel",
+        "office": "Pact-Herald of the Horned Court",
+        "gender": "male",
+        "people": "demons",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_pact_broker"
+        ],
+        "role": "Carries the horned court's oaths to Nafeher and keeps the wording of the pact, which he can quote back to anyone who forgets it.",
+        "portrait": "A horned demon in a red mantle holding a sealed pact of ash-grey skin.",
+        "canon": "S",
+        "formerName": "Hazarel the Horned, the characters spec's ruler of Demon"
+      },
+      {
+        "id": "zin_regional_demon_vorek",
+        "name": "Vorek the Thrall-Master",
+        "given": "Vorek",
+        "office": "Master of the Thralls",
+        "gender": "male",
+        "people": "demons",
+        "slot": "army_chief",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Keeps the roll of the thralls and drives them to the labour and the levy, and has sworn to have the runaways of Olen back.",
+        "portrait": "A broad demon with a chain-whip and the thrall-roll.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_demon_hazath",
+        "name": "Hazath of the Ash Rite",
+        "given": "Hazath",
+        "office": "Keeper of the Ash Night",
+        "gender": "male",
+        "people": "demons",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_pact_broker"
+        ],
+        "role": "Keeps the pact-rite of the horned court, and its oaths of blood and ash.",
+        "portrait": "A demoness with ash-white horns and a bowl of embers.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_khorvrath_ulvix",
+        "name": "Ulvix of the Red Wake",
+        "given": "Ulvix",
+        "office": "Red Necromancer of the Horned Court",
+        "gender": "male",
+        "people": "goblins",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_red_necromancer",
+          "zin_adv_keeper_of_the_grave_forges"
+        ],
+        "role": "A red necromancer the Wake sent to the Horned Court, who raises the beast-breeders' dead for their pens and their wars.",
+        "portrait": "A goblin with large ears and a small sharp skull, withered by the red art: skin drawn tight and greyed over the bones, hollow cheeks, blackened fingertips, eyes clouded to a dull red rim; a long oxblood-red robe with a deep hood over grave black, a cord of bone beads, a staff of pale bone bound with red thread and no gem.",
+        "canon": "P",
+        "definedBy": "K107 (docs/plans/k107_red_necromancers/design.md)"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_demon_thazuum",
+        "name": "Thazuum the Burning",
+        "given": "Thazuum",
+        "office": "War-Lord of the Horned Court",
+        "gender": "male",
+        "people": "demons",
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 5,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "offensive_doctrine",
+          "trait_reckless"
+        ],
+        "role": "Leads the demons of the horned court in the field and throws fire as readily as orders.",
+        "portrait": "A demon wreathed in flame with a great horned helm.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_demon_bordash",
+        "name": "Bordash of the Thrall Levies",
+        "given": "Bordash",
+        "office": "Captain of the orc levies",
+        "gender": "male",
+        "people": "orcs",
+        "born": 6783,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 2,
+          "planning": 1,
+          "logistics": 2
+        },
+        "traits": [
+          "harsh_leader"
+        ],
+        "role": "An orc overseer who leads the thrall levies because the demons will not.",
+        "portrait": "An orc in a collar of iron with a spiked club.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "DLN",
+    "key": "dolon",
+    "name": "Dolon",
+    "stance": "zin_shadow_dread",
+    "court": "standard",
+    "ruler": {
+      "id": "DLN_zin_ruler",
+      "name": "Queen Zhorith of Dolon",
+      "given": "Zhorith",
+      "house": "House of the Salt Pact",
+      "title": {
+        "native": "Zarkha",
+        "english": "Queen of Dolon"
+      },
+      "gender": "female",
+      "people": "demons",
+      "stance": "zin_shadow_dread",
+      "traits": [
+        "zin_trait_pact_lord",
+        "zin_trait_forge_prince"
+      ],
+      "bio": "Zhorith keeps the forge of the Southern Dominion at Unzeky, where the forges harden iron in the Maw's lava and knap its obsidian and arm Volgan's orc companies with blades and mail. Her tribute galleys carry salt, sulphur and ash-glass along the Veshir coast to Nafeher, and the orders pay her in thralls. Like every queen of her house she writes her laws in salt, so that the sea can wash away any oath she comes to regret.",
+      "portrait": {
+        "appearance": "A tall demoness with salt-white horns and ember eyes, her skin crusted with salt.",
+        "dress": "Salt-crusted black iron, a crown of fused ash-glass, a forge-hammer of office.",
+        "colours": "Ember red (#9b2a2a), soot (#2a1a1a), fire gold (#d8a060), salt white."
+      },
+      "canon": "H"
+    },
+    "heir": {
+      "note": "No heir is known: the queens of the House of the Salt Pact rule by pact, and the pact names its own heir.",
+      "succession": "By pact (the House of the Salt Pact)."
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_dolon_hazarel",
+        "name": "Hazarel, Forge-Master of Unzeky",
+        "given": "Hazarel",
+        "office": "Forge-Master of Unzeky",
+        "gender": "male",
+        "people": "demons",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_powder_master"
+        ],
+        "role": "Runs the forges that harden the Dominion's iron in lava and keeps the proportions of the quench in salt-script that nobody else can read.",
+        "portrait": "A demoness with scorched arms and a salt-stained apron at a glowing forge.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_dolon_khoruum",
+        "name": "Khoruum of the Tribute Galleys",
+        "given": "Khoruum",
+        "office": "Master of the Tribute Galleys",
+        "gender": "male",
+        "people": "demons",
+        "slot": "navy_chief",
+        "traits": [
+          "zin_adv_galley_master"
+        ],
+        "role": "Sends the tribute galleys along the Veshir coast and has never lost one to the storms, which he says is because the storms know whose they are.",
+        "portrait": "A demon in a sea-cloak of scaled hide on a galley deck.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_dolon_hazel",
+        "name": "Hazel the Salt-Scribe",
+        "given": "Hazel",
+        "office": "Scribe of the Salt Laws",
+        "gender": "male",
+        "people": "demons",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_trait_lawspeaker"
+        ],
+        "role": "Writes the king's laws in salt on the pact-hall floor, and knows exactly which tide will wash each one away.",
+        "portrait": "A slender demoness with a salt-horn and a stylus of bone.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_dolon_mirax",
+        "name": "Mirax the Salt-Robed",
+        "given": "Mirax",
+        "office": "Red Necromancer of the Salt Pact",
+        "gender": "male",
+        "people": "men",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_red_necromancer",
+          "zin_adv_reader_of_names"
+        ],
+        "role": "A red necromancer of the salt coast, sent by the Wake to Queen Zhorith's court, who keeps the drowned of the brine-pans in her service.",
+        "portrait": "A man of the salt coast, withered by the red art: skin drawn tight and greyed over the bones, hollow cheeks, blackened fingertips, eyes clouded to a dull red rim; salt crusted on the hem; a long oxblood-red robe with a deep hood over grave black, a cord of bone beads, a staff of pale bone bound with red thread and no gem.",
+        "canon": "P",
+        "definedBy": "K107 (docs/plans/k107_red_necromancers/design.md)"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_dolon_zugduth",
+        "name": "Zugduth of the Cask Companies",
+        "given": "Zugduth",
+        "office": "Captain of the cask companies",
+        "gender": "male",
+        "people": "orcs",
+        "born": 6777,
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 3
+        },
+        "traits": [
+          "offensive_doctrine"
+        ],
+        "role": "Leads the orcs who carry Dolon's obsidian blades, and is missing an ear to prove he knows how sharp they are.",
+        "portrait": "A one-eared orc with a cask on his shoulder and a burning match-cord.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_dolon_hazek",
+        "name": "Hazek of the Salt Coast",
+        "given": "Hazek",
+        "office": "Captain of the Salt Galleys",
+        "gender": "male",
+        "people": "demons",
+        "type": "navy_leader",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 3,
+          "maneuvering": 2,
+          "coordination": 3
+        },
+        "traits": [
+          "naval_invader"
+        ],
+        "role": "Commands the queen's war galleys on the salt coast.",
+        "portrait": "A horned demon at a galley's ram.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "NEZ",
+    "key": "nezer",
+    "name": "Nezer",
+    "stance": "zin_shadow_dread",
+    "court": "standard",
+    "ruler": {
+      "id": "NEZ_zin_ruler",
+      "name": "Queen Sathael of Nezer",
+      "given": "Sathael",
+      "house": "the Twin Crowns of Gelroze",
+      "title": {
+        "native": "Zarkha",
+        "english": "Queen of Nezer, of the Twin Crowns"
+      },
+      "gender": "female",
+      "people": "demons",
+      "stance": "zin_shadow_dread",
+      "traits": [
+        "zin_trait_twin_crowns",
+        "zin_trait_pact_lord"
+      ],
+      "bio": "Sathael holds one of the two crowns of Gelroze, and Lord Zeruath of the same house holds the other, so that the two must agree before Nezer goes to war. They took the empty hills when the Great Necromancer's seat at Nazerun fell vacant, and they rule the largest of the sworn realms, its coast on the Sea of Nazerch and the broken ring of the Burning Gate. When they swore to Nafeher, the two crowns agreed for the first time in a century, which their court has not stopped talking about.",
+      "portrait": {
+        "appearance": "A horned demon queen with a narrow ember-eyed face and long black hair.",
+        "dress": "Ember-red robes over black scale, one of a pair of twin iron crowns.",
+        "colours": "Ember red (#9b2a2a), soot (#2a1a1a), fire gold (#d8a060)."
+      },
+      "canon": "H",
+      "formerName": "Queen Nazara of Nezerun (characters spec; superseded by the histories)"
+    },
+    "heir": {
+      "id": "zin_regional_nezer_zeruath",
+      "name": "Lord Zeruath of Nezer",
+      "given": "Zeruath",
+      "office": "Lord of Nezer, of the Twin Crowns",
+      "gender": "male",
+      "people": "demons",
+      "traits": [
+        "zin_trait_twin_crowns",
+        "zin_trait_war_party"
+      ],
+      "role": "The other crown of Gelroze, who rules beside the queen and must agree with her on war; if one crown falls, the other rules alone until the house names a second.",
+      "succession": "Two crowns of one house; the survivor rules alone until the house names another.",
+      "portrait": "A horned demon lord with the second twin iron crown.",
+      "canon": "H"
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_nezer_hazarel",
+        "name": "Hazarel, Warden of the Burning Gate",
+        "given": "Hazarel",
+        "office": "Warden of the Burning Gate",
+        "gender": "male",
+        "people": "demons",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_warden_of_beacons"
+        ],
+        "role": "Guards the broken ring of the Burning Gate on the coast, which men, elves and Dark Lands soldiers closed in the Second Age.",
+        "portrait": "A demoness in black armour before a cracked ring of stone.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_nezer_zarael",
+        "name": "Zarael of the Lava Galleys",
+        "given": "Zarael",
+        "office": "Master of the Lava Galleys",
+        "gender": "male",
+        "people": "demons",
+        "slot": "navy_chief",
+        "traits": [
+          "zin_adv_galley_master"
+        ],
+        "role": "Runs the galleys that cross the Sea of Lava to the Nether, which only demons sail.",
+        "portrait": "A demon on a fire-blackened galley.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_nezer_vorazuum",
+        "name": "Vorazuum, Pact-Herald to the Halls",
+        "given": "Vorazuum",
+        "office": "Pact-Herald to the Nether",
+        "gender": "male",
+        "people": "demons",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_pact_broker"
+        ],
+        "role": "Keeps Nezer's trade and its quarrels with the houses of the Nether, and is not trusted by either crown.",
+        "portrait": "A demon with a forked tongue and a pact-scroll.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_nezer_tolmox",
+        "name": "Tolmox of the Tower",
+        "given": "Tolmox",
+        "office": "Red Necromancer of Gelroze",
+        "gender": "male",
+        "people": "ogres",
+        "slot": "army_chief",
+        "traits": [
+          "zin_adv_red_necromancer",
+          "zin_adv_master_of_the_lending"
+        ],
+        "role": "An ogre red necromancer whom the Wake keeps at Gelroze, so that the two crowns hear the tower and the tower hears the crowns.",
+        "portrait": "A huge ogre with a heavy brow and broad flat face, withered by the red art: skin drawn tight and greyed over the bones, hollow cheeks, blackened fingertips, eyes clouded to a dull red rim; a long oxblood-red robe with a deep hood over grave black, a cord of bone beads, a staff of pale bone bound with red thread and no gem, the staff a whole thighbone.",
+        "canon": "P",
+        "definedBy": "K107 (docs/plans/k107_red_necromancers/design.md)"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_nezer_morazel",
+        "name": "Morazel of the Hills",
+        "given": "Morazel",
+        "office": "War-Lord of Nezer",
+        "gender": "male",
+        "people": "demons",
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 3,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "offensive_doctrine"
+        ],
+        "role": "Leads the demons of the Nezer hills.",
+        "portrait": "A demon war-lord with a flaming glaive.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_nezer_hazath",
+        "name": "Hazath of the Nazerch Coast",
+        "given": "Hazath",
+        "office": "Captain of the Coast Galleys",
+        "gender": "male",
+        "people": "demons",
+        "type": "navy_leader",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 2,
+          "maneuvering": 2,
+          "coordination": 2
+        },
+        "traits": [
+          "bold"
+        ],
+        "role": "Commands the galleys of the Sea of Nazerch.",
+        "portrait": "A demoness at the prow of a black galley.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "OXU",
+    "key": "red_order",
+    "name": "Oxur",
+    "stance": "zin_shadow_dread",
+    "court": "standard",
+    "ruler": {
+      "id": "OXU_zin_ruler",
+      "name": "Vaelux, Master of the Wake",
+      "given": "Vaelux",
+      "house": "the Red Wake",
+      "title": {
+        "native": "Ruxarx",
+        "english": "Master of the Wake"
+      },
+      "gender": "male",
+      "people": "spirits",
+      "stance": "zin_shadow_dread",
+      "traits": [
+        "zin_trait_master_of_the_wake",
+        "zin_trait_pact_lord"
+      ],
+      "bio": "Vaelux is a Lesser Spirit who served Elzon before the Master's death and took the red robe at the first Robing. The order chose it as Master of the Wake as the oldest of the red necromancers, and it has kept Elzon's tower at Nazerun for the Gate ever since. It has no face and no body of its own; the red robe stands as if worn, and the order says that Vaelux kneels at every Wake for the whole night.",
+      "portrait": {
+        "appearance": "A Lesser Spirit with no face and no body of its own: the red robe stands as if worn, the deep hood holds two points of dull ember-red light, its hands are drifting ash and smoke shaped like fingers; never purple, never crowned, never green-eyed.",
+        "dress": "The red robe of the order, heavier and older than the others, with the binding-cord of the Master; a staff of pale bone bound with red thread, no gem.",
+        "colours": "Oxblood red (#6e1a17), grave black (#1e1a24), bone (#cfc6b0), dull red light (#a83a2a)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_regional_oxur_ilqax",
+      "name": "Ilqax, First of the Robed",
+      "given": "Ilqax",
+      "office": "First of the Robed",
+      "gender": "male",
+      "people": "orcs",
+      "traits": [
+        "zin_trait_war_party"
+      ],
+      "role": "The oldest of the mortal red necromancers, an orc of the Nezer hills who leads the Robing and would kneel in the Master's place if Vaelux ever fades.",
+      "succession": "The order chooses the oldest of the red necromancers.",
+      "portrait": "An orc with tusks and a heavy jaw, withered by the red art: skin drawn tight and greyed over the bones, hollow cheeks, blackened fingertips, eyes clouded to a dull red rim; a long oxblood-red robe with a deep hood over grave black, a cord of bone beads, a staff of pale bone bound with red thread and no gem.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_oxur_duravix",
+        "name": "Duravix, Keeper of the Empty Seat",
+        "given": "Duravix",
+        "office": "Keeper of the Empty Seat",
+        "gender": "male",
+        "people": "men",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_red_necromancer",
+          "zin_adv_reader_of_names"
+        ],
+        "role": "Keeps Elzon's hall and his empty chair, speaks for the order to the crowns of Gelroze, and counts the order's dead at the Musters.",
+        "portrait": "A man of the Ember coast, withered by the red art: skin drawn tight and greyed over the bones, hollow cheeks, blackened fingertips, eyes clouded to a dull red rim; a long oxblood-red robe with a deep hood over grave black, a cord of bone beads, a staff of pale bone bound with red thread and no gem; an iron key to the hall at his cord.",
+        "canon": "P",
+        "definedBy": "K107 (docs/plans/k107_red_necromancers/design.md)"
+      },
+      {
+        "id": "zin_regional_oxur_noravex",
+        "name": "Noravex, Reader of the Ring",
+        "given": "Noravex",
+        "office": "Reader of the Ring",
+        "gender": "male",
+        "people": "elves",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_red_necromancer",
+          "zin_adv_keeper_of_the_grave_forges"
+        ],
+        "role": "An elf who came south and did not go home; he reads the ring of names at Nafeher for the order and teaches the Rite-Tongue to the robed.",
+        "portrait": "An elf with a long narrow face and long ears, withered by the red art: skin drawn tight and greyed over the bones, hollow cheeks, blackened fingertips, eyes clouded to a dull red rim; his pale hair gone thin and white; a long oxblood-red robe with a deep hood over grave black, a cord of bone beads, a staff of pale bone bound with red thread and no gem.",
+        "canon": "P",
+        "definedBy": "K107 (docs/plans/k107_red_necromancers/design.md)"
+      },
+      {
+        "id": "zin_regional_oxur_telmax",
+        "name": "Telmax of the Grave-Fields",
+        "given": "Telmax",
+        "office": "Warden of the Grave-Fields",
+        "gender": "male",
+        "people": "goblins",
+        "slot": "army_chief",
+        "traits": [
+          "zin_adv_red_necromancer",
+          "zin_adv_master_of_the_lending"
+        ],
+        "role": "Keeps the grave-fields round the tower, where the order raises and mends the Grave Host, and the watch on the hills.",
+        "portrait": "A goblin with large ears and a small sharp skull, withered by the red art: skin drawn tight and greyed over the bones, hollow cheeks, blackened fingertips, eyes clouded to a dull red rim; a long oxblood-red robe with a deep hood over grave black, a cord of bone beads, a staff of pale bone bound with red thread and no gem, the robe cut short for him.",
+        "canon": "P",
+        "definedBy": "K107 (docs/plans/k107_red_necromancers/design.md)"
+      },
+      {
+        "id": "zin_regional_oxur_nolqex",
+        "name": "Nolqex of the Ring",
+        "given": "Nolqex",
+        "office": "Robed of the Ring",
+        "gender": "male",
+        "people": "men",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_red_necromancer",
+          "zin_adv_reader_of_names"
+        ],
+        "role": "A man of the plateau robed at the Gate, who learned the ring of names by heart before he learned the Rite-Tongue.",
+        "portrait": "A man of the grey plateau, withered by the red art: skin drawn tight and greyed over the bones, hollow cheeks, blackened fingertips, eyes clouded to a dull red rim; a long oxblood-red robe with a deep hood over grave black, a cord of bone beads, a staff of pale bone bound with red thread and no gem.",
+        "canon": "P",
+        "definedBy": "K107 and perils part 5 section 5.2 (the Robing pool)",
+        "recruit": "Hold a Robing (modules/mech_red_wake.mjs): recruited in this order, one per Robing"
+      },
+      {
+        "id": "zin_regional_oxur_tavex",
+        "name": "Tavex the Lender",
+        "given": "Tavex",
+        "office": "Robed of the Lending",
+        "gender": "male",
+        "people": "goblins",
+        "slot": "army_chief",
+        "traits": [
+          "zin_adv_red_necromancer",
+          "zin_adv_master_of_the_lending"
+        ],
+        "role": "A goblin of the Nezer hills who counts the dead the Gate lends and answers for every one of them.",
+        "portrait": "A goblin with large ears and a small sharp skull, withered by the red art: skin drawn tight and greyed over the bones, hollow cheeks, blackened fingertips, eyes clouded to a dull red rim; a long oxblood-red robe with a deep hood over grave black, a cord of bone beads, a staff of pale bone bound with red thread and no gem.",
+        "canon": "P",
+        "definedBy": "K107 and perils part 5 section 5.2 (the Robing pool)",
+        "recruit": "Hold a Robing (modules/mech_red_wake.mjs): recruited in this order, one per Robing"
+      },
+      {
+        "id": "zin_regional_oxur_halvex",
+        "name": "Halvex at the Gate",
+        "given": "Halvex",
+        "office": "Robed of the Gate",
+        "gender": "male",
+        "people": "spirits",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_red_necromancer",
+          "zin_adv_speaker_at_the_gate"
+        ],
+        "role": "A Lesser Spirit that came to the Gate long after the Master's death and asked to be robed.",
+        "portrait": "A Lesser Spirit with no face and no body of its own: the red robe stands as if worn, the deep hood holds two points of dull ember-red light, its hands are drifting ash and smoke shaped like fingers; never purple, never crowned, never green-eyed.",
+        "canon": "P",
+        "definedBy": "K107 and perils part 5 section 5.2 (the Robing pool)",
+        "recruit": "Hold a Robing (modules/mech_red_wake.mjs): recruited in this order, one per Robing"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_oxur_gorvax",
+        "name": "Gorvax, Raiser of the Host",
+        "given": "Gorvax",
+        "office": "Raiser of the Host",
+        "gender": "male",
+        "people": "dwarves",
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 4,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "zin_trait_robed_in_red",
+          "zin_trait_green_fire",
+          "zin_trait_wake_keeper"
+        ],
+        "role": "A dwarf of the northern ranges who took the red robe; he marches the order's raised dead to the Gate's wars.",
+        "portrait": "A broad dwarf with a long braided beard gone white and thin, withered by the red art: skin drawn tight and greyed over the bones, hollow cheeks, blackened fingertips, eyes clouded to a dull red rim; a long oxblood-red robe with a deep hood over grave black, a cord of bone beads, a staff of pale bone bound with red thread and no gem.",
+        "canon": "P",
+        "definedBy": "K107 (docs/plans/k107_red_necromancers/design.md)"
+      },
+      {
+        "id": "zin_regional_oxur_qelmix",
+        "name": "Qelmix the Ash-Handed",
+        "given": "Qelmix",
+        "office": "Captain of the Red Wake",
+        "gender": "male",
+        "people": "spirits",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "zin_trait_robed_in_red",
+          "zin_trait_robe_stands_empty",
+          "zin_trait_wake_keeper"
+        ],
+        "role": "A Lesser Spirit of the order whose hands are ash; it leads the robed into battle and raises the fallen where they lie.",
+        "portrait": "A Lesser Spirit with no face and no body of its own: the red robe stands as if worn, the deep hood holds two points of dull ember-red light, its hands are drifting ash and smoke shaped like fingers; never purple, never crowned, never green-eyed.",
+        "canon": "P",
+        "definedBy": "K107 (docs/plans/k107_red_necromancers/design.md)"
+      },
+      {
+        "id": "zin_regional_oxur_ruvex",
+        "name": "Ruvex of the Grave-Fields",
+        "given": "Ruvex",
+        "office": "Robed Captain",
+        "gender": "male",
+        "people": "men",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "zin_trait_robed_in_red"
+        ],
+        "role": "A man of the coast robed in the tower, who leads the raised dead of the grave-fields.",
+        "portrait": "A man of the Ember coast, withered by the red art: skin drawn tight and greyed over the bones, hollow cheeks, blackened fingertips, eyes clouded to a dull red rim; a long oxblood-red robe with a deep hood over grave black, a cord of bone beads, a staff of pale bone bound with red thread and no gem.",
+        "canon": "P",
+        "definedBy": "K107 and perils part 5 section 5.2 (the Robing pool)",
+        "recruit": "Hold a Robing (modules/mech_red_wake.mjs): recruited in this order, one per Robing"
+      },
+      {
+        "id": "zin_regional_oxur_dumarix",
+        "name": "Dumarix Ash-Tusk",
+        "given": "Dumarix",
+        "office": "Robed Captain",
+        "gender": "male",
+        "people": "orcs",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "zin_trait_robed_in_red"
+        ],
+        "role": "An orc war-chief who gave up his name and his clan for the robe, and leads the dead as he once led the living.",
+        "portrait": "An orc with tusks and a heavy jaw, withered by the red art: skin drawn tight and greyed over the bones, hollow cheeks, blackened fingertips, eyes clouded to a dull red rim; a long oxblood-red robe with a deep hood over grave black, a cord of bone beads, a staff of pale bone bound with red thread and no gem.",
+        "canon": "P",
+        "definedBy": "K107 and perils part 5 section 5.2 (the Robing pool)",
+        "recruit": "Hold a Robing (modules/mech_red_wake.mjs): recruited in this order, one per Robing"
+      },
+      {
+        "id": "zin_regional_oxur_pemox",
+        "name": "Pemox the Unburied",
+        "given": "Pemox",
+        "office": "Robed Captain",
+        "gender": "male",
+        "people": "spirits",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 4,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "zin_trait_robed_in_red",
+          "zin_trait_robe_stands_empty"
+        ],
+        "role": "A Lesser Spirit of the order that has stood over the grave-fields since the Tower was kept.",
+        "portrait": "A Lesser Spirit with no face and no body of its own: the red robe stands as if worn, the deep hood holds two points of dull ember-red light, its hands are drifting ash and smoke shaped like fingers; never purple, never crowned, never green-eyed.",
+        "canon": "P",
+        "definedBy": "K107 and perils part 5 section 5.2 (the Robing pool)",
+        "recruit": "Hold a Robing (modules/mech_red_wake.mjs): recruited in this order, one per Robing"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "NET",
+    "key": "nether",
+    "name": "Nether",
+    "stance": "zin_shadow_dread",
+    "stanceNote": "No row in countries.csv; the King of Demons is not sworn to Volgan, but a demon monarchy of pacts reads as Dread Lordship. Owner to confirm.",
+    "court": "standard",
+    "ruler": {
+      "id": "NET_zin_ruler",
+      "name": "The King of Demons",
+      "house": "the Houses of the Halls",
+      "title": {
+        "native": "Zarkhan",
+        "english": "King of Demons"
+      },
+      "gender": "male",
+      "people": "demons",
+      "stance": "zin_shadow_dread",
+      "traits": [
+        "zin_trait_king_of_demons",
+        "zin_trait_secluded_eldest"
+      ],
+      "bio": "The King of Demons rules the Nether island and the Halls beneath it from Zarath-Nazur, and his own name is not spoken among men. The houses of the Halls compete for his favour and for the right to open portals, and the house of Agon is among the oldest and least obedient of them. He sells companies to Nafeher by a bargain he renews each reign and never swears, and he still answers those who know the old rites and pay his price, a pact that binds the living and ends with them, because the dead are Zol's.",
+      "portrait": {
+        "appearance": "A towering demon king, wise and very old, with great curved horns and ember eyes; his face partly in shadow.",
+        "dress": "A mantle of black and burning red, a crown of obsidian, a trident of dark iron.",
+        "colours": "Hall black (#1a0a0a), fire red (#c0301a), gold flame (#e0a040)."
+      },
+      "canon": "E",
+      "note": "His name is the owner's to give (the dossier proposes Kherazel); no name is shown or invented here, and no age."
+    },
+    "heir": {
+      "note": "Open in the vault: nothing is known of how the King of Demons came to his throne or who would follow him.",
+      "succession": "Open (vault)."
+    },
+    "advisors": [
+      {
+        "id": "zin_nether_khorvael",
+        "name": "Khorvael of the House of Agon",
+        "given": "Khorvael",
+        "office": "Lord of the House of Agon",
+        "gender": "male",
+        "people": "demons",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_pact_broker"
+        ],
+        "role": "Speaks for the house of Agon at the king's court, as obediently as that house ever does, which is not very.",
+        "portrait": "A sharp-horned demon lord in red with a smile that does not reach the eyes.",
+        "canon": "P",
+        "note": "A lord of Agon's house, not Agon himself, whose rank, fate and relation to the king are open."
+      },
+      {
+        "id": "zin_nether_hazek",
+        "name": "Hazek, Keeper of the Portal Rings",
+        "given": "Hazek",
+        "office": "Keeper of the Portal Rings",
+        "gender": "male",
+        "people": "demons",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_pact_broker"
+        ],
+        "role": "Keeps the old portal rings on the Burning Shore, which have stood closed since the houses quarrelled with the Necromancer's order.",
+        "portrait": "A demoness among broken stone rings on a black shore.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_nether_zarek",
+        "name": "Zarek, Master of the Galleries",
+        "given": "Zarek",
+        "office": "Master of the Obsidian Galleries",
+        "gender": "male",
+        "people": "demons",
+        "slot": "army_chief",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Works the thralls in the obsidian galleries and raises the companies the king sells to Nafeher.",
+        "portrait": "A heavy demon with an obsidian maul and the thrall-roll.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_nether_vorathael",
+        "name": "Vorathael of the Burning Shore",
+        "given": "Vorathael",
+        "office": "Captain of the Burning Shore",
+        "gender": "male",
+        "people": "demons",
+        "type": "field_marshal",
+        "skill": {
+          "level": 4,
+          "attack": 5,
+          "defense": 3,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "offensive_doctrine",
+          "brilliant_strategist"
+        ],
+        "role": "Commands the companies of the houses on the Burning Shore and leads those the king lends to Nafeher.",
+        "portrait": "A winged demon captain with a burning sword.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_nether_hazath",
+        "name": "Hazath of the Sea of Lava",
+        "given": "Hazath",
+        "office": "Captain of the Fire-Galleys",
+        "gender": "male",
+        "people": "demons",
+        "type": "navy_leader",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 3,
+          "maneuvering": 3,
+          "coordination": 2
+        },
+        "traits": [
+          "bold"
+        ],
+        "role": "Commands the fire-proof galleys on the Sea of Lava.",
+        "portrait": "A demoness on a galley of black iron over glowing water.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "NAN",
+    "key": "nan",
+    "name": "Nan",
+    "stance": "zin_crown_warlord",
+    "court": "standard",
+    "ruler": {
+      "id": "NAN_zin_ruler",
+      "name": "Almon the Small",
+      "given": "Almon",
+      "house": "Warlord of Larorun",
+      "title": {
+        "native": null,
+        "english": "Warlord of Larorun"
+      },
+      "gender": "male",
+      "people": "men",
+      "born": 6780,
+      "stance": "zin_crown_warlord",
+      "traits": [
+        "zin_trait_storm_pilot",
+        "zin_trait_warband_chief"
+      ],
+      "bio": "Almon the Small is a wayfinder from the southern isles whom the hill chieftains of the Nan Mountains have followed since 4A 1731, and a warlord of Larorun keeps his seat only for as long as he keeps winning. His pilots alone know the route through the storm belt of the Tempest Reach, which his wayfinders charted and keep secret. He pays his toll to Nafeher, lends the Dominion his storm-pilots and sells the same pilots to anyone who pays more, which makes him the one ruler of the Ember Lands that both Mirolon and Nafeher need.",
+      "portrait": {
+        "appearance": "A short, wiry, sun-tanned islander with a quick grin, salt-bleached hair and a wayfinder's squint.",
+        "dress": "A hooded sea-cloak over a leather jerkin, a chart-case on his back, a warlord's torc.",
+        "colours": "Salt sand (#c9b58a), sea blue (#3e6b78), rust (#8a5a3a)."
+      },
+      "canon": "H",
+      "formerName": "Warlord Dumar of Nimlol (characters spec; superseded by the histories)"
+    },
+    "heir": {
+      "id": "zin_regional_nan_ferell",
+      "name": "Ferell of the Hill Clans",
+      "given": "Ferell",
+      "office": "Chieftain of the eastern hill clans",
+      "gender": "male",
+      "people": "men",
+      "born": 6776,
+      "traits": [
+        "zin_trait_war_party"
+      ],
+      "role": "The strongest of the hill chieftains, who would be acclaimed the day Almon stops winning, and makes sure Almon knows it.",
+      "succession": "By acclamation of the hill chieftains, kept by success.",
+      "portrait": "A big hill chieftain with a grey-streaked beard and a great axe.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_regional_nan_almar",
+        "name": "Almar of the Charts",
+        "given": "Almar",
+        "office": "Keeper of the Wayfinders' Charts",
+        "gender": "male",
+        "people": "men",
+        "born": 6772,
+        "slot": "navy_chief",
+        "traits": [
+          "zin_adv_weather_reader"
+        ],
+        "role": "Keeps the charts of the storm-pilots' route through the Tempest Reach, and nobody has ever seen his write them down.",
+        "portrait": "A weather-beaten man with knotted charts on his arms.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_nan_barol",
+        "name": "Barol the Hill-Speaker",
+        "given": "Barol",
+        "office": "Speaker of the hill chieftains",
+        "gender": "male",
+        "people": "men",
+        "born": 6768,
+        "slot": "army_chief",
+        "traits": [
+          "zin_adv_war_speaker"
+        ],
+        "role": "Speaks for the chieftains at Larorun and calls the clans to war when the warlord asks, and sometimes when he does not.",
+        "portrait": "A grizzled chieftain with a war-horn and a fur cloak.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_nan_venic",
+        "name": "Venic the Toll-Envoy",
+        "given": "Venic",
+        "office": "Envoy to Nafeher",
+        "gender": "male",
+        "people": "men",
+        "born": 6775,
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Carries Nan's toll and its prices to Nafeher and to Miherta, and is careful never to tell either what the other paid.",
+        "portrait": "A sleek man in a grey cloak with a purse at each side.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_regional_nan_delar",
+        "name": "Delar of the Storm-Pilots",
+        "given": "Delar",
+        "office": "First of the Storm-Pilots",
+        "gender": "male",
+        "people": "men",
+        "born": 6778,
+        "type": "navy_leader",
+        "skill": {
+          "level": 3,
+          "attack": 2,
+          "defense": 3,
+          "maneuvering": 4,
+          "coordination": 2
+        },
+        "traits": [
+          "blue_water_expert",
+          "bold"
+        ],
+        "role": "The best of the storm-pilots of Nan, who keeps the route Feron the Grey first learned.",
+        "portrait": "A storm-pilot with a salt-stiff cloak and a lead-line.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_regional_nan_venor",
+        "name": "Venor of the Larorun Fort",
+        "given": "Venor",
+        "office": "Captain of Larorun",
+        "gender": "male",
+        "people": "men",
+        "born": 6781,
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "hill_fighter"
+        ],
+        "role": "Holds the warlord's fort and leads the hill-folk in the field.",
+        "portrait": "A hill captain with a round shield and a short sword.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "ABY",
+    "key": "abyss",
+    "name": "The Abyss",
+    "stance": "zin_wild_seclusion",
+    "stanceNote": "No countries.csv row (roster addition): a folk that keeps apart on its ledges and answers outsiders with silence (behaviour H).",
+    "court": "story",
+    "ruler": {
+      "id": "ABY_zin_ruler",
+      "name": "Roka",
+      "given": "Roka",
+      "title": {
+        "native": "Aularx",
+        "english": "Lord of the Abyss"
+      },
+      "gender": "male",
+      "people": "rokas_people",
+      "stance": "zin_wild_seclusion",
+      "traits": [
+        "zin_trait_secluded_eldest",
+        "zin_trait_unknown_counsel"
+      ],
+      "bio": "Roka is served in his great castle on the floor of the Abyss, and when the hall-call sounds his people climb down from their ledges and gather in his hall, the one place where they speak among themselves. What is said there is not carried up, and the envoys of Puvulan, who leave their gifts at the rim and wait, are answered seldom and then only by an echo from a gallery that they cannot place. Volgan's orcs hold that Roka and all his folk are evil, a belief that nobody who has gone down and come back has been heard to repeat.",
+      "portrait": {
+        "appearance": "A huge rhinoceros-headed being with grey armoured hide striped with dark paint, a long nose horn rising through a bronze helm-band, small round ears and tiny dark eyes set far apart; plainly not a man.",
+        "dress": "A heavy dark cloak over the plated shoulders and a band of dark bronze about the brow and horn.",
+        "colours": "Ash grey (#8b8a85), dark bronze (#8a6a35), abyss black (#1b1b1f)."
+      },
+      "canon": "E",
+      "note": "Roka is established in the vault (Roka: a rhinoceros-headed being of the Abyss, his necklace taken by Afrit's thief in the Fourth Age, his fate open). The name of his people (V4), his fate (V5) and the Necklace of the Abyss (A6, E7) stay out of every text, and the drawn picture shows no necklace. His people have no tongue of their own, so the native title is the Rite-Tongue of Puvulan's envoys, aul arx, \"hall-king\"."
+    },
+    "heir": {
+      "note": "No heir: Roka's fate is kept open in the vault (V5), so nobody is named to follow him.",
+      "succession": "Not told beyond the Abyss: Roka is served, and outsiders know of no other order."
+    },
+    "advisors": [
+      {
+        "id": "zin_abyss_stone_echo",
+        "name": "Stone-Echo, Answerer at the Rim",
+        "given": "Stone-Echo",
+        "office": "Answerer at the Rim",
+        "gender": "male",
+        "people": "rokas_people",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Answers Puvulan's envoys from a gallery that nobody at the rim can place, when he answers them at all, and the envoys have learned to leave the gift and wait a season.",
+        "portrait": "A rhinoceros-headed giant with pale ash-grey plated hide, a long heavy horn and small gold rings in the ears, in a dark coat.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_abyss_broken_horn",
+        "name": "Broken-Horn, Sounder of the Hall-Call",
+        "given": "Broken-Horn",
+        "office": "Sounder of the Hall-Call",
+        "gender": "male",
+        "people": "rokas_people",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_muster_master"
+        ],
+        "role": "Sounds the hall-call that brings every household down from its ledge to Roka's hall; the envoys at the rim have heard it twice in living memory and left their gifts early both times.",
+        "portrait": "A rhinoceros-headed giant with dark scarred hide, a horn broken at the middle and a collar of black iron, weary and watchful.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_abyss_deepstep",
+        "name": "Deepstep, Warden of the Galleries",
+        "given": "Deepstep",
+        "office": "Warden of the Galleries",
+        "gender": "male",
+        "people": "rokas_people",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_trait_lawspeaker"
+        ],
+        "role": "Keeps the one law of the ledges, that nobody walks another household's gallery uninvited, and throws whoever breaks it back up to the rim, envoys included.",
+        "portrait": "A rhinoceros-headed giant with grey wrinkled hide striped with dark paint and a short worn horn bound in a metal band.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_abyss_greyheel",
+        "name": "Greyheel of the First Gallery",
+        "given": "Greyheel",
+        "office": "Keeper of the First Gallery",
+        "gender": "male",
+        "people": "rokas_people",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 4,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "trait_mountaineer",
+          "unyielding_defender"
+        ],
+        "role": "Holds the first gallery under the rim, where the three-toed print is pressed into the stone, and would hold it with horn, fist and heel against anyone who came down uninvited.",
+        "portrait": "A rhinoceros-headed giant with pale grey plated hide and a long horn, seen from below like a cliff.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_abyss_hornfall",
+        "name": "Hornfall, Captain of the Ledges",
+        "given": "Hornfall",
+        "office": "Captain of the Ledges",
+        "gender": "male",
+        "people": "rokas_people",
+        "type": "field_marshal",
+        "skill": {
+          "level": 3,
+          "attack": 4,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "trait_reckless",
+          "hill_fighter"
+        ],
+        "role": "Leads the households when the hall-call sends them up the ledges together, which Volgan's orcs describe as a landslide that keeps its ranks.",
+        "portrait": "A rhinoceros-headed giant in a dark military coat, a short horn in a metal band and a suspicious squint.",
+        "canon": "P"
+      }
+    ],
+    "figures": [],
+    "notes": "A story court: Roka is an established figure of the vault (Roka, Abyss, Necklace of the Abyss) whose fate is kept open (knowledge layer V5), so no heir is named. The advisors and commanders come only from the roster's own account of the ledges, the galleries, the hall-call and the rim, and carry the bynames that Puvulan's envoys give them, since the names of Roka's people are not known beyond the Abyss."
+  },
+  {
+    "tag": "NOQ",
+    "key": "noquis",
+    "name": "Noquis",
+    "stance": "zin_grave_dominion",
+    "stanceNote": "No countries.csv row (roster addition): a reading order that keeps the dead in order for the grave hosts of Puvulan, its overlord (behaviour V PUV, then X).",
+    "court": "standard",
+    "ruler": {
+      "id": "NOQ_zin_ruler",
+      "name": "Velqis, Keeper of the Books",
+      "given": "Velqis",
+      "title": {
+        "native": "Qeper",
+        "english": "Keeper of the Books of Unlo"
+      },
+      "gender": "male",
+      "people": "taxum",
+      "stance": "zin_grave_dominion",
+      "traits": [
+        "zin_trait_reader_of_names",
+        "zin_trait_unknown_counsel"
+      ],
+      "bio": "Velqis was chosen Keeper of the Books by the readers of Unlo from among themselves, and each Naisa he closes the Necromancer's Book of Names, which the school holds in trust and does not read, and at the Reading of Names reads aloud a single name from the school's own register of the dead. He keeps the bargain with Puvulan with the same tidy hands as the isle's graves, and sends readers to keep the names that the grave hosts need at the Gate of Nafeher. What the other book would give a lord who held it he does not say, and Puvulan has not yet asked him in a tone that he could mistake for a threat.",
+      "portrait": {
+        "appearance": "A gaunt Taxum scholar with ash-grey leathery skin, a long narrow skull, pointed ears, pale ringed eyes and a bone-white half mask over the mouth, ink-black fingertips raised to the chin; a corpse-like reader, not a living man.",
+        "dress": "A plain grey reader's robe and a cord of beads at the throat with a shell and a bone drop.",
+        "colours": "Slate grey (#6f6f6c), bone white (#e6e0d2), ribbon black (#1d1b1f)."
+      },
+      "canon": "P"
+    },
+    "heir": {
+      "id": "zin_noquis_orqum",
+      "name": "Orqum, Second Reader",
+      "given": "Orqum",
+      "office": "Second Reader of Unlo",
+      "gender": "male",
+      "people": "taxum",
+      "traits": [
+        "zin_trait_elder_memory"
+      ],
+      "role": "Keeps the register of the dead between Longnights and reads its names over in silence, so that the readers already count him the next Keeper.",
+      "succession": "The readers of Unlo choose the Keeper of the Books from among themselves when the last Keeper's own name has been read.",
+      "portrait": "A Taxum reader with a bone-white mask pushed up onto the brow and a quill behind the ear.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_noquis_lunxar",
+        "name": "Lunxar, Keeper of the Register",
+        "given": "Lunxar",
+        "office": "Keeper of the Register of the Dead",
+        "gender": "male",
+        "people": "taxum",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_trait_keeper_of_rolls"
+        ],
+        "role": "Writes each name into the school's register only when it has been read, which is why the pages that the isle paints on its sails are always blank.",
+        "portrait": "A Taxum scholar with a cracked bone-white half mask, one clouded eye and a chain of tiny keys.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_noquis_murqes",
+        "name": "Murqes of the Physic-Gardens",
+        "given": "Murqes",
+        "office": "Keeper of the Physic-Gardens",
+        "gender": "male",
+        "people": "taxum",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Grows the isle's physic-herbs in the rows between the graves and sells the cures to every galley that puts in, which keeps both the gardens and the graves tidy.",
+        "portrait": "A bald, corpse-grey Taxum scholar with stitched lips, a grey linen half mask and ink-black fingertips.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_noquis_maeqis",
+        "name": "Maeqis, Reader to the Gate",
+        "given": "Maeqis",
+        "office": "Reader to the Gate of Nafeher",
+        "gender": "male",
+        "people": "taxum",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_pact_broker"
+        ],
+        "role": "Leads the readers whom the school lends to the Gate of Nafeher to keep the grave hosts' names, and reads every clause of the bargain aloud before each Naisa in case either side has forgotten one.",
+        "portrait": "A Taxum reader with a bone-white mask pushed up on the brow and red-rimmed, tired eyes.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_noquis_vaerqos",
+        "name": "Vaerqos of the Boat-Sails",
+        "given": "Vaerqos",
+        "office": "Master of the Isle's Boats",
+        "gender": "male",
+        "people": "taxum",
+        "type": "navy_leader",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 3,
+          "maneuvering": 3,
+          "coordination": 2
+        },
+        "traits": [
+          "green_water_expert"
+        ],
+        "role": "Commands the isle's boats, whose sails carry the open book so that Puvulan's galleys know whose isle they are making for and the readers know whom to expect.",
+        "portrait": "A Taxum scholar with a bone-white half mask and a dark robe kilted up for a boat.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_noquis_tirqul",
+        "name": "Tirqul, Warden of the Graveyards",
+        "given": "Tirqul",
+        "office": "Warden of the Graveyards",
+        "gender": "male",
+        "people": "taxum",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 1,
+          "defense": 3,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "defensive_doctrine",
+          "organizer"
+        ],
+        "role": "Keeps the isle's graveyards so neat that the galley crews will not walk in them, and drills the readers who would guard them if anyone did.",
+        "portrait": "A bald Taxum warden, corpse-grey, with a linen half mask and a cold flat stare.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "ZHA",
+    "key": "zhavokh",
+    "name": "Zhavokh",
+    "stance": "zin_shadow_dread",
+    "stanceNote": "No countries.csv row (roster addition): ash wraiths bound by the embers that Puvulan keeps at the Gate of Nafeher, and sworn to Puvulan (behaviour V PUV).",
+    "court": "standard",
+    "ruler": {
+      "id": "ZHA_zin_ruler",
+      "name": "Zhurrek, Oldest of the Fires",
+      "given": "Zhurrek",
+      "title": {
+        "native": "Vesh-Kharuum",
+        "english": "Oldest of the Fires of Vokh-Gul"
+      },
+      "gender": "none",
+      "people": "zhavesh",
+      "stance": "zin_shadow_dread",
+      "traits": [
+        "zin_trait_pact_lord",
+        "zin_trait_fire_tithe"
+      ],
+      "bio": "Zhurrek is the oldest wraith of the Death Forest, which the Infernal tongue calls Vokh-Gul, and it has hissed in that tongue since the season the forest burned from the Demonic Fire's vent. It keeps the stumps of both forests smouldering, because a wraith remains only while its stump smoulders, and buys dry wood from the orders of Nafeher at whatever price they name. The wraiths do not serve Puvulan but the two embers in the brazier at the Gate, and Zhurrek pays for them in smoke laid over Puvulan's western road, where no scout can see far.",
+      "portrait": {
+        "appearance": "An ash wraith with no hood: a bare head and shoulders of cracked grey ash with ember light in the fissures, one burning ember-orange eye and edges crumbling away into flakes; no skin and no face of a man.",
+        "dress": "A dark iron circlet sunk into the ash of the brow.",
+        "colours": "Ash grey (#8d8a86), ember orange (#e0662a), charred black (#221d1b)."
+      },
+      "canon": "P",
+      "note": "The Zhavesh show no sex in their pictures, so the court gives no sex and the text says \"it\"."
+    },
+    "heir": {
+      "id": "zin_zhavokh_veluthek",
+      "name": "Veluthek, Oldest of Vokh-Ashkar",
+      "given": "Veluthek",
+      "office": "Oldest of the Fires of the Hell Forest",
+      "gender": "none",
+      "people": "zhavesh",
+      "traits": [
+        "zin_trait_pact_lord"
+      ],
+      "role": "The oldest wraith of the Hell Forest, whose ember lies beside Zhurrek's in the brazier at the Gate; the wraiths would follow it if the Death Forest burned out.",
+      "succession": "The wraiths of a fire follow the oldest of them; when a stump goes cold its wraith goes with it, and the oldest of the fires that still burn leads Zhavokh.",
+      "portrait": "An ash wraith of pale grey ash with one burning white eye and cinders drifting from its edges.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_zhavokh_kheruuth",
+        "name": "Kheruuth, Watcher at the Brazier",
+        "given": "Kheruuth",
+        "office": "Watcher at the Brazier",
+        "gender": "none",
+        "people": "zhavesh",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_envoy"
+        ],
+        "role": "Drifts at the Gate of Nafeher beside the brazier that holds the two embers, and carries the orders' terms back to the forests word for word, since it has no other way of carrying anything.",
+        "portrait": "An ash wraith of ash streaked with white bone dust, dull red eyes and crumbling edges.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_zhavokh_thuumek",
+        "name": "Thuumek, Buyer of Dry Wood",
+        "given": "Thuumek",
+        "office": "Buyer of Dry Wood",
+        "gender": "none",
+        "people": "zhavesh",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_adv_treasurer"
+        ],
+        "role": "Buys the dry wood that keeps the stumps alight from the orders of Nafeher and counts every load twice, because a stump that goes cold takes a wraith with it.",
+        "portrait": "An ash wraith of dark charcoal ash with ember-orange eyes and a drifting ring of flakes.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_zhavokh_azhrith",
+        "name": "Azhrith of the Smouldering Stumps",
+        "given": "Azhrith",
+        "office": "Keeper of the Boundary Stumps",
+        "gender": "none",
+        "people": "zhavesh",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_hedge_wise"
+        ],
+        "role": "Tends the paired stumps that the wraiths raise at Zhavokh's boundary, the split one with its glowing heart above all, and knows which fire is failing before its wraith does.",
+        "portrait": "An ash wraith of pale grey ash with a single burning white eye, turned a quarter aside.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_zhavokh_ozrakhel",
+        "name": "Ozrakhel of the Smoke",
+        "given": "Ozrakhel",
+        "office": "Captain of the Smoke-Veil",
+        "gender": "none",
+        "people": "zhavesh",
+        "type": "corps_commander",
+        "skill": {
+          "level": 3,
+          "attack": 3,
+          "defense": 2,
+          "planning": 3,
+          "logistics": 2
+        },
+        "traits": [
+          "ambusher",
+          "trickster"
+        ],
+        "role": "Lays the smoke over Puvulan's western road and over anyone who comes into the forests uninvited, and falls on them inside it.",
+        "portrait": "An ash wraith of dark charcoal ash with ember eyes and crumbling edges.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_zhavokh_vothrek",
+        "name": "Vothrek of the Burnt Edge",
+        "given": "Vothrek",
+        "office": "Holder of the Burnt Edge",
+        "gender": "none",
+        "people": "zhavesh",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "unyielding_defender",
+          "defensive_doctrine"
+        ],
+        "role": "Holds the edge where the burnt wood meets the green, the one place the wraiths fear, since beyond it they grow faint and drift.",
+        "portrait": "An ash wraith of grey ash with white-hot eyes and a mouth line of glowing coals.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  },
+  {
+    "tag": "KHR",
+    "key": "khrazael",
+    "name": "Khrazael",
+    "stance": "zin_wild_seclusion",
+    "stanceNote": "No countries.csv row (roster addition): glass-born who trust nobody who did not see the strike that made them (behaviour H).",
+    "court": "standard",
+    "ruler": {
+      "id": "KHR_zin_ruler",
+      "name": "Morshiin, First of the Strike",
+      "given": "Morshiin",
+      "title": {
+        "native": "Hoolserun",
+        "english": "First of the Night-Long Strike of Fornia"
+      },
+      "gender": "none",
+      "people": "hoolshiin",
+      "stance": "zin_wild_seclusion",
+      "traits": [
+        "zin_trait_secluded_eldest",
+        "zin_trait_hidden_king"
+      ],
+      "bio": "Morshiin was the first glass-born to rise from the strike that Fornia remembers as lasting a whole night, and the rest of that strike have followed it ever since without being asked. It keeps the law of mirrors, by which every household sets a polished plate at its door, and whoever the plate does not show as kin is a stranger and not a guest. The survivors of each wreck are watched from the dunes until the next lightning, and a crew that flinches at the flash is put into a boat and let go, while a crew that stands is asked to stay and be seen.",
+      "portrait": {
+        "appearance": "A glass-born of smoked dark crystal veined with white lightning, a smooth flat face with no nose or mouth, two glowing blue eye slits and a thin crack across the cheek; not a man in a glass mask.",
+        "dress": "A circlet of dark crystal grown into the brow.",
+        "colours": "Storm violet (#4b3f66), lightning white (#eef2f6), glow blue (#7fc8ff)."
+      },
+      "canon": "P",
+      "note": "The glass-born show no sex in their pictures, so the court gives no sex and the text says \"it\". The Glass Speech names a glass-born for a furnace, which does not fit the lightning-born of the roots, so no house is given."
+    },
+    "heir": {
+      "id": "zin_khrazael_ilmoosh",
+      "name": "Ilmoosh, Second of the Strike",
+      "given": "Ilmoosh",
+      "office": "Second to Rise from the Night-Long Strike",
+      "gender": "none",
+      "people": "hoolshiin",
+      "traits": [
+        "zin_trait_secluded_eldest"
+      ],
+      "role": "The second glass-born to rise from the night-long strike, which stood on the sand beside Morshiin and has stood beside it since.",
+      "succession": "The glass-born of one strike follow the first to rise from it; if the first is broken, they follow the second.",
+      "portrait": "A glass-born of clear crystal with blue lightning veins and a bare, unbroken face.",
+      "canon": "P"
+    },
+    "advisors": [
+      {
+        "id": "zin_khrazael_shaniil",
+        "name": "Shaniil, Keeper of the Plates",
+        "given": "Shaniil",
+        "office": "Keeper of the Door-Plates",
+        "gender": "none",
+        "people": "hoolshiin",
+        "slot": "political_advisor",
+        "traits": [
+          "zin_trait_lawspeaker"
+        ],
+        "role": "Polishes the plates that the households keep at their doors and judges, when a plate's showing is disputed, who is kin and who is only a stranger.",
+        "portrait": "A glass-born of amber crystal with gold veins and a chipped brow.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_khrazael_torool",
+        "name": "Torool, Watcher of the Dunes",
+        "given": "Torool",
+        "office": "Watcher of the Dunes",
+        "gender": "none",
+        "people": "hoolshiin",
+        "slot": "high_command",
+        "traits": [
+          "zin_adv_warden_of_beacons"
+        ],
+        "role": "Watches each wrecked crew from the dunes until the next lightning shows what it is, and has never once been seen by a crew it watched.",
+        "portrait": "A glass-born of smoked dark glass with white veins, its glowing eyes raised under a bowed brow.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_khrazael_zoriil",
+        "name": "Zoriil, Reader of the Strikes",
+        "given": "Zoriil",
+        "office": "Reader of the Strikes",
+        "gender": "none",
+        "people": "hoolshiin",
+        "slot": "theorist",
+        "traits": [
+          "zin_adv_storm_speaker"
+        ],
+        "role": "Reads the storm belt before the Storm Season at Rasthel and tells the isle where the next strike will fall and new glass will rise.",
+        "portrait": "A glass-born of clear faceted crystal with blue veins and pale glowing eyes.",
+        "canon": "P"
+      }
+    ],
+    "commanders": [
+      {
+        "id": "zin_khrazael_krool",
+        "name": "Krool of the Beaches",
+        "given": "Krool",
+        "office": "Keeper of the Beaches",
+        "gender": "none",
+        "people": "hoolshiin",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 2,
+          "defense": 3,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "unyielding_defender",
+          "defensive_doctrine"
+        ],
+        "role": "Holds the white beaches where the wrecks drive ashore, which is all the wall the isle has ever needed.",
+        "portrait": "A glass-born of amber crystal with a chipped brow and white glowing eyes.",
+        "canon": "P"
+      },
+      {
+        "id": "zin_khrazael_fenosh",
+        "name": "Fenosh of the Glass Dunes",
+        "given": "Fenosh",
+        "office": "Captain of the Glass Dunes",
+        "gender": "none",
+        "people": "hoolshiin",
+        "type": "corps_commander",
+        "skill": {
+          "level": 2,
+          "attack": 3,
+          "defense": 2,
+          "planning": 2,
+          "logistics": 2
+        },
+        "traits": [
+          "ambusher",
+          "desert_fox"
+        ],
+        "role": "Leads the glass-born who lie still among the fused dunes until a landing party has walked past them, which no landing party has yet done twice.",
+        "portrait": "A glass-born of dark glass with a cracked cheek and light behind its eyes.",
+        "canon": "P"
+      }
+    ],
+    "figures": []
+  }
+]

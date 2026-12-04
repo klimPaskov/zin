@@ -1,0 +1,57 @@
+{
+  "feature_slug": "mantle_display",
+  "round": "arch_round2",
+  "install_performed": false,
+  "contact_sheet": "docs/assets/mantle_display/contact_sheets/arch_round2.png",
+  "pieces": [
+    {
+      "asset": "arch_seal",
+      "candidate_id": "mantle_display.arch_seal-v1",
+      "processed_artifact_id": "mantle_display.arch_seal-v1-p1",
+      "processed_png_path": "docs/assets/mantle_display/processed_png/arch_seal-v1-p1.png",
+      "checks_passed": true,
+      "review_approved": true,
+      "approval_id": "apr-98fbff5685dd9766",
+      "judgement": "Octagonal red enamel seal with gilt rim and five-point gilt crown; clearly not round, clean transparent surround, no text.",
+      "failed": null,
+      "notes": "Raw candidate fails the 1254x1254 size check by design; the processed file passes size, alpha, style and dds checks. Vanilla-match check unavailable (fewer than three measurable vanilla GUI textures), overridden with a recorded reason."
+    },
+    {
+      "asset": "arch_laurels",
+      "candidate_id": "mantle_display.arch_laurels-v1",
+      "processed_artifact_id": "mantle_display.arch_laurels-v1-p1",
+      "processed_png_path": "docs/assets/mantle_display/processed_png/arch_laurels-v1-p1.png",
+      "checks_passed": true,
+      "review_approved": true,
+      "approval_id": "apr-4daba73912f68652",
+      "judgement": "Two symmetrical gilt laurel sprays curving up toward an open centre gap; leaves read clearly at the native 96x48 scale.",
+      "failed": null,
+      "notes": "Processed at 192x96 canvas; the 96x48 geometry is produced by downscaling only in the contact sheet. Vanilla-match check unavailable, overridden with a recorded reason."
+    },
+    {
+      "asset": "arch_plain",
+      "candidate_id": "mantle_display.arch_plain-v1",
+      "processed_artifact_id": "mantle_display.arch_plain-v1-p1",
+      "processed_png_path": "docs/assets/mantle_display/processed_png/arch_plain-v1-p1.png",
+      "checks_passed": true,
+      "review_approved": true,
+      "approval_id": "apr-5ebf4c78c96746d9",
+      "judgement": "Carved arched tablet with gilt foliage and an empty flat navy field; no throne, seal or emblem inside the field.",
+      "failed": null,
+      "notes": "The field was checked visually at native and 2x size. The style anchor arch used for reference carries a throne, which was not copied. Vanilla-match check unavailable, overridden with a recorded reason."
+    },
+    {
+      "asset": "thread_faint",
+      "candidate_id": "mantle_display.thread_faint-v3",
+      "processed_artifact_id": "mantle_display.thread_faint-v3-p1",
+      "processed_png_path": "docs/assets/mantle_display/processed_png/thread_faint-v3-p1.png",
+      "checks_passed": true,
+      "review_approved": true,
+      "approval_id": "apr-c4034f097ba381c7",
+      "judgement": "Dull gold thread spanning the full width with a knot at each end; visible on navy but reads somewhat browner than the brief's dull dark gold.",
+      "failed": null,
+      "notes": "The idempotency key mantle-art-thread_faint-1 was already bound to an earlier thread_faint request (candidate mantle_display.thread_faint-v1), so this round used the key mantle-art-thread_faint-r2-1 for a new generation. Candidate v3 is the one approved here; earlier thread candidates are not used. Vanilla-match check unavailable, overridden with a recorded reason."
+    }
+  ],
+  "rate_limit_status": "Requests were sent one at a time. No rate-limit, refusal or sign-out error occurred during this round."
+}

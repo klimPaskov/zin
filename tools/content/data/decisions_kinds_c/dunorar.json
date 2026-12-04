@@ -1,0 +1,123 @@
+{
+ "schema": 1,
+ "groups": [
+  {
+   "tree": "shared_dunorar",
+   "category": {
+    "id": "zin_kind_dunorar_forge",
+    "icon": "GFX_idea_zin_foundry_fire",
+    "priority": 5,
+    "name": "The Banked Fire",
+    "desc": "The giants keep their year in heat: the eye opened on a forge, the ingots poured, the commissions taken and the pact fed under the mountain. Each deed is open once its focus is taken, and each one raises the heat of the forges.",
+    "visible": [
+     "has_country_flag = zin_shared_dunorar_banked"
+    ]
+   },
+   "loc": {
+    "zin_kind_dunorar_eye_rested_tt": "No forge has been opened to the eye in the last six months.",
+    "zin_kind_dunorar_pour_rested_tt": "No ingot has been poured in the last six months.",
+    "zin_kind_dunorar_commission_rested_tt": "No commission has been taken in the last six months.",
+    "zin_kind_dunorar_pact_rested_tt": "The pact has not been fed in the last six months.",
+    "zin_kind_dunorar_heat_tt": "The forges burn at more than twenty measures of heat."
+   },
+   "decisions": [
+    {
+     "id": "zin_kind_dunorar_open_the_eye",
+     "icon": "GFX_idea_zin_eye_watchful",
+     "name": "Open the Eye",
+     "desc": "A great smith turns the one eye on a forge that has been running poorly, and a day later the iron comes out the colour it should. The smith does not explain, and has never been asked to.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_dunorar_eye_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_dunorar_eye_rested_tt\n\tNOT = { has_country_flag = zin_kind_dunorar_eye_opened }\n}"
+     ],
+     "complete_effect": [
+      "add_to_variable = { zin_dunorar_heat = 5 }",
+      "add_stability = 0.05",
+      "if = {\n\tlimit = { has_idea = zin_shared_dunorar_seers_of_the_eye }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_dunorar_burning_eye }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_dunorar_great_eye }\n\tadd_to_variable = { zin_dunorar_heat = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_dunorar_eye_opened\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 6"
+     ]
+    },
+    {
+     "id": "zin_kind_dunorar_pour_an_ingot",
+     "icon": "GFX_idea_zin_forge_anvil",
+     "name": "Pour an Ingot",
+     "desc": "The great trough is tilted, the iron runs white into the mould and the whole hall holds its breath. It is slow, it is dangerous, and the bar that comes out is worth a farm.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_dunorar_iron_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_dunorar_pour_rested_tt\n\tNOT = { has_country_flag = zin_kind_dunorar_ingot_poured }\n}"
+     ],
+     "complete_effect": [
+      "add_equipment_to_stockpile = {\n\ttype = zin_giant_gear_equipment\n\tamount = 50\n}",
+      "add_to_variable = { zin_dunorar_heat = 5 }",
+      "if = {\n\tlimit = { has_idea = zin_shared_dunorar_folded_iron }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_dunorar_bulk_iron }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_dunorar_giant_smiths }\n\tadd_to_variable = { zin_dunorar_heat = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_dunorar_ingot_poured\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 6",
+      "modifier = {\n\tadd = 12\n\thas_war = yes\n}"
+     ]
+    },
+    {
+     "id": "zin_kind_dunorar_take_a_commission",
+     "icon": "GFX_idea_zin_coin_chest",
+     "name": "Take a Commission",
+     "desc": "The clerk reads out an order, the smiths argue about the price, and by the end of the evening a purse has changed hands and a drawing has been pinned to the wall of the forge.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_dunorar_commission_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_dunorar_commission_rested_tt\n\tNOT = { has_country_flag = zin_kind_dunorar_commission_taken }\n}"
+     ],
+     "complete_effect": [
+      "add_to_variable = { zin_dunorar_heat = 5 }",
+      "add_stability = 0.05",
+      "if = {\n\tlimit = { has_idea = zin_shared_dunorar_open_commissions }\n\tadd_stability = 0.05\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_dunorar_sworn_commissions }\n\tarmy_experience = 10\n}",
+      "if = {\n\tlimit = { has_idea = zin_shared_dunorar_house_of_commissions }\n\tadd_to_variable = { zin_dunorar_heat = 5 }\n}",
+      "set_country_flag = {\n\tflag = zin_kind_dunorar_commission_taken\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 8"
+     ]
+    },
+    {
+     "id": "zin_kind_dunorar_feed_the_pact",
+     "icon": "GFX_idea_zin_ember_desert",
+     "name": "Feed the Pact",
+     "desc": "A measure of white iron is poured into the spring under the forge, and the Dunorar stand at the lip and say what the oldest smiths have always said. The spring goes quiet and the forges burn a little brighter.",
+     "cost": 50,
+     "visible": [
+      "has_country_flag = zin_shared_dunorar_lava_open"
+     ],
+     "available": [
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_dunorar_pact_rested_tt\n\tNOT = { has_country_flag = zin_kind_dunorar_pact_fed }\n}",
+      "custom_trigger_tooltip = {\n\ttooltip = zin_kind_dunorar_heat_tt\n\tcheck_variable = { zin_dunorar_heat > 20 }\n}"
+     ],
+     "complete_effect": [
+      "add_stability = 0.05",
+      "army_experience = 10",
+      "add_to_variable = { zin_dunorar_heat = 5 }",
+      "set_country_flag = {\n\tflag = zin_kind_dunorar_pact_fed\n\tdays = 180\n}"
+     ],
+     "ai_will_do": [
+      "base = 5"
+     ]
+    }
+   ]
+  }
+ ]
+}

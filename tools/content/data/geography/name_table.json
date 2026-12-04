@@ -1,0 +1,2245 @@
+{
+ "schemaVersion": 1,
+ "name": "Aoaz geography rename table",
+ "generatedBy": "tools/content/geography/name_table.mjs (deterministic; regenerate, do not edit by hand)",
+ "appliedBy": "tools/content/geography/repair_model.mjs (applyNameTable): the feature takes newName and keeps oldName as formerLabel",
+ "decisions": [
+  "owner decision of 24 October 2026: the Ember Lands region is the Ember Lands",
+  "owner decision of 24 October 2026: the sea of Zol's black islands is the Kusmeel; no water is an Ocean",
+  "owner decision of 24 October 2026: the sea is the Kusmeel",
+  "owner, 21 November 2026: \"keep sodoloro\"; the full form with the last o long, as the drawing has it"
+ ],
+ "counts": {
+  "coasts": 4,
+  "deserts": 1,
+  "forests": 7,
+  "ice": 3,
+  "labels": 8,
+  "lakes": 1,
+  "lands": 80,
+  "passes": 3,
+  "plains": 3,
+  "ranges": 10,
+  "regions": 5,
+  "rivers": 3,
+  "seas": 28,
+  "sites": 60,
+  "straits": 2,
+  "volcanoes": 3
+ },
+ "entries": [
+  {
+   "id": "cape_gondolin",
+   "array": "coasts",
+   "oldName": "Gondolin Cape",
+   "newName": "Naamis Cape",
+   "language": "noric",
+   "meaning": null,
+   "reason": "Gondolin is a name from other fiction",
+   "source": "east_lands.md water table"
+  },
+  {
+   "id": "cape_hiloron",
+   "array": "coasts",
+   "oldName": "Hiloron Head",
+   "newName": "Hirolon Head",
+   "language": null,
+   "meaning": null,
+   "reason": "the giants' realm is Hirolon (R-22)",
+   "source": "hirolon.md, middle_lands.md"
+  },
+  {
+   "id": "cape_wonderland",
+   "array": "coasts",
+   "oldName": "Wonderland Point",
+   "newName": "Austklev Point",
+   "language": "coldic",
+   "meaning": "east cliff",
+   "reason": "Wonderland is a name from other fiction",
+   "source": "cold_lands.md renamed labels"
+  },
+  {
+   "id": "gulf_hellfire",
+   "array": "coasts",
+   "oldName": "Hellfire Gulf",
+   "newName": "The Gulf of the Teeth",
+   "language": null,
+   "meaning": null,
+   "reason": "the gulf under the Smoking Teeth (K48)",
+   "source": "owner (K48); east_lands.md water table"
+  },
+  {
+   "id": "waste_black_islands",
+   "array": "deserts",
+   "oldName": "Black Islands of the Ocean of Zol",
+   "newName": "Black Islands of the Kusmeel",
+   "language": null,
+   "meaning": null,
+   "reason": "owner decision of 24 October 2026: the sea is the Kusmeel",
+   "source": "owner; zols_mistake.md section 2"
+  },
+  {
+   "id": "forest_crown",
+   "array": "forests",
+   "oldName": "Crown Forest",
+   "newName": "Aenor Forest",
+   "language": null,
+   "meaning": null,
+   "reason": "the realm's name",
+   "source": "middle_lands.md renamed labels; roster Aenor Forest"
+  },
+  {
+   "id": "forest_death",
+   "array": "forests",
+   "oldName": "Death Forest",
+   "newName": "Vokh-Gul",
+   "language": "infernal",
+   "meaning": "forest of graves",
+   "reason": "repetitive death-names",
+   "source": "ember_lands.md renamed labels"
+  },
+  {
+   "id": "forest_gondolin",
+   "array": "forests",
+   "oldName": "Gondolin Wood",
+   "newName": "Naamis Wood",
+   "language": "noric",
+   "meaning": null,
+   "reason": "Gondolin is a name from other fiction",
+   "source": "east_lands.md renamed labels"
+  },
+  {
+   "id": "forest_hell",
+   "array": "forests",
+   "oldName": "Hell Forest",
+   "newName": "Vokh-Ashkar",
+   "language": "infernal",
+   "meaning": "fire forest",
+   "reason": "repetitive death-names",
+   "source": "ember_lands.md renamed labels"
+  },
+  {
+   "id": "forest_hiloron",
+   "array": "forests",
+   "oldName": "Hiloron Woods",
+   "newName": "Hirolon Woods",
+   "language": null,
+   "meaning": null,
+   "reason": "the giants' realm is spelled Hirolon (K13); the woods follow the realm's name as Hirolon Head does",
+   "source": "owner decision K13; hirolon.md"
+  },
+  {
+   "id": "forest_kingdom",
+   "array": "forests",
+   "oldName": "Kingdom Forests",
+   "newName": "Dunelaeth",
+   "language": "sylvan",
+   "meaning": null,
+   "reason": "the elves' name of the forest at the foot of Lunhrim",
+   "source": "middle_lands.md renamed labels"
+  },
+  {
+   "id": "forest_taith",
+   "array": "forests",
+   "oldName": "Taith Forests",
+   "newName": "Tath Forests",
+   "language": null,
+   "meaning": null,
+   "reason": "\"Taith\" echoes the retired \"-waith\" names; the other reading of the drawing",
+   "source": "tritons_islands.md section 2 [OD]"
+  },
+  {
+   "id": "ice_lerenwaith",
+   "array": "ice",
+   "oldName": "Lerenwaith",
+   "newName": "Lerendor's North",
+   "language": null,
+   "meaning": null,
+   "reason": "no \"-waith\" names; the owner named it Lerendor's North, replacing the stand-in Veskel (K49)",
+   "source": "owner (K49); north_lands.md section 2"
+  },
+  {
+   "id": "ice_north_yeti_lands",
+   "array": "ice",
+   "oldName": "North Yeti Lands",
+   "newName": "Ghaahu",
+   "language": "yetic",
+   "meaning": null,
+   "reason": "the yeti realm's own name",
+   "source": "cold_lands.md renamed labels; roster Ghaahu"
+  },
+  {
+   "id": "ice_windwaith",
+   "array": "ice",
+   "oldName": "Windwaith",
+   "newName": "Vindael",
+   "language": "coldic",
+   "meaning": null,
+   "reason": "no \"-waith\" names (owner)",
+   "source": "cold_lands.md, tritons_islands.md"
+  },
+  {
+   "id": "label_aufoerocean",
+   "array": "labels",
+   "oldName": "Aufoer Ocean",
+   "newName": "Pupor Sea",
+   "language": null,
+   "meaning": null,
+   "reason": "owner decision K29 of 24 October 2026: no body of water is named \"Ocean\"; every ocean name becomes a sea or a local name; an uncertain reading of the inner sea, the vault name Pupor wins (answers 16)",
+   "source": "maelwens_isles.md seas; tritons_islands.md"
+  },
+  {
+   "id": "label_flamingocean",
+   "array": "labels",
+   "oldName": "Flaming Ocean",
+   "newName": "The Flaming Sea",
+   "language": null,
+   "meaning": null,
+   "reason": "owner decision K29 of 24 October 2026: no body of water is named \"Ocean\"; every ocean name becomes a sea or a local name; the owner's drawn word kept, Ocean made Sea (the lead, 22 November 2026); the water west of the Ember Shore, held back from the map",
+   "source": "east_lands.md section 1.8"
+  },
+  {
+   "id": "label_khadonocean",
+   "array": "labels",
+   "oldName": "Khadon Ocean",
+   "newName": "The Rift Sea",
+   "language": null,
+   "meaning": null,
+   "reason": "owner decision K29 of 24 October 2026: no body of water is named \"Ocean\"; every ocean name becomes a sea or a local name; an uncertain reading dropped for the Rift Sea (answers 16 and 101)",
+   "source": "east_lands.md section 1.8"
+  },
+  {
+   "id": "label_kusvenocean",
+   "array": "labels",
+   "oldName": "Kusven Ocean",
+   "newName": "Kusmeel",
+   "language": null,
+   "meaning": null,
+   "reason": "owner decision K29 of 24 October 2026: no body of water is named \"Ocean\"; every ocean name becomes a sea or a local name; the sea north of Kusven's Mistake is the Kusmeel",
+   "source": "owner K29; Magical Lands sheet"
+  },
+  {
+   "id": "label_oceanedvoid",
+   "array": "labels",
+   "oldName": "Ocean of Edvoid",
+   "newName": "Kusmeel",
+   "language": null,
+   "meaning": null,
+   "reason": "owner decision K29 of 24 October 2026: no body of water is named \"Ocean\"; every ocean name becomes a sea or a local name; Edvoid is Kusven, and its sea is the Kusmeel",
+   "source": "owner K29; aoaz.json sea_zol_ocean notes"
+  },
+  {
+   "id": "label_oceanhellfire",
+   "array": "labels",
+   "oldName": "Ocean of the Hellfire",
+   "newName": "The Gulf of the Teeth",
+   "language": null,
+   "meaning": null,
+   "reason": "owner decision K29 of 24 October 2026: no body of water is named \"Ocean\"; every ocean name becomes a sea or a local name; the drawn second name of the gulf under the Smoking Teeth (\"Hellfire\" retired, K48)",
+   "source": "east_lands.md (dossier) waters"
+  },
+  {
+   "id": "label_oceanpeace",
+   "array": "labels",
+   "oldName": "The Ocean of Peace",
+   "newName": "Nesmael",
+   "language": null,
+   "meaning": null,
+   "reason": "owner decision K29 of 24 October 2026: no body of water is named \"Ocean\"; every ocean name becomes a sea or a local name; the Middle Lands sheet's reading of the Ocean of Peace",
+   "source": "middle_lands.md water table"
+  },
+  {
+   "id": "label_renocean",
+   "array": "labels",
+   "oldName": "R'en Ocean",
+   "newName": "Rim Sea",
+   "language": null,
+   "meaning": null,
+   "reason": "owner decision K29 of 24 October 2026: no body of water is named \"Ocean\"; every ocean name becomes a sea or a local name; the drawn eastern end of the Narrow Strait is folded into the Rim Sea",
+   "source": "north_lands.md seas (dossier)"
+  },
+  {
+   "id": "lake_evian",
+   "array": "lakes",
+   "oldName": "Evian Sea",
+   "newName": "Dolpar",
+   "language": "leren",
+   "meaning": null,
+   "reason": "Evian is a real place; the lake-realm's name",
+   "source": "north_lands.md; roster Dolpar"
+  },
+  {
+   "id": "land_ember_lands_island",
+   "array": "lands",
+   "oldName": "Ember Lands Island",
+   "newName": "The Ember Isle",
+   "language": null,
+   "meaning": null,
+   "reason": "the island of the Ember Lands (owner: the Ember Lands are the Ember Lands)",
+   "source": "owner; ember_lands.md"
+  },
+  {
+   "id": "land_island_001",
+   "array": "lands",
+   "oldName": "Island 1 (windwaith)",
+   "newName": "Vindael",
+   "language": "coldic",
+   "meaning": null,
+   "reason": "the Vindael arm's island",
+   "source": "cold_lands.md renamed labels"
+  },
+  {
+   "id": "land_island_002",
+   "array": "lands",
+   "oldName": "Island 2 (west_lands)",
+   "newName": "Varnondor",
+   "language": null,
+   "meaning": null,
+   "reason": "the curled Varnondor land, separate from the mainland",
+   "source": "west_lands.md section 2"
+  },
+  {
+   "id": "land_island_003",
+   "array": "lands",
+   "oldName": "Island 3 (zols_mistake)",
+   "newName": "Isle of Šodolôrō",
+   "language": null,
+   "meaning": null,
+   "reason": "the great black oval isle",
+   "source": "zols_mistake.md section 2"
+  },
+  {
+   "id": "land_island_004",
+   "array": "lands",
+   "oldName": "Island 4 (east_lands)",
+   "newName": "Amkerezia",
+   "language": "alerhic",
+   "meaning": "deep cedar -kingdom",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_005",
+   "array": "lands",
+   "oldName": "Island 5 (tritons_islands)",
+   "newName": "Raerby",
+   "language": null,
+   "meaning": null,
+   "reason": "the eastern arc",
+   "source": "tritons_islands.md section 2"
+  },
+  {
+   "id": "land_island_006",
+   "array": "lands",
+   "oldName": "Island 6 (tritons_islands)",
+   "newName": "Adel",
+   "language": null,
+   "meaning": null,
+   "reason": "the northern island",
+   "source": "tritons_islands.md section 2"
+  },
+  {
+   "id": "land_island_007",
+   "array": "lands",
+   "oldName": "Island 7 (islands_south)",
+   "newName": "Great Isle",
+   "language": null,
+   "meaning": null,
+   "reason": "the ring island that the drawing makes one main island",
+   "source": "islands_of_the_south.md section 2"
+  },
+  {
+   "id": "land_island_008",
+   "array": "lands",
+   "oldName": "Island 8 (north_lands)",
+   "newName": "Deelor",
+   "language": "leren",
+   "meaning": "valley island",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_009",
+   "array": "lands",
+   "oldName": "Island 9 (tritons_islands)",
+   "newName": "Benan",
+   "language": null,
+   "meaning": null,
+   "reason": "the long western island of Pollos, Benan and Nondondor, named for the drawn Benan in its middle",
+   "source": "tritons_islands.md section 2"
+  },
+  {
+   "id": "land_island_010",
+   "array": "lands",
+   "oldName": "Island 10 (ember_lands)",
+   "newName": "Dolgarunon",
+   "language": "mirolic",
+   "meaning": "deep mountain -land",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_011",
+   "array": "lands",
+   "oldName": "Island 11 (lands_sun)",
+   "newName": "Saloyia",
+   "language": "sunhot",
+   "meaning": "salt -country",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_012",
+   "array": "lands",
+   "oldName": "Island 12 (islands_south)",
+   "newName": "Verde",
+   "language": null,
+   "meaning": null,
+   "reason": "the island that carries Verde",
+   "source": "islands_of_the_south.md section 2"
+  },
+  {
+   "id": "land_island_013",
+   "array": "lands",
+   "oldName": "Island 13 (zols_mistake)",
+   "newName": "Mōlušâr",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_014",
+   "array": "lands",
+   "oldName": "Island 14 (tritons_islands)",
+   "newName": "Kitodolwai",
+   "language": "tritonic",
+   "meaning": "white valley",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_015",
+   "array": "lands",
+   "oldName": "Island 15 (zols_mistake)",
+   "newName": "Bôruvalō",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_016",
+   "array": "lands",
+   "oldName": "Island 16 (dark_lands)",
+   "newName": "Dolgdoal",
+   "language": "dondric",
+   "meaning": "pass valley",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_017",
+   "array": "lands",
+   "oldName": "Island 17 (zols_mistake)",
+   "newName": "Fladev",
+   "language": null,
+   "meaning": null,
+   "reason": "the owner's drawn island label, 33 px from the island through the registered east sheet",
+   "source": "docs/name_table.md (South-Earth, 0.17624, 0.53893)"
+  },
+  {
+   "id": "land_island_018",
+   "array": "lands",
+   "oldName": "Island 18 (lands_sun)",
+   "newName": "Yen Ila",
+   "language": "sunhot",
+   "meaning": "lake valley",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_019",
+   "array": "lands",
+   "oldName": "Island 19 (lands_sun)",
+   "newName": "Nailia",
+   "language": "sunhot",
+   "meaning": "river -country",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_020",
+   "array": "lands",
+   "oldName": "Island 20 (islands_south)",
+   "newName": "Howan",
+   "language": null,
+   "meaning": null,
+   "reason": "the island that carries Howan",
+   "source": "islands_of_the_south.md section 2"
+  },
+  {
+   "id": "land_island_021",
+   "array": "lands",
+   "oldName": "Island 21 (zols_mistake)",
+   "newName": "Lumôroš",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_022",
+   "array": "lands",
+   "oldName": "Island 22 (tritons_islands)",
+   "newName": "Lighodolwai",
+   "language": "tritonic",
+   "meaning": "bright valley",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_023",
+   "array": "lands",
+   "oldName": "Island 23 (lands_sun)",
+   "newName": "Orn Esa",
+   "language": "sunhot",
+   "meaning": "east mountain",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_024",
+   "array": "lands",
+   "oldName": "Island 24 (zols_mistake)",
+   "newName": "Halôvum",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_025",
+   "array": "lands",
+   "oldName": "Island 25 (zols_mistake)",
+   "newName": "Rôšuvōm",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_026",
+   "array": "lands",
+   "oldName": "Island 26 (islands_south)",
+   "newName": "Tamoyyan",
+   "language": "yonic",
+   "meaning": "tree -country",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_027",
+   "array": "lands",
+   "oldName": "Island 27 (islands_south)",
+   "newName": "Tariyyan",
+   "language": "yonic",
+   "meaning": "ford -country",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_028",
+   "array": "lands",
+   "oldName": "Island 28 (cold_lands)",
+   "newName": "Lochvait",
+   "language": "coldic",
+   "meaning": "lake -shore",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_029",
+   "array": "lands",
+   "oldName": "Island 29 (tritons_islands)",
+   "newName": "Sterrotumai",
+   "language": "tritonic",
+   "meaning": "star hill",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_030",
+   "array": "lands",
+   "oldName": "Island 30 (islands_south)",
+   "newName": "Nuwayang Yaso",
+   "language": "yonic",
+   "meaning": "high marsh -islands",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_031",
+   "array": "lands",
+   "oldName": "Island 31 (islands_south)",
+   "newName": "Pesangang",
+   "language": "yonic",
+   "meaning": "coast -islands",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_032",
+   "array": "lands",
+   "oldName": "Island 32 (tritons_islands)",
+   "newName": "Austoklevo",
+   "language": "tritonic",
+   "meaning": "east cliff",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_033",
+   "array": "lands",
+   "oldName": "Island 33 (ember_lands)",
+   "newName": "Exhoros",
+   "language": "mirolic",
+   "meaning": "ash isle",
+   "reason": "Vez is the old name of Volgan and no land carries the name of its lord; the isle of Vez; the owner's drawn label \"Vez\" lies 8 px from the island",
+   "source": "ember_lands.md renamed labels; docs/name_table.md (Dead Lands, 0.91817, 0.84992)",
+   "drawnLabel": "Vez"
+  },
+  {
+   "id": "land_island_034",
+   "array": "lands",
+   "oldName": "Island 34 (islands_south)",
+   "newName": "Tonkayyan",
+   "language": "yonic",
+   "meaning": "stone -country",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_035",
+   "array": "lands",
+   "oldName": "Island 35 (zols_mistake)",
+   "newName": "Ošuvâlo",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_036",
+   "array": "lands",
+   "oldName": "Island 36 (zols_mistake)",
+   "newName": "Mûlvadō",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_037",
+   "array": "lands",
+   "oldName": "Island 37 (cold_lands)",
+   "newName": "Vestfaaenn",
+   "language": "coldic",
+   "meaning": "west field",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_038",
+   "array": "lands",
+   "oldName": "Island 38 (islands_south)",
+   "newName": "Kamu Kolan",
+   "language": "yonic",
+   "meaning": "dark island",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_039",
+   "array": "lands",
+   "oldName": "Island 39 (zols_mistake)",
+   "newName": "Šuvônol",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_040",
+   "array": "lands",
+   "oldName": "Island 40 (lands_sun)",
+   "newName": "Il Nesa",
+   "language": "sunhot",
+   "meaning": "south lake",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_041",
+   "array": "lands",
+   "oldName": "Island 41 (islands_south)",
+   "newName": "Yukuyang Yaso",
+   "language": "yonic",
+   "meaning": "high spring -islands",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_042",
+   "array": "lands",
+   "oldName": "Island 42 (islands_south)",
+   "newName": "Yongka Sinya",
+   "language": "yonic",
+   "meaning": "bright mountain",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_043",
+   "array": "lands",
+   "oldName": "Island 43 (zols_mistake)",
+   "newName": "Bûlovōn",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_044",
+   "array": "lands",
+   "oldName": "Island 44 (islands_south)",
+   "newName": "Ancha",
+   "language": null,
+   "meaning": null,
+   "reason": "Nara on its drawn island Ancha",
+   "source": "islands_of_the_south.md section 2"
+  },
+  {
+   "id": "land_island_045",
+   "array": "lands",
+   "oldName": "Island 45 (zols_mistake)",
+   "newName": "Šôvulam",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_046",
+   "array": "lands",
+   "oldName": "Island 46 (lands_sun)",
+   "newName": "Uelo Yavi",
+   "language": "sunhot",
+   "meaning": "green island",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_047",
+   "array": "lands",
+   "oldName": "Island 47 (dark_lands)",
+   "newName": "Dumgil",
+   "language": "dondric",
+   "meaning": "bridge hill",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_048",
+   "array": "lands",
+   "oldName": "Island 48 (ember_lands)",
+   "newName": "Mialia",
+   "language": "mirolic",
+   "meaning": "sea -country",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_049",
+   "array": "lands",
+   "oldName": "Island 49 (north_lands)",
+   "newName": "Eissol",
+   "language": "leren",
+   "meaning": "east pass",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_050",
+   "array": "lands",
+   "oldName": "Island 50 (cold_lands)",
+   "newName": "Dervvait",
+   "language": "coldic",
+   "meaning": "oak -shore",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_051",
+   "array": "lands",
+   "oldName": "Island 51 (zols_mistake)",
+   "newName": "Uvôšal",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_052",
+   "array": "lands",
+   "oldName": "Island 52 (zols_mistake)",
+   "newName": "Dôvašūl",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_053",
+   "array": "lands",
+   "oldName": "Island 53 (cold_lands)",
+   "newName": "Braenndor",
+   "language": "coldic",
+   "meaning": "mountain -land (chart form)",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_054",
+   "array": "lands",
+   "oldName": "Island 54 (ember_lands)",
+   "newName": "Fornia",
+   "language": "mirolic",
+   "meaning": "beacon -country",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_055",
+   "array": "lands",
+   "oldName": "Island 55 (zols_mistake)",
+   "newName": "Nôvoruš",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_056",
+   "array": "lands",
+   "oldName": "Island 56 (tritons_islands)",
+   "newName": "Sudowaitos",
+   "language": "tritonic",
+   "meaning": "south coast",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_057",
+   "array": "lands",
+   "oldName": "Island 57 (islands_south)",
+   "newName": "Tuwa Ronga",
+   "language": "yonic",
+   "meaning": "red field",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_058",
+   "array": "lands",
+   "oldName": "Island 58 (zols_mistake)",
+   "newName": "Vônoduš",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_059",
+   "array": "lands",
+   "oldName": "Island 59 (lands_sun)",
+   "newName": "Sang Tilu",
+   "language": "sunhot",
+   "meaning": "small hill",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_060",
+   "array": "lands",
+   "oldName": "Island 60 (ember_lands)",
+   "newName": "Unlo",
+   "language": null,
+   "meaning": null,
+   "reason": "the owner's drawn island label, 3 px from the island through the registered dead sheet",
+   "source": "docs/name_table.md (Dead Lands, 0.84063, 0.94552)"
+  },
+  {
+   "id": "land_island_061",
+   "array": "lands",
+   "oldName": "Island 61 (tritons_islands)",
+   "newName": "Austodolwai",
+   "language": "tritonic",
+   "meaning": "east valley",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_062",
+   "array": "lands",
+   "oldName": "Island 62 (zols_mistake)",
+   "newName": "Varušōl",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_063",
+   "array": "lands",
+   "oldName": "Island 63 (islands_south)",
+   "newName": "Bukon Kolan",
+   "language": "yonic",
+   "meaning": "dark hill",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_064",
+   "array": "lands",
+   "oldName": "Island 64 (cold_lands)",
+   "newName": "Aelvait",
+   "language": "coldic",
+   "meaning": "island -shore",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_065",
+   "array": "lands",
+   "oldName": "Island 65 (zols_mistake)",
+   "newName": "Nôgolû",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_066",
+   "array": "lands",
+   "oldName": "Island 66 (tritons_islands)",
+   "newName": "Kim",
+   "language": null,
+   "meaning": null,
+   "reason": "the owner's drawn island label, 11 px from the island through the registered tritons sheet",
+   "source": "docs/name_table.md (Tritons Islands, 0.04321, 0.45702)"
+  },
+  {
+   "id": "land_island_067",
+   "array": "lands",
+   "oldName": "Island 67 (islands_south)",
+   "newName": "Bukonyan",
+   "language": "yonic",
+   "meaning": "hill -country",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_068",
+   "array": "lands",
+   "oldName": "Island 68 (zols_mistake)",
+   "newName": "Lûvoš",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_069",
+   "array": "lands",
+   "oldName": "Island 69 (zols_mistake)",
+   "newName": "Nôlumvō",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_070",
+   "array": "lands",
+   "oldName": "Island 70 (tritons_islands)",
+   "newName": "Margolohu",
+   "language": "tritonic",
+   "meaning": "sea lake",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_071",
+   "array": "lands",
+   "oldName": "Island 71 (zols_mistake)",
+   "newName": "Peledor",
+   "language": null,
+   "meaning": null,
+   "reason": "the owner's drawn island label, 7 px from the island through the registered edv sheet",
+   "source": "docs/name_table.md (Ocean of Edvoid, 0.91716, 0.02866)"
+  },
+  {
+   "id": "land_island_072",
+   "array": "lands",
+   "oldName": "Island 72 (east_lands)",
+   "newName": "Rhuhyalia",
+   "language": "alerhic",
+   "meaning": "wind valley",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_073",
+   "array": "lands",
+   "oldName": "Island 73 (zols_mistake)",
+   "newName": "Ûlvarōm",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_074",
+   "array": "lands",
+   "oldName": "Island 74 (tritons_islands)",
+   "newName": "Hotomurtos",
+   "language": "tritonic",
+   "meaning": "high wall -isle",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_075",
+   "array": "lands",
+   "oldName": "Island 75 (zols_mistake)",
+   "newName": "Ravolūm",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_076",
+   "array": "lands",
+   "oldName": "Island 76 (cold_lands)",
+   "newName": "Novtumm",
+   "language": "coldic",
+   "meaning": "new hill",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_island_077",
+   "array": "lands",
+   "oldName": "Island 77 (zols_mistake)",
+   "newName": "Lôšaduvō",
+   "language": null,
+   "meaning": null,
+   "reason": "the name the dead give this isle in the speech under the ash, in the sound of Šodolôrō (owner, 21 November 2026: \"umbravel should have more such names for islands\")",
+   "source": "docs/world/regions/umbravel.md section 14.4"
+  },
+  {
+   "id": "land_island_078",
+   "array": "lands",
+   "oldName": "Island 78 (islands_south)",
+   "newName": "Wunyo Lawun",
+   "language": "yonic",
+   "meaning": "sea valley",
+   "reason": "a placeholder name; no drawn label lies beside the island",
+   "source": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "land_nether_island",
+   "array": "lands",
+   "oldName": "The Nether (island)",
+   "newName": "The Nether",
+   "language": null,
+   "meaning": null,
+   "reason": "no brackets in a name",
+   "source": "nether.md"
+  },
+  {
+   "id": "pass_isengar",
+   "array": "passes",
+   "oldName": "Isengar Pass",
+   "newName": "Ormolak Pass",
+   "language": "coldic",
+   "meaning": null,
+   "reason": "the pass takes the range's new name (K48)",
+   "source": "owner (K48); cold_lands.md relief"
+  },
+  {
+   "id": "pass_kingson_gate",
+   "array": "passes",
+   "oldName": "Kingson Gate",
+   "newName": "The Kingson Pass",
+   "language": null,
+   "meaning": null,
+   "reason": "the geography name of the one pass east out of the vale",
+   "source": "middle_lands.md section 2.7"
+  },
+  {
+   "id": "pass_south_gate",
+   "array": "passes",
+   "oldName": "South Gate",
+   "newName": "The South Pass",
+   "language": null,
+   "meaning": null,
+   "reason": "the geography name of the southern gate road",
+   "source": "middle_lands.md relief table"
+  },
+  {
+   "id": "plain_gondolin_coast",
+   "array": "plains",
+   "oldName": "Gondolin Coast",
+   "newName": "Naamis Coast",
+   "language": "noric",
+   "meaning": null,
+   "reason": "Gondolin is a name from other fiction",
+   "source": "east_lands.md renamed labels"
+  },
+  {
+   "id": "plain_greenland",
+   "array": "plains",
+   "oldName": "Greenland",
+   "newName": "Yavieth",
+   "language": "sylvan",
+   "meaning": null,
+   "reason": "Greenland is a real place",
+   "source": "magical_lands.md renamed labels; roster Yavieth"
+  },
+  {
+   "id": "plain_gunwaith",
+   "array": "plains",
+   "oldName": "Gunwaith Downs",
+   "newName": "Gunwyn Downs",
+   "language": "gunwaithic",
+   "meaning": null,
+   "reason": "no \"-waith\" names (owner)",
+   "source": "west_lands.md section 2"
+  },
+  {
+   "id": "range_crown_north",
+   "array": "ranges",
+   "oldName": "Crown Mountains (north)",
+   "newName": "Konori Heights",
+   "language": null,
+   "meaning": null,
+   "reason": "no brackets; the northern foothills on the Konori side",
+   "source": "geography; middle_lands.md relief table"
+  },
+  {
+   "id": "range_crown_south",
+   "array": "ranges",
+   "oldName": "Crown Mountains (south arc)",
+   "newName": "Crown Mountains",
+   "language": null,
+   "meaning": null,
+   "reason": "no brackets; the drawn Crown Mountains on Kingson's south edge, renamed Crown",
+   "source": "middle_lands.md relief table"
+  },
+  {
+   "id": "range_hellfire",
+   "array": "ranges",
+   "oldName": "Hellfire Range",
+   "newName": "The Smoking Teeth",
+   "language": null,
+   "meaning": null,
+   "reason": "\"Hellfire\" is a real-world word; the owner chose the Smoking Teeth, a folk name for the burning cones (K48)",
+   "source": "owner (K48); east_lands.md relief"
+  },
+  {
+   "id": "range_isengar_mountains",
+   "array": "ranges",
+   "oldName": "Isengar Mountains",
+   "newName": "Ormolak Mountains",
+   "language": "coldic",
+   "meaning": null,
+   "reason": "\"Isengar\" echoes Isengard, a name from other fiction; the owner chose Ormolak (K48)",
+   "source": "owner (K48); cold_lands.md relief"
+  },
+  {
+   "id": "range_magic_1",
+   "array": "ranges",
+   "oldName": "Magic Mountains (west ridge)",
+   "newName": "Magic Mountains",
+   "language": null,
+   "meaning": null,
+   "reason": "no brackets; the drawn label \"Magic Mountains\" names the great central ridges",
+   "source": "magical_lands.md relief; drawn label"
+  },
+  {
+   "id": "range_magic_2",
+   "array": "ranges",
+   "oldName": "Magic Mountains (middle ridge)",
+   "newName": "Tirikraniel",
+   "language": "sylvan",
+   "meaning": "small cliff",
+   "reason": "no brackets; the middle ridge takes a name of its own",
+   "source": "geography",
+   "generated": "tools/content/modules/names.mjs placeNames, current layer"
+  },
+  {
+   "id": "range_magic_3",
+   "array": "ranges",
+   "oldName": "Magic Mountains (south ridge)",
+   "newName": "Lozo Heights",
+   "language": null,
+   "meaning": null,
+   "reason": "no brackets; the southern ridge beside Lake Lozo",
+   "source": "geography; magical_lands.md"
+  },
+  {
+   "id": "range_magic_wall",
+   "array": "ranges",
+   "oldName": "Magic Mountains (wall section)",
+   "newName": "Kingson Wall",
+   "language": null,
+   "meaning": null,
+   "reason": "no brackets; the ridge that is the east side of the Kingson ring; the owner keeps the name for natural mountains (K47)",
+   "source": "geography; middle_lands.md section 2.7"
+  },
+  {
+   "id": "range_titanos_heights",
+   "array": "ranges",
+   "oldName": "Titanos Heights",
+   "newName": "Nivaros Heights",
+   "language": "gigantic",
+   "meaning": null,
+   "reason": "the Titans are a name of real myth",
+   "source": "cold_lands.md section 2"
+  },
+  {
+   "id": "range_woqood_alps",
+   "array": "ranges",
+   "oldName": "Woqood Alps",
+   "newName": "Woqood Spires",
+   "language": null,
+   "meaning": null,
+   "reason": "the Alps are a real-world range; the owner chose the Woqood Spires (K48)",
+   "source": "owner (K48); east_lands.md relief"
+  },
+  {
+   "id": "region_ember_lands",
+   "array": "regions",
+   "oldName": "Ember Lands",
+   "newName": "The Ember Lands",
+   "language": null,
+   "meaning": null,
+   "reason": "owner decision of 24 October 2026: the Ember Lands region is the Ember Lands",
+   "source": "owner"
+  },
+  {
+   "id": "region_tritons_islands",
+   "array": "regions",
+   "oldName": "Triton's Islands",
+   "newName": "The Pupor Isles",
+   "language": "tritonic",
+   "meaning": null,
+   "reason": "the dossiers' name of the archipelago around the Pupor Sea",
+   "source": "tritons_islands.md, cold_lands.md, west_lands.md"
+  },
+  {
+   "id": "region_windwaith",
+   "array": "regions",
+   "oldName": "Windwaith arm (Cold Lands)",
+   "newName": "Vindael",
+   "language": "coldic",
+   "meaning": null,
+   "reason": "no \"-waith\" names (owner)",
+   "source": "cold_lands.md; roster Vindael (former label Windwaith)"
+  },
+  {
+   "id": "zone_great_wall",
+   "array": "regions",
+   "oldName": "Great Wall zone",
+   "newName": "The Wall Marches",
+   "language": null,
+   "meaning": null,
+   "reason": "a zone is no name; the march along the Great Wall of Aenor",
+   "source": "geography"
+  },
+  {
+   "id": "zone_narrow_strait",
+   "array": "regions",
+   "oldName": "Narrow Strait zone",
+   "newName": "The Narrow Strait",
+   "language": null,
+   "meaning": null,
+   "reason": "a zone is no name; the zone is the strait's water",
+   "source": "geography"
+  },
+  {
+   "id": "river_gil",
+   "array": "rivers",
+   "oldName": "Gil'dul Water",
+   "newName": "Kerhil Water",
+   "language": "leren",
+   "meaning": null,
+   "reason": "Gil'dul echoes a name from other fiction",
+   "source": "north_lands.md section 2"
+  },
+  {
+   "id": "river_gondolin",
+   "array": "rivers",
+   "oldName": "Gondolin River",
+   "newName": "Shaar-Sheek",
+   "language": "noric",
+   "meaning": null,
+   "reason": "Gondolin is a name from other fiction",
+   "source": "east_lands.md water table"
+  },
+  {
+   "id": "river_melt",
+   "array": "rivers",
+   "oldName": "Meltwater River",
+   "newName": "The Meltwater",
+   "language": null,
+   "meaning": null,
+   "reason": "the dossier's name",
+   "source": "east_lands.md water table"
+  },
+  {
+   "id": "sea_cold_ocean",
+   "array": "seas",
+   "oldName": "Cold Ocean",
+   "newName": "Suddmarg",
+   "language": "coldic",
+   "meaning": "south sea (sudd + marg)",
+   "reason": "no water is an Ocean (owner); \"Cold Ocean\" shared its meaning with the Frozen Sea (R-13); the Coldic name of the coast folk of Poloto",
+   "source": "geography; languages.json coldic elements"
+  },
+  {
+   "id": "sea_crown_ocean",
+   "array": "seas",
+   "oldName": "Crown Ocean",
+   "newName": "Crown Sea",
+   "language": null,
+   "meaning": null,
+   "reason": "no water is an Ocean (owner); the proposed name Crown kept",
+   "source": "middle_lands.md water table"
+  },
+  {
+   "id": "sea_dark_sea",
+   "array": "seas",
+   "oldName": "The Dark Sea",
+   "newName": "Dulundur Sea",
+   "language": null,
+   "meaning": null,
+   "reason": "\"The Dark Sea\" beside the Sea of Darkness names one idea twice; the drawing's own first line Dulundur",
+   "source": "dark_lands.md seas"
+  },
+  {
+   "id": "sea_dark_west_sea",
+   "array": "seas",
+   "oldName": "Western Dark Strait",
+   "newName": "Belonton Water",
+   "language": null,
+   "meaning": null,
+   "reason": "a sea called a strait beside two real straits",
+   "source": "dark_lands.md seas"
+  },
+  {
+   "id": "sea_dead_sea",
+   "array": "seas",
+   "oldName": "The Dead's Sea",
+   "newName": "Veleeda",
+   "language": null,
+   "meaning": null,
+   "reason": "the owner's own drawn name; the English half dropped",
+   "source": "ember_lands.md water table"
+  },
+  {
+   "id": "sea_death_sea",
+   "array": "seas",
+   "oldName": "Sea of Death",
+   "newName": "Gaelmael",
+   "language": "aenoran",
+   "meaning": "grey water",
+   "reason": "the Aenoran name of the dossiers; \"Sea of Death\" collided with the Ember waters",
+   "source": "dark_lands.md, middle_lands.md"
+  },
+  {
+   "id": "sea_deaths_sea",
+   "array": "seas",
+   "oldName": "Sea of Deaths",
+   "newName": "Vehmial",
+   "language": "mirolic",
+   "meaning": "the west water",
+   "reason": "collided with the Sea of Death and the Dead's Sea",
+   "source": "ember_lands.md water table"
+  },
+  {
+   "id": "sea_demonic_sea",
+   "array": "seas",
+   "oldName": "Demonic Sea",
+   "newName": "Veshir",
+   "language": "infernal",
+   "meaning": "ash water",
+   "reason": "repetitive with the realm names",
+   "source": "ember_lands.md water table"
+  },
+  {
+   "id": "sea_dolon_left_sea",
+   "array": "seas",
+   "oldName": "The Left Sea of Dolon",
+   "newName": "Sea of Dolon",
+   "language": null,
+   "meaning": null,
+   "reason": "the dossier's single name",
+   "source": "dark_lands.md seas"
+  },
+  {
+   "id": "sea_dun_sea",
+   "array": "seas",
+   "oldName": "Dun Sea",
+   "newName": "Sea of Dobudo",
+   "language": null,
+   "meaning": null,
+   "reason": "\"Dun\" means dark: it shared its meaning with the Sea of Darkness (R-13); named after Dobudo, the Dun port on its shore",
+   "source": "geography; dark_lands.md settlements (Dobudo, on the Dun Sea)"
+  },
+  {
+   "id": "sea_frozen_ocean",
+   "array": "seas",
+   "oldName": "The Frozen Ocean",
+   "newName": "The Frozen Sea",
+   "language": null,
+   "meaning": null,
+   "reason": "no water is an Ocean (owner); the drawn name otherwise kept",
+   "source": "cold_lands.md seas"
+  },
+  {
+   "id": "sea_gold_wides",
+   "array": "seas",
+   "oldName": "Gold Wides",
+   "newName": "The Goldoroth Wides",
+   "language": null,
+   "meaning": null,
+   "reason": "\"Gold\" is a name of light beside the dark waters and the Ember Lands; the drawn \"Wides\" kept, named for the Goldoroth shore it lies off",
+   "source": "geography; dark_lands.md seas"
+  },
+  {
+   "id": "sea_ihuy_seas",
+   "array": "seas",
+   "oldName": "Ihuy Seas",
+   "newName": "The Ihuj Sea",
+   "language": null,
+   "meaning": null,
+   "reason": "one water, one singular name; the realm is spelled Ihuj (owner, via the lead, 27 November 2026)",
+   "source": "lands_of_the_sun.md water"
+  },
+  {
+   "id": "sea_kradlon_ocean",
+   "array": "seas",
+   "oldName": "Kradlon Ocean",
+   "newName": "Kradlon Sea",
+   "language": null,
+   "meaning": null,
+   "reason": "no water is an Ocean (owner)",
+   "source": "west_lands.md seas"
+  },
+  {
+   "id": "sea_leren_ocean",
+   "array": "seas",
+   "oldName": "Leren Ocean",
+   "newName": "Leren Sea",
+   "language": null,
+   "meaning": null,
+   "reason": "no water is an Ocean (owner)",
+   "source": "middle_lands.md, north_lands.md"
+  },
+  {
+   "id": "sea_leviathan_sea",
+   "array": "seas",
+   "oldName": "Great Sea of the Leviathan",
+   "newName": "Londolo",
+   "language": null,
+   "meaning": null,
+   "reason": "the Leviathan is a name of real myth; the drawn Londolo kept",
+   "source": "north_lands.md seas [OD]; cold_lands.md"
+  },
+  {
+   "id": "sea_light_seas",
+   "array": "seas",
+   "oldName": "The Seas of Light",
+   "newName": "Sala Aila",
+   "language": "sunhot",
+   "meaning": "the bright sea",
+   "reason": "the dossier's Sunhot form; its Common Speech \"Bright Sea\" shares the meaning of the vault's Sea of Gods (R-13)",
+   "source": "lands_of_the_sun.md water"
+  },
+  {
+   "id": "sea_magical_ocean",
+   "array": "seas",
+   "oldName": "The Magical Ocean",
+   "newName": "The Rift Sea",
+   "language": null,
+   "meaning": null,
+   "reason": "owner answer 101 of 21 November 2026: the long sea is the Rift Sea in every speech, chart and map label; the drawn \"The Magical Ocean\" is retired",
+   "source": "docs/specs/owner_answers_20261121.md; east_lands.md, magical_lands.md water tables"
+  },
+  {
+   "id": "sea_onp_ocean",
+   "array": "seas",
+   "oldName": "Onp Ocean",
+   "newName": "Onp",
+   "language": null,
+   "meaning": null,
+   "reason": "no water is an Ocean (owner)",
+   "source": "north_lands.md seas"
+  },
+  {
+   "id": "sea_pandar_frozen_seas",
+   "array": "seas",
+   "oldName": "Pandar, the Frozen Seas",
+   "newName": "Pandar",
+   "language": null,
+   "meaning": null,
+   "reason": "\"Frozen Seas\" beside the Frozen Sea names one water twice",
+   "source": "cold_lands.md seas (single name Pandar)"
+  },
+  {
+   "id": "sea_peace_ocean",
+   "array": "seas",
+   "oldName": "Ocean of Peace",
+   "newName": "Nesmael",
+   "language": "aenoran",
+   "meaning": "south sea (nes + mael)",
+   "reason": "no water is an Ocean (owner); \"Ocean of Peace\" contradicted the storm belt and the Ember waters beside it (R-13); the Aenoran name of the pilgrim road south",
+   "source": "geography; languages.json aenoran elements"
+  },
+  {
+   "id": "sea_pupor_ocean",
+   "array": "seas",
+   "oldName": "Pupor Ocean",
+   "newName": "Pupor Sea",
+   "language": null,
+   "meaning": null,
+   "reason": "no water is an Ocean (owner); the vault name Pupor kept",
+   "source": "tritons_islands.md seas; vault Aoaz and Its Regions"
+  },
+  {
+   "id": "sea_rim_ocean",
+   "array": "seas",
+   "oldName": "Rim Ocean",
+   "newName": "Rim Sea",
+   "language": null,
+   "meaning": null,
+   "reason": "no water is an Ocean (owner)",
+   "source": "middle_lands.md water table"
+  },
+  {
+   "id": "sea_santon_ocean",
+   "array": "seas",
+   "oldName": "Santon Ocean",
+   "newName": "Santon Sea",
+   "language": null,
+   "meaning": null,
+   "reason": "no water is an Ocean (owner)",
+   "source": "tritons_islands.md"
+  },
+  {
+   "id": "sea_sun_ocean",
+   "array": "seas",
+   "oldName": "Ocean of the Sun",
+   "newName": "Naam-Maqr",
+   "language": "noric",
+   "meaning": "west sea (naam + maqr)",
+   "reason": "no water is an Ocean (owner); \"of the Sun\" shared its meaning with the Sea of Gods (R-13); the Noric name of the desert coast",
+   "source": "geography; languages.json noric elements"
+  },
+  {
+   "id": "sea_tempest_reach",
+   "array": "seas",
+   "oldName": "The Tempest Reach",
+   "newName": "Zavrekir",
+   "language": "infernal",
+   "meaning": "storm water (zavrek + ir)",
+   "reason": "\"Tempest\" shared its meaning with the drawn Windy Seas (R-13); the Infernal name beside Veshir",
+   "source": "geography; languages.json infernal elements"
+  },
+  {
+   "id": "sea_tritons_ocean",
+   "array": "seas",
+   "oldName": "Triton's Ocean",
+   "newName": "Norrai Sea",
+   "language": "tritonic",
+   "meaning": null,
+   "reason": "the Tritonic name of the dossiers; no water is an Ocean (owner)",
+   "source": "cold_lands.md, tritons_islands.md, west_lands.md (Norrai)"
+  },
+  {
+   "id": "sea_zol_ocean",
+   "array": "seas",
+   "oldName": "Ocean of Zol",
+   "newName": "Kusmeel",
+   "language": null,
+   "meaning": null,
+   "reason": "owner decision of 24 October 2026: the sea of Zol's black islands is the Kusmeel; no water is an Ocean",
+   "source": "owner; east_lands.md water table"
+  },
+  {
+   "id": "site_adel",
+   "array": "sites",
+   "oldName": "Adel",
+   "newName": "Sanderz",
+   "language": "tritonic",
+   "meaning": null,
+   "reason": "the capital of Adel (ADE) in the reconciled roster",
+   "source": "roster ADE capital; tritons_islands.md realms table"
+  },
+  {
+   "id": "site_alerhia",
+   "array": "sites",
+   "oldName": "Alerhia",
+   "newName": "Porrenva",
+   "language": "alerhic",
+   "meaning": null,
+   "reason": "the capital of Alerhia (ALR) in the reconciled roster",
+   "source": "roster ALR capital; east_lands.md realms table"
+  },
+  {
+   "id": "site_andos_enda",
+   "array": "sites",
+   "oldName": "Andos Enda",
+   "newName": "Enliras",
+   "language": "sylvan",
+   "meaning": null,
+   "reason": "the capital of Andos Enda (ANE) in the reconciled roster",
+   "source": "roster ANE capital; magical_lands.md realms table"
+  },
+  {
+   "id": "site_asgard",
+   "array": "sites",
+   "oldName": "Asgard",
+   "newName": "Borrak",
+   "language": "aenoran",
+   "meaning": null,
+   "reason": "the capital of Aenoro (ORH) in the reconciled roster; Asgard is a name of Norse myth",
+   "source": "roster ORH capital; middle_lands.md realms table; middle_lands.md section 2.8; roster Orohaf"
+  },
+  {
+   "id": "site_avalon",
+   "array": "sites",
+   "oldName": "Avalon",
+   "newName": "Pordoce",
+   "language": "alerhic",
+   "meaning": null,
+   "reason": "the capital of Rhachia (RHA) in the reconciled roster; Avalon is a name of real myth",
+   "source": "roster RHA capital; east_lands.md realms table; east_lands.md renamed labels; roster Rhachia"
+  },
+  {
+   "id": "site_bordon",
+   "array": "sites",
+   "oldName": "Bordon",
+   "newName": "Zubudor",
+   "language": "orcish",
+   "meaning": null,
+   "reason": "the capital of Bordon (BOR) in the reconciled roster",
+   "source": "roster BOR capital; dark_lands.md realms table"
+  },
+  {
+   "id": "site_demon_dolon",
+   "array": "sites",
+   "oldName": "Demon and Dolon",
+   "newName": "Unzeky",
+   "language": "infernal",
+   "meaning": null,
+   "reason": "the capital of Dolon (DLN) in the reconciled roster",
+   "source": "roster DLN capital; ember_lands.md realms table"
+  },
+  {
+   "id": "site_dragon_mountain",
+   "array": "sites",
+   "oldName": "Dragon Mountain",
+   "newName": "Thoriveniel",
+   "language": "sylvan",
+   "meaning": null,
+   "reason": "the capital of Yavieth (YAV) in the reconciled roster",
+   "source": "roster YAV capital; magical_lands.md realms table"
+  },
+  {
+   "id": "site_drak",
+   "array": "sites",
+   "oldName": "Drak",
+   "newName": "Castronuro",
+   "language": "stabilic",
+   "meaning": null,
+   "reason": "the capital of Drak (DRA) in the reconciled roster",
+   "source": "roster DRA capital; east_lands.md realms table"
+  },
+  {
+   "id": "site_dreson",
+   "array": "sites",
+   "oldName": "Dreson",
+   "newName": "Dolido",
+   "language": "orcish",
+   "meaning": null,
+   "reason": "the capital of Dreson (DRE) in the reconciled roster",
+   "source": "roster DRE capital; dark_lands.md realms table"
+  },
+  {
+   "id": "site_dulundur",
+   "array": "sites",
+   "oldName": "Dulundur",
+   "newName": "Lesderle",
+   "language": "orcish",
+   "meaning": null,
+   "reason": "the capital of Dulundur (DUL) in the reconciled roster",
+   "source": "roster DUL capital; dark_lands.md realms table"
+  },
+  {
+   "id": "site_eekedor",
+   "array": "sites",
+   "oldName": "Eekedor",
+   "newName": "Viktara",
+   "language": "leren",
+   "meaning": null,
+   "reason": "the capital of Eekedor (EEK) in the reconciled roster",
+   "source": "roster EEK capital; north_lands.md realms table"
+  },
+  {
+   "id": "site_elvana",
+   "array": "sites",
+   "oldName": "Elvana",
+   "newName": "Googavis",
+   "language": "sunhot",
+   "meaning": null,
+   "reason": "the capital of Elvana (ELV) in the reconciled roster",
+   "source": "roster ELV capital; islands_of_the_south.md realms table"
+  },
+  {
+   "id": "site_enhis_is_rond",
+   "array": "sites",
+   "oldName": "Enhis Is Rond",
+   "newName": "Suyowan",
+   "language": "yonic",
+   "meaning": null,
+   "reason": "the capital of Enhis Is Rond (ENH) in the reconciled roster",
+   "source": "roster ENH capital; islands_of_the_south.md realms table"
+  },
+  {
+   "id": "site_gala",
+   "array": "sites",
+   "oldName": "Gala",
+   "newName": "Sodoli",
+   "language": "galic",
+   "meaning": null,
+   "reason": "the capital of Gala (GAA) in the reconciled roster",
+   "source": "roster GAA capital; lands_of_the_sun.md realms table"
+  },
+  {
+   "id": "site_girdon",
+   "array": "sites",
+   "oldName": "Girdon",
+   "newName": "Arligon",
+   "language": "gunwaithic",
+   "meaning": null,
+   "reason": "the capital of Girdon (GIR) in the reconciled roster",
+   "source": "roster GIR capital; west_lands.md realms table"
+  },
+  {
+   "id": "site_godland",
+   "array": "sites",
+   "oldName": "Godland",
+   "newName": "Wefolen",
+   "language": "sunhot",
+   "meaning": null,
+   "reason": "the capital of Tor Luni (TOR) in the reconciled roster; a name of real religion",
+   "source": "roster TOR capital; lands_of_the_sun.md realms table; lands_of_the_sun.md renamed labels; roster Tor Luni"
+  },
+  {
+   "id": "site_gondolin",
+   "array": "sites",
+   "oldName": "Gondolin",
+   "newName": "Duum-Saah",
+   "language": "noric",
+   "meaning": null,
+   "reason": "the capital of Naamis (NAA) in the reconciled roster; Gondolin is a name from other fiction",
+   "source": "roster NAA capital; east_lands.md realms table; east_lands.md renamed labels; roster Naamis"
+  },
+  {
+   "id": "site_great_lake_port_1",
+   "array": "sites",
+   "oldName": "Great Lake port (west shore)",
+   "newName": "Grafas",
+   "language": "aenoran",
+   "meaning": "grey ford",
+   "reason": "a port needs a name, not a description",
+   "source": "middle_lands.md settlements"
+  },
+  {
+   "id": "site_great_lake_port_2",
+   "array": "sites",
+   "oldName": "Great Lake port (north shore)",
+   "newName": "Borepar",
+   "language": "aenoran",
+   "meaning": "north lake (bore + par)",
+   "reason": "a port needs a name; the dossier's \"Parim\" is the capital beside it",
+   "source": "geography; middle_lands.md settlements"
+  },
+  {
+   "id": "site_great_lake_port_3",
+   "array": "sites",
+   "oldName": "Great Lake port (east shore)",
+   "newName": "Silesire",
+   "language": "aenoran",
+   "meaning": null,
+   "reason": "a port needs a name, not a description",
+   "source": "middle_lands.md settlements"
+  },
+  {
+   "id": "site_great_lake_port_4",
+   "array": "sites",
+   "oldName": "Great Lake port (south shore)",
+   "newName": "Dolepar",
+   "language": "aenoran",
+   "meaning": null,
+   "reason": "a port needs a name, not a description",
+   "source": "middle_lands.md settlements"
+  },
+  {
+   "id": "site_great_wall_lunhrim_fort",
+   "array": "sites",
+   "oldName": "Lunhrim Fortress",
+   "newName": "Hrakkerm",
+   "language": "dwarvish",
+   "meaning": null,
+   "reason": "the capital of Kunhrim (KUN) in the reconciled roster",
+   "source": "roster KUN capital; middle_lands.md realms table"
+  },
+  {
+   "id": "site_great_wall_north_fort",
+   "array": "sites",
+   "oldName": "North Wall Fort (Organ)",
+   "newName": "Organ Wall Fortress",
+   "language": null,
+   "meaning": null,
+   "reason": "no brackets; the fortress at the Organ end of the Great Wall",
+   "source": "geography"
+  },
+  {
+   "id": "site_gunwaith",
+   "array": "sites",
+   "oldName": "Gunwaith",
+   "newName": "Bulligon",
+   "language": "gunwaithic",
+   "meaning": null,
+   "reason": "the capital of Gunwyn (GNW) in the reconciled roster; no \"-waith\" names (owner)",
+   "source": "roster GNW capital; west_lands.md realms table; west_lands.md realms; roster Gunwyn"
+  },
+  {
+   "id": "site_heaven",
+   "array": "sites",
+   "oldName": "Heaven",
+   "newName": "Sudoni",
+   "language": "sunhot",
+   "meaning": null,
+   "reason": "the capital of Yeni Alang (YEN) in the reconciled roster; a name of real religion",
+   "source": "roster YEN capital; lands_of_the_sun.md realms table; lands_of_the_sun.md renamed labels; roster Yeni Alang"
+  },
+  {
+   "id": "site_hengyang",
+   "array": "sites",
+   "oldName": "Hengyang",
+   "newName": "Ossi Luni",
+   "language": "sunhot",
+   "meaning": null,
+   "reason": "Hengyang is a real city",
+   "source": "lands_of_the_sun.md renamed labels"
+  },
+  {
+   "id": "site_herez",
+   "array": "sites",
+   "oldName": "Herez",
+   "newName": "Hugomon",
+   "language": "aenoran",
+   "meaning": null,
+   "reason": "the capital of Herez (HER) in the reconciled roster",
+   "source": "roster HER capital; middle_lands.md realms table"
+  },
+  {
+   "id": "site_herrodon",
+   "array": "sites",
+   "oldName": "Herrodon",
+   "newName": "Verozo",
+   "language": "sylvan",
+   "meaning": null,
+   "reason": "the capital of Herrodon (HRR) in the reconciled roster",
+   "source": "roster HRR capital; magical_lands.md realms table"
+  },
+  {
+   "id": "site_hiloron",
+   "array": "sites",
+   "oldName": "Hiloron",
+   "newName": "Torunalos",
+   "language": "gigantic",
+   "meaning": null,
+   "reason": "the capital of Hirolon (HIR) in the reconciled roster; the giants' realm is Hirolon (R-22)",
+   "source": "roster HIR capital; middle_lands.md realms table; hirolon.md; roster Hirolon"
+  },
+  {
+   "id": "site_horidor",
+   "array": "sites",
+   "oldName": "Horidor",
+   "newName": "Ollondo",
+   "language": "coldic",
+   "meaning": null,
+   "reason": "the capital of Horidor (HOR) in the reconciled roster",
+   "source": "roster HOR capital; cold_lands.md realms table"
+  },
+  {
+   "id": "site_howan",
+   "array": "sites",
+   "oldName": "Howan",
+   "newName": "Lamowan",
+   "language": "yonic",
+   "meaning": null,
+   "reason": "the capital of Howan (HWN) in the reconciled roster",
+   "source": "roster HWN capital; islands_of_the_south.md realms table"
+  },
+  {
+   "id": "site_hunhun",
+   "array": "sites",
+   "oldName": "Hunhun",
+   "newName": "Ulrono",
+   "language": "aenoran",
+   "meaning": null,
+   "reason": "the capital of Hunhun (HNH) in the reconciled roster",
+   "source": "roster HNH capital; middle_lands.md realms table"
+  },
+  {
+   "id": "site_igara",
+   "array": "sites",
+   "oldName": "Igara",
+   "newName": "Repgin",
+   "language": "sunhot",
+   "meaning": null,
+   "reason": "the capital of Igara (IGA) in the reconciled roster",
+   "source": "roster IGA capital; lands_of_the_sun.md realms table"
+  },
+  {
+   "id": "site_isengard",
+   "array": "sites",
+   "oldName": "Isengard",
+   "newName": "Minnolomak",
+   "language": "coldic",
+   "meaning": null,
+   "reason": "the capital of Melkgard (MLK) in the reconciled roster; Isengard is a name from other fiction",
+   "source": "roster MLK capital; cold_lands.md realms table; cold_lands.md realms; roster Melkgard"
+  },
+  {
+   "id": "site_kilinti",
+   "array": "sites",
+   "oldName": "Kilinti",
+   "newName": "Ollolor",
+   "language": "longspeech",
+   "meaning": null,
+   "reason": "the capital of Kilinti (KIL) in the reconciled roster",
+   "source": "roster KIL capital; middle_lands.md realms table"
+  },
+  {
+   "id": "site_kingson",
+   "array": "sites",
+   "oldName": "Kingson",
+   "newName": "Deolofson",
+   "language": "aenoran",
+   "meaning": null,
+   "reason": "the capital of Kingson (KIN) in the reconciled roster",
+   "source": "roster KIN capital; magical_lands.md realms table"
+  },
+  {
+   "id": "site_konori",
+   "array": "sites",
+   "oldName": "Konori",
+   "newName": "Arrovez",
+   "language": "aenoran",
+   "meaning": null,
+   "reason": "the capital of Konori (KON) in the reconciled roster",
+   "source": "roster KON capital; middle_lands.md realms table"
+  },
+  {
+   "id": "site_kradlon",
+   "array": "sites",
+   "oldName": "Kradlon",
+   "newName": "Bolbin",
+   "language": "gunwaithic",
+   "meaning": null,
+   "reason": "the capital of Kradlon (KRA) in the reconciled roster",
+   "source": "roster KRA capital; west_lands.md realms table"
+  },
+  {
+   "id": "site_magical_forest",
+   "array": "sites",
+   "oldName": "Magical Forest",
+   "newName": "Lyrion",
+   "language": "sylvan",
+   "meaning": null,
+   "reason": "the capital of Magical Forest (MAG) in the reconciled roster",
+   "source": "roster MAG capital; magical_lands.md realms table"
+  },
+  {
+   "id": "site_miaed",
+   "array": "sites",
+   "oldName": "Miaed",
+   "newName": "Erdozan",
+   "language": "alerhic",
+   "meaning": null,
+   "reason": "the capital of Miaed (MIE) in the reconciled roster",
+   "source": "roster MIE capital; east_lands.md realms table"
+  },
+  {
+   "id": "site_mirolon",
+   "array": "sites",
+   "oldName": "Mirolon",
+   "newName": "Miherta",
+   "language": "mirolic",
+   "meaning": null,
+   "reason": "the capital of Mirolon (MIR) in the reconciled roster",
+   "source": "roster MIR capital; magical_lands.md realms table"
+  },
+  {
+   "id": "site_mora",
+   "array": "sites",
+   "oldName": "Mora",
+   "newName": "Gonnois",
+   "language": "alerhic",
+   "meaning": null,
+   "reason": "the capital of Mora (MOA) in the reconciled roster",
+   "source": "roster MOA capital; east_lands.md realms table"
+  },
+  {
+   "id": "site_nan",
+   "array": "sites",
+   "oldName": "Nan",
+   "newName": "Larorun",
+   "language": "mirolic",
+   "meaning": null,
+   "reason": "the capital of Nan (NAN) in the reconciled roster",
+   "source": "roster NAN capital; ember_lands.md realms table"
+  },
+  {
+   "id": "site_nara",
+   "array": "sites",
+   "oldName": "Nara",
+   "newName": "Riwang",
+   "language": "yonic",
+   "meaning": null,
+   "reason": "the capital of Nara (NAR) in the reconciled roster",
+   "source": "roster NAR capital; islands_of_the_south.md realms table"
+  },
+  {
+   "id": "site_nether",
+   "array": "sites",
+   "oldName": "The Nether",
+   "newName": "Zarath-Nazur",
+   "language": "infernal",
+   "meaning": null,
+   "reason": "the capital of Nether (NET) in the reconciled roster",
+   "source": "roster NET capital; ember_lands.md realms table"
+  },
+  {
+   "id": "site_nezer",
+   "array": "sites",
+   "oldName": "Nezer",
+   "newName": "Gelroze",
+   "language": "infernal",
+   "meaning": null,
+   "reason": "the capital of Nezer (NEZ) in the reconciled roster",
+   "source": "roster NEZ capital; ember_lands.md realms table"
+  },
+  {
+   "id": "site_nolorim",
+   "array": "sites",
+   "oldName": "Nolorim",
+   "newName": "Ennaton",
+   "language": "sylvan",
+   "meaning": null,
+   "reason": "the capital of Nolorim (NLR) in the reconciled roster",
+   "source": "roster NLR capital; magical_lands.md realms table"
+  },
+  {
+   "id": "site_nondondor",
+   "array": "sites",
+   "oldName": "Nondondor",
+   "newName": "Kudaini",
+   "language": "tritonic",
+   "meaning": null,
+   "reason": "the capital of Nondondor (NND) in the reconciled roster",
+   "source": "roster NND capital; tritons_islands.md realms table"
+  },
+  {
+   "id": "site_noris",
+   "array": "sites",
+   "oldName": "Noris",
+   "newName": "Furvior",
+   "language": "noric",
+   "meaning": null,
+   "reason": "the capital of Noris (NRS) in the reconciled roster",
+   "source": "roster NRS capital; east_lands.md realms table"
+  },
+  {
+   "id": "site_ostoroth",
+   "array": "sites",
+   "oldName": "Ostoroth",
+   "newName": "Ohitus",
+   "language": "alerhic",
+   "meaning": null,
+   "reason": "the capital of Ostoroth (OST) in the reconciled roster",
+   "source": "roster OST capital; east_lands.md realms table"
+  },
+  {
+   "id": "site_pollos",
+   "array": "sites",
+   "oldName": "Pollos",
+   "newName": "Havnai",
+   "language": "tritonic",
+   "meaning": null,
+   "reason": "the capital of Pollos (PLL) in the reconciled roster",
+   "source": "roster PLL capital; tritons_islands.md realms table"
+  },
+  {
+   "id": "site_raerby",
+   "array": "sites",
+   "oldName": "Raerby",
+   "newName": "Ese",
+   "language": "tritonic",
+   "meaning": null,
+   "reason": "the capital of Raerby (RAE) in the reconciled roster",
+   "source": "roster RAE capital; tritons_islands.md realms table"
+  },
+  {
+   "id": "site_ren",
+   "array": "sites",
+   "oldName": "R'en",
+   "newName": "Farnardur",
+   "language": "leren",
+   "meaning": null,
+   "reason": "the capital of R'en (REN) in the reconciled roster",
+   "source": "roster REN capital; north_lands.md realms table"
+  },
+  {
+   "id": "site_safeton",
+   "array": "sites",
+   "oldName": "Safeton",
+   "newName": "Nimehaf",
+   "language": "aenoran",
+   "meaning": null,
+   "reason": "the capital of Safeton (SFT) in the reconciled roster",
+   "source": "roster SFT capital; middle_lands.md realms table"
+  },
+  {
+   "id": "site_selen",
+   "array": "sites",
+   "oldName": "Selen",
+   "newName": "Hifeco",
+   "language": "aenoran",
+   "meaning": null,
+   "reason": "the capital of Selen (SEL) in the reconciled roster",
+   "source": "roster SEL capital; middle_lands.md realms table"
+  },
+  {
+   "id": "site_varnondor_staging",
+   "array": "sites",
+   "oldName": "Varnondor staging port",
+   "newName": "Varlibo",
+   "language": "gunwaithic",
+   "meaning": null,
+   "reason": "the capital of Varnondor (VRN) in the reconciled roster",
+   "source": "roster VRN capital; west_lands.md realms table"
+  },
+  {
+   "id": "site_verde",
+   "array": "sites",
+   "oldName": "Verde",
+   "newName": "Pelo Tamo",
+   "language": "yonic",
+   "meaning": null,
+   "reason": "the capital of Verde (VER) in the reconciled roster",
+   "source": "roster VER capital; islands_of_the_south.md realms table"
+  },
+  {
+   "id": "site_worshipdom_valleys",
+   "array": "sites",
+   "oldName": "The Three Valleys",
+   "newName": "Lenlakron",
+   "language": "aenoran",
+   "meaning": null,
+   "reason": "the capital of Worshipdom (WOR) in the reconciled roster",
+   "source": "roster WOR capital; magical_lands.md realms table"
+  },
+  {
+   "id": "site_yeldenne_landing",
+   "array": "sites",
+   "oldName": "The Landing below Mp'E",
+   "newName": "Simoto",
+   "language": "coldic",
+   "meaning": null,
+   "reason": "Yeldenne is a town in Pertolor's land, not a realm (owner K56), so its landing is no capital; the town keeps its name Simoto",
+   "source": "roster Pertolor (K56); cold_lands.md Pertolor"
+  },
+  {
+   "id": "strait_aenor_isle",
+   "array": "straits",
+   "oldName": "Asgard Sound",
+   "newName": "The Inner Sea",
+   "language": null,
+   "meaning": null,
+   "reason": "Asgard is a name of Norse myth; the drawn \"Inner Seas\" of the Aenor Isle sheet",
+   "source": "middle_lands.md water table"
+  },
+  {
+   "id": "strait_leren_mouth",
+   "array": "straits",
+   "oldName": "Mouth of the Leren Ocean",
+   "newName": "Leren Mouth",
+   "language": null,
+   "meaning": null,
+   "reason": "no water is an Ocean (owner)",
+   "source": "north_lands.md straits"
+  },
+  {
+   "id": "volcano_argon",
+   "array": "volcanoes",
+   "oldName": "Mount Argon",
+   "newName": "Mount Argul",
+   "language": null,
+   "meaning": null,
+   "reason": "argon is a chemical element; the owner chose Mount Argul (K48)",
+   "source": "owner (K48); east_lands.md relief"
+  },
+  {
+   "id": "volcano_avalon",
+   "array": "volcanoes",
+   "oldName": "Avalon Fires",
+   "newName": "The Rhachia Fires",
+   "language": "alerhic",
+   "meaning": null,
+   "reason": "Avalon is a name of real myth",
+   "source": "east_lands.md renamed labels; roster Rhachia"
+  },
+  {
+   "id": "volcano_good_2",
+   "array": "volcanoes",
+   "oldName": "Good Volcanoes (second cone)",
+   "newName": "Uelo Ruang",
+   "language": "sunhot",
+   "meaning": "root island",
+   "reason": "no brackets; the second of the two Good Volcanoes takes a name of its own",
+   "source": "geography",
+   "generated": "tools/content/modules/names.mjs placeNames, current layer"
+  }
+ ]
+}

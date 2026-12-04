@@ -1,0 +1,586 @@
+{
+  "asset_id": "flags_v3.SNT_council",
+  "family": "flag",
+  "generated_at": "2026-11-28T14:05:47Z",
+  "last_install": {
+    "approval_id": "apr-7ce63945c16fc2fe",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/SNT_council.tga",
+        "pixels_sha256": "858f7cefcc82f5df254a5e5a500ac31d5b01e1e3e54aa987621af1223948ce8a",
+        "sha256": "1493cabed2c57ea5480521d790ea984f6035b74dd78d638c141f6b15d979489e"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/SNT_council.tga",
+        "pixels_sha256": "524e6090899c54c06a40023c3416bf58da470f4a12ef2b8bbb07c21d87687e3b",
+        "sha256": "813f2fbe4424896a6e744eb8cd0852070d6da5596f340e7860aad5429f5123d2"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/SNT_council.tga",
+        "pixels_sha256": "307c33a35fbeb30a15147520173f0a783fe55bfe656f173aaf8584be74514518",
+        "sha256": "9bf9a46378cee17a08a5f3c49f22d650f632c040d8c069102555ec25e1c5830d"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.SNT_democratic-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.SNT_council",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "62619a251f5396717a978213f98396e3855dffc3bbd1fde6ff23bdfdfacbe0b9",
+        "plan_id": "plan-62619a251f539671",
+        "provider": "chatgpt_login"
+      },
+      "hash": "23f624c6b97e84955777239d613dfbc11e24c0da6859eeaed13d785d3cf0ecef",
+      "kind": "plan_created",
+      "prev": "57ffb3b63210c232573a6278dcd0dc63ed5c787e81f23d8bde7d18e4e85af982",
+      "seq": 31825,
+      "ts": "2026-11-27T17:41:12Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.SNT_council",
+      "data": {
+        "asset_id": "flags_v3.SNT_council",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-SNT_democratic-v1",
+        "job_id": "job-bd3e3189d753",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Light flag of Santon, a realm of Corsair lords of the Isles, painted in the manner of Barbary corsair and Mediterranean galley flags (16th century). Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. Paint flat, even colours exactly as named, edge to edge: no glow, halo, light rays or vignette, no darkening toward the edges, and no black where the flag names another colour. The flag:Sea-slate blue field with a broad gold border; at the centre a great gold eight-point star above two crossed rust-red ransom blades..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "ea1101924034a63c6f18237e0a923e67ae162f5a2da2db1d221843da2e3ba168",
+        "template": {
+          "asset": "SNT_council",
+          "asset_id": "flags_v3.SNT_council",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-SNT_democratic-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "62619a251f5396717a978213f98396e3855dffc3bbd1fde6ff23bdfdfacbe0b9",
+          "plan_id": "plan-62619a251f539671",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "13394ce10df58942ac2adca48dbbc1ef0c9140e5e7f9861c8305ffbee7db683f",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_13r.jpg",
+              "role": "style_anchor",
+              "sha256": "0b9a3db47dd9a21ef9f4da8e7edb4ca0e9c43207f5f6b02271f4d42a038db2e1"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_2v.jpg",
+              "role": "style_anchor",
+              "sha256": "13fc07304f404125e456242500ac4f0ecd0c70f756cf2606eebde457a95c544f"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_6v.jpg",
+              "role": "style_anchor",
+              "sha256": "de89660f40286a39b6bb2be5b8498d423fe5c7a4aa258a8a1b2871efb4c1fb1c"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_9v.jpg",
+              "role": "style_anchor",
+              "sha256": "66bb5b41c04080ed69f12ea59152f771571d8a8e4dad1ee59c2fba96359d43fa"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_16v.jpg",
+              "role": "style_anchor",
+              "sha256": "97a0dd85b5f872c14d2a876a67156759124727255969959aa3f655fd91f2f6ad"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_36v.jpg",
+              "role": "style_anchor",
+              "sha256": "fb9cc27e60f03dc73b22640a6a71944301ee487055e0e29ab86f8ce9769f688d"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_43v.jpg",
+              "role": "style_anchor",
+              "sha256": "3464f78e2fc7a778dd64adb734a495cb715989daf131ecfa47a2cc7f71cd7feb"
+            }
+          ],
+          "request_hash": "ea1101924034a63c6f18237e0a923e67ae162f5a2da2db1d221843da2e3ba168",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "963c6dd474defaa86e3cc1f0c7c4c4fec3543cc099f9102babcb3015659edc1f",
+      "kind": "job_intent",
+      "prev": "05d3083789a0068731d885c5aab3f25856b869fc933765fb6484938a3acfafec",
+      "seq": 31827,
+      "ts": "2026-11-27T17:41:14Z"
+    },
+    {
+      "artifact_id": "flags_v3.SNT_democratic-v1",
+      "asset_id": "flags_v3.SNT_council",
+      "data": {
+        "asset": "SNT_council",
+        "asset_id": "flags_v3.SNT_council",
+        "candidate_id": "flags_v3.SNT_democratic-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": true,
+        "idempotency_key": "flags_v3-SNT_democratic-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1586x992; image quality: medium; image background: transparent; image output_format: png; revised prompt: Create exactly one Hearts of Iron IV-style national flag for a medieval-fantasy strategy game, as a full wide rectangle, ratio about 1.6:1, perfectly flat and straight-on, filling the entire image edge to edge. No background beyond the flag, no pole, border frame, folds, perspective, shadow, texture, lettering, or extra symbols. Flag design: a solid sea-slate blue field, a broad rich gold border inset from edges (simple broad heraldic band, four sides, crisp and even). In the center place a large bright gold eight-point star above two crossed rust-red ransom blades. The star should be unmistakably eight-pointed, heraldic and hand-drawn with lively slightly varying outlines; the crossed blades are large, readable, stylized curved medieval ransom sabres with simple hilts, rust red, crossed in an X beneath the star. Keep the star and crossed blades clear and distinct, balanced and large enough to read at tiny icon size. Paint in the manner of a 16th-century Mediterranean / Barbary corsair banner and medieval manuscript roll of arms: bold flat saturated colors, slightly hand-drawn irregular ink outlines of varying weight, heraldic stylization, limited delicate painted modeling, no modern vector look. Colors must remain flat and vivid: sea-slate blue field, gold border and star, rust-red blades, dark outline only where needed. No glow, rays, halo, vignette, edge darkening, black patches, grey ground, gaps or holes. Entire rectangle colored edge-to-edge.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/SNT_democratic-v1.png",
+        "pixels_sha256": "ccced09a823ae0f592de33f27459cd322fbde2989a7bcf7a4e23a365e04d7274",
+        "plan_hash": "62619a251f5396717a978213f98396e3855dffc3bbd1fde6ff23bdfdfacbe0b9",
+        "plan_id": "plan-62619a251f539671",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "13394ce10df58942ac2adca48dbbc1ef0c9140e5e7f9861c8305ffbee7db683f",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_02b849052075d1e9016b09c0bb427c87d2b7c662bf5cdaadb8",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_13r.jpg",
+            "role": "style_anchor",
+            "sha256": "0b9a3db47dd9a21ef9f4da8e7edb4ca0e9c43207f5f6b02271f4d42a038db2e1"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_2v.jpg",
+            "role": "style_anchor",
+            "sha256": "13fc07304f404125e456242500ac4f0ecd0c70f756cf2606eebde457a95c544f"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_6v.jpg",
+            "role": "style_anchor",
+            "sha256": "de89660f40286a39b6bb2be5b8498d423fe5c7a4aa258a8a1b2871efb4c1fb1c"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_9v.jpg",
+            "role": "style_anchor",
+            "sha256": "66bb5b41c04080ed69f12ea59152f771571d8a8e4dad1ee59c2fba96359d43fa"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_16v.jpg",
+            "role": "style_anchor",
+            "sha256": "97a0dd85b5f872c14d2a876a67156759124727255969959aa3f655fd91f2f6ad"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_36v.jpg",
+            "role": "style_anchor",
+            "sha256": "fb9cc27e60f03dc73b22640a6a71944301ee487055e0e29ab86f8ce9769f688d"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/aenor_lake/banderia_prutenorum_43v.jpg",
+            "role": "style_anchor",
+            "sha256": "3464f78e2fc7a778dd64adb734a495cb715989daf131ecfa47a2cc7f71cd7feb"
+          }
+        ],
+        "request_hash": "ea1101924034a63c6f18237e0a923e67ae162f5a2da2db1d221843da2e3ba168",
+        "sha256": "bee7ceb232c9f92cdc407a34e8c65a346e8be0dcaa3c0e87b20902a68f80669a",
+        "size": [
+          1586,
+          992
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 6340,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 333,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 6673
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "35b777b013b9a903c02f30f1c12b8e30922148d857c8abac6d2a8edd2b5b2553",
+      "kind": "generated",
+      "prev": "b52749d5e3304c458195fa02ee3013d321d8a2520fff37b4f3d0e555e25cbc16",
+      "seq": 31914,
+      "ts": "2026-11-27T17:43:24Z"
+    },
+    {
+      "artifact_id": "flags_v3.SNT_democratic-v1",
+      "asset_id": "flags_v3.SNT_council",
+      "data": {
+        "candidate_id": "flags_v3.SNT_democratic-v1",
+        "job_id": "job-bd3e3189d753",
+        "outcome": "completed"
+      },
+      "hash": "f200cc71cb67977f93b5dc2609561b3d8a0c822eec875ca006cd775c906ca5a1",
+      "kind": "job_ended",
+      "prev": "35b777b013b9a903c02f30f1c12b8e30922148d857c8abac6d2a8edd2b5b2553",
+      "seq": 31915,
+      "ts": "2026-11-27T17:43:24Z"
+    },
+    {
+      "artifact_id": "flags_v3.SNT_democratic-v1-p1",
+      "asset_id": "flags_v3.SNT_council",
+      "data": {
+        "artifact_id": "flags_v3.SNT_democratic-v1-p1",
+        "asset_id": "flags_v3.SNT_council",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/SNT_democratic-v1-p1_medium.png",
+            "pixels_sha256": "524e6090899c54c06a40023c3416bf58da470f4a12ef2b8bbb07c21d87687e3b",
+            "sha256": "2a072f1d15883a4d75ff50783cdcde4ac1d0217c4e2e21f032b9e1d12638f22d",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/SNT_democratic-v1-p1_small.png",
+            "pixels_sha256": "307c33a35fbeb30a15147520173f0a783fe55bfe656f173aaf8584be74514518",
+            "sha256": "62dc9598f58097ce9d314fdb959a4f3506b957e79524bad99cc6ce78b6a40a4d",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/SNT_democratic-v1-p1.png",
+        "pixels_sha256": "858f7cefcc82f5df254a5e5a500ac31d5b01e1e3e54aa987621af1223948ce8a",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "e38dc9707eb4ef3b947e21e9a82baa2c98a3d765e0da370d4e96656d4892eca9",
+              "name": "flag_ladder",
+              "output_sha256": "858f7cefcc82f5df254a5e5a500ac31d5b01e1e3e54aa987621af1223948ce8a"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "d6a1614ad41329eefb6e87a9bbe75429b3a6ab6aeae4a2af18e84d937748f47d",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.SNT_democratic-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "ccced09a823ae0f592de33f27459cd322fbde2989a7bcf7a4e23a365e04d7274",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "e38dc9707eb4ef3b947e21e9a82baa2c98a3d765e0da370d4e96656d4892eca9",
+            "output_size": [
+              1586,
+              992
+            ]
+          }
+        ]
+      },
+      "hash": "fb67365792a96eb39af114f92587059f1e24427eda6372715e0f1de784e9796c",
+      "kind": "processed",
+      "prev": "e1ad6e3494b0bfadcd40f9ea3cb12133837abb928685c5c574d1f9aa3eaf4ad6",
+      "seq": 31918,
+      "ts": "2026-11-27T17:43:25Z"
+    },
+    {
+      "artifact_id": "flags_v3.SNT_democratic-v1-p1",
+      "asset_id": "flags_v3.SNT_council",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "hue_blue",
+                  "z": 2.109
+                },
+                {
+                  "dimension": "lab_b_std",
+                  "z": 1.586
+                },
+                {
+                  "dimension": "outline_presence",
+                  "z": -1.232
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 0.903
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 0.90, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "ebf063a142140188bd68b02b9fb7d8064d6a729aa935f1bcbf5efc205f94cd3b",
+        "status": "pass",
+        "target": "flags_v3.SNT_democratic-v1-p1",
+        "warnings": 0
+      },
+      "hash": "7391d06c8f6eed73b8e493ae8ee18f0aff9c79a64bfbe51fef324d765d02ae4c",
+      "kind": "validated",
+      "prev": "a5122760659a2e4285d15a44d558beaa3a331ee932048efc112940cc0999d0e5",
+      "seq": 31922,
+      "ts": "2026-11-27T17:43:31Z"
+    },
+    {
+      "artifact_id": "flags_v3.SNT_democratic-v1-p1",
+      "asset_id": "flags_v3.SNT_council",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "ebf063a142140188bd68b02b9fb7d8064d6a729aa935f1bcbf5efc205f94cd3b",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_SNT_democratic-v1-p1-preview-v1.png",
+        "sheet_sha256": "70c694bb091c6770c8816be06112961a2cfb0f642c69938f3298074c9b1b8865",
+        "target": "flags_v3.SNT_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "718503a5be04590ed5b11a7a77f49129b335efe2ccab5446ec4025d31855dfc0",
+      "kind": "previewed",
+      "prev": "086ce8170028671b3e87837aa1d1461a2bf2208597bae5541901a228ddb9a970",
+      "seq": 52673,
+      "ts": "2026-11-28T14:01:53Z"
+    },
+    {
+      "artifact_id": "flags_v3.SNT_democratic-v1-p1",
+      "asset_id": "flags_v3.SNT_council",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-7ce63945c16fc2fe",
+        "family": "flag",
+        "notes": "flags v3, page check passed at 82x52, 41x26 and 10x7",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "ebf063a142140188bd68b02b9fb7d8064d6a729aa935f1bcbf5efc205f94cd3b",
+        "target": "flags_v3.SNT_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "9d0be3687bae98532362908819a1c7a34b97925c35bdb8aeb8915f48d53da9d3",
+      "kind": "reviewed",
+      "prev": "718503a5be04590ed5b11a7a77f49129b335efe2ccab5446ec4025d31855dfc0",
+      "seq": 52674,
+      "ts": "2026-11-28T14:01:56Z"
+    },
+    {
+      "artifact_id": "flags_v3.SNT_democratic-v1-p1",
+      "asset_id": "flags_v3.SNT_council",
+      "data": {
+        "approval_id": "apr-7ce63945c16fc2fe",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/SNT_council.tga",
+            "pixels_sha256": "858f7cefcc82f5df254a5e5a500ac31d5b01e1e3e54aa987621af1223948ce8a",
+            "sha256": "1493cabed2c57ea5480521d790ea984f6035b74dd78d638c141f6b15d979489e"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/SNT_council.tga",
+            "pixels_sha256": "524e6090899c54c06a40023c3416bf58da470f4a12ef2b8bbb07c21d87687e3b",
+            "sha256": "813f2fbe4424896a6e744eb8cd0852070d6da5596f340e7860aad5429f5123d2"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/SNT_council.tga",
+            "pixels_sha256": "307c33a35fbeb30a15147520173f0a783fe55bfe656f173aaf8584be74514518",
+            "sha256": "9bf9a46378cee17a08a5f3c49f22d650f632c040d8c069102555ec25e1c5830d"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.SNT_democratic-v1-p1"
+      },
+      "hash": "29ff28bf78376ed1bcd9a4a5a42f7c8fdc238761f09eddbd9a276510faf15c93",
+      "kind": "installed",
+      "prev": "39c7e52a89c61ac39dbb9eb27b05a1cc2d2510d42705418b685568be43fa603b",
+      "seq": 52690,
+      "ts": "2026-11-28T14:05:47Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

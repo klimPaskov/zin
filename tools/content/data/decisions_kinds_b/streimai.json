@@ -1,0 +1,179 @@
+{
+  "tree": "shared_streimai",
+  "category": {
+    "id": "zin_kind_streimai_tide_tally",
+    "icon": "GFX_idea_zin_anchor_rope",
+    "priority": 5,
+    "name": "The Tide Tally",
+    "desc": "A post of black oak stands at the hall door, and every notch on it is a debt or a gift: a wreck claimed, a guide lent, a night the lower hall stood dry. The post shows [?zin_streimai_tally|0] marks of a possible [?zin_streimai_tally_cap|0]. With too few the halls lie bare, and with too many the sea comes to collect.",
+    "visible": [
+      "has_country_flag = zin_streimai_decisions_open"
+    ]
+  },
+  "loc": {
+    "zin_kind_streimai_tip_tally_mended": "The Tide Tally stands above 25.",
+    "zin_kind_streimai_tip_tally_rising": "The Tide Tally stands above 40.",
+    "zin_kind_streimai_tip_tally_high": "The Tide Tally stands above 60.",
+    "zin_kind_streimai_tip_wardens": "The Tally-Wardens have sat (Tide Halls).",
+    "zin_kind_streimai_tip_pilots_open": "The Guide-School has opened (Guides for Hire).",
+    "zin_kind_streimai_tip_slip_open": "The Weir and Slip have been built (Tide Halls).",
+    "zin_kind_streimai_tip_strand_or_ledger": "Strand-Right has been sworn (Wreck-Right) or the Stair-Ledger is kept (Guides for Hire).",
+    "zin_kind_streimai_tip_no_ill_name": "No ill name lies on the halls at sea.",
+    "zin_kind_streimai_tip_hall_dry": "The lower hall has not flooded in the last 140 days.",
+    "zin_kind_streimai_tip_no_pilot_abroad": "No guide of the stair is abroad.",
+    "zin_kind_streimai_walk_rested_tt": "The walkers have rested since the last walk.",
+    "zin_kind_streimai_pay_rested_tt": "The sea has not been paid in the last season.",
+    "zin_kind_streimai_claim_rested_tt": "No wreck has been claimed this season.",
+    "zin_kind_streimai_gate_rested_tt": "The deep gate has not been opened in the last two seasons.",
+    "zin_kind_streimai_slip_rested_tt": "No slip has been cut in the last two seasons.",
+    "zin_kind_streimai_walk_tt": "The Tide Tally rises by 5, by 10 once the walkers of the Low-Water Walk are organised, and by 15 once the Tally-Wardens sit.",
+    "zin_kind_streimai_pay_tt": "The Tide Tally falls by 25 (30 with the Tithe-Stones) and calm rises by 5.",
+    "zin_kind_streimai_claim_tt": "The Tide Tally rises by 10 (15 under the false lights, 5 more with the Quiet Reefs) and 200 arms are taken from the wreck. Under the false lights an ill name lies on the halls for 140 days. Under the compact with the Widows' Share, favour at court rises by 25.",
+    "zin_kind_streimai_lend_tt": "The Tide Tally rises by 10 and 50 favour at court is earned (25 more with the Rate-Board and 25 more with Guides of Every Sea). A guide lent is abroad for 105 days, 70 with the Stair-Ledger and 56 with Guides of Every Sea.",
+    "zin_kind_streimai_gate_tt": "The Tide Tally falls by 20 (15 with the Undertow Charter) and 1000 hands come up from the deep (twice as many with the Charter). With the voice, 50 favour at court is earned (25 more once the Kin have been answered in the old tongue). With the sluice, calm rises by 5.",
+    "zin_kind_streimai_slip_tt": "A dockyard is built in a coastal state and the Tide Tally falls by 10 (5 with the Tide-Wall)."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_streimai_walk_the_shallows",
+      "icon": "GFX_idea_zin_fishing_boats",
+      "name": "Walk the Shallows",
+      "cost": 25,
+      "desc": "The walkers go out at dead ebb with poles and baskets, and they come back with what the sea forgot and a list of what it kept. The post is cut in the morning.",
+      "visible": [
+        "has_country_flag = zin_streimai_decisions_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_streimai_walk_rested_tt\n\tNOT = { has_country_flag = zin_streimai_walk_rested }\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_streimai_walk_tt",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = 5 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_streimai_walkers }\n\t\tadd_to_temp_variable = { zin_arg_number = 5 }\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_streimai_wardens }\n\t\tadd_to_temp_variable = { zin_arg_number = 5 }\n\t}\n\tzin_shared_streimai_tally_change = yes\n\tset_country_flag = { flag = zin_streimai_walk_rested days = 35 }\n}"
+      ],
+      "ai_will_do": [
+        "base = 10",
+        "modifier = {\n\tadd = 40\n\tzin_shared_streimai_tally_dry = yes\n}",
+        "modifier = {\n\tadd = -10\n\tzin_shared_streimai_tally_high = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_streimai_pay_the_sea",
+      "icon": "GFX_idea_zin_storm_sea",
+      "name": "Pay the Sea Its Share",
+      "cost": 50,
+      "desc": "A tenth of the post is carried to the water gate in a closed boat, with salt, silver and the oldest warden, and the boat comes back empty. The notches are cut away at the next ebb.",
+      "visible": [
+        "has_country_flag = zin_streimai_decisions_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_streimai_tip_tally_rising\n\tzin_shared_streimai_tally_rising = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_streimai_pay_rested_tt\n\tNOT = { has_country_flag = zin_streimai_pay_rested }\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_streimai_pay_tt",
+        "add_stability = 0.05",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = -25 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_streimai_tithe_stones }\n\t\tadd_to_temp_variable = { zin_arg_number = -5 }\n\t}\n\tzin_shared_streimai_tally_change = yes\n\tif = {\n\t\tlimit = { has_country_flag = zin_streimai_tithe_stones }\n\t\tset_country_flag = { flag = zin_streimai_pay_rested days = 70 }\n\t}\n\tif = {\n\t\tlimit = { NOT = { has_country_flag = zin_streimai_tithe_stones } }\n\t\tset_country_flag = { flag = zin_streimai_pay_rested days = 105 }\n\t}\n}"
+      ],
+      "ai_will_do": [
+        "base = 5",
+        "modifier = {\n\tadd = 40\n\tzin_shared_streimai_tally_high = yes\n}",
+        "modifier = {\n\tadd = 20\n\tzin_shared_streimai_tally_flood = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_streimai_claim_the_wreck",
+      "icon": "GFX_idea_zin_shipwreck",
+      "name": "Claim the Wreck",
+      "cost": 50,
+      "desc": "A hull has come up on the shelf. The strand-wardens row out with a rope and a witness, and what they bring home is cut into planks, nails and a notch on the post.",
+      "visible": [
+        "has_country_flag = zin_streimai_wreck_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_streimai_claim_rested_tt\n\tNOT = { has_country_flag = zin_streimai_claim_rested }\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_streimai_claim_tt",
+        "add_equipment_to_stockpile = {\n\ttype = zin_arms_equipment\n\tamount = 200\n}",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = 10 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_streimai_dark_lights }\n\t\tadd_to_temp_variable = { zin_arg_number = 5 }\n\t\tset_country_flag = { flag = zin_streimai_ill_name days = 140 }\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_streimai_quiet_reefs }\n\t\tadd_to_temp_variable = { zin_arg_number = 5 }\n\t}\n\tzin_shared_streimai_tally_change = yes\n\tif = {\n\t\tlimit = {\n\t\t\thas_country_flag = zin_streimai_compact\n\t\t\thas_country_flag = zin_streimai_widows\n\t\t}\n\t\tadd_political_power = 25\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_streimai_strand_right }\n\t\tset_country_flag = { flag = zin_streimai_claim_rested days = 35 }\n\t}\n\tif = {\n\t\tlimit = { NOT = { has_country_flag = zin_streimai_strand_right } }\n\t\tset_country_flag = { flag = zin_streimai_claim_rested days = 70 }\n\t}\n}"
+      ],
+      "ai_will_do": [
+        "base = 10",
+        "modifier = {\n\tadd = 20\n\tNOT = { zin_shared_streimai_tally_rising = yes }\n}",
+        "modifier = {\n\tadd = -30\n\tzin_shared_streimai_tally_high = yes\n}",
+        "modifier = {\n\tadd = 10\n\thas_country_flag = zin_streimai_dark_lights\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_streimai_lend_a_pilot",
+      "icon": "GFX_idea_zin_sea_charts",
+      "name": "Lend a Guide",
+      "cost": 25,
+      "desc": "A guide goes down the stair with a sealed chart and comes up on another realm's deck. The hall is paid by the season and learns from the man what the captain asked.",
+      "visible": [
+        "has_country_flag = zin_streimai_pilots_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_streimai_tip_no_pilot_abroad\n\tNOT = { has_country_flag = zin_streimai_abroad }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_streimai_tip_no_ill_name\n\tNOT = { has_country_flag = zin_streimai_ill_name }\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_streimai_lend_tt",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = 10 }\n\tzin_shared_streimai_tally_change = yes\n\tadd_political_power = 50\n\tif = {\n\t\tlimit = { has_country_flag = zin_streimai_rates }\n\t\tadd_political_power = 25\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_streimai_every_sea }\n\t\tadd_political_power = 25\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_streimai_every_sea }\n\t\tset_country_flag = { flag = zin_streimai_abroad days = 56 }\n\t}\n\telse_if = {\n\t\tlimit = { has_country_flag = zin_streimai_ledger }\n\t\tset_country_flag = { flag = zin_streimai_abroad days = 70 }\n\t}\n\telse = {\n\t\tset_country_flag = { flag = zin_streimai_abroad days = 105 }\n\t}\n}"
+      ],
+      "ai_will_do": [
+        "base = 10",
+        "modifier = {\n\tadd = 20\n\tNOT = { zin_shared_streimai_tally_high = yes }\n}",
+        "modifier = {\n\tadd = -20\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_streimai_open_the_deep_gate",
+      "icon": "GFX_idea_zin_ring_doors",
+      "name": "Open the Deep Gate",
+      "cost": 75,
+      "desc": "At the bottom of the drowned stair the door is unbarred for the length of a tide, and the wardens stand back from it. What comes through is counted on the way out.",
+      "visible": [
+        "has_country_flag = zin_streimai_kin_gate"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_streimai_tip_tally_high\n\tzin_shared_streimai_tally_high = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_streimai_gate_rested_tt\n\tNOT = { has_country_flag = zin_streimai_gate_rested }\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_streimai_gate_tt",
+        "add_manpower = 1000",
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = -20 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_streimai_undertow_charter }\n\t\tadd_to_temp_variable = { zin_arg_number = 5 }\n\t\tadd_manpower = 1000\n\t}\n\tzin_shared_streimai_tally_change = yes\n\tif = {\n\t\tlimit = { has_country_flag = zin_streimai_kin_voice }\n\t\tadd_political_power = 50\n\t\tif = {\n\t\t\tlimit = { has_country_flag = zin_streimai_kin_answered }\n\t\t\tadd_political_power = 25\n\t\t}\n\t}\n\tif = {\n\t\tlimit = { has_country_flag = zin_streimai_kin_shut }\n\t\tadd_stability = 0.05\n\t}\n\tset_country_flag = { flag = zin_streimai_gate_rested days = 140 }\n}"
+      ],
+      "ai_will_do": [
+        "base = 5",
+        "modifier = {\n\tadd = 25\n\tzin_shared_streimai_tally_high = yes\n}",
+        "modifier = {\n\tadd = 15\n\thas_war = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_streimai_cut_a_slip",
+      "icon": "GFX_idea_zin_shipwright_yard",
+      "name": "Cut a Slip",
+      "cost": 75,
+      "desc": "The wrights cut a new slip into the shore, and the tide follows the chisel a little further into the hall each year. A slip is a yard, and a yard is a way for the sea to come in.",
+      "visible": [
+        "has_country_flag = zin_streimai_slip_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_streimai_tip_tally_mended\n\tzin_shared_streimai_tally_mended = yes\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_streimai_slip_rested_tt\n\tNOT = { has_country_flag = zin_streimai_slip_rested }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_streimai_tip_hall_dry\n\tNOT = { has_country_flag = zin_streimai_hall_flooded }\n}"
+      ],
+      "complete_effect": [
+        "custom_effect_tooltip = zin_kind_streimai_slip_tt",
+        "hidden_effect = {\n\trandom_owned_controlled_state = {\n\t\tlimit = { is_coastal = yes }\n\t\tadd_building_construction = {\n\t\t\ttype = dockyard\n\t\t\tlevel = 1\n\t\t\tinstant_build = yes\n\t\t}\n\t}\n\tset_temp_variable = { zin_arg_number = -10 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_streimai_wall_raised }\n\t\tadd_to_temp_variable = { zin_arg_number = 5 }\n\t}\n\tzin_shared_streimai_tally_change = yes\n\tset_country_flag = { flag = zin_streimai_slip_rested days = 140 }\n}"
+      ],
+      "ai_will_do": [
+        "base = 10",
+        "modifier = {\n\tadd = 20\n\tzin_shared_streimai_tally_rising = yes\n}",
+        "modifier = {\n\tadd = -10\n\tzin_shared_streimai_tally_dry = yes\n}"
+      ]
+    }
+  ]
+}

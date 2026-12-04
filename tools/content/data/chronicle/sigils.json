@@ -1,0 +1,56 @@
+{
+ "about": "The Chronicle's category signs (the lead, 17 November 2026; K152, K156: no round frames): gold signs on the kit row's woad, no ring. Each sheet is a grid of cells in reading order, one category key per cell (null for an empty cell); a later sheet's cell replaces an earlier one's. modules/chronicle.mjs cuts each cell to the bounds of its alpha over minAlpha and fits it inside size with no margin (lanczos3), in place of the theme sheet's ringed sigils. Sheets need an accepted review line in art/source/provenance.jsonl.",
+ "size": [
+  24,
+  24
+ ],
+ "minAlpha": 16,
+ "sheets": [
+  {
+   "raw": "ui/chronicle/chronicle_sigils_a.png",
+   "grid": [
+    5,
+    3
+   ],
+   "cells": [
+    "order",
+    "deep_past",
+    "first_age",
+    "second_age",
+    "third_age",
+    "fourth_age",
+    "last_crowns",
+    "figures",
+    "peoples",
+    "lands",
+    "realms",
+    "orders",
+    "relics",
+    null,
+    null
+   ]
+  },
+  {
+   "raw": "ui/chronicle/chronicle_sigils_b.png",
+   "grid": [
+    2,
+    1
+   ],
+   "cells": [
+    "order",
+    "peoples"
+   ]
+  },
+  {
+   "raw": "ui/chronicle/chronicle_sigils_c.png",
+   "grid": [
+    2,
+    1
+   ],
+   "cells": [
+    null,
+    "faiths"
+   ]
+  }
+ ]
+}

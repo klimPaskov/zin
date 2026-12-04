@@ -1,0 +1,4304 @@
+{
+ "id": "shared_suunaq",
+ "tier": "shared",
+ "countries": [],
+ "kinds": [
+  "suunaq"
+ ],
+ "summary": "The scorpion dune nomads of Rakhool, Atssuun and Shindor (proposed lore): the Caravan Toll (a Toll Chest of wealth and Dread, the fear the roads hold), Sting and Venom (the clean sting or the long venom), Dune Roads (wells, stones, lamps and inns), Caravan Tribute (sell the road or rob it) and Night Marches (the cold moon and its oath), closing in the Moot of the Cold Moon. A raiding people that sells safe passage to those it does not rob.",
+ "spirits": {
+  "dune_bands": {
+   "name": "The Dune Bands",
+   "desc": "The bands of [ROOT.GetName] follow whoever led the last good night march, and they leave an old leader as easily as they follow a new one. It is a quick realm and a loose one.",
+   "modifier": {
+    "army_speed_factor": 0.1,
+    "stability_factor": -0.05
+   }
+  },
+  "well_bands": {
+   "name": "The Wellkeepers",
+   "desc": "The bands of [ROOT.GetName] sit on their wells and wait to be asked for water. They are hard to move and cheap to feed, and a stranger who comes asking for anything learns the price of everything.",
+   "modifier": {
+    "army_core_defence_factor": 0.15,
+    "supply_consumption_factor": -0.1,
+    "army_speed_factor": -0.05
+   }
+  },
+  "trail_bands": {
+   "name": "The Trail Walkers",
+   "desc": "The bands of [ROOT.GetName] sleep where the last caravan slept and wake where the next will. They are fast and hungry, and nobody among them has ever owned a roof.",
+   "modifier": {
+    "army_speed_factor": 0.15,
+    "land_night_attack": 0.1,
+    "supply_consumption_factor": 0.1
+   }
+  },
+  "dread_roads": {
+   "name": "The Empty Roads",
+   "desc": "No driver comes within three nights of the wells of [ROOT.GetName], and the bands are living on what they stored. Every headman has a theory and none of them has a caravan.",
+   "icon": "ashen_waste",
+   "modifier": {
+    "stability_factor": -0.1,
+    "army_morale_factor": -0.1,
+    "supply_consumption_factor": 0.1
+   }
+  },
+  "moon_court": {
+   "name": "The Moon Court",
+   "desc": "The headmen of [ROOT.GetName] sit under the cold moon in one ring and decide what the realm will do before it does it. The dunes have not had a realm like it, and they have not decided whether they like it.",
+   "icon": "crown_radiant",
+   "modifier": {
+    "army_org_factor": 0.1,
+    "army_speed_factor": 0.1,
+    "stability_factor": 0.1,
+    "land_night_attack": 0.1
+   }
+  },
+  "sold_roads": {
+   "name": "The Sold Roads",
+   "desc": "Every road in [ROOT.GetName] has a price and a seal, and drivers say so without being asked. The realm earns slowly and is welcome everywhere it sells.",
+   "modifier": {
+    "political_power_gain": 0.1,
+    "trade_opinion_factor": 0.2
+   }
+  },
+  "sold_roads_2": {
+   "name": "The Open Roads",
+   "desc": "The roads of [ROOT.GetName] are the safest in the dunes and every caravan-master swears to it. The tails stay on the ground and the toll-keepers grow rich.",
+   "modifier": {
+    "political_power_gain": 0.15,
+    "trade_opinion_factor": 0.25,
+    "stability_factor": 0.05
+   }
+  },
+  "feared_roads": {
+   "name": "The Feared Roads",
+   "desc": "Drivers bound for [ROOT.GetName] write their wills at the last well. The bands strike hard and fast, and are paid in goods that nobody asks about.",
+   "modifier": {
+    "army_attack_factor": 0.1,
+    "trade_opinion_factor": -0.2
+   }
+  },
+  "feared_roads_2": {
+   "name": "The Silent Roads",
+   "desc": "The roads of [ROOT.GetName] make no sound, and a driver who hears nothing has already lost. The dread has become a custom, and the bands wait in the dark to be told so.",
+   "modifier": {
+    "army_attack_factor": 0.15,
+    "army_morale_factor": 0.1,
+    "trade_opinion_factor": -0.25
+   }
+  },
+  "moon_oath": {
+   "name": "The Cold-Moon Oath",
+   "desc": "No Suunaq of [ROOT.GetName] kills under a full moon, and the headmen have written the oath into the nights. A realm that keeps its oath is easy to trust and slow to raise.",
+   "modifier": {
+    "stability_factor": 0.1,
+    "political_power_gain": 0.05
+   }
+  },
+  "moon_oath_2": {
+   "name": "The Oath-Stone",
+   "desc": "Every headman of [ROOT.GetName] has laid a tail on the black stone, and the oath is no longer a custom but a debt. The bands march quietly and arrive in order.",
+   "modifier": {
+    "stability_factor": 0.1,
+    "army_org_factor": 0.1,
+    "land_night_attack": 0.1
+   }
+  },
+  "moonless_bands": {
+   "name": "The Unlit Bands",
+   "desc": "The bands of [ROOT.GetName] march when the moon is down and do not ask the headman's leave. They return rich and they return alone.",
+   "modifier": {
+    "land_night_attack": 0.2,
+    "army_attack_factor": 0.1,
+    "stability_factor": -0.1
+   }
+  }
+ },
+ "events": {
+  "first_caravan": {
+   "n": 1,
+   "title": "A Lamp on the Night Road",
+   "picture": "strait_toll",
+   "desc": "A string of laden beasts has been marked three nights from the wells, with eleven guards and a lamp at the head. Every tail in [ROOT.GetName] is raised, and the lamp has not yet noticed.",
+   "options": [
+    {
+     "name": "Let it pass and count it.",
+     "effects": [
+      {
+       "call": "zin_shared_suunaq_toll_change",
+       "args": {
+        "number": 5
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 20
+     }
+    },
+    {
+     "name": "Sell it the road.",
+     "effects": [
+      {
+       "call": "zin_shared_suunaq_sell_passage"
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "country": "Atssuun"
+         }
+        ]
+       },
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "country": "Rakhool"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Strip it to the last lamp.",
+     "effects": [
+      {
+       "call": "zin_shared_suunaq_strip_caravan"
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "country": "Rakhool"
+         }
+        ]
+       },
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "country": "Shindor"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "moon_turns": {
+   "n": 2,
+   "title": "The Moon Comes Full",
+   "picture": "hermitage",
+   "desc": "The moon is a coin in the sky tonight and the bands are awake in their burrows with nothing to do. A caravan has been seen at the third well, heavy and slow, and the headmen are waiting to be told what a full moon means.",
+   "options": [
+    {
+     "name": "Keep the truce and lie still.",
+     "effects": [
+      {
+       "call": "zin_shared_suunaq_keep_truce"
+      },
+      {
+       "call": "zin_shared_suunaq_next_moon"
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_suunaq_fear_high"
+         }
+        ]
+       },
+       {
+        "add": 20,
+        "if": [
+         {
+          "country": "Shindor"
+         }
+        ]
+       },
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "country": "Rakhool"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "March by the full moon.",
+     "effects": [
+      {
+       "call": "zin_shared_suunaq_moon_broken"
+      },
+      {
+       "call": "zin_shared_suunaq_next_moon"
+      },
+      {
+       "tooltip": "The oath is broken: the realm gains 15 toll and 10 dread, and loses the Cold-Moon Oath for the Unlit Bands."
+      }
+     ],
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "country": "Rakhool"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_suunaq_fear_high"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "flag": "zin_suunaq_oath_stone"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Guide the caravan across the night.",
+     "effects": [
+      {
+       "political_power": -25
+      },
+      {
+       "call": "zin_shared_suunaq_sell_passage"
+      },
+      {
+       "call": "zin_shared_suunaq_next_moon"
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_suunaq_toll_poor"
+         }
+        ]
+       },
+       {
+        "factor": 0.5,
+        "if": [
+         {
+          "flag": "zin_suunaq_robs"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "the_roads_close": {
+   "n": 3,
+   "title": "The Roads Fall Quiet",
+   "picture": "southern_warning",
+   "desc": "No caravan has come within three nights of the wells for a month, and the beasts that do come come from the other side and keep to it. The bands are hungry and every headman has an explanation for it.",
+   "options": [
+    {
+     "name": "Wait out the empty season.",
+     "effects": [
+      {
+       "if": {
+        "limit": [
+         {
+          "spirit": "well_bands"
+         }
+        ],
+        "then": [
+         {
+          "swap_spirit": [
+           "well_bands",
+           "dread_roads"
+          ]
+         },
+         {
+          "flag": "zin_suunaq_was_wells"
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "spirit": "trail_bands"
+         }
+        ],
+        "then": [
+         {
+          "swap_spirit": [
+           "trail_bands",
+           "dread_roads"
+          ]
+         },
+         {
+          "flag": "zin_suunaq_was_trail"
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "spirit": "dune_bands"
+         }
+        ],
+        "then": [
+         {
+          "swap_spirit": [
+           "dune_bands",
+           "dread_roads"
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "spirit": "moon_court"
+         }
+        ],
+        "then": [
+         {
+          "swap_spirit": [
+           "moon_court",
+           "dread_roads"
+          ]
+         },
+         {
+          "flag": "zin_suunaq_was_court"
+         }
+        ]
+       }
+      },
+      {
+       "variable": {
+        "name": "zin_suunaq_fear",
+        "set": 70
+       }
+      },
+      {
+       "tooltip": "Dread is left at 70, and the realm takes the Empty Roads until dread falls below 60 and the truce is kept."
+      }
+     ],
+     "ai_chance": {
+      "base": 10
+     }
+    },
+    {
+     "name": "Open the wells free for a season.",
+     "effects": [
+      {
+       "call": "zin_shared_suunaq_toll_change",
+       "args": {
+        "number": -30
+       }
+      },
+      {
+       "variable": {
+        "name": "zin_suunaq_fear",
+        "set": 40
+       }
+      },
+      {
+       "tooltip": "The chest loses 30 toll and dread is left at 40. The realm keeps its spirit."
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_suunaq_toll_poor"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Hang the worst raiders by their own tails.",
+     "effects": [
+      {
+       "manpower": -5000
+      },
+      {
+       "variable": {
+        "name": "zin_suunaq_fear",
+        "set": 50
+       }
+      },
+      {
+       "tooltip": "The realm loses 5000 warriors and dread is left at 50."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_suunaq_toll_poor"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "burning_season": {
+   "n": 4,
+   "title": "The Smoke on the Road",
+   "picture": "ember_lands_storm",
+   "desc": "The season's smoke goes up from the east road and the bands that lit it have come home singing. The headmen are counting what was taken and arguing about what to do with the rest.",
+   "options": [
+    {
+     "name": "Take what lies in the road.",
+     "effects": [
+      {
+       "call": "zin_shared_suunaq_toll_change",
+       "args": {
+        "number": 15
+       }
+      },
+      {
+       "call": "zin_shared_suunaq_fear_change",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "call": "zin_shared_suunaq_next_burning"
+      }
+     ],
+     "ai_chance": {
+      "base": 40,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "country": "Rakhool"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Burn the road to the last well.",
+     "effects": [
+      {
+       "call": "zin_shared_suunaq_toll_change",
+       "args": {
+        "number": 30
+       }
+      },
+      {
+       "call": "zin_shared_suunaq_fear_change",
+       "args": {
+        "number": 25
+       }
+      },
+      {
+       "army_experience": 25
+      },
+      {
+       "call": "zin_shared_suunaq_next_burning"
+      }
+     ],
+     "ai_chance": {
+      "base": 10,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_suunaq_toll_poor"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_suunaq_fear_high"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Return a tenth of the beasts to the drivers.",
+     "effects": [
+      {
+       "call": "zin_shared_suunaq_toll_change",
+       "args": {
+        "number": -10
+       }
+      },
+      {
+       "call": "zin_shared_suunaq_fear_change",
+       "args": {
+        "number": -15
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "exists": "Noris"
+         }
+        ],
+        "then": [
+         {
+          "opinion": {
+           "target": "Noris",
+           "modifier": "safe_road_paid",
+           "both_ways": true
+          }
+         }
+        ]
+       }
+      },
+      {
+       "call": "zin_shared_suunaq_next_burning"
+      },
+      {
+       "tooltip": "The chest loses 10 toll and dread falls 15."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "add": 30,
+        "if": [
+         {
+          "check": "zin_shared_suunaq_fear_danger"
+         }
+        ]
+       },
+       {
+        "factor": 0,
+        "if": [
+         {
+          "check": "zin_shared_suunaq_toll_poor"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "master_of_caravans": {
+   "n": 5,
+   "title": "A Master with a Writ",
+   "picture": "generic_peace",
+   "desc": "A caravan-master of the long road stands at the toll-gate with a sealed writ in his sleeve and a tail-mark on it that he cannot have forged. He wants the road for all his caravans for ten years, and he is prepared to say what he will pay.",
+   "options": [
+    {
+     "name": "Take the standard toll and no more.",
+     "effects": [
+      {
+       "call": "zin_shared_suunaq_toll_change",
+       "args": {
+        "number": 10
+       }
+      }
+     ],
+     "ai_chance": {
+      "base": 30
+     }
+    },
+    {
+     "name": "Ask a share of every load.",
+     "effects": [
+      {
+       "call": "zin_shared_suunaq_toll_change",
+       "args": {
+        "number": 25
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "exists": "Noris"
+         }
+        ],
+        "then": [
+         {
+          "opinion": {
+           "target": "Noris",
+           "modifier": "road_burned",
+           "both_ways": true
+          }
+         }
+        ]
+       }
+      },
+      {
+       "tooltip": "The chest gains 25 toll. The master leaves angry."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_suunaq_toll_poor"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Grant him the road and a guard.",
+     "effects": [
+      {
+       "call": "zin_shared_suunaq_toll_change",
+       "args": {
+        "number": 5
+       }
+      },
+      {
+       "call": "zin_shared_suunaq_fear_change",
+       "args": {
+        "number": -20
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "exists": "Noris"
+         }
+        ],
+        "then": [
+         {
+          "opinion": {
+           "target": "Noris",
+           "modifier": "safe_road_paid",
+           "both_ways": true
+          }
+         }
+        ]
+       }
+      },
+      {
+       "tooltip": "The chest gains 5 toll and dread falls 20."
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "check": "zin_shared_suunaq_fear_high"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "the_cold_moon_moot": {
+   "n": 6,
+   "title": "What the Moon Decided",
+   "picture": "concord_council",
+   "desc": "The moot has sat three nights on the unfinished road, and the headmen have stopped arguing about the past. What is left to decide is the one word that [ROOT.GetName] will be known by for the rest of its nights.",
+   "options": [
+    {
+     "name": "The Toll Realm: the roads are open to all.",
+     "effects": [
+      {
+       "call": "zin_shared_suunaq_court_form"
+      },
+      {
+       "call": "zin_shared_suunaq_toll_change",
+       "args": {
+        "number": 20
+       }
+      },
+      {
+       "call": "zin_shared_suunaq_fear_change",
+       "args": {
+        "number": -20
+       }
+      },
+      {
+       "if": {
+        "limit": [
+         {
+          "exists": "Noris"
+         }
+        ],
+        "then": [
+         {
+          "opinion": {
+           "target": "Noris",
+           "modifier": "safe_road_paid",
+           "both_ways": true
+          }
+         }
+        ]
+       }
+      },
+      {
+       "flag": "zin_suunaq_moot_toll"
+      },
+      {
+       "tooltip": "The realm takes the Moon Court. The chest gains 20 toll and dread falls 20."
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "country": "Atssuun"
+         }
+        ]
+       },
+       {
+        "add": 10,
+        "if": [
+         {
+          "flag": "zin_suunaq_sells"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "The Sting Realm: the tails rule the dunes.",
+     "effects": [
+      {
+       "call": "zin_shared_suunaq_court_form"
+      },
+      {
+       "call": "zin_shared_suunaq_fear_change",
+       "args": {
+        "number": 20
+       }
+      },
+      {
+       "call": "zin_shared_suunaq_toll_change",
+       "args": {
+        "number": 10
+       }
+      },
+      {
+       "army_experience": 50
+      },
+      {
+       "war_support": 0.1
+      },
+      {
+       "flag": "zin_suunaq_moot_sting"
+      },
+      {
+       "tooltip": "The realm takes the Moon Court. Dread rises 20, the chest gains 10 toll and the host gains 50 experience."
+      }
+     ],
+     "ai_chance": {
+      "base": 30,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "country": "Rakhool"
+         }
+        ]
+       },
+       {
+        "add": 10,
+        "if": [
+         {
+          "flag": "zin_suunaq_robs"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "The Resting Realm: the tails are laid down.",
+     "effects": [
+      {
+       "call": "zin_shared_suunaq_court_form"
+      },
+      {
+       "call": "zin_shared_suunaq_fear_change",
+       "args": {
+        "number": -50
+       }
+      },
+      {
+       "call": "zin_shared_suunaq_toll_change",
+       "args": {
+        "number": -20
+       }
+      },
+      {
+       "stability": 0.1
+      },
+      {
+       "political_power": 100
+      },
+      {
+       "flag": "zin_suunaq_moot_rest"
+      },
+      {
+       "tooltip": "The realm takes the Moon Court. Dread falls 50 and the chest loses 20 toll."
+      }
+     ],
+     "ai_chance": {
+      "base": 20,
+      "modifiers": [
+       {
+        "add": 20,
+        "if": [
+         {
+          "country": "Shindor"
+         }
+        ]
+       },
+       {
+        "add": 10,
+        "if": [
+         {
+          "flag": "zin_suunaq_oath_stone"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "scripted_effects": {
+  "zin_shared_suunaq_toll_change": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Changes the Toll Chest by zin_arg_number and keeps it between 0 and 100.\nadd_to_variable = { zin_suunaq_toll = zin_arg_number }\nif = {\n\tlimit = { check_variable = { zin_suunaq_toll < 0 } }\n\tset_variable = { zin_suunaq_toll = 0 }\n}\nif = {\n\tlimit = { check_variable = { zin_suunaq_toll > 100 } }\n\tset_variable = { zin_suunaq_toll = 100 }\n}"
+    }
+   ]
+  },
+  "zin_shared_suunaq_fear_change": {
+   "args": {
+    "number": "number"
+   },
+   "effects": [
+    {
+     "raw": "# Changes Dread by zin_arg_number and keeps it between 0 and 100. A rise past 100 closes the roads (event 3) once per 60 days.\nadd_to_variable = { zin_suunaq_fear = zin_arg_number }\nif = {\n\tlimit = { check_variable = { zin_suunaq_fear < 0 } }\n\tset_variable = { zin_suunaq_fear = 0 }\n}\nif = {\n\tlimit = { check_variable = { zin_suunaq_fear > 100 } }\n\tset_variable = { zin_suunaq_fear = 100 }\n\tif = {\n\t\tlimit = { NOT = { has_country_flag = zin_suunaq_roads_closing } }\n\t\tset_country_flag = { flag = zin_suunaq_roads_closing days = 60 }\n\t\tcountry_event = zin_shared_suunaq.3\n\t}\n}"
+    }
+   ]
+  },
+  "zin_shared_suunaq_sell_passage": {
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "check": "zin_shared_suunaq_fear_high"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_suunaq_toll_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ],
+      "else": [
+       {
+        "call": "zin_shared_suunaq_toll_change",
+        "args": {
+         "number": 15
+        }
+       }
+      ]
+     }
+    },
+    {
+     "call": "zin_shared_suunaq_fear_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_suunaq_sells"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_suunaq_toll_change",
+        "args": {
+         "number": 10
+        }
+       },
+       {
+        "call": "zin_shared_suunaq_fear_change",
+        "args": {
+         "number": -5
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_suunaq_open_hand"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_suunaq_toll_change",
+        "args": {
+         "number": 10
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_suunaq_well_bands"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_suunaq_toll_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_suunaq_trail_walkers"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_suunaq_toll_change",
+        "args": {
+         "number": -5
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Noris"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Noris",
+         "modifier": "safe_road_paid",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_suunaq_strip_caravan": {
+   "effects": [
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": 25
+     }
+    },
+    {
+     "call": "zin_shared_suunaq_fear_change",
+     "args": {
+      "number": 20
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "check": "zin_shared_suunaq_fear_high"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_suunaq_toll_change",
+        "args": {
+         "number": 10
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_suunaq_robs"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_suunaq_toll_change",
+        "args": {
+         "number": 10
+        }
+       },
+       {
+        "call": "zin_shared_suunaq_fear_change",
+        "args": {
+         "number": 10
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_suunaq_closed_fist"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_suunaq_toll_change",
+        "args": {
+         "number": 10
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_suunaq_trail_walkers"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_suunaq_toll_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_suunaq_well_bands"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_suunaq_toll_change",
+        "args": {
+         "number": -5
+        }
+       }
+      ]
+     }
+    },
+    {
+     "flag": {
+      "name": "zin_suunaq_captives",
+      "days": 70
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Noris"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Noris",
+         "modifier": "road_burned",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_suunaq_keep_truce": {
+   "effects": [
+    {
+     "call": "zin_shared_suunaq_fear_change",
+     "args": {
+      "number": -20
+     }
+    },
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": -5
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "variable": {
+         "name": "zin_suunaq_moons",
+         "below": 12
+        }
+       }
+      ],
+      "then": [
+       {
+        "variable": {
+         "name": "zin_suunaq_moons",
+         "add": 1
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_suunaq_moon_ledger"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_suunaq_toll_change",
+        "args": {
+         "number": 5
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "dread_roads"
+       },
+       {
+        "not": [
+         {
+          "check": "zin_shared_suunaq_fear_high"
+         }
+        ]
+       },
+       {
+        "flag": "zin_suunaq_was_wells"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "dread_roads",
+         "well_bands"
+        ]
+       },
+       {
+        "clear_flag": "zin_suunaq_was_wells"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "dread_roads"
+       },
+       {
+        "not": [
+         {
+          "check": "zin_shared_suunaq_fear_high"
+         }
+        ]
+       },
+       {
+        "flag": "zin_suunaq_was_trail"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "dread_roads",
+         "trail_bands"
+        ]
+       },
+       {
+        "clear_flag": "zin_suunaq_was_trail"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "dread_roads"
+       },
+       {
+        "not": [
+         {
+          "check": "zin_shared_suunaq_fear_high"
+         }
+        ]
+       },
+       {
+        "flag": "zin_suunaq_was_court"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "dread_roads",
+         "moon_court"
+        ]
+       },
+       {
+        "clear_flag": "zin_suunaq_was_court"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "dread_roads"
+       },
+       {
+        "not": [
+         {
+          "check": "zin_shared_suunaq_fear_high"
+         }
+        ]
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "dread_roads",
+         "dune_bands"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_suunaq_moon_broken": {
+   "effects": [
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "call": "zin_shared_suunaq_fear_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_suunaq_oath_broken"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "moon_oath"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "moon_oath",
+         "moonless_bands"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "moon_oath_2"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "moon_oath_2",
+         "moonless_bands"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_suunaq_next_moon": {
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_suunaq_night_relay"
+       }
+      ],
+      "then": [
+       {
+        "event": {
+         "key": "moon_turns",
+         "days": 70
+        }
+       }
+      ],
+      "else": [
+       {
+        "event": {
+         "key": "moon_turns",
+         "days": 105
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_suunaq_next_burning": {
+   "effects": [
+    {
+     "event": {
+      "key": "burning_season",
+      "days": 105
+     }
+    }
+   ]
+  },
+  "zin_shared_suunaq_dig_well": {
+   "effects": [
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": -20
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_suunaq_well_bands"
+       }
+      ],
+      "then": [
+       {
+        "building": {
+         "type": "infrastructure",
+         "level": 1,
+         "where": "random_owned"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_suunaq_dune_road"
+       }
+      ],
+      "then": [
+       {
+        "building": {
+         "type": "infrastructure",
+         "level": 1,
+         "where": "random_owned"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_suunaq_work_captives": {
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_suunaq_clean_sting"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_suunaq_toll_change",
+        "args": {
+         "number": 20
+        }
+       },
+       {
+        "call": "zin_shared_suunaq_fear_change",
+        "args": {
+         "number": -5
+        }
+       },
+       {
+        "if": {
+         "limit": [
+          {
+           "flag": "zin_suunaq_ransom_book"
+          }
+         ],
+         "then": [
+          {
+           "call": "zin_shared_suunaq_toll_change",
+           "args": {
+            "number": 10
+           }
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_suunaq_long_venom"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_suunaq_fear_change",
+        "args": {
+         "number": 10
+        }
+       },
+       {
+        "call": "zin_shared_suunaq_toll_change",
+        "args": {
+         "number": 5
+        }
+       },
+       {
+        "army_experience": 10
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "zin_shared_suunaq_muster_tail_guard": {
+   "effects": [
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": -30
+     }
+    },
+    {
+     "manpower": 5000
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_suunaq_venom_craft"
+       }
+      ],
+      "then": [
+       {
+        "equipment": {
+         "type": "zin_arms_equipment",
+         "amount": 1000
+        }
+       }
+      ]
+     }
+    },
+    {
+     "call": "zin_shared_suunaq_fear_change",
+     "args": {
+      "number": 5
+     }
+    }
+   ]
+  },
+  "zin_shared_suunaq_court_form": {
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "dune_bands"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "dune_bands",
+         "moon_court"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "well_bands"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "well_bands",
+         "moon_court"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "trail_bands"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "trail_bands",
+         "moon_court"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "dread_roads"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "dread_roads",
+         "moon_court"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "scripted_triggers": {
+  "zin_shared_suunaq_toll_reserve": {
+   "conditions": [
+    {
+     "raw": "# Enough in the chest to spend: at least 30.\ncheck_variable = { var = zin_suunaq_toll value = 30 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_suunaq_toll_rich": {
+   "conditions": [
+    {
+     "raw": "# A rich chest: at least 50.\ncheck_variable = { var = zin_suunaq_toll value = 50 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_suunaq_toll_hoard": {
+   "conditions": [
+    {
+     "raw": "# A hoard: at least 80.\ncheck_variable = { var = zin_suunaq_toll value = 80 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_suunaq_toll_poor": {
+   "conditions": [
+    {
+     "raw": "# A thin chest: fewer than 20.\ncheck_variable = { var = zin_suunaq_toll value = 20 compare = less_than }"
+    }
+   ]
+  },
+  "zin_shared_suunaq_fear_low": {
+   "conditions": [
+    {
+     "raw": "# The roads are not afraid: dread below 30.\ncheck_variable = { var = zin_suunaq_fear value = 30 compare = less_than }"
+    }
+   ]
+  },
+  "zin_shared_suunaq_fear_known": {
+   "conditions": [
+    {
+     "raw": "# The roads know the realm: dread at least 30.\ncheck_variable = { var = zin_suunaq_fear value = 30 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_suunaq_fear_high": {
+   "conditions": [
+    {
+     "raw": "# The roads are afraid and pay less: dread at least 60.\ncheck_variable = { var = zin_suunaq_fear value = 60 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_suunaq_fear_danger": {
+   "conditions": [
+    {
+     "raw": "# The roads may close at the next blow: dread at least 85.\ncheck_variable = { var = zin_suunaq_fear value = 85 compare = greater_than_or_equals }"
+    }
+   ]
+  },
+  "zin_shared_suunaq_moons_kept": {
+   "conditions": [
+    {
+     "raw": "# Moons kept: at least 3.\ncheck_variable = { var = zin_suunaq_moons value = 3 compare = greater_than_or_equals }"
+    }
+   ]
+  }
+ },
+ "opinion_modifiers": {
+  "safe_road_paid": {
+   "value": 15,
+   "name": "Safe Road Paid",
+   "decay": 1,
+   "months": 36
+  },
+  "road_burned": {
+   "value": -20,
+   "name": "A Caravan Burned",
+   "decay": 1,
+   "months": 36
+  }
+ },
+ "ai_strategies": [
+  {
+   "country": "Rakhool",
+   "type": "antagonize",
+   "target": "Delbiz",
+   "value": 30,
+   "if": [
+    {
+     "flag": "zin_suunaq_long_reach"
+    }
+   ]
+  },
+  {
+   "country": "Atssuun",
+   "type": "antagonize",
+   "target": "Wahatud",
+   "value": 30,
+   "if": [
+    {
+     "flag": "zin_suunaq_long_reach"
+    }
+   ]
+  },
+  {
+   "country": "Shindor",
+   "type": "antagonize",
+   "target": "Wahatud",
+   "value": 30,
+   "if": [
+    {
+     "flag": "zin_suunaq_long_reach"
+    }
+   ]
+  },
+  {
+   "country": "Rakhool",
+   "type": "prepare_for_war",
+   "target": "Delbiz",
+   "value": 20,
+   "if": [
+    {
+     "flag": "zin_suunaq_long_reach"
+    },
+    {
+     "check": "zin_shared_suunaq_toll_rich"
+    },
+    {
+     "not": [
+      {
+       "check": "zin_shared_suunaq_fear_danger"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "country": "Atssuun",
+   "type": "prepare_for_war",
+   "target": "Wahatud",
+   "value": 20,
+   "if": [
+    {
+     "flag": "zin_suunaq_long_reach"
+    },
+    {
+     "check": "zin_shared_suunaq_toll_rich"
+    },
+    {
+     "not": [
+      {
+       "check": "zin_shared_suunaq_fear_danger"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "country": "all",
+   "type": "befriend",
+   "target": "Noris",
+   "value": 30,
+   "if": [
+    {
+     "flag": "zin_suunaq_sells"
+    }
+   ]
+  }
+ ],
+ "focuses": [
+  {
+   "key": "the_moon_count",
+   "name": "The Moon-Count",
+   "desc": "Before the first night march the headmen of [ROOT.GetName] count the bands, the wells and the tails that can still be raised, and write the number in sand where the wind will take it by dawn. A realm that cannot say what it holds does not know what to sell.",
+   "icon": "ledger_coins",
+   "x": 11,
+   "y": 0,
+   "days": 35,
+   "filters": [
+    "political"
+   ],
+   "ai": {
+    "base": 100
+   },
+   "effects": [
+    {
+     "variable": {
+      "name": "zin_suunaq_toll",
+      "set": 20
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_suunaq_fear",
+      "set": 15
+     }
+    },
+    {
+     "variable": {
+      "name": "zin_suunaq_moons",
+      "set": 0
+     }
+    },
+    {
+     "add_spirit": "dune_bands"
+    },
+    {
+     "flag": "zin_suunaq_decisions_open"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "tooltip": "Opens the Toll Ledger in the decision list. The Toll Chest (0 to 100) is the wealth of the roads and Dread (0 to 100) is the fear the roads hold. Selling passage fills the chest and eases dread; robbing a caravan fills it faster and raises dread. A road that is dreaded past 100 falls quiet."
+    }
+   ]
+  },
+  {
+   "key": "lie_under_the_wells",
+   "name": "Lie Under the Wells",
+   "desc": "The bands dig in beside the three best wells of [ROOT.GetName] and sleep the days away a body-length under the sand, tails folded. Whoever wants water has to come to them, and they have always found that a good way to meet a stranger.",
+   "icon": "hermitage_hills",
+   "x": 9,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_moon_count"
+    ]
+   ],
+   "mutually_exclusive": [
+    "walk_the_dust_trail"
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Shindor"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Atssuun"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Rakhool"
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "swap_spirit": [
+      "dune_bands",
+      "well_bands"
+     ]
+    },
+    {
+     "flag": "zin_suunaq_well_bands"
+    },
+    {
+     "tooltip": "The Wellkeepers hold the oases. Sell Safe Passage brings 5 more toll, Dig a Deep Well raises two works instead of one, and striking a caravan brings 5 less toll. The chest gains 10 toll."
+    }
+   ]
+  },
+  {
+   "key": "walk_the_dust_trail",
+   "name": "Walk the Dust-Trail",
+   "desc": "The bands pack their burrows into one night and follow the dust of the last caravan, sleeping where it slept. A realm that never stops moving is hard to find and harder to feed.",
+   "icon": "camel_rider",
+   "x": 13,
+   "y": 1,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_moon_count"
+    ]
+   ],
+   "mutually_exclusive": [
+    "lie_under_the_wells"
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Rakhool"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Shindor"
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "call": "zin_shared_suunaq_fear_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "swap_spirit": [
+      "dune_bands",
+      "trail_bands"
+     ]
+    },
+    {
+     "flag": "zin_suunaq_trail_walkers"
+    },
+    {
+     "tooltip": "The Trail Walkers never stop moving. Striking a caravan brings 5 more toll, Sell Safe Passage brings 5 less toll, and the host eats more supply. The chest gains 10 toll and dread 10."
+    }
+   ]
+  },
+  {
+   "key": "the_night_road",
+   "name": "The Night Road",
+   "desc": "A road is only a habit, and the bands set one: lamps shuttered on the side of the dunes that faces the wells, and every beast that passes counted. The first caravan to meet the lamps will tell the realm what it has become.",
+   "icon": "roads_paved",
+   "x": 11,
+   "y": 2,
+   "days": 70,
+   "prerequisite": [
+    [
+     "lie_under_the_wells",
+     "walk_the_dust_trail"
+    ]
+   ],
+   "filters": [
+    "political"
+   ],
+   "ai": {
+    "base": 60
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "flag": "zin_suunaq_night_road"
+    },
+    {
+     "event": "first_caravan"
+    }
+   ]
+  },
+  {
+   "key": "the_tail_drill",
+   "name": "The Tail-Drill",
+   "desc": "Every child of [ROOT.GetName] learns to place a sting the width of a thumbnail, and the headmen now make the lesson a law. A band that cannot hit a pegged leaf at ten paces does not march.",
+   "icon": "sunhot_spear",
+   "x": 2,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_night_road"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 40,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Rakhool"
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "army_experience": 25
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_arms"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_suunaq_tail_drill"
+    }
+   ]
+  },
+  {
+   "key": "the_clean_sting",
+   "name": "The Clean Sting",
+   "desc": "A clean sting numbs and does not kill, and a numbed guard wakes three days later with a lighter purse and a story ready. The realm that stings clean has prisoners to sell and no feud to answer.",
+   "icon": "healer_herbs",
+   "x": 0,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_tail_drill"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_long_venom"
+   ],
+   "filters": [
+    "political"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Shindor"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Atssuun"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Rakhool"
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "call": "zin_shared_suunaq_fear_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "flag": "zin_suunaq_clean_sting"
+    },
+    {
+     "tooltip": "The chest gains 10 toll and dread falls 10. Work the Captives ransoms the numbed: 20 toll and 5 less dread."
+    }
+   ]
+  },
+  {
+   "key": "the_long_venom",
+   "name": "The Long Venom",
+   "desc": "A sting laid slowly takes a week to finish, and the guard dies somewhere between the wells with his comrades watching. The roads learn the lesson without being told it.",
+   "icon": "potent_blade",
+   "x": 4,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_tail_drill"
+    ]
+   ],
+   "mutually_exclusive": [
+    "the_clean_sting"
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Rakhool"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Shindor"
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "call": "zin_shared_suunaq_fear_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "flag": "zin_suunaq_long_venom"
+    },
+    {
+     "tooltip": "Dread rises 15. Work the Captives poisons the roads ahead: 10 more dread, 5 toll and 10 experience for the host."
+    }
+   ]
+  },
+  {
+   "key": "the_ransom_ledger",
+   "name": "The Ransom Ledger",
+   "desc": "Each numbed guard is entered in the ledger with his master, his weight and his price, and the price is sent ahead of him. The caravan-masters pay without argument, since the ledger has never once been wrong.",
+   "icon": "scroll_sealed",
+   "x": 0,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_clean_sting"
+    ]
+   ],
+   "filters": [
+    "research"
+   ],
+   "ai": {
+    "base": 30
+   },
+   "effects": [
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_suunaq_ransom_book"
+    },
+    {
+     "tooltip": "The chest gains 15 toll. A ransom brings 10 more toll."
+    }
+   ]
+  },
+  {
+   "key": "the_black_vials",
+   "name": "The Black Vials",
+   "desc": "The venom-keepers draw the sting into clay vials, black for the quick and brown for the slow, and every band carries them in a pouch at the tail. A band with vials does not need to be near.",
+   "icon": "crystal_green",
+   "x": 4,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_long_venom"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 30
+   },
+   "effects": [
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_arms"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "call": "zin_shared_suunaq_fear_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "flag": "zin_suunaq_venom_craft"
+    },
+    {
+     "tooltip": "Dread rises 5. Muster the Tail-Guard brings 1000 more arms."
+    }
+   ]
+  },
+  {
+   "key": "the_stinging_law",
+   "name": "The Stinging Law",
+   "desc": "No Suunaq stings without the headman's word, and no headman speaks it twice for the same wrong. The law is short and has never needed a second copy.",
+   "icon": "charter_old",
+   "x": 2,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_ransom_ledger",
+     "the_black_vials"
+    ]
+   ],
+   "filters": [
+    "manpower"
+   ],
+   "ai": {
+    "base": 40
+   },
+   "effects": [
+    {
+     "manpower": 5000
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "flag": "zin_suunaq_stinging_law"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_suunaq_long_venom"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_suunaq_fear_change",
+        "args": {
+         "number": 10
+        }
+       }
+      ],
+      "else": [
+       {
+        "call": "zin_shared_suunaq_toll_change",
+        "args": {
+         "number": 10
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "Under the long venom the law raises dread by 10; under the clean sting it brings 10 toll."
+    }
+   ]
+  },
+  {
+   "key": "the_barbed_levy",
+   "name": "The Barbed Levy",
+   "desc": "Every band in [ROOT.GetName] sends its tenth tail to the headman's camp, with its own spears and its own opinion. They are fed from the chest and complain of it.",
+   "icon": "levy_muster",
+   "x": 0,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_stinging_law"
+    ]
+   ],
+   "filters": [
+    "manpower"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "at_war": true
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "manpower": 10000
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 2000
+     }
+    },
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "flag": "zin_suunaq_barbed_levy"
+    },
+    {
+     "tooltip": "The levy eats 10 toll from the chest."
+    }
+   ]
+  },
+  {
+   "key": "the_sand_ambush",
+   "name": "The Sand Ambush",
+   "desc": "The Suunaq know how to be a dune for a day. Pits are dug on the roads the foe will use, a tail left out of the sand like a thorn, and the rest of the band holds its breath.",
+   "icon": "ranger_cloak",
+   "x": 4,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_stinging_law"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Rakhool"
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "army_experience": 50
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_walls"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_suunaq_sand_ambush"
+    }
+   ]
+  },
+  {
+   "key": "the_tail_guard",
+   "name": "The Tail-Guard",
+   "desc": "The headman's own band is picked by sting and by silence, and the tail-guard has never lost a caravan or a tent. It is the realm's finest and its most expensive.",
+   "icon": "sword_shield",
+   "x": 2,
+   "y": 8,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_barbed_levy",
+     "the_sand_ambush"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 20,
+      "if": [
+       {
+        "check": "zin_shared_suunaq_toll_hoard"
+       }
+      ]
+     }
+    ]
+   },
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_toll_rich\n\tzin_shared_suunaq_toll_rich = yes\n}"
+    }
+   ],
+   "effects": [
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 2000
+     }
+    },
+    {
+     "manpower": 5000
+    },
+    {
+     "army_experience": 50
+    },
+    {
+     "flag": "zin_suunaq_tail_guard"
+    },
+    {
+     "tooltip": "Opens Muster the Tail-Guard in the decision list: 30 toll for 5000 warriors and 1000 arms."
+    }
+   ]
+  },
+  {
+   "key": "mark_the_wells",
+   "name": "Mark the Wells",
+   "desc": "The bands of [ROOT.GetName] know every well by the colour of its rim and have never written one down. They write them now, on stakes of thorn, and tell the caravans which stakes to trust.",
+   "icon": "river_ford",
+   "x": 8,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_night_road"
+    ]
+   ],
+   "filters": [
+    "industry"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "add": 10,
+      "if": [
+       {
+        "check": "zin_shared_suunaq_toll_reserve"
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_suunaq_wells_marked"
+    },
+    {
+     "tooltip": "Opens Dig a Deep Well in the decision list: it spends 20 toll to raise works along the marked wells."
+    }
+   ]
+  },
+  {
+   "key": "chart_the_dunes",
+   "name": "Chart the Dunes",
+   "desc": "A dune moves a spear-length in a year and a well drifts with it. The charters walk the sand every season with a pole and a knotted rope, and the chart is redrawn by the first wind.",
+   "icon": "heir_rolls",
+   "x": 6,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "mark_the_wells"
+    ]
+   ],
+   "filters": [
+    "research"
+   ],
+   "ai": {
+    "base": 25
+   },
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_suunaq_dune_charts"
+    },
+    {
+     "tooltip": "The chest gains 10 toll."
+    }
+   ]
+  },
+  {
+   "key": "the_way_stones",
+   "name": "The Way-Stones",
+   "desc": "Stones the height of a child, each carved with the sign of a band, are set a night's walk apart. A driver who sees a tail on the stone knows whose road he is on, and what the road costs.",
+   "icon": "rune_stone",
+   "x": 10,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "mark_the_wells"
+    ]
+   ],
+   "filters": [
+    "industry"
+   ],
+   "ai": {
+    "base": 30
+   },
+   "effects": [
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "call": "zin_shared_suunaq_fear_change",
+     "args": {
+      "number": 5
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "flag": "zin_suunaq_way_stones"
+    },
+    {
+     "tooltip": "The stones bring 15 toll and 5 dread."
+    }
+   ]
+  },
+  {
+   "key": "the_oasis_chain",
+   "name": "The Oasis Chain",
+   "desc": "Seven camps, each a night's walk from the next, each with a well, a cache and a sentry who is never asleep. A band that starts at dusk in the first camp ends at dawn in the last.",
+   "icon": "lake_town",
+   "x": 6,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "chart_the_dunes"
+    ]
+   ],
+   "filters": [
+    "industry"
+   ],
+   "ai": {
+    "base": 30
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_camp"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_suunaq_oasis_chain"
+    }
+   ]
+  },
+  {
+   "key": "the_setters_hall",
+   "name": "The Setters' Hall",
+   "desc": "The stone-setters keep a hall under the sand where they cut the way-stones and sell the leftovers. It is the only thing in [ROOT.GetName] that makes a profit twice.",
+   "icon": "guild_hall",
+   "x": 10,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_way_stones"
+    ]
+   ],
+   "filters": [
+    "industry"
+   ],
+   "ai": {
+    "base": 30
+   },
+   "effects": [
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": 20
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_suunaq_setters_hall"
+    },
+    {
+     "tooltip": "The chest gains 20 toll."
+    }
+   ]
+  },
+  {
+   "key": "the_lamp_relay",
+   "name": "The Lamp Relay",
+   "desc": "Shuttered lamps on every ridge pass a word from dune to dune faster than a rider. A band at the far wells knows by midnight that a caravan has left the near ones.",
+   "icon": "beacon",
+   "x": 8,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_oasis_chain",
+     "the_setters_hall"
+    ]
+   ],
+   "filters": [
+    "research"
+   ],
+   "ai": {
+    "base": 35
+   },
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_beacons"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "flag": "zin_suunaq_night_relay"
+    },
+    {
+     "tooltip": "The full moon comes round every 70 days instead of every 105."
+    }
+   ]
+  },
+  {
+   "key": "the_hidden_cisterns",
+   "name": "The Hidden Cisterns",
+   "desc": "A raiding band that cannot be seen at its well cannot be followed from it. The cisterns are dug under a dune that has no name, and only the digger's own band knows where.",
+   "icon": "quarry_stone",
+   "x": 6,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_lamp_relay"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Rakhool"
+       }
+      ]
+     }
+    ]
+   },
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_robs\n\thas_country_flag = zin_suunaq_robs\n}"
+    }
+   ],
+   "effects": [
+    {
+     "army_experience": 25
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 1,
+      "where": "random_owned"
+     }
+    },
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_suunaq_hidden_cisterns"
+    },
+    {
+     "tooltip": "The chest gains 10 toll."
+    }
+   ]
+  },
+  {
+   "key": "the_pilgrim_inns",
+   "name": "The Pilgrim Inns",
+   "desc": "Wayside inns of woven reed shade the wells the realm sells passage past. The innkeepers are Suunaq widows with tails, and nobody has yet haggled with one twice.",
+   "icon": "market_stalls",
+   "x": 10,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_lamp_relay"
+    ]
+   ],
+   "filters": [
+    "political"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Atssuun"
+       }
+      ]
+     }
+    ]
+   },
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_sells\n\thas_country_flag = zin_suunaq_sells\n}"
+    }
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": 25
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Noris"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Noris",
+         "modifier": "safe_road_paid",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_suunaq_wayside_inns"
+    },
+    {
+     "tooltip": "The chest gains 25 toll."
+    }
+   ]
+  },
+  {
+   "key": "the_dune_road_made",
+   "name": "The Dune Road Made",
+   "desc": "Wells, stones, lamps and inns are one road now, and the realm can take a caravan from the last green to the first in six nights. The road has a name, and the name is [ROOT.GetName].",
+   "icon": "sceptre",
+   "x": 8,
+   "y": 8,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_hidden_cisterns",
+     "the_pilgrim_inns"
+    ]
+   ],
+   "filters": [
+    "industry"
+   ],
+   "ai": {
+    "base": 30
+   },
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_toll_rich\n\tzin_shared_suunaq_toll_rich = yes\n}"
+    }
+   ],
+   "effects": [
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_suunaq_dune_road"
+    },
+    {
+     "tooltip": "The chest gains 10 toll. Dig a Deep Well raises one more work."
+    }
+   ]
+  },
+  {
+   "key": "the_toll_gate",
+   "name": "The Toll-Gate",
+   "desc": "A gate of two posts and a rope stands on the road at the narrowest dune, and a Suunaq sits beside it with her tail curled round a bell. The first caravan to pass pays; the second asks what happens if it does not.",
+   "icon": "charter_wall",
+   "x": 14,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_night_road"
+    ]
+   ],
+   "filters": [
+    "political"
+   ],
+   "ai": {
+    "base": 40
+   },
+   "effects": [
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 1,
+      "where": "capital"
+     }
+    },
+    {
+     "flag": "zin_suunaq_toll_gate"
+    },
+    {
+     "tooltip": "The chest gains 15 toll. The next focus chooses how the road is held: sold or robbed."
+    }
+   ]
+  },
+  {
+   "key": "sell_the_passage",
+   "name": "Sell the Passage",
+   "desc": "A sealed token, a night's guard and a stretch of safe sand, sold at a fair price. The caravan-masters grumble and pay, and come back next year with more beasts.",
+   "icon": "handshake_oath",
+   "x": 12,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_toll_gate"
+    ]
+   ],
+   "mutually_exclusive": [
+    "rob_the_road"
+   ],
+   "filters": [
+    "political"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Atssuun"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Shindor"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Rakhool"
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "call": "zin_shared_suunaq_fear_change",
+     "args": {
+      "number": -10
+     }
+    },
+    {
+     "add_spirit": "sold_roads"
+    },
+    {
+     "flag": "zin_suunaq_sells"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Noris"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Noris",
+         "modifier": "safe_road_paid",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "Sell Safe Passage brings 10 more toll and 5 more dread off. Strike a Caravan closes."
+    }
+   ]
+  },
+  {
+   "key": "rob_the_road",
+   "name": "Rob the Road",
+   "desc": "The tails come up out of the sand an hour after the last guard has drunk, and by dawn the caravan is a line of unladen beasts walking home. The roads are quiet for a week afterwards.",
+   "icon": "corsair_raider",
+   "x": 16,
+   "y": 4,
+   "days": 35,
+   "prerequisite": [
+    [
+     "the_toll_gate"
+    ]
+   ],
+   "mutually_exclusive": [
+    "sell_the_passage"
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 20,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Rakhool"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Atssuun"
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": 20
+     }
+    },
+    {
+     "call": "zin_shared_suunaq_fear_change",
+     "args": {
+      "number": 20
+     }
+    },
+    {
+     "add_spirit": "feared_roads"
+    },
+    {
+     "flag": "zin_suunaq_robs"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "exists": "Noris"
+       }
+      ],
+      "then": [
+       {
+        "opinion": {
+         "target": "Noris",
+         "modifier": "road_burned",
+         "both_ways": true
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "Strike a Caravan brings 10 more toll and 10 more dread. Sell Safe Passage closes."
+    }
+   ]
+  },
+  {
+   "key": "the_writ_of_safe_road",
+   "name": "The Writ of Safe Road",
+   "desc": "A writ sealed with a scorpion's tail-mark is carried in a master's sleeve across a hundred nights of dune, and every band that sees it lets him by. The realm that issues it holds the road by the stroke of a pen.",
+   "icon": "bracelet_seal",
+   "x": 12,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "sell_the_passage"
+    ]
+   ],
+   "filters": [
+    "research"
+   ],
+   "ai": {
+    "base": 35
+   },
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_seals"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_suunaq_writ_sealed"
+    },
+    {
+     "event": "master_of_caravans"
+    }
+   ]
+  },
+  {
+   "key": "the_ambush_posts",
+   "name": "The Ambush Posts",
+   "desc": "Three posts of piled thorn stand on the three roads to the wells, each with a band lying under it. A caravan that leaves the road for the shade finds out why the shade is so cheap.",
+   "icon": "pass_fort",
+   "x": 16,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "rob_the_road"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 35,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Rakhool"
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "call": "zin_shared_suunaq_fear_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "flag": "zin_suunaq_ambush_posts"
+    },
+    {
+     "tooltip": "The chest gains 15 toll and dread rises 10."
+    }
+   ]
+  },
+  {
+   "key": "the_guide_halls",
+   "name": "The Guide Halls",
+   "desc": "The guides' halls take a caravan from its first tent to its last, with a Suunaq walking in front and another behind. They are expensive and nobody has yet been robbed in one.",
+   "icon": "courier_pilgrim",
+   "x": 12,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_writ_of_safe_road"
+    ]
+   ],
+   "filters": [
+    "industry"
+   ],
+   "ai": {
+    "base": 35
+   },
+   "effects": [
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": 20
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_suunaq_guide_halls"
+    },
+    {
+     "tooltip": "The chest gains 20 toll."
+    }
+   ]
+  },
+  {
+   "key": "the_burning_season",
+   "name": "The Burning Season",
+   "desc": "Once a season the bands burn a caravan road from end to end, so that the next season's drivers remember why they paid. The smoke can be seen from the wells, and nobody in the realm pretends to be sorry.",
+   "icon": "ember_desert",
+   "x": 16,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_ambush_posts"
+    ]
+   ],
+   "filters": [
+    "war_support"
+   ],
+   "ai": {
+    "base": 35,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Rakhool"
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "event": "burning_season"
+    },
+    {
+     "call": "zin_shared_suunaq_fear_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "flag": "zin_suunaq_burning_season"
+    },
+    {
+     "tooltip": "Dread rises 10. The smoke comes again every 105 days."
+    }
+   ]
+  },
+  {
+   "key": "the_open_hand",
+   "name": "The Open Hand",
+   "desc": "The tail is laid down at the toll-gate and the hand held out, palm up, for every master who comes. The roads of [ROOT.GetName] are known as the safest in the dunes, and the realm is rich enough to afford the reputation.",
+   "icon": "olive_branch",
+   "x": 12,
+   "y": 7,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_guide_halls"
+    ]
+   ],
+   "filters": [
+    "political"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Atssuun"
+       }
+      ]
+     }
+    ]
+   },
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_toll_rich\n\tzin_shared_suunaq_toll_rich = yes\n}"
+    },
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_fear_low\n\tzin_shared_suunaq_fear_low = yes\n}"
+    }
+   ],
+   "effects": [
+    {
+     "swap_spirit": [
+      "sold_roads",
+      "sold_roads_2"
+     ]
+    },
+    {
+     "political_power": 100
+    },
+    {
+     "flag": "zin_suunaq_open_hand"
+    },
+    {
+     "tooltip": "Sell Safe Passage brings 10 more toll."
+    }
+   ]
+  },
+  {
+   "key": "the_closed_fist",
+   "name": "The Closed Fist",
+   "desc": "Every band knows the roads of [ROOT.GetName] by their silence, and a driver who hears nothing on them has already lost his goods. The realm is feared to its furthest well, and what it takes it takes at once.",
+   "icon": "banner_black",
+   "x": 16,
+   "y": 7,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_burning_season"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Rakhool"
+       }
+      ]
+     }
+    ]
+   },
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_fear_high\n\tzin_shared_suunaq_fear_high = yes\n}"
+    }
+   ],
+   "effects": [
+    {
+     "swap_spirit": [
+      "feared_roads",
+      "feared_roads_2"
+     ]
+    },
+    {
+     "army_experience": 50
+    },
+    {
+     "flag": "zin_suunaq_closed_fist"
+    },
+    {
+     "tooltip": "Strike a Caravan brings 10 more toll."
+    }
+   ]
+  },
+  {
+   "key": "count_the_moon_nights",
+   "name": "Count the Moon-Nights",
+   "desc": "The Suunaq pray to nothing in the sun and to the moon when the sun is gone, and they have never killed under a full one. [ROOT.GetName] now writes the nights down, so that the truce is a calendar and not a mood.",
+   "icon": "lantern_chain",
+   "x": 20,
+   "y": 3,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_night_road"
+    ]
+   ],
+   "filters": [
+    "political"
+   ],
+   "ai": {
+    "base": 35,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Shindor"
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "add_spirit": "moon_oath"
+    },
+    {
+     "political_power": 25
+    },
+    {
+     "flag": "zin_suunaq_moon_counted"
+    },
+    {
+     "event": {
+      "key": "moon_turns",
+      "days": 35
+     }
+    },
+    {
+     "tooltip": "Opens Keep the Moon Truce in the decision list. Each full moon asks the realm to keep the truce or to march."
+    }
+   ]
+  },
+  {
+   "key": "the_night_guides",
+   "name": "The Night-Guides",
+   "desc": "A guide who reads the sky as a ledger can walk a band from well to well without a lamp. They are paid by the star and they do not speak of the price.",
+   "icon": "black_isles",
+   "x": 18,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "count_the_moon_nights"
+    ]
+   ],
+   "filters": [
+    "research"
+   ],
+   "ai": {
+    "base": 30
+   },
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_camp"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "flag": "zin_suunaq_night_guides"
+    },
+    {
+     "tooltip": "The chest gains 10 toll."
+    }
+   ]
+  },
+  {
+   "key": "the_burrow_watch",
+   "name": "The Burrow Watch",
+   "desc": "The bands lie under the dunes by day with one sentry in ten awake, and the sentry's tail is the only thing above the sand. The watch is the realm's oldest custom and its cheapest wall.",
+   "icon": "ward_circle",
+   "x": 22,
+   "y": 4,
+   "days": 70,
+   "prerequisite": [
+    [
+     "count_the_moon_nights"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Shindor"
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "building": {
+      "type": "bunker",
+      "level": 2,
+      "where": "capital"
+     }
+    },
+    {
+     "research": {
+      "categories": [
+       "zin_cat_walls"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "flag": "zin_suunaq_burrow_watch"
+    }
+   ]
+  },
+  {
+   "key": "the_cool_march",
+   "name": "The Cool March",
+   "desc": "Between moonset and the first heat the bands cover as many miles as a hot day would take from a horse. They arrive tired and they arrive first.",
+   "icon": "footprints_snow",
+   "x": 18,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_night_guides"
+    ]
+   ],
+   "filters": [
+    "manpower"
+   ],
+   "ai": {
+    "base": 30
+   },
+   "effects": [
+    {
+     "manpower": 5000
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 1000
+     }
+    },
+    {
+     "flag": "zin_suunaq_cool_march"
+    }
+   ]
+  },
+  {
+   "key": "the_dawn_ambush",
+   "name": "The Dawn Ambush",
+   "desc": "A band that marched all night lies down in the shadow of a dune a hundred paces from the enemy's tents and waits for the first light. The enemy's sentries have always been looking the other way.",
+   "icon": "wild_hunt",
+   "x": 22,
+   "y": 5,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_burrow_watch"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Rakhool"
+       }
+      ]
+     }
+    ]
+   },
+   "effects": [
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": 15
+     }
+    },
+    {
+     "call": "zin_shared_suunaq_fear_change",
+     "args": {
+      "number": 10
+     }
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "flag": "zin_suunaq_dawn_ambush"
+    },
+    {
+     "tooltip": "The chest gains 15 toll and dread rises 10."
+    }
+   ]
+  },
+  {
+   "key": "the_moon_ledger",
+   "name": "The Moon-Ledger",
+   "desc": "The moots of the bands keep one book of the nights the realm kept its truce and the nights it did not. Both columns are read aloud at the next full moon, and nobody has ever interrupted.",
+   "icon": "book_lore",
+   "x": 20,
+   "y": 6,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_cool_march",
+     "the_dawn_ambush"
+    ]
+   ],
+   "filters": [
+    "research"
+   ],
+   "ai": {
+    "base": 35
+   },
+   "effects": [
+    {
+     "research": {
+      "categories": [
+       "zin_cat_scholarship"
+      ],
+      "bonus": 0.5,
+      "uses": 1
+     }
+    },
+    {
+     "political_power": 50
+    },
+    {
+     "flag": "zin_suunaq_moon_ledger"
+    },
+    {
+     "tooltip": "Each moon the realm keeps brings 5 toll."
+    }
+   ]
+  },
+  {
+   "key": "the_oath_stone",
+   "name": "The Oath-Stone",
+   "desc": "A black stone is raised in the middle of the camp and every headman lays a tail across it. Whoever breaks the truce afterwards will be taken to the stone, and the stone has never forgotten anyone.",
+   "icon": "ring_doors",
+   "x": 18,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_moon_ledger"
+    ]
+   ],
+   "filters": [
+    "stability"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Shindor"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Rakhool"
+       }
+      ]
+     }
+    ]
+   },
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_moon_oath_held\n\thas_idea = zin_shared_suunaq_moon_oath\n}"
+    },
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_moons_kept\n\tzin_shared_suunaq_moons_kept = yes\n}"
+    },
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_no_new_moon\n\tNOT = { has_country_flag = zin_suunaq_new_moon_hosts }\n}"
+    }
+   ],
+   "effects": [
+    {
+     "swap_spirit": [
+      "moon_oath",
+      "moon_oath_2"
+     ]
+    },
+    {
+     "flag": "zin_suunaq_oath_stone"
+    }
+   ]
+  },
+  {
+   "key": "the_new_moon_hosts",
+   "name": "The New-Moon Hosts",
+   "desc": "Under the dark of the moon no truce binds, and the bands that march then call themselves the Unlit. They come back with more than they left with, and with fewer friends at the moot.",
+   "icon": "war_drums",
+   "x": 22,
+   "y": 7,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_moon_ledger"
+    ]
+   ],
+   "filters": [
+    "army"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 2,
+      "if": [
+       {
+        "country": "Rakhool"
+       }
+      ]
+     },
+     {
+      "factor": 0.5,
+      "if": [
+       {
+        "country": "Shindor"
+       }
+      ]
+     }
+    ]
+   },
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_unlit_way\n\tOR = {\n\t\thas_country_flag = zin_suunaq_oath_broken\n\t\thas_country_flag = zin_suunaq_trail_walkers\n\t}\n}"
+    },
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_no_oath_stone\n\tNOT = { has_country_flag = zin_suunaq_oath_stone }\n}"
+    }
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "spirit": "moon_oath"
+       }
+      ],
+      "then": [
+       {
+        "swap_spirit": [
+         "moon_oath",
+         "moonless_bands"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "equipment": {
+      "type": "zin_arms_equipment",
+      "amount": 2000
+     }
+    },
+    {
+     "army_experience": 50
+    },
+    {
+     "flag": "zin_suunaq_new_moon_hosts"
+    }
+   ]
+  },
+  {
+   "key": "the_cold_moon_vigil",
+   "name": "The Cold-Moon Vigil",
+   "desc": "On the longest night every band of the realm lies still under the sand and counts the stars until dawn. What each headman counted is said aloud, and the realm learns what it has become.",
+   "icon": "eye_watchful",
+   "x": 20,
+   "y": 8,
+   "days": 105,
+   "prerequisite": [
+    [
+     "the_oath_stone",
+     "the_new_moon_hosts"
+    ]
+   ],
+   "filters": [
+    "political"
+   ],
+   "ai": {
+    "base": 30
+   },
+   "effects": [
+    {
+     "political_power": 100
+    },
+    {
+     "army_experience": 25
+    },
+    {
+     "flag": "zin_suunaq_moon_vigil"
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "flag": "zin_suunaq_oath_stone"
+       }
+      ],
+      "then": [
+       {
+        "call": "zin_shared_suunaq_fear_change",
+        "args": {
+         "number": -20
+        }
+       }
+      ],
+      "else": [
+       {
+        "call": "zin_shared_suunaq_toll_change",
+        "args": {
+         "number": 30
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tooltip": "Under the oath dread falls 20; under the new moon the bands bring home 30 toll."
+    }
+   ]
+  },
+  {
+   "key": "the_moot_of_the_cold_moon",
+   "name": "The Moot of the Cold Moon",
+   "desc": "The headmen of every band come to one camp under one moon, the tail-guard on the left and the toll-keepers on the right, and for three nights nobody leaves. A realm that can hold this moot can hold anything the dunes throw at it.",
+   "icon": "council_table",
+   "x": 8,
+   "y": 9,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_dune_road_made"
+    ]
+   ],
+   "filters": [
+    "political"
+   ],
+   "ai": {
+    "base": 40
+   },
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_tail_guard_raised\n\thas_country_flag = zin_suunaq_tail_guard\n}"
+    },
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_road_chosen_end\n\tOR = {\n\t\thas_country_flag = zin_suunaq_open_hand\n\t\thas_country_flag = zin_suunaq_closed_fist\n\t}\n}"
+    },
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_moon_vigil_kept\n\thas_country_flag = zin_suunaq_moon_vigil\n}"
+    }
+   ],
+   "effects": [
+    {
+     "political_power": 100
+    },
+    {
+     "flag": "zin_suunaq_moot_called"
+    },
+    {
+     "tooltip": "Opens the last works of the realm: the Moon-Roads, the Long Reach and the Last Night Road."
+    }
+   ]
+  },
+  {
+   "key": "the_moon_roads",
+   "name": "The Moon-Roads",
+   "desc": "The toll-keepers pour the chest into the dunes: stone on every ridge, a well at every day's end, a workshop in every camp. The roads are lit by the moon and paid for by everyone else.",
+   "icon": "caravan",
+   "x": 6,
+   "y": 10,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_moot_of_the_cold_moon"
+    ]
+   ],
+   "filters": [
+    "industry"
+   ],
+   "ai": {
+    "base": 35,
+    "modifiers": [
+     {
+      "add": 15,
+      "if": [
+       {
+        "check": "zin_shared_suunaq_toll_hoard"
+       }
+      ]
+     }
+    ]
+   },
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_toll_rich\n\tzin_shared_suunaq_toll_rich = yes\n}"
+    }
+   ],
+   "effects": [
+    {
+     "call": "zin_shared_suunaq_toll_change",
+     "args": {
+      "number": -30
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 3,
+      "where": "capital"
+     }
+    },
+    {
+     "building": {
+      "type": "infrastructure",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "building": {
+      "type": "industrial_complex",
+      "level": 2,
+      "where": "random_owned"
+     }
+    },
+    {
+     "flag": "zin_suunaq_moon_roads"
+    },
+    {
+     "tooltip": "Spends 30 toll from the chest."
+    }
+   ]
+  },
+  {
+   "key": "the_long_reach",
+   "name": "The Long Reach",
+   "desc": "The tails of [ROOT.GetName] reach past the last well and lay claim to the next one, and the one after. The claim is a lamp on a pole, and the bands that stand under it say it is theirs.",
+   "icon": "war_council_map",
+   "x": 10,
+   "y": 10,
+   "days": 70,
+   "prerequisite": [
+    [
+     "the_moot_of_the_cold_moon"
+    ]
+   ],
+   "filters": [
+    "annexation"
+   ],
+   "ai": {
+    "base": 30,
+    "modifiers": [
+     {
+      "factor": 0,
+      "if": [
+       {
+        "check": "zin_shared_suunaq_fear_danger"
+       }
+      ]
+     },
+     {
+      "factor": 1.5,
+      "if": [
+       {
+        "country": "Rakhool"
+       }
+      ]
+     }
+    ]
+   },
+   "available": [
+    {
+     "raw": "custom_trigger_tooltip = {\n\ttooltip = zin_kind_suunaq_tip_toll_reserve\n\tzin_shared_suunaq_toll_reserve = yes\n}"
+    }
+   ],
+   "effects": [
+    {
+     "if": {
+      "limit": [
+       {
+        "country": "Rakhool"
+       },
+       {
+        "exists": "Delbiz"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Delbiz"
+       }
+      ]
+     }
+    },
+    {
+     "if": {
+      "limit": [
+       {
+        "not": [
+         {
+          "country": "Rakhool"
+         }
+        ]
+       },
+       {
+        "exists": "Wahatud"
+       }
+      ],
+      "then": [
+       {
+        "claims_on": "Wahatud"
+       }
+      ]
+     }
+    },
+    {
+     "flag": "zin_suunaq_long_reach"
+    },
+    {
+     "tooltip": "The claims open raids on the neighbouring holder of the nearest wells, and no conquest."
+    }
+   ]
+  },
+  {
+   "key": "the_last_night_road",
+   "name": "The Last Night Road",
+   "desc": "One road, laid in the dark and never finished, runs from the first well of [ROOT.GetName] to the last. The moot now meets on it, and chooses what the realm will be when the moon has set.",
+   "icon": "crown_witnesses",
+   "x": 8,
+   "y": 11,
+   "days": 140,
+   "prerequisite": [
+    [
+     "the_moon_roads"
+    ],
+    [
+     "the_long_reach"
+    ]
+   ],
+   "filters": [
+    "political"
+   ],
+   "ai": {
+    "base": 30
+   },
+   "effects": [
+    {
+     "event": "the_cold_moon_moot"
+    },
+    {
+     "flag": "zin_suunaq_last_night_road"
+    }
+   ]
+  }
+ ]
+}

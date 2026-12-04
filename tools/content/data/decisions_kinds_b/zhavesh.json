@@ -1,0 +1,200 @@
+{
+  "tree": "shared_zhavesh",
+  "category": {
+    "id": "zin_kind_zhavesh_ash_ledger",
+    "icon": "GFX_idea_zin_censer",
+    "priority": 5,
+    "name": "The Ash Ledger",
+    "desc": "What burned, what fed and what is still owed. Hunger in the ash: [?zin_zhavesh_hunger|0] of 100. Calm below 30, ravening from 60, burning the order from 80 (from 90 once the hunger is kept), and at 100 it turns on the realm. It climbs with every season and falls by feeding.",
+    "visible": [
+      "has_country_flag = zin_zhavesh_decisions_open"
+    ]
+  },
+  "loc": {
+    "zin_kind_zhavesh_tip_some": "The hunger is at least 10.",
+    "zin_kind_zhavesh_tip_hunger_20": "The hunger is at least 20.",
+    "zin_kind_zhavesh_tip_hunger_30": "The hunger is at least 30.",
+    "zin_kind_zhavesh_tip_calm": "The hunger is calm: below 30.",
+    "zin_kind_zhavesh_tip_stirring": "The hunger has stirred: 40 or more.",
+    "zin_kind_zhavesh_tip_ravening": "The hunger is ravening: 60 or more, and not yet burning the order.",
+    "zin_kind_zhavesh_tip_below_ravening": "The hunger is below 60.",
+    "zin_kind_zhavesh_tip_not_burning": "The hunger is not burning the order.",
+    "zin_kind_zhavesh_tip_hands": "The levy can spare four hundred hands.",
+    "zin_kind_zhavesh_tip_reckon_bury": "The court laid the names down.",
+    "zin_kind_zhavesh_tip_reckon_avenge": "The court kept the names burning.",
+    "zin_kind_zhavesh_tip_scour": "The hunger falls by 10.",
+    "zin_kind_zhavesh_tip_scour_kept": "The Hunger Kept takes the hunger down by 20 instead.",
+    "zin_kind_zhavesh_tip_offer": "The hunger falls by 20 and four hundred hands go to the hearths.",
+    "zin_kind_zhavesh_tip_offer_halls": "The Warm Halls take the hunger down by 10 more.",
+    "zin_kind_zhavesh_tip_loose": "The hunger falls by 25. A neighbour loses some order.",
+    "zin_kind_zhavesh_tip_loose_seen": "Unless the veil hides the hand, the neighbour remembers whose smoke it was.",
+    "zin_kind_zhavesh_tip_loose_night": "The Night Columns take the hunger down by 10 more.",
+    "zin_kind_zhavesh_tip_loose_wind": "The Hunting Wind brings back spoils: 25 favour.",
+    "zin_kind_zhavesh_tip_draw": "The hunger falls by 30.",
+    "zin_kind_zhavesh_tip_draw_hand": "The Master's Hand takes the hunger down by 10 more.",
+    "zin_kind_zhavesh_tip_feast": "The hunger falls by 40. The old master takes offence, and the host gains some will.",
+    "zin_kind_zhavesh_tip_host": "The hunger falls by 30. A host rises from it: 1000 hands and 200 arms."
+  },
+  "decisions": [
+    {
+      "id": "zin_kind_zhavesh_scour_the_cinders",
+      "icon": "GFX_idea_zin_ember_desert",
+      "name": "Scour the Cinders",
+      "cost": 25,
+      "desc": "The wraiths lie down in the black soil and drink what is left of the burning. The ground goes grey for a month and the realm goes quiet, and the wraiths do not thank anyone for it.",
+      "visible": [
+        "has_country_flag = zin_zhavesh_decisions_open"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_zhavesh_tip_some\n\tcheck_variable = { var = zin_zhavesh_hunger value = 10 compare = greater_than_or_equals }\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = -10 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_zhavesh_hunger_kept }\n\t\tadd_to_temp_variable = { zin_arg_number = -10 }\n\t}\n\tzin_shared_zhavesh_hunger_change = yes\n}",
+        "custom_effect_tooltip = zin_kind_zhavesh_tip_scour",
+        "if = {\n\tlimit = { has_country_flag = zin_zhavesh_hunger_kept }\n\tcustom_effect_tooltip = zin_kind_zhavesh_tip_scour_kept\n}"
+      ],
+      "days_remove": 35,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 25\n\tzin_shared_zhavesh_hunger_stirring = yes\n}",
+        "modifier = {\n\tadd = 25\n\tzin_shared_zhavesh_hunger_ravening = yes\n}",
+        "modifier = {\n\tadd = 100\n\tzin_shared_zhavesh_hunger_burning = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_zhavesh_offer_at_the_cold_hearth",
+      "icon": "GFX_idea_zin_alms_bread",
+      "name": "Offer at the Cold Hearth",
+      "cost": 50,
+      "desc": "The folk carry wood, bones and names to the cold hearths and the wraiths take the warmth out of them. The offering is made in the open, and nobody goes home hungry who can help it.",
+      "visible": [
+        "has_country_flag = zin_zhavesh_offering_road"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_zhavesh_tip_hunger_20\n\tcheck_variable = { var = zin_zhavesh_hunger value = 20 compare = greater_than_or_equals }\n}",
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_zhavesh_tip_hands\n\thas_manpower > 399\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = -20 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_zhavesh_warm_halls }\n\t\tadd_to_temp_variable = { zin_arg_number = -10 }\n\t}\n\tzin_shared_zhavesh_hunger_change = yes\n}",
+        "add_manpower = -400",
+        "custom_effect_tooltip = zin_kind_zhavesh_tip_offer",
+        "if = {\n\tlimit = { has_country_flag = zin_zhavesh_warm_halls }\n\tcustom_effect_tooltip = zin_kind_zhavesh_tip_offer_halls\n}"
+      ],
+      "days_remove": 70,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 20\n\tzin_shared_zhavesh_hunger_stirring = yes\n}",
+        "modifier = {\n\tadd = 30\n\tzin_shared_zhavesh_hunger_ravening = yes\n}",
+        "modifier = {\n\tadd = 100\n\tzin_shared_zhavesh_hunger_burning = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_zhavesh_loose_the_smoke",
+      "icon": "GFX_idea_zin_wild_hunt",
+      "name": "Loose the Smoke",
+      "cost": 75,
+      "desc": "At night the smoke goes over the border and comes back heavier. A neighbour wakes to cold hearths and a bad feeling, and the wraiths wake fed.",
+      "visible": [
+        "has_country_flag = zin_zhavesh_smoke_loosed"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_zhavesh_tip_hunger_30\n\tcheck_variable = { var = zin_zhavesh_hunger value = 30 compare = greater_than_or_equals }\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = -25 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_zhavesh_night_columns }\n\t\tadd_to_temp_variable = { zin_arg_number = -10 }\n\t}\n\tzin_shared_zhavesh_hunger_change = yes\n}",
+        "zin_shared_zhavesh_smoke_neighbour = yes",
+        "if = {\n\tlimit = { has_country_flag = zin_zhavesh_hunting_wind }\n\tadd_political_power = 25\n}",
+        "custom_effect_tooltip = zin_kind_zhavesh_tip_loose",
+        "custom_effect_tooltip = zin_kind_zhavesh_tip_loose_seen",
+        "if = {\n\tlimit = { has_country_flag = zin_zhavesh_night_columns }\n\tcustom_effect_tooltip = zin_kind_zhavesh_tip_loose_night\n}",
+        "if = {\n\tlimit = { has_country_flag = zin_zhavesh_hunting_wind }\n\tcustom_effect_tooltip = zin_kind_zhavesh_tip_loose_wind\n}"
+      ],
+      "days_remove": 70,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 20\n\tzin_shared_zhavesh_hunger_stirring = yes\n}",
+        "modifier = {\n\tadd = 30\n\tzin_shared_zhavesh_hunger_ravening = yes\n}",
+        "modifier = {\n\tadd = 100\n\tzin_shared_zhavesh_hunger_burning = yes\n}",
+        "modifier = {\n\tfactor = 0.5\n\toriginal_tag = SKU\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_zhavesh_draw_on_the_master_fire",
+      "icon": "GFX_idea_zin_handshake_oath",
+      "name": "Draw on the Master Fire",
+      "cost": 100,
+      "desc": "The wraiths carry a bowl of their own cold ash to the master's hearth and come back with it burning. The master names a price, and the court pays it without looking at the sum.",
+      "visible": [
+        "has_country_flag = zin_zhavesh_kneeled"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_zhavesh_tip_stirring\n\tzin_shared_zhavesh_hunger_stirring = yes\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = -30 }\n\tif = {\n\t\tlimit = { has_country_flag = zin_zhavesh_masters_hand }\n\t\tadd_to_temp_variable = { zin_arg_number = -10 }\n\t}\n\tzin_shared_zhavesh_hunger_change = yes\n}",
+        "custom_effect_tooltip = zin_kind_zhavesh_tip_draw",
+        "if = {\n\tlimit = { has_country_flag = zin_zhavesh_masters_hand }\n\tcustom_effect_tooltip = zin_kind_zhavesh_tip_draw_hand\n}"
+      ],
+      "days_remove": 105,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tzin_shared_zhavesh_hunger_stirring = yes\n}",
+        "modifier = {\n\tadd = 40\n\tzin_shared_zhavesh_hunger_ravening = yes\n}",
+        "modifier = {\n\tadd = 100\n\tzin_shared_zhavesh_hunger_burning = yes\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_zhavesh_feast_on_the_old_chain",
+      "icon": "GFX_idea_zin_chain_broken",
+      "name": "Feast on the Old Chain",
+      "cost": 75,
+      "desc": "The wraiths follow the cut links back to the ground the old master still holds, and drink there. The master sees the smoke from its own windows and does not forget which way it blew.",
+      "visible": [
+        "has_country_flag = zin_zhavesh_broken"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_zhavesh_tip_stirring\n\tzin_shared_zhavesh_hunger_stirring = yes\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = -40 }\n\tzin_shared_zhavesh_hunger_change = yes\n}",
+        "if = {\n\tlimit = { original_tag = SKU }\n\tadd_opinion_modifier = { target = GOL modifier = zin_shared_zhavesh_chain_cut }\n\treverse_add_opinion_modifier = { target = GOL modifier = zin_shared_zhavesh_chain_cut }\n}",
+        "if = {\n\tlimit = { original_tag = ZHA }\n\tadd_opinion_modifier = { target = PUV modifier = zin_shared_zhavesh_chain_cut }\n\treverse_add_opinion_modifier = { target = PUV modifier = zin_shared_zhavesh_chain_cut }\n}",
+        "add_war_support = 0.05",
+        "custom_effect_tooltip = zin_kind_zhavesh_tip_feast"
+      ],
+      "days_remove": 140,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 30\n\tzin_shared_zhavesh_hunger_stirring = yes\n}",
+        "modifier = {\n\tadd = 40\n\tzin_shared_zhavesh_hunger_ravening = yes\n}",
+        "modifier = {\n\tadd = 100\n\tzin_shared_zhavesh_hunger_burning = yes\n}",
+        "modifier = {\n\tfactor = 0.5\n\toriginal_tag = ZHA\n}"
+      ]
+    },
+    {
+      "id": "zin_kind_zhavesh_call_the_ash_host",
+      "icon": "GFX_idea_zin_grave_host",
+      "name": "Call the Ash Host",
+      "cost": 100,
+      "desc": "The hunger is let run to its worst and then called by name, and a host stands up out of the black ground with it. It eats the hunger as it rises, and does not stay long.",
+      "visible": [
+        "has_country_flag = zin_zhavesh_fed_host"
+      ],
+      "available": [
+        "custom_trigger_tooltip = {\n\ttooltip = zin_kind_zhavesh_tip_ravening\n\tzin_shared_zhavesh_hunger_ravening = yes\n}"
+      ],
+      "complete_effect": [
+        "hidden_effect = {\n\tset_temp_variable = { zin_arg_number = -30 }\n\tzin_shared_zhavesh_hunger_change = yes\n}",
+        "add_manpower = 1000",
+        "add_equipment_to_stockpile = { type = zin_arms_equipment amount = 200 }",
+        "custom_effect_tooltip = zin_kind_zhavesh_tip_host"
+      ],
+      "days_remove": 140,
+      "ai_will_do": [
+        "base = 0",
+        "modifier = {\n\tadd = 40\n\tzin_shared_zhavesh_hunger_ravening = yes\n}",
+        "modifier = {\n\tadd = 20\n\tzin_shared_zhavesh_hunger_burning = yes\n}"
+      ]
+    }
+  ]
+}

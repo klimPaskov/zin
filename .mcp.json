@@ -1,0 +1,34 @@
+{
+  "mcpServers": {
+    "meshy": {
+      "type": "stdio",
+      "command": "C:/Users/klimp/AppData/Local/HOI4 Mod Setup/hoi4-mod-setup.exe",
+      "args": [
+        "--run-verified-meshy-mcp"
+      ],
+      "env": {
+        "MESHY_API_KEY": "${MESHY_API_KEY}"
+      }
+    },
+    "blender_hoi4": {
+      "type": "stdio",
+      "command": "cmd.exe",
+      "args": [
+        "/d",
+        "/c",
+        "call",
+        ".tools/3d_pipeline/wrappers/run_blender_hoi4_adapter.cmd"
+      ],
+      "env": {}
+    },
+    "hoi4_imagegen": {
+      "type": "stdio",
+      "command": "C:/Users/klimp/OneDrive/Documents/Paradox Interactive/Hearts of Iron IV/mod/zin/.tools/image_generation/hoi4-imagegen/0.4.8/hoi4-imagegen-mcp.exe",
+      "args": [
+        "--project-root",
+        "C:/Users/klimp/OneDrive/Documents/Paradox Interactive/Hearts of Iron IV/mod/zin"
+      ],
+      "env": {}
+    }
+  }
+}

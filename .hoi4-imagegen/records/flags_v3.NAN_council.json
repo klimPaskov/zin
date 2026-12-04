@@ -1,0 +1,586 @@
+{
+  "asset_id": "flags_v3.NAN_council",
+  "family": "flag",
+  "generated_at": "2026-11-27T18:31:14Z",
+  "last_install": {
+    "approval_id": "apr-6c56dd2f78287130",
+    "family": "flag",
+    "files": [
+      {
+        "container": "tga",
+        "path": "gfx/flags/NAN_council.tga",
+        "pixels_sha256": "7306a31bf2c01baa5c6e89569c83b397450838971c2a8ee4c4a96d1f612835fb",
+        "sha256": "a9c996af005363ee39f8fd57d04354cbf4e9285ed867c3ea6a0ae30cc450f36f"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/medium/NAN_council.tga",
+        "pixels_sha256": "d03154fe10377f9d6fe8fa956a65f35593a36ce0460112e6bf49188c21e5a344",
+        "sha256": "374c21557a201eeee7b6f778945a43ab6920a23a5d97c20a06b654aac9b4a4e0"
+      },
+      {
+        "container": "tga",
+        "path": "gfx/flags/small/NAN_council.tga",
+        "pixels_sha256": "9c3fa647082ab54952da417ce493c62d9689165f12cc3a55f7d32e2341811ee8",
+        "sha256": "67fcf7c07a57eb07fe794ba8e0260df5a12b59774e4fb373b6ee3142e0b36ec4"
+      }
+    ],
+    "gfx_file": null,
+    "mode": "handoff",
+    "replaced": [],
+    "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+    "sprites": [],
+    "target": "flags_v3.NAN_democratic-v1-p1"
+  },
+  "ledger_entries": [
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.NAN_council",
+      "data": {
+        "estimate_usd": 0.0,
+        "model": "gpt-6-luna",
+        "plan_hash": "5df8943e9575725480d847ab5dfca7e1c90d10fc1852961b800cd27ed32cd5fc",
+        "plan_id": "plan-5df8943e95757254",
+        "provider": "chatgpt_login"
+      },
+      "hash": "e12c4178374e80873b119092528eb6e5c2cad3f3a6ce126ca59a42c5d9ebbf66",
+      "kind": "plan_created",
+      "prev": "8dc2bcfb4e656c9336518e36996360fe554ac92451ed7a6e2f5dcf429c4a0363",
+      "seq": 28126,
+      "ts": "2026-11-27T16:12:20Z"
+    },
+    {
+      "artifact_id": null,
+      "asset_id": "flags_v3.NAN_council",
+      "data": {
+        "asset_id": "flags_v3.NAN_council",
+        "candidate_dir": "docs/assets/flags_v3/source_png",
+        "editing": false,
+        "estimated_usd": 0.0,
+        "idempotency_key": "flags_v3-NAN_democratic-v1",
+        "job_id": "job-3b9c7bad23f9",
+        "model": "gpt-6-luna",
+        "prompt": "Create one Hearts of Iron IV country flag: One national flag for a medieval-fantasy strategy game: the Light flag of Gialven, a realm of Mirolon wardens and the Ember freeholds, painted in the manner of Byzantine frontier (akritai) and Armenian Cilician standards (10th-13th century). Reference 1 is a real banner: follow its field, colours and the way its charge sits, as a full rectangle without its cut, pole or setting. The other references are more real banners and period art: follow their drawing manner, how figures, crowns, crosses and buildings are stylised and the richness of their colours; never copy their arms, parchment, texture or aged colour. The flag: A banner quartered storm-slate and ember-ochre; in the first and fourth quarters a large salt-cream galley with one square sail, in the second and third a large storm-slate cross patee, every charge wholly inside its quarter..\n\nRequirements:\n- One national flag alone, a full wide rectangle of cloth seen flat and straight on, filling the whole image edge to edge on all four sides: no ground, margin, pole, frame or shadow, and no tails, swallowtail, notched, torn or pointed edge.\n- Every part of the flag, its whole field included, is in the colours the brief names; no mid-grey ground, grey patches, gaps or holes anywhere.\n- A composition, not a lone charge: the main figure and the second element the brief names, both large enough to read when the flag is shrunk to 41 by 26 pixels and still to show as a silhouette at 10 by 7.\n\nStyle:\n- a banner painted in a period manuscript or roll of arms: lively hand-drawn outlines of varying weight, heraldic stylisation, flat colour with at most light painted modelling, rich colours\n\nReference images, in the order attached:\n1. style anchor: match its painting style, palette and level of detail\n2. style anchor: match its painting style, palette and level of detail\n3. style anchor: match its painting style, palette and level of detail\n4. style anchor: match its painting style, palette and level of detail\n5. style anchor: match its painting style, palette and level of detail\n6. style anchor: match its painting style, palette and level of detail\n7. style anchor: match its painting style, palette and level of detail\nThe style anchor images were chosen for this image. Match their form, framing, materials and palette; the vanilla form described under Requirements applies only where they do not show one.\n\nAvoid: letters or numbers, unless the brief names a script; watermark or signature; a pole, cloth folds or perspective; a margin or grey ground around the flag; wool, weave, stitching or cloth texture; parchment, paint texture, damage or aged colour; glossy sheen or 3D modelling; modern clip-art, smooth vector icons or a uniform heavy outline; toy, cute or mascot proportions; a naturalistic painting, landscape or scene; birds, fish or crescents.\n\nProduce exactly one image.\n",
+        "prompts_dir": "docs/assets/flags_v3/prompts",
+        "provider": "chatgpt_login",
+        "request_hash": "e6b57767c77827c1e8a9cef5d4e2293f3a1869b0c2d2dbd15d42069e3722714b",
+        "template": {
+          "asset": "NAN_council",
+          "asset_id": "flags_v3.NAN_council",
+          "candidate_id": "",
+          "canvas": [
+            82,
+            52
+          ],
+          "cost": {
+            "actual_usd": null,
+            "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+            "estimated_usd": 0.0,
+            "funding": "plan_quota",
+            "reserved_usd": 0.0,
+            "usage_unknown": true
+          },
+          "family": "flag",
+          "feature_slug": "flags_v3",
+          "has_transparency": false,
+          "idempotency_key": "flags_v3-NAN_democratic-v1",
+          "model": "gpt-6-luna",
+          "note": null,
+          "parent": null,
+          "path": "",
+          "pixels_sha256": "",
+          "plan_hash": "5df8943e9575725480d847ab5dfca7e1c90d10fc1852961b800cd27ed32cd5fc",
+          "plan_id": "plan-5df8943e95757254",
+          "profile": {
+            "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+            "id": "flag",
+            "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+            "style_pack": "flags_v3_banner"
+          },
+          "prompt_sha256": "b8bde2f9603c409f97e1112fdd55333b2edb8e818417d9fea9bdc6bc823d683f",
+          "provider": "chatgpt_login",
+          "provider_request_id": null,
+          "references": [
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/mirolon/skylitzes_fol43b_banner.png",
+              "role": "style_anchor",
+              "sha256": "7a4e64a65a43fb59edfa26d6fa813db717026c6e4b4accbf9f5f256fe8bb5d96"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/mirolon/serbian_empire_bicolour_hilandar.png",
+              "role": "style_anchor",
+              "sha256": "64d9ada65179e687ef6b3342d00bec9163105de5fb4f467147cffdd4c3dbf6df"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/mirolon/skylitzes_fol31r_banner.png",
+              "role": "style_anchor",
+              "sha256": "649926509d6ee75a9670c84726f221a86e73b3a54a044de8781043f90298874c"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/mirolon/skylitzes_fol73va_banner.png",
+              "role": "style_anchor",
+              "sha256": "4c28e9c884d11ee056b1a41e27dd1f1953cdb83d87565968ba68d623582e7050"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/mirolon/byzantine_banner_cropped_book.png",
+              "role": "style_anchor",
+              "sha256": "5496e4f2094be3e3ee6c4f5b70c0ed74533a736592e7f51b369a3d56a71b6357"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/mirolon/skylitzes_fol32v_page.jpg",
+              "role": "style_anchor",
+              "sha256": "3c6fb85c8a17aa9557abfb316f55787e3278f1b04eff28f2e9f35da764ca7952"
+            },
+            {
+              "origin": "project",
+              "path": "docs/plans/flags_v2/references/mirolon/skylitzes_fol31r_page.jpg",
+              "role": "style_anchor",
+              "sha256": "57e28638510c28ffa938c0c2a978bc9f88e5ef78d5422b63778334d3b706e7e2"
+            }
+          ],
+          "request_hash": "e6b57767c77827c1e8a9cef5d4e2293f3a1869b0c2d2dbd15d42069e3722714b",
+          "sha256": "",
+          "size": [
+            0,
+            0
+          ],
+          "usage": null,
+          "version": 0
+        }
+      },
+      "hash": "ea262b95d822217b3d46b0137dc6bd4d710c357c61c0a80925913986763c173d",
+      "kind": "job_intent",
+      "prev": "e12c4178374e80873b119092528eb6e5c2cad3f3a6ce126ca59a42c5d9ebbf66",
+      "seq": 28127,
+      "ts": "2026-11-27T16:12:23Z"
+    },
+    {
+      "artifact_id": "flags_v3.NAN_democratic-v1",
+      "asset_id": "flags_v3.NAN_council",
+      "data": {
+        "asset": "NAN_council",
+        "asset_id": "flags_v3.NAN_council",
+        "candidate_id": "flags_v3.NAN_democratic-v1",
+        "canvas": [
+          82,
+          52
+        ],
+        "cost": {
+          "actual_usd": null,
+          "basis": "ChatGPT plan quota: there is no per-image price and no usage report, so spend is recorded as unknown and no operator allowance is ever charged",
+          "estimated_usd": 0.0,
+          "funding": "plan_quota",
+          "reserved_usd": 0.0,
+          "usage_unknown": true
+        },
+        "family": "flag",
+        "feature_slug": "flags_v3",
+        "has_transparency": false,
+        "idempotency_key": "flags_v3-NAN_democratic-v1",
+        "model": "gpt-6-luna",
+        "note": "ran on gpt-6-luna at high reasoning effort, as reported by the backend; usage is not reported; image tool model (chosen by the backend): gpt-image-2-codex; image size: 1536x1024; image quality: low; image background: opaque; image output_format: png; revised prompt: Create exactly one Hearts of Iron IV national flag image, full-bleed wide 3:2 rectangular flag viewed perfectly flat and straight-on, filling all edges, no border/margin/pole/folds/shadow. Heraldic quartering: four equal quarters divided by clean horizontal and vertical central lines. First and fourth quarters storm-slate blue-gray; second and third quarters rich ember-ochre golden orange. In the first and fourth quarters place a large salt-cream medieval galley, each wholly within its quarter, side profile, with single square sail; simple readable ancient galley silhouette with hull, mast and square sail, stylized with lively fine uneven dark ink outlines and small period manuscript details, not clip art. In second and third quarters each place one large storm-slate cross patée, entirely within that quarter. Arrange charges centered, bold enough to read at tiny icon size, balanced and uncluttered. Style of Byzantine frontier akritai / Armenian Cilician 10th-13th century manuscript heraldic painting: lively hand-drawn outlines varying in weight, stylized forms, flat rich pigments with only very light painted modeling, vivid saturated storm-slate, ember-ochre and salt-cream. Avoid any other colors for field; no mid-grey or gaps. Clean uninterrupted flag field. No text, letters, numbers, watermark, signature, environment, scenery, texture, aged color, parchment, cloth weave, damage, gloss, 3D, folds, perspective, birds, fish, crescents. The charge artwork should be legible, crisp, heraldic and richly hand-painted, without copying a specific reference emblem.",
+        "parent": null,
+        "path": "docs/assets/flags_v3/source_png/NAN_democratic-v1.png",
+        "pixels_sha256": "fa2353856154926c27ec97bceb04f3ceb39c03ca26f7a13c1ed97bf374dca2dc",
+        "plan_hash": "5df8943e9575725480d847ab5dfca7e1c90d10fc1852961b800cd27ed32cd5fc",
+        "plan_id": "plan-5df8943e95757254",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "prompt_sha256": "b8bde2f9603c409f97e1112fdd55333b2edb8e818417d9fea9bdc6bc823d683f",
+        "provider": "chatgpt_login",
+        "provider_request_id": "resp_03e3a7423b123634016b09abe7d31887d28888dd68bbfff901",
+        "references": [
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/mirolon/skylitzes_fol43b_banner.png",
+            "role": "style_anchor",
+            "sha256": "7a4e64a65a43fb59edfa26d6fa813db717026c6e4b4accbf9f5f256fe8bb5d96"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/mirolon/serbian_empire_bicolour_hilandar.png",
+            "role": "style_anchor",
+            "sha256": "64d9ada65179e687ef6b3342d00bec9163105de5fb4f467147cffdd4c3dbf6df"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/mirolon/skylitzes_fol31r_banner.png",
+            "role": "style_anchor",
+            "sha256": "649926509d6ee75a9670c84726f221a86e73b3a54a044de8781043f90298874c"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/mirolon/skylitzes_fol73va_banner.png",
+            "role": "style_anchor",
+            "sha256": "4c28e9c884d11ee056b1a41e27dd1f1953cdb83d87565968ba68d623582e7050"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/mirolon/byzantine_banner_cropped_book.png",
+            "role": "style_anchor",
+            "sha256": "5496e4f2094be3e3ee6c4f5b70c0ed74533a736592e7f51b369a3d56a71b6357"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/mirolon/skylitzes_fol32v_page.jpg",
+            "role": "style_anchor",
+            "sha256": "3c6fb85c8a17aa9557abfb316f55787e3278f1b04eff28f2e9f35da764ca7952"
+          },
+          {
+            "origin": "project",
+            "path": "docs/plans/flags_v2/references/mirolon/skylitzes_fol31r_page.jpg",
+            "role": "style_anchor",
+            "sha256": "57e28638510c28ffa938c0c2a978bc9f88e5ef78d5422b63778334d3b706e7e2"
+          }
+        ],
+        "request_hash": "e6b57767c77827c1e8a9cef5d4e2293f3a1869b0c2d2dbd15d42069e3722714b",
+        "sha256": "7574c7ba3016c1a179de7a5d87b0a7fcc8b8e0bd5371707370f7743caca45a4c",
+        "size": [
+          1536,
+          1024
+        ],
+        "usage": {
+          "backend_usage": {
+            "input_tokens": 7930,
+            "input_tokens_details": {
+              "cache_write_tokens": 0,
+              "cache_write_tokens_details": {
+                "ttl_12h_tokens": 0,
+                "ttl_30m_tokens": 0
+              },
+              "cached_tokens": 0
+            },
+            "output_tokens": 352,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 8282
+          },
+          "reasoning_effort": "high",
+          "refused_efforts": [],
+          "reported_effort": "high"
+        },
+        "version": 1
+      },
+      "hash": "dc9fe8a52e8163fb3466af7ed1b66ab6cfd16133d991f5ccb53b11575f7de291",
+      "kind": "generated",
+      "prev": "efb2d36f8d1de84ff6df6bcfbdaa491b33a3b12a74b49e433c48742cf9b09ea2",
+      "seq": 28236,
+      "ts": "2026-11-27T16:14:59Z"
+    },
+    {
+      "artifact_id": "flags_v3.NAN_democratic-v1",
+      "asset_id": "flags_v3.NAN_council",
+      "data": {
+        "candidate_id": "flags_v3.NAN_democratic-v1",
+        "job_id": "job-3b9c7bad23f9",
+        "outcome": "completed"
+      },
+      "hash": "6df0f82e284bbb286877e6355b9b71864c8dfe94975ebb0551502c858cf57319",
+      "kind": "job_ended",
+      "prev": "dc9fe8a52e8163fb3466af7ed1b66ab6cfd16133d991f5ccb53b11575f7de291",
+      "seq": 28237,
+      "ts": "2026-11-27T16:14:59Z"
+    },
+    {
+      "artifact_id": "flags_v3.NAN_democratic-v1-p1",
+      "asset_id": "flags_v3.NAN_council",
+      "data": {
+        "artifact_id": "flags_v3.NAN_democratic-v1-p1",
+        "asset_id": "flags_v3.NAN_council",
+        "canvas": [
+          82,
+          52
+        ],
+        "companions": [
+          {
+            "key": "medium",
+            "path": "docs/assets/flags_v3/processed_png/NAN_democratic-v1-p1_medium.png",
+            "pixels_sha256": "d03154fe10377f9d6fe8fa956a65f35593a36ce0460112e6bf49188c21e5a344",
+            "sha256": "2514fbc730e9b45908f1440cdf5e6b47d966b03b9b02303f1a51db05f7c35ac5",
+            "size": [
+              41,
+              26
+            ]
+          },
+          {
+            "key": "small",
+            "path": "docs/assets/flags_v3/processed_png/NAN_democratic-v1-p1_small.png",
+            "pixels_sha256": "9c3fa647082ab54952da417ce493c62d9689165f12cc3a55f7d32e2341811ee8",
+            "sha256": "91dce335035d40a60f03e8ff880a1a25488b59ed979b50c3dcaab7f0dc0f2565",
+            "size": [
+              10,
+              7
+            ]
+          }
+        ],
+        "family": "flag",
+        "path": "docs/assets/flags_v3/processed_png/NAN_democratic-v1-p1.png",
+        "pixels_sha256": "7306a31bf2c01baa5c6e89569c83b397450838971c2a8ee4c4a96d1f612835fb",
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "recipe": {
+          "finishers": [
+            {
+              "detail": {
+                "origin": "bottom-left TGA at install",
+                "sizes": [
+                  "82x52",
+                  "41x26",
+                  "10x7"
+                ]
+              },
+              "input_sha256": "fa2353856154926c27ec97bceb04f3ceb39c03ca26f7a13c1ed97bf374dca2dc",
+              "name": "flag_ladder",
+              "output_sha256": "7306a31bf2c01baa5c6e89569c83b397450838971c2a8ee4c4a96d1f612835fb"
+            }
+          ],
+          "id": "flag",
+          "version": 1
+        },
+        "run": 1,
+        "sha256": "f3f2602d42d623bfa3ad2273c7ef51180d32d4a297c351dbec2a235e4c1532b8",
+        "size": [
+          82,
+          52
+        ],
+        "source_id": "flags_v3.NAN_democratic-v1",
+        "steps": [
+          {
+            "engine": "imagegen-core/0.4.8/process-2",
+            "input_sha256": "fa2353856154926c27ec97bceb04f3ceb39c03ca26f7a13c1ed97bf374dca2dc",
+            "op": {
+              "background": [
+                0,
+                0,
+                0
+              ],
+              "op": "flatten_on"
+            },
+            "output_sha256": "fa2353856154926c27ec97bceb04f3ceb39c03ca26f7a13c1ed97bf374dca2dc",
+            "output_size": [
+              1536,
+              1024
+            ]
+          }
+        ]
+      },
+      "hash": "9bfab7760375a6935f3d2305298982bc572255b08da420722c2236d6dd129669",
+      "kind": "processed",
+      "prev": "32767add57cee72bbb98935facec980573d1b01bfd35ba4fa466a4191594d777",
+      "seq": 29747,
+      "ts": "2026-11-27T16:55:16Z"
+    },
+    {
+      "artifact_id": "flags_v3.NAN_democratic-v1-p1",
+      "asset_id": "flags_v3.NAN_council",
+      "data": {
+        "check_set_hash": "f143f4e91f9f45fc5fd1b5f2e00314b66c8a07265d1c2d8723f15e6a0c595446",
+        "checks": [
+          "size",
+          "opaque",
+          "style",
+          "tga"
+        ],
+        "errors": 0,
+        "family": "flag",
+        "findings": [
+          {
+            "code": "GFX-STYLE-MATCH",
+            "evidence": {
+              "furthest_dimensions": [
+                {
+                  "dimension": "hue_yellow",
+                  "z": 3.152
+                },
+                {
+                  "dimension": "edge_density",
+                  "z": 1.963
+                },
+                {
+                  "dimension": "lab_a_std",
+                  "z": -1.107
+                }
+              ],
+              "images": 18,
+              "p95_leave_one_out": 2.05,
+              "threshold": 2.05,
+              "tier": 2,
+              "tier_name": "mod asset folder copy",
+              "z_rms": 1.073
+            },
+            "frame": null,
+            "level": "advisory",
+            "message": "the image is within the style of the mod's own reference shelf for country flag art: RMS z-score 1.07, threshold 2.05"
+          }
+        ],
+        "profile": {
+          "hash": "e7911b9b8b50564777bfba9776e7a502a20c919c92a7875649411919c87ba87c",
+          "id": "flag",
+          "kit_sha256": "c3f0df9a1edf27ba4d6c95214cb2a16681dd17dcb10aec4ce049a59e359e201d",
+          "style_pack": "flags_v3_banner"
+        },
+        "sha256": "df4ec9056344e1fb17df4c9512a7be6d1c9f4028b25dc4918e685068ed980e5b",
+        "status": "pass",
+        "target": "flags_v3.NAN_democratic-v1-p1",
+        "warnings": 0
+      },
+      "hash": "0308046207a11ad657f708d1c6ec569a50eb2bd51dc17f07385e673744cf213c",
+      "kind": "validated",
+      "prev": "dc019e2e3051cf6b2ccefc2d4837ed3f29dca7ccced15586b84828442ff083b9",
+      "seq": 29752,
+      "ts": "2026-11-27T16:55:24Z"
+    },
+    {
+      "artifact_id": "flags_v3.NAN_democratic-v1-p1",
+      "asset_id": "flags_v3.NAN_council",
+      "data": {
+        "animation": null,
+        "panels": [
+          "native on dark",
+          "native on light",
+          "6x on dark",
+          "6x on light",
+          "6x on checker",
+          "native medium on dark",
+          "native small on dark",
+          "reference 1",
+          "reference 2",
+          "reference 3"
+        ],
+        "sha256": "df4ec9056344e1fb17df4c9512a7be6d1c9f4028b25dc4918e685068ed980e5b",
+        "sheet": "docs/assets/flags_v3/contact_sheets/flags_v3_NAN_democratic-v1-p1-preview-v1.png",
+        "sheet_sha256": "94eeb088967b781951a7e0d173884a22bc24a17e52f2b14367eddaf3e2545c3a",
+        "target": "flags_v3.NAN_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_sheet": {
+          "unavailable": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3"
+        }
+      },
+      "hash": "384b58e7098d4553f0b52d1948a6fde5248de80f5e51ac42c15cb4cf116fe9fe",
+      "kind": "previewed",
+      "prev": "09edf13a6c88b6dde9ffa75a799709df2e454fa7fa67bbfb8dc2c9bcd2cc2d9b",
+      "seq": 33632,
+      "ts": "2026-11-27T18:30:18Z"
+    },
+    {
+      "artifact_id": "flags_v3.NAN_democratic-v1-p1",
+      "asset_id": "flags_v3.NAN_council",
+      "data": {
+        "answers": {
+          "distinct_from_other_flags": true,
+          "no_text_or_watermark": true,
+          "readable_at_normal_size": true,
+          "readable_at_small_size": true,
+          "shows_brief_subject": true,
+          "vanilla_style": true
+        },
+        "approval_id": "apr-6c56dd2f78287130",
+        "family": "flag",
+        "notes": "flags v3 g3, page check passed",
+        "reviewer": "worker 7 (flags v3), page check at 82x52, 41x26 and 10x7",
+        "rubric": "flag_v3",
+        "sha256": "df4ec9056344e1fb17df4c9512a7be6d1c9f4028b25dc4918e685068ed980e5b",
+        "target": "flags_v3.NAN_democratic-v1-p1",
+        "vanilla_check": {
+          "family": "flag",
+          "reason": "the style pack 'flags_v3_banner' has 0 measurable references for flag; the pack-match check needs at least 3",
+          "reference_set": {
+            "entry": "flag",
+            "files": 0,
+            "floor_factor": 2.0,
+            "kind": "style_pack",
+            "pack": "flags_v3_banner",
+            "rule": "pack_match_v2",
+            "shade_margin": 1.5,
+            "shade_step": 16,
+            "widening": 1.0
+          },
+          "status": "unavailable",
+          "version": "pack_match_v2"
+        },
+        "vanilla_override": {
+          "reason": "The mod draws every flag as a period banner of its people on real-banner references (owner answers 220 and 247), not in the vanilla flag style; the measured vanilla-match check is overridden for that deliberate style.",
+          "status_overridden": "unavailable"
+        },
+        "verdict": "approved"
+      },
+      "hash": "37337426c63fb3816c8a2177ffaa72b5d0c66c2fd7087272ca4412b48fdb2abb",
+      "kind": "reviewed",
+      "prev": "469bcd10499497ce7db23484363abec45f9090c101b6a40cd1071c59fa5664ce",
+      "seq": 33635,
+      "ts": "2026-11-27T18:30:20Z"
+    },
+    {
+      "artifact_id": "flags_v3.NAN_democratic-v1-p1",
+      "asset_id": "flags_v3.NAN_council",
+      "data": {
+        "approval_id": "apr-6c56dd2f78287130",
+        "family": "flag",
+        "files": [
+          {
+            "container": "tga",
+            "path": "gfx/flags/NAN_council.tga",
+            "pixels_sha256": "7306a31bf2c01baa5c6e89569c83b397450838971c2a8ee4c4a96d1f612835fb",
+            "sha256": "a9c996af005363ee39f8fd57d04354cbf4e9285ed867c3ea6a0ae30cc450f36f"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/medium/NAN_council.tga",
+            "pixels_sha256": "d03154fe10377f9d6fe8fa956a65f35593a36ce0460112e6bf49188c21e5a344",
+            "sha256": "374c21557a201eeee7b6f778945a43ab6920a23a5d97c20a06b654aac9b4a4e0"
+          },
+          {
+            "container": "tga",
+            "path": "gfx/flags/small/NAN_council.tga",
+            "pixels_sha256": "9c3fa647082ab54952da417ce493c62d9689165f12cc3a55f7d32e2341811ee8",
+            "sha256": "67fcf7c07a57eb07fe794ba8e0260df5a12b59774e4fb373b6ee3142e0b36ec4"
+          }
+        ],
+        "gfx_file": null,
+        "mode": "handoff",
+        "replaced": [],
+        "script": "no script: the game loads gfx/flags/<TAG>[_ideology].tga and the medium and small copies by file name",
+        "sprites": [],
+        "target": "flags_v3.NAN_democratic-v1-p1"
+      },
+      "hash": "9ae8377360fbdffa4af14938e37e09a30c0bcd2d0defdf3b82daf27f436a5e78",
+      "kind": "installed",
+      "prev": "b3e246e1bd18a1c6ef38a8065af437d6098fc90c876f335f5ea4635ed8a706ff",
+      "seq": 33671,
+      "ts": "2026-11-27T18:31:14Z"
+    }
+  ],
+  "note": "A view of .hoi4-imagegen/ledger.jsonl for this asset; the ledger is the source of truth and carries the hash chain.",
+  "schema": 1
+}

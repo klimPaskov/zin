@@ -1,0 +1,2007 @@
+{
+ "schema": 1,
+ "owner": "forces lane (docs/specs/04_mechanics/manpower_and_forces.md)",
+ "note": "Starting manpower situations (owner answers 289, 313, 314; plan docs/plans/forces_manpower/plan.md, approved 28 November 2026). The research behind each number is docs/plans/forces_manpower/research_manpower.md. A realm not listed is on the Lord's Levy with no overlay; a realm under world.floorPeople keeps no standing division and raises the graded levy. Each listed realm names the chapter lines (docs/world/realms/) that decide its case. Realms, trims and sellers are keyed by tag, which outlives a realm's renaming (roster v2); each row repeats the name for the reader. A realm may set wardens (every division its garrison template); trims hold the divisions a realm keeps where its chapter or a ruling calls for fewer, each with its evidence.",
+ "world": {
+  "battalionScale": 0.2,
+  "floorPeople": 20000,
+  "levyStockLaw": "extensive_conscription",
+  "levyBand": {
+   "name": "Levy Band",
+   "companies": 2
+  },
+  "reinforce": {
+   "peace": 0.1,
+   "war": 0.25
+  },
+  "maxStartXp": 0.45,
+  "why": {
+   "battalionScale": "A land unit is a company of about 200 (a field battalion was 300 to 600; Army of Flanders garrisons about 170 in 1639). Ship crews are unscaled.",
+   "floorPeople": "At a peacetime 1 to 1.5% under arms, 20,000 people keep 200 to 300 soldiers.",
+   "reinforce": "A year of replacement: 5 to 10% in peace (desertion 3 to 4.5%), 20 to 25% in a great war (Seven Years' War).",
+   "maxStartXp": "No division starts above 0.45 experience (below the veteran step of UNIT_EXP_LEVELS); the order's brethren and a frontier's watch are the seasoned ones."
+  }
+ },
+ "laws": {
+  "disarmed_nation": {
+   "share": 0.01,
+   "why": "Peacetime standing armies: France about 0.7%, Britain 0.3% in 1689."
+  },
+  "volunteer_only": {
+   "share": 0.015,
+   "why": "1 to 1.5% thought adequate in peace (Amersfoort); Austria 1.4% in 1786."
+  },
+  "limited_conscription": {
+   "share": 0.03,
+   "why": "A realm at peace drew 2.5 to 3% (owner answer 313)."
+  },
+  "extensive_conscription": {
+   "share": 0.05,
+   "why": "The wartime pool: 1.5 to 2% under arms losing a quarter a year."
+  },
+  "service_by_requirement": {
+   "share": 0.1,
+   "why": "Steppe peoples 10 to 14% (Mongols 1206); Sweden lost 10% of its people in 1700-21."
+  },
+  "all_adults_serve": {
+   "share": 0.15,
+   "stabilityWeekly": -0.001,
+   "why": "Half of all men aged 15 to 59: the most a pre-industrial society could name on paper."
+  },
+  "scraping_the_barrel": {
+   "share": 0.2,
+   "stabilityWeekly": -0.003,
+   "why": "Tyrol's bell call of every able man (1511): days or weeks, not years."
+  }
+ },
+ "bases": {
+  "lords_levy": {
+   "law": "limited_conscription"
+  },
+  "war_footing": {
+   "law": "extensive_conscription"
+  },
+  "martial_frontier": {
+   "law": "extensive_conscription",
+   "xp": 0.05,
+   "spirit": "zin_forces_watch"
+  },
+  "steppe_host": {
+   "law": "service_by_requirement",
+   "spirit": "zin_forces_ride"
+  },
+  "clan_militia": {
+   "law": "extensive_conscription",
+   "garrisonShare": 0.4,
+   "xp": -0.05,
+   "spirit": "zin_forces_free_muster"
+  },
+  "peace_bound": {
+   "law": "limited_conscription",
+   "wardens": true,
+   "spirit": "zin_forces_oath_of_peace"
+  },
+  "levy_only": {
+   "law": "limited_conscription"
+  },
+  "own_mechanic": {
+   "law": "limited_conscription",
+   "exempt": true
+  }
+ },
+ "overlays": {
+  "host_beyond_means": {
+   "keepsArmy": true
+  },
+  "hired_companies": {
+   "share": 0.34,
+   "note": "hired.template, when set and unlocked, is the template the company fields (riders for the Hesmar and the roc-riders); otherwise the realm's most numerous field template"
+  },
+  "sellswords": {
+   "spirit": "zin_forces_book_of_contracts"
+  },
+  "sworn_order": {
+   "divisions": 1,
+   "orderXp": 0.15,
+   "spirit": "zin_forces_sworn_brethren"
+  },
+  "garrison_line": {
+   "garrisonShare": 0.5,
+   "spirit": "zin_forces_wardens_of_the_line"
+  },
+  "contingent": {},
+  "navy_first": {}
+ },
+ "trims": {
+  "MAG": {
+   "name": "Magical Forest",
+   "divisions": 2,
+   "evidence": [
+    "magical_lands.md:21",
+    "magical_lands.md:57"
+   ],
+   "ruling": "lead, 28 November 2026: the wardens of the Sung Ground on the Great Levy"
+  },
+  "OLE": {
+   "name": "Olen",
+   "divisions": 2,
+   "evidence": [
+    "ember_lands.md:278",
+    "ember_lands.md:280"
+   ],
+   "ruling": "lead, 28 November 2026, under owner answer 314: two states of shrine-keepers who ask no one's side"
+  },
+  "WEN": {
+   "name": "Wennarith",
+   "divisions": 2,
+   "evidence": [
+    "west_lands.md:448",
+    "west_lands.md:452"
+   ],
+   "ruling": "lead, 28 November 2026, under owner answer 314: the ferry-wardens carry no army and may never raise one"
+  }
+ },
+ "realms": {
+  "AEN": {
+   "name": "Aenor",
+   "basis": "lords_levy",
+   "overlays": [
+    "host_beyond_means"
+   ],
+   "crisis": {
+    "variant": "parade_army",
+    "arrears": 0,
+    "treasury": "zin_aenor_gold"
+   },
+   "evidence": [
+    "middle_lands.md:65",
+    "middle_lands.md:19"
+   ]
+  },
+  "ATS": {
+   "name": "Atssuun",
+   "basis": "steppe_host",
+   "overlays": [
+    "sellswords"
+   ],
+   "evidence": [
+    "south_lands.md:303",
+    "south_lands.md:308"
+   ]
+  },
+  "BAU": {
+   "name": "Brakurg",
+   "basis": "war_footing",
+   "overlays": [
+    "contingent"
+   ],
+   "evidence": [
+    "dark_lands.md:86",
+    "dark_lands.md:100"
+   ]
+  },
+  "BEK": {
+   "name": "Brekund",
+   "basis": "lords_levy",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "middle_lands.md:385",
+    "middle_lands.md:387"
+   ]
+  },
+  "BEN": {
+   "name": "Benan",
+   "basis": "lords_levy",
+   "overlays": [
+    "navy_first"
+   ],
+   "evidence": [
+    "maelwens_isles.md:263",
+    "maelwens_isles.md:274"
+   ]
+  },
+  "BLD": {
+   "name": "Buldor",
+   "basis": "lords_levy",
+   "overlays": [
+    "sellswords"
+   ],
+   "evidence": [
+    "west_lands.md:246",
+    "west_lands.md:248"
+   ]
+  },
+  "BLK": {
+   "name": "Blackton",
+   "basis": "war_footing",
+   "overlays": [
+    "hired_companies"
+   ],
+   "hired": {
+    "share": 0.34,
+    "company": "The Salt Companies",
+    "evidence": "dark_lands.md:187"
+   },
+   "evidence": [
+    "dark_lands.md:187",
+    "dark_lands.md:181"
+   ]
+  },
+  "BLN": {
+   "name": "Belonton",
+   "basis": "war_footing",
+   "overlays": [
+    "navy_first"
+   ],
+   "evidence": [
+    "dark_lands.md:212",
+    "dark_lands.md:207"
+   ]
+  },
+  "BLO": {
+   "name": "Bloody Forest",
+   "basis": "own_mechanic",
+   "evidence": [
+    "middle_lands.md:357",
+    "middle_lands.md:358"
+   ],
+   "note": "Zol's beast host, Umbravel's subject, not a people: it keeps its beasts at any population (the Waking, modules/mech_waking.mjs)"
+  },
+  "BLU": {
+   "name": "Bethu-Lun",
+   "basis": "clan_militia",
+   "evidence": [
+    "west_lands.md:402",
+    "west_lands.md:404"
+   ]
+  },
+  "BOR": {
+   "name": "Bordon",
+   "basis": "lords_levy",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "dark_lands.md:244",
+    "dark_lands.md:238"
+   ]
+  },
+  "BUD": {
+   "name": "Burndrik",
+   "basis": "clan_militia",
+   "evidence": [
+    "east_lands.md:179",
+    "east_lands.md:176"
+   ]
+  },
+  "BUN": {
+   "name": "Burnikit",
+   "basis": "lords_levy",
+   "overlays": [
+    "sellswords"
+   ],
+   "evidence": [
+    "dark_lands.md:419",
+    "dark_lands.md:410"
+   ]
+  },
+  "BUU": {
+   "name": "Bruunar",
+   "basis": "lords_levy",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "east_lands.md:714",
+    "east_lands.md:716"
+   ]
+  },
+  "CLD": {
+   "name": "Coldor",
+   "basis": "war_footing",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "cold_lands.md:14",
+    "cold_lands.md:43"
+   ]
+  },
+  "CRG": {
+   "name": "Corogon",
+   "basis": "lords_levy",
+   "overlays": [
+    "contingent"
+   ],
+   "evidence": [
+    "west_lands.md:349",
+    "west_lands.md:356"
+   ]
+  },
+  "CUR": {
+   "name": "Cursed Lands",
+   "basis": "martial_frontier",
+   "evidence": [
+    "middle_lands.md:278",
+    "middle_lands.md:283"
+   ]
+  },
+  "DAE": {
+   "name": "Darkhere",
+   "basis": "martial_frontier",
+   "evidence": [
+    "magical_lands.md:535",
+    "magical_lands.md:540"
+   ]
+  },
+  "DAK": {
+   "name": "The Darks",
+   "basis": "clan_militia",
+   "evidence": [
+    "dark_lands.md:284",
+    "dark_lands.md:281"
+   ]
+  },
+  "DLN": {
+   "name": "Dolon",
+   "basis": "lords_levy",
+   "overlays": [
+    "sellswords",
+    "contingent"
+   ],
+   "evidence": [
+    "ember_lands.md:99",
+    "ember_lands.md:93"
+   ]
+  },
+  "DND": {
+   "name": "Dondor",
+   "basis": "war_footing",
+   "overlays": [
+    "sworn_order",
+    "garrison_line"
+   ],
+   "order": "The Hearth-Bar Sworn",
+   "evidence": [
+    "dark_lands.md:151",
+    "dark_lands.md:143"
+   ]
+  },
+  "DRA": {
+   "name": "Drak",
+   "basis": "war_footing",
+   "overlays": [
+    "contingent"
+   ],
+   "evidence": [
+    "east_lands.md:449",
+    "east_lands.md:451"
+   ]
+  },
+  "DRE": {
+   "name": "Dreson",
+   "basis": "clan_militia",
+   "evidence": [
+    "dark_lands.md:263",
+    "dark_lands.md:261"
+   ]
+  },
+  "DRK": {
+   "name": "Dark Gate",
+   "basis": "war_footing",
+   "overlays": [
+    "contingent"
+   ],
+   "evidence": [
+    "dark_lands.md:93",
+    "dark_lands.md:86"
+   ]
+  },
+  "DSK": {
+   "name": "Daskund",
+   "basis": "lords_levy",
+   "overlays": [
+    "sellswords"
+   ],
+   "evidence": [
+    "west_lands.md:513",
+    "west_lands.md:514"
+   ]
+  },
+  "DUL": {
+   "name": "Dulundur",
+   "basis": "clan_militia",
+   "evidence": [
+    "dark_lands.md:232",
+    "dark_lands.md:232"
+   ]
+  },
+  "DUN": {
+   "name": "Dun",
+   "basis": "lords_levy",
+   "overlays": [
+    "navy_first"
+   ],
+   "evidence": [
+    "dark_lands.md:371",
+    "dark_lands.md:374"
+   ]
+  },
+  "ELD": {
+   "name": "Eldafaen",
+   "basis": "lords_levy",
+   "overlays": [
+    "sworn_order"
+   ],
+   "order": "The Archive Wardens",
+   "evidence": [
+    "magical_lands.md:404",
+    "magical_lands.md:408"
+   ]
+  },
+  "ELR": {
+   "name": "Eilaar",
+   "basis": "martial_frontier",
+   "evidence": [
+    "north_lands.md:183",
+    "north_lands.md:203"
+   ]
+  },
+  "ELV": {
+   "name": "Elvana",
+   "basis": "peace_bound",
+   "evidence": [
+    "islands_of_the_south.md:311",
+    "islands_of_the_south.md:303"
+   ]
+  },
+  "ENH": {
+   "name": "Enhis Is Rond",
+   "basis": "martial_frontier",
+   "evidence": [
+    "islands_of_the_south.md:55",
+    "islands_of_the_south.md:58"
+   ]
+  },
+  "ERC": {
+   "name": "Erco",
+   "basis": "lords_levy",
+   "overlays": [
+    "sworn_order",
+    "garrison_line"
+   ],
+   "order": "The Fort-Captains",
+   "evidence": [
+    "east_lands.md:764",
+    "east_lands.md:768"
+   ]
+  },
+  "ESI": {
+   "name": "Esiurth",
+   "basis": "clan_militia",
+   "evidence": [
+    "east_lands.md:752",
+    "east_lands.md:754"
+   ]
+  },
+  "FEA": {
+   "name": "Fearno",
+   "basis": "clan_militia",
+   "evidence": [
+    "cold_lands.md:224",
+    "cold_lands.md:229"
+   ]
+  },
+  "FRE": {
+   "name": "Freshon",
+   "basis": "peace_bound",
+   "evidence": [
+    "middle_lands.md:229",
+    "middle_lands.md:232"
+   ]
+  },
+  "GHU": {
+   "name": "Ghurgorak",
+   "basis": "lords_levy",
+   "overlays": [
+    "sellswords",
+    "navy_first"
+   ],
+   "evidence": [
+    "magical_lands.md:760",
+    "magical_lands.md:416"
+   ]
+  },
+  "GIR": {
+   "name": "Girdon",
+   "basis": "war_footing",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "west_lands.md:165",
+    "west_lands.md:169"
+   ]
+  },
+  "GLI": {
+   "name": "Glimkit",
+   "basis": "clan_militia",
+   "evidence": [
+    "west_lands.md:545",
+    "west_lands.md:547"
+   ]
+  },
+  "GNW": {
+   "name": "Gunwyn",
+   "basis": "war_footing",
+   "evidence": [
+    "west_lands.md:39",
+    "west_lands.md:22"
+   ]
+  },
+  "GOL": {
+   "name": "Goldoroth",
+   "basis": "war_footing",
+   "law": "service_by_requirement",
+   "overlays": [
+    "host_beyond_means"
+   ],
+   "crisis": {
+    "variant": "war_host",
+    "arrears": 0
+   },
+   "evidence": [
+    "dark_lands.md:22",
+    "dark_lands.md:25"
+   ]
+  },
+  "GOO": {
+   "name": "Goodin",
+   "basis": "martial_frontier",
+   "overlays": [
+    "sworn_order"
+   ],
+   "order": "The Guest-Guard",
+   "evidence": [
+    "lands_of_the_sun.md:286",
+    "lands_of_the_sun.md:289"
+   ]
+  },
+  "GRO": {
+   "name": "Gromkerm",
+   "basis": "lords_levy",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "west_lands.md:505",
+    "west_lands.md:508"
+   ]
+  },
+  "HAL": {
+   "name": "Halia",
+   "basis": "clan_militia",
+   "evidence": [
+    "ember_lands.md:226",
+    "ember_lands.md:227"
+   ]
+  },
+  "HER": {
+   "name": "Herez",
+   "basis": "martial_frontier",
+   "law": "service_by_requirement",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "middle_lands.md:206",
+    "middle_lands.md:207"
+   ]
+  },
+  "HNH": {
+   "name": "Hunhun",
+   "basis": "steppe_host",
+   "evidence": [
+    "middle_lands.md:194",
+    "middle_lands.md:196"
+   ]
+  },
+  "HOR": {
+   "name": "Horidor",
+   "basis": "war_footing",
+   "evidence": [
+    "cold_lands.md:209",
+    "docs/world/regions/cold_lands.md:305"
+   ]
+  },
+  "HOT": {
+   "name": "Horrost",
+   "basis": "lords_levy",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "north_lands.md:254",
+    "north_lands.md:258"
+   ]
+  },
+  "HRR": {
+   "name": "Herrodon",
+   "basis": "martial_frontier",
+   "evidence": [
+    "magical_lands.md:202",
+    "magical_lands.md:199"
+   ]
+  },
+  "IHU": {
+   "name": "Ihuj",
+   "basis": "peace_bound",
+   "evidence": [
+    "islands_of_the_south.md:303",
+    "islands_of_the_south.md:327"
+   ]
+  },
+  "KEA": {
+   "name": "Kea",
+   "basis": "peace_bound",
+   "evidence": [
+    "islands_of_the_south.md:240",
+    "islands_of_the_south.md:247"
+   ]
+  },
+  "KHB": {
+   "name": "Khaarbaaz",
+   "basis": "lords_levy",
+   "overlays": [
+    "sellswords"
+   ],
+   "evidence": [
+    "east_lands.md:702",
+    "east_lands.md:701"
+   ]
+  },
+  "KHO": {
+   "name": "Khorvrath",
+   "basis": "lords_levy",
+   "overlays": [
+    "contingent"
+   ],
+   "evidence": [
+    "ember_lands.md:93",
+    "ember_lands.md:99"
+   ]
+  },
+  "KIN": {
+   "name": "Kingson",
+   "basis": "lords_levy",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "magical_lands.md:579",
+    "magical_lands.md:586"
+   ]
+  },
+  "KLU": {
+   "name": "Klungori Guard",
+   "basis": "lords_levy",
+   "overlays": [
+    "host_beyond_means",
+    "sellswords",
+    "garrison_line"
+   ],
+   "crisis": {
+    "variant": "unpaid_company",
+    "arrears": 10
+   },
+   "evidence": [
+    "middle_lands.md:535",
+    "middle_lands.md:536"
+   ]
+  },
+  "KNO": {
+   "name": "Knorskar",
+   "basis": "lords_levy",
+   "overlays": [
+    "sworn_order"
+   ],
+   "order": "The Barrow-Wardens",
+   "evidence": [
+    "north_lands.md:407",
+    "north_lands.md:410"
+   ]
+  },
+  "KON": {
+   "name": "Konori",
+   "basis": "martial_frontier",
+   "evidence": [
+    "middle_lands.md:183",
+    "middle_lands.md:187"
+   ]
+  },
+  "KRA": {
+   "name": "Kradlon",
+   "basis": "martial_frontier",
+   "evidence": [
+    "west_lands.md:293",
+    "west_lands.md:293"
+   ]
+  },
+  "KRR": {
+   "name": "Korrazek",
+   "basis": "clan_militia",
+   "evidence": [
+    "middle_lands.md:548",
+    "middle_lands.md:551"
+   ]
+  },
+  "KUN": {
+   "name": "Kunhrim",
+   "basis": "lords_levy",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "middle_lands.md:366",
+    "middle_lands.md:367"
+   ]
+  },
+  "LEN": {
+   "name": "The Lens",
+   "basis": "peace_bound",
+   "overlays": [
+    "sworn_order"
+   ],
+   "order": "The Lamp-Keepers",
+   "evidence": [
+    "maelwens_isles.md:170",
+    "maelwens_isles.md:173"
+   ]
+  },
+  "LER": {
+   "name": "Lerendor",
+   "basis": "lords_levy",
+   "overlays": [
+    "navy_first"
+   ],
+   "evidence": [
+    "north_lands.md:61",
+    "north_lands.md:52"
+   ]
+  },
+  "LIG": {
+   "name": "The Lands of Light",
+   "basis": "peace_bound",
+   "evidence": [
+    "lands_of_the_sun.md:116",
+    "lands_of_the_sun.md:117"
+   ]
+  },
+  "LUN": {
+   "name": "The Lunts",
+   "basis": "clan_militia",
+   "evidence": [
+    "lands_of_the_sun.md:385",
+    "lands_of_the_sun.md:318"
+   ]
+  },
+  "LUT": {
+   "name": "Luthuus",
+   "basis": "lords_levy",
+   "overlays": [
+    "hired_companies",
+    "garrison_line"
+   ],
+   "hired": {
+    "share": 0.34,
+    "company": "The Roc-Riders of Selbaaz",
+    "seller": "SEB",
+    "evidence": "south_lands.md:114",
+    "template": "men_riders"
+   },
+   "evidence": [
+    "south_lands.md:124",
+    "south_lands.md:132"
+   ]
+  },
+  "MAG": {
+   "name": "Magical Forest",
+   "basis": "lords_levy",
+   "law": "extensive_conscription",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "magical_lands.md:18",
+    "magical_lands.md:57"
+   ],
+   "wardens": true
+  },
+  "MIE": {
+   "name": "Miaed",
+   "basis": "lords_levy",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "east_lands.md:862",
+    "east_lands.md:868"
+   ]
+  },
+  "MIR": {
+   "name": "Mirolon",
+   "basis": "martial_frontier",
+   "law": "service_by_requirement",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "ember_lands.md:202",
+    "ember_lands.md:206"
+   ]
+  },
+  "MLK": {
+   "name": "Melkgard",
+   "basis": "war_footing",
+   "law": "service_by_requirement",
+   "overlays": [
+    "sworn_order",
+    "garrison_line"
+   ],
+   "order": "The Oath-Companies",
+   "evidence": [
+    "docs/world/regions/cold_lands.md:304",
+    "cold_lands.md:14"
+   ]
+  },
+  "MOA": {
+   "name": "Mora",
+   "basis": "peace_bound",
+   "evidence": [
+    "east_lands.md:139",
+    "east_lands.md:143"
+   ]
+  },
+  "MOS": {
+   "name": "Mostok",
+   "basis": "war_footing",
+   "overlays": [
+    "contingent"
+   ],
+   "evidence": [
+    "east_lands.md:317",
+    "east_lands.md:321"
+   ]
+  },
+  "MUD": {
+   "name": "Murth-Doun",
+   "basis": "clan_militia",
+   "evidence": [
+    "west_lands.md:100",
+    "west_lands.md:102"
+   ]
+  },
+  "NAA": {
+   "name": "Naamis",
+   "basis": "peace_bound",
+   "overlays": [
+    "navy_first"
+   ],
+   "evidence": [
+    "east_lands.md:636",
+    "east_lands.md:645"
+   ]
+  },
+  "NAN": {
+   "name": "Nan",
+   "basis": "lords_levy",
+   "overlays": [
+    "contingent"
+   ],
+   "evidence": [
+    "docs/world/regions/ember_lands.md:238",
+    "ember_lands.md:271"
+   ]
+  },
+  "NEZ": {
+   "name": "Nezer",
+   "basis": "lords_levy",
+   "overlays": [
+    "contingent"
+   ],
+   "evidence": [
+    "ember_lands.md:93",
+    "ember_lands.md:99"
+   ]
+  },
+  "NGH": {
+   "name": "Naghkrum",
+   "basis": "lords_levy",
+   "overlays": [
+    "sworn_order"
+   ],
+   "order": "The Barrow-Keepers",
+   "evidence": [
+    "dark_lands.md:404",
+    "dark_lands.md:402"
+   ]
+  },
+  "NGI": {
+   "name": "Ngiruwa",
+   "basis": "clan_militia",
+   "evidence": [
+    "islands_of_the_south.md:201",
+    "islands_of_the_south.md:205"
+   ]
+  },
+  "NND": {
+   "name": "Nondondor",
+   "basis": "lords_levy",
+   "overlays": [
+    "navy_first"
+   ],
+   "evidence": [
+    "maelwens_isles.md:211",
+    "maelwens_isles.md:207"
+   ]
+  },
+  "NOH": {
+   "name": "Noloreh",
+   "basis": "steppe_host",
+   "evidence": [
+    "middle_lands.md:555",
+    "middle_lands.md:557"
+   ]
+  },
+  "NOL": {
+   "name": "Noleksun",
+   "basis": "clan_militia",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "middle_lands.md:250",
+    "middle_lands.md:252"
+   ]
+  },
+  "NRS": {
+   "name": "Noris",
+   "basis": "war_footing",
+   "overlays": [
+    "sworn_order"
+   ],
+   "order": "The Gourd-Bearers",
+   "evidence": [
+    "east_lands.md:282",
+    "east_lands.md:293"
+   ]
+  },
+  "NUR": {
+   "name": "Nurolena",
+   "basis": "clan_militia",
+   "evidence": [
+    "east_lands.md:504",
+    "east_lands.md:506"
+   ]
+  },
+  "OLE": {
+   "name": "Olen",
+   "basis": "peace_bound",
+   "evidence": [
+    "ember_lands.md:280",
+    "ember_lands.md:281"
+   ]
+  },
+  "OMR": {
+   "name": "Omar",
+   "basis": "martial_frontier",
+   "evidence": [
+    "cold_lands.md:257",
+    "cold_lands.md:256"
+   ]
+  },
+  "ORH": {
+   "name": "Aenoro",
+   "basis": "clan_militia",
+   "overlays": [
+    "contingent"
+   ],
+   "evidence": [
+    "middle_lands.md:144",
+    "middle_lands.md:147"
+   ]
+  },
+  "OST": {
+   "name": "Ostoroth",
+   "basis": "lords_levy",
+   "overlays": [
+    "hired_companies"
+   ],
+   "hired": {
+    "share": 0.5,
+    "company": "The Hesmar Riders",
+    "evidence": "east_lands.md:55",
+    "template": "men_riders"
+   },
+   "evidence": [
+    "east_lands.md:55",
+    "east_lands.md:49"
+   ]
+  },
+  "OXU": {
+   "name": "Oxur",
+   "basis": "own_mechanic",
+   "evidence": [
+    "ember_lands.md:109",
+    "ember_lands.md:112"
+   ]
+  },
+  "PAZ": {
+   "name": "Pazoma",
+   "basis": "peace_bound",
+   "evidence": [
+    "middle_lands.md:240",
+    "middle_lands.md:242"
+   ]
+  },
+  "PEK": {
+   "name": "Pellkith",
+   "basis": "war_footing",
+   "evidence": [
+    "west_lands.md:224",
+    "west_lands.md:228"
+   ]
+  },
+  "PRL": {
+   "name": "Perlona",
+   "basis": "lords_levy",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "middle_lands.md:259",
+    "middle_lands.md:262"
+   ]
+  },
+  "PUV": {
+   "name": "Puvulan",
+   "basis": "own_mechanic",
+   "evidence": [
+    "docs/world/regions/ember_lands.md:224",
+    "ember_lands.md:21"
+   ]
+  },
+  "RAE": {
+   "name": "Raerby",
+   "basis": "lords_levy",
+   "overlays": [
+    "sellswords",
+    "navy_first"
+   ],
+   "evidence": [
+    "maelwens_isles.md:82",
+    "maelwens_isles.md:77"
+   ]
+  },
+  "RAK": {
+   "name": "Rakhool",
+   "basis": "steppe_host",
+   "overlays": [
+    "sellswords"
+   ],
+   "evidence": [
+    "east_lands.md:365",
+    "east_lands.md:367"
+   ]
+  },
+  "REN": {
+   "name": "R'en",
+   "basis": "lords_levy",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "north_lands.md:321",
+    "north_lands.md:324"
+   ]
+  },
+  "RHA": {
+   "name": "Rhachia",
+   "basis": "clan_militia",
+   "evidence": [
+    "east_lands.md:825",
+    "east_lands.md:830"
+   ]
+  },
+  "RHM": {
+   "name": "Rhumarae",
+   "basis": "war_footing",
+   "evidence": [
+    "east_lands.md:951",
+    "east_lands.md:952"
+   ]
+  },
+  "RNB": {
+   "name": "Ronbo",
+   "basis": "lords_levy",
+   "overlays": [
+    "sworn_order"
+   ],
+   "order": "The Ronbo Watch",
+   "evidence": [
+    "docs/world/regions/west_lands.md:361",
+    "west_lands.md:311"
+   ]
+  },
+  "SAO": {
+   "name": "Saopon",
+   "basis": "war_footing",
+   "overlays": [
+    "hired_companies"
+   ],
+   "hired": {
+    "share": 0.34,
+    "company": "The Grey Company",
+    "seller": "BLD",
+    "evidence": "west_lands.md:194"
+   },
+   "evidence": [
+    "west_lands.md:191",
+    "west_lands.md:194"
+   ]
+  },
+  "SDE": {
+   "name": "Sidea",
+   "basis": "clan_militia",
+   "evidence": [
+    "islands_of_the_south.md:225",
+    "islands_of_the_south.md:220"
+   ]
+  },
+  "SEB": {
+   "name": "Selbaaz",
+   "basis": "lords_levy",
+   "overlays": [
+    "sellswords",
+    "sworn_order"
+   ],
+   "order": "The Egg-Sworn",
+   "evidence": [
+    "south_lands.md:110",
+    "south_lands.md:111"
+   ]
+  },
+  "SEI": {
+   "name": "Seite Islands",
+   "basis": "clan_militia",
+   "evidence": [
+    "maelwens_isles.md:157",
+    "maelwens_isles.md:165"
+   ]
+  },
+  "SEL": {
+   "name": "Selen",
+   "basis": "clan_militia",
+   "evidence": [
+    "middle_lands.md:170",
+    "middle_lands.md:171"
+   ]
+  },
+  "SHH": {
+   "name": "Sheekhadar",
+   "basis": "clan_militia",
+   "evidence": [
+    "east_lands.md:668",
+    "east_lands.md:669"
+   ]
+  },
+  "SHN": {
+   "name": "Shindor",
+   "basis": "lords_levy",
+   "overlays": [
+    "navy_first"
+   ],
+   "evidence": [
+    "south_lands.md:233",
+    "south_lands.md:235"
+   ]
+  },
+  "SKB": {
+   "name": "Skribik",
+   "basis": "clan_militia",
+   "evidence": [
+    "magical_lands.md:689",
+    "magical_lands.md:695"
+   ]
+  },
+  "SKO": {
+   "name": "Skurmoroth",
+   "basis": "lords_levy",
+   "overlays": [
+    "sellswords"
+   ],
+   "evidence": [
+    "middle_lands.md:404",
+    "middle_lands.md:408"
+   ]
+  },
+  "SNT": {
+   "name": "Santon",
+   "basis": "lords_levy",
+   "overlays": [
+    "sellswords",
+    "navy_first"
+   ],
+   "evidence": [
+    "maelwens_isles.md:241",
+    "maelwens_isles.md:252"
+   ]
+  },
+  "SOY": {
+   "name": "Soyano",
+   "basis": "lords_levy",
+   "overlays": [
+    "navy_first"
+   ],
+   "evidence": [
+    "islands_of_the_south.md:344",
+    "islands_of_the_south.md:345"
+   ]
+  },
+  "STA": {
+   "name": "Stabilo",
+   "basis": "war_footing",
+   "overlays": [
+    "host_beyond_means",
+    "hired_companies"
+   ],
+   "hired": {
+    "share": 0.34,
+    "company": "The Bronze Escort",
+    "evidence": "east_lands.md:411"
+   },
+   "crisis": {
+    "variant": "league_debt",
+    "arrears": 0
+   },
+   "evidence": [
+    "east_lands.md:384",
+    "east_lands.md:393"
+   ]
+  },
+  "STO": {
+   "name": "Sterrotumai",
+   "basis": "lords_levy",
+   "overlays": [
+    "sworn_order"
+   ],
+   "order": "The Barrow-Wardens",
+   "evidence": [
+    "maelwens_isles.md:230",
+    "maelwens_isles.md:235"
+   ]
+  },
+  "TAM": {
+   "name": "Tamoyyan",
+   "basis": "lords_levy",
+   "overlays": [
+    "navy_first"
+   ],
+   "evidence": [
+    "islands_of_the_south.md:154",
+    "islands_of_the_south.md:163"
+   ]
+  },
+  "THN": {
+   "name": "Thenon",
+   "basis": "war_footing",
+   "evidence": [
+    "west_lands.md:107",
+    "west_lands.md:115"
+   ]
+  },
+  "TLS": {
+   "name": "Talsel",
+   "basis": "lords_levy",
+   "overlays": [
+    "sworn_order"
+   ],
+   "order": "The Grey Scholars",
+   "evidence": [
+    "middle_lands.md:591",
+    "middle_lands.md:593"
+   ]
+  },
+  "TRW": {
+   "name": "Tarwe-Ligh",
+   "basis": "martial_frontier",
+   "evidence": [
+    "west_lands.md:156",
+    "west_lands.md:159"
+   ]
+  },
+  "TUM": {
+   "name": "Tumm-Melk",
+   "basis": "martial_frontier",
+   "evidence": [
+    "west_lands.md:320",
+    "west_lands.md:324"
+   ]
+  },
+  "TUO": {
+   "name": "Tumo",
+   "basis": "lords_levy",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "south_lands.md:198",
+    "south_lands.md:207"
+   ]
+  },
+  "ULW": {
+   "name": "Ulw-Moruk",
+   "basis": "clan_militia",
+   "evidence": [
+    "west_lands.md:569",
+    "west_lands.md:573"
+   ]
+  },
+  "VDN": {
+   "name": "Vardorn",
+   "basis": "martial_frontier",
+   "evidence": [
+    "magical_lands.md:185",
+    "magical_lands.md:189"
+   ]
+  },
+  "VRH": {
+   "name": "Vorheul",
+   "basis": "own_mechanic",
+   "evidence": [
+    "cold_lands.md:550",
+    "cold_lands.md:550"
+   ]
+  },
+  "VRN": {
+   "name": "Varnondor",
+   "basis": "lords_levy",
+   "overlays": [
+    "navy_first"
+   ],
+   "evidence": [
+    "west_lands.md:431",
+    "west_lands.md:424"
+   ]
+  },
+  "WAH": {
+   "name": "Wahatud",
+   "basis": "clan_militia",
+   "evidence": [
+    "south_lands.md:48",
+    "south_lands.md:50"
+   ]
+  },
+  "WEL": {
+   "name": "Welce-Gwit",
+   "basis": "clan_militia",
+   "evidence": [
+    "west_lands.md:272",
+    "west_lands.md:275"
+   ]
+  },
+  "WEN": {
+   "name": "Wennarith",
+   "basis": "peace_bound",
+   "evidence": [
+    "west_lands.md:448",
+    "west_lands.md:452"
+   ]
+  },
+  "WER": {
+   "name": "Werlendor",
+   "basis": "war_footing",
+   "evidence": [
+    "west_lands.md:82",
+    "west_lands.md:89"
+   ]
+  },
+  "WIL": {
+   "name": "Wild Lands",
+   "basis": "clan_militia",
+   "evidence": [
+    "dark_lands.md:327",
+    "dark_lands.md:325"
+   ]
+  },
+  "WND": {
+   "name": "Windy Lands",
+   "basis": "lords_levy",
+   "overlays": [
+    "navy_first"
+   ],
+   "evidence": [
+    "maelwens_isles.md:336",
+    "maelwens_isles.md:341"
+   ]
+  },
+  "WOQ": {
+   "name": "Woqood",
+   "basis": "clan_militia",
+   "evidence": [
+    "east_lands.md:606",
+    "east_lands.md:609"
+   ]
+  },
+  "WOR": {
+   "name": "Worshipdom",
+   "basis": "lords_levy",
+   "overlays": [
+    "sworn_order"
+   ],
+   "order": "The Pilgrims' Shield",
+   "evidence": [
+    "magical_lands.md:485",
+    "magical_lands.md:509"
+   ]
+  },
+  "WRL": {
+   "name": "Worlond",
+   "basis": "lords_levy",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "west_lands.md:526",
+    "west_lands.md:528"
+   ]
+  },
+  "XIS": {
+   "name": "Xison",
+   "basis": "lords_levy",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "cold_lands.md:313",
+    "cold_lands.md:318"
+   ]
+  },
+  "YAI": {
+   "name": "Yailanga",
+   "basis": "steppe_host",
+   "evidence": [
+    "lands_of_the_sun.md:305",
+    "lands_of_the_sun.md:309"
+   ]
+  },
+  "YAV": {
+   "name": "Yavieth",
+   "basis": "lords_levy",
+   "overlays": [
+    "sworn_order"
+   ],
+   "order": "The Roost-Keepers",
+   "evidence": [
+    "magical_lands.md:472",
+    "magical_lands.md:474"
+   ]
+  },
+  "YLK": {
+   "name": "Yaalkhoor",
+   "basis": "lords_levy",
+   "overlays": [
+    "garrison_line"
+   ],
+   "evidence": [
+    "east_lands.md:351",
+    "east_lands.md:353"
+   ]
+  },
+  "ZOL": {
+   "name": "Umbravel",
+   "basis": "own_mechanic",
+   "evidence": [
+    "umbravel.md:22",
+    "umbravel.md:25"
+   ]
+  }
+ },
+ "levy": {
+  "why": "The graded levy of a realm too small for a standing army, after Tyrol's Landlibell of 1511 (research_manpower.md section 11): a first call the land can bear, the whole force, and the alarm bell that calls every able man for days, not years; the levy serves within the land. Each call raises the mobilisation law and Levy Bands from the men in the pool; the bands bring their own arms, as a levy did.",
+  "calls": {
+   "first": {
+    "law": "extensive_conscription",
+    "bands": 2,
+    "cost": 10
+   },
+   "whole": {
+    "law": "service_by_requirement",
+    "bands": 3,
+    "cost": 20
+   },
+   "bell": {
+    "law": "all_adults_serve",
+    "bands": 4,
+    "cost": 25,
+    "days": 90,
+    "cooldown": 365,
+    "stability": -0.05,
+    "after": "service_by_requirement"
+   }
+  },
+  "home": {
+   "law": "limited_conscription"
+  },
+  "band": {
+   "xp": 0.1,
+   "equipment": 1,
+   "understrength": [
+    0.75,
+    0.5,
+    0.25
+   ]
+  },
+  "event": {
+   "picture": "beat_raise_host",
+   "timeout": 30,
+   "ai": {
+    "first": 60,
+    "whole": 30,
+    "none": 10,
+    "strongFactor": 2,
+    "strongDivisions": 4
+   }
+  },
+  "ai": {
+   "first": {
+    "atWar": 100,
+    "threatened": 25
+   },
+   "whole": {
+    "atWar": 40,
+    "losing": 0.1,
+    "losingFactor": 2
+   },
+   "bell": {
+    "losing": 60,
+    "losingAt": 0.25,
+    "capital": 40
+   },
+   "home": {
+    "base": 50,
+    "threatenedFactor": 0.1
+   }
+  },
+  "aiWhy": "Willingness, not click chances: a levy realm calls at war and a little when only threatened, calls the whole force when the war turns against it, rings the bell only when losing or with its seat taken, and sends the levy home at peace unless still threatened.",
+  "icons": {
+   "category": "levy_muster",
+   "first": "beacon",
+   "whole": "spear_levy",
+   "bell": "war_drums",
+   "home": "farm_sowing"
+  },
+  "categoryPriority": 40,
+  "words": {
+   "default": {
+    "first": "Light the Beacons",
+    "whole": "Call the Whole Force",
+    "bell": "Ring the Alarm Bell",
+    "home": "Send the Levy Home",
+    "event": "The Beacons Are Lit",
+    "category": "The Levy"
+   },
+   "men": {
+    "first": "Light the Beacons",
+    "whole": "Call the Whole Force",
+    "bell": "Ring the Alarm Bell",
+    "home": "Send the Levy Home",
+    "event": "The Beacons Are Lit",
+    "category": "The Levy"
+   },
+   "elves": {
+    "first": "Sound the Horns of the Eaves",
+    "whole": "Every Bow to the Borders",
+    "bell": "The Last Song",
+    "home": "Return to the Trees",
+    "event": "The Horns of the Eaves",
+    "category": "The Wardens' Call"
+   },
+   "ents": {
+    "first": "Stir the Grove",
+    "whole": "Wake the Old Wood",
+    "bell": "The Long Waking",
+    "home": "Let the Grove Sleep",
+    "event": "The Grove Stirs",
+    "category": "The Waking of the Wood"
+   },
+   "giants": {
+    "first": "Strike the Great Drum",
+    "whole": "Every Hall to the Pass",
+    "bell": "Shake the Mountain",
+    "home": "Send the Kin Home",
+    "event": "The Great Drum",
+    "category": "The Drum of the Halls"
+   },
+   "the_dead": {
+    "first": "Open the Barrows",
+    "whole": "Wake Every Barrow",
+    "bell": "Toll the Grave-Bell",
+    "home": "Return to the Barrows",
+    "event": "The Barrows Open",
+    "category": "The Barrow-Call"
+   },
+   "yeti": {
+    "first": "Begin the Hum",
+    "whole": "The Long Hum",
+    "bell": "The Great Hum",
+    "home": "Back to the Snows",
+    "event": "The Hum Begins",
+    "category": "The Hum"
+   },
+   "orcs": {
+    "first": "Beat the War-Drums",
+    "whole": "Every Fist to the Fight",
+    "bell": "Blow the Blood Horn",
+    "home": "Back to the Warrens",
+    "event": "The War-Drums Beat",
+    "category": "The Drum-Call"
+   },
+   "trolls": {
+    "first": "Bang the Stones",
+    "whole": "Every Troll Out",
+    "bell": "The Great Roar",
+    "home": "Back to the Hollows",
+    "event": "The Stones Bang",
+    "category": "The Stone-Call"
+   },
+   "demons": {
+    "first": "Open the Lower Gates",
+    "whole": "The Whole Brood",
+    "bell": "The Burning Call",
+    "home": "Close the Lower Gates",
+    "event": "The Lower Gates Open",
+    "category": "The Brood-Call"
+   }
+  }
+ },
+ "host": {
+  "why": "A host beyond its means (plan section 3.5; spec section 7.3). The arrears are months of unpaid wages: the Army of Flanders mutinied at least 45 times in 1572-1607 over pay, the Hamont mutiny of 1599-1601 was settled for 518,000 escudos and a pardon, and the New Model Army was owed 18 to 43 weeks in 1647. War fed war: a month in which the host lives on occupied enemy land adds no arrears (Lynn via Sonnino 1998: at least 43% of a French field army in 1703).",
+  "upkeep": {
+   "ppPerExcess": -0.04,
+   "consumerGoodsPerExcess": 0.01,
+   "goldPerDivision": 0.5,
+   "why": "The cost of each division above what the realm's people keep at peace (forces: the peace pool under the Lord's Levy's law against the army and a year of peace replacement). Aenor pays its whole host from the Golden Court's treasury, half a gold a division a month (crown revenue 20), instead of political power (the lead's ruling of 28 November)."
+  },
+  "variants": {
+   "parade_army": {
+    "grows": "treasury",
+    "why": "Aenor: the Golden Cause's parade army (middle_lands.md:65). The arrears grow in a month the Golden Court's treasury cannot pay the host."
+   },
+   "war_host": {
+    "grows": "excess",
+    "why": "Goldoroth: a war host larger than its land can keep (dark_lands.md:22). The arrears grow while it fields more divisions than its people keep at peace."
+   },
+   "unpaid_company": {
+    "grows": "always",
+    "why": "The Klungori Guard: a sworn garrison company unpaid since the crown stopped (middle_lands.md:535). The arrears grow every month until it is paid or sold."
+   },
+   "league_debt": {
+    "grows": "war",
+    "why": "Stabilo: the League's war debt (east_lands.md:384). The arrears grow while the League is at war."
+   }
+  },
+  "petition": {
+   "at": 6,
+   "payCost": 50,
+   "payClears": 3,
+   "promiseStability": -0.05,
+   "disband": 2
+  },
+  "mutiny": {
+   "at": 12,
+   "payCost": 100,
+   "payClears": 6,
+   "hangWarSupport": -0.05,
+   "hangArmyXp": -10,
+   "letGoDisband": 2
+  },
+  "reckoning": {
+   "at": 18,
+   "disbandShare": 0.34,
+   "plunderStability": -0.1,
+   "plunderInfrastructure": 1,
+   "plunderCompliance": -10
+  },
+  "pay": {
+   "cost": 50,
+   "clears": 3,
+   "cooldown": 60
+  },
+  "settle": {
+   "cost": 25,
+   "divisions": 2,
+   "stability": 0.05,
+   "population": 0.1,
+   "days": 365,
+   "cooldown": 180
+  },
+  "disband": {
+   "cost": 25
+  },
+  "sell": {
+   "tag": "KLU",
+   "gain": 100,
+   "price": 50
+  },
+  "picture": {
+   "petition": "beat_crowns_levies",
+   "mutiny": "beat_notbuton_garrison",
+   "reckoning": "beat_battles",
+   "sold": "beat_highest_bidder"
+  },
+  "icons": {
+   "category": "coin_chest",
+   "modifier": "war_drums",
+   "pay": "ledger_coins",
+   "settle": "farm_sowing",
+   "disband": "banner_laid_down",
+   "sell": "tribute_chest"
+  },
+  "categoryPriority": 45,
+  "ai": {
+   "petition": {
+    "pay": 50,
+    "promise": 30,
+    "disband": 20
+   },
+   "mutiny": {
+    "pay": 40,
+    "hang": 30,
+    "letGo": 30
+   },
+   "reckoning": {
+    "disband": 50,
+    "plunder": 50,
+    "plunderAtWar": 2
+   },
+   "pay": {
+    "base": 0,
+    "steps": [
+     {
+      "above": 3,
+      "add": 20
+     },
+     {
+      "above": 5,
+      "add": 20
+     },
+     {
+      "above": 11,
+      "add": 20
+     }
+    ],
+    "lowPowerMultiple": 2,
+    "lowPowerFactor": 0.5
+   },
+   "settle": {
+    "base": 5,
+    "peaceAdd": 20
+   },
+   "disband": {
+    "base": 0,
+    "arrearsAt": 12,
+    "peaceAdd": 60
+   },
+   "sell": {
+    "base": 30
+   },
+   "why": "Willingness, not click chances (plan 3.9, audited 4 December 2026, docs/plans/forces_manpower/probability/): pay rises with the arrears (20 a step from four, six and twelve months) and halves while the political power in hand is under twice the cost; settle veterans at peace; cut the host to its means only at peace and from twelve months of arrears; the Klungori sell the company when a buyer is at war."
+  }
+ },
+ "companies": {
+  "why": "Hired companies (plan section 3.6; spec section 7.4): foreigners were a third to more than half of 18th-century armies; German contingents in America deserted at 11.5 to 11.7% against 4 to 8% for the British (Krebs, Frey, Steppler; secondhand). A company paid recruits its own replacements; an unpaid one drifts away, and at the worst changes sides.",
+  "upkeep": {
+   "ppPerCompany": -0.03,
+   "weeklyManpowerShare": 0.01,
+   "why": "Each company costs political power a day; while its contract is paid it recruits a hundredth of its own men a week."
+  },
+  "term": 12,
+  "loyalty": {
+   "start": 60,
+   "max": 100,
+   "late": 5,
+   "losing": 5,
+   "losingAt": 0.1,
+   "renew": 20,
+   "demand": 40,
+   "desert": 25,
+   "turncoat": 10
+  },
+  "idBase": 7700,
+  "idStep": 100,
+  "wages": {
+   "payCost": 50,
+   "payLoyalty": 15,
+   "refuseLoyalty": -5
+  },
+  "desertion": {
+   "loyalty": 10
+  },
+  "renew": {
+   "cost": 50,
+   "sellerGain": 15,
+   "why": "A seller that keeps the Book of Contracts (spirits) is paid for a renewed contract, less than for a new hire (hire.sellerGain)."
+  },
+  "hire": {
+   "cost": 75,
+   "sellerGain": 25,
+   "sellerOpinion": 20,
+   "max": 2,
+   "xp": 0.3
+  },
+  "picture": {
+   "wages": "beat_highest_bidder",
+   "desertion": "beat_crowns_field",
+   "turncoat": "beat_knife_night",
+   "crossing": "beat_lords_welcome"
+  },
+  "icons": {
+   "category": "sword_shield",
+   "modifier": "sword_shield",
+   "renew": "scroll_sealed",
+   "hire": "handshake_oath",
+   "dismiss": "lone_sword"
+  },
+  "categoryPriority": 44,
+  "ai": {
+   "wages": {
+    "pay": 70,
+    "refuse": 30
+   },
+   "renew": {
+    "base": 10,
+    "atWar": 50,
+    "lowLoyalty": 50,
+    "lowLoyaltyAdd": 40
+   },
+   "hire": {
+    "base": 0,
+    "atWar": 15,
+    "losingAt": 0.1,
+    "losing": 25
+   },
+   "dismiss": {
+    "base": 0,
+    "peaceLowLoyalty": 30
+   },
+   "why": "Willingness, not click chances (plan 3.9, audited 4 December 2026): renew lapsed contracts at war and when loyalty is below 50, hire more at war and when losing, dismiss disloyal companies at peace."
+  }
+ },
+ "spirits": {
+  "why": "Plan section 3.4 and 3.8 (forces step 4). The spirits of the bases and overlays: a static part (the idea) and, where the plan names a condition, a dynamic modifier whose enable trigger is that condition. Pictures are icon catalog keys (data/presentation-cells.json).",
+  "ideas": {
+   "zin_forces_watch": {
+    "art": "beacon",
+    "modifier": {
+     "army_core_defence_factor": 0.1,
+     "war_support_factor": 0.05,
+     "consumer_goods_factor": 0.05
+    }
+   },
+   "zin_forces_ride": {
+    "art": "horse_cavalry",
+    "modifier": {
+     "army_speed_factor": 0.05,
+     "supply_consumption_factor": -0.1
+    },
+    "when": {
+     "condition": "peace",
+     "modifier": {
+      "stability_factor": -0.05
+     }
+    }
+   },
+   "zin_forces_free_muster": {
+    "art": "levy_muster",
+    "modifier": {
+     "army_core_defence_factor": 0.15,
+     "army_core_attack_factor": 0.05,
+     "training_time_factor": -0.2
+    },
+    "when": {
+     "condition": "offensive",
+     "modifier": {
+      "stability_factor": -0.2
+     }
+    }
+   },
+   "zin_forces_oath_of_peace": {
+    "art": "olive_branch",
+    "modifier": {
+     "stability_factor": 0.1,
+     "war_support_factor": -0.2
+    },
+    "when": {
+     "condition": "defensive",
+     "modifier": {
+      "stability_factor": 0.3
+     }
+    }
+   },
+   "zin_forces_wardens_of_the_line": {
+    "art": "fort_wall",
+    "modifier": {
+     "production_speed_bunker_factor": 0.25,
+     "army_defence_factor": 0.05
+    }
+   },
+   "zin_forces_sworn_brethren": {
+    "art": "order_great",
+    "modifier": {
+     "weekly_manpower": 50,
+     "experience_gain_army_factor": 0.1
+    },
+    "why": "weekly_manpower is men before the battalion scale (lib/manpower.mjs soldiers): fifty novices and pilgrims a week"
+   },
+   "zin_forces_book_of_contracts": {
+    "art": "ledger_coins",
+    "modifier": {
+     "experience_gain_army_factor": 0.1
+    }
+   }
+  },
+  "oath": {
+   "laws": [
+    "service_by_requirement",
+    "all_adults_serve",
+    "scraping_the_barrel"
+   ],
+   "breakStability": -0.2,
+   "neighbourOpinion": -30,
+   "opinionDecay": 1,
+   "cost": 25,
+   "icon": "chain_broken",
+   "ai": {
+    "base": 0,
+    "losingAt": 0.2,
+    "losing": 50
+   }
+  },
+  "refusal": {
+   "cost": 50,
+   "orgDamage": 0.25,
+   "pulses": 6,
+   "everyDays": 10,
+   "picture": "beat_crowns_eastern_banners",
+   "why": "Sixty days: six pulses ten days apart, each taking a quarter of the order divisions' organisation (damage_units, ratio).",
+   "ai": {
+    "pay": 60,
+    "refuse": 40
+   }
+  },
+  "contingent": {
+   "idea": "zin_forces_contingent_summoned",
+   "art": "banner_league",
+   "days": 180,
+   "modifier": {
+    "conscription": 0.01,
+    "mobilization_speed": 0.25
+   },
+   "cost": 50,
+   "autonomy": 0.1,
+   "icon": "war_drums",
+   "picture": "beat_raise_host",
+   "ai": {
+    "base": 0,
+    "atWar": 40,
+    "losingAt": 0.1,
+    "losing": 40
+   }
+  },
+  "categoryIcon": "banner_plain",
+  "categoryPriority": 30
+ }
+}

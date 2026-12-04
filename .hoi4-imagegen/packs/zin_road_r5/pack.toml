@@ -1,0 +1,25 @@
+schema = 1
+name = "zin_road_r5"
+description = "ZIN Stranger's Road window, round 5 (the lead's review of the first real capture): small object pieces of the window (the clarity lantern, the thread pictures, the fellowship strap and charms, the portrait well) on a flat magenta key, cut by the sheet's own alpha. Matches the accepted window background (walnut, bronze, vellum); worn and painted, never glossy."
+
+[families.gui_texture]
+look = "hand-painted dark-fantasy interface pieces matching a walnut-and-bronze chancery window: worn, rubbed bronze, dark oiled walnut, aged leather and vellum, warm candlelight from the upper left, muted earthy colour with one clear accent per piece, painted and a little worn, never glossy, never polished, never a plastic game-store sheen"
+form = [
+    "An asset sheet of separate pieces seen straight on, laid out exactly as the brief orders them, on a perfectly flat uniform pure magenta (#FF00FF) background that fills the whole {w}x{h} canvas, with wide magenta gaps between pieces and a magenta margin at every edge.",
+    "Every piece stands alone with its own clean outline and nothing touches another piece or the edge; each is drawn large and bold so it still reads when shrunk to 32 to 64 pixels.",
+    "The magenta is a flat key colour only: no shadow, glow, gradient, texture or reflection on it, and no magenta, pink or purple inside any piece.",
+]
+negative = [
+    "text",
+    "letters or numbers",
+    "runes",
+    "watermark or signature",
+    "a round medallion frame or a plain ring around a piece",
+    "gloss, chrome or plastic shine",
+    "magenta, pink or purple inside a piece",
+    "a drawn checkerboard pattern",
+    "any real-world religious or national symbol",
+]
+
+[families.gui_texture.processing]
+fill_canvas = true
