@@ -143,9 +143,7 @@ A `serverName` may only contain letters, digits, underscore, and hyphen.
 
 ### Live testing (optional)
 
-Choose Clausewitz MCP (default), experimental HOI4 Live Tools, or None for manual testing. Common `workflow.live_testing` guidance works with all supported clients. HOI4 Mod Setup manages project registrations for the selected clients: Claude Code, Codex, Cursor, Qoder and OpenCode, using their project MCP files described above. It updates the selected route and guidance during update or repair.
-
-Clausewitz MCP (`clausewitz_linux`) supports native Linux HOI4 1.19.2 only. Linux connects directly; Windows connects through WSL; macOS connects through SSH to Linux. Complete manual Linux, game and server setup, then confirm the Linux game and server are ready in HOI4 Mod Setup before registration.
+Choose HOI4 Live Tools, or None for manual testing. Common `workflow.live_testing` guidance works with all supported clients. HOI4 Mod Setup manages project registrations for the selected clients: Claude Code, Codex, Cursor, Qoder and OpenCode, using their project MCP files described above. It updates the selected route and guidance during update or repair.
 
 HOI4 Live Tools (`hoi4-live`) is Windows verified only; upstream macOS support is incomplete. It is experimental, slower and not thoroughly tested. The app installs the pinned runtime under `%LOCALAPPDATA%\hoi4-live-tools` with `--quiet --register none`, then writes project registrations for selected clients. The manual bootstrap defaults to detected user-client registration; use `--register none` for runtime installation alone.
 
